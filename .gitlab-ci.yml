@@ -1,0 +1,38 @@
+stages:
+  - build
+
+build-job:
+  stage: build
+  image: harbor.yzygs.com/infrastructure/protoc:23.4
+  script:
+    - find . -name "*.proto" | xargs -I {} sh -c 'cd $(dirname {}) && protoc --go_out=. --go-grpc_out=. --java_out=../  --grpc-java_out=../ --proto_path=/usr/local/include --proto_path=.  --go_opt=paths=source_relative --go-grpc_opt=paths=source_relative  $(basename {})'
+    - tree
+    - cd ${CI_PROJECT_DIR}
+    - git config --global user.name "${GIT_USER_NAME:-$GITLAB_USER_NAME}"
+    - git config --global user.email "${GIT_USER_EMAIL:-$GITLAB_USER_EMAIL}"
+    - git add .
+    - |-
+      # Check if we have modifications to commit
+      CHANGES=$(git status --porcelain | wc -l)
+      
+      if [ "$CHANGES" -gt "0" ]; then
+        # Show the status of files that are about to be created, updated or deleted
+        git status
+      
+        # Commit all changes
+        git commit -m "${CI_COMMIT_MESSAGE}"
+      
+        # Update the repository
+        if [ "${SKIP_CI}" -gt "0" ]; then
+          # Skip the pipeline create for this commit
+          echo "Skip"
+        else
+          echo "no Skip"
+          git push
+        fi
+        echo "Over"
+      else
+        echo "Nothing to commit"
+      fi
+    
+

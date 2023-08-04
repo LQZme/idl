@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package foo;
+
+option go_package = "gitlab.yzygs.com/infrastructure/idl/example/foo";
+
+import "google/protobuf/empty.proto";
+
+service FooService {
+  rpc GetFoo(GetFooRequest) returns(Foo);//获取 Foo
+  rpc SetFoo(Foo) returns(google.protobuf.Empty);//设置 Foo
+  rpc GetFooList(google.protobuf.Empty) returns(FooList);//获取 Foo 列表
+  rpc FooStreamServer(google.protobuf.Empty) returns(stream Foo);//server Foo stream //单向stream 由server端控制发送
+  rpc FooStreamClient(stream Foo) returns(google.protobuf.Empty);//client Foo stream //单向stream 由client端控制发送
+  rpc FooStreamServerAndClient(stream Foo) returns(stream Foo);//client Foo stream //双向stream server和client端可以全双工控制发送
+}
+
+message GetFooRequest {
+  // @cTags: binding:"required"
+  int64 id = 1;//Foo id
+}
+
+message FooList{
+  repeated Foo items = 1;//Foo list
+}
+
+message Foo{
+  int64 id = 1;//Foo id
+  string name = 2;//Foo name
+}

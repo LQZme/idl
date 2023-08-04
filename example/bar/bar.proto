@@ -2,6 +2,8 @@ syntax = "proto3";
 
 package bar;
 
+option go_package = "gitlab.yzygs.com/infrastructure/idl/example/bar";
+
 import "google/protobuf/empty.proto";
 
 service BarService {
