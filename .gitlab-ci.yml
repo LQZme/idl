@@ -19,9 +19,15 @@ build-job:
         echo "Show the status of files that are about to be created, updated or deleted"
         git status
       
+        git stash
+      
         echo "git checkout -b ${CI_COMMIT_BRANCH}"
         git checkout ${CI_COMMIT_BRANCH}
         
+        git stash pop
+      
+        git add .
+      
         echo "git commit -m \"${CI_COMMIT_MESSAGE}\""
         git commit -m "${CI_COMMIT_MESSAGE}"
       
