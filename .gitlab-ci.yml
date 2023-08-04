@@ -16,17 +16,18 @@ build-job:
       CHANGES=$(git status --porcelain | wc -l)
       
       if [ "$CHANGES" -gt "0" ]; then
-        # Show the status of files that are about to be created, updated or deleted
+        echo "Show the status of files that are about to be created, updated or deleted"
         git status
       
+        echo "git checkout -b ${CI_COMMIT_BRANCH}"
         git checkout -b ${CI_COMMIT_BRANCH}
         
-        # Commit all changes
+        echo "git commit -m \"${CI_COMMIT_MESSAGE}\""
         git commit -m "${CI_COMMIT_MESSAGE}"
       
-        # Update the repository
+        echo "Update the repository"
         if [ "${SKIP_CI}" -gt "0" ]; then
-          # Skip the pipeline create for this commit
+          echo "Skip the pipeline create for this commit"
           echo "Skip"
         else
           echo "no Skip"
@@ -37,5 +38,5 @@ build-job:
         echo "Nothing to commit"
       fi
   only:
-    - branches
+    - example
 
