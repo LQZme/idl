@@ -27,8 +27,10 @@ build-job:
         echo "git checkout -b ${CI_COMMIT_BRANCH}"
         git checkout ${CI_COMMIT_BRANCH}
         
+        echo "git stash pop"
         git stash pop
       
+        echo "git push origin $CI_COMMIT_BRANCH"
         git push origin $CI_COMMIT_BRANCH
         echo "Over"
       else
