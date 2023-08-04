@@ -7,6 +7,7 @@ option go_package = "gitlab.yzygs.com/infrastructure/idl/example/bar";
 import "google/protobuf/empty.proto";
 
 service BarService {
+  //获取 bar
   rpc GetBar(GetBarRequest) returns(Bar);//获取 bar
   rpc SetBar(Bar) returns(google.protobuf.Empty);//设置 bar
   rpc GetBarList(google.protobuf.Empty) returns(BarList);//获取 bar 列表

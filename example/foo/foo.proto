@@ -7,6 +7,7 @@ option go_package = "gitlab.yzygs.com/infrastructure/idl/example/foo";
 import "google/protobuf/empty.proto";
 
 service FooService {
+  //GetFoo
   rpc GetFoo(GetFooRequest) returns(Foo);//获取 Foo
   rpc SetFoo(Foo) returns(google.protobuf.Empty);//设置 Foo
   rpc GetFooList(google.protobuf.Empty) returns(FooList);//获取 Foo 列表
