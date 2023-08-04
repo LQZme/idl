@@ -8,8 +8,8 @@ build-job:
     - find . -name "*.proto" | xargs -I {} sh -c 'cd $(dirname {}) && protoc --go_out=. --go-grpc_out=. --java_out=../  --grpc-java_out=../ --proto_path=/usr/local/include --proto_path=.  --go_opt=paths=source_relative --go-grpc_opt=paths=source_relative  $(basename {})'
     - tree
     - cd ${CI_PROJECT_DIR}
-    - git config --global user.name "${GIT_USER_NAME:-$GITLAB_USER_NAME}"
-    - git config --global user.email "${GIT_USER_EMAIL:-$GITLAB_USER_EMAIL}"
+    - git config --global user.name "${GITLAB_USER_NAME}"
+    - git config --global user.email "${GITLAB_USER_EMAIL}"
     - git add .
     - |
       # Check if we have modifications to commit
@@ -19,6 +19,8 @@ build-job:
         # Show the status of files that are about to be created, updated or deleted
         git status
       
+        git checkout ${CI_COMMIT_BRANCH}
+        
         # Commit all changes
         git commit -m "${CI_COMMIT_MESSAGE}"
       
@@ -28,7 +30,7 @@ build-job:
           echo "Skip"
         else
           echo "no Skip"
-          git push origin ${CI_COMMIT_REF_NAME}
+          git push origin ${CI_COMMIT_BRANCH}
         fi
         echo "Over"
       else
