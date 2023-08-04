@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package bar;
+
+import "google/protobuf/empty.proto";
+
+service BarService {
+  rpc GetBar(GetBarRequest) returns(Bar);//获取 bar
+  rpc SetBar(Bar) returns(google.protobuf.Empty);//设置 bar
+  rpc GetBarList(google.protobuf.Empty) returns(BarList);//获取 bar 列表
+  rpc BarStreamServer(google.protobuf.Empty) returns(stream Bar);//server bar stream //单向stream 由server端控制发送
+  rpc BarStreamClient(stream Bar) returns(google.protobuf.Empty);//client bar stream //单向stream 由client端控制发送
+  rpc BarStreamServerAndClient(stream Bar) returns(stream Bar);//client bar stream //双向stream server和client端可以全双工控制发送
+}
+
+message GetBarRequest {
+  // @cTags: binding:"required"
+  int64 id = 1;//bar id
+}
+
+message BarList{
+  repeated Bar items = 1;//bar list
+}
+
+message Bar{
+  int64 id = 1;//bar id
+  string name = 2;//bar name
+}
