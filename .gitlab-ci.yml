@@ -21,7 +21,7 @@ build-job:
         # Show the status of files that are about to be created, updated or deleted
         git status
       
-#        git checkout ${CI_COMMIT_BRANCH}
+        # git checkout ${CI_COMMIT_BRANCH}
         
         # Commit all changes
         git commit -m "${CI_COMMIT_MESSAGE}"
