@@ -23,6 +23,7 @@ message GetBarRequest {
 
 message BarList{
   repeated Bar items = 1;//bar list
+  int64 total = 2;//total
 }
 
 message Bar{

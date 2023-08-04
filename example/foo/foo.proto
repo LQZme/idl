@@ -23,6 +23,7 @@ message GetFooRequest {
 
 message FooList{
   repeated Foo items = 1;//Foo list
+  int64 total = 2;//total
 }
 
 message Foo{
