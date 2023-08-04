@@ -11,7 +11,7 @@ build-job:
     - git config --global user.name "${GIT_USER_NAME:-$GITLAB_USER_NAME}"
     - git config --global user.email "${GIT_USER_EMAIL:-$GITLAB_USER_EMAIL}"
     - git add .
-    - |-
+    - |
       # Check if we have modifications to commit
       CHANGES=$(git status --porcelain | wc -l)
       
@@ -28,11 +28,12 @@ build-job:
           echo "Skip"
         else
           echo "no Skip"
-          git push
+          git push origin ${CI_COMMIT_REF_NAME}
         fi
         echo "Over"
       else
         echo "Nothing to commit"
       fi
-    
+  only:
+    - branches
 
