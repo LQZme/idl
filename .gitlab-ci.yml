@@ -19,6 +19,9 @@ build-job:
         echo "Show the status of files that are about to be created, updated or deleted"
         git status
       
+        echo "git commit -m \"${CI_COMMIT_MESSAGE}\""
+        git commit -m "${CI_COMMIT_MESSAGE}"
+      
         git stash
       
         echo "git checkout -b ${CI_COMMIT_BRANCH}"
@@ -26,19 +29,7 @@ build-job:
         
         git stash pop
       
-        git add .
-      
-        echo "git commit -m \"${CI_COMMIT_MESSAGE}\""
-        git commit -m "${CI_COMMIT_MESSAGE}"
-      
-        echo "Update the repository"
-        if [ "${SKIP_CI}" -gt "0" ]; then
-          echo "Skip the pipeline create for this commit"
-          echo "Skip"
-        else
-          echo "no Skip"
-          git push origin $CI_COMMIT_BRANCH
-        fi
+        git push origin $CI_COMMIT_BRANCH
         echo "Over"
       else
         echo "Nothing to commit"
