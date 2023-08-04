@@ -20,7 +20,7 @@ build-job:
         git status
       
         echo "git checkout -b ${CI_COMMIT_BRANCH}"
-        git checkout -b ${CI_COMMIT_BRANCH}
+        git checkout ${CI_COMMIT_BRANCH}
         
         echo "git commit -m \"${CI_COMMIT_MESSAGE}\""
         git commit -m "${CI_COMMIT_MESSAGE}"
