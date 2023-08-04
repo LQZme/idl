@@ -15,12 +15,13 @@ build-job:
     - |
       # Check if we have modifications to commit
       CHANGES=$(git status --porcelain | wc -l)
-      
+      echo "CHANGES=${CHANGES}"
       if [ "$CHANGES" -gt "0" ]; then
         echo "Show the status of files that are about to be created, updated or deleted"
         git status
       
-        echo "git commit -m \"${CI_COMMIT_MESSAGE}\""
+        echo ${CI_COMMIT_MESSAGE}
+        echo "git commit"
         git commit -m "${CI_COMMIT_MESSAGE}"
         
         echo "git push origin $CI_COMMIT_BRANCH"
