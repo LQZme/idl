@@ -4,11 +4,8 @@ stages:
 build-job:
   stage: build
   image: harbor.yzygs.com/infrastructure/protoc:23.4
-  before_script:
-    - echo "http://${IDL_CI_TOKEN_NAME}:${IDL_CI_TOKEN}@gitlab.yzygs.com" > ~/.git-credentials && chmod 0600 ~/.git-credentials
   script:
     - cat .git/config
-    - cat ~/.git-credentials
     - tree
     - git config --global user.name "${GITLAB_USER_NAME}"
     - git config --global user.email "${GITLAB_USER_EMAIL}"
@@ -32,7 +29,7 @@ build-job:
         git commit -m "${CI_COMMIT_MESSAGE}"
         
         echo "git push origin -u -- $CI_COMMIT_BRANCH"
-        git push origin -u -- ${CI_COMMIT_REF_NAME}
+        git push "http://${IDL_CI_TOKEN_NAME}:${IDL_CI_TOKEN}@gitlab.yzygs.com/infrastructure/idl.git" -u -- ${CI_COMMIT_REF_NAME}
         echo "Over"
       else
         echo "Nothing to commit"
