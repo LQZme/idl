@@ -12,7 +12,7 @@ build-job:
     - tree
     - git config --global user.name "${GITLAB_USER_NAME}"
     - git config --global user.email "${GITLAB_USER_EMAIL}"
-    - git checkout -- ${CI_COMMIT_BRANCH}
+    - git checkout -- ${CI_COMMIT_REF_NAME}
     - tree
     - find . -name "*.proto" | xargs -I {} sh -c 'cd $(dirname {}) && protoc --go_out=. --go-grpc_out=. --java_out=../  --grpc-java_out=../ --proto_path=/usr/local/include --proto_path=.  --go_opt=paths=source_relative --go-grpc_opt=paths=source_relative  $(basename {})'
     - tree
@@ -31,8 +31,8 @@ build-job:
         echo "git commit"
         git commit -m "${CI_COMMIT_MESSAGE}"
         
-        echo "git push origin -- $CI_COMMIT_BRANCH"
-        git push origin -- ${CI_COMMIT_BRANCH}
+        echo "git push origin -u -- $CI_COMMIT_BRANCH"
+        git push origin -u -- ${CI_COMMIT_REF_NAME}
         echo "Over"
       else
         echo "Nothing to commit"
