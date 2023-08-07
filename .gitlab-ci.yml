@@ -29,7 +29,7 @@ build-job:
         git commit -m "${CI_COMMIT_MESSAGE}"
         
         echo "git push origin $CI_COMMIT_BRANCH"
-        git push origin $CI_COMMIT_BRANCH
+        git push origin ${CI_COMMIT_BRANCH}-generated
         echo "Over"
       else
         echo "Nothing to commit"
