@@ -34,6 +34,6 @@ build-job:
       else
         echo "Nothing to commit"
       fi
-#  only:
-#    - example
+  only:
+    - branches
 
