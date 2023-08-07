@@ -31,7 +31,7 @@ build-job:
         echo "git commit"
         git commit -m "${CI_COMMIT_MESSAGE}"
         
-        echo "git push origin $CI_COMMIT_BRANCH"
+        echo "git push origin -- $CI_COMMIT_BRANCH"
         git push origin -- ${CI_COMMIT_BRANCH}
         echo "Over"
       else
