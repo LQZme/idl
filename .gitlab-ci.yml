@@ -4,12 +4,15 @@ stages:
 build-job:
   stage: build
   image: harbor.yzygs.com/infrastructure/protoc:23.4
+  before_script:
+    - echo "http://${IDL_CI_TOKEN_NAME}:${IDL_CI_TOKEN}@gitlab.yzygs.com" > ~/.git-credentials && chmod 0600 ~/.git-credentials
   script:
     - cat .git/config
+    - cat ~/.git-credentials
     - tree
     - git config --global user.name "${GITLAB_USER_NAME}"
     - git config --global user.email "${GITLAB_USER_EMAIL}"
-    - git checkout -b ${CI_COMMIT_BRANCH}-generated
+    - git checkout ${CI_COMMIT_BRANCH}
     - tree
     - find . -name "*.proto" | xargs -I {} sh -c 'cd $(dirname {}) && protoc --go_out=. --go-grpc_out=. --java_out=../  --grpc-java_out=../ --proto_path=/usr/local/include --proto_path=.  --go_opt=paths=source_relative --go-grpc_opt=paths=source_relative  $(basename {})'
     - tree
@@ -29,7 +32,7 @@ build-job:
         git commit -m "${CI_COMMIT_MESSAGE}"
         
         echo "git push origin $CI_COMMIT_BRANCH"
-        git push origin ${CI_COMMIT_BRANCH}-generated
+        git push origin ${CI_COMMIT_BRANCH}
         echo "Over"
       else
         echo "Nothing to commit"
