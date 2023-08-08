@@ -1,5 +1,6 @@
 stages:
   - build
+  - publish
 
 build-job:
   stage: build
@@ -11,7 +12,7 @@ build-job:
     - git config --global user.email "${GITLAB_USER_EMAIL}"
     - git checkout -B ${CI_COMMIT_REF_NAME}
     - tree
-    - find . -name "*.proto" | xargs -I {} sh -c 'cd $(dirname {}) && protoc --go_out=. --go-grpc_out=. --java_out=../  --grpc-java_out=../ --proto_path=/usr/local/include --proto_path=.  --go_opt=paths=source_relative --go-grpc_opt=paths=source_relative  $(basename {})'
+    - sh build.sh
     - tree
     - cd ${CI_PROJECT_DIR}
     - git add .
@@ -37,3 +38,11 @@ build-job:
   only:
     - branches
 
+push_maven:
+  stage: publish
+  image: harbor.yzygs.com/infrastructure/protoc:23.4
+  script:
+    - cd java
+    - mvn clean deploy -s settings.yml -DskipTests
+  only:
+    - tags
