@@ -12,7 +12,7 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
 
   private MedicalRecordOutpatientObserveServiceGrpc() {}
 
-  public static final String SERVICE_NAME = "cn.ihawk.data.service.proto.MedicalRecordOutpatientObserveService";
+  public static final String SERVICE_NAME = "data.proto.MedicalRecordOutpatientObserveService";
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest,

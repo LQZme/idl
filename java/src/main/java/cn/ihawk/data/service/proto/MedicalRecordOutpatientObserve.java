@@ -15,7 +15,7 @@ public final class MedicalRecordOutpatientObserve {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   public interface TMedicalRecordOutpatientObserveOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve)
+      // @@protoc_insertion_point(interface_extends:data.proto.TMedicalRecordOutpatientObserve)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -733,11 +733,11 @@ public final class MedicalRecordOutpatientObserve {
         getOperationMethodBytes();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve}
+   * Protobuf type {@code data.proto.TMedicalRecordOutpatientObserve}
    */
   public static final class TMedicalRecordOutpatientObserve extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve)
+      // @@protoc_insertion_point(message_implements:data.proto.TMedicalRecordOutpatientObserve)
       TMedicalRecordOutpatientObserveOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use TMedicalRecordOutpatientObserve.newBuilder() to construct.
@@ -813,13 +813,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_TMedicalRecordOutpatientObserve_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder.class);
     }
@@ -3875,21 +3875,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve}
+     * Protobuf type {@code data.proto.TMedicalRecordOutpatientObserve}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve)
+        // @@protoc_insertion_point(builder_implements:data.proto.TMedicalRecordOutpatientObserve)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_TMedicalRecordOutpatientObserve_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder.class);
       }
@@ -3977,7 +3977,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_TMedicalRecordOutpatientObserve_descriptor;
       }
 
       @java.lang.Override
@@ -9171,10 +9171,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve)
+      // @@protoc_insertion_point(builder_scope:data.proto.TMedicalRecordOutpatientObserve)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve)
+    // @@protoc_insertion_point(class_scope:data.proto.TMedicalRecordOutpatientObserve)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve();
@@ -9223,7 +9223,7 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   public interface GetTMedicalRecordOutpatientObserveRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.GetTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.GetTMedicalRecordOutpatientObserveRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -9233,11 +9233,11 @@ public final class MedicalRecordOutpatientObserve {
     long getId();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.GetTMedicalRecordOutpatientObserveRequest}
+   * Protobuf type {@code data.proto.GetTMedicalRecordOutpatientObserveRequest}
    */
   public static final class GetTMedicalRecordOutpatientObserveRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.GetTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.GetTMedicalRecordOutpatientObserveRequest)
       GetTMedicalRecordOutpatientObserveRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use GetTMedicalRecordOutpatientObserveRequest.newBuilder() to construct.
@@ -9256,13 +9256,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest.Builder.class);
     }
@@ -9437,21 +9437,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.GetTMedicalRecordOutpatientObserveRequest}
+     * Protobuf type {@code data.proto.GetTMedicalRecordOutpatientObserveRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.GetTMedicalRecordOutpatientObserveRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.GetTMedicalRecordOutpatientObserveRequest)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest.Builder.class);
       }
@@ -9477,7 +9477,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
@@ -9648,10 +9648,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.GetTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.GetTMedicalRecordOutpatientObserveRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.GetTMedicalRecordOutpatientObserveRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.GetTMedicalRecordOutpatientObserveRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest();
@@ -9700,7 +9700,7 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   public interface CreateTMedicalRecordOutpatientObserveRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.CreateTMedicalRecordOutpatientObserveRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -10412,11 +10412,11 @@ public final class MedicalRecordOutpatientObserve {
         getOperationMethodBytes();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveRequest}
+   * Protobuf type {@code data.proto.CreateTMedicalRecordOutpatientObserveRequest}
    */
   public static final class CreateTMedicalRecordOutpatientObserveRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.CreateTMedicalRecordOutpatientObserveRequest)
       CreateTMedicalRecordOutpatientObserveRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use CreateTMedicalRecordOutpatientObserveRequest.newBuilder() to construct.
@@ -10492,13 +10492,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest.Builder.class);
     }
@@ -13531,21 +13531,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveRequest}
+     * Protobuf type {@code data.proto.CreateTMedicalRecordOutpatientObserveRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.CreateTMedicalRecordOutpatientObserveRequest)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest.Builder.class);
       }
@@ -13632,7 +13632,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
@@ -18783,10 +18783,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.CreateTMedicalRecordOutpatientObserveRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.CreateTMedicalRecordOutpatientObserveRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest();
@@ -18835,7 +18835,7 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   public interface CreateTMedicalRecordOutpatientObserveResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(interface_extends:data.proto.CreateTMedicalRecordOutpatientObserveResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -18845,11 +18845,11 @@ public final class MedicalRecordOutpatientObserve {
     int getResult();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveResponse}
+   * Protobuf type {@code data.proto.CreateTMedicalRecordOutpatientObserveResponse}
    */
   public static final class CreateTMedicalRecordOutpatientObserveResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(message_implements:data.proto.CreateTMedicalRecordOutpatientObserveResponse)
       CreateTMedicalRecordOutpatientObserveResponseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use CreateTMedicalRecordOutpatientObserveResponse.newBuilder() to construct.
@@ -18868,13 +18868,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse.Builder.class);
     }
@@ -19048,21 +19048,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveResponse}
+     * Protobuf type {@code data.proto.CreateTMedicalRecordOutpatientObserveResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveResponse)
+        // @@protoc_insertion_point(builder_implements:data.proto.CreateTMedicalRecordOutpatientObserveResponse)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse.Builder.class);
       }
@@ -19088,7 +19088,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
       }
 
       @java.lang.Override
@@ -19259,10 +19259,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(builder_scope:data.proto.CreateTMedicalRecordOutpatientObserveResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordOutpatientObserveResponse)
+    // @@protoc_insertion_point(class_scope:data.proto.CreateTMedicalRecordOutpatientObserveResponse)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse();
@@ -19311,7 +19311,7 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   public interface UpdateTMedicalRecordOutpatientObserveRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.UpdateTMedicalRecordOutpatientObserveRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -20029,11 +20029,11 @@ public final class MedicalRecordOutpatientObserve {
         getOperationMethodBytes();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveRequest}
+   * Protobuf type {@code data.proto.UpdateTMedicalRecordOutpatientObserveRequest}
    */
   public static final class UpdateTMedicalRecordOutpatientObserveRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.UpdateTMedicalRecordOutpatientObserveRequest)
       UpdateTMedicalRecordOutpatientObserveRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use UpdateTMedicalRecordOutpatientObserveRequest.newBuilder() to construct.
@@ -20109,13 +20109,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest.Builder.class);
     }
@@ -23171,21 +23171,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveRequest}
+     * Protobuf type {@code data.proto.UpdateTMedicalRecordOutpatientObserveRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.UpdateTMedicalRecordOutpatientObserveRequest)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest.Builder.class);
       }
@@ -23273,7 +23273,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
@@ -28467,10 +28467,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.UpdateTMedicalRecordOutpatientObserveRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.UpdateTMedicalRecordOutpatientObserveRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest();
@@ -28519,7 +28519,7 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   public interface UpdateTMedicalRecordOutpatientObserveResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(interface_extends:data.proto.UpdateTMedicalRecordOutpatientObserveResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -28529,11 +28529,11 @@ public final class MedicalRecordOutpatientObserve {
     int getResult();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveResponse}
+   * Protobuf type {@code data.proto.UpdateTMedicalRecordOutpatientObserveResponse}
    */
   public static final class UpdateTMedicalRecordOutpatientObserveResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(message_implements:data.proto.UpdateTMedicalRecordOutpatientObserveResponse)
       UpdateTMedicalRecordOutpatientObserveResponseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use UpdateTMedicalRecordOutpatientObserveResponse.newBuilder() to construct.
@@ -28552,13 +28552,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse.Builder.class);
     }
@@ -28732,21 +28732,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveResponse}
+     * Protobuf type {@code data.proto.UpdateTMedicalRecordOutpatientObserveResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveResponse)
+        // @@protoc_insertion_point(builder_implements:data.proto.UpdateTMedicalRecordOutpatientObserveResponse)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse.Builder.class);
       }
@@ -28772,7 +28772,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
       }
 
       @java.lang.Override
@@ -28943,10 +28943,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(builder_scope:data.proto.UpdateTMedicalRecordOutpatientObserveResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordOutpatientObserveResponse)
+    // @@protoc_insertion_point(class_scope:data.proto.UpdateTMedicalRecordOutpatientObserveResponse)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse();
@@ -28995,7 +28995,7 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   public interface QueryTMedicalRecordOutpatientObserveRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.QueryTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.QueryTMedicalRecordOutpatientObserveRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -29017,11 +29017,11 @@ public final class MedicalRecordOutpatientObserve {
         getPatientIdBytes();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.QueryTMedicalRecordOutpatientObserveRequest}
+   * Protobuf type {@code data.proto.QueryTMedicalRecordOutpatientObserveRequest}
    */
   public static final class QueryTMedicalRecordOutpatientObserveRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.QueryTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.QueryTMedicalRecordOutpatientObserveRequest)
       QueryTMedicalRecordOutpatientObserveRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use QueryTMedicalRecordOutpatientObserveRequest.newBuilder() to construct.
@@ -29041,13 +29041,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest.Builder.class);
     }
@@ -29271,21 +29271,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.QueryTMedicalRecordOutpatientObserveRequest}
+     * Protobuf type {@code data.proto.QueryTMedicalRecordOutpatientObserveRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.QueryTMedicalRecordOutpatientObserveRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.QueryTMedicalRecordOutpatientObserveRequest)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest.Builder.class);
       }
@@ -29312,7 +29312,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
       }
 
       @java.lang.Override
@@ -29568,10 +29568,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.QueryTMedicalRecordOutpatientObserveRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.QueryTMedicalRecordOutpatientObserveRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.QueryTMedicalRecordOutpatientObserveRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.QueryTMedicalRecordOutpatientObserveRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest();
@@ -29620,39 +29620,39 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   public interface ListMedicalRecordOutpatientObserveResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.ListMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(interface_extends:data.proto.ListMedicalRecordOutpatientObserveResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     java.util.List<cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> 
         getItemsList();
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve getItems(int index);
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     java.util.List<? extends cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.ListMedicalRecordOutpatientObserveResponse}
+   * Protobuf type {@code data.proto.ListMedicalRecordOutpatientObserveResponse}
    */
   public static final class ListMedicalRecordOutpatientObserveResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.ListMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(message_implements:data.proto.ListMedicalRecordOutpatientObserveResponse)
       ListMedicalRecordOutpatientObserveResponseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use ListMedicalRecordOutpatientObserveResponse.newBuilder() to construct.
@@ -29672,13 +29672,13 @@ public final class MedicalRecordOutpatientObserve {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse.Builder.class);
     }
@@ -29687,14 +29687,14 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private java.util.List<cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> items_;
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
     public java.util.List<cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder> 
@@ -29702,21 +29702,21 @@ public final class MedicalRecordOutpatientObserve {
       return items_;
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
     public cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
     public cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder getItemsOrBuilder(
@@ -29884,21 +29884,21 @@ public final class MedicalRecordOutpatientObserve {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.ListMedicalRecordOutpatientObserveResponse}
+     * Protobuf type {@code data.proto.ListMedicalRecordOutpatientObserveResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.ListMedicalRecordOutpatientObserveResponse)
+        // @@protoc_insertion_point(builder_implements:data.proto.ListMedicalRecordOutpatientObserveResponse)
         cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse.class, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse.Builder.class);
       }
@@ -29930,7 +29930,7 @@ public final class MedicalRecordOutpatientObserve {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
       }
 
       @java.lang.Override
@@ -30111,7 +30111,7 @@ public final class MedicalRecordOutpatientObserve {
           cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public java.util.List<cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> getItemsList() {
         if (itemsBuilder_ == null) {
@@ -30121,7 +30121,7 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -30131,7 +30131,7 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve getItems(int index) {
         if (itemsBuilder_ == null) {
@@ -30141,7 +30141,7 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder setItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve value) {
@@ -30158,7 +30158,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder setItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder builderForValue) {
@@ -30172,7 +30172,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve value) {
         if (itemsBuilder_ == null) {
@@ -30188,7 +30188,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve value) {
@@ -30205,7 +30205,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(
           cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder builderForValue) {
@@ -30219,7 +30219,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder builderForValue) {
@@ -30233,7 +30233,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addAllItems(
           java.lang.Iterable<? extends cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> values) {
@@ -30248,7 +30248,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -30261,7 +30261,7 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -30274,14 +30274,14 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder getItemsOrBuilder(
           int index) {
@@ -30291,7 +30291,7 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public java.util.List<? extends cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder> 
            getItemsOrBuilderList() {
@@ -30302,14 +30302,14 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
             cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.getDefaultInstance());
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder addItemsBuilder(
           int index) {
@@ -30317,7 +30317,7 @@ public final class MedicalRecordOutpatientObserve {
             index, cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.getDefaultInstance());
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordOutpatientObserve items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public java.util.List<cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder> 
            getItemsBuilderList() {
@@ -30350,10 +30350,10 @@ public final class MedicalRecordOutpatientObserve {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.ListMedicalRecordOutpatientObserveResponse)
+      // @@protoc_insertion_point(builder_scope:data.proto.ListMedicalRecordOutpatientObserveResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.ListMedicalRecordOutpatientObserveResponse)
+    // @@protoc_insertion_point(class_scope:data.proto.ListMedicalRecordOutpatientObserveResponse)
     private static final cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse();
@@ -30402,45 +30402,45 @@ public final class MedicalRecordOutpatientObserve {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_descriptor;
+    internal_static_data_proto_TMedicalRecordOutpatientObserve_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable;
+      internal_static_data_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
+    internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
+      internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
+    internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
+      internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
+    internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable;
+      internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
+    internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
+      internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
+    internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable;
+      internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
+    internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
+      internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
+    internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable;
+      internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -30451,214 +30451,210 @@ public final class MedicalRecordOutpatientObserve {
   static {
     java.lang.String[] descriptorData = {
       "\n*data/TMedicalRecordOutpatientObserve.p" +
-      "roto\022\033cn.ihawk.data.service.proto\"\344\014\n\037TM" +
-      "edicalRecordOutpatientObserve\022\n\n\002id\030\001 \001(" +
-      "\003\022\030\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medicalDe" +
-      "partmentName\030\003 \001(\t\022\033\n\023medicalDepartmentI" +
-      "d\030\004 \001(\005\022\020\n\010userName\030\005 \001(\t\022\016\n\006userId\030\006 \001(" +
-      "\005\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageY" +
-      "ear\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergi" +
-      "c\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirs" +
-      "t\030\r \001(\005\022\023\n\013observeDate\030\016 \001(\t\022\016\n\006appeal\030\017" +
-      " \001(\t\022\037\n\027medicalOrganizationCode\030\020 \001(\t\022 \n" +
-      "\030auxiliaryInspectionItems\030\021 \001(\t\022 \n\030first" +
-      "WesternMedicineCode\030\022 \001(\t\022 \n\030firstWester" +
-      "nMedicineName\030\023 \001(\t\022\033\n\023firstTmcDiseaseCo" +
-      "de\030\024 \001(\t\022\033\n\023firstTmcDiseaseName\030\025 \001(\t\022\034\n" +
-      "\024firstTmcSymptomsCode\030\026 \001(\t\022\034\n\024firstTmcS" +
-      "ymptomsName\030\027 \001(\t\022\020\n\010evidence\030\030 \001(\t\022\016\n\006m" +
-      "ethod\030\031 \001(\t\022\031\n\021projectAdviceCode\030\032 \001(\t\022\034" +
-      "\n\024projectAdviceContent\030\033 \001(\t\022\033\n\023projectA" +
-      "dviceRemark\030\034 \001(\t\022\034\n\024adviceDepartmentNam" +
-      "e\030\035 \001(\t\022 \n\030adviceDepartmentUserName\030\036 \001(" +
-      "\t\022\034\n\024adviceDepartmentDate\030\037 \001(\t\022\'\n\037advic" +
-      "eDepartmentExamineUserName\030  \001(\t\022#\n\033advi" +
-      "ceDepartmentExamineDate\030! \001(\t\022\035\n\025execute" +
-      "DepartmentName\030\" \001(\t\022(\n executeDepartmen" +
-      "tExamineUserName\030# \001(\t\022$\n\034executeDepartm" +
-      "entExamineDate\030$ \001(\t\022\024\n\014adviceStatus\030% \001" +
-      "(\t\022\035\n\025cancelAdviceSignature\030& \001(\t\022\030\n\020can" +
-      "celAdviceDate\030\' \001(\t\022\030\n\020electronicNumber\030" +
-      "( \001(\t\022\027\n\017responsibleName\030) \001(\t\022\027\n\017rescue" +
-      "StartDate\030* \001(\t\022\025\n\rrescueEndDate\030+ \001(\t\022\025" +
-      "\n\roperationName\030, \001(\t\022\025\n\roperationCode\030-" +
-      " \001(\t\022\035\n\025operationPositionName\030. \001(\t\022#\n\033i" +
-      "nterventionalMaterialsName\030/ \001(\t\022\026\n\016oper" +
-      "ationCount\0300 \001(\t\022\022\n\nrecordDate\0301 \001(\t\022\014\n\004" +
-      "note\0302 \001(\t\022\035\n\025technicalPositionCode\0303 \001(" +
-      "\t\022\027\n\017userDestination\0304 \001(\t\022\021\n\tpersonnel\030" +
-      "5 \001(\t\022\027\n\017allergicContent\0306 \001(\t\022\026\n\016medica" +
-      "lHistory\0307 \001(\t\022\023\n\013pastHistory\0308 \001(\t\022\033\n\023p" +
-      "hysicalExamination\0309 \001(\t\022\024\n\014observations" +
-      "\030: \001(\t\022!\n\031auxiliaryInspectionResult\030; \001(" +
-      "\t\022\025\n\rdiseaseRecord\030< \001(\t\022\025\n\rrescueRecord" +
-      "s\030= \001(\t\022\027\n\017operationMethod\030> \001(\t\"7\n)GetT" +
-      "MedicalRecordOutpatientObserveRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"\345\014\n,CreateTMedicalRecordOutpat" +
-      "ientObserveRequest\022\030\n\020outpatientNumber\030\001" +
-      " \001(\t\022\035\n\025medicalDepartmentName\030\002 \001(\t\022\033\n\023m" +
-      "edicalDepartmentId\030\003 \001(\005\022\020\n\010userName\030\004 \001" +
-      "(\t\022\016\n\006userId\030\005 \001(\005\022\013\n\003sex\030\006 \001(\t\022\020\n\010birth" +
-      "day\030\007 \001(\t\022\017\n\007ageYear\030\010 \001(\t\022\020\n\010ageMonth\030\t" +
-      " \001(\t\022\022\n\nisAllergic\030\n \001(\005\022\025\n\rdiagnosisDat" +
-      "e\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(\005\022\023\n\013observeDate\030" +
-      "\r \001(\t\022\016\n\006appeal\030\016 \001(\t\022\037\n\027medicalOrganiza" +
-      "tionCode\030\017 \001(\t\022 \n\030auxiliaryInspectionIte" +
-      "ms\030\020 \001(\t\022 \n\030firstWesternMedicineCode\030\021 \001" +
-      "(\t\022 \n\030firstWesternMedicineName\030\022 \001(\t\022\033\n\023" +
-      "firstTmcDiseaseCode\030\023 \001(\t\022\033\n\023firstTmcDis" +
-      "easeName\030\024 \001(\t\022\034\n\024firstTmcSymptomsCode\030\025" +
-      " \001(\t\022\034\n\024firstTmcSymptomsName\030\026 \001(\t\022\020\n\010ev" +
-      "idence\030\027 \001(\t\022\016\n\006method\030\030 \001(\t\022\031\n\021projectA" +
-      "dviceCode\030\031 \001(\t\022\034\n\024projectAdviceContent\030" +
-      "\032 \001(\t\022\033\n\023projectAdviceRemark\030\033 \001(\t\022\034\n\024ad" +
-      "viceDepartmentName\030\034 \001(\t\022 \n\030adviceDepart" +
-      "mentUserName\030\035 \001(\t\022\034\n\024adviceDepartmentDa" +
-      "te\030\036 \001(\t\022\'\n\037adviceDepartmentExamineUserN" +
-      "ame\030\037 \001(\t\022#\n\033adviceDepartmentExamineDate" +
-      "\030  \001(\t\022\035\n\025executeDepartmentName\030! \001(\t\022(\n" +
-      " executeDepartmentExamineUserName\030\" \001(\t\022" +
-      "$\n\034executeDepartmentExamineDate\030# \001(\t\022\024\n" +
-      "\014adviceStatus\030$ \001(\t\022\035\n\025cancelAdviceSigna" +
-      "ture\030% \001(\t\022\030\n\020cancelAdviceDate\030& \001(\t\022\030\n\020" +
-      "electronicNumber\030\' \001(\t\022\027\n\017responsibleNam" +
-      "e\030( \001(\t\022\027\n\017rescueStartDate\030) \001(\t\022\025\n\rresc" +
-      "ueEndDate\030* \001(\t\022\025\n\roperationName\030+ \001(\t\022\025" +
-      "\n\roperationCode\030, \001(\t\022\035\n\025operationPositi" +
-      "onName\030- \001(\t\022#\n\033interventionalMaterialsN" +
-      "ame\030. \001(\t\022\026\n\016operationCount\030/ \001(\t\022\022\n\nrec" +
-      "ordDate\0300 \001(\t\022\014\n\004note\0301 \001(\t\022\035\n\025technical" +
-      "PositionCode\0302 \001(\t\022\027\n\017userDestination\0303 " +
-      "\001(\t\022\021\n\tpersonnel\0304 \001(\t\022\027\n\017allergicConten" +
-      "t\0305 \001(\t\022\026\n\016medicalHistory\0306 \001(\t\022\023\n\013pastH" +
-      "istory\0307 \001(\t\022\033\n\023physicalExamination\0308 \001(" +
-      "\t\022\024\n\014observations\0309 \001(\t\022!\n\031auxiliaryInsp" +
-      "ectionResult\030: \001(\t\022\025\n\rdiseaseRecord\030; \001(" +
-      "\t\022\025\n\rrescueRecords\030< \001(\t\022\027\n\017operationMet" +
-      "hod\030= \001(\t\"?\n-CreateTMedicalRecordOutpati" +
-      "entObserveResponse\022\016\n\006result\030\001 \001(\005\"\361\014\n,U" +
-      "pdateTMedicalRecordOutpatientObserveRequ" +
-      "est\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatientNumber\030\002 \001(" +
-      "\t\022\035\n\025medicalDepartmentName\030\003 \001(\t\022\033\n\023medi" +
-      "calDepartmentId\030\004 \001(\005\022\020\n\010userName\030\005 \001(\t\022" +
-      "\016\n\006userId\030\006 \001(\005\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday" +
-      "\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMonth\030\n \001(" +
-      "\t\022\022\n\nisAllergic\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014" +
-      " \001(\t\022\017\n\007isFirst\030\r \001(\005\022\023\n\013observeDate\030\016 \001" +
-      "(\t\022\016\n\006appeal\030\017 \001(\t\022\037\n\027medicalOrganizatio" +
-      "nCode\030\020 \001(\t\022 \n\030auxiliaryInspectionItems\030" +
-      "\021 \001(\t\022 \n\030firstWesternMedicineCode\030\022 \001(\t\022" +
-      " \n\030firstWesternMedicineName\030\023 \001(\t\022\033\n\023fir" +
-      "stTmcDiseaseCode\030\024 \001(\t\022\033\n\023firstTmcDiseas" +
-      "eName\030\025 \001(\t\022\034\n\024firstTmcSymptomsCode\030\026 \001(" +
-      "\t\022\034\n\024firstTmcSymptomsName\030\027 \001(\t\022\020\n\010evide" +
-      "nce\030\030 \001(\t\022\016\n\006method\030\031 \001(\t\022\031\n\021projectAdvi" +
-      "ceCode\030\032 \001(\t\022\034\n\024projectAdviceContent\030\033 \001" +
-      "(\t\022\033\n\023projectAdviceRemark\030\034 \001(\t\022\034\n\024advic" +
-      "eDepartmentName\030\035 \001(\t\022 \n\030adviceDepartmen" +
-      "tUserName\030\036 \001(\t\022\034\n\024adviceDepartmentDate\030" +
-      "\037 \001(\t\022\'\n\037adviceDepartmentExamineUserName" +
-      "\030  \001(\t\022#\n\033adviceDepartmentExamineDate\030! " +
-      "\001(\t\022\035\n\025executeDepartmentName\030\" \001(\t\022(\n ex" +
-      "ecuteDepartmentExamineUserName\030# \001(\t\022$\n\034" +
-      "executeDepartmentExamineDate\030$ \001(\t\022\024\n\014ad" +
-      "viceStatus\030% \001(\t\022\035\n\025cancelAdviceSignatur" +
-      "e\030& \001(\t\022\030\n\020cancelAdviceDate\030\' \001(\t\022\030\n\020ele" +
-      "ctronicNumber\030( \001(\t\022\027\n\017responsibleName\030)" +
-      " \001(\t\022\027\n\017rescueStartDate\030* \001(\t\022\025\n\rrescueE" +
-      "ndDate\030+ \001(\t\022\025\n\roperationName\030, \001(\t\022\025\n\ro" +
-      "perationCode\030- \001(\t\022\035\n\025operationPositionN" +
-      "ame\030. \001(\t\022#\n\033interventionalMaterialsName" +
-      "\030/ \001(\t\022\026\n\016operationCount\0300 \001(\t\022\022\n\nrecord" +
-      "Date\0301 \001(\t\022\014\n\004note\0302 \001(\t\022\035\n\025technicalPos" +
-      "itionCode\0303 \001(\t\022\027\n\017userDestination\0304 \001(\t" +
-      "\022\021\n\tpersonnel\0305 \001(\t\022\027\n\017allergicContent\0306" +
-      " \001(\t\022\026\n\016medicalHistory\0307 \001(\t\022\023\n\013pastHist" +
-      "ory\0308 \001(\t\022\033\n\023physicalExamination\0309 \001(\t\022\024" +
-      "\n\014observations\030: \001(\t\022!\n\031auxiliaryInspect" +
-      "ionResult\030; \001(\t\022\025\n\rdiseaseRecord\030< \001(\t\022\025" +
-      "\n\rrescueRecords\030= \001(\t\022\027\n\017operationMethod" +
-      "\030> \001(\t\"?\n-UpdateTMedicalRecordOutpatient" +
-      "ObserveResponse\022\016\n\006result\030\001 \001(\005\"L\n+Query" +
-      "TMedicalRecordOutpatientObserveRequest\022\n" +
-      "\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"y\n*ListMed" +
-      "icalRecordOutpatientObserveResponse\022K\n\005i" +
-      "tems\030\001 \003(\0132<.cn.ihawk.data.service.proto" +
-      ".TMedicalRecordOutpatientObserve2\232\006\n%Med" +
-      "icalRecordOutpatientObserveService\022\254\001\n\"G" +
-      "etTMedicalRecordOutpatientObserve\022F.cn.i" +
-      "hawk.data.service.proto.GetTMedicalRecor" +
-      "dOutpatientObserveRequest\032<.cn.ihawk.dat" +
-      "a.service.proto.TMedicalRecordOutpatient" +
-      "Observe\"\000\022\300\001\n%CreateTMedicalRecordOutpat" +
-      "ientObserve\022I.cn.ihawk.data.service.prot" +
-      "o.CreateTMedicalRecordOutpatientObserveR" +
-      "equest\032J.cn.ihawk.data.service.proto.Cre" +
-      "ateTMedicalRecordOutpatientObserveRespon" +
-      "se\"\000\022\300\001\n%UpdateTMedicalRecordOutpatientO" +
-      "bserve\022I.cn.ihawk.data.service.proto.Upd" +
+      "roto\022\ndata.proto\"\344\014\n\037TMedicalRecordOutpa" +
+      "tientObserve\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatientNu" +
+      "mber\030\002 \001(\t\022\035\n\025medicalDepartmentName\030\003 \001(" +
+      "\t\022\033\n\023medicalDepartmentId\030\004 \001(\005\022\020\n\010userNa" +
+      "me\030\005 \001(\t\022\016\n\006userId\030\006 \001(\005\022\013\n\003sex\030\007 \001(\t\022\020\n" +
+      "\010birthday\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageM" +
+      "onth\030\n \001(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025\n\rdiagno" +
+      "sisDate\030\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\023\n\013observ" +
+      "eDate\030\016 \001(\t\022\016\n\006appeal\030\017 \001(\t\022\037\n\027medicalOr" +
+      "ganizationCode\030\020 \001(\t\022 \n\030auxiliaryInspect" +
+      "ionItems\030\021 \001(\t\022 \n\030firstWesternMedicineCo" +
+      "de\030\022 \001(\t\022 \n\030firstWesternMedicineName\030\023 \001" +
+      "(\t\022\033\n\023firstTmcDiseaseCode\030\024 \001(\t\022\033\n\023first" +
+      "TmcDiseaseName\030\025 \001(\t\022\034\n\024firstTmcSymptoms" +
+      "Code\030\026 \001(\t\022\034\n\024firstTmcSymptomsName\030\027 \001(\t" +
+      "\022\020\n\010evidence\030\030 \001(\t\022\016\n\006method\030\031 \001(\t\022\031\n\021pr" +
+      "ojectAdviceCode\030\032 \001(\t\022\034\n\024projectAdviceCo" +
+      "ntent\030\033 \001(\t\022\033\n\023projectAdviceRemark\030\034 \001(\t" +
+      "\022\034\n\024adviceDepartmentName\030\035 \001(\t\022 \n\030advice" +
+      "DepartmentUserName\030\036 \001(\t\022\034\n\024adviceDepart" +
+      "mentDate\030\037 \001(\t\022\'\n\037adviceDepartmentExamin" +
+      "eUserName\030  \001(\t\022#\n\033adviceDepartmentExami" +
+      "neDate\030! \001(\t\022\035\n\025executeDepartmentName\030\" " +
+      "\001(\t\022(\n executeDepartmentExamineUserName\030" +
+      "# \001(\t\022$\n\034executeDepartmentExamineDate\030$ " +
+      "\001(\t\022\024\n\014adviceStatus\030% \001(\t\022\035\n\025cancelAdvic" +
+      "eSignature\030& \001(\t\022\030\n\020cancelAdviceDate\030\' \001" +
+      "(\t\022\030\n\020electronicNumber\030( \001(\t\022\027\n\017responsi" +
+      "bleName\030) \001(\t\022\027\n\017rescueStartDate\030* \001(\t\022\025" +
+      "\n\rrescueEndDate\030+ \001(\t\022\025\n\roperationName\030," +
+      " \001(\t\022\025\n\roperationCode\030- \001(\t\022\035\n\025operation" +
+      "PositionName\030. \001(\t\022#\n\033interventionalMate" +
+      "rialsName\030/ \001(\t\022\026\n\016operationCount\0300 \001(\t\022" +
+      "\022\n\nrecordDate\0301 \001(\t\022\014\n\004note\0302 \001(\t\022\035\n\025tec" +
+      "hnicalPositionCode\0303 \001(\t\022\027\n\017userDestinat" +
+      "ion\0304 \001(\t\022\021\n\tpersonnel\0305 \001(\t\022\027\n\017allergic" +
+      "Content\0306 \001(\t\022\026\n\016medicalHistory\0307 \001(\t\022\023\n" +
+      "\013pastHistory\0308 \001(\t\022\033\n\023physicalExaminatio" +
+      "n\0309 \001(\t\022\024\n\014observations\030: \001(\t\022!\n\031auxilia" +
+      "ryInspectionResult\030; \001(\t\022\025\n\rdiseaseRecor" +
+      "d\030< \001(\t\022\025\n\rrescueRecords\030= \001(\t\022\027\n\017operat" +
+      "ionMethod\030> \001(\t\"7\n)GetTMedicalRecordOutp" +
+      "atientObserveRequest\022\n\n\002id\030\001 \001(\003\"\345\014\n,Cre" +
       "ateTMedicalRecordOutpatientObserveReques" +
-      "t\032J.cn.ihawk.data.service.proto.UpdateTM" +
-      "edicalRecordOutpatientObserveResponse\"\000\022" +
-      "\273\001\n$QueryTMedicalRecordOutpatientObserve" +
-      "\022H.cn.ihawk.data.service.proto.QueryTMed" +
-      "icalRecordOutpatientObserveRequest\032G.cn." +
-      "ihawk.data.service.proto.ListMedicalReco" +
-      "rdOutpatientObserveResponse\"\000B=\n\033cn.ihaw" +
-      "k.data.service.protoB\036MedicalRecordOutpa" +
-      "tientObserveb\006proto3"
+      "t\022\030\n\020outpatientNumber\030\001 \001(\t\022\035\n\025medicalDe" +
+      "partmentName\030\002 \001(\t\022\033\n\023medicalDepartmentI" +
+      "d\030\003 \001(\005\022\020\n\010userName\030\004 \001(\t\022\016\n\006userId\030\005 \001(" +
+      "\005\022\013\n\003sex\030\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022\017\n\007ageY" +
+      "ear\030\010 \001(\t\022\020\n\010ageMonth\030\t \001(\t\022\022\n\nisAllergi" +
+      "c\030\n \001(\005\022\025\n\rdiagnosisDate\030\013 \001(\t\022\017\n\007isFirs" +
+      "t\030\014 \001(\005\022\023\n\013observeDate\030\r \001(\t\022\016\n\006appeal\030\016" +
+      " \001(\t\022\037\n\027medicalOrganizationCode\030\017 \001(\t\022 \n" +
+      "\030auxiliaryInspectionItems\030\020 \001(\t\022 \n\030first" +
+      "WesternMedicineCode\030\021 \001(\t\022 \n\030firstWester" +
+      "nMedicineName\030\022 \001(\t\022\033\n\023firstTmcDiseaseCo" +
+      "de\030\023 \001(\t\022\033\n\023firstTmcDiseaseName\030\024 \001(\t\022\034\n" +
+      "\024firstTmcSymptomsCode\030\025 \001(\t\022\034\n\024firstTmcS" +
+      "ymptomsName\030\026 \001(\t\022\020\n\010evidence\030\027 \001(\t\022\016\n\006m" +
+      "ethod\030\030 \001(\t\022\031\n\021projectAdviceCode\030\031 \001(\t\022\034" +
+      "\n\024projectAdviceContent\030\032 \001(\t\022\033\n\023projectA" +
+      "dviceRemark\030\033 \001(\t\022\034\n\024adviceDepartmentNam" +
+      "e\030\034 \001(\t\022 \n\030adviceDepartmentUserName\030\035 \001(" +
+      "\t\022\034\n\024adviceDepartmentDate\030\036 \001(\t\022\'\n\037advic" +
+      "eDepartmentExamineUserName\030\037 \001(\t\022#\n\033advi" +
+      "ceDepartmentExamineDate\030  \001(\t\022\035\n\025execute" +
+      "DepartmentName\030! \001(\t\022(\n executeDepartmen" +
+      "tExamineUserName\030\" \001(\t\022$\n\034executeDepartm" +
+      "entExamineDate\030# \001(\t\022\024\n\014adviceStatus\030$ \001" +
+      "(\t\022\035\n\025cancelAdviceSignature\030% \001(\t\022\030\n\020can" +
+      "celAdviceDate\030& \001(\t\022\030\n\020electronicNumber\030" +
+      "\' \001(\t\022\027\n\017responsibleName\030( \001(\t\022\027\n\017rescue" +
+      "StartDate\030) \001(\t\022\025\n\rrescueEndDate\030* \001(\t\022\025" +
+      "\n\roperationName\030+ \001(\t\022\025\n\roperationCode\030," +
+      " \001(\t\022\035\n\025operationPositionName\030- \001(\t\022#\n\033i" +
+      "nterventionalMaterialsName\030. \001(\t\022\026\n\016oper" +
+      "ationCount\030/ \001(\t\022\022\n\nrecordDate\0300 \001(\t\022\014\n\004" +
+      "note\0301 \001(\t\022\035\n\025technicalPositionCode\0302 \001(" +
+      "\t\022\027\n\017userDestination\0303 \001(\t\022\021\n\tpersonnel\030" +
+      "4 \001(\t\022\027\n\017allergicContent\0305 \001(\t\022\026\n\016medica" +
+      "lHistory\0306 \001(\t\022\023\n\013pastHistory\0307 \001(\t\022\033\n\023p" +
+      "hysicalExamination\0308 \001(\t\022\024\n\014observations" +
+      "\0309 \001(\t\022!\n\031auxiliaryInspectionResult\030: \001(" +
+      "\t\022\025\n\rdiseaseRecord\030; \001(\t\022\025\n\rrescueRecord" +
+      "s\030< \001(\t\022\027\n\017operationMethod\030= \001(\t\"?\n-Crea" +
+      "teTMedicalRecordOutpatientObserveRespons" +
+      "e\022\016\n\006result\030\001 \001(\005\"\361\014\n,UpdateTMedicalReco" +
+      "rdOutpatientObserveRequest\022\n\n\002id\030\001 \001(\003\022\030" +
+      "\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medicalDepar" +
+      "tmentName\030\003 \001(\t\022\033\n\023medicalDepartmentId\030\004" +
+      " \001(\005\022\020\n\010userName\030\005 \001(\t\022\016\n\006userId\030\006 \001(\005\022\013" +
+      "\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYear" +
+      "\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic\030\013" +
+      " \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirst\030\r" +
+      " \001(\005\022\023\n\013observeDate\030\016 \001(\t\022\016\n\006appeal\030\017 \001(" +
+      "\t\022\037\n\027medicalOrganizationCode\030\020 \001(\t\022 \n\030au" +
+      "xiliaryInspectionItems\030\021 \001(\t\022 \n\030firstWes" +
+      "ternMedicineCode\030\022 \001(\t\022 \n\030firstWesternMe" +
+      "dicineName\030\023 \001(\t\022\033\n\023firstTmcDiseaseCode\030" +
+      "\024 \001(\t\022\033\n\023firstTmcDiseaseName\030\025 \001(\t\022\034\n\024fi" +
+      "rstTmcSymptomsCode\030\026 \001(\t\022\034\n\024firstTmcSymp" +
+      "tomsName\030\027 \001(\t\022\020\n\010evidence\030\030 \001(\t\022\016\n\006meth" +
+      "od\030\031 \001(\t\022\031\n\021projectAdviceCode\030\032 \001(\t\022\034\n\024p" +
+      "rojectAdviceContent\030\033 \001(\t\022\033\n\023projectAdvi" +
+      "ceRemark\030\034 \001(\t\022\034\n\024adviceDepartmentName\030\035" +
+      " \001(\t\022 \n\030adviceDepartmentUserName\030\036 \001(\t\022\034" +
+      "\n\024adviceDepartmentDate\030\037 \001(\t\022\'\n\037adviceDe" +
+      "partmentExamineUserName\030  \001(\t\022#\n\033adviceD" +
+      "epartmentExamineDate\030! \001(\t\022\035\n\025executeDep" +
+      "artmentName\030\" \001(\t\022(\n executeDepartmentEx" +
+      "amineUserName\030# \001(\t\022$\n\034executeDepartment" +
+      "ExamineDate\030$ \001(\t\022\024\n\014adviceStatus\030% \001(\t\022" +
+      "\035\n\025cancelAdviceSignature\030& \001(\t\022\030\n\020cancel" +
+      "AdviceDate\030\' \001(\t\022\030\n\020electronicNumber\030( \001" +
+      "(\t\022\027\n\017responsibleName\030) \001(\t\022\027\n\017rescueSta" +
+      "rtDate\030* \001(\t\022\025\n\rrescueEndDate\030+ \001(\t\022\025\n\ro" +
+      "perationName\030, \001(\t\022\025\n\roperationCode\030- \001(" +
+      "\t\022\035\n\025operationPositionName\030. \001(\t\022#\n\033inte" +
+      "rventionalMaterialsName\030/ \001(\t\022\026\n\016operati" +
+      "onCount\0300 \001(\t\022\022\n\nrecordDate\0301 \001(\t\022\014\n\004not" +
+      "e\0302 \001(\t\022\035\n\025technicalPositionCode\0303 \001(\t\022\027" +
+      "\n\017userDestination\0304 \001(\t\022\021\n\tpersonnel\0305 \001" +
+      "(\t\022\027\n\017allergicContent\0306 \001(\t\022\026\n\016medicalHi" +
+      "story\0307 \001(\t\022\023\n\013pastHistory\0308 \001(\t\022\033\n\023phys" +
+      "icalExamination\0309 \001(\t\022\024\n\014observations\030: " +
+      "\001(\t\022!\n\031auxiliaryInspectionResult\030; \001(\t\022\025" +
+      "\n\rdiseaseRecord\030< \001(\t\022\025\n\rrescueRecords\030=" +
+      " \001(\t\022\027\n\017operationMethod\030> \001(\t\"?\n-UpdateT" +
+      "MedicalRecordOutpatientObserveResponse\022\016" +
+      "\n\006result\030\001 \001(\005\"L\n+QueryTMedicalRecordOut" +
+      "patientObserveRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpat" +
+      "ientId\030\002 \001(\t\"h\n*ListMedicalRecordOutpati" +
+      "entObserveResponse\022:\n\005items\030\001 \003(\0132+.data" +
+      ".proto.TMedicalRecordOutpatientObserve2\222" +
+      "\005\n%MedicalRecordOutpatientObserveService" +
+      "\022\212\001\n\"GetTMedicalRecordOutpatientObserve\022" +
+      "5.data.proto.GetTMedicalRecordOutpatient" +
+      "ObserveRequest\032+.data.proto.TMedicalReco" +
+      "rdOutpatientObserve\"\000\022\236\001\n%CreateTMedical" +
+      "RecordOutpatientObserve\0228.data.proto.Cre" +
+      "ateTMedicalRecordOutpatientObserveReques" +
+      "t\0329.data.proto.CreateTMedicalRecordOutpa" +
+      "tientObserveResponse\"\000\022\236\001\n%UpdateTMedica" +
+      "lRecordOutpatientObserve\0228.data.proto.Up" +
+      "dateTMedicalRecordOutpatientObserveReque" +
+      "st\0329.data.proto.UpdateTMedicalRecordOutp" +
+      "atientObserveResponse\"\000\022\231\001\n$QueryTMedica" +
+      "lRecordOutpatientObserve\0227.data.proto.Qu" +
+      "eryTMedicalRecordOutpatientObserveReques" +
+      "t\0326.data.proto.ListMedicalRecordOutpatie" +
+      "ntObserveResponse\"\000B=\n\033cn.ihawk.data.ser" +
+      "vice.protoB\036MedicalRecordOutpatientObser" +
+      "veb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         });
-    internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_descriptor =
+    internal_static_data_proto_TMedicalRecordOutpatientObserve_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable = new
+    internal_static_data_proto_TMedicalRecordOutpatientObserve_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_TMedicalRecordOutpatientObserve_descriptor,
+        internal_static_data_proto_TMedicalRecordOutpatientObserve_descriptor,
         new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ObserveDate", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "RescueStartDate", "RescueEndDate", "OperationName", "OperationCode", "OperationPositionName", "InterventionalMaterialsName", "OperationCount", "RecordDate", "Note", "TechnicalPositionCode", "UserDestination", "Personnel", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "DiseaseRecord", "RescueRecords", "OperationMethod", });
-    internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor =
+    internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
+    internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor,
+        internal_static_data_proto_GetTMedicalRecordOutpatientObserveRequest_descriptor,
         new java.lang.String[] { "Id", });
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor =
+    internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
+    internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor,
+        internal_static_data_proto_CreateTMedicalRecordOutpatientObserveRequest_descriptor,
         new java.lang.String[] { "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ObserveDate", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "RescueStartDate", "RescueEndDate", "OperationName", "OperationCode", "OperationPositionName", "InterventionalMaterialsName", "OperationCount", "RecordDate", "Note", "TechnicalPositionCode", "UserDestination", "Personnel", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "DiseaseRecord", "RescueRecords", "OperationMethod", });
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor =
+    internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable = new
+    internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor,
+        internal_static_data_proto_CreateTMedicalRecordOutpatientObserveResponse_descriptor,
         new java.lang.String[] { "Result", });
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor =
+    internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
+    internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor,
+        internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveRequest_descriptor,
         new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ObserveDate", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "RescueStartDate", "RescueEndDate", "OperationName", "OperationCode", "OperationPositionName", "InterventionalMaterialsName", "OperationCount", "RecordDate", "Note", "TechnicalPositionCode", "UserDestination", "Personnel", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "DiseaseRecord", "RescueRecords", "OperationMethod", });
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor =
+    internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable = new
+    internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor,
+        internal_static_data_proto_UpdateTMedicalRecordOutpatientObserveResponse_descriptor,
         new java.lang.String[] { "Result", });
-    internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor =
+    internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
+    internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor,
+        internal_static_data_proto_QueryTMedicalRecordOutpatientObserveRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", });
-    internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_descriptor =
+    internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
-    internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable = new
+    internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_ListMedicalRecordOutpatientObserveResponse_descriptor,
+        internal_static_data_proto_ListMedicalRecordOutpatientObserveResponse_descriptor,
         new java.lang.String[] { "Items", });
   }
 

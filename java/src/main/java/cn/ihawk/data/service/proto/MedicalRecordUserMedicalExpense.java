@@ -15,7 +15,7 @@ public final class MedicalRecordUserMedicalExpense {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   public interface TMedicalRecordUserMedicalExpenseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense)
+      // @@protoc_insertion_point(interface_extends:data.proto.TMedicalRecordUserMedicalExpense)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -103,11 +103,11 @@ public final class MedicalRecordUserMedicalExpense {
     double getPersonalExpenses();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense}
+   * Protobuf type {@code data.proto.TMedicalRecordUserMedicalExpense}
    */
   public static final class TMedicalRecordUserMedicalExpense extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense)
+      // @@protoc_insertion_point(message_implements:data.proto.TMedicalRecordUserMedicalExpense)
       TMedicalRecordUserMedicalExpenseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use TMedicalRecordUserMedicalExpense.newBuilder() to construct.
@@ -131,13 +131,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_TMedicalRecordUserMedicalExpense_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder.class);
     }
@@ -629,21 +629,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense}
+     * Protobuf type {@code data.proto.TMedicalRecordUserMedicalExpense}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense)
+        // @@protoc_insertion_point(builder_implements:data.proto.TMedicalRecordUserMedicalExpense)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_TMedicalRecordUserMedicalExpense_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder.class);
       }
@@ -677,7 +677,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_TMedicalRecordUserMedicalExpense_descriptor;
       }
 
       @java.lang.Override
@@ -1402,10 +1402,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense)
+      // @@protoc_insertion_point(builder_scope:data.proto.TMedicalRecordUserMedicalExpense)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense)
+    // @@protoc_insertion_point(class_scope:data.proto.TMedicalRecordUserMedicalExpense)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense();
@@ -1454,7 +1454,7 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   public interface GetTMedicalRecordUserMedicalExpenseRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.GetTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.GetTMedicalRecordUserMedicalExpenseRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -1464,11 +1464,11 @@ public final class MedicalRecordUserMedicalExpense {
     long getId();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.GetTMedicalRecordUserMedicalExpenseRequest}
+   * Protobuf type {@code data.proto.GetTMedicalRecordUserMedicalExpenseRequest}
    */
   public static final class GetTMedicalRecordUserMedicalExpenseRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.GetTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.GetTMedicalRecordUserMedicalExpenseRequest)
       GetTMedicalRecordUserMedicalExpenseRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use GetTMedicalRecordUserMedicalExpenseRequest.newBuilder() to construct.
@@ -1487,13 +1487,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest.Builder.class);
     }
@@ -1668,21 +1668,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.GetTMedicalRecordUserMedicalExpenseRequest}
+     * Protobuf type {@code data.proto.GetTMedicalRecordUserMedicalExpenseRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.GetTMedicalRecordUserMedicalExpenseRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.GetTMedicalRecordUserMedicalExpenseRequest)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest.Builder.class);
       }
@@ -1708,7 +1708,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
@@ -1879,10 +1879,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.GetTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.GetTMedicalRecordUserMedicalExpenseRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.GetTMedicalRecordUserMedicalExpenseRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.GetTMedicalRecordUserMedicalExpenseRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest();
@@ -1931,7 +1931,7 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   public interface CreateTMedicalRecordUserMedicalExpenseRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -2013,11 +2013,11 @@ public final class MedicalRecordUserMedicalExpense {
     double getPersonalExpenses();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseRequest}
+   * Protobuf type {@code data.proto.CreateTMedicalRecordUserMedicalExpenseRequest}
    */
   public static final class CreateTMedicalRecordUserMedicalExpenseRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
       CreateTMedicalRecordUserMedicalExpenseRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use CreateTMedicalRecordUserMedicalExpenseRequest.newBuilder() to construct.
@@ -2041,13 +2041,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest.Builder.class);
     }
@@ -2516,21 +2516,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseRequest}
+     * Protobuf type {@code data.proto.CreateTMedicalRecordUserMedicalExpenseRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest.Builder.class);
       }
@@ -2563,7 +2563,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
@@ -3245,10 +3245,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.CreateTMedicalRecordUserMedicalExpenseRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest();
@@ -3297,7 +3297,7 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   public interface CreateTMedicalRecordUserMedicalExpenseResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(interface_extends:data.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -3307,11 +3307,11 @@ public final class MedicalRecordUserMedicalExpense {
     int getResult();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseResponse}
+   * Protobuf type {@code data.proto.CreateTMedicalRecordUserMedicalExpenseResponse}
    */
   public static final class CreateTMedicalRecordUserMedicalExpenseResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(message_implements:data.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
       CreateTMedicalRecordUserMedicalExpenseResponseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use CreateTMedicalRecordUserMedicalExpenseResponse.newBuilder() to construct.
@@ -3330,13 +3330,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse.Builder.class);
     }
@@ -3510,21 +3510,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseResponse}
+     * Protobuf type {@code data.proto.CreateTMedicalRecordUserMedicalExpenseResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
+        // @@protoc_insertion_point(builder_implements:data.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse.Builder.class);
       }
@@ -3550,7 +3550,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
       }
 
       @java.lang.Override
@@ -3721,10 +3721,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(builder_scope:data.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
+    // @@protoc_insertion_point(class_scope:data.proto.CreateTMedicalRecordUserMedicalExpenseResponse)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse();
@@ -3773,7 +3773,7 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   public interface UpdateTMedicalRecordUserMedicalExpenseRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -3861,11 +3861,11 @@ public final class MedicalRecordUserMedicalExpense {
     double getPersonalExpenses();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseRequest}
+   * Protobuf type {@code data.proto.UpdateTMedicalRecordUserMedicalExpenseRequest}
    */
   public static final class UpdateTMedicalRecordUserMedicalExpenseRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
       UpdateTMedicalRecordUserMedicalExpenseRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use UpdateTMedicalRecordUserMedicalExpenseRequest.newBuilder() to construct.
@@ -3889,13 +3889,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest.Builder.class);
     }
@@ -4387,21 +4387,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseRequest}
+     * Protobuf type {@code data.proto.UpdateTMedicalRecordUserMedicalExpenseRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest.Builder.class);
       }
@@ -4435,7 +4435,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
@@ -5160,10 +5160,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.UpdateTMedicalRecordUserMedicalExpenseRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest();
@@ -5212,7 +5212,7 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   public interface UpdateTMedicalRecordUserMedicalExpenseResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(interface_extends:data.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -5222,11 +5222,11 @@ public final class MedicalRecordUserMedicalExpense {
     int getResult();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseResponse}
+   * Protobuf type {@code data.proto.UpdateTMedicalRecordUserMedicalExpenseResponse}
    */
   public static final class UpdateTMedicalRecordUserMedicalExpenseResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(message_implements:data.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
       UpdateTMedicalRecordUserMedicalExpenseResponseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use UpdateTMedicalRecordUserMedicalExpenseResponse.newBuilder() to construct.
@@ -5245,13 +5245,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse.Builder.class);
     }
@@ -5425,21 +5425,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseResponse}
+     * Protobuf type {@code data.proto.UpdateTMedicalRecordUserMedicalExpenseResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
+        // @@protoc_insertion_point(builder_implements:data.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse.Builder.class);
       }
@@ -5465,7 +5465,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
       }
 
       @java.lang.Override
@@ -5636,10 +5636,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(builder_scope:data.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
+    // @@protoc_insertion_point(class_scope:data.proto.UpdateTMedicalRecordUserMedicalExpenseResponse)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse();
@@ -5688,7 +5688,7 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   public interface QueryTMedicalRecordUserMedicalExpenseRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(interface_extends:data.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -5710,11 +5710,11 @@ public final class MedicalRecordUserMedicalExpense {
         getPatientIdBytes();
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.QueryTMedicalRecordUserMedicalExpenseRequest}
+   * Protobuf type {@code data.proto.QueryTMedicalRecordUserMedicalExpenseRequest}
    */
   public static final class QueryTMedicalRecordUserMedicalExpenseRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(message_implements:data.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
       QueryTMedicalRecordUserMedicalExpenseRequestOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use QueryTMedicalRecordUserMedicalExpenseRequest.newBuilder() to construct.
@@ -5734,13 +5734,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest.Builder.class);
     }
@@ -5964,21 +5964,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.QueryTMedicalRecordUserMedicalExpenseRequest}
+     * Protobuf type {@code data.proto.QueryTMedicalRecordUserMedicalExpenseRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
+        // @@protoc_insertion_point(builder_implements:data.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest.Builder.class);
       }
@@ -6005,7 +6005,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
       }
 
       @java.lang.Override
@@ -6261,10 +6261,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
+      // @@protoc_insertion_point(builder_scope:data.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
+    // @@protoc_insertion_point(class_scope:data.proto.QueryTMedicalRecordUserMedicalExpenseRequest)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest();
@@ -6313,39 +6313,39 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   public interface ListMedicalRecordUserMedicalExpenseResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:cn.ihawk.data.service.proto.ListMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(interface_extends:data.proto.ListMedicalRecordUserMedicalExpenseResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     java.util.List<cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> 
         getItemsList();
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense getItems(int index);
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     java.util.List<? extends cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code cn.ihawk.data.service.proto.ListMedicalRecordUserMedicalExpenseResponse}
+   * Protobuf type {@code data.proto.ListMedicalRecordUserMedicalExpenseResponse}
    */
   public static final class ListMedicalRecordUserMedicalExpenseResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:cn.ihawk.data.service.proto.ListMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(message_implements:data.proto.ListMedicalRecordUserMedicalExpenseResponse)
       ListMedicalRecordUserMedicalExpenseResponseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use ListMedicalRecordUserMedicalExpenseResponse.newBuilder() to construct.
@@ -6365,13 +6365,13 @@ public final class MedicalRecordUserMedicalExpense {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
+      return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse.Builder.class);
     }
@@ -6380,14 +6380,14 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private java.util.List<cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> items_;
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
     public java.util.List<cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder> 
@@ -6395,21 +6395,21 @@ public final class MedicalRecordUserMedicalExpense {
       return items_;
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
     public cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+     * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
     public cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder getItemsOrBuilder(
@@ -6577,21 +6577,21 @@ public final class MedicalRecordUserMedicalExpense {
       return builder;
     }
     /**
-     * Protobuf type {@code cn.ihawk.data.service.proto.ListMedicalRecordUserMedicalExpenseResponse}
+     * Protobuf type {@code data.proto.ListMedicalRecordUserMedicalExpenseResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:cn.ihawk.data.service.proto.ListMedicalRecordUserMedicalExpenseResponse)
+        // @@protoc_insertion_point(builder_implements:data.proto.ListMedicalRecordUserMedicalExpenseResponse)
         cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse.class, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse.Builder.class);
       }
@@ -6623,7 +6623,7 @@ public final class MedicalRecordUserMedicalExpense {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
+        return cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
       }
 
       @java.lang.Override
@@ -6804,7 +6804,7 @@ public final class MedicalRecordUserMedicalExpense {
           cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public java.util.List<cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> getItemsList() {
         if (itemsBuilder_ == null) {
@@ -6814,7 +6814,7 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -6824,7 +6824,7 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense getItems(int index) {
         if (itemsBuilder_ == null) {
@@ -6834,7 +6834,7 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder setItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense value) {
@@ -6851,7 +6851,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder setItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder builderForValue) {
@@ -6865,7 +6865,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense value) {
         if (itemsBuilder_ == null) {
@@ -6881,7 +6881,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense value) {
@@ -6898,7 +6898,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(
           cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder builderForValue) {
@@ -6912,7 +6912,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(
           int index, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder builderForValue) {
@@ -6926,7 +6926,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addAllItems(
           java.lang.Iterable<? extends cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> values) {
@@ -6941,7 +6941,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -6954,7 +6954,7 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -6967,14 +6967,14 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder getItemsOrBuilder(
           int index) {
@@ -6984,7 +6984,7 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public java.util.List<? extends cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder> 
            getItemsOrBuilderList() {
@@ -6995,14 +6995,14 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
             cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.getDefaultInstance());
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder addItemsBuilder(
           int index) {
@@ -7010,7 +7010,7 @@ public final class MedicalRecordUserMedicalExpense {
             index, cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.getDefaultInstance());
       }
       /**
-       * <code>repeated .cn.ihawk.data.service.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
+       * <code>repeated .data.proto.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public java.util.List<cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder> 
            getItemsBuilderList() {
@@ -7043,10 +7043,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:cn.ihawk.data.service.proto.ListMedicalRecordUserMedicalExpenseResponse)
+      // @@protoc_insertion_point(builder_scope:data.proto.ListMedicalRecordUserMedicalExpenseResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:cn.ihawk.data.service.proto.ListMedicalRecordUserMedicalExpenseResponse)
+    // @@protoc_insertion_point(class_scope:data.proto.ListMedicalRecordUserMedicalExpenseResponse)
     private static final cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new cn.ihawk.data.service.proto.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse();
@@ -7095,45 +7095,45 @@ public final class MedicalRecordUserMedicalExpense {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_descriptor;
+    internal_static_data_proto_TMedicalRecordUserMedicalExpense_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable;
+      internal_static_data_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
+    internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
+      internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+    internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
+      internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+    internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable;
+      internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
+    internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
+      internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
+    internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable;
+      internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
+    internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
+      internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
+    internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable;
+      internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -7144,111 +7144,107 @@ public final class MedicalRecordUserMedicalExpense {
   static {
     java.lang.String[] descriptorData = {
       "\n+data/TMedicalRecordUserMedicalExpense." +
-      "proto\022\033cn.ihawk.data.service.proto\"\203\002\n T" +
-      "MedicalRecordUserMedicalExpense\022\n\n\002id\030\001 " +
-      "\001(\003\022\021\n\tpatientId\030\002 \001(\t\022\030\n\020healthCardNumb" +
-      "er\030\003 \001(\t\022\030\n\020outpatientNumber\030\004 \001(\t\022\027\n\017in" +
-      "patientNumber\030\005 \001(\t\022\034\n\024medicalPaymentMet" +
-      "hod\030\006 \001(\t\022\032\n\022outpatientExpenses\030\007 \001(\001\022\037\n" +
-      "\027hospitalizationExpenses\030\010 \001(\001\022\030\n\020person" +
-      "alExpenses\030\t \001(\001\"8\n*GetTMedicalRecordUse" +
-      "rMedicalExpenseRequest\022\n\n\002id\030\001 \001(\003\"\204\002\n-C" +
-      "reateTMedicalRecordUserMedicalExpenseReq" +
-      "uest\022\021\n\tpatientId\030\001 \001(\t\022\030\n\020healthCardNum" +
-      "ber\030\002 \001(\t\022\030\n\020outpatientNumber\030\003 \001(\t\022\027\n\017i" +
-      "npatientNumber\030\004 \001(\t\022\034\n\024medicalPaymentMe" +
-      "thod\030\005 \001(\t\022\032\n\022outpatientExpenses\030\006 \001(\001\022\037" +
-      "\n\027hospitalizationExpenses\030\007 \001(\001\022\030\n\020perso" +
-      "nalExpenses\030\010 \001(\001\"@\n.CreateTMedicalRecor" +
-      "dUserMedicalExpenseResponse\022\016\n\006result\030\001 " +
-      "\001(\005\"\220\002\n-UpdateTMedicalRecordUserMedicalE" +
-      "xpenseRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002" +
-      " \001(\t\022\030\n\020healthCardNumber\030\003 \001(\t\022\030\n\020outpat" +
-      "ientNumber\030\004 \001(\t\022\027\n\017inpatientNumber\030\005 \001(" +
-      "\t\022\034\n\024medicalPaymentMethod\030\006 \001(\t\022\032\n\022outpa" +
-      "tientExpenses\030\007 \001(\001\022\037\n\027hospitalizationEx" +
-      "penses\030\010 \001(\001\022\030\n\020personalExpenses\030\t \001(\001\"@" +
-      "\n.UpdateTMedicalRecordUserMedicalExpense" +
-      "Response\022\016\n\006result\030\001 \001(\005\"M\n,QueryTMedica" +
-      "lRecordUserMedicalExpenseRequest\022\n\n\002id\030\001" +
-      " \001(\003\022\021\n\tpatientId\030\002 \001(\t\"{\n+ListMedicalRe" +
-      "cordUserMedicalExpenseResponse\022L\n\005items\030" +
-      "\001 \003(\0132=.cn.ihawk.data.service.proto.TMed" +
-      "icalRecordUserMedicalExpense2\247\006\n&Medical" +
-      "RecordUserMedicalExpenseService\022\257\001\n#GetT" +
-      "MedicalRecordUserMedicalExpense\022G.cn.iha" +
-      "wk.data.service.proto.GetTMedicalRecordU" +
-      "serMedicalExpenseRequest\032=.cn.ihawk.data" +
-      ".service.proto.TMedicalRecordUserMedical" +
-      "Expense\"\000\022\303\001\n&CreateTMedicalRecordUserMe" +
-      "dicalExpense\022J.cn.ihawk.data.service.pro" +
-      "to.CreateTMedicalRecordUserMedicalExpens" +
-      "eRequest\032K.cn.ihawk.data.service.proto.C" +
-      "reateTMedicalRecordUserMedicalExpenseRes" +
-      "ponse\"\000\022\303\001\n&UpdateTMedicalRecordUserMedi" +
-      "calExpense\022J.cn.ihawk.data.service.proto" +
-      ".UpdateTMedicalRecordUserMedicalExpenseR" +
-      "equest\032K.cn.ihawk.data.service.proto.Upd" +
-      "ateTMedicalRecordUserMedicalExpenseRespo" +
-      "nse\"\000\022\276\001\n%QueryTMedicalRecordUserMedical" +
-      "Expense\022I.cn.ihawk.data.service.proto.Qu" +
-      "eryTMedicalRecordUserMedicalExpenseReque" +
-      "st\032H.cn.ihawk.data.service.proto.ListMed" +
-      "icalRecordUserMedicalExpenseResponse\"\000B>" +
-      "\n\033cn.ihawk.data.service.protoB\037MedicalRe" +
-      "cordUserMedicalExpenseb\006proto3"
+      "proto\022\ndata.proto\"\203\002\n TMedicalRecordUser" +
+      "MedicalExpense\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030" +
+      "\002 \001(\t\022\030\n\020healthCardNumber\030\003 \001(\t\022\030\n\020outpa" +
+      "tientNumber\030\004 \001(\t\022\027\n\017inpatientNumber\030\005 \001" +
+      "(\t\022\034\n\024medicalPaymentMethod\030\006 \001(\t\022\032\n\022outp" +
+      "atientExpenses\030\007 \001(\001\022\037\n\027hospitalizationE" +
+      "xpenses\030\010 \001(\001\022\030\n\020personalExpenses\030\t \001(\001\"" +
+      "8\n*GetTMedicalRecordUserMedicalExpenseRe" +
+      "quest\022\n\n\002id\030\001 \001(\003\"\204\002\n-CreateTMedicalReco" +
+      "rdUserMedicalExpenseRequest\022\021\n\tpatientId" +
+      "\030\001 \001(\t\022\030\n\020healthCardNumber\030\002 \001(\t\022\030\n\020outp" +
+      "atientNumber\030\003 \001(\t\022\027\n\017inpatientNumber\030\004 " +
+      "\001(\t\022\034\n\024medicalPaymentMethod\030\005 \001(\t\022\032\n\022out" +
+      "patientExpenses\030\006 \001(\001\022\037\n\027hospitalization" +
+      "Expenses\030\007 \001(\001\022\030\n\020personalExpenses\030\010 \001(\001" +
+      "\"@\n.CreateTMedicalRecordUserMedicalExpen" +
+      "seResponse\022\016\n\006result\030\001 \001(\005\"\220\002\n-UpdateTMe" +
+      "dicalRecordUserMedicalExpenseRequest\022\n\n\002" +
+      "id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\030\n\020healthCar" +
+      "dNumber\030\003 \001(\t\022\030\n\020outpatientNumber\030\004 \001(\t\022" +
+      "\027\n\017inpatientNumber\030\005 \001(\t\022\034\n\024medicalPayme" +
+      "ntMethod\030\006 \001(\t\022\032\n\022outpatientExpenses\030\007 \001" +
+      "(\001\022\037\n\027hospitalizationExpenses\030\010 \001(\001\022\030\n\020p" +
+      "ersonalExpenses\030\t \001(\001\"@\n.UpdateTMedicalR" +
+      "ecordUserMedicalExpenseResponse\022\016\n\006resul" +
+      "t\030\001 \001(\005\"M\n,QueryTMedicalRecordUserMedica" +
+      "lExpenseRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId" +
+      "\030\002 \001(\t\"j\n+ListMedicalRecordUserMedicalEx" +
+      "penseResponse\022;\n\005items\030\001 \003(\0132,.data.prot" +
+      "o.TMedicalRecordUserMedicalExpense2\237\005\n&M" +
+      "edicalRecordUserMedicalExpenseService\022\215\001" +
+      "\n#GetTMedicalRecordUserMedicalExpense\0226." +
+      "data.proto.GetTMedicalRecordUserMedicalE" +
+      "xpenseRequest\032,.data.proto.TMedicalRecor" +
+      "dUserMedicalExpense\"\000\022\241\001\n&CreateTMedical" +
+      "RecordUserMedicalExpense\0229.data.proto.Cr" +
+      "eateTMedicalRecordUserMedicalExpenseRequ" +
+      "est\032:.data.proto.CreateTMedicalRecordUse" +
+      "rMedicalExpenseResponse\"\000\022\241\001\n&UpdateTMed" +
+      "icalRecordUserMedicalExpense\0229.data.prot" +
+      "o.UpdateTMedicalRecordUserMedicalExpense" +
+      "Request\032:.data.proto.UpdateTMedicalRecor" +
+      "dUserMedicalExpenseResponse\"\000\022\234\001\n%QueryT" +
+      "MedicalRecordUserMedicalExpense\0228.data.p" +
+      "roto.QueryTMedicalRecordUserMedicalExpen" +
+      "seRequest\0327.data.proto.ListMedicalRecord" +
+      "UserMedicalExpenseResponse\"\000B>\n\033cn.ihawk" +
+      ".data.service.protoB\037MedicalRecordUserMe" +
+      "dicalExpenseb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         });
-    internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_descriptor =
+    internal_static_data_proto_TMedicalRecordUserMedicalExpense_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable = new
+    internal_static_data_proto_TMedicalRecordUserMedicalExpense_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_TMedicalRecordUserMedicalExpense_descriptor,
+        internal_static_data_proto_TMedicalRecordUserMedicalExpense_descriptor,
         new java.lang.String[] { "Id", "PatientId", "HealthCardNumber", "OutpatientNumber", "InpatientNumber", "MedicalPaymentMethod", "OutpatientExpenses", "HospitalizationExpenses", "PersonalExpenses", });
-    internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor =
+    internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
+    internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor,
+        internal_static_data_proto_GetTMedicalRecordUserMedicalExpenseRequest_descriptor,
         new java.lang.String[] { "Id", });
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor =
+    internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
+    internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor,
+        internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseRequest_descriptor,
         new java.lang.String[] { "PatientId", "HealthCardNumber", "OutpatientNumber", "InpatientNumber", "MedicalPaymentMethod", "OutpatientExpenses", "HospitalizationExpenses", "PersonalExpenses", });
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor =
+    internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
-    internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
+    internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor,
+        internal_static_data_proto_CreateTMedicalRecordUserMedicalExpenseResponse_descriptor,
         new java.lang.String[] { "Result", });
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor =
+    internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
+    internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor,
+        internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", "HealthCardNumber", "OutpatientNumber", "InpatientNumber", "MedicalPaymentMethod", "OutpatientExpenses", "HospitalizationExpenses", "PersonalExpenses", });
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor =
+    internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
+    internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor,
+        internal_static_data_proto_UpdateTMedicalRecordUserMedicalExpenseResponse_descriptor,
         new java.lang.String[] { "Result", });
-    internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor =
+    internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
+    internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor,
+        internal_static_data_proto_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", });
-    internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor =
+    internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
-    internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
+    internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_cn_ihawk_data_service_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor,
+        internal_static_data_proto_ListMedicalRecordUserMedicalExpenseResponse_descriptor,
         new java.lang.String[] { "Items", });
   }
 
