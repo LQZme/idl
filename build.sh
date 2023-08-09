@@ -29,5 +29,6 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --go_opt=paths=source_relative \
     --go-grpc_opt=paths=source_relative \
     "${PROTOFILE}"
-    echo gen success
+
+  echo gen success
 done
