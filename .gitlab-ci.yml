@@ -38,6 +38,8 @@ build-job:
       fi
   only:
     - branches
+  allow_failure: false
+  when: on_success
 
 
 
@@ -47,5 +49,7 @@ push_maven:
   script:
     - cd java
     - mvn clean deploy -s settings.yml -DskipTests
+  allow_failure: false
+  when: on_success
   only:
     - tags
