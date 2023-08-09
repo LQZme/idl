@@ -47,31 +47,31 @@ message GetTMedicalRecordUserHealthEventRequest {
 }
 
 message CreateTMedicalRecordUserHealthEventRequest {
-  string patientId = 2;
-  string healthCardNumber = 3;
-  string medicalOrganizationCode = 4;
-  string medicalDepartmentName = 5;
-  string userType = 6;
-  string outpatientNumber = 7;
-  string inpatientNumber = 8;
-  string diagnosisDate = 9;
-  string hospitalizedDate = 10;
-  string dischargeDate = 11;
-  string sickenDate = 12;
-  string westernMedicineCode = 13;
-  string tmcDiseaseCode = 14;
-  string tmcSymptomsCode = 15;
-  string otherWesternMedicineCode = 16;
-  string operationCode = 17;
-  string drugName = 18;
-  string drugUse = 19;
-  string drugReactions = 20;
-  string tcmCode = 21;
-  string causeOfDeath = 22;
-  string outcomeOfTheCondition = 23;
-  string responsibleName = 24;
-  string diagnosisContent = 25;
-  string otherDisposals = 26;
+  string patientId = 1;
+  string healthCardNumber = 2;
+  string medicalOrganizationCode = 3;
+  string medicalDepartmentName = 4;
+  string userType = 5;
+  string outpatientNumber = 6;
+  string inpatientNumber = 7;
+  string diagnosisDate = 8;
+  string hospitalizedDate = 9;
+  string dischargeDate = 10;
+  string sickenDate = 11;
+  string westernMedicineCode = 12;
+  string tmcDiseaseCode = 13;
+  string tmcSymptomsCode = 14;
+  string otherWesternMedicineCode = 15;
+  string operationCode = 16;
+  string drugName = 17;
+  string drugUse = 18;
+  string drugReactions = 19;
+  string tcmCode = 20;
+  string causeOfDeath = 21;
+  string outcomeOfTheCondition = 22;
+  string responsibleName = 23;
+  string diagnosisContent = 24;
+  string otherDisposals = 25;
 }
 
 message CreateTMedicalRecordUserHealthEventResponse {

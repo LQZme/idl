@@ -30,14 +30,14 @@ message GetTMedicalRecordUserMedicalExpenseRequest {
 }
 
 message CreateTMedicalRecordUserMedicalExpenseRequest {
-  string patientId = 2;
-  string healthCardNumber = 3;
-  string outpatientNumber = 4;
-  string inpatientNumber = 5;
-  string medicalPaymentMethod = 6;
-  double outpatientExpenses = 7;
-  double hospitalizationExpenses = 8;
-  double personalExpenses = 9;
+  string patientId = 1;
+  string healthCardNumber = 2;
+  string outpatientNumber = 3;
+  string inpatientNumber = 4;
+  string medicalPaymentMethod = 5;
+  double outpatientExpenses = 6;
+  double hospitalizationExpenses = 7;
+  double personalExpenses = 8;
 }
 
 message CreateTMedicalRecordUserMedicalExpenseResponse {
