@@ -30,6 +30,7 @@ build-job:
         git commit -m "${CI_COMMIT_MESSAGE}"
         
         echo "git push origin -u -- $CI_COMMIT_BRANCH"
+        echo ${IDL_CI_TOKEN_NAME}:${IDL_CI_TOKEN}
         git push "http://${IDL_CI_TOKEN_NAME}:${IDL_CI_TOKEN}@gitlab.yzygs.com/infrastructure/idl.git" -u -- ${CI_COMMIT_REF_NAME}
         echo "Over"
       else
