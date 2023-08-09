@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package data.proto;
+package data.medical;
 
 option java_package = "cn.ihawk.data.service.proto";
 option java_outer_classname = "MedicalRecordOutpatient";
