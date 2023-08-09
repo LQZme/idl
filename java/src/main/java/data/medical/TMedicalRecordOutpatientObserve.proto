@@ -1,0 +1,229 @@
+syntax = "proto3";
+
+package cn.ihawk.data.service.proto;
+
+option java_package = "cn.ihawk.data.service.proto";
+option java_outer_classname = "MedicalRecordOutpatientObserve";
+
+
+message TMedicalRecordOutpatientObserve {
+  int64 id = 1;
+  string outpatientNumber = 2;
+  string medicalDepartmentName = 3;
+  int32 medicalDepartmentId = 4;
+  string userName = 5;
+  int32 userId = 6;
+  string sex = 7;
+  string birthday = 8;
+  string ageYear = 9;
+  string ageMonth = 10;
+  int32 isAllergic = 11;
+  string diagnosisDate = 12;
+  int32 isFirst = 13;
+  string observeDate = 14;
+  string appeal = 15;
+  string medicalOrganizationCode = 16;
+  string auxiliaryInspectionItems = 17;
+  string firstWesternMedicineCode = 18;
+  string firstWesternMedicineName = 19;
+  string firstTmcDiseaseCode = 20;
+  string firstTmcDiseaseName = 21;
+  string firstTmcSymptomsCode = 22;
+  string firstTmcSymptomsName = 23;
+  string evidence = 24;
+  string method = 25;
+  string projectAdviceCode = 26;
+  string projectAdviceContent = 27;
+  string projectAdviceRemark = 28;
+  string adviceDepartmentName = 29;
+  string adviceDepartmentUserName = 30;
+  string adviceDepartmentDate = 31;
+  string adviceDepartmentExamineUserName = 32;
+  string adviceDepartmentExamineDate = 33;
+  string executeDepartmentName = 34;
+  string executeDepartmentExamineUserName = 35;
+  string executeDepartmentExamineDate = 36;
+  string adviceStatus = 37;
+  string cancelAdviceSignature = 38;
+  string cancelAdviceDate = 39;
+  string electronicNumber = 40;
+  string responsibleName = 41;
+  string rescueStartDate = 42;
+  string rescueEndDate = 43;
+  string operationName = 44;
+  string operationCode = 45;
+  string operationPositionName = 46;
+  string interventionalMaterialsName = 47;
+  string operationCount = 48;
+  string recordDate = 49;
+  string note = 50;
+  string technicalPositionCode = 51;
+  string userDestination = 52;
+  string personnel = 53;
+  string allergicContent = 54;
+  string medicalHistory = 55;
+  string pastHistory = 56;
+  string physicalExamination = 57;
+  string observations = 58;
+  string auxiliaryInspectionResult = 59;
+  string diseaseRecord = 60;
+  string rescueRecords = 61;
+  string operationMethod = 62;
+}
+
+service MedicalRecordOutpatientObserveService {
+  rpc GetTMedicalRecordOutpatientObserve(GetTMedicalRecordOutpatientObserveRequest) returns (TMedicalRecordOutpatientObserve) {}
+  rpc CreateTMedicalRecordOutpatientObserve(CreateTMedicalRecordOutpatientObserveRequest) returns (CreateTMedicalRecordOutpatientObserveResponse) {}
+  rpc UpdateTMedicalRecordOutpatientObserve(UpdateTMedicalRecordOutpatientObserveRequest) returns (UpdateTMedicalRecordOutpatientObserveResponse) {}
+  rpc QueryTMedicalRecordOutpatientObserve(QueryTMedicalRecordOutpatientObserveRequest) returns (ListMedicalRecordOutpatientObserveResponse) {}
+}
+
+message GetTMedicalRecordOutpatientObserveRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordOutpatientObserveRequest {
+  string outpatientNumber = 2;
+  string medicalDepartmentName = 3;
+  int32 medicalDepartmentId = 4;
+  string userName = 5;
+  int32 userId = 6;
+  string sex = 7;
+  string birthday = 8;
+  string ageYear = 9;
+  string ageMonth = 10;
+  int32 isAllergic = 11;
+  string diagnosisDate = 12;
+  int32 isFirst = 13;
+  string observeDate = 14;
+  string appeal = 15;
+  string medicalOrganizationCode = 16;
+  string auxiliaryInspectionItems = 17;
+  string firstWesternMedicineCode = 18;
+  string firstWesternMedicineName = 19;
+  string firstTmcDiseaseCode = 20;
+  string firstTmcDiseaseName = 21;
+  string firstTmcSymptomsCode = 22;
+  string firstTmcSymptomsName = 23;
+  string evidence = 24;
+  string method = 25;
+  string projectAdviceCode = 26;
+  string projectAdviceContent = 27;
+  string projectAdviceRemark = 28;
+  string adviceDepartmentName = 29;
+  string adviceDepartmentUserName = 30;
+  string adviceDepartmentDate = 31;
+  string adviceDepartmentExamineUserName = 32;
+  string adviceDepartmentExamineDate = 33;
+  string executeDepartmentName = 34;
+  string executeDepartmentExamineUserName = 35;
+  string executeDepartmentExamineDate = 36;
+  string adviceStatus = 37;
+  string cancelAdviceSignature = 38;
+  string cancelAdviceDate = 39;
+  string electronicNumber = 40;
+  string responsibleName = 41;
+  string rescueStartDate = 42;
+  string rescueEndDate = 43;
+  string operationName = 44;
+  string operationCode = 45;
+  string operationPositionName = 46;
+  string interventionalMaterialsName = 47;
+  string operationCount = 48;
+  string recordDate = 49;
+  string note = 50;
+  string technicalPositionCode = 51;
+  string userDestination = 52;
+  string personnel = 53;
+  string allergicContent = 54;
+  string medicalHistory = 55;
+  string pastHistory = 56;
+  string physicalExamination = 57;
+  string observations = 58;
+  string auxiliaryInspectionResult = 59;
+  string diseaseRecord = 60;
+  string rescueRecords = 61;
+  string operationMethod = 62;
+}
+
+message CreateTMedicalRecordOutpatientObserveResponse {
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordOutpatientObserveRequest {
+  int64 id = 1;
+  string outpatientNumber = 2;
+  string medicalDepartmentName = 3;
+  int32 medicalDepartmentId = 4;
+  string userName = 5;
+  int32 userId = 6;
+  string sex = 7;
+  string birthday = 8;
+  string ageYear = 9;
+  string ageMonth = 10;
+  int32 isAllergic = 11;
+  string diagnosisDate = 12;
+  int32 isFirst = 13;
+  string observeDate = 14;
+  string appeal = 15;
+  string medicalOrganizationCode = 16;
+  string auxiliaryInspectionItems = 17;
+  string firstWesternMedicineCode = 18;
+  string firstWesternMedicineName = 19;
+  string firstTmcDiseaseCode = 20;
+  string firstTmcDiseaseName = 21;
+  string firstTmcSymptomsCode = 22;
+  string firstTmcSymptomsName = 23;
+  string evidence = 24;
+  string method = 25;
+  string projectAdviceCode = 26;
+  string projectAdviceContent = 27;
+  string projectAdviceRemark = 28;
+  string adviceDepartmentName = 29;
+  string adviceDepartmentUserName = 30;
+  string adviceDepartmentDate = 31;
+  string adviceDepartmentExamineUserName = 32;
+  string adviceDepartmentExamineDate = 33;
+  string executeDepartmentName = 34;
+  string executeDepartmentExamineUserName = 35;
+  string executeDepartmentExamineDate = 36;
+  string adviceStatus = 37;
+  string cancelAdviceSignature = 38;
+  string cancelAdviceDate = 39;
+  string electronicNumber = 40;
+  string responsibleName = 41;
+  string rescueStartDate = 42;
+  string rescueEndDate = 43;
+  string operationName = 44;
+  string operationCode = 45;
+  string operationPositionName = 46;
+  string interventionalMaterialsName = 47;
+  string operationCount = 48;
+  string recordDate = 49;
+  string note = 50;
+  string technicalPositionCode = 51;
+  string userDestination = 52;
+  string personnel = 53;
+  string allergicContent = 54;
+  string medicalHistory = 55;
+  string pastHistory = 56;
+  string physicalExamination = 57;
+  string observations = 58;
+  string auxiliaryInspectionResult = 59;
+  string diseaseRecord = 60;
+  string rescueRecords = 61;
+  string operationMethod = 62;
+}
+
+message UpdateTMedicalRecordOutpatientObserveResponse {
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordOutpatientObserveRequest {
+  int64 id = 1;
+  string patientId = 2;
+}
+message ListMedicalRecordOutpatientObserveResponse {
+ repeated TMedicalRecordOutpatientObserve items = 1;
+}

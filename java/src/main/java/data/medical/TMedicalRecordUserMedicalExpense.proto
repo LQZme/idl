@@ -1,0 +1,71 @@
+syntax = "proto3";
+
+package cn.ihawk.data.service.proto;
+
+option java_package = "cn.ihawk.data.service.proto";
+option java_outer_classname = "MedicalRecordUserMedicalExpense";
+
+
+message TMedicalRecordUserMedicalExpense {
+  int64 id = 1;
+  string patientId = 2;
+  string healthCardNumber = 3;
+  string outpatientNumber = 4;
+  string inpatientNumber = 5;
+  string medicalPaymentMethod = 6;
+  double outpatientExpenses = 7;
+  double hospitalizationExpenses = 8;
+  double personalExpenses = 9;
+}
+
+service MedicalRecordUserMedicalExpenseService {
+  rpc GetTMedicalRecordUserMedicalExpense(GetTMedicalRecordUserMedicalExpenseRequest) returns (TMedicalRecordUserMedicalExpense) {}
+  rpc CreateTMedicalRecordUserMedicalExpense(CreateTMedicalRecordUserMedicalExpenseRequest) returns (CreateTMedicalRecordUserMedicalExpenseResponse) {}
+  rpc UpdateTMedicalRecordUserMedicalExpense(UpdateTMedicalRecordUserMedicalExpenseRequest) returns (UpdateTMedicalRecordUserMedicalExpenseResponse) {}
+  rpc QueryTMedicalRecordUserMedicalExpense(QueryTMedicalRecordUserMedicalExpenseRequest) returns (ListMedicalRecordUserMedicalExpenseResponse) {}
+}
+
+message GetTMedicalRecordUserMedicalExpenseRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordUserMedicalExpenseRequest {
+  string patientId = 2;
+  string healthCardNumber = 3;
+  string outpatientNumber = 4;
+  string inpatientNumber = 5;
+  string medicalPaymentMethod = 6;
+  double outpatientExpenses = 7;
+  double hospitalizationExpenses = 8;
+  double personalExpenses = 9;
+}
+
+message CreateTMedicalRecordUserMedicalExpenseResponse {
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordUserMedicalExpenseRequest {
+  int64 id = 1;
+  string patientId = 2;
+  string healthCardNumber = 3;
+  string outpatientNumber = 4;
+  string inpatientNumber = 5;
+  string medicalPaymentMethod = 6;
+  double outpatientExpenses = 7;
+  double hospitalizationExpenses = 8;
+  double personalExpenses = 9;
+}
+
+message UpdateTMedicalRecordUserMedicalExpenseResponse {
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordUserMedicalExpenseRequest {
+  int64 id = 1;
+  string patientId = 2;
+}
+
+message ListMedicalRecordUserMedicalExpenseResponse {
+ repeated TMedicalRecordUserMedicalExpense items = 1;
+}

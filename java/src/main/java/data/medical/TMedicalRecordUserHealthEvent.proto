@@ -1,0 +1,122 @@
+syntax = "proto3";
+
+package cn.ihawk.data.service.proto;
+
+option java_package = "cn.ihawk.data.service.proto";
+option java_outer_classname = "MedicalRecordUserHealthEvent";
+
+
+message TMedicalRecordUserHealthEvent {
+ int64 id = 1;
+ string patientId = 2;
+ string healthCardNumber = 3;
+ string medicalOrganizationCode = 4;
+ string medicalDepartmentName = 5;
+ string userType = 6;
+ string outpatientNumber = 7;
+ string inpatientNumber = 8;
+ string diagnosisDate = 9;
+ string hospitalizedDate = 10;
+ string dischargeDate = 11;
+ string sickenDate = 12;
+ string westernMedicineCode = 13;
+ string tmcDiseaseCode = 14;
+ string tmcSymptomsCode = 15;
+ string otherWesternMedicineCode = 16;
+ string operationCode = 17;
+ string drugName = 18;
+ string drugUse = 19;
+ string drugReactions = 20;
+ string tcmCode = 21;
+ string causeOfDeath = 22;
+ string outcomeOfTheCondition = 23;
+ string responsibleName = 24;
+ string diagnosisContent = 25;
+ string otherDisposals = 26;
+}
+
+service MedicalRecordUserHealthEventService {
+  rpc GetTMedicalRecordUserHealthEvent(GetTMedicalRecordUserHealthEventRequest) returns (TMedicalRecordUserHealthEvent) {}
+  rpc CreateTMedicalRecordUserHealthEvent(CreateTMedicalRecordUserHealthEventRequest) returns (CreateTMedicalRecordUserHealthEventResponse) {}
+  rpc UpdateTMedicalRecordUserHealthEvent(UpdateTMedicalRecordUserHealthEventRequest) returns (UpdateTMedicalRecordUserHealthEventResponse) {}
+  rpc QueryTMedicalRecordUserHealthEvent(QueryTMedicalRecordUserHealthEventRequest) returns (ListMedicalRecordUserHealthEventResponse) {}
+}
+
+message GetTMedicalRecordUserHealthEventRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordUserHealthEventRequest {
+  string patientId = 2;
+  string healthCardNumber = 3;
+  string medicalOrganizationCode = 4;
+  string medicalDepartmentName = 5;
+  string userType = 6;
+  string outpatientNumber = 7;
+  string inpatientNumber = 8;
+  string diagnosisDate = 9;
+  string hospitalizedDate = 10;
+  string dischargeDate = 11;
+  string sickenDate = 12;
+  string westernMedicineCode = 13;
+  string tmcDiseaseCode = 14;
+  string tmcSymptomsCode = 15;
+  string otherWesternMedicineCode = 16;
+  string operationCode = 17;
+  string drugName = 18;
+  string drugUse = 19;
+  string drugReactions = 20;
+  string tcmCode = 21;
+  string causeOfDeath = 22;
+  string outcomeOfTheCondition = 23;
+  string responsibleName = 24;
+  string diagnosisContent = 25;
+  string otherDisposals = 26;
+}
+
+message CreateTMedicalRecordUserHealthEventResponse {
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordUserHealthEventRequest {
+  int64 id = 1;
+  string patientId = 2;
+  string healthCardNumber = 3;
+  string medicalOrganizationCode = 4;
+  string medicalDepartmentName = 5;
+  string userType = 6;
+  string outpatientNumber = 7;
+  string inpatientNumber = 8;
+  string diagnosisDate = 9;
+  string hospitalizedDate = 10;
+  string dischargeDate = 11;
+  string sickenDate = 12;
+  string westernMedicineCode = 13;
+  string tmcDiseaseCode = 14;
+  string tmcSymptomsCode = 15;
+  string otherWesternMedicineCode = 16;
+  string operationCode = 17;
+  string drugName = 18;
+  string drugUse = 19;
+  string drugReactions = 20;
+  string tcmCode = 21;
+  string causeOfDeath = 22;
+  string outcomeOfTheCondition = 23;
+  string responsibleName = 24;
+  string diagnosisContent = 25;
+  string otherDisposals = 26;
+}
+
+message UpdateTMedicalRecordUserHealthEventResponse {
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordUserHealthEventRequest {
+  int64 id = 1;
+  string patientId = 2;
+}
+
+message ListMedicalRecordUserHealthEventResponse {
+ repeated TMedicalRecordUserHealthEvent items =1 ;
+}

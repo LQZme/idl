@@ -1,0 +1,191 @@
+syntax = "proto3";
+
+package cn.ihawk.data.service.proto;
+
+option java_package = "cn.ihawk.data.service.proto";
+option java_outer_classname = "MedicalRecordOutpatient";
+
+
+message TMedicalRecordOutpatient {
+  int64 id = 1;
+  string outpatientNumber = 2;
+  string medicalDepartmentName = 3;
+  string medicalDepartmentId = 4;
+  string userName = 5;
+  int32 userId = 6;
+  string sex = 7;
+  string birthday = 8;
+  string ageYear = 9;
+  string ageMonth = 10;
+  int32 isAllergic = 11;
+  string diagnosisDate = 12;
+  int32 isFirst = 13;
+  string receptionDoctorName = 14;
+  int32 receptionDoctorId = 15;
+  int32 receptionStatus = 16;
+  string appeal = 17;
+  string medicalOrganizationCode = 18;
+  string auxiliaryInspectionItems = 19;
+  string firstWesternMedicineCode = 20;
+  string firstWesternMedicineName = 21;
+  string firstTmcDiseaseCode = 22;
+  string firstTmcDiseaseName = 23;
+  string firstTmcSymptomsCode = 24;
+  string firstTmcSymptomsName = 25;
+  string evidence = 26;
+  string method = 27;
+  string projectAdviceCode = 28;
+  string projectAdviceContent = 29;
+  string projectAdviceRemark = 30;
+  string adviceDepartmentName = 31;
+  string adviceDepartmentUserName = 32;
+  string adviceDepartmentDate = 33;
+  string adviceDepartmentExamineUserName = 34;
+  string adviceDepartmentExamineDate = 35;
+  string executeDepartmentName = 36;
+  string executeDepartmentExamineUserName = 37;
+  string executeDepartmentExamineDate = 38;
+  string adviceStatus = 39;
+  string cancelAdviceSignature = 40;
+  string cancelAdviceDate = 41;
+  string electronicNumber = 42;
+  string responsibleName = 43;
+  string allergicContent = 44;
+  string medicalHistory = 45;
+  string pastHistory = 46;
+  string physicalExamination = 47;
+  string observations = 48;
+  string auxiliaryInspectionResult = 49;
+}
+
+service MedicalRecordOutpatientService {
+  rpc GetTMedicalRecordOutpatient(GetTMedicalRecordOutpatientRequest) returns (TMedicalRecordOutpatient) {}
+  rpc CreateTMedicalRecordOutpatient(CreateTMedicalRecordOutpatientRequest) returns (CreateTMedicalRecordOutpatientResponse) {}
+  rpc UpdateTMedicalRecordOutpatient(UpdateTMedicalRecordOutpatientRequest) returns (UpdateTMedicalRecordOutpatientResponse) {}
+  rpc QueryTMedicalRecordOutpatient(QueryTMedicalRecordOutpatientRequest) returns (ListMedicalRecordOutpatientResponse) {}
+}
+
+message GetTMedicalRecordOutpatientRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordOutpatientRequest {
+  string outpatientNumber = 2;
+  string medicalDepartmentName = 3;
+  string medicalDepartmentId = 4;
+  string userName = 5;
+  int32 userId = 6;
+  string sex = 7;
+  string birthday = 8;
+  string ageYear = 9;
+  string ageMonth = 10;
+  int32 isAllergic = 11;
+  string diagnosisDate = 12;
+  int32 isFirst = 13;
+  string receptionDoctorName = 14;
+  int32 receptionDoctorId = 15;
+  int32 receptionStatus = 16;
+  string appeal = 17;
+  string medicalOrganizationCode = 18;
+  string auxiliaryInspectionItems = 19;
+  string firstWesternMedicineCode = 20;
+  string firstWesternMedicineName = 21;
+  string firstTmcDiseaseCode = 22;
+  string firstTmcDiseaseName = 23;
+  string firstTmcSymptomsCode = 24;
+  string firstTmcSymptomsName = 25;
+  string evidence = 26;
+  string method = 27;
+  string projectAdviceCode = 28;
+  string projectAdviceContent = 29;
+  string projectAdviceRemark = 30;
+  string adviceDepartmentName = 31;
+  string adviceDepartmentUserName = 32;
+  string adviceDepartmentDate = 33;
+  string adviceDepartmentExamineUserName = 34;
+  string adviceDepartmentExamineDate = 35;
+  string executeDepartmentName = 36;
+  string executeDepartmentExamineUserName = 37;
+  string executeDepartmentExamineDate = 38;
+  string adviceStatus = 39;
+  string cancelAdviceSignature = 40;
+  string cancelAdviceDate = 41;
+  string electronicNumber = 42;
+  string responsibleName = 43;
+  string allergicContent = 44;
+  string medicalHistory = 45;
+  string pastHistory = 46;
+  string physicalExamination = 47;
+  string observations = 48;
+  string auxiliaryInspectionResult = 49;
+}
+
+message CreateTMedicalRecordOutpatientResponse {
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordOutpatientRequest {
+  int64 id = 1;
+  string outpatientNumber = 2;
+  string medicalDepartmentName = 3;
+  string medicalDepartmentId = 4;
+  string userName = 5;
+  int32 userId = 6;
+  string sex = 7;
+  string birthday = 8;
+  string ageYear = 9;
+  string ageMonth = 10;
+  int32 isAllergic = 11;
+  string diagnosisDate = 12;
+  int32 isFirst = 13;
+  string receptionDoctorName = 14;
+  int32 receptionDoctorId = 15;
+  int32 receptionStatus = 16;
+  string appeal = 17;
+  string medicalOrganizationCode = 18;
+  string auxiliaryInspectionItems = 19;
+  string firstWesternMedicineCode = 20;
+  string firstWesternMedicineName = 21;
+  string firstTmcDiseaseCode = 22;
+  string firstTmcDiseaseName = 23;
+  string firstTmcSymptomsCode = 24;
+  string firstTmcSymptomsName = 25;
+  string evidence = 26;
+  string method = 27;
+  string projectAdviceCode = 28;
+  string projectAdviceContent = 29;
+  string projectAdviceRemark = 30;
+  string adviceDepartmentName = 31;
+  string adviceDepartmentUserName = 32;
+  string adviceDepartmentDate = 33;
+  string adviceDepartmentExamineUserName = 34;
+  string adviceDepartmentExamineDate = 35;
+  string executeDepartmentName = 36;
+  string executeDepartmentExamineUserName = 37;
+  string executeDepartmentExamineDate = 38;
+  string adviceStatus = 39;
+  string cancelAdviceSignature = 40;
+  string cancelAdviceDate = 41;
+  string electronicNumber = 42;
+  string responsibleName = 43;
+  string allergicContent = 44;
+  string medicalHistory = 45;
+  string pastHistory = 46;
+  string physicalExamination = 47;
+  string observations = 48;
+  string auxiliaryInspectionResult = 49;
+}
+
+message UpdateTMedicalRecordOutpatientResponse {
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordOutpatientRequest {
+  int64 id = 1;
+  string patientId = 2;
+}
+
+message ListMedicalRecordOutpatientResponse {
+ repeated TMedicalRecordOutpatient items =1 ;
+}
