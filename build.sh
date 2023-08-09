@@ -21,6 +21,7 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --proto_path=/usr/local/include \
     "${PROTOFILE}"
 
+  mkdir -p ${GO_OUT_DIR}
   protoc \
     --go_out=${GO_OUT_DIR} \
     --go-grpc_out=${GO_OUT_DIR} \
@@ -29,5 +30,6 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --go_opt=paths=source_relative \
     --go-grpc_opt=paths=source_relative \
     "${PROTOFILE}"
-    echo gen success
+
+  echo gen success
 done
