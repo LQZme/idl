@@ -45,7 +45,7 @@ build-job:
 
 push_maven:
   stage: publish
-  image: harbor.yzygs.com/infrastructure/protoc:23.4
+  image: harbor.yzygs.com/infrastructure/maven:3.9-amazoncorretto-11
   script:
     - cd java
     - mvn clean deploy -s settings.yml -DskipTests
