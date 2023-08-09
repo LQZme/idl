@@ -21,6 +21,7 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --proto_path=/usr/local/include \
     "${PROTOFILE}"
 
+  mkdir -p ${GO_OUT_DIR}
   protoc \
     --go_out=${GO_OUT_DIR} \
     --go-grpc_out=${GO_OUT_DIR} \
