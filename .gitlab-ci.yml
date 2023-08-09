@@ -52,4 +52,4 @@ push_maven:
   allow_failure: false
   when: on_success
   only:
-    - tags
+    - branches
