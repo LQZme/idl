@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: foo.proto
+// source: example/foo/foo.proto
 
 package foo
 
@@ -378,5 +378,5 @@ var FooService_ServiceDesc = grpc.ServiceDesc{
 			ClientStreams: true,
 		},
 	},
-	Metadata: "foo.proto",
+	Metadata: "example/foo/foo.proto",
 }

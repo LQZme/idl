@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: bar.proto
+// source: example/bar/bar.proto
 
 package bar
 
@@ -378,5 +378,5 @@ var BarService_ServiceDesc = grpc.ServiceDesc{
 			ClientStreams: true,
 		},
 	},
-	Metadata: "bar.proto",
+	Metadata: "example/bar/bar.proto",
 }
