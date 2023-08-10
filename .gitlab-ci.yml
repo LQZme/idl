@@ -38,6 +38,8 @@ build-job:
       fi
   only:
     - branches
+  except:
+    - master
   allow_failure: false
   when: on_success
 
