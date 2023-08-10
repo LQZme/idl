@@ -2,15 +2,24 @@ syntax = "proto3";
 
 package bar;
 
-option go_package = "gitlab.yzygs.com/infrastructure/idl/example/bar";
+option go_package = "gitlab.yzygs.com/infrastructure/idl/protos/example/bar";
 
 import "google/protobuf/empty.proto";
-
+import "google/api/annotations.proto";
 service BarService {
   //获取 bar
-  rpc GetBar(GetBarRequest) returns(Bar);//获取 bar
-  rpc SetBar(Bar) returns(google.protobuf.Empty);//设置 bar
-  rpc GetBarList(google.protobuf.Empty) returns(BarList);//获取 bar 列表
+  rpc GetBar(GetBarRequest) returns(Bar){
+    option (google.api.http) = {
+      get: "/v1/example/bar"
+    };
+  };//获取 bar
+  rpc SetBar(Bar) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+        post: "/v1/example/bar"
+        body: "*"
+     };
+  };//设置 bar
+  rpc GetBarList(google.protobuf.Empty) returns(BarList){};//获取 bar 列表
   rpc BarStreamServer(google.protobuf.Empty) returns(stream Bar);//server bar stream //单向stream 由server端控制发送
   rpc BarStreamClient(stream Bar) returns(google.protobuf.Empty);//client bar stream //单向stream 由client端控制发送
   rpc BarStreamServerAndClient(stream Bar) returns(stream Bar);//client bar stream //双向stream server和client端可以全双工控制发送

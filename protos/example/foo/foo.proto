@@ -2,14 +2,24 @@ syntax = "proto3";
 
 package foo;
 
-option go_package = "gitlab.yzygs.com/infrastructure/idl/example/foo";
+option go_package = "gitlab.yzygs.com/infrastructure/idl/protos/example/foo";
 
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service FooService {
   //GetFoo
-  rpc GetFoo(GetFooRequest) returns(Foo);//获取 Foo
-  rpc SetFoo(Foo) returns(google.protobuf.Empty);//设置 Foo
+  rpc GetFoo(GetFooRequest) returns(Foo){
+    option (google.api.http) = {
+      get: "/v1/example/foo"
+    };
+  };//获取 Foo
+  rpc SetFoo(Foo) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      post: "/v1/example/foo"
+      body: "*"
+    };
+  };//设置 Foo
   rpc GetFooList(google.protobuf.Empty) returns(FooList);//获取 Foo 列表
   rpc FooStreamServer(google.protobuf.Empty) returns(stream Foo);//server Foo stream //单向stream 由server端控制发送
   rpc FooStreamClient(stream Foo) returns(google.protobuf.Empty);//client Foo stream //单向stream 由client端控制发送

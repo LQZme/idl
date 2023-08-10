@@ -4,7 +4,7 @@ stages:
 
 build-job:
   stage: build
-  image: harbor.yzygs.com/infrastructure/protoc:23.4
+  image: harbor.yzygs.com/infrastructure/protoc:23.4-gateway
   script:
     - cat .git/config
     - tree
