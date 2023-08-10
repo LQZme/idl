@@ -2204,24 +2204,27 @@ public final class FooOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025example/foo/foo.proto\022\003foo\032\033google/pro" +
-      "tobuf/empty.proto\"\033\n\rGetFooRequest\022\n\n\002id" +
-      "\030\001 \001(\003\"1\n\007FooList\022\027\n\005items\030\001 \003(\0132\010.foo.F" +
-      "oo\022\r\n\005total\030\002 \001(\003\"\037\n\003Foo\022\n\n\002id\030\001 \001(\003\022\014\n\004" +
-      "name\030\002 \001(\t2\266\002\n\nFooService\022&\n\006GetFoo\022\022.fo" +
-      "o.GetFooRequest\032\010.foo.Foo\022*\n\006SetFoo\022\010.fo" +
-      "o.Foo\032\026.google.protobuf.Empty\0222\n\nGetFooL" +
-      "ist\022\026.google.protobuf.Empty\032\014.foo.FooLis" +
-      "t\0225\n\017FooStreamServer\022\026.google.protobuf.E" +
-      "mpty\032\010.foo.Foo0\001\0225\n\017FooStreamClient\022\010.fo" +
-      "o.Foo\032\026.google.protobuf.Empty(\001\0222\n\030FooSt" +
-      "reamServerAndClient\022\010.foo.Foo\032\010.foo.Foo(" +
-      "\0010\001B1Z/gitlab.yzygs.com/infrastructure/i" +
-      "dl/example/foob\006proto3"
+      "tobuf/empty.proto\032\034google/api/annotation" +
+      "s.proto\"\033\n\rGetFooRequest\022\n\n\002id\030\001 \001(\003\"1\n\007" +
+      "FooList\022\027\n\005items\030\001 \003(\0132\010.foo.Foo\022\r\n\005tota" +
+      "l\030\002 \001(\003\"\037\n\003Foo\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t" +
+      "2\353\002\n\nFooService\022?\n\006GetFoo\022\022.foo.GetFooRe" +
+      "quest\032\010.foo.Foo\"\027\202\323\344\223\002\021\022\017/v1/example/foo" +
+      "\022F\n\006SetFoo\022\010.foo.Foo\032\026.google.protobuf.E" +
+      "mpty\"\032\202\323\344\223\002\024\"\017/v1/example/foo:\001*\0222\n\nGetF" +
+      "ooList\022\026.google.protobuf.Empty\032\014.foo.Foo" +
+      "List\0225\n\017FooStreamServer\022\026.google.protobu" +
+      "f.Empty\032\010.foo.Foo0\001\0225\n\017FooStreamClient\022\010" +
+      ".foo.Foo\032\026.google.protobuf.Empty(\001\0222\n\030Fo" +
+      "oStreamServerAndClient\022\010.foo.Foo\032\010.foo.F" +
+      "oo(\0010\001B8Z6gitlab.yzygs.com/infrastructur" +
+      "e/idl/protos/example/foob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_foo_GetFooRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -2241,7 +2244,13 @@ public final class FooOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_foo_Foo_descriptor,
         new java.lang.String[] { "Id", "Name", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
