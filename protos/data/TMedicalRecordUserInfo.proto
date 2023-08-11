@@ -128,7 +128,7 @@ message UpdateTMedicalRecordUserInfoRequest {
 
 message UpdateTMedicalRecordUserInfoResponse {
 
-  map<string,string> params = 1;
+  map<string,string> resultMap = 1;
   int32 result = 2;
 }
 
