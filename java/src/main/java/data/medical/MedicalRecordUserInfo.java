@@ -17635,7 +17635,7 @@ public final class MedicalRecordUserInfo {
       "\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"X\n!ListMe" +
       "dicalRecordUserInfoResponse\0223\n\005items\030\001 \003" +
       "(\0132$.data.medical.TMedicalRecordUserInfo" +
-      "2\254\004\n\034MedicalRecordUserInfoService\022s\n\031Get" +
+      "2\245\005\n\034MedicalRecordUserInfoService\022s\n\031Get" +
       "TMedicalRecordUserInfo\022..data.medical.Ge" +
       "tTMedicalRecordUserInfoRequest\032$.data.me" +
       "dical.TMedicalRecordUserInfo\"\000\022\207\001\n\034Creat" +
@@ -17648,9 +17648,12 @@ public final class MedicalRecordUserInfo {
       "alRecordUserInfoResponse\"\000\022\202\001\n\033QueryTMed" +
       "icalRecordUserInfo\0220.data.medical.QueryT" +
       "MedicalRecordUserInfoRequest\032/.data.medi" +
-      "cal.ListMedicalRecordUserInfoResponse\"\000B" +
-      "%\n\014data.medicalB\025MedicalRecordUserInfob\006" +
-      "proto3"
+      "cal.ListMedicalRecordUserInfoResponse\"\000\022" +
+      "w\n\013subUserInfo\022..data.medical.GetTMedica" +
+      "lRecordUserInfoRequest\0322.data.medical.Up" +
+      "dateTMedicalRecordUserInfoResponse\"\000(\0010\001" +
+      "B%\n\014data.medicalB\025MedicalRecordUserInfob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
