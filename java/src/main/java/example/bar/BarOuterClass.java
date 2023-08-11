@@ -2204,24 +2204,27 @@ public final class BarOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025example/bar/bar.proto\022\003bar\032\033google/pro" +
-      "tobuf/empty.proto\"\033\n\rGetBarRequest\022\n\n\002id" +
-      "\030\001 \001(\003\"1\n\007BarList\022\027\n\005items\030\001 \003(\0132\010.bar.B" +
-      "ar\022\r\n\005total\030\002 \001(\003\"\037\n\003Bar\022\n\n\002id\030\001 \001(\003\022\014\n\004" +
-      "name\030\002 \001(\t2\266\002\n\nBarService\022&\n\006GetBar\022\022.ba" +
-      "r.GetBarRequest\032\010.bar.Bar\022*\n\006SetBar\022\010.ba" +
-      "r.Bar\032\026.google.protobuf.Empty\0222\n\nGetBarL" +
-      "ist\022\026.google.protobuf.Empty\032\014.bar.BarLis" +
-      "t\0225\n\017BarStreamServer\022\026.google.protobuf.E" +
-      "mpty\032\010.bar.Bar0\001\0225\n\017BarStreamClient\022\010.ba" +
-      "r.Bar\032\026.google.protobuf.Empty(\001\0222\n\030BarSt" +
-      "reamServerAndClient\022\010.bar.Bar\032\010.bar.Bar(" +
-      "\0010\001B1Z/gitlab.yzygs.com/infrastructure/i" +
-      "dl/example/barb\006proto3"
+      "tobuf/empty.proto\032\034google/api/annotation" +
+      "s.proto\"\033\n\rGetBarRequest\022\n\n\002id\030\001 \001(\003\"1\n\007" +
+      "BarList\022\027\n\005items\030\001 \003(\0132\010.bar.Bar\022\r\n\005tota" +
+      "l\030\002 \001(\003\"\037\n\003Bar\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t" +
+      "2\355\002\n\nBarService\022?\n\006GetBar\022\022.bar.GetBarRe" +
+      "quest\032\010.bar.Bar\"\027\202\323\344\223\002\021\022\017/v1/example/bar" +
+      "\022F\n\006SetBar\022\010.bar.Bar\032\026.google.protobuf.E" +
+      "mpty\"\032\202\323\344\223\002\024\"\017/v1/example/bar:\001*\0224\n\nGetB" +
+      "arList\022\026.google.protobuf.Empty\032\014.bar.Bar" +
+      "List\"\000\0225\n\017BarStreamServer\022\026.google.proto" +
+      "buf.Empty\032\010.bar.Bar0\001\0225\n\017BarStreamClient" +
+      "\022\010.bar.Bar\032\026.google.protobuf.Empty(\001\0222\n\030" +
+      "BarStreamServerAndClient\022\010.bar.Bar\032\010.bar" +
+      ".Bar(\0010\001B3Z1gitlab.yzygs.com/physician/i" +
+      "dl/protos/example/barb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_bar_GetBarRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -2241,7 +2244,13 @@ public final class BarOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_bar_Bar_descriptor,
         new java.lang.String[] { "Id", "Name", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
