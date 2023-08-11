@@ -59,4 +59,4 @@ push_maven:
     - branches
     - tags
   except:
-    - - triggers
+    - triggers
