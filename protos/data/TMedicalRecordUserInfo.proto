@@ -52,7 +52,7 @@ service MedicalRecordUserInfoService {
 
 message GetTMedicalRecordUserInfoRequest {
   int64 id = 1;
-  map<string,string> getMap = 2;
+  map<string,string> userMap = 2;
 }
 
 message CreateTMedicalRecordUserInfoRequest {
