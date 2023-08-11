@@ -52,6 +52,7 @@ service MedicalRecordUserInfoService {
 
 message GetTMedicalRecordUserInfoRequest {
   int64 id = 1;
+  map<string,string> getMap = 2;
 }
 
 message CreateTMedicalRecordUserInfoRequest {
@@ -128,8 +129,7 @@ message UpdateTMedicalRecordUserInfoRequest {
 
 message UpdateTMedicalRecordUserInfoResponse {
 
-  map<string,string> resultMap = 1;
-  int32 result = 2;
+  int32 result = 1;
 }
 
 message QueryTMedicalRecordUserInfoRequest {
