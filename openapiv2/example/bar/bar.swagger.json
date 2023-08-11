@@ -94,6 +94,10 @@
         "name": {
           "type": "string",
           "title": "bar name"
+        },
+        "email": {
+          "type": "string",
+          "title": "bar name"
         }
       }
     },
