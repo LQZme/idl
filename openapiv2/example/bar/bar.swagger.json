@@ -49,6 +49,7 @@
         ]
       },
       "post": {
+        "summary": "设置 bar",
         "operationId": "BarService_SetBar",
         "responses": {
           "200": {

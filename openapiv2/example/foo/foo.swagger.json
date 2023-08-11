@@ -18,7 +18,7 @@
   "paths": {
     "/v1/example/foo": {
       "get": {
-        "summary": "GetFoo",
+        "summary": "获取 Foo",
         "operationId": "FooService_GetFoo",
         "responses": {
           "200": {
@@ -49,6 +49,7 @@
         ]
       },
       "post": {
+        "summary": "设置 Foo",
         "operationId": "FooService_SetFoo",
         "responses": {
           "200": {
