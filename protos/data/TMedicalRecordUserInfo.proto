@@ -40,6 +40,8 @@ message TMedicalRecordUserInfo {
 }
 
 
+
+
 service MedicalRecordUserInfoService {
   rpc GetTMedicalRecordUserInfo(GetTMedicalRecordUserInfoRequest) returns (TMedicalRecordUserInfo) {}
   rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {}
