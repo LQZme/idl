@@ -12,13 +12,14 @@ service BarService {
     option (google.api.http) = {
       get: "/v1/example/bar"
     };
-  };//获取 bar
+  };
+  //设置 bar
   rpc SetBar(Bar) returns(google.protobuf.Empty){
     option (google.api.http) = {
         post: "/v1/example/bar"
         body: "*"
      };
-  };//设置 bar
+  };
   rpc GetBarList(google.protobuf.Empty) returns(BarList){};//获取 bar 列表
   rpc BarStreamServer(google.protobuf.Empty) returns(stream Bar);//server bar stream //单向stream 由server端控制发送
   rpc BarStreamClient(stream Bar) returns(google.protobuf.Empty);//client bar stream //单向stream 由client端控制发送
