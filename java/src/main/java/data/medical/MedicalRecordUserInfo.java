@@ -4942,37 +4942,37 @@ public final class MedicalRecordUserInfo {
     long getId();
 
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
-    int getGetMapCount();
+    int getUserMapCount();
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
-    boolean containsGetMap(
+    boolean containsUserMap(
         java.lang.String key);
     /**
-     * Use {@link #getGetMapMap()} instead.
+     * Use {@link #getUserMapMap()} instead.
      */
     @java.lang.Deprecated
     java.util.Map<java.lang.String, java.lang.String>
-    getGetMap();
+    getUserMap();
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     java.util.Map<java.lang.String, java.lang.String>
-    getGetMapMap();
+    getUserMapMap();
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     /* nullable */
-java.lang.String getGetMapOrDefault(
+java.lang.String getUserMapOrDefault(
         java.lang.String key,
         /* nullable */
 java.lang.String defaultValue);
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
-    java.lang.String getGetMapOrThrow(
+    java.lang.String getUserMapOrThrow(
         java.lang.String key);
   }
   /**
@@ -5008,7 +5008,7 @@ java.lang.String defaultValue);
         int number) {
       switch (number) {
         case 2:
-          return internalGetGetMap();
+          return internalGetUserMap();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -5033,13 +5033,13 @@ java.lang.String defaultValue);
       return id_;
     }
 
-    public static final int GETMAP_FIELD_NUMBER = 2;
-    private static final class GetMapDefaultEntryHolder {
+    public static final int USERMAP_FIELD_NUMBER = 2;
+    private static final class UserMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.String, java.lang.String> defaultEntry =
               com.google.protobuf.MapEntry
               .<java.lang.String, java.lang.String>newDefaultInstance(
-                  data.medical.MedicalRecordUserInfo.internal_static_data_medical_GetTMedicalRecordUserInfoRequest_GetMapEntry_descriptor, 
+                  data.medical.MedicalRecordUserInfo.internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_descriptor, 
                   com.google.protobuf.WireFormat.FieldType.STRING,
                   "",
                   com.google.protobuf.WireFormat.FieldType.STRING,
@@ -5047,65 +5047,65 @@ java.lang.String defaultValue);
     }
     @SuppressWarnings("serial")
     private com.google.protobuf.MapField<
-        java.lang.String, java.lang.String> getMap_;
+        java.lang.String, java.lang.String> userMap_;
     private com.google.protobuf.MapField<java.lang.String, java.lang.String>
-    internalGetGetMap() {
-      if (getMap_ == null) {
+    internalGetUserMap() {
+      if (userMap_ == null) {
         return com.google.protobuf.MapField.emptyMapField(
-            GetMapDefaultEntryHolder.defaultEntry);
+            UserMapDefaultEntryHolder.defaultEntry);
       }
-      return getMap_;
+      return userMap_;
     }
-    public int getGetMapCount() {
-      return internalGetGetMap().getMap().size();
+    public int getUserMapCount() {
+      return internalGetUserMap().getMap().size();
     }
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
-    public boolean containsGetMap(
+    public boolean containsUserMap(
         java.lang.String key) {
       if (key == null) { throw new NullPointerException("map key"); }
-      return internalGetGetMap().getMap().containsKey(key);
+      return internalGetUserMap().getMap().containsKey(key);
     }
     /**
-     * Use {@link #getGetMapMap()} instead.
+     * Use {@link #getUserMapMap()} instead.
      */
     @java.lang.Override
     @java.lang.Deprecated
-    public java.util.Map<java.lang.String, java.lang.String> getGetMap() {
-      return getGetMapMap();
+    public java.util.Map<java.lang.String, java.lang.String> getUserMap() {
+      return getUserMapMap();
     }
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
-    public java.util.Map<java.lang.String, java.lang.String> getGetMapMap() {
-      return internalGetGetMap().getMap();
+    public java.util.Map<java.lang.String, java.lang.String> getUserMapMap() {
+      return internalGetUserMap().getMap();
     }
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
     public /* nullable */
-java.lang.String getGetMapOrDefault(
+java.lang.String getUserMapOrDefault(
         java.lang.String key,
         /* nullable */
 java.lang.String defaultValue) {
       if (key == null) { throw new NullPointerException("map key"); }
       java.util.Map<java.lang.String, java.lang.String> map =
-          internalGetGetMap().getMap();
+          internalGetUserMap().getMap();
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;string, string&gt; getMap = 2;</code>
+     * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
-    public java.lang.String getGetMapOrThrow(
+    public java.lang.String getUserMapOrThrow(
         java.lang.String key) {
       if (key == null) { throw new NullPointerException("map key"); }
       java.util.Map<java.lang.String, java.lang.String> map =
-          internalGetGetMap().getMap();
+          internalGetUserMap().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
       }
@@ -5132,8 +5132,8 @@ java.lang.String defaultValue) {
       com.google.protobuf.GeneratedMessageV3
         .serializeStringMapTo(
           output,
-          internalGetGetMap(),
-          GetMapDefaultEntryHolder.defaultEntry,
+          internalGetUserMap(),
+          UserMapDefaultEntryHolder.defaultEntry,
           2);
       getUnknownFields().writeTo(output);
     }
@@ -5149,14 +5149,14 @@ java.lang.String defaultValue) {
           .computeInt64Size(1, id_);
       }
       for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
-           : internalGetGetMap().getMap().entrySet()) {
+           : internalGetUserMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
-        getMap__ = GetMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+        userMap__ = UserMapDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .build();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(2, getMap__);
+            .computeMessageSize(2, userMap__);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5175,8 +5175,8 @@ java.lang.String defaultValue) {
 
       if (getId()
           != other.getId()) return false;
-      if (!internalGetGetMap().equals(
-          other.internalGetGetMap())) return false;
+      if (!internalGetUserMap().equals(
+          other.internalGetUserMap())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5191,9 +5191,9 @@ java.lang.String defaultValue) {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      if (!internalGetGetMap().getMap().isEmpty()) {
-        hash = (37 * hash) + GETMAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetGetMap().hashCode();
+      if (!internalGetUserMap().getMap().isEmpty()) {
+        hash = (37 * hash) + USERMAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetUserMap().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -5309,7 +5309,7 @@ java.lang.String defaultValue) {
           int number) {
         switch (number) {
           case 2:
-            return internalGetGetMap();
+            return internalGetUserMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -5320,7 +5320,7 @@ java.lang.String defaultValue) {
           int number) {
         switch (number) {
           case 2:
-            return internalGetMutableGetMap();
+            return internalGetMutableUserMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -5349,7 +5349,7 @@ java.lang.String defaultValue) {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        internalGetMutableGetMap().clear();
+        internalGetMutableUserMap().clear();
         return this;
       }
 
@@ -5387,8 +5387,8 @@ java.lang.String defaultValue) {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.getMap_ = internalGetGetMap();
-          result.getMap_.makeImmutable();
+          result.userMap_ = internalGetUserMap();
+          result.userMap_.makeImmutable();
         }
       }
 
@@ -5439,8 +5439,8 @@ java.lang.String defaultValue) {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        internalGetMutableGetMap().mergeFrom(
-            other.internalGetGetMap());
+        internalGetMutableUserMap().mergeFrom(
+            other.internalGetUserMap());
         bitField0_ |= 0x00000002;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -5475,10 +5475,10 @@ java.lang.String defaultValue) {
               } // case 8
               case 18: {
                 com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
-                getMap__ = input.readMessage(
-                    GetMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableGetMap().getMutableMap().put(
-                    getMap__.getKey(), getMap__.getValue());
+                userMap__ = input.readMessage(
+                    UserMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableUserMap().getMutableMap().put(
+                    userMap__.getKey(), userMap__.getValue());
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -5532,96 +5532,96 @@ java.lang.String defaultValue) {
       }
 
       private com.google.protobuf.MapField<
-          java.lang.String, java.lang.String> getMap_;
+          java.lang.String, java.lang.String> userMap_;
       private com.google.protobuf.MapField<java.lang.String, java.lang.String>
-          internalGetGetMap() {
-        if (getMap_ == null) {
+          internalGetUserMap() {
+        if (userMap_ == null) {
           return com.google.protobuf.MapField.emptyMapField(
-              GetMapDefaultEntryHolder.defaultEntry);
+              UserMapDefaultEntryHolder.defaultEntry);
         }
-        return getMap_;
+        return userMap_;
       }
       private com.google.protobuf.MapField<java.lang.String, java.lang.String>
-          internalGetMutableGetMap() {
-        if (getMap_ == null) {
-          getMap_ = com.google.protobuf.MapField.newMapField(
-              GetMapDefaultEntryHolder.defaultEntry);
+          internalGetMutableUserMap() {
+        if (userMap_ == null) {
+          userMap_ = com.google.protobuf.MapField.newMapField(
+              UserMapDefaultEntryHolder.defaultEntry);
         }
-        if (!getMap_.isMutable()) {
-          getMap_ = getMap_.copy();
+        if (!userMap_.isMutable()) {
+          userMap_ = userMap_.copy();
         }
         bitField0_ |= 0x00000002;
         onChanged();
-        return getMap_;
+        return userMap_;
       }
-      public int getGetMapCount() {
-        return internalGetGetMap().getMap().size();
+      public int getUserMapCount() {
+        return internalGetUserMap().getMap().size();
       }
       /**
-       * <code>map&lt;string, string&gt; getMap = 2;</code>
+       * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
-      public boolean containsGetMap(
+      public boolean containsUserMap(
           java.lang.String key) {
         if (key == null) { throw new NullPointerException("map key"); }
-        return internalGetGetMap().getMap().containsKey(key);
+        return internalGetUserMap().getMap().containsKey(key);
       }
       /**
-       * Use {@link #getGetMapMap()} instead.
+       * Use {@link #getUserMapMap()} instead.
        */
       @java.lang.Override
       @java.lang.Deprecated
-      public java.util.Map<java.lang.String, java.lang.String> getGetMap() {
-        return getGetMapMap();
+      public java.util.Map<java.lang.String, java.lang.String> getUserMap() {
+        return getUserMapMap();
       }
       /**
-       * <code>map&lt;string, string&gt; getMap = 2;</code>
+       * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
-      public java.util.Map<java.lang.String, java.lang.String> getGetMapMap() {
-        return internalGetGetMap().getMap();
+      public java.util.Map<java.lang.String, java.lang.String> getUserMapMap() {
+        return internalGetUserMap().getMap();
       }
       /**
-       * <code>map&lt;string, string&gt; getMap = 2;</code>
+       * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
       public /* nullable */
-java.lang.String getGetMapOrDefault(
+java.lang.String getUserMapOrDefault(
           java.lang.String key,
           /* nullable */
 java.lang.String defaultValue) {
         if (key == null) { throw new NullPointerException("map key"); }
         java.util.Map<java.lang.String, java.lang.String> map =
-            internalGetGetMap().getMap();
+            internalGetUserMap().getMap();
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;string, string&gt; getMap = 2;</code>
+       * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
-      public java.lang.String getGetMapOrThrow(
+      public java.lang.String getUserMapOrThrow(
           java.lang.String key) {
         if (key == null) { throw new NullPointerException("map key"); }
         java.util.Map<java.lang.String, java.lang.String> map =
-            internalGetGetMap().getMap();
+            internalGetUserMap().getMap();
         if (!map.containsKey(key)) {
           throw new java.lang.IllegalArgumentException();
         }
         return map.get(key);
       }
-      public Builder clearGetMap() {
+      public Builder clearUserMap() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutableGetMap().getMutableMap()
+        internalGetMutableUserMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;string, string&gt; getMap = 2;</code>
+       * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
-      public Builder removeGetMap(
+      public Builder removeUserMap(
           java.lang.String key) {
         if (key == null) { throw new NullPointerException("map key"); }
-        internalGetMutableGetMap().getMutableMap()
+        internalGetMutableUserMap().getMutableMap()
             .remove(key);
         return this;
       }
@@ -5630,29 +5630,29 @@ java.lang.String defaultValue) {
        */
       @java.lang.Deprecated
       public java.util.Map<java.lang.String, java.lang.String>
-          getMutableGetMap() {
+          getMutableUserMap() {
         bitField0_ |= 0x00000002;
-        return internalGetMutableGetMap().getMutableMap();
+        return internalGetMutableUserMap().getMutableMap();
       }
       /**
-       * <code>map&lt;string, string&gt; getMap = 2;</code>
+       * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
-      public Builder putGetMap(
+      public Builder putUserMap(
           java.lang.String key,
           java.lang.String value) {
         if (key == null) { throw new NullPointerException("map key"); }
         if (value == null) { throw new NullPointerException("map value"); }
-        internalGetMutableGetMap().getMutableMap()
+        internalGetMutableUserMap().getMutableMap()
             .put(key, value);
         bitField0_ |= 0x00000002;
         return this;
       }
       /**
-       * <code>map&lt;string, string&gt; getMap = 2;</code>
+       * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
-      public Builder putAllGetMap(
+      public Builder putAllUserMap(
           java.util.Map<java.lang.String, java.lang.String> values) {
-        internalGetMutableGetMap().getMutableMap()
+        internalGetMutableUserMap().getMutableMap()
             .putAll(values);
         bitField0_ |= 0x00000002;
         return this;
@@ -17852,10 +17852,10 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_GetTMedicalRecordUserInfoRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_data_medical_GetTMedicalRecordUserInfoRequest_GetMapEntry_descriptor;
+    internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_data_medical_GetTMedicalRecordUserInfoRequest_GetMapEntry_fieldAccessorTable;
+      internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor;
   private static final 
@@ -17912,69 +17912,69 @@ java.lang.String defaultValue) {
       "\001(\t\022\024\n\014archivesDate\030\033 \001(\t\022\037\n\027medicalOrga" +
       "nizationCode\030\034 \001(\t\022\030\n\020archivesUserName\030\035" +
       " \001(\t\022\030\n\020outpatientNumber\030\036 \001(\t\022\027\n\017inpati" +
-      "entNumber\030\037 \001(\t\"\251\001\n GetTMedicalRecordUse" +
-      "rInfoRequest\022\n\n\002id\030\001 \001(\003\022J\n\006getMap\030\002 \003(\013" +
-      "2:.data.medical.GetTMedicalRecordUserInf" +
-      "oRequest.GetMapEntry\032-\n\013GetMapEntry\022\013\n\003k" +
-      "ey\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\204\005\n#CreateTM" +
-      "edicalRecordUserInfoRequest\022\021\n\tpatientId" +
-      "\030\001 \001(\t\022\022\n\nhealthCode\030\002 \001(\t\022\022\n\nidCardCode" +
-      "\030\003 \001(\t\022\022\n\nidCardType\030\004 \001(\t\022\030\n\020healthCard" +
-      "Number\030\005 \001(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004name" +
-      "\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t\022\025\n" +
-      "\rmaritalStatus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022\022\n\n" +
-      "employment\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t\022\024\n" +
-      "\014companyPhone\030\016 \001(\t\022\023\n\013addressType\030\017 \001(\t" +
-      "\022\020\n\010province\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006coun" +
-      "ty\030\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024 \001(" +
-      "\t\022\023\n\013houseNumber\030\025 \001(\t\022\022\n\npostalCode\030\026 \001" +
-      "(\t\022\r\n\005phone\030\027 \001(\t\022\024\n\014contactsName\030\030 \001(\t\022" +
-      "\025\n\rcontactsPhone\030\031 \001(\t\022\024\n\014archivesDate\030\032" +
-      " \001(\t\022\037\n\027medicalOrganizationCode\030\033 \001(\t\022\030\n" +
-      "\020archivesUserName\030\034 \001(\t\022\030\n\020outpatientNum" +
-      "ber\030\035 \001(\t\022\027\n\017inpatientNumber\030\036 \001(\t\"6\n$Cr" +
-      "eateTMedicalRecordUserInfoResponse\022\016\n\006re" +
-      "sult\030\001 \001(\005\"\220\005\n#UpdateTMedicalRecordUserI" +
-      "nfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(" +
-      "\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\nidCardCode\030\004 \001(" +
-      "\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020healthCardNumbe" +
-      "r\030\006 \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004name\030\010 \001(" +
-      "\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(\t\022\025\n\rmari" +
-      "talStatus\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t\022\022\n\nemplo" +
-      "yment\030\r \001(\t\022\023\n\013companyName\030\016 \001(\t\022\024\n\014comp" +
-      "anyPhone\030\017 \001(\t\022\023\n\013addressType\030\020 \001(\t\022\020\n\010p" +
-      "rovince\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006county\030\023 " +
-      "\001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030\025 \001(\t\022\023\n\013" +
-      "houseNumber\030\026 \001(\t\022\022\n\npostalCode\030\027 \001(\t\022\r\n" +
-      "\005phone\030\030 \001(\t\022\024\n\014contactsName\030\031 \001(\t\022\025\n\rco" +
-      "ntactsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001(\t\022" +
-      "\037\n\027medicalOrganizationCode\030\034 \001(\t\022\030\n\020arch" +
-      "ivesUserName\030\035 \001(\t\022\030\n\020outpatientNumber\030\036" +
-      " \001(\t\022\027\n\017inpatientNumber\030\037 \001(\t\"6\n$UpdateT" +
-      "MedicalRecordUserInfoResponse\022\016\n\006result\030" +
-      "\001 \001(\005\"C\n\"QueryTMedicalRecordUserInfoRequ" +
-      "est\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"X\n!Li" +
-      "stMedicalRecordUserInfoResponse\0223\n\005items" +
-      "\030\001 \003(\0132$.data.medical.TMedicalRecordUser" +
-      "Info2\245\005\n\034MedicalRecordUserInfoService\022s\n" +
-      "\031GetTMedicalRecordUserInfo\022..data.medica" +
-      "l.GetTMedicalRecordUserInfoRequest\032$.dat" +
-      "a.medical.TMedicalRecordUserInfo\"\000\022\207\001\n\034C" +
-      "reateTMedicalRecordUserInfo\0221.data.medic" +
-      "al.CreateTMedicalRecordUserInfoRequest\0322" +
-      ".data.medical.CreateTMedicalRecordUserIn" +
-      "foResponse\"\000\022\207\001\n\034UpdateTMedicalRecordUse" +
-      "rInfo\0221.data.medical.UpdateTMedicalRecor" +
-      "dUserInfoRequest\0322.data.medical.UpdateTM" +
-      "edicalRecordUserInfoResponse\"\000\022\202\001\n\033Query" +
-      "TMedicalRecordUserInfo\0220.data.medical.Qu" +
-      "eryTMedicalRecordUserInfoRequest\032/.data." +
-      "medical.ListMedicalRecordUserInfoRespons" +
-      "e\"\000\022w\n\013subUserInfo\022..data.medical.GetTMe" +
-      "dicalRecordUserInfoRequest\0322.data.medica" +
-      "l.UpdateTMedicalRecordUserInfoResponse\"\000" +
-      "(\0010\001B%\n\014data.medicalB\025MedicalRecordUserI" +
-      "nfob\006proto3"
+      "entNumber\030\037 \001(\t\"\254\001\n GetTMedicalRecordUse" +
+      "rInfoRequest\022\n\n\002id\030\001 \001(\003\022L\n\007userMap\030\002 \003(" +
+      "\0132;.data.medical.GetTMedicalRecordUserIn" +
+      "foRequest.UserMapEntry\032.\n\014UserMapEntry\022\013" +
+      "\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\204\005\n#Creat" +
+      "eTMedicalRecordUserInfoRequest\022\021\n\tpatien" +
+      "tId\030\001 \001(\t\022\022\n\nhealthCode\030\002 \001(\t\022\022\n\nidCardC" +
+      "ode\030\003 \001(\t\022\022\n\nidCardType\030\004 \001(\t\022\030\n\020healthC" +
+      "ardNumber\030\005 \001(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004n" +
+      "ame\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t" +
+      "\022\025\n\rmaritalStatus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022" +
+      "\022\n\nemployment\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t" +
+      "\022\024\n\014companyPhone\030\016 \001(\t\022\023\n\013addressType\030\017 " +
+      "\001(\t\022\020\n\010province\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006c" +
+      "ounty\030\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024" +
+      " \001(\t\022\023\n\013houseNumber\030\025 \001(\t\022\022\n\npostalCode\030" +
+      "\026 \001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n\014contactsName\030\030 \001" +
+      "(\t\022\025\n\rcontactsPhone\030\031 \001(\t\022\024\n\014archivesDat" +
+      "e\030\032 \001(\t\022\037\n\027medicalOrganizationCode\030\033 \001(\t" +
+      "\022\030\n\020archivesUserName\030\034 \001(\t\022\030\n\020outpatient" +
+      "Number\030\035 \001(\t\022\027\n\017inpatientNumber\030\036 \001(\t\"6\n" +
+      "$CreateTMedicalRecordUserInfoResponse\022\016\n" +
+      "\006result\030\001 \001(\005\"\220\005\n#UpdateTMedicalRecordUs" +
+      "erInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002" +
+      " \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\nidCardCode\030\004" +
+      " \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020healthCardNu" +
+      "mber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004name\030\010" +
+      " \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(\t\022\025\n\rm" +
+      "aritalStatus\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t\022\022\n\nem" +
+      "ployment\030\r \001(\t\022\023\n\013companyName\030\016 \001(\t\022\024\n\014c" +
+      "ompanyPhone\030\017 \001(\t\022\023\n\013addressType\030\020 \001(\t\022\020" +
+      "\n\010province\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006county" +
+      "\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030\025 \001(\t\022" +
+      "\023\n\013houseNumber\030\026 \001(\t\022\022\n\npostalCode\030\027 \001(\t" +
+      "\022\r\n\005phone\030\030 \001(\t\022\024\n\014contactsName\030\031 \001(\t\022\025\n" +
+      "\rcontactsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001" +
+      "(\t\022\037\n\027medicalOrganizationCode\030\034 \001(\t\022\030\n\020a" +
+      "rchivesUserName\030\035 \001(\t\022\030\n\020outpatientNumbe" +
+      "r\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 \001(\t\"6\n$Upda" +
+      "teTMedicalRecordUserInfoResponse\022\016\n\006resu" +
+      "lt\030\001 \001(\005\"C\n\"QueryTMedicalRecordUserInfoR" +
+      "equest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"X\n" +
+      "!ListMedicalRecordUserInfoResponse\0223\n\005it" +
+      "ems\030\001 \003(\0132$.data.medical.TMedicalRecordU" +
+      "serInfo2\245\005\n\034MedicalRecordUserInfoService" +
+      "\022s\n\031GetTMedicalRecordUserInfo\022..data.med" +
+      "ical.GetTMedicalRecordUserInfoRequest\032$." +
+      "data.medical.TMedicalRecordUserInfo\"\000\022\207\001" +
+      "\n\034CreateTMedicalRecordUserInfo\0221.data.me" +
+      "dical.CreateTMedicalRecordUserInfoReques" +
+      "t\0322.data.medical.CreateTMedicalRecordUse" +
+      "rInfoResponse\"\000\022\207\001\n\034UpdateTMedicalRecord" +
+      "UserInfo\0221.data.medical.UpdateTMedicalRe" +
+      "cordUserInfoRequest\0322.data.medical.Updat" +
+      "eTMedicalRecordUserInfoResponse\"\000\022\202\001\n\033Qu" +
+      "eryTMedicalRecordUserInfo\0220.data.medical" +
+      ".QueryTMedicalRecordUserInfoRequest\032/.da" +
+      "ta.medical.ListMedicalRecordUserInfoResp" +
+      "onse\"\000\022w\n\013subUserInfo\022..data.medical.Get" +
+      "TMedicalRecordUserInfoRequest\0322.data.med" +
+      "ical.UpdateTMedicalRecordUserInfoRespons" +
+      "e\"\000(\0010\001B%\n\014data.medicalB\025MedicalRecordUs" +
+      "erInfob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17991,12 +17991,12 @@ java.lang.String defaultValue) {
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "GetMap", });
-    internal_static_data_medical_GetTMedicalRecordUserInfoRequest_GetMapEntry_descriptor =
+        new java.lang.String[] { "Id", "UserMap", });
+    internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_descriptor =
       internal_static_data_medical_GetTMedicalRecordUserInfoRequest_descriptor.getNestedTypes().get(0);
-    internal_static_data_medical_GetTMedicalRecordUserInfoRequest_GetMapEntry_fieldAccessorTable = new
+    internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_data_medical_GetTMedicalRecordUserInfoRequest_GetMapEntry_descriptor,
+        internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
