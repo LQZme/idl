@@ -45,6 +45,7 @@ service MedicalRecordUserInfoService {
   rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {}
   rpc UpdateTMedicalRecordUserInfo(UpdateTMedicalRecordUserInfoRequest) returns (UpdateTMedicalRecordUserInfoResponse) {}
   rpc QueryTMedicalRecordUserInfo(QueryTMedicalRecordUserInfoRequest) returns (ListMedicalRecordUserInfoResponse) {}
+  rpc subUserInfo (stream GetTMedicalRecordUserInfoRequest) returns (stream UpdateTMedicalRecordUserInfoResponse) {}
 }
 
 message GetTMedicalRecordUserInfoRequest {
