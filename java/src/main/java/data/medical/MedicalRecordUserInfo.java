@@ -15650,37 +15650,37 @@ public final class MedicalRecordUserInfo {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
-    int getParamsCount();
+    int getResultMapCount();
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
-    boolean containsParams(
+    boolean containsResultMap(
         java.lang.String key);
     /**
-     * Use {@link #getParamsMap()} instead.
+     * Use {@link #getResultMapMap()} instead.
      */
     @java.lang.Deprecated
     java.util.Map<java.lang.String, java.lang.String>
-    getParams();
+    getResultMap();
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
     java.util.Map<java.lang.String, java.lang.String>
-    getParamsMap();
+    getResultMapMap();
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
     /* nullable */
-java.lang.String getParamsOrDefault(
+java.lang.String getResultMapOrDefault(
         java.lang.String key,
         /* nullable */
 java.lang.String defaultValue);
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
-    java.lang.String getParamsOrThrow(
+    java.lang.String getResultMapOrThrow(
         java.lang.String key);
 
     /**
@@ -15722,7 +15722,7 @@ java.lang.String defaultValue);
         int number) {
       switch (number) {
         case 1:
-          return internalGetParams();
+          return internalGetResultMap();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -15736,13 +15736,13 @@ java.lang.String defaultValue);
               data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.class, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.Builder.class);
     }
 
-    public static final int PARAMS_FIELD_NUMBER = 1;
-    private static final class ParamsDefaultEntryHolder {
+    public static final int RESULTMAP_FIELD_NUMBER = 1;
+    private static final class ResultMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.String, java.lang.String> defaultEntry =
               com.google.protobuf.MapEntry
               .<java.lang.String, java.lang.String>newDefaultInstance(
-                  data.medical.MedicalRecordUserInfo.internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor, 
+                  data.medical.MedicalRecordUserInfo.internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ResultMapEntry_descriptor, 
                   com.google.protobuf.WireFormat.FieldType.STRING,
                   "",
                   com.google.protobuf.WireFormat.FieldType.STRING,
@@ -15750,65 +15750,65 @@ java.lang.String defaultValue);
     }
     @SuppressWarnings("serial")
     private com.google.protobuf.MapField<
-        java.lang.String, java.lang.String> params_;
+        java.lang.String, java.lang.String> resultMap_;
     private com.google.protobuf.MapField<java.lang.String, java.lang.String>
-    internalGetParams() {
-      if (params_ == null) {
+    internalGetResultMap() {
+      if (resultMap_ == null) {
         return com.google.protobuf.MapField.emptyMapField(
-            ParamsDefaultEntryHolder.defaultEntry);
+            ResultMapDefaultEntryHolder.defaultEntry);
       }
-      return params_;
+      return resultMap_;
     }
-    public int getParamsCount() {
-      return internalGetParams().getMap().size();
+    public int getResultMapCount() {
+      return internalGetResultMap().getMap().size();
     }
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
     @java.lang.Override
-    public boolean containsParams(
+    public boolean containsResultMap(
         java.lang.String key) {
       if (key == null) { throw new NullPointerException("map key"); }
-      return internalGetParams().getMap().containsKey(key);
+      return internalGetResultMap().getMap().containsKey(key);
     }
     /**
-     * Use {@link #getParamsMap()} instead.
+     * Use {@link #getResultMapMap()} instead.
      */
     @java.lang.Override
     @java.lang.Deprecated
-    public java.util.Map<java.lang.String, java.lang.String> getParams() {
-      return getParamsMap();
+    public java.util.Map<java.lang.String, java.lang.String> getResultMap() {
+      return getResultMapMap();
     }
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
     @java.lang.Override
-    public java.util.Map<java.lang.String, java.lang.String> getParamsMap() {
-      return internalGetParams().getMap();
+    public java.util.Map<java.lang.String, java.lang.String> getResultMapMap() {
+      return internalGetResultMap().getMap();
     }
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
     @java.lang.Override
     public /* nullable */
-java.lang.String getParamsOrDefault(
+java.lang.String getResultMapOrDefault(
         java.lang.String key,
         /* nullable */
 java.lang.String defaultValue) {
       if (key == null) { throw new NullPointerException("map key"); }
       java.util.Map<java.lang.String, java.lang.String> map =
-          internalGetParams().getMap();
+          internalGetResultMap().getMap();
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;string, string&gt; params = 1;</code>
+     * <code>map&lt;string, string&gt; resultMap = 1;</code>
      */
     @java.lang.Override
-    public java.lang.String getParamsOrThrow(
+    public java.lang.String getResultMapOrThrow(
         java.lang.String key) {
       if (key == null) { throw new NullPointerException("map key"); }
       java.util.Map<java.lang.String, java.lang.String> map =
-          internalGetParams().getMap();
+          internalGetResultMap().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
       }
@@ -15843,8 +15843,8 @@ java.lang.String defaultValue) {
       com.google.protobuf.GeneratedMessageV3
         .serializeStringMapTo(
           output,
-          internalGetParams(),
-          ParamsDefaultEntryHolder.defaultEntry,
+          internalGetResultMap(),
+          ResultMapDefaultEntryHolder.defaultEntry,
           1);
       if (result_ != 0) {
         output.writeInt32(2, result_);
@@ -15859,14 +15859,14 @@ java.lang.String defaultValue) {
 
       size = 0;
       for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
-           : internalGetParams().getMap().entrySet()) {
+           : internalGetResultMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
-        params__ = ParamsDefaultEntryHolder.defaultEntry.newBuilderForType()
+        resultMap__ = ResultMapDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .build();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(1, params__);
+            .computeMessageSize(1, resultMap__);
       }
       if (result_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -15887,8 +15887,8 @@ java.lang.String defaultValue) {
       }
       data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse other = (data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse) obj;
 
-      if (!internalGetParams().equals(
-          other.internalGetParams())) return false;
+      if (!internalGetResultMap().equals(
+          other.internalGetResultMap())) return false;
       if (getResult()
           != other.getResult()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -15902,9 +15902,9 @@ java.lang.String defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetParams().getMap().isEmpty()) {
-        hash = (37 * hash) + PARAMS_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetParams().hashCode();
+      if (!internalGetResultMap().getMap().isEmpty()) {
+        hash = (37 * hash) + RESULTMAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetResultMap().hashCode();
       }
       hash = (37 * hash) + RESULT_FIELD_NUMBER;
       hash = (53 * hash) + getResult();
@@ -16022,7 +16022,7 @@ java.lang.String defaultValue) {
           int number) {
         switch (number) {
           case 1:
-            return internalGetParams();
+            return internalGetResultMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -16033,7 +16033,7 @@ java.lang.String defaultValue) {
           int number) {
         switch (number) {
           case 1:
-            return internalGetMutableParams();
+            return internalGetMutableResultMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -16061,7 +16061,7 @@ java.lang.String defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableParams().clear();
+        internalGetMutableResultMap().clear();
         result_ = 0;
         return this;
       }
@@ -16097,8 +16097,8 @@ java.lang.String defaultValue) {
       private void buildPartial0(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.params_ = internalGetParams();
-          result.params_.makeImmutable();
+          result.resultMap_ = internalGetResultMap();
+          result.resultMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.result_ = result_;
@@ -16149,8 +16149,8 @@ java.lang.String defaultValue) {
 
       public Builder mergeFrom(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse other) {
         if (other == data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.getDefaultInstance()) return this;
-        internalGetMutableParams().mergeFrom(
-            other.internalGetParams());
+        internalGetMutableResultMap().mergeFrom(
+            other.internalGetResultMap());
         bitField0_ |= 0x00000001;
         if (other.getResult() != 0) {
           setResult(other.getResult());
@@ -16183,10 +16183,10 @@ java.lang.String defaultValue) {
                 break;
               case 10: {
                 com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
-                params__ = input.readMessage(
-                    ParamsDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableParams().getMutableMap().put(
-                    params__.getKey(), params__.getValue());
+                resultMap__ = input.readMessage(
+                    ResultMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableResultMap().getMutableMap().put(
+                    resultMap__.getKey(), resultMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -16213,96 +16213,96 @@ java.lang.String defaultValue) {
       private int bitField0_;
 
       private com.google.protobuf.MapField<
-          java.lang.String, java.lang.String> params_;
+          java.lang.String, java.lang.String> resultMap_;
       private com.google.protobuf.MapField<java.lang.String, java.lang.String>
-          internalGetParams() {
-        if (params_ == null) {
+          internalGetResultMap() {
+        if (resultMap_ == null) {
           return com.google.protobuf.MapField.emptyMapField(
-              ParamsDefaultEntryHolder.defaultEntry);
+              ResultMapDefaultEntryHolder.defaultEntry);
         }
-        return params_;
+        return resultMap_;
       }
       private com.google.protobuf.MapField<java.lang.String, java.lang.String>
-          internalGetMutableParams() {
-        if (params_ == null) {
-          params_ = com.google.protobuf.MapField.newMapField(
-              ParamsDefaultEntryHolder.defaultEntry);
+          internalGetMutableResultMap() {
+        if (resultMap_ == null) {
+          resultMap_ = com.google.protobuf.MapField.newMapField(
+              ResultMapDefaultEntryHolder.defaultEntry);
         }
-        if (!params_.isMutable()) {
-          params_ = params_.copy();
+        if (!resultMap_.isMutable()) {
+          resultMap_ = resultMap_.copy();
         }
         bitField0_ |= 0x00000001;
         onChanged();
-        return params_;
+        return resultMap_;
       }
-      public int getParamsCount() {
-        return internalGetParams().getMap().size();
+      public int getResultMapCount() {
+        return internalGetResultMap().getMap().size();
       }
       /**
-       * <code>map&lt;string, string&gt; params = 1;</code>
+       * <code>map&lt;string, string&gt; resultMap = 1;</code>
        */
       @java.lang.Override
-      public boolean containsParams(
+      public boolean containsResultMap(
           java.lang.String key) {
         if (key == null) { throw new NullPointerException("map key"); }
-        return internalGetParams().getMap().containsKey(key);
+        return internalGetResultMap().getMap().containsKey(key);
       }
       /**
-       * Use {@link #getParamsMap()} instead.
+       * Use {@link #getResultMapMap()} instead.
        */
       @java.lang.Override
       @java.lang.Deprecated
-      public java.util.Map<java.lang.String, java.lang.String> getParams() {
-        return getParamsMap();
+      public java.util.Map<java.lang.String, java.lang.String> getResultMap() {
+        return getResultMapMap();
       }
       /**
-       * <code>map&lt;string, string&gt; params = 1;</code>
+       * <code>map&lt;string, string&gt; resultMap = 1;</code>
        */
       @java.lang.Override
-      public java.util.Map<java.lang.String, java.lang.String> getParamsMap() {
-        return internalGetParams().getMap();
+      public java.util.Map<java.lang.String, java.lang.String> getResultMapMap() {
+        return internalGetResultMap().getMap();
       }
       /**
-       * <code>map&lt;string, string&gt; params = 1;</code>
+       * <code>map&lt;string, string&gt; resultMap = 1;</code>
        */
       @java.lang.Override
       public /* nullable */
-java.lang.String getParamsOrDefault(
+java.lang.String getResultMapOrDefault(
           java.lang.String key,
           /* nullable */
 java.lang.String defaultValue) {
         if (key == null) { throw new NullPointerException("map key"); }
         java.util.Map<java.lang.String, java.lang.String> map =
-            internalGetParams().getMap();
+            internalGetResultMap().getMap();
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;string, string&gt; params = 1;</code>
+       * <code>map&lt;string, string&gt; resultMap = 1;</code>
        */
       @java.lang.Override
-      public java.lang.String getParamsOrThrow(
+      public java.lang.String getResultMapOrThrow(
           java.lang.String key) {
         if (key == null) { throw new NullPointerException("map key"); }
         java.util.Map<java.lang.String, java.lang.String> map =
-            internalGetParams().getMap();
+            internalGetResultMap().getMap();
         if (!map.containsKey(key)) {
           throw new java.lang.IllegalArgumentException();
         }
         return map.get(key);
       }
-      public Builder clearParams() {
+      public Builder clearResultMap() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableParams().getMutableMap()
+        internalGetMutableResultMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;string, string&gt; params = 1;</code>
+       * <code>map&lt;string, string&gt; resultMap = 1;</code>
        */
-      public Builder removeParams(
+      public Builder removeResultMap(
           java.lang.String key) {
         if (key == null) { throw new NullPointerException("map key"); }
-        internalGetMutableParams().getMutableMap()
+        internalGetMutableResultMap().getMutableMap()
             .remove(key);
         return this;
       }
@@ -16311,29 +16311,29 @@ java.lang.String defaultValue) {
        */
       @java.lang.Deprecated
       public java.util.Map<java.lang.String, java.lang.String>
-          getMutableParams() {
+          getMutableResultMap() {
         bitField0_ |= 0x00000001;
-        return internalGetMutableParams().getMutableMap();
+        return internalGetMutableResultMap().getMutableMap();
       }
       /**
-       * <code>map&lt;string, string&gt; params = 1;</code>
+       * <code>map&lt;string, string&gt; resultMap = 1;</code>
        */
-      public Builder putParams(
+      public Builder putResultMap(
           java.lang.String key,
           java.lang.String value) {
         if (key == null) { throw new NullPointerException("map key"); }
         if (value == null) { throw new NullPointerException("map value"); }
-        internalGetMutableParams().getMutableMap()
+        internalGetMutableResultMap().getMutableMap()
             .put(key, value);
         bitField0_ |= 0x00000001;
         return this;
       }
       /**
-       * <code>map&lt;string, string&gt; params = 1;</code>
+       * <code>map&lt;string, string&gt; resultMap = 1;</code>
        */
-      public Builder putAllParams(
+      public Builder putAllResultMap(
           java.util.Map<java.lang.String, java.lang.String> values) {
-        internalGetMutableParams().getMutableMap()
+        internalGetMutableResultMap().getMutableMap()
             .putAll(values);
         bitField0_ |= 0x00000001;
         return this;
@@ -17872,10 +17872,10 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor;
+    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ResultMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_fieldAccessorTable;
+      internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ResultMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor;
   private static final 
@@ -17947,34 +17947,34 @@ java.lang.String defaultValue) {
       "tsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001(\t\022\037\n\027m" +
       "edicalOrganizationCode\030\034 \001(\t\022\030\n\020archives" +
       "UserName\030\035 \001(\t\022\030\n\020outpatientNumber\030\036 \001(\t" +
-      "\022\027\n\017inpatientNumber\030\037 \001(\t\"\265\001\n$UpdateTMed" +
-      "icalRecordUserInfoResponse\022N\n\006params\030\001 \003" +
-      "(\0132>.data.medical.UpdateTMedicalRecordUs" +
-      "erInfoResponse.ParamsEntry\022\016\n\006result\030\002 \001" +
-      "(\005\032-\n\013ParamsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030" +
-      "\002 \001(\t:\0028\001\"C\n\"QueryTMedicalRecordUserInfo" +
-      "Request\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"X" +
-      "\n!ListMedicalRecordUserInfoResponse\0223\n\005i" +
-      "tems\030\001 \003(\0132$.data.medical.TMedicalRecord" +
-      "UserInfo2\245\005\n\034MedicalRecordUserInfoServic" +
-      "e\022s\n\031GetTMedicalRecordUserInfo\022..data.me" +
-      "dical.GetTMedicalRecordUserInfoRequest\032$" +
-      ".data.medical.TMedicalRecordUserInfo\"\000\022\207" +
-      "\001\n\034CreateTMedicalRecordUserInfo\0221.data.m" +
-      "edical.CreateTMedicalRecordUserInfoReque" +
-      "st\0322.data.medical.CreateTMedicalRecordUs" +
-      "erInfoResponse\"\000\022\207\001\n\034UpdateTMedicalRecor" +
-      "dUserInfo\0221.data.medical.UpdateTMedicalR" +
-      "ecordUserInfoRequest\0322.data.medical.Upda" +
-      "teTMedicalRecordUserInfoResponse\"\000\022\202\001\n\033Q" +
-      "ueryTMedicalRecordUserInfo\0220.data.medica" +
-      "l.QueryTMedicalRecordUserInfoRequest\032/.d" +
-      "ata.medical.ListMedicalRecordUserInfoRes" +
-      "ponse\"\000\022w\n\013subUserInfo\022..data.medical.Ge" +
-      "tTMedicalRecordUserInfoRequest\0322.data.me" +
-      "dical.UpdateTMedicalRecordUserInfoRespon" +
-      "se\"\000(\0010\001B%\n\014data.medicalB\025MedicalRecordU" +
-      "serInfob\006proto3"
+      "\022\027\n\017inpatientNumber\030\037 \001(\t\"\276\001\n$UpdateTMed" +
+      "icalRecordUserInfoResponse\022T\n\tresultMap\030" +
+      "\001 \003(\0132A.data.medical.UpdateTMedicalRecor" +
+      "dUserInfoResponse.ResultMapEntry\022\016\n\006resu" +
+      "lt\030\002 \001(\005\0320\n\016ResultMapEntry\022\013\n\003key\030\001 \001(\t\022" +
+      "\r\n\005value\030\002 \001(\t:\0028\001\"C\n\"QueryTMedicalRecor" +
+      "dUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientI" +
+      "d\030\002 \001(\t\"X\n!ListMedicalRecordUserInfoResp" +
+      "onse\0223\n\005items\030\001 \003(\0132$.data.medical.TMedi" +
+      "calRecordUserInfo2\245\005\n\034MedicalRecordUserI" +
+      "nfoService\022s\n\031GetTMedicalRecordUserInfo\022" +
+      "..data.medical.GetTMedicalRecordUserInfo" +
+      "Request\032$.data.medical.TMedicalRecordUse" +
+      "rInfo\"\000\022\207\001\n\034CreateTMedicalRecordUserInfo" +
+      "\0221.data.medical.CreateTMedicalRecordUser" +
+      "InfoRequest\0322.data.medical.CreateTMedica" +
+      "lRecordUserInfoResponse\"\000\022\207\001\n\034UpdateTMed" +
+      "icalRecordUserInfo\0221.data.medical.Update" +
+      "TMedicalRecordUserInfoRequest\0322.data.med" +
+      "ical.UpdateTMedicalRecordUserInfoRespons" +
+      "e\"\000\022\202\001\n\033QueryTMedicalRecordUserInfo\0220.da" +
+      "ta.medical.QueryTMedicalRecordUserInfoRe" +
+      "quest\032/.data.medical.ListMedicalRecordUs" +
+      "erInfoResponse\"\000\022w\n\013subUserInfo\022..data.m" +
+      "edical.GetTMedicalRecordUserInfoRequest\032" +
+      "2.data.medical.UpdateTMedicalRecordUserI" +
+      "nfoResponse\"\000(\0010\001B%\n\014data.medicalB\025Medic" +
+      "alRecordUserInfob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18015,12 +18015,12 @@ java.lang.String defaultValue) {
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor,
-        new java.lang.String[] { "Params", "Result", });
-    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor =
+        new java.lang.String[] { "ResultMap", "Result", });
+    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ResultMapEntry_descriptor =
       internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor.getNestedTypes().get(0);
-    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_fieldAccessorTable = new
+    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ResultMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor,
+        internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ResultMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
