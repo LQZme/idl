@@ -139,27 +139,27 @@ public final class MedicalRecordUserInfoServiceGrpc {
     return getQueryTMedicalRecordUserInfoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.weiRequest,
       data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> getSubUserInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "subUserInfo",
-      requestType = data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.class,
+      requestType = data.medical.MedicalRecordUserInfo.weiRequest.class,
       responseType = data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
-  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.weiRequest,
       data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> getSubUserInfoMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> getSubUserInfoMethod;
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.weiRequest, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> getSubUserInfoMethod;
     if ((getSubUserInfoMethod = MedicalRecordUserInfoServiceGrpc.getSubUserInfoMethod) == null) {
       synchronized (MedicalRecordUserInfoServiceGrpc.class) {
         if ((getSubUserInfoMethod = MedicalRecordUserInfoServiceGrpc.getSubUserInfoMethod) == null) {
           MedicalRecordUserInfoServiceGrpc.getSubUserInfoMethod = getSubUserInfoMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.weiRequest, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "subUserInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.getDefaultInstance()))
+                  data.medical.MedicalRecordUserInfo.weiRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordUserInfoServiceMethodDescriptorSupplier("subUserInfo"))
@@ -248,7 +248,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
 
     /**
      */
-    public io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest> subUserInfo(
+    public io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.weiRequest> subUserInfo(
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
       return io.grpc.stub.ServerCalls.asyncUnimplementedStreamingCall(getSubUserInfoMethod(), responseObserver);
     }
@@ -287,7 +287,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
             getSubUserInfoMethod(),
             io.grpc.stub.ServerCalls.asyncBidiStreamingCall(
               new MethodHandlers<
-                data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+                data.medical.MedicalRecordUserInfo.weiRequest,
                 data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse>(
                   this, METHODID_SUB_USER_INFO)))
           .build();
@@ -342,7 +342,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
 
     /**
      */
-    public io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest> subUserInfo(
+    public io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.weiRequest> subUserInfo(
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
       return io.grpc.stub.ClientCalls.asyncBidiStreamingCall(
           getChannel().newCall(getSubUserInfoMethod(), getCallOptions()), responseObserver);

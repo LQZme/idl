@@ -5721,6 +5721,796 @@ java.lang.String defaultValue) {
 
   }
 
+  public interface weiRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.weiRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    int getUserWeiMapCount();
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    boolean containsUserWeiMap(
+        java.lang.String key);
+    /**
+     * Use {@link #getUserWeiMapMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, java.lang.String>
+    getUserWeiMap();
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    java.util.Map<java.lang.String, java.lang.String>
+    getUserWeiMapMap();
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    /* nullable */
+java.lang.String getUserWeiMapOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue);
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    java.lang.String getUserWeiMapOrThrow(
+        java.lang.String key);
+  }
+  /**
+   * Protobuf type {@code data.medical.weiRequest}
+   */
+  public static final class weiRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.weiRequest)
+      weiRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use weiRequest.newBuilder() to construct.
+    private weiRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private weiRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new weiRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_weiRequest_descriptor;
+    }
+
+    @SuppressWarnings({"rawtypes"})
+    @java.lang.Override
+    protected com.google.protobuf.MapField internalGetMapField(
+        int number) {
+      switch (number) {
+        case 2:
+          return internalGetUserWeiMap();
+        default:
+          throw new RuntimeException(
+              "Invalid map field number: " + number);
+      }
+    }
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_weiRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordUserInfo.weiRequest.class, data.medical.MedicalRecordUserInfo.weiRequest.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int USERWEIMAP_FIELD_NUMBER = 2;
+    private static final class UserWeiMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.String, java.lang.String> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.String, java.lang.String>newDefaultInstance(
+                  data.medical.MedicalRecordUserInfo.internal_static_data_medical_weiRequest_UserWeiMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "",
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "");
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.String, java.lang.String> userWeiMap_;
+    private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+    internalGetUserWeiMap() {
+      if (userWeiMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            UserWeiMapDefaultEntryHolder.defaultEntry);
+      }
+      return userWeiMap_;
+    }
+    public int getUserWeiMapCount() {
+      return internalGetUserWeiMap().getMap().size();
+    }
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    @java.lang.Override
+    public boolean containsUserWeiMap(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      return internalGetUserWeiMap().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getUserWeiMapMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.String, java.lang.String> getUserWeiMap() {
+      return getUserWeiMapMap();
+    }
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.String, java.lang.String> getUserWeiMapMap() {
+      return internalGetUserWeiMap().getMap();
+    }
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+java.lang.String getUserWeiMapOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetUserWeiMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+     */
+    @java.lang.Override
+    public java.lang.String getUserWeiMapOrThrow(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetUserWeiMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      com.google.protobuf.GeneratedMessageV3
+        .serializeStringMapTo(
+          output,
+          internalGetUserWeiMap(),
+          UserWeiMapDefaultEntryHolder.defaultEntry,
+          2);
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
+           : internalGetUserWeiMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+        userWeiMap__ = UserWeiMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .build();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(2, userWeiMap__);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordUserInfo.weiRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordUserInfo.weiRequest other = (data.medical.MedicalRecordUserInfo.weiRequest) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!internalGetUserWeiMap().equals(
+          other.internalGetUserWeiMap())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      if (!internalGetUserWeiMap().getMap().isEmpty()) {
+        hash = (37 * hash) + USERWEIMAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetUserWeiMap().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.weiRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordUserInfo.weiRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.weiRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.weiRequest)
+        data.medical.MedicalRecordUserInfo.weiRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_weiRequest_descriptor;
+      }
+
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMapField(
+          int number) {
+        switch (number) {
+          case 2:
+            return internalGetUserWeiMap();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMutableMapField(
+          int number) {
+        switch (number) {
+          case 2:
+            return internalGetMutableUserWeiMap();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_weiRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordUserInfo.weiRequest.class, data.medical.MedicalRecordUserInfo.weiRequest.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordUserInfo.weiRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        internalGetMutableUserWeiMap().clear();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_weiRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.weiRequest getDefaultInstanceForType() {
+        return data.medical.MedicalRecordUserInfo.weiRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.weiRequest build() {
+        data.medical.MedicalRecordUserInfo.weiRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.weiRequest buildPartial() {
+        data.medical.MedicalRecordUserInfo.weiRequest result = new data.medical.MedicalRecordUserInfo.weiRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordUserInfo.weiRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.userWeiMap_ = internalGetUserWeiMap();
+          result.userWeiMap_.makeImmutable();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordUserInfo.weiRequest) {
+          return mergeFrom((data.medical.MedicalRecordUserInfo.weiRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordUserInfo.weiRequest other) {
+        if (other == data.medical.MedicalRecordUserInfo.weiRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        internalGetMutableUserWeiMap().mergeFrom(
+            other.internalGetUserWeiMap());
+        bitField0_ |= 0x00000002;
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+                userWeiMap__ = input.readMessage(
+                    UserWeiMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableUserWeiMap().getMutableMap().put(
+                    userWeiMap__.getKey(), userWeiMap__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.String, java.lang.String> userWeiMap_;
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetUserWeiMap() {
+        if (userWeiMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              UserWeiMapDefaultEntryHolder.defaultEntry);
+        }
+        return userWeiMap_;
+      }
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetMutableUserWeiMap() {
+        if (userWeiMap_ == null) {
+          userWeiMap_ = com.google.protobuf.MapField.newMapField(
+              UserWeiMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!userWeiMap_.isMutable()) {
+          userWeiMap_ = userWeiMap_.copy();
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return userWeiMap_;
+      }
+      public int getUserWeiMapCount() {
+        return internalGetUserWeiMap().getMap().size();
+      }
+      /**
+       * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+       */
+      @java.lang.Override
+      public boolean containsUserWeiMap(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        return internalGetUserWeiMap().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getUserWeiMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String> getUserWeiMap() {
+        return getUserWeiMapMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.String, java.lang.String> getUserWeiMapMap() {
+        return internalGetUserWeiMap().getMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+java.lang.String getUserWeiMapOrDefault(
+          java.lang.String key,
+          /* nullable */
+java.lang.String defaultValue) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetUserWeiMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+       */
+      @java.lang.Override
+      public java.lang.String getUserWeiMapOrThrow(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetUserWeiMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearUserWeiMap() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        internalGetMutableUserWeiMap().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+       */
+      public Builder removeUserWeiMap(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        internalGetMutableUserWeiMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String>
+          getMutableUserWeiMap() {
+        bitField0_ |= 0x00000002;
+        return internalGetMutableUserWeiMap().getMutableMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+       */
+      public Builder putUserWeiMap(
+          java.lang.String key,
+          java.lang.String value) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        if (value == null) { throw new NullPointerException("map value"); }
+        internalGetMutableUserWeiMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+      /**
+       * <code>map&lt;string, string&gt; userWeiMap = 2;</code>
+       */
+      public Builder putAllUserWeiMap(
+          java.util.Map<java.lang.String, java.lang.String> values) {
+        internalGetMutableUserWeiMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.weiRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.weiRequest)
+    private static final data.medical.MedicalRecordUserInfo.weiRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordUserInfo.weiRequest();
+    }
+
+    public static data.medical.MedicalRecordUserInfo.weiRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<weiRequest>
+        PARSER = new com.google.protobuf.AbstractParser<weiRequest>() {
+      @java.lang.Override
+      public weiRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<weiRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<weiRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.weiRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface CreateTMedicalRecordUserInfoRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.CreateTMedicalRecordUserInfoRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -17857,6 +18647,16 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_weiRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_weiRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_weiRequest_UserWeiMapEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_weiRequest_UserWeiMapEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -17916,65 +18716,68 @@ java.lang.String defaultValue) {
       "rInfoRequest\022\n\n\002id\030\001 \001(\003\022L\n\007userMap\030\002 \003(" +
       "\0132;.data.medical.GetTMedicalRecordUserIn" +
       "foRequest.UserMapEntry\032.\n\014UserMapEntry\022\013" +
-      "\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\204\005\n#Creat" +
-      "eTMedicalRecordUserInfoRequest\022\021\n\tpatien" +
-      "tId\030\001 \001(\t\022\022\n\nhealthCode\030\002 \001(\t\022\022\n\nidCardC" +
-      "ode\030\003 \001(\t\022\022\n\nidCardType\030\004 \001(\t\022\030\n\020healthC" +
-      "ardNumber\030\005 \001(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004n" +
-      "ame\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t" +
-      "\022\025\n\rmaritalStatus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022" +
-      "\022\n\nemployment\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t" +
-      "\022\024\n\014companyPhone\030\016 \001(\t\022\023\n\013addressType\030\017 " +
-      "\001(\t\022\020\n\010province\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006c" +
-      "ounty\030\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024" +
-      " \001(\t\022\023\n\013houseNumber\030\025 \001(\t\022\022\n\npostalCode\030" +
-      "\026 \001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n\014contactsName\030\030 \001" +
-      "(\t\022\025\n\rcontactsPhone\030\031 \001(\t\022\024\n\014archivesDat" +
-      "e\030\032 \001(\t\022\037\n\027medicalOrganizationCode\030\033 \001(\t" +
-      "\022\030\n\020archivesUserName\030\034 \001(\t\022\030\n\020outpatient" +
-      "Number\030\035 \001(\t\022\027\n\017inpatientNumber\030\036 \001(\t\"6\n" +
-      "$CreateTMedicalRecordUserInfoResponse\022\016\n" +
-      "\006result\030\001 \001(\005\"\220\005\n#UpdateTMedicalRecordUs" +
-      "erInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002" +
-      " \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\nidCardCode\030\004" +
-      " \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020healthCardNu" +
-      "mber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004name\030\010" +
-      " \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(\t\022\025\n\rm" +
-      "aritalStatus\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t\022\022\n\nem" +
-      "ployment\030\r \001(\t\022\023\n\013companyName\030\016 \001(\t\022\024\n\014c" +
-      "ompanyPhone\030\017 \001(\t\022\023\n\013addressType\030\020 \001(\t\022\020" +
-      "\n\010province\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006county" +
-      "\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030\025 \001(\t\022" +
-      "\023\n\013houseNumber\030\026 \001(\t\022\022\n\npostalCode\030\027 \001(\t" +
-      "\022\r\n\005phone\030\030 \001(\t\022\024\n\014contactsName\030\031 \001(\t\022\025\n" +
-      "\rcontactsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001" +
-      "(\t\022\037\n\027medicalOrganizationCode\030\034 \001(\t\022\030\n\020a" +
-      "rchivesUserName\030\035 \001(\t\022\030\n\020outpatientNumbe" +
-      "r\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 \001(\t\"6\n$Upda" +
-      "teTMedicalRecordUserInfoResponse\022\016\n\006resu" +
-      "lt\030\001 \001(\005\"C\n\"QueryTMedicalRecordUserInfoR" +
-      "equest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"X\n" +
-      "!ListMedicalRecordUserInfoResponse\0223\n\005it" +
-      "ems\030\001 \003(\0132$.data.medical.TMedicalRecordU" +
-      "serInfo2\245\005\n\034MedicalRecordUserInfoService" +
-      "\022s\n\031GetTMedicalRecordUserInfo\022..data.med" +
-      "ical.GetTMedicalRecordUserInfoRequest\032$." +
-      "data.medical.TMedicalRecordUserInfo\"\000\022\207\001" +
-      "\n\034CreateTMedicalRecordUserInfo\0221.data.me" +
-      "dical.CreateTMedicalRecordUserInfoReques" +
-      "t\0322.data.medical.CreateTMedicalRecordUse" +
-      "rInfoResponse\"\000\022\207\001\n\034UpdateTMedicalRecord" +
-      "UserInfo\0221.data.medical.UpdateTMedicalRe" +
-      "cordUserInfoRequest\0322.data.medical.Updat" +
-      "eTMedicalRecordUserInfoResponse\"\000\022\202\001\n\033Qu" +
-      "eryTMedicalRecordUserInfo\0220.data.medical" +
-      ".QueryTMedicalRecordUserInfoRequest\032/.da" +
-      "ta.medical.ListMedicalRecordUserInfoResp" +
-      "onse\"\000\022w\n\013subUserInfo\022..data.medical.Get" +
-      "TMedicalRecordUserInfoRequest\0322.data.med" +
-      "ical.UpdateTMedicalRecordUserInfoRespons" +
-      "e\"\000(\0010\001B%\n\014data.medicalB\025MedicalRecordUs" +
-      "erInfob\006proto3"
+      "\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\211\001\n\nweiRe" +
+      "quest\022\n\n\002id\030\001 \001(\003\022<\n\nuserWeiMap\030\002 \003(\0132(." +
+      "data.medical.weiRequest.UserWeiMapEntry\032" +
+      "1\n\017UserWeiMapEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value" +
+      "\030\002 \001(\t:\0028\001\"\204\005\n#CreateTMedicalRecordUserI" +
+      "nfoRequest\022\021\n\tpatientId\030\001 \001(\t\022\022\n\nhealthC" +
+      "ode\030\002 \001(\t\022\022\n\nidCardCode\030\003 \001(\t\022\022\n\nidCardT" +
+      "ype\030\004 \001(\t\022\030\n\020healthCardNumber\030\005 \001(\t\022\022\n\ni" +
+      "nsureType\030\006 \001(\t\022\014\n\004name\030\007 \001(\t\022\020\n\010birthda" +
+      "y\030\010 \001(\t\022\013\n\003sex\030\t \001(\t\022\025\n\rmaritalStatus\030\n " +
+      "\001(\t\022\016\n\006nation\030\013 \001(\t\022\022\n\nemployment\030\014 \001(\t\022" +
+      "\023\n\013companyName\030\r \001(\t\022\024\n\014companyPhone\030\016 \001" +
+      "(\t\022\023\n\013addressType\030\017 \001(\t\022\020\n\010province\030\020 \001(" +
+      "\t\022\014\n\004city\030\021 \001(\t\022\016\n\006county\030\022 \001(\t\022\017\n\007villa" +
+      "ge\030\023 \001(\t\022\016\n\006hamlet\030\024 \001(\t\022\023\n\013houseNumber\030" +
+      "\025 \001(\t\022\022\n\npostalCode\030\026 \001(\t\022\r\n\005phone\030\027 \001(\t" +
+      "\022\024\n\014contactsName\030\030 \001(\t\022\025\n\rcontactsPhone\030" +
+      "\031 \001(\t\022\024\n\014archivesDate\030\032 \001(\t\022\037\n\027medicalOr" +
+      "ganizationCode\030\033 \001(\t\022\030\n\020archivesUserName" +
+      "\030\034 \001(\t\022\030\n\020outpatientNumber\030\035 \001(\t\022\027\n\017inpa" +
+      "tientNumber\030\036 \001(\t\"6\n$CreateTMedicalRecor" +
+      "dUserInfoResponse\022\016\n\006result\030\001 \001(\005\"\220\005\n#Up" +
+      "dateTMedicalRecordUserInfoRequest\022\n\n\002id\030" +
+      "\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003" +
+      " \001(\t\022\022\n\nidCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005" +
+      " \001(\t\022\030\n\020healthCardNumber\030\006 \001(\t\022\022\n\ninsure" +
+      "Type\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001" +
+      "(\t\022\013\n\003sex\030\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016" +
+      "\n\006nation\030\014 \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013co" +
+      "mpanyName\030\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n" +
+      "\013addressType\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004" +
+      "city\030\022 \001(\t\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 " +
+      "\001(\t\022\016\n\006hamlet\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t" +
+      "\022\022\n\npostalCode\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014c" +
+      "ontactsName\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t" +
+      "\022\024\n\014archivesDate\030\033 \001(\t\022\037\n\027medicalOrganiz" +
+      "ationCode\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(" +
+      "\t\022\030\n\020outpatientNumber\030\036 \001(\t\022\027\n\017inpatient" +
+      "Number\030\037 \001(\t\"6\n$UpdateTMedicalRecordUser" +
+      "InfoResponse\022\016\n\006result\030\001 \001(\005\"C\n\"QueryTMe" +
+      "dicalRecordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021" +
+      "\n\tpatientId\030\002 \001(\t\"X\n!ListMedicalRecordUs" +
+      "erInfoResponse\0223\n\005items\030\001 \003(\0132$.data.med" +
+      "ical.TMedicalRecordUserInfo2\217\005\n\034MedicalR" +
+      "ecordUserInfoService\022s\n\031GetTMedicalRecor" +
+      "dUserInfo\022..data.medical.GetTMedicalReco" +
+      "rdUserInfoRequest\032$.data.medical.TMedica" +
+      "lRecordUserInfo\"\000\022\207\001\n\034CreateTMedicalReco" +
+      "rdUserInfo\0221.data.medical.CreateTMedical" +
+      "RecordUserInfoRequest\0322.data.medical.Cre" +
+      "ateTMedicalRecordUserInfoResponse\"\000\022\207\001\n\034" +
+      "UpdateTMedicalRecordUserInfo\0221.data.medi" +
+      "cal.UpdateTMedicalRecordUserInfoRequest\032" +
+      "2.data.medical.UpdateTMedicalRecordUserI" +
+      "nfoResponse\"\000\022\202\001\n\033QueryTMedicalRecordUse" +
+      "rInfo\0220.data.medical.QueryTMedicalRecord" +
+      "UserInfoRequest\032/.data.medical.ListMedic" +
+      "alRecordUserInfoResponse\"\000\022a\n\013subUserInf" +
+      "o\022\030.data.medical.weiRequest\0322.data.medic" +
+      "al.UpdateTMedicalRecordUserInfoResponse\"" +
+      "\000(\0010\001B%\n\014data.medicalB\025MedicalRecordUser" +
+      "Infob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17998,38 +18801,50 @@ java.lang.String defaultValue) {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTMedicalRecordUserInfoRequest_UserMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
-    internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor =
+    internal_static_data_medical_weiRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_data_medical_weiRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_weiRequest_descriptor,
+        new java.lang.String[] { "Id", "UserWeiMap", });
+    internal_static_data_medical_weiRequest_UserWeiMapEntry_descriptor =
+      internal_static_data_medical_weiRequest_descriptor.getNestedTypes().get(0);
+    internal_static_data_medical_weiRequest_UserWeiMapEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_weiRequest_UserWeiMapEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor,
         new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", });
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", });
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor,
