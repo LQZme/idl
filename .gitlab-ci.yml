@@ -42,12 +42,8 @@ build-job:
   except:
     - master
     - triggers
-#  rules:
-#    - if: $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME == ${IDL_CI_TOKEN_NAME}
-#      when: never
   allow_failure: false
   when: on_success
-
 
 
 push_maven:
