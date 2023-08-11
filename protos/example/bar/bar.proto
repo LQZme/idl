@@ -6,6 +6,8 @@ option go_package = "gitlab.yzygs.com/physician/idl/protos/example/bar";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "validate/validate.proto";
+
 service BarService {
   //获取 bar
   rpc GetBar(GetBarRequest) returns(Bar){
@@ -28,7 +30,7 @@ service BarService {
 
 message GetBarRequest {
   // @cTags: binding:"required"
-  int64 id = 1;//bar id
+  int64 id = 1[(validate.rules).int64.gt = 999];//bar id
 }
 
 message BarList{
@@ -39,4 +41,5 @@ message BarList{
 message Bar{
   int64 id = 1;//bar id
   string name = 2;//bar name
+  string email = 3 [(validate.rules).string.email = true];//bar name
 }

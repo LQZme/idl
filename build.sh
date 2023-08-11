@@ -14,19 +14,19 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
   DIR=$(dirname "${PROTOFILE}")
   DIR=${DIR#*/}
   DIR=$(dirname "${DIR}")
+  test "${DIR}" == . && DIR=""
   JAVA_CURRENT_OUT_DIR=${JAVA_OUT_DIR}/"${DIR}"
   echo java current out dir:"${JAVA_CURRENT_OUT_DIR}"
   mkdir -p "${JAVA_CURRENT_OUT_DIR}"
 
   protoc \
+    --proto_path=${PROTO_DIR} \
+    --proto_path=/usr/local/include \
     --java_out="${JAVA_CURRENT_OUT_DIR}" \
     --grpc-java_out="${JAVA_CURRENT_OUT_DIR}" \
-    --proto_path=${PROTO_DIR} \
-    --proto_path=/usr/local/include \
+    --grpc-java_opt=paths=source_relative \
     --go_out=${GO_OUT_DIR} \
     --go-grpc_out=${GO_OUT_DIR} \
-    --proto_path=${PROTO_DIR} \
-    --proto_path=/usr/local/include \
     --go_opt=paths=source_relative \
     --go-grpc_opt=paths=source_relative \
     --grpc-gateway_out ${GO_OUT_DIR} \
@@ -35,6 +35,9 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --grpc-gateway_opt generate_unbound_methods=true \
     --openapiv2_out ${OPENAPI_V2_OUT_DIR} \
     --openapiv2_opt logtostderr=true \
+    --validate_out="lang=go:./${GO_OUT_DIR}" \
+    --validate_out="lang=java:./${JAVA_CURRENT_OUT_DIR}" \
+    --validate_opt=paths=source_relative \
     "${PROTOFILE}"
 
   echo gen success
