@@ -251,7 +251,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public void getFoo(foo.FooOuterClass.GetFooRequest request,
@@ -260,6 +260,9 @@ public final class FooServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 Foo
+     * </pre>
      */
     public void setFoo(foo.FooOuterClass.Foo request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
@@ -370,7 +373,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public void getFoo(foo.FooOuterClass.GetFooRequest request,
@@ -380,6 +383,9 @@ public final class FooServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 Foo
+     * </pre>
      */
     public void setFoo(foo.FooOuterClass.Foo request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
@@ -448,7 +454,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public foo.FooOuterClass.Foo getFoo(foo.FooOuterClass.GetFooRequest request) {
@@ -457,6 +463,9 @@ public final class FooServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 Foo
+     * </pre>
      */
     public com.google.protobuf.Empty setFoo(foo.FooOuterClass.Foo request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -501,7 +510,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<foo.FooOuterClass.Foo> getFoo(
@@ -511,6 +520,9 @@ public final class FooServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 Foo
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> setFoo(
         foo.FooOuterClass.Foo request) {

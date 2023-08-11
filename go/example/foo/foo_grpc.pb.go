@@ -23,8 +23,9 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type FooServiceClient interface {
-	// GetFoo
+	// 获取 Foo
 	GetFoo(ctx context.Context, in *GetFooRequest, opts ...grpc.CallOption) (*Foo, error)
+	// 设置 Foo
 	SetFoo(ctx context.Context, in *Foo, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	GetFooList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FooList, error)
 	FooStreamServer(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (FooService_FooStreamServerClient, error)
@@ -168,8 +169,9 @@ func (x *fooServiceFooStreamServerAndClientClient) Recv() (*Foo, error) {
 // All implementations must embed UnimplementedFooServiceServer
 // for forward compatibility
 type FooServiceServer interface {
-	// GetFoo
+	// 获取 Foo
 	GetFoo(context.Context, *GetFooRequest) (*Foo, error)
+	// 设置 Foo
 	SetFoo(context.Context, *Foo) (*emptypb.Empty, error)
 	GetFooList(context.Context, *emptypb.Empty) (*FooList, error)
 	FooStreamServer(*emptypb.Empty, FooService_FooStreamServerServer) error

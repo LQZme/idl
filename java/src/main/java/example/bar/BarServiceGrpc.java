@@ -260,6 +260,9 @@ public final class BarServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 bar
+     * </pre>
      */
     public void setBar(bar.BarOuterClass.Bar request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
@@ -377,6 +380,9 @@ public final class BarServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 bar
+     * </pre>
      */
     public void setBar(bar.BarOuterClass.Bar request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
@@ -451,6 +457,9 @@ public final class BarServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 bar
+     * </pre>
      */
     public com.google.protobuf.Empty setBar(bar.BarOuterClass.Bar request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -502,6 +511,9 @@ public final class BarServiceGrpc {
     }
 
     /**
+     * <pre>
+     *设置 bar
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> setBar(
         bar.BarOuterClass.Bar request) {

@@ -2217,8 +2217,8 @@ public final class FooOuterClass {
       "f.Empty\032\010.foo.Foo0\001\0225\n\017FooStreamClient\022\010" +
       ".foo.Foo\032\026.google.protobuf.Empty(\001\0222\n\030Fo" +
       "oStreamServerAndClient\022\010.foo.Foo\032\010.foo.F" +
-      "oo(\0010\001B8Z6gitlab.yzygs.com/infrastructur" +
-      "e/idl/protos/example/foob\006proto3"
+      "oo(\0010\001B3Z1gitlab.yzygs.com/physician/idl" +
+      "/protos/example/foob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

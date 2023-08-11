@@ -6,6 +6,7 @@ build-job:
   stage: build
   image: harbor.yzygs.com/infrastructure/protoc:23.4-gateway
   script:
+    - env
     - cat .git/config
     - tree
     - git config --global user.name "${GITLAB_USER_NAME}"
@@ -40,9 +41,9 @@ build-job:
     - branches
   except:
     - master
+    - triggers
   allow_failure: false
   when: on_success
-
 
 
 push_maven:
@@ -53,5 +54,9 @@ push_maven:
     - mvn clean deploy -s settings.yml -DskipTests
   allow_failure: false
   when: on_success
+  interruptible: true
   only:
     - branches
+    - tags
+  except:
+    - triggers

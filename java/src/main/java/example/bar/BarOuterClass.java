@@ -2217,8 +2217,8 @@ public final class BarOuterClass {
       "buf.Empty\032\010.bar.Bar0\001\0225\n\017BarStreamClient" +
       "\022\010.bar.Bar\032\026.google.protobuf.Empty(\001\0222\n\030" +
       "BarStreamServerAndClient\022\010.bar.Bar\032\010.bar" +
-      ".Bar(\0010\001B8Z6gitlab.yzygs.com/infrastruct" +
-      "ure/idl/protos/example/barb\006proto3"
+      ".Bar(\0010\001B3Z1gitlab.yzygs.com/physician/i" +
+      "dl/protos/example/barb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
