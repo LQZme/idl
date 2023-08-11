@@ -47,12 +47,17 @@ service MedicalRecordUserInfoService {
   rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {}
   rpc UpdateTMedicalRecordUserInfo(UpdateTMedicalRecordUserInfoRequest) returns (UpdateTMedicalRecordUserInfoResponse) {}
   rpc QueryTMedicalRecordUserInfo(QueryTMedicalRecordUserInfoRequest) returns (ListMedicalRecordUserInfoResponse) {}
-  rpc subUserInfo (stream GetTMedicalRecordUserInfoRequest) returns (stream UpdateTMedicalRecordUserInfoResponse) {}
+  rpc subUserInfo (stream weiRequest) returns (stream UpdateTMedicalRecordUserInfoResponse) {}
 }
 
 message GetTMedicalRecordUserInfoRequest {
   int64 id = 1;
   map<string,string> userMap = 2;
+}
+
+message weiRequest {
+  int64 id = 1;
+  map<string,string> userWeiMap = 2;
 }
 
 message CreateTMedicalRecordUserInfoRequest {
