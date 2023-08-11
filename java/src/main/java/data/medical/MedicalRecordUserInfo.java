@@ -15650,7 +15650,41 @@ public final class MedicalRecordUserInfo {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 result = 1;</code>
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    int getParamsCount();
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    boolean containsParams(
+        java.lang.String key);
+    /**
+     * Use {@link #getParamsMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, java.lang.String>
+    getParams();
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    java.util.Map<java.lang.String, java.lang.String>
+    getParamsMap();
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    /* nullable */
+java.lang.String getParamsOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue);
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    java.lang.String getParamsOrThrow(
+        java.lang.String key);
+
+    /**
+     * <code>int32 result = 2;</code>
      * @return The result.
      */
     int getResult();
@@ -15682,6 +15716,18 @@ public final class MedicalRecordUserInfo {
       return data.medical.MedicalRecordUserInfo.internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor;
     }
 
+    @SuppressWarnings({"rawtypes"})
+    @java.lang.Override
+    protected com.google.protobuf.MapField internalGetMapField(
+        int number) {
+      switch (number) {
+        case 1:
+          return internalGetParams();
+        default:
+          throw new RuntimeException(
+              "Invalid map field number: " + number);
+      }
+    }
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
@@ -15690,10 +15736,89 @@ public final class MedicalRecordUserInfo {
               data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.class, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.Builder.class);
     }
 
-    public static final int RESULT_FIELD_NUMBER = 1;
+    public static final int PARAMS_FIELD_NUMBER = 1;
+    private static final class ParamsDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.String, java.lang.String> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.String, java.lang.String>newDefaultInstance(
+                  data.medical.MedicalRecordUserInfo.internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "",
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "");
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.String, java.lang.String> params_;
+    private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+    internalGetParams() {
+      if (params_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            ParamsDefaultEntryHolder.defaultEntry);
+      }
+      return params_;
+    }
+    public int getParamsCount() {
+      return internalGetParams().getMap().size();
+    }
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    @java.lang.Override
+    public boolean containsParams(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      return internalGetParams().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getParamsMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.String, java.lang.String> getParams() {
+      return getParamsMap();
+    }
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.String, java.lang.String> getParamsMap() {
+      return internalGetParams().getMap();
+    }
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+java.lang.String getParamsOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetParams().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;string, string&gt; params = 1;</code>
+     */
+    @java.lang.Override
+    public java.lang.String getParamsOrThrow(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetParams().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    public static final int RESULT_FIELD_NUMBER = 2;
     private int result_ = 0;
     /**
-     * <code>int32 result = 1;</code>
+     * <code>int32 result = 2;</code>
      * @return The result.
      */
     @java.lang.Override
@@ -15715,8 +15840,14 @@ public final class MedicalRecordUserInfo {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      com.google.protobuf.GeneratedMessageV3
+        .serializeStringMapTo(
+          output,
+          internalGetParams(),
+          ParamsDefaultEntryHolder.defaultEntry,
+          1);
       if (result_ != 0) {
-        output.writeInt32(1, result_);
+        output.writeInt32(2, result_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -15727,9 +15858,19 @@ public final class MedicalRecordUserInfo {
       if (size != -1) return size;
 
       size = 0;
+      for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
+           : internalGetParams().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+        params__ = ParamsDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .build();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(1, params__);
+      }
       if (result_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, result_);
+          .computeInt32Size(2, result_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15746,6 +15887,8 @@ public final class MedicalRecordUserInfo {
       }
       data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse other = (data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse) obj;
 
+      if (!internalGetParams().equals(
+          other.internalGetParams())) return false;
       if (getResult()
           != other.getResult()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -15759,6 +15902,10 @@ public final class MedicalRecordUserInfo {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (!internalGetParams().getMap().isEmpty()) {
+        hash = (37 * hash) + PARAMS_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetParams().hashCode();
+      }
       hash = (37 * hash) + RESULT_FIELD_NUMBER;
       hash = (53 * hash) + getResult();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -15870,6 +16017,28 @@ public final class MedicalRecordUserInfo {
         return data.medical.MedicalRecordUserInfo.internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor;
       }
 
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMapField(
+          int number) {
+        switch (number) {
+          case 1:
+            return internalGetParams();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMutableMapField(
+          int number) {
+        switch (number) {
+          case 1:
+            return internalGetMutableParams();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
@@ -15892,6 +16061,7 @@ public final class MedicalRecordUserInfo {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        internalGetMutableParams().clear();
         result_ = 0;
         return this;
       }
@@ -15927,6 +16097,10 @@ public final class MedicalRecordUserInfo {
       private void buildPartial0(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.params_ = internalGetParams();
+          result.params_.makeImmutable();
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.result_ = result_;
         }
       }
@@ -15975,6 +16149,9 @@ public final class MedicalRecordUserInfo {
 
       public Builder mergeFrom(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse other) {
         if (other == data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse.getDefaultInstance()) return this;
+        internalGetMutableParams().mergeFrom(
+            other.internalGetParams());
+        bitField0_ |= 0x00000001;
         if (other.getResult() != 0) {
           setResult(other.getResult());
         }
@@ -16004,11 +16181,20 @@ public final class MedicalRecordUserInfo {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                result_ = input.readInt32();
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+                params__ = input.readMessage(
+                    ParamsDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableParams().getMutableMap().put(
+                    params__.getKey(), params__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
+              case 16: {
+                result_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16026,9 +16212,136 @@ public final class MedicalRecordUserInfo {
       }
       private int bitField0_;
 
+      private com.google.protobuf.MapField<
+          java.lang.String, java.lang.String> params_;
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetParams() {
+        if (params_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              ParamsDefaultEntryHolder.defaultEntry);
+        }
+        return params_;
+      }
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetMutableParams() {
+        if (params_ == null) {
+          params_ = com.google.protobuf.MapField.newMapField(
+              ParamsDefaultEntryHolder.defaultEntry);
+        }
+        if (!params_.isMutable()) {
+          params_ = params_.copy();
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return params_;
+      }
+      public int getParamsCount() {
+        return internalGetParams().getMap().size();
+      }
+      /**
+       * <code>map&lt;string, string&gt; params = 1;</code>
+       */
+      @java.lang.Override
+      public boolean containsParams(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        return internalGetParams().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getParamsMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String> getParams() {
+        return getParamsMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; params = 1;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.String, java.lang.String> getParamsMap() {
+        return internalGetParams().getMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; params = 1;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+java.lang.String getParamsOrDefault(
+          java.lang.String key,
+          /* nullable */
+java.lang.String defaultValue) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetParams().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;string, string&gt; params = 1;</code>
+       */
+      @java.lang.Override
+      public java.lang.String getParamsOrThrow(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetParams().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearParams() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        internalGetMutableParams().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;string, string&gt; params = 1;</code>
+       */
+      public Builder removeParams(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        internalGetMutableParams().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String>
+          getMutableParams() {
+        bitField0_ |= 0x00000001;
+        return internalGetMutableParams().getMutableMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; params = 1;</code>
+       */
+      public Builder putParams(
+          java.lang.String key,
+          java.lang.String value) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        if (value == null) { throw new NullPointerException("map value"); }
+        internalGetMutableParams().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000001;
+        return this;
+      }
+      /**
+       * <code>map&lt;string, string&gt; params = 1;</code>
+       */
+      public Builder putAllParams(
+          java.util.Map<java.lang.String, java.lang.String> values) {
+        internalGetMutableParams().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000001;
+        return this;
+      }
+
       private int result_ ;
       /**
-       * <code>int32 result = 1;</code>
+       * <code>int32 result = 2;</code>
        * @return The result.
        */
       @java.lang.Override
@@ -16036,23 +16349,23 @@ public final class MedicalRecordUserInfo {
         return result_;
       }
       /**
-       * <code>int32 result = 1;</code>
+       * <code>int32 result = 2;</code>
        * @param value The result to set.
        * @return This builder for chaining.
        */
       public Builder setResult(int value) {
 
         result_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 result = 1;</code>
+       * <code>int32 result = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearResult() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         result_ = 0;
         onChanged();
         return this;
@@ -17559,6 +17872,11 @@ public final class MedicalRecordUserInfo {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -17629,31 +17947,34 @@ public final class MedicalRecordUserInfo {
       "tsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001(\t\022\037\n\027m" +
       "edicalOrganizationCode\030\034 \001(\t\022\030\n\020archives" +
       "UserName\030\035 \001(\t\022\030\n\020outpatientNumber\030\036 \001(\t" +
-      "\022\027\n\017inpatientNumber\030\037 \001(\t\"6\n$UpdateTMedi" +
-      "calRecordUserInfoResponse\022\016\n\006result\030\001 \001(" +
-      "\005\"C\n\"QueryTMedicalRecordUserInfoRequest\022" +
-      "\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"X\n!ListMe" +
-      "dicalRecordUserInfoResponse\0223\n\005items\030\001 \003" +
-      "(\0132$.data.medical.TMedicalRecordUserInfo" +
-      "2\245\005\n\034MedicalRecordUserInfoService\022s\n\031Get" +
-      "TMedicalRecordUserInfo\022..data.medical.Ge" +
-      "tTMedicalRecordUserInfoRequest\032$.data.me" +
-      "dical.TMedicalRecordUserInfo\"\000\022\207\001\n\034Creat" +
-      "eTMedicalRecordUserInfo\0221.data.medical.C" +
-      "reateTMedicalRecordUserInfoRequest\0322.dat" +
-      "a.medical.CreateTMedicalRecordUserInfoRe" +
-      "sponse\"\000\022\207\001\n\034UpdateTMedicalRecordUserInf" +
-      "o\0221.data.medical.UpdateTMedicalRecordUse" +
-      "rInfoRequest\0322.data.medical.UpdateTMedic" +
-      "alRecordUserInfoResponse\"\000\022\202\001\n\033QueryTMed" +
-      "icalRecordUserInfo\0220.data.medical.QueryT" +
-      "MedicalRecordUserInfoRequest\032/.data.medi" +
-      "cal.ListMedicalRecordUserInfoResponse\"\000\022" +
-      "w\n\013subUserInfo\022..data.medical.GetTMedica" +
-      "lRecordUserInfoRequest\0322.data.medical.Up" +
-      "dateTMedicalRecordUserInfoResponse\"\000(\0010\001" +
-      "B%\n\014data.medicalB\025MedicalRecordUserInfob" +
-      "\006proto3"
+      "\022\027\n\017inpatientNumber\030\037 \001(\t\"\265\001\n$UpdateTMed" +
+      "icalRecordUserInfoResponse\022N\n\006params\030\001 \003" +
+      "(\0132>.data.medical.UpdateTMedicalRecordUs" +
+      "erInfoResponse.ParamsEntry\022\016\n\006result\030\002 \001" +
+      "(\005\032-\n\013ParamsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030" +
+      "\002 \001(\t:\0028\001\"C\n\"QueryTMedicalRecordUserInfo" +
+      "Request\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"X" +
+      "\n!ListMedicalRecordUserInfoResponse\0223\n\005i" +
+      "tems\030\001 \003(\0132$.data.medical.TMedicalRecord" +
+      "UserInfo2\245\005\n\034MedicalRecordUserInfoServic" +
+      "e\022s\n\031GetTMedicalRecordUserInfo\022..data.me" +
+      "dical.GetTMedicalRecordUserInfoRequest\032$" +
+      ".data.medical.TMedicalRecordUserInfo\"\000\022\207" +
+      "\001\n\034CreateTMedicalRecordUserInfo\0221.data.m" +
+      "edical.CreateTMedicalRecordUserInfoReque" +
+      "st\0322.data.medical.CreateTMedicalRecordUs" +
+      "erInfoResponse\"\000\022\207\001\n\034UpdateTMedicalRecor" +
+      "dUserInfo\0221.data.medical.UpdateTMedicalR" +
+      "ecordUserInfoRequest\0322.data.medical.Upda" +
+      "teTMedicalRecordUserInfoResponse\"\000\022\202\001\n\033Q" +
+      "ueryTMedicalRecordUserInfo\0220.data.medica" +
+      "l.QueryTMedicalRecordUserInfoRequest\032/.d" +
+      "ata.medical.ListMedicalRecordUserInfoRes" +
+      "ponse\"\000\022w\n\013subUserInfo\022..data.medical.Ge" +
+      "tTMedicalRecordUserInfoRequest\0322.data.me" +
+      "dical.UpdateTMedicalRecordUserInfoRespon" +
+      "se\"\000(\0010\001B%\n\014data.medicalB\025MedicalRecordU" +
+      "serInfob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17694,7 +18015,13 @@ public final class MedicalRecordUserInfo {
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor,
-        new java.lang.String[] { "Result", });
+        new java.lang.String[] { "Params", "Result", });
+    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor =
+      internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor.getNestedTypes().get(0);
+    internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_ParamsEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
