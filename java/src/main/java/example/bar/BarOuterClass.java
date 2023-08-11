@@ -23,7 +23,7 @@ public final class BarOuterClass {
      * &#64;cTags: binding:"required"
      * </pre>
      *
-     * <code>int64 id = 1;</code>
+     * <code>int64 id = 1 [(.validate.rules) = { ... }</code>
      * @return The id.
      */
     long getId();
@@ -70,7 +70,7 @@ public final class BarOuterClass {
      * &#64;cTags: binding:"required"
      * </pre>
      *
-     * <code>int64 id = 1;</code>
+     * <code>int64 id = 1 [(.validate.rules) = { ... }</code>
      * @return The id.
      */
     @java.lang.Override
@@ -410,7 +410,7 @@ public final class BarOuterClass {
        * &#64;cTags: binding:"required"
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>int64 id = 1 [(.validate.rules) = { ... }</code>
        * @return The id.
        */
       @java.lang.Override
@@ -422,7 +422,7 @@ public final class BarOuterClass {
        * &#64;cTags: binding:"required"
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>int64 id = 1 [(.validate.rules) = { ... }</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -438,7 +438,7 @@ public final class BarOuterClass {
        * &#64;cTags: binding:"required"
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>int64 id = 1 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -1531,6 +1531,26 @@ public final class BarOuterClass {
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <pre>
+     *bar name
+     * </pre>
+     *
+     * <code>string email = 3 [(.validate.rules) = { ... }</code>
+     * @return The email.
+     */
+    java.lang.String getEmail();
+    /**
+     * <pre>
+     *bar name
+     * </pre>
+     *
+     * <code>string email = 3 [(.validate.rules) = { ... }</code>
+     * @return The bytes for email.
+     */
+    com.google.protobuf.ByteString
+        getEmailBytes();
   }
   /**
    * Protobuf type {@code bar.Bar}
@@ -1546,6 +1566,7 @@ public final class BarOuterClass {
     }
     private Bar() {
       name_ = "";
+      email_ = "";
     }
 
     @java.lang.Override
@@ -1630,6 +1651,53 @@ public final class BarOuterClass {
       }
     }
 
+    public static final int EMAIL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object email_ = "";
+    /**
+     * <pre>
+     *bar name
+     * </pre>
+     *
+     * <code>string email = 3 [(.validate.rules) = { ... }</code>
+     * @return The email.
+     */
+    @java.lang.Override
+    public java.lang.String getEmail() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        email_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *bar name
+     * </pre>
+     *
+     * <code>string email = 3 [(.validate.rules) = { ... }</code>
+     * @return The bytes for email.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEmailBytes() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        email_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1650,6 +1718,9 @@ public final class BarOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, email_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1665,6 +1736,9 @@ public final class BarOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, email_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1685,6 +1759,8 @@ public final class BarOuterClass {
           != other.getId()) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getEmail()
+          .equals(other.getEmail())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1701,6 +1777,8 @@ public final class BarOuterClass {
           getId());
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + EMAIL_FIELD_NUMBER;
+      hash = (53 * hash) + getEmail().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1834,6 +1912,7 @@ public final class BarOuterClass {
         bitField0_ = 0;
         id_ = 0L;
         name_ = "";
+        email_ = "";
         return this;
       }
 
@@ -1872,6 +1951,9 @@ public final class BarOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.email_ = email_;
         }
       }
 
@@ -1927,6 +2009,11 @@ public final class BarOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getEmail().isEmpty()) {
+          email_ = other.email_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1963,6 +2050,11 @@ public final class BarOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                email_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2115,6 +2207,98 @@ public final class BarOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object email_ = "";
+      /**
+       * <pre>
+       *bar name
+       * </pre>
+       *
+       * <code>string email = 3 [(.validate.rules) = { ... }</code>
+       * @return The email.
+       */
+      public java.lang.String getEmail() {
+        java.lang.Object ref = email_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          email_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *bar name
+       * </pre>
+       *
+       * <code>string email = 3 [(.validate.rules) = { ... }</code>
+       * @return The bytes for email.
+       */
+      public com.google.protobuf.ByteString
+          getEmailBytes() {
+        java.lang.Object ref = email_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          email_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *bar name
+       * </pre>
+       *
+       * <code>string email = 3 [(.validate.rules) = { ... }</code>
+       * @param value The email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmail(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        email_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *bar name
+       * </pre>
+       *
+       * <code>string email = 3 [(.validate.rules) = { ... }</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEmail() {
+        email_ = getDefaultInstance().getEmail();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *bar name
+       * </pre>
+       *
+       * <code>string email = 3 [(.validate.rules) = { ... }</code>
+       * @param value The bytes for email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmailBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        email_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -2205,26 +2389,29 @@ public final class BarOuterClass {
     java.lang.String[] descriptorData = {
       "\n\025example/bar/bar.proto\022\003bar\032\033google/pro" +
       "tobuf/empty.proto\032\034google/api/annotation" +
-      "s.proto\"\033\n\rGetBarRequest\022\n\n\002id\030\001 \001(\003\"1\n\007" +
-      "BarList\022\027\n\005items\030\001 \003(\0132\010.bar.Bar\022\r\n\005tota" +
-      "l\030\002 \001(\003\"\037\n\003Bar\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t" +
-      "2\355\002\n\nBarService\022?\n\006GetBar\022\022.bar.GetBarRe" +
-      "quest\032\010.bar.Bar\"\027\202\323\344\223\002\021\022\017/v1/example/bar" +
-      "\022F\n\006SetBar\022\010.bar.Bar\032\026.google.protobuf.E" +
-      "mpty\"\032\202\323\344\223\002\024\"\017/v1/example/bar:\001*\0224\n\nGetB" +
-      "arList\022\026.google.protobuf.Empty\032\014.bar.Bar" +
-      "List\"\000\0225\n\017BarStreamServer\022\026.google.proto" +
-      "buf.Empty\032\010.bar.Bar0\001\0225\n\017BarStreamClient" +
-      "\022\010.bar.Bar\032\026.google.protobuf.Empty(\001\0222\n\030" +
-      "BarStreamServerAndClient\022\010.bar.Bar\032\010.bar" +
-      ".Bar(\0010\001B3Z1gitlab.yzygs.com/physician/i" +
-      "dl/protos/example/barb\006proto3"
+      "s.proto\032\027validate/validate.proto\"%\n\rGetB" +
+      "arRequest\022\024\n\002id\030\001 \001(\003B\010\372B\005\"\003 \347\007\"1\n\007BarLi" +
+      "st\022\027\n\005items\030\001 \003(\0132\010.bar.Bar\022\r\n\005total\030\002 \001" +
+      "(\003\"7\n\003Bar\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\026\n\005e" +
+      "mail\030\003 \001(\tB\007\372B\004r\002`\0012\355\002\n\nBarService\022?\n\006Ge" +
+      "tBar\022\022.bar.GetBarRequest\032\010.bar.Bar\"\027\202\323\344\223" +
+      "\002\021\022\017/v1/example/bar\022F\n\006SetBar\022\010.bar.Bar\032" +
+      "\026.google.protobuf.Empty\"\032\202\323\344\223\002\024\"\017/v1/exa" +
+      "mple/bar:\001*\0224\n\nGetBarList\022\026.google.proto" +
+      "buf.Empty\032\014.bar.BarList\"\000\0225\n\017BarStreamSe" +
+      "rver\022\026.google.protobuf.Empty\032\010.bar.Bar0\001" +
+      "\0225\n\017BarStreamClient\022\010.bar.Bar\032\026.google.p" +
+      "rotobuf.Empty(\001\0222\n\030BarStreamServerAndCli" +
+      "ent\022\010.bar.Bar\032\010.bar.Bar(\0010\001B3Z1gitlab.yz" +
+      "ygs.com/physician/idl/protos/example/bar" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
+          io.envoyproxy.pgv.validate.Validate.getDescriptor(),
         });
     internal_static_bar_GetBarRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -2243,14 +2430,16 @@ public final class BarOuterClass {
     internal_static_bar_Bar_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_bar_Bar_descriptor,
-        new java.lang.String[] { "Id", "Name", });
+        new java.lang.String[] { "Id", "Name", "Email", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
+    registry.add(io.envoyproxy.pgv.validate.Validate.rules);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
+    io.envoyproxy.pgv.validate.Validate.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

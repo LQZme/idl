@@ -14,7 +14,8 @@ RUN go env -w GOPROXY="https://goproxy.cn,direct"  \
     && go install google.golang.org/protobuf/cmd/protoc-gen-go@v1.28 \
     && go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.2 \
     && go install github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-grpc-gateway@v2.16.2  \
-    && go install github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2@v2.16.2
+    && go install github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2@v2.16.2 \
+    && go install github.com/envoyproxy/protoc-gen-validate@v1.0.2
 
 FROM alpine:3.17
 
@@ -26,6 +27,7 @@ COPY --from=protoc-go /usr/bin/protoc-gen-go /usr/bin/
 COPY --from=protoc-go /usr/bin/protoc-gen-go-grpc /usr/bin/
 COPY --from=protoc-go /usr/bin/protoc-gen-openapiv2 /usr/bin/
 COPY --from=protoc-go /usr/bin/protoc-gen-grpc-gateway /usr/bin/
+COPY --from=protoc-go /usr/bin/protoc-gen-validate /usr/bin/
 
 RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.tuna.tsinghua.edu.cn/g' /etc/apk/repositories \
     && apk update \
