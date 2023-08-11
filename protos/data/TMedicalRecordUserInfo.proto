@@ -39,6 +39,7 @@ message TMedicalRecordUserInfo {
   string inpatientNumber = 31;
 }
 
+
 service MedicalRecordUserInfoService {
   rpc GetTMedicalRecordUserInfo(GetTMedicalRecordUserInfoRequest) returns (TMedicalRecordUserInfo) {}
   rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {}
