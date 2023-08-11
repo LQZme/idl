@@ -6,6 +6,7 @@ build-job:
   stage: build
   image: harbor.yzygs.com/infrastructure/protoc:23.4-gateway
   script:
+    - env
     - cat .git/config
     - tree
     - git config --global user.name "${GITLAB_USER_NAME}"
@@ -40,6 +41,10 @@ build-job:
     - branches
   except:
     - master
+    - triggers
+#  rules:
+#    - if: $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME == ${IDL_CI_TOKEN_NAME}
+#      when: never
   allow_failure: false
   when: on_success
 
@@ -56,3 +61,6 @@ push_maven:
   interruptible: true
   only:
     - branches
+    - tags
+  except:
+    - - triggers
