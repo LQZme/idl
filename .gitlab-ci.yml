@@ -53,5 +53,6 @@ push_maven:
     - mvn clean deploy -s settings.yml -DskipTests
   allow_failure: false
   when: on_success
+  interruptible: true
   only:
     - branches
