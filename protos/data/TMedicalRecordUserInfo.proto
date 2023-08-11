@@ -1,7 +1,6 @@
 syntax = "proto3";
 
 package data.medical;
-
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserInfo";
 
@@ -125,7 +124,9 @@ message UpdateTMedicalRecordUserInfoRequest {
 }
 
 message UpdateTMedicalRecordUserInfoResponse {
-  int32 result = 1;
+
+  map<string,string> params = 1;
+  int32 result = 2;
 }
 
 message QueryTMedicalRecordUserInfoRequest {
