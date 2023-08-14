@@ -1,0 +1,88 @@
+syntax = "proto3";
+
+package data.medical;
+
+option java_package = "data.medical";
+option java_outer_classname = "MedicalRecordUserHealthInfo";
+
+
+message TMedicalRecordUserHealthInfo {
+  int64 id = 1;
+  string patientId = 2;
+  string healthCardNumber = 3;
+  string aboCode = 4;
+  string rhCode = 5;
+  string diseaseHistory = 6;
+  string infectiousDiseaseHistory = 7;
+  string vaccinationHistory = 8;
+  string procedureHistory = 9;
+  string transfusionHistory = 10;
+  string allergyHistory = 11;
+  string personalHistory = 12;
+  string marriageHistory = 13;
+  string menstruationHistory = 14;
+  string familyHistory = 15;
+}
+
+service MedicalRecordUserHealthInfoService {
+  rpc GetTMedicalRecordUserHealthInfo(GetTMedicalRecordUserHealthInfoRequest) returns (TMedicalRecordUserHealthInfo) {}
+  rpc CreateTMedicalRecordUserHealthInfo(CreateTMedicalRecordUserHealthInfoRequest) returns (CreateTMedicalRecordUserHealthInfoResponse) {}
+  rpc UpdateTMedicalRecordUserHealthInfo(UpdateTMedicalRecordUserHealthInfoRequest) returns (UpdateTMedicalRecordUserHealthInfoResponse) {}
+  rpc QueryTMedicalRecordUserHealthInfo(QueryTMedicalRecordUserHealthInfoRequest) returns (ListMedicalRecordUserHealthInfoResponse) {}
+}
+
+message GetTMedicalRecordUserHealthInfoRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordUserHealthInfoRequest {
+  string patientId = 1;
+  string healthCardNumber = 2;
+  string aboCode = 3;
+  string rhCode = 4;
+  string diseaseHistory = 5;
+  string infectiousDiseaseHistory = 6;
+  string vaccinationHistory = 7;
+  string procedureHistory = 8;
+  string transfusionHistory = 9;
+  string allergyHistory = 10;
+  string personalHistory = 11;
+  string marriageHistory = 12;
+  string menstruationHistory = 13;
+  string familyHistory = 14;
+}
+
+message CreateTMedicalRecordUserHealthInfoResponse {
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordUserHealthInfoRequest {
+  int64 id = 1;
+  string patientId = 2;
+  string healthCardNumber = 3;
+  string aboCode = 4;
+  string rhCode = 5;
+  string diseaseHistory = 6;
+  string infectiousDiseaseHistory = 7;
+  string vaccinationHistory = 8;
+  string procedureHistory = 9;
+  string transfusionHistory = 10;
+  string allergyHistory = 11;
+  string personalHistory = 12;
+  string marriageHistory = 13;
+  string menstruationHistory = 14;
+  string familyHistory = 15;
+}
+
+message UpdateTMedicalRecordUserHealthInfoResponse {
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordUserHealthInfoRequest {
+  int64 id = 1;
+  string patientId = 2;
+}
+message ListMedicalRecordUserHealthInfoResponse {
+ repeated  TMedicalRecordUserHealthInfo items = 1;
+}
