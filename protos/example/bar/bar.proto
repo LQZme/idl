@@ -2,7 +2,9 @@ syntax = "proto3";
 
 package bar;
 
-option go_package = "gitlab.yzygs.com/physician/idl/protos/example/bar";
+option go_package = "gitlab.yzygs.com/physician/idl/go/example/bar";
+option java_package = "example.bar";
+option java_outer_classname = "BarOuterClass";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
@@ -12,25 +14,26 @@ service BarService {
   //获取 bar
   rpc GetBar(GetBarRequest) returns(Bar){
     option (google.api.http) = {
-      get: "/v1/example/bar"
+      get: "/v1/example/bar"//为service设置grpc gateway代理的http接口地址和method
     };
   };
   //设置 bar
   rpc SetBar(Bar) returns(google.protobuf.Empty){
     option (google.api.http) = {
-        post: "/v1/example/bar"
-        body: "*"
+        post: "/v1/example/bar"//为service设置grpc gateway代理的http接口地址和method
+        body: "*"//设置入参为全部body，对于form表单，可以指定为表单的某个项，一般是用不到的，因为都是json
      };
   };
-  rpc GetBarList(google.protobuf.Empty) returns(BarList){};//获取 bar 列表
+  //可以在方法上边编写注释，会生成进文档
+  rpc GetBarList(google.protobuf.Empty) returns(BarList){};//可以在方法后边编写注释，会生成进文档
   rpc BarStreamServer(google.protobuf.Empty) returns(stream Bar);//server bar stream //单向stream 由server端控制发送
   rpc BarStreamClient(stream Bar) returns(google.protobuf.Empty);//client bar stream //单向stream 由client端控制发送
   rpc BarStreamServerAndClient(stream Bar) returns(stream Bar);//client bar stream //双向stream server和client端可以全双工控制发送
 }
 
+//可以在message上边编写注释，会生成进文档
 message GetBarRequest {
-  // @cTags: binding:"required"
-  int64 id = 1[(validate.rules).int64.gt = 999];//bar id
+  int64 id = 1[(validate.rules).int64.gt = 999];//可以在message的field编写注释，会生成进文档，其中的validate可以定义grpc gateway的校验规则
 }
 
 message BarList{

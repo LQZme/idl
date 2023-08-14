@@ -15433,8 +15433,9 @@ public final class MedicalRecordUserHealthEvent {
       "althEvent\0227.data.medical.QueryTMedicalRe" +
       "cordUserHealthEventRequest\0326.data.medica" +
       "l.ListMedicalRecordUserHealthEventRespon" +
-      "se\"\000B,\n\014data.medicalB\034MedicalRecordUserH" +
-      "ealthEventb\006proto3"
+      "se\"\000BT\n\014data.medicalB\034MedicalRecordUserH" +
+      "ealthEventZ&gitlab.yzygs.com/physician/i" +
+      "dl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -7191,8 +7191,9 @@ public final class MedicalRecordUserMedicalExpense {
       "Expense\022:.data.medical.QueryTMedicalReco" +
       "rdUserMedicalExpenseRequest\0329.data.medic" +
       "al.ListMedicalRecordUserMedicalExpenseRe" +
-      "sponse\"\000B/\n\014data.medicalB\037MedicalRecordU" +
-      "serMedicalExpenseb\006proto3"
+      "sponse\"\000BW\n\014data.medicalB\037MedicalRecordU" +
+      "serMedicalExpenseZ&gitlab.yzygs.com/phys" +
+      "ician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

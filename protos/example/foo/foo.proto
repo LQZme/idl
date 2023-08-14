@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package foo;
 
-option go_package = "gitlab.yzygs.com/physician/idl/protos/example/foo";
+option go_package = "gitlab.yzygs.com/physician/idl/go/example/foo";
 
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";

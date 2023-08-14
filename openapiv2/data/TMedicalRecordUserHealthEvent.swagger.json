@@ -1,0 +1,163 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TMedicalRecordUserHealthEvent.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordUserHealthEventService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "medicalCreateTMedicalRecordUserHealthEventResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "medicalListMedicalRecordUserHealthEventResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTMedicalRecordUserHealthEvent"
+          }
+        }
+      }
+    },
+    "medicalTMedicalRecordUserHealthEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "patientId": {
+          "type": "string"
+        },
+        "healthCardNumber": {
+          "type": "string"
+        },
+        "medicalOrganizationCode": {
+          "type": "string"
+        },
+        "medicalDepartmentName": {
+          "type": "string"
+        },
+        "userType": {
+          "type": "string"
+        },
+        "outpatientNumber": {
+          "type": "string"
+        },
+        "inpatientNumber": {
+          "type": "string"
+        },
+        "diagnosisDate": {
+          "type": "string"
+        },
+        "hospitalizedDate": {
+          "type": "string"
+        },
+        "dischargeDate": {
+          "type": "string"
+        },
+        "sickenDate": {
+          "type": "string"
+        },
+        "westernMedicineCode": {
+          "type": "string"
+        },
+        "tmcDiseaseCode": {
+          "type": "string"
+        },
+        "tmcSymptomsCode": {
+          "type": "string"
+        },
+        "otherWesternMedicineCode": {
+          "type": "string"
+        },
+        "operationCode": {
+          "type": "string"
+        },
+        "drugName": {
+          "type": "string"
+        },
+        "drugUse": {
+          "type": "string"
+        },
+        "drugReactions": {
+          "type": "string"
+        },
+        "tcmCode": {
+          "type": "string"
+        },
+        "causeOfDeath": {
+          "type": "string"
+        },
+        "outcomeOfTheCondition": {
+          "type": "string"
+        },
+        "responsibleName": {
+          "type": "string"
+        },
+        "diagnosisContent": {
+          "type": "string"
+        },
+        "otherDisposals": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserHealthEventResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

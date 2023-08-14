@@ -2,9 +2,15 @@ syntax = "proto3";
 
 package data.medical;
 
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordOutpatientObserve";
 
+service MedicalRecordOutpatientObserveService {
+  rpc CreateTMedicalRecordOutpatientObserve(CreateTMedicalRecordOutpatientObserveRequest) returns (CreateTMedicalRecordOutpatientObserveResponse) {};
+  rpc UpdateTMedicalRecordOutpatientObserve(UpdateTMedicalRecordOutpatientObserveRequest) returns (UpdateTMedicalRecordOutpatientObserveResponse) {};
+  rpc QueryTMedicalRecordOutpatientObserve(QueryTMedicalRecordOutpatientObserveRequest) returns (ListMedicalRecordOutpatientObserveResponse) {};
+}
 
 message TMedicalRecordOutpatientObserve {
   int64 id = 1;
@@ -69,13 +75,6 @@ message TMedicalRecordOutpatientObserve {
   string diseaseRecord = 60;
   string rescueRecords = 61;
   string operationMethod = 62;
-}
-
-service MedicalRecordOutpatientObserveService {
-  rpc GetTMedicalRecordOutpatientObserve(GetTMedicalRecordOutpatientObserveRequest) returns (TMedicalRecordOutpatientObserve) {}
-  rpc CreateTMedicalRecordOutpatientObserve(CreateTMedicalRecordOutpatientObserveRequest) returns (CreateTMedicalRecordOutpatientObserveResponse) {}
-  rpc UpdateTMedicalRecordOutpatientObserve(UpdateTMedicalRecordOutpatientObserveRequest) returns (UpdateTMedicalRecordOutpatientObserveResponse) {}
-  rpc QueryTMedicalRecordOutpatientObserve(QueryTMedicalRecordOutpatientObserveRequest) returns (ListMedicalRecordOutpatientObserveResponse) {}
 }
 
 message GetTMedicalRecordOutpatientObserveRequest {

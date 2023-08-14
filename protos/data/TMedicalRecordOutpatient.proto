@@ -2,9 +2,36 @@ syntax = "proto3";
 
 package data.medical;
 
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordOutpatient";
 
+import "google/api/annotations.proto";
+
+service MedicalRecordOutpatientService {
+  rpc GetTMedicalRecordOutpatient(GetTMedicalRecordOutpatientRequest) returns (TMedicalRecordOutpatient) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/out_patient/{id}"
+    };
+  };
+  rpc CreateTMedicalRecordOutpatient(CreateTMedicalRecordOutpatientRequest) returns (CreateTMedicalRecordOutpatientResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/out_patient"
+      body: "*"
+    };
+  };
+  rpc UpdateTMedicalRecordOutpatient(UpdateTMedicalRecordOutpatientRequest) returns (UpdateTMedicalRecordOutpatientResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/out_patient"
+      body: "*"
+    };
+  };
+  rpc QueryTMedicalRecordOutpatient(QueryTMedicalRecordOutpatientRequest) returns (ListMedicalRecordOutpatientResponse) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/out_patient"
+    };
+  };
+}
 
 message TMedicalRecordOutpatient {
   int64 id = 1;
@@ -56,13 +83,6 @@ message TMedicalRecordOutpatient {
   string physicalExamination = 47;
   string observations = 48;
   string auxiliaryInspectionResult = 49;
-}
-
-service MedicalRecordOutpatientService {
-  rpc GetTMedicalRecordOutpatient(GetTMedicalRecordOutpatientRequest) returns (TMedicalRecordOutpatient) {}
-  rpc CreateTMedicalRecordOutpatient(CreateTMedicalRecordOutpatientRequest) returns (CreateTMedicalRecordOutpatientResponse) {}
-  rpc UpdateTMedicalRecordOutpatient(UpdateTMedicalRecordOutpatientRequest) returns (UpdateTMedicalRecordOutpatientResponse) {}
-  rpc QueryTMedicalRecordOutpatient(QueryTMedicalRecordOutpatientRequest) returns (ListMedicalRecordOutpatientResponse) {}
 }
 
 message GetTMedicalRecordOutpatientRequest {

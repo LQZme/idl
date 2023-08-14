@@ -1,0 +1,508 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TMedicalRecordUserInfo.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordUserInfoService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/medical/record/user/info": {
+      "get": {
+        "operationId": "MedicalRecordUserInfoService_QueryTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListMedicalRecordUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "patientId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      },
+      "post": {
+        "operationId": "MedicalRecordUserInfoService_CreateTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      },
+      "put": {
+        "operationId": "MedicalRecordUserInfoService_UpdateTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      }
+    },
+    "/v1/medical/record/user/info/{id}": {
+      "get": {
+        "operationId": "MedicalRecordUserInfoService_GetTMedicalRecordUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "userMap",
+            "description": "This is a request variable of the map type. The query format is \"map_name[key]=value\", e.g. If the map name is Age, the key type is string, and the value type is integer, the query parameter is expressed as Age[\"bob\"]=18",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalCreateTMedicalRecordUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "patientId": {
+          "type": "string"
+        },
+        "healthCode": {
+          "type": "string"
+        },
+        "idCardCode": {
+          "type": "string"
+        },
+        "idCardType": {
+          "type": "string"
+        },
+        "healthCardNumber": {
+          "type": "string"
+        },
+        "insureType": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "birthday": {
+          "type": "string"
+        },
+        "sex": {
+          "type": "string"
+        },
+        "maritalStatus": {
+          "type": "string"
+        },
+        "nation": {
+          "type": "string"
+        },
+        "employment": {
+          "type": "string"
+        },
+        "companyName": {
+          "type": "string"
+        },
+        "companyPhone": {
+          "type": "string"
+        },
+        "addressType": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "village": {
+          "type": "string"
+        },
+        "hamlet": {
+          "type": "string"
+        },
+        "houseNumber": {
+          "type": "string"
+        },
+        "postalCode": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "contactsName": {
+          "type": "string"
+        },
+        "contactsPhone": {
+          "type": "string"
+        },
+        "archivesDate": {
+          "type": "string"
+        },
+        "medicalOrganizationCode": {
+          "type": "string"
+        },
+        "archivesUserName": {
+          "type": "string"
+        },
+        "outpatientNumber": {
+          "type": "string"
+        },
+        "inpatientNumber": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalCreateTMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "medicalListMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+          }
+        }
+      }
+    },
+    "medicalTMedicalRecordUserInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "patientId": {
+          "type": "string"
+        },
+        "healthCode": {
+          "type": "string"
+        },
+        "idCardCode": {
+          "type": "string"
+        },
+        "idCardType": {
+          "type": "string"
+        },
+        "healthCardNumber": {
+          "type": "string"
+        },
+        "insureType": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "birthday": {
+          "type": "string"
+        },
+        "sex": {
+          "type": "string"
+        },
+        "maritalStatus": {
+          "type": "string"
+        },
+        "nation": {
+          "type": "string"
+        },
+        "employment": {
+          "type": "string"
+        },
+        "companyName": {
+          "type": "string"
+        },
+        "companyPhone": {
+          "type": "string"
+        },
+        "addressType": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "village": {
+          "type": "string"
+        },
+        "hamlet": {
+          "type": "string"
+        },
+        "houseNumber": {
+          "type": "string"
+        },
+        "postalCode": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "contactsName": {
+          "type": "string"
+        },
+        "contactsPhone": {
+          "type": "string"
+        },
+        "archivesDate": {
+          "type": "string"
+        },
+        "medicalOrganizationCode": {
+          "type": "string"
+        },
+        "archivesUserName": {
+          "type": "string"
+        },
+        "outpatientNumber": {
+          "type": "string"
+        },
+        "inpatientNumber": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "patientId": {
+          "type": "string"
+        },
+        "healthCode": {
+          "type": "string"
+        },
+        "idCardCode": {
+          "type": "string"
+        },
+        "idCardType": {
+          "type": "string"
+        },
+        "healthCardNumber": {
+          "type": "string"
+        },
+        "insureType": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "birthday": {
+          "type": "string"
+        },
+        "sex": {
+          "type": "string"
+        },
+        "maritalStatus": {
+          "type": "string"
+        },
+        "nation": {
+          "type": "string"
+        },
+        "employment": {
+          "type": "string"
+        },
+        "companyName": {
+          "type": "string"
+        },
+        "companyPhone": {
+          "type": "string"
+        },
+        "addressType": {
+          "type": "string"
+        },
+        "province": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "village": {
+          "type": "string"
+        },
+        "hamlet": {
+          "type": "string"
+        },
+        "houseNumber": {
+          "type": "string"
+        },
+        "postalCode": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "contactsName": {
+          "type": "string"
+        },
+        "contactsPhone": {
+          "type": "string"
+        },
+        "archivesDate": {
+          "type": "string"
+        },
+        "medicalOrganizationCode": {
+          "type": "string"
+        },
+        "archivesUserName": {
+          "type": "string"
+        },
+        "outpatientNumber": {
+          "type": "string"
+        },
+        "inpatientNumber": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

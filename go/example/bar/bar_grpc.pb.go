@@ -27,6 +27,7 @@ type BarServiceClient interface {
 	GetBar(ctx context.Context, in *GetBarRequest, opts ...grpc.CallOption) (*Bar, error)
 	// 设置 bar
 	SetBar(ctx context.Context, in *Bar, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 可以在方法上边编写注释，会生成进文档
 	GetBarList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*BarList, error)
 	BarStreamServer(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (BarService_BarStreamServerClient, error)
 	BarStreamClient(ctx context.Context, opts ...grpc.CallOption) (BarService_BarStreamClientClient, error)
@@ -173,6 +174,7 @@ type BarServiceServer interface {
 	GetBar(context.Context, *GetBarRequest) (*Bar, error)
 	// 设置 bar
 	SetBar(context.Context, *Bar) (*emptypb.Empty, error)
+	// 可以在方法上边编写注释，会生成进文档
 	GetBarList(context.Context, *emptypb.Empty) (*BarList, error)
 	BarStreamServer(*emptypb.Empty, BarService_BarStreamServerServer) error
 	BarStreamClient(BarService_BarStreamClientServer) error

@@ -2,9 +2,16 @@ syntax = "proto3";
 
 package data.medical;
 
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserHealthInfo";
 
+service MedicalRecordUserHealthInfoService {
+  rpc GetTMedicalRecordUserHealthInfo(GetTMedicalRecordUserHealthInfoRequest) returns (TMedicalRecordUserHealthInfo) {}
+  rpc CreateTMedicalRecordUserHealthInfo(CreateTMedicalRecordUserHealthInfoRequest) returns (CreateTMedicalRecordUserHealthInfoResponse) {}
+  rpc UpdateTMedicalRecordUserHealthInfo(UpdateTMedicalRecordUserHealthInfoRequest) returns (UpdateTMedicalRecordUserHealthInfoResponse) {}
+  rpc QueryTMedicalRecordUserHealthInfo(QueryTMedicalRecordUserHealthInfoRequest) returns (ListMedicalRecordUserHealthInfoResponse) {}
+}
 
 message TMedicalRecordUserHealthInfo {
   int64 id = 1;
@@ -22,13 +29,6 @@ message TMedicalRecordUserHealthInfo {
   string marriageHistory = 13;
   string menstruationHistory = 14;
   string familyHistory = 15;
-}
-
-service MedicalRecordUserHealthInfoService {
-  rpc GetTMedicalRecordUserHealthInfo(GetTMedicalRecordUserHealthInfoRequest) returns (TMedicalRecordUserHealthInfo) {}
-  rpc CreateTMedicalRecordUserHealthInfo(CreateTMedicalRecordUserHealthInfoRequest) returns (CreateTMedicalRecordUserHealthInfoResponse) {}
-  rpc UpdateTMedicalRecordUserHealthInfo(UpdateTMedicalRecordUserHealthInfoRequest) returns (UpdateTMedicalRecordUserHealthInfoResponse) {}
-  rpc QueryTMedicalRecordUserHealthInfo(QueryTMedicalRecordUserHealthInfoRequest) returns (ListMedicalRecordUserHealthInfoResponse) {}
 }
 
 message GetTMedicalRecordUserHealthInfoRequest {
