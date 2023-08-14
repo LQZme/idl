@@ -37,7 +37,7 @@
         "parameters": [
           {
             "name": "id",
-            "description": "@cTags: binding:\"required\"\n\nbar id",
+            "description": "可以在message的field编写注释，会生成进文档，其中的validate可以定义grpc gateway的校验规则",
             "in": "query",
             "required": false,
             "type": "string",

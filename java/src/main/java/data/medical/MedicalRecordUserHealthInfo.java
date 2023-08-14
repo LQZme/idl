@@ -10528,8 +10528,9 @@ public final class MedicalRecordUserHealthInfo {
       "\001\n!QueryTMedicalRecordUserHealthInfo\0226.d" +
       "ata.medical.QueryTMedicalRecordUserHealt" +
       "hInfoRequest\0325.data.medical.ListMedicalR" +
-      "ecordUserHealthInfoResponse\"\000B+\n\014data.me" +
-      "dicalB\033MedicalRecordUserHealthInfob\006prot" +
+      "ecordUserHealthInfoResponse\"\000BS\n\014data.me" +
+      "dicalB\033MedicalRecordUserHealthInfoZ&gitl" +
+      "ab.yzygs.com/physician/idl/go/datab\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,275 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TMedicalRecordOutpatientObserve.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordOutpatientObserveService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "medicalCreateTMedicalRecordOutpatientObserveResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "medicalListMedicalRecordOutpatientObserveResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTMedicalRecordOutpatientObserve"
+          }
+        }
+      }
+    },
+    "medicalTMedicalRecordOutpatientObserve": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "outpatientNumber": {
+          "type": "string"
+        },
+        "medicalDepartmentName": {
+          "type": "string"
+        },
+        "medicalDepartmentId": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "userName": {
+          "type": "string"
+        },
+        "userId": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "sex": {
+          "type": "string"
+        },
+        "birthday": {
+          "type": "string"
+        },
+        "ageYear": {
+          "type": "string"
+        },
+        "ageMonth": {
+          "type": "string"
+        },
+        "isAllergic": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "diagnosisDate": {
+          "type": "string"
+        },
+        "isFirst": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "observeDate": {
+          "type": "string"
+        },
+        "appeal": {
+          "type": "string"
+        },
+        "medicalOrganizationCode": {
+          "type": "string"
+        },
+        "auxiliaryInspectionItems": {
+          "type": "string"
+        },
+        "firstWesternMedicineCode": {
+          "type": "string"
+        },
+        "firstWesternMedicineName": {
+          "type": "string"
+        },
+        "firstTmcDiseaseCode": {
+          "type": "string"
+        },
+        "firstTmcDiseaseName": {
+          "type": "string"
+        },
+        "firstTmcSymptomsCode": {
+          "type": "string"
+        },
+        "firstTmcSymptomsName": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        },
+        "projectAdviceCode": {
+          "type": "string"
+        },
+        "projectAdviceContent": {
+          "type": "string"
+        },
+        "projectAdviceRemark": {
+          "type": "string"
+        },
+        "adviceDepartmentName": {
+          "type": "string"
+        },
+        "adviceDepartmentUserName": {
+          "type": "string"
+        },
+        "adviceDepartmentDate": {
+          "type": "string"
+        },
+        "adviceDepartmentExamineUserName": {
+          "type": "string"
+        },
+        "adviceDepartmentExamineDate": {
+          "type": "string"
+        },
+        "executeDepartmentName": {
+          "type": "string"
+        },
+        "executeDepartmentExamineUserName": {
+          "type": "string"
+        },
+        "executeDepartmentExamineDate": {
+          "type": "string"
+        },
+        "adviceStatus": {
+          "type": "string"
+        },
+        "cancelAdviceSignature": {
+          "type": "string"
+        },
+        "cancelAdviceDate": {
+          "type": "string"
+        },
+        "electronicNumber": {
+          "type": "string"
+        },
+        "responsibleName": {
+          "type": "string"
+        },
+        "rescueStartDate": {
+          "type": "string"
+        },
+        "rescueEndDate": {
+          "type": "string"
+        },
+        "operationName": {
+          "type": "string"
+        },
+        "operationCode": {
+          "type": "string"
+        },
+        "operationPositionName": {
+          "type": "string"
+        },
+        "interventionalMaterialsName": {
+          "type": "string"
+        },
+        "operationCount": {
+          "type": "string"
+        },
+        "recordDate": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "technicalPositionCode": {
+          "type": "string"
+        },
+        "userDestination": {
+          "type": "string"
+        },
+        "personnel": {
+          "type": "string"
+        },
+        "allergicContent": {
+          "type": "string"
+        },
+        "medicalHistory": {
+          "type": "string"
+        },
+        "pastHistory": {
+          "type": "string"
+        },
+        "physicalExamination": {
+          "type": "string"
+        },
+        "observations": {
+          "type": "string"
+        },
+        "auxiliaryInspectionResult": {
+          "type": "string"
+        },
+        "diseaseRecord": {
+          "type": "string"
+        },
+        "rescueRecords": {
+          "type": "string"
+        },
+        "operationMethod": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordOutpatientObserveResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,9 +1,37 @@
 syntax = "proto3";
 
 package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserInfo";
+import "google/api/annotations.proto";
 
+service MedicalRecordUserInfoService {
+  rpc GetTMedicalRecordUserInfo(GetTMedicalRecordUserInfoRequest) returns (TMedicalRecordUserInfo) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/user/info/{id}"
+    };
+  };
+  rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/user/info"
+      body: "*"
+    };
+  };
+  rpc UpdateTMedicalRecordUserInfo(UpdateTMedicalRecordUserInfoRequest) returns (UpdateTMedicalRecordUserInfoResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/user/info"
+      body: "*"
+    };
+  };
+  rpc QueryTMedicalRecordUserInfo(QueryTMedicalRecordUserInfoRequest) returns (ListMedicalRecordUserInfoResponse) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/user/info"
+    };
+  };
+  rpc subUserInfo (stream weiRequest) returns (stream UpdateTMedicalRecordUserInfoResponse) {};
+}
 
 message TMedicalRecordUserInfo {
   int64 id = 1;
@@ -37,17 +65,6 @@ message TMedicalRecordUserInfo {
   string archivesUserName = 29;
   string outpatientNumber = 30;
   string inpatientNumber = 31;
-}
-
-
-
-
-service MedicalRecordUserInfoService {
-  rpc GetTMedicalRecordUserInfo(GetTMedicalRecordUserInfoRequest) returns (TMedicalRecordUserInfo) {}
-  rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {}
-  rpc UpdateTMedicalRecordUserInfo(UpdateTMedicalRecordUserInfoRequest) returns (UpdateTMedicalRecordUserInfoResponse) {}
-  rpc QueryTMedicalRecordUserInfo(QueryTMedicalRecordUserInfoRequest) returns (ListMedicalRecordUserInfoResponse) {}
-  rpc subUserInfo (stream weiRequest) returns (stream UpdateTMedicalRecordUserInfoResponse) {}
 }
 
 message GetTMedicalRecordUserInfoRequest {

@@ -30584,25 +30584,22 @@ public final class MedicalRecordOutpatientObserve {
       "atientId\030\002 \001(\t\"j\n*ListMedicalRecordOutpa" +
       "tientObserveResponse\022<\n\005items\030\001 \003(\0132-.da" +
       "ta.medical.TMedicalRecordOutpatientObser" +
-      "ve2\242\005\n%MedicalRecordOutpatientObserveSer" +
-      "vice\022\216\001\n\"GetTMedicalRecordOutpatientObse" +
-      "rve\0227.data.medical.GetTMedicalRecordOutp" +
-      "atientObserveRequest\032-.data.medical.TMed" +
-      "icalRecordOutpatientObserve\"\000\022\242\001\n%Create" +
-      "TMedicalRecordOutpatientObserve\022:.data.m" +
-      "edical.CreateTMedicalRecordOutpatientObs" +
-      "erveRequest\032;.data.medical.CreateTMedica" +
-      "lRecordOutpatientObserveResponse\"\000\022\242\001\n%U" +
-      "pdateTMedicalRecordOutpatientObserve\022:.d" +
-      "ata.medical.UpdateTMedicalRecordOutpatie" +
-      "ntObserveRequest\032;.data.medical.UpdateTM" +
-      "edicalRecordOutpatientObserveResponse\"\000\022" +
-      "\235\001\n$QueryTMedicalRecordOutpatientObserve" +
-      "\0229.data.medical.QueryTMedicalRecordOutpa" +
-      "tientObserveRequest\0328.data.medical.ListM" +
-      "edicalRecordOutpatientObserveResponse\"\000B" +
-      ".\n\014data.medicalB\036MedicalRecordOutpatient" +
-      "Observeb\006proto3"
+      "ve2\221\004\n%MedicalRecordOutpatientObserveSer" +
+      "vice\022\242\001\n%CreateTMedicalRecordOutpatientO" +
+      "bserve\022:.data.medical.CreateTMedicalReco" +
+      "rdOutpatientObserveRequest\032;.data.medica" +
+      "l.CreateTMedicalRecordOutpatientObserveR" +
+      "esponse\"\000\022\242\001\n%UpdateTMedicalRecordOutpat" +
+      "ientObserve\022:.data.medical.UpdateTMedica" +
+      "lRecordOutpatientObserveRequest\032;.data.m" +
+      "edical.UpdateTMedicalRecordOutpatientObs" +
+      "erveResponse\"\000\022\235\001\n$QueryTMedicalRecordOu" +
+      "tpatientObserve\0229.data.medical.QueryTMed" +
+      "icalRecordOutpatientObserveRequest\0328.dat" +
+      "a.medical.ListMedicalRecordOutpatientObs" +
+      "erveResponse\"\000BV\n\014data.medicalB\036MedicalR" +
+      "ecordOutpatientObserveZ&gitlab.yzygs.com" +
+      "/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

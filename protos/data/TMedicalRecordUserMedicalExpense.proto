@@ -2,9 +2,17 @@ syntax = "proto3";
 
 package data.medical;
 
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserMedicalExpense";
 
+service MedicalRecordUserMedicalExpenseService {
+  rpc GetTMedicalRecordUserMedicalExpense(GetTMedicalRecordUserMedicalExpenseRequest) returns (TMedicalRecordUserMedicalExpense) {}
+  rpc CreateTMedicalRecordUserMedicalExpense(CreateTMedicalRecordUserMedicalExpenseRequest) returns (CreateTMedicalRecordUserMedicalExpenseResponse) {}
+  rpc UpdateTMedicalRecordUserMedicalExpense(UpdateTMedicalRecordUserMedicalExpenseRequest) returns (UpdateTMedicalRecordUserMedicalExpenseResponse) {}
+  rpc QueryTMedicalRecordUserMedicalExpense(QueryTMedicalRecordUserMedicalExpenseRequest) returns (ListMedicalRecordUserMedicalExpenseResponse) {}
+}
 
 message TMedicalRecordUserMedicalExpense {
   int64 id = 1;
@@ -16,13 +24,6 @@ message TMedicalRecordUserMedicalExpense {
   double outpatientExpenses = 7;
   double hospitalizationExpenses = 8;
   double personalExpenses = 9;
-}
-
-service MedicalRecordUserMedicalExpenseService {
-  rpc GetTMedicalRecordUserMedicalExpense(GetTMedicalRecordUserMedicalExpenseRequest) returns (TMedicalRecordUserMedicalExpense) {}
-  rpc CreateTMedicalRecordUserMedicalExpense(CreateTMedicalRecordUserMedicalExpenseRequest) returns (CreateTMedicalRecordUserMedicalExpenseResponse) {}
-  rpc UpdateTMedicalRecordUserMedicalExpense(UpdateTMedicalRecordUserMedicalExpenseRequest) returns (UpdateTMedicalRecordUserMedicalExpenseResponse) {}
-  rpc QueryTMedicalRecordUserMedicalExpense(QueryTMedicalRecordUserMedicalExpenseRequest) returns (ListMedicalRecordUserMedicalExpenseResponse) {}
 }
 
 message GetTMedicalRecordUserMedicalExpenseRequest {
