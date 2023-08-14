@@ -25,6 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 type BarServiceClient interface {
 	// 获取 bar
 	GetBar(ctx context.Context, in *GetBarRequest, opts ...grpc.CallOption) (*Bar, error)
+	// 设置 bar
 	SetBar(ctx context.Context, in *Bar, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	GetBarList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*BarList, error)
 	BarStreamServer(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (BarService_BarStreamServerClient, error)
@@ -170,6 +171,7 @@ func (x *barServiceBarStreamServerAndClientClient) Recv() (*Bar, error) {
 type BarServiceServer interface {
 	// 获取 bar
 	GetBar(context.Context, *GetBarRequest) (*Bar, error)
+	// 设置 bar
 	SetBar(context.Context, *Bar) (*emptypb.Empty, error)
 	GetBarList(context.Context, *emptypb.Empty) (*BarList, error)
 	BarStreamServer(*emptypb.Empty, BarService_BarStreamServerServer) error

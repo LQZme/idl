@@ -251,7 +251,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public void getFoo(foo.FooOuterClass.GetFooRequest request,
@@ -373,7 +373,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public void getFoo(foo.FooOuterClass.GetFooRequest request,
@@ -454,7 +454,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public foo.FooOuterClass.Foo getFoo(foo.FooOuterClass.GetFooRequest request) {
@@ -510,7 +510,7 @@ public final class FooServiceGrpc {
 
     /**
      * <pre>
-     *GetFoo
+     *获取 Foo
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<foo.FooOuterClass.Foo> getFoo(

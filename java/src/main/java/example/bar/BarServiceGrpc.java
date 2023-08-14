@@ -270,9 +270,6 @@ public final class BarServiceGrpc {
     }
 
     /**
-     * <pre>
-     *获取 bar 列表
-     * </pre>
      */
     public void getBarList(com.google.protobuf.Empty request,
         io.grpc.stub.StreamObserver<bar.BarOuterClass.BarList> responseObserver) {
@@ -394,9 +391,6 @@ public final class BarServiceGrpc {
     }
 
     /**
-     * <pre>
-     *获取 bar 列表
-     * </pre>
      */
     public void getBarList(com.google.protobuf.Empty request,
         io.grpc.stub.StreamObserver<bar.BarOuterClass.BarList> responseObserver) {
@@ -473,9 +467,6 @@ public final class BarServiceGrpc {
     }
 
     /**
-     * <pre>
-     *获取 bar 列表
-     * </pre>
      */
     public bar.BarOuterClass.BarList getBarList(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -531,9 +522,6 @@ public final class BarServiceGrpc {
     }
 
     /**
-     * <pre>
-     *获取 bar 列表
-     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<bar.BarOuterClass.BarList> getBarList(
         com.google.protobuf.Empty request) {
