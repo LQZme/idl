@@ -5,83 +5,137 @@ package data.medical;
 option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordOutpatient";
-
 import "google/api/annotations.proto";
 
+//电子病历-门(急)诊-病历数据
 service MedicalRecordOutpatientService {
+  //通过主键id获取病历数据
   rpc GetTMedicalRecordOutpatient(GetTMedicalRecordOutpatientRequest) returns (TMedicalRecordOutpatient) {
     option (google.api.http) = {
       get: "/v1/medical/record/out_patient/{id}"
     };
   };
+  //添加病历数据
   rpc CreateTMedicalRecordOutpatient(CreateTMedicalRecordOutpatientRequest) returns (CreateTMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
       post: "/v1/medical/record/out_patient"
       body: "*"
     };
   };
+  //更新病历数据
   rpc UpdateTMedicalRecordOutpatient(UpdateTMedicalRecordOutpatientRequest) returns (UpdateTMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
       put: "/v1/medical/record/out_patient"
       body: "*"
     };
   };
+  //分页时间维度查询病历数据
   rpc QueryTMedicalRecordOutpatient(QueryTMedicalRecordOutpatientRequest) returns (ListMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
-      get: "/v1/medical/record/out_patient"
+      post: "/v1/medical/record/list"
+      body: "*"
     };
   };
 }
 
 message TMedicalRecordOutpatient {
+  //
   int64 id = 1;
+  //
   string outpatientNumber = 2;
+  //
   string medicalDepartmentName = 3;
+  //
   string medicalDepartmentId = 4;
+  //
   string userName = 5;
+  //
   int32 userId = 6;
+  //
   string sex = 7;
+  //
   string birthday = 8;
+  //
   string ageYear = 9;
+  //
   string ageMonth = 10;
+  //
   int32 isAllergic = 11;
+  //
   string diagnosisDate = 12;
+  //
   int32 isFirst = 13;
+  //
   string receptionDoctorName = 14;
+  //
   int32 receptionDoctorId = 15;
+  //
   int32 receptionStatus = 16;
+  //
   string appeal = 17;
+  //
   string medicalOrganizationCode = 18;
+  //
   string auxiliaryInspectionItems = 19;
+  //
   string firstWesternMedicineCode = 20;
+  //
   string firstWesternMedicineName = 21;
+  //
   string firstTmcDiseaseCode = 22;
+  //
   string firstTmcDiseaseName = 23;
+  //
   string firstTmcSymptomsCode = 24;
+  //
   string firstTmcSymptomsName = 25;
+  //
   string evidence = 26;
+  //
   string method = 27;
+  //
   string projectAdviceCode = 28;
+  //
   string projectAdviceContent = 29;
+  //
   string projectAdviceRemark = 30;
+  //
   string adviceDepartmentName = 31;
+  //
   string adviceDepartmentUserName = 32;
+  //
   string adviceDepartmentDate = 33;
+  //
   string adviceDepartmentExamineUserName = 34;
+  //
   string adviceDepartmentExamineDate = 35;
+  //
   string executeDepartmentName = 36;
+  //
   string executeDepartmentExamineUserName = 37;
+  //
   string executeDepartmentExamineDate = 38;
+  //
   string adviceStatus = 39;
+  //
   string cancelAdviceSignature = 40;
+  //
   string cancelAdviceDate = 41;
+  //
   string electronicNumber = 42;
+  //
   string responsibleName = 43;
+  //
   string allergicContent = 44;
+  //
   string medicalHistory = 45;
+  //
   string pastHistory = 46;
+  //
   string physicalExamination = 47;
+  //
   string observations = 48;
+  //
   string auxiliaryInspectionResult = 49;
 }
 
@@ -90,57 +144,106 @@ message GetTMedicalRecordOutpatientRequest {
 }
 
 message CreateTMedicalRecordOutpatientRequest {
+  //
   string outpatientNumber = 1;
+  //
   string medicalDepartmentName = 2;
+  //
   string medicalDepartmentId = 3;
+  //
   string userName = 4;
+  //
   int32 userId = 5;
+  //
   string sex = 6;
+  //
   string birthday = 7;
+  //
   string ageYear = 8;
+  //
   string ageMonth = 9;
+  //
   int32 isAllergic = 10;
+  //
   string diagnosisDate = 11;
+  //
   int32 isFirst = 12;
+  //
   string receptionDoctorName = 13;
+  //
   int32 receptionDoctorId = 14;
+  //
   int32 receptionStatus = 15;
+  //
   string appeal = 16;
+  //
   string medicalOrganizationCode = 17;
+  //
   string auxiliaryInspectionItems = 18;
+  //
   string firstWesternMedicineCode = 19;
+  //
   string firstWesternMedicineName = 20;
+  //
   string firstTmcDiseaseCode = 21;
+  //
   string firstTmcDiseaseName = 22;
+  //
   string firstTmcSymptomsCode = 23;
+  //
   string firstTmcSymptomsName = 24;
+  //
   string evidence = 25;
+  //
   string method = 26;
+  //
   string projectAdviceCode = 27;
+  //
   string projectAdviceContent = 28;
+  //
   string projectAdviceRemark = 29;
+  //
   string adviceDepartmentName = 30;
+  //
   string adviceDepartmentUserName = 31;
+  //
   string adviceDepartmentDate = 32;
+  //
   string adviceDepartmentExamineUserName = 33;
+  //
   string adviceDepartmentExamineDate = 34;
+  //
   string executeDepartmentName = 35;
+  //
   string executeDepartmentExamineUserName = 36;
+  //
   string executeDepartmentExamineDate = 37;
+  //
   string adviceStatus = 38;
+  //
   string cancelAdviceSignature = 39;
+  //
   string cancelAdviceDate = 40;
+  //
   string electronicNumber = 41;
+  //
   string responsibleName = 42;
+  //
   string allergicContent = 43;
+  //
   string medicalHistory = 44;
+  //
   string pastHistory = 45;
+  //
   string physicalExamination = 46;
+  //
   string observations = 47;
+  //
   string auxiliaryInspectionResult = 48;
 }
 
 message CreateTMedicalRecordOutpatientResponse {
+  //添加结果
   int32 result = 1;
 }
 
@@ -198,14 +301,26 @@ message UpdateTMedicalRecordOutpatientRequest {
 }
 
 message UpdateTMedicalRecordOutpatientResponse {
+  //更新结果
   int32 result = 1;
 }
 
 message QueryTMedicalRecordOutpatientRequest {
+  //主键
   int64 id = 1;
-  string patientId = 2;
+  //患者id
+  string userId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
 }
 
 message ListMedicalRecordOutpatientResponse {
+  //list
  repeated TMedicalRecordOutpatient items =1 ;
 }

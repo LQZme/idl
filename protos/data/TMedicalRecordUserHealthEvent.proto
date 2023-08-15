@@ -5,40 +5,91 @@ package data.medical;
 option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserHealthEvent";
+import "google/api/annotations.proto";
 
+//电子病历-病历概要-卫生事件数据
 service MedicalRecordUserHealthEventService {
-  rpc GetTMedicalRecordUserHealthEvent(GetTMedicalRecordUserHealthEventRequest) returns (TMedicalRecordUserHealthEvent) {}
-  rpc CreateTMedicalRecordUserHealthEvent(CreateTMedicalRecordUserHealthEventRequest) returns (CreateTMedicalRecordUserHealthEventResponse) {}
-  rpc UpdateTMedicalRecordUserHealthEvent(UpdateTMedicalRecordUserHealthEventRequest) returns (UpdateTMedicalRecordUserHealthEventResponse) {}
-  rpc QueryTMedicalRecordUserHealthEvent(QueryTMedicalRecordUserHealthEventRequest) returns (ListMedicalRecordUserHealthEventResponse) {}
+  //通过主键id获取卫生事件数据
+  rpc GetTMedicalRecordUserHealthEvent(GetTMedicalRecordUserHealthEventRequest) returns (TMedicalRecordUserHealthEvent) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/user/health/event/{id}"
+    };
+  }
+  //添加卫生事件数据
+  rpc CreateTMedicalRecordUserHealthEvent(CreateTMedicalRecordUserHealthEventRequest) returns (CreateTMedicalRecordUserHealthEventResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/user/health/event"
+      body: "*"
+    };
+  }
+  //更新卫生事件数据
+  rpc UpdateTMedicalRecordUserHealthEvent(UpdateTMedicalRecordUserHealthEventRequest) returns (UpdateTMedicalRecordUserHealthEventResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/user/health/event"
+      body: "*"
+    };
+  }
+  //分页时间维度查询卫生事件数据
+  rpc QueryTMedicalRecordUserHealthEvent(QueryTMedicalRecordUserHealthEventRequest) returns (ListMedicalRecordUserHealthEventResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/user/health/event/list"
+      body: "*"
+    };
+  }
 }
 
 message TMedicalRecordUserHealthEvent {
+  //主键id
  int64 id = 1;
+  //病人id
  string patientId = 2;
+  //居民健康卡号
  string healthCardNumber = 3;
+  //医疗机构组织机构代码 WS218-2002
  string medicalOrganizationCode = 4;
+  //医疗机构科室名称
  string medicalDepartmentName = 5;
+  //患者类型代码 CV09.00.404
  string userType = 6;
+  //门(急)诊号
  string outpatientNumber = 7;
+  //住院号
  string inpatientNumber = 8;
+  //就诊日期时间
  string diagnosisDate = 9;
+  //入院日期时间
  string hospitalizedDate = 10;
+  //出院日期时间
  string dischargeDate = 11;
+  //发病日期时间
  string sickenDate = 12;
+  //西医诊断编码 ICD-10
  string westernMedicineCode = 13;
+  //中医病名代码 GB/T15657
  string tmcDiseaseCode = 14;
+  //中医症候代码 GB/T15657
  string tmcSymptomsCode = 15;
+  //其他西医诊断编码ICD-10
  string otherWesternMedicineCode = 16;
+  //手术及操作编码 ICD-9-CM-3
  string operationCode = 17;
+  //关键药物名称
  string drugName = 18;
+  //关键药物用法
  string drugUse = 19;
+  //药物不良反应情况
  string drugReactions = 20;
+  //中药使用类别代码 CV06.00.101
  string tcmCode = 21;
+  //根本死因代码ICD-10
  string causeOfDeath = 22;
+  //病情转归代码CV05.10.010
  string outcomeOfTheCondition = 23;
+  //责任医师名称
  string responsibleName = 24;
+  //就诊原因
  string diagnosisContent = 25;
+  //其他医院处置
  string otherDisposals = 26;
 }
 
@@ -47,76 +98,143 @@ message GetTMedicalRecordUserHealthEventRequest {
 }
 
 message CreateTMedicalRecordUserHealthEventRequest {
+  //病人id
   string patientId = 1;
+  //居民健康卡号
   string healthCardNumber = 2;
+  //医疗机构组织机构代码 WS218-2002
   string medicalOrganizationCode = 3;
+  //医疗机构科室名称
   string medicalDepartmentName = 4;
+  //患者类型代码 CV09.00.404
   string userType = 5;
+  //门(急)诊号
   string outpatientNumber = 6;
+  //住院号
   string inpatientNumber = 7;
+  //就诊日期时间
   string diagnosisDate = 8;
+  //入院日期时间
   string hospitalizedDate = 9;
+  //出院日期时间
   string dischargeDate = 10;
+  //发病日期时间
   string sickenDate = 11;
+  //西医诊断编码 ICD-10
   string westernMedicineCode = 12;
+  //中医病名代码 GB/T15657
   string tmcDiseaseCode = 13;
+  //中医症候代码 GB/T15657
   string tmcSymptomsCode = 14;
+  //其他西医诊断编码ICD-10
   string otherWesternMedicineCode = 15;
+  //手术及操作编码 ICD-9-CM-3
   string operationCode = 16;
+  //关键药物名称
   string drugName = 17;
+  //关键药物用法
   string drugUse = 18;
+  //药物不良反应情况
   string drugReactions = 19;
+  //中药使用类别代码 CV06.00.101
   string tcmCode = 20;
+  //根本死因代码ICD-10
   string causeOfDeath = 21;
+  //病情转归代码CV05.10.010
   string outcomeOfTheCondition = 22;
+  //责任医师名称
   string responsibleName = 23;
+  //就诊原因
   string diagnosisContent = 24;
+  //其他医院处置
   string otherDisposals = 25;
 }
 
 message CreateTMedicalRecordUserHealthEventResponse {
+  //添加结果
   int32 result = 1;
 }
 
 
 message UpdateTMedicalRecordUserHealthEventRequest {
+
+  //主键id
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //居民健康卡号
   string healthCardNumber = 3;
+  //医疗机构组织机构代码 WS218-2002
   string medicalOrganizationCode = 4;
+  //医疗机构科室名称
   string medicalDepartmentName = 5;
+  //患者类型代码 CV09.00.404
   string userType = 6;
+  //门(急)诊号
   string outpatientNumber = 7;
+  //住院号
   string inpatientNumber = 8;
+  //就诊日期时间
   string diagnosisDate = 9;
+  //入院日期时间
   string hospitalizedDate = 10;
+  //出院日期时间
   string dischargeDate = 11;
+  //发病日期时间
   string sickenDate = 12;
+  //西医诊断编码 ICD-10
   string westernMedicineCode = 13;
+  //中医病名代码 GB/T15657
   string tmcDiseaseCode = 14;
+  //中医症候代码 GB/T15657
   string tmcSymptomsCode = 15;
+  //其他西医诊断编码ICD-10
   string otherWesternMedicineCode = 16;
+  //手术及操作编码 ICD-9-CM-3
   string operationCode = 17;
+  //关键药物名称
   string drugName = 18;
+  //关键药物用法
   string drugUse = 19;
+  //药物不良反应情况
   string drugReactions = 20;
+  //中药使用类别代码 CV06.00.101
   string tcmCode = 21;
+  //根本死因代码ICD-10
   string causeOfDeath = 22;
+  //病情转归代码CV05.10.010
   string outcomeOfTheCondition = 23;
+  //责任医师名称
   string responsibleName = 24;
+  //就诊原因
   string diagnosisContent = 25;
+  //其他医院处置
   string otherDisposals = 26;
 }
 
 message UpdateTMedicalRecordUserHealthEventResponse {
+  //更新结果
   int32 result = 1;
 }
 
 message QueryTMedicalRecordUserHealthEventRequest {
+
+  //主键id
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+
 }
 
 message ListMedicalRecordUserHealthEventResponse {
+  //list
  repeated TMedicalRecordUserHealthEvent items =1 ;
 }
