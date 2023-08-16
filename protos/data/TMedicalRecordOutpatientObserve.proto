@@ -39,129 +39,129 @@ service MedicalRecordOutpatientObserveService {
 }
 
 message TMedicalRecordOutpatientObserve {
-  //
+  //主键id
   int64 id = 1;
-  //
+  //门急诊号
   string outpatientNumber = 2;
-  //
+  //科室名称
   string medicalDepartmentName = 3;
-  //
+  //科室id
   int32 medicalDepartmentId = 4;
-  //
+  //患者名称
   string userName = 5;
-  //
+  //患者id
   int32 userId = 6;
-  //
+  //性别代码 GB/T2261.1
   string sex = 7;
-  //
+  //出生日期
   string birthday = 8;
-  //
+  //年龄(岁)
   string ageYear = 9;
-  //
+  //年龄(月)
   string ageMonth = 10;
-  //
+  //过敏史标志
   int32 isAllergic = 11;
-  //
+  //就诊日期时间
   string diagnosisDate = 12;
-  //
+  //初诊标志代码 1 初诊 2 复诊
   int32 isFirst = 13;
-  //
+  //收入观察室日期时间
   string observeDate = 14;
-  //
+  //主诉
   string appeal = 15;
-  //
+  //医疗机构组织机构代码
   string medicalOrganizationCode = 16;
-  //
+  //辅助检查项目
   string auxiliaryInspectionItems = 17;
-  //
+  //初步诊断-西医诊断编码 ICD-10
   string firstWesternMedicineCode = 18;
-  //
+  //初步诊断-西医诊断名称
   string firstWesternMedicineName = 19;
-  //
+  //初步诊断-中医病名代码 GB/T15657
   string firstTmcDiseaseCode = 20;
-  //
+  //初步诊断-中医病名名称
   string firstTmcDiseaseName = 21;
-  //
+  //初步诊断-中医症候代码 GB/T15657
   string firstTmcSymptomsCode = 22;
-  //
+  //初步诊断-中医症候名称
   string firstTmcSymptomsName = 23;
-  //
+  //辨证依据
   string evidence = 24;
-  //
+  //治则治法 GBT/16751.3
   string method = 25;
-  //
+  //医嘱项目类型代码CV06.00.229
   string projectAdviceCode = 26;
-  //
+  //医嘱项目内容
   string projectAdviceContent = 27;
-  //
+  //医嘱备注信息
   string projectAdviceRemark = 28;
-  //
+  //医嘱开立科室
   string adviceDepartmentName = 29;
-  //
+  //医嘱开立者签名
   string adviceDepartmentUserName = 30;
-  //
+  //医嘱开立日期时间
   string adviceDepartmentDate = 31;
-  //
+  //医嘱审核者签名
   string adviceDepartmentExamineUserName = 32;
-  //
+  //医嘱审核日期时间
   string adviceDepartmentExamineDate = 33;
-  //
+  //医嘱执行科室
   string executeDepartmentName = 34;
-  //
+  //医嘱执行者签名
   string executeDepartmentExamineUserName = 35;
-  //
+  //医嘱执行日期时间
   string executeDepartmentExamineDate = 36;
-  //
+  //医嘱执行状态
   string adviceStatus = 37;
-  //
+  //取消医嘱者签名
   string cancelAdviceSignature = 38;
-  //
+  //医嘱取消日期时间
   string cancelAdviceDate = 39;
-  //
+  //电子申请单编号
   string electronicNumber = 40;
-  //
+  //医师签名
   string responsibleName = 41;
-  //
+  //抢救开始日期时间
   string rescueStartDate = 42;
-  //
+  //抢救结束日期时间
   string rescueEndDate = 43;
-  //
+  //手术及操作名称 按照ICD-9-CM-3
   string operationName = 44;
-  //
+  //手术及操作编码 ICD-9-CM-3
   string operationCode = 45;
-  //
+  //手术及操作目标部位名称
   string operationPositionName = 46;
-  //
+  //介入物名称
   string interventionalMaterialsName = 47;
-  //
+  //手术及操作次数
   string operationCount = 48;
-  //
+  //记录日期时间
   string recordDate = 49;
-  //
+  //注意事项
   string note = 50;
-  //
+  //专业技术职务类别代码 CV08.30.005
   string technicalPositionCode = 51;
-  //
+  //患者去向代码
   string userDestination = 52;
-  //
+  //参与抢救人员名单
   string personnel = 53;
-  //
+  //过敏史
   string allergicContent = 54;
-  //
+  //现病史
   string medicalHistory = 55;
-  //
+  //既往史
   string pastHistory = 56;
-  //
+  //体格检查
   string physicalExamination = 57;
-  //
+  //中医"四诊"观察结果
   string observations = 58;
-  //
+  //辅助检查结果
   string auxiliaryInspectionResult = 59;
-  //
+  //急诊留观病程记录
   string diseaseRecord = 60;
-  //
+  //抢救记录
   string rescueRecords = 61;
-  //
+  //手术及操作方法
   string operationMethod = 62;
 }
 
@@ -170,127 +170,128 @@ message GetTMedicalRecordOutpatientObserveRequest {
 }
 
 message CreateTMedicalRecordOutpatientObserveRequest {
-  //
+
+  //门急诊号
   string outpatientNumber = 1;
-  //
+  //科室名称
   string medicalDepartmentName = 2;
-  //
+  //科室id
   int32 medicalDepartmentId = 3;
-  //
+  //患者名称
   string userName = 4;
-  //
+  //患者id
   int32 userId = 5;
-  //
+  //性别代码 GB/T2261.1
   string sex = 6;
-  //
+  //出生日期
   string birthday = 7;
-  //
+  //年龄(岁)
   string ageYear = 8;
-  //
+  //年龄(月)
   string ageMonth = 9;
-  //
+  //过敏史标志
   int32 isAllergic = 10;
-  //
+  //就诊日期时间
   string diagnosisDate = 11;
-  //
+  //初诊标志代码 1 初诊 2 复诊
   int32 isFirst = 12;
-  //
+  //收入观察室日期时间
   string observeDate = 13;
-  //
+  //主诉
   string appeal = 14;
-  //
+  //医疗机构组织机构代码
   string medicalOrganizationCode = 15;
-  //
+  //辅助检查项目
   string auxiliaryInspectionItems = 16;
-  //
+  //初步诊断-西医诊断编码 ICD-10
   string firstWesternMedicineCode = 17;
-  //
+  //初步诊断-西医诊断名称
   string firstWesternMedicineName = 18;
-  //
+  //初步诊断-中医病名代码 GB/T15657
   string firstTmcDiseaseCode = 19;
-  //
+  //初步诊断-中医病名名称
   string firstTmcDiseaseName = 20;
-  //
+  //初步诊断-中医症候代码 GB/T15657
   string firstTmcSymptomsCode = 21;
-  //
+  //初步诊断-中医症候名称
   string firstTmcSymptomsName = 22;
-  //
+  //辨证依据
   string evidence = 23;
-  //
+  //治则治法 GBT/16751.3
   string method = 24;
-  //
+  //医嘱项目类型代码CV06.00.229
   string projectAdviceCode = 25;
-  //
+  //医嘱项目内容
   string projectAdviceContent = 26;
-  //
+  //医嘱备注信息
   string projectAdviceRemark = 27;
-  //
+  //医嘱开立科室
   string adviceDepartmentName = 28;
-  //
+  //医嘱开立者签名
   string adviceDepartmentUserName = 29;
-  //
+  //医嘱开立日期时间
   string adviceDepartmentDate = 30;
-  //
+  //医嘱审核者签名
   string adviceDepartmentExamineUserName = 31;
-  //
+  //医嘱审核日期时间
   string adviceDepartmentExamineDate = 32;
-  //
+  //医嘱执行科室
   string executeDepartmentName = 33;
-  //
+  //医嘱执行者签名
   string executeDepartmentExamineUserName = 34;
-  //
+  //医嘱执行日期时间
   string executeDepartmentExamineDate = 35;
-  //
+  //医嘱执行状态
   string adviceStatus = 36;
-  //
+  //取消医嘱者签名
   string cancelAdviceSignature = 37;
-  //
+  //医嘱取消日期时间
   string cancelAdviceDate = 38;
-  //
+  //电子申请单编号
   string electronicNumber = 39;
-  //
+  //医师签名
   string responsibleName = 40;
-  //
+  //抢救开始日期时间
   string rescueStartDate = 41;
-  //
+  //抢救结束日期时间
   string rescueEndDate = 42;
-  //
+  //手术及操作名称 按照ICD-9-CM-3
   string operationName = 43;
-  //
+  //手术及操作编码 ICD-9-CM-3
   string operationCode = 44;
-  //
+  //手术及操作目标部位名称
   string operationPositionName = 45;
-  //
+  //介入物名称
   string interventionalMaterialsName = 46;
-  //
+  //手术及操作次数
   string operationCount = 47;
-  //
+  //记录日期时间
   string recordDate = 48;
-  //
+  //注意事项
   string note = 49;
-  //
+  //专业技术职务类别代码 CV08.30.005
   string technicalPositionCode = 50;
-  //
+  //患者去向代码
   string userDestination = 51;
-  //
+  //参与抢救人员名单
   string personnel = 52;
-  //
+  //过敏史
   string allergicContent = 53;
-  //
+  //现病史
   string medicalHistory = 54;
-  //
+  //既往史
   string pastHistory = 55;
-  //
+  //体格检查
   string physicalExamination = 56;
-  //
+  //中医"四诊"观察结果
   string observations = 57;
-  //
+  //辅助检查结果
   string auxiliaryInspectionResult = 58;
-  //
+  //急诊留观病程记录
   string diseaseRecord = 59;
-  //
+  //抢救记录
   string rescueRecords = 60;
-  //
+  //手术及操作方法
   string operationMethod = 61;
 }
 
@@ -302,67 +303,129 @@ message CreateTMedicalRecordOutpatientObserveResponse {
 
 
 message UpdateTMedicalRecordOutpatientObserveRequest {
+  //主键id
   int64 id = 1;
+  //门急诊号
   string outpatientNumber = 2;
+  //科室名称
   string medicalDepartmentName = 3;
+  //科室id
   int32 medicalDepartmentId = 4;
+  //患者名称
   string userName = 5;
+  //患者id
   int32 userId = 6;
+  //性别代码 GB/T2261.1
   string sex = 7;
+  //出生日期
   string birthday = 8;
+  //年龄(岁)
   string ageYear = 9;
+  //年龄(月)
   string ageMonth = 10;
+  //过敏史标志
   int32 isAllergic = 11;
+  //就诊日期时间
   string diagnosisDate = 12;
+  //初诊标志代码 1 初诊 2 复诊
   int32 isFirst = 13;
+  //收入观察室日期时间
   string observeDate = 14;
+  //主诉
   string appeal = 15;
+  //医疗机构组织机构代码
   string medicalOrganizationCode = 16;
+  //辅助检查项目
   string auxiliaryInspectionItems = 17;
+  //初步诊断-西医诊断编码 ICD-10
   string firstWesternMedicineCode = 18;
+  //初步诊断-西医诊断名称
   string firstWesternMedicineName = 19;
+  //初步诊断-中医病名代码 GB/T15657
   string firstTmcDiseaseCode = 20;
+  //初步诊断-中医病名名称
   string firstTmcDiseaseName = 21;
+  //初步诊断-中医症候代码 GB/T15657
   string firstTmcSymptomsCode = 22;
+  //初步诊断-中医症候名称
   string firstTmcSymptomsName = 23;
+  //辨证依据
   string evidence = 24;
+  //治则治法 GBT/16751.3
   string method = 25;
+  //医嘱项目类型代码CV06.00.229
   string projectAdviceCode = 26;
+  //医嘱项目内容
   string projectAdviceContent = 27;
+  //医嘱备注信息
   string projectAdviceRemark = 28;
+  //医嘱开立科室
   string adviceDepartmentName = 29;
+  //医嘱开立者签名
   string adviceDepartmentUserName = 30;
+  //医嘱开立日期时间
   string adviceDepartmentDate = 31;
+  //医嘱审核者签名
   string adviceDepartmentExamineUserName = 32;
+  //医嘱审核日期时间
   string adviceDepartmentExamineDate = 33;
+  //医嘱执行科室
   string executeDepartmentName = 34;
+  //医嘱执行者签名
   string executeDepartmentExamineUserName = 35;
+  //医嘱执行日期时间
   string executeDepartmentExamineDate = 36;
+  //医嘱执行状态
   string adviceStatus = 37;
+  //取消医嘱者签名
   string cancelAdviceSignature = 38;
+  //医嘱取消日期时间
   string cancelAdviceDate = 39;
+  //电子申请单编号
   string electronicNumber = 40;
+  //医师签名
   string responsibleName = 41;
+  //抢救开始日期时间
   string rescueStartDate = 42;
+  //抢救结束日期时间
   string rescueEndDate = 43;
+  //手术及操作名称 按照ICD-9-CM-3
   string operationName = 44;
+  //手术及操作编码 ICD-9-CM-3
   string operationCode = 45;
+  //手术及操作目标部位名称
   string operationPositionName = 46;
+  //介入物名称
   string interventionalMaterialsName = 47;
+  //手术及操作次数
   string operationCount = 48;
+  //记录日期时间
   string recordDate = 49;
+  //注意事项
   string note = 50;
+  //专业技术职务类别代码 CV08.30.005
   string technicalPositionCode = 51;
+  //患者去向代码
   string userDestination = 52;
+  //参与抢救人员名单
   string personnel = 53;
+  //过敏史
   string allergicContent = 54;
+  //现病史
   string medicalHistory = 55;
+  //既往史
   string pastHistory = 56;
+  //体格检查
   string physicalExamination = 57;
+  //中医"四诊"观察结果
   string observations = 58;
+  //辅助检查结果
   string auxiliaryInspectionResult = 59;
+  //急诊留观病程记录
   string diseaseRecord = 60;
+  //抢救记录
   string rescueRecords = 61;
+  //手术及操作方法
   string operationMethod = 62;
 }
 

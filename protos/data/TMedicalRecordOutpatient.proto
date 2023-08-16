@@ -32,110 +32,110 @@ service MedicalRecordOutpatientService {
   //分页时间维度查询病历数据
   rpc QueryTMedicalRecordOutpatient(QueryTMedicalRecordOutpatientRequest) returns (ListMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
-      post: "/v1/medical/record/list"
+      post: "/v1/medical/record/out_patient/list"
       body: "*"
     };
   };
 }
 
 message TMedicalRecordOutpatient {
-  //
+  //主键id
   int64 id = 1;
-  //
+  //门急诊号
   string outpatientNumber = 2;
-  //
+  //科室名称
   string medicalDepartmentName = 3;
-  //
+  //科室编号代码
   string medicalDepartmentId = 4;
-  //
+  //患者名称
   string userName = 5;
-  //
+  //患者id
   int32 userId = 6;
-  //
+  //性别代码 GB/T2261.1
   string sex = 7;
-  //
+  //出生日期 yyyy-mm-dd
   string birthday = 8;
-  //
+  //年龄(岁)
   string ageYear = 9;
-  //
+  //年龄(月)
   string ageMonth = 10;
-  //
+  //过敏史标志
   int32 isAllergic = 11;
-  //
+  //就诊日期时间
   string diagnosisDate = 12;
-  //
+  //初诊标志代码 1 初诊 2 复诊
   int32 isFirst = 13;
-  //
+  //接诊医生名称
   string receptionDoctorName = 14;
-  //
+  //接诊医生id
   int32 receptionDoctorId = 15;
-  //
+  //接诊状态 (需要业务方提供同步)
   int32 receptionStatus = 16;
-  //
+  //主诉
   string appeal = 17;
-  //
+  //医疗机构组织机构代码 WS218-2002
   string medicalOrganizationCode = 18;
-  //
+  //辅助检查项目
   string auxiliaryInspectionItems = 19;
-  //
+  //初步诊断-西医诊断编码 ICD-10
   string firstWesternMedicineCode = 20;
-  //
+  //初步诊断-西医诊断名称
   string firstWesternMedicineName = 21;
-  //
+  //初步诊断-中医病名代码 GB/T15657
   string firstTmcDiseaseCode = 22;
-  //
+  //初步诊断-中医病名名称
   string firstTmcDiseaseName = 23;
-  //
+  //初步诊断-中医症候代码 GB/T15657
   string firstTmcSymptomsCode = 24;
-  //
+  //初步诊断-中医症候名称
   string firstTmcSymptomsName = 25;
-  //
+  //辨证依据
   string evidence = 26;
-  //
+  //治则治法 GBT/16751.3
   string method = 27;
-  //
+  //医嘱项目类型代码CV06.00.229
   string projectAdviceCode = 28;
-  //
+  //医嘱项目内容
   string projectAdviceContent = 29;
-  //
+  //医嘱备注信息
   string projectAdviceRemark = 30;
-  //
+  //医嘱开立科室
   string adviceDepartmentName = 31;
-  //
+  //医嘱开立者签名
   string adviceDepartmentUserName = 32;
-  //
+  //医嘱开立日期时间
   string adviceDepartmentDate = 33;
-  //
+  //医嘱审核者签名
   string adviceDepartmentExamineUserName = 34;
-  //
+  //医嘱审核日期时间
   string adviceDepartmentExamineDate = 35;
-  //
+  //医嘱执行科室
   string executeDepartmentName = 36;
-  //
+  //医嘱执行者签名
   string executeDepartmentExamineUserName = 37;
-  //
+  //医嘱执行日期时间
   string executeDepartmentExamineDate = 38;
-  //
+  //医嘱执行状态
   string adviceStatus = 39;
-  //
+  //取消医嘱者签名
   string cancelAdviceSignature = 40;
-  //
+  //医嘱取消日期时间
   string cancelAdviceDate = 41;
-  //
+  //电子申请单编号
   string electronicNumber = 42;
-  //
+  //医师签名
   string responsibleName = 43;
-  //
+  //过敏史
   string allergicContent = 44;
-  //
+  //现病史
   string medicalHistory = 45;
-  //
+  //既往史
   string pastHistory = 46;
-  //
+  //体格检查
   string physicalExamination = 47;
-  //
+  //中医"四诊"观察结果
   string observations = 48;
-  //
+  //辅助检查结果
   string auxiliaryInspectionResult = 49;
 }
 
@@ -144,101 +144,101 @@ message GetTMedicalRecordOutpatientRequest {
 }
 
 message CreateTMedicalRecordOutpatientRequest {
-  //
+  //门急诊号
   string outpatientNumber = 1;
-  //
+  //科室名称
   string medicalDepartmentName = 2;
-  //
+  //科室编号代码
   string medicalDepartmentId = 3;
-  //
+  //患者名称
   string userName = 4;
-  //
+  //患者id
   int32 userId = 5;
-  //
+  //性别代码 GB/T2261.1
   string sex = 6;
-  //
+  //出生日期
   string birthday = 7;
-  //
+  //年龄(岁)
   string ageYear = 8;
-  //
+  //年龄(月)
   string ageMonth = 9;
-  //
+  //过敏史标志
   int32 isAllergic = 10;
-  //
+  //就诊日期时间
   string diagnosisDate = 11;
-  //
+  //初诊标志代码 1 初诊 2 复诊
   int32 isFirst = 12;
-  //
+  //接诊医生名称
   string receptionDoctorName = 13;
-  //
+  //接诊医生id
   int32 receptionDoctorId = 14;
-  //
+  //接诊状态 (需要业务方提供同步)
   int32 receptionStatus = 15;
-  //
+  //主诉
   string appeal = 16;
-  //
+  //医疗机构组织机构代码 WS218-2002
   string medicalOrganizationCode = 17;
-  //
+  //辅助检查项目
   string auxiliaryInspectionItems = 18;
-  //
+  //初步诊断-西医诊断编码 ICD-10
   string firstWesternMedicineCode = 19;
-  //
+  ///初步诊断-西医诊断名称
   string firstWesternMedicineName = 20;
-  //
+  //初步诊断-中医病名代码 GB/T15657
   string firstTmcDiseaseCode = 21;
-  //
+  //初步诊断-中医病名名称
   string firstTmcDiseaseName = 22;
-  //
+  //初步诊断-中医症候代码 GB/T15657
   string firstTmcSymptomsCode = 23;
-  //
+  //初步诊断-中医症候名称
   string firstTmcSymptomsName = 24;
-  //
+  //辨证依据
   string evidence = 25;
-  //
+  //治则治法 GBT/16751.3
   string method = 26;
-  //
+  //医嘱项目类型代码CV06.00.229
   string projectAdviceCode = 27;
-  //
+  //医嘱项目内容
   string projectAdviceContent = 28;
-  //
+  //医嘱备注信息
   string projectAdviceRemark = 29;
-  //
+  //医嘱开立科室
   string adviceDepartmentName = 30;
-  //
+  //医嘱开立者签名
   string adviceDepartmentUserName = 31;
-  //
+  //医嘱开立日期时间
   string adviceDepartmentDate = 32;
-  //
+  //医嘱审核者签名
   string adviceDepartmentExamineUserName = 33;
-  //
+  //医嘱审核日期时间
   string adviceDepartmentExamineDate = 34;
-  //
+  //医嘱执行科室
   string executeDepartmentName = 35;
-  //
+  //医嘱执行者签名
   string executeDepartmentExamineUserName = 36;
-  //
+  //医嘱执行日期时间
   string executeDepartmentExamineDate = 37;
-  //
+  //医嘱执行状态
   string adviceStatus = 38;
-  //
+  //取消医嘱者签名
   string cancelAdviceSignature = 39;
-  //
+  //医嘱取消日期时间
   string cancelAdviceDate = 40;
-  //
+  //电子申请单编号
   string electronicNumber = 41;
-  //
+  //医师签名
   string responsibleName = 42;
-  //
+  //过敏史
   string allergicContent = 43;
-  //
+  //现病史
   string medicalHistory = 44;
-  //
+  //既往史
   string pastHistory = 45;
-  //
+  //体格检查
   string physicalExamination = 46;
-  //
+  //中医"四诊"观察结果
   string observations = 47;
-  //
+  //辅助检查结果
   string auxiliaryInspectionResult = 48;
 }
 
@@ -249,54 +249,103 @@ message CreateTMedicalRecordOutpatientResponse {
 
 
 message UpdateTMedicalRecordOutpatientRequest {
+  //主键id
   int64 id = 1;
+  //门急诊号
   string outpatientNumber = 2;
+  //科室名称
   string medicalDepartmentName = 3;
+  //科室编号代码
   string medicalDepartmentId = 4;
+  //患者名称
   string userName = 5;
+  //患者id
   int32 userId = 6;
+  //性别代码 GB/T2261.1
   string sex = 7;
+  //出生日期 yyyy-mm-dd
   string birthday = 8;
+  //年龄(岁)
   string ageYear = 9;
+  //年龄(月)
   string ageMonth = 10;
+  //过敏史标志
   int32 isAllergic = 11;
+  //就诊日期时间
   string diagnosisDate = 12;
+  //初诊标志代码 1 初诊 2 复诊
   int32 isFirst = 13;
+  //接诊医生名称
   string receptionDoctorName = 14;
+  //接诊医生id
   int32 receptionDoctorId = 15;
+  //接诊状态 (需要业务方提供同步)
   int32 receptionStatus = 16;
+  //主诉
   string appeal = 17;
+  //医疗机构组织机构代码 WS218-2002
   string medicalOrganizationCode = 18;
+  //辅助检查项目
   string auxiliaryInspectionItems = 19;
+  //初步诊断-西医诊断编码 ICD-10
   string firstWesternMedicineCode = 20;
+  //初步诊断-西医诊断名称
   string firstWesternMedicineName = 21;
+  //初步诊断-中医病名代码 GB/T15657
   string firstTmcDiseaseCode = 22;
+  //初步诊断-中医病名名称
   string firstTmcDiseaseName = 23;
+  //初步诊断-中医症候代码 GB/T15657
   string firstTmcSymptomsCode = 24;
+  //初步诊断-中医症候名称
   string firstTmcSymptomsName = 25;
+  //辨证依据
   string evidence = 26;
+  //治则治法 GBT/16751.3
   string method = 27;
+  //医嘱项目类型代码CV06.00.229
   string projectAdviceCode = 28;
+  //医嘱项目内容
   string projectAdviceContent = 29;
+  //医嘱备注信息
   string projectAdviceRemark = 30;
+  //医嘱开立科室
   string adviceDepartmentName = 31;
+  //医嘱开立者签名
   string adviceDepartmentUserName = 32;
+  //医嘱开立日期时间
   string adviceDepartmentDate = 33;
+  //医嘱审核者签名
   string adviceDepartmentExamineUserName = 34;
+  //医嘱审核日期时间
   string adviceDepartmentExamineDate = 35;
+  //医嘱执行科室
   string executeDepartmentName = 36;
+  //医嘱执行者签名
   string executeDepartmentExamineUserName = 37;
+  //医嘱执行日期时间
   string executeDepartmentExamineDate = 38;
+  //医嘱执行状态
   string adviceStatus = 39;
+  //取消医嘱者签名
   string cancelAdviceSignature = 40;
+  //医嘱取消日期时间
   string cancelAdviceDate = 41;
+  //电子申请单编号
   string electronicNumber = 42;
+  //医师签名
   string responsibleName = 43;
+  //过敏史
   string allergicContent = 44;
+  //现病史
   string medicalHistory = 45;
+  //既往史
   string pastHistory = 46;
+  //体格检查
   string physicalExamination = 47;
+  //中医"四诊"观察结果
   string observations = 48;
+  //辅助检查结果
   string auxiliaryInspectionResult = 49;
 }
 
