@@ -26,55 +26,104 @@ type TMedicalRecordOutpatient struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id                               int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	OutpatientNumber                 string `protobuf:"bytes,2,opt,name=outpatientNumber,proto3" json:"outpatientNumber,omitempty"`
-	MedicalDepartmentName            string `protobuf:"bytes,3,opt,name=medicalDepartmentName,proto3" json:"medicalDepartmentName,omitempty"`
-	MedicalDepartmentId              string `protobuf:"bytes,4,opt,name=medicalDepartmentId,proto3" json:"medicalDepartmentId,omitempty"`
-	UserName                         string `protobuf:"bytes,5,opt,name=userName,proto3" json:"userName,omitempty"`
-	UserId                           int32  `protobuf:"varint,6,opt,name=userId,proto3" json:"userId,omitempty"`
-	Sex                              string `protobuf:"bytes,7,opt,name=sex,proto3" json:"sex,omitempty"`
-	Birthday                         string `protobuf:"bytes,8,opt,name=birthday,proto3" json:"birthday,omitempty"`
-	AgeYear                          string `protobuf:"bytes,9,opt,name=ageYear,proto3" json:"ageYear,omitempty"`
-	AgeMonth                         string `protobuf:"bytes,10,opt,name=ageMonth,proto3" json:"ageMonth,omitempty"`
-	IsAllergic                       int32  `protobuf:"varint,11,opt,name=isAllergic,proto3" json:"isAllergic,omitempty"`
-	DiagnosisDate                    string `protobuf:"bytes,12,opt,name=diagnosisDate,proto3" json:"diagnosisDate,omitempty"`
-	IsFirst                          int32  `protobuf:"varint,13,opt,name=isFirst,proto3" json:"isFirst,omitempty"`
-	ReceptionDoctorName              string `protobuf:"bytes,14,opt,name=receptionDoctorName,proto3" json:"receptionDoctorName,omitempty"`
-	ReceptionDoctorId                int32  `protobuf:"varint,15,opt,name=receptionDoctorId,proto3" json:"receptionDoctorId,omitempty"`
-	ReceptionStatus                  int32  `protobuf:"varint,16,opt,name=receptionStatus,proto3" json:"receptionStatus,omitempty"`
-	Appeal                           string `protobuf:"bytes,17,opt,name=appeal,proto3" json:"appeal,omitempty"`
-	MedicalOrganizationCode          string `protobuf:"bytes,18,opt,name=medicalOrganizationCode,proto3" json:"medicalOrganizationCode,omitempty"`
-	AuxiliaryInspectionItems         string `protobuf:"bytes,19,opt,name=auxiliaryInspectionItems,proto3" json:"auxiliaryInspectionItems,omitempty"`
-	FirstWesternMedicineCode         string `protobuf:"bytes,20,opt,name=firstWesternMedicineCode,proto3" json:"firstWesternMedicineCode,omitempty"`
-	FirstWesternMedicineName         string `protobuf:"bytes,21,opt,name=firstWesternMedicineName,proto3" json:"firstWesternMedicineName,omitempty"`
-	FirstTmcDiseaseCode              string `protobuf:"bytes,22,opt,name=firstTmcDiseaseCode,proto3" json:"firstTmcDiseaseCode,omitempty"`
-	FirstTmcDiseaseName              string `protobuf:"bytes,23,opt,name=firstTmcDiseaseName,proto3" json:"firstTmcDiseaseName,omitempty"`
-	FirstTmcSymptomsCode             string `protobuf:"bytes,24,opt,name=firstTmcSymptomsCode,proto3" json:"firstTmcSymptomsCode,omitempty"`
-	FirstTmcSymptomsName             string `protobuf:"bytes,25,opt,name=firstTmcSymptomsName,proto3" json:"firstTmcSymptomsName,omitempty"`
-	Evidence                         string `protobuf:"bytes,26,opt,name=evidence,proto3" json:"evidence,omitempty"`
-	Method                           string `protobuf:"bytes,27,opt,name=method,proto3" json:"method,omitempty"`
-	ProjectAdviceCode                string `protobuf:"bytes,28,opt,name=projectAdviceCode,proto3" json:"projectAdviceCode,omitempty"`
-	ProjectAdviceContent             string `protobuf:"bytes,29,opt,name=projectAdviceContent,proto3" json:"projectAdviceContent,omitempty"`
-	ProjectAdviceRemark              string `protobuf:"bytes,30,opt,name=projectAdviceRemark,proto3" json:"projectAdviceRemark,omitempty"`
-	AdviceDepartmentName             string `protobuf:"bytes,31,opt,name=adviceDepartmentName,proto3" json:"adviceDepartmentName,omitempty"`
-	AdviceDepartmentUserName         string `protobuf:"bytes,32,opt,name=adviceDepartmentUserName,proto3" json:"adviceDepartmentUserName,omitempty"`
-	AdviceDepartmentDate             string `protobuf:"bytes,33,opt,name=adviceDepartmentDate,proto3" json:"adviceDepartmentDate,omitempty"`
-	AdviceDepartmentExamineUserName  string `protobuf:"bytes,34,opt,name=adviceDepartmentExamineUserName,proto3" json:"adviceDepartmentExamineUserName,omitempty"`
-	AdviceDepartmentExamineDate      string `protobuf:"bytes,35,opt,name=adviceDepartmentExamineDate,proto3" json:"adviceDepartmentExamineDate,omitempty"`
-	ExecuteDepartmentName            string `protobuf:"bytes,36,opt,name=executeDepartmentName,proto3" json:"executeDepartmentName,omitempty"`
+	// 主键id
+	Id int64 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	// 门急诊号
+	OutpatientNumber string `protobuf:"bytes,2,opt,name=outpatientNumber,proto3" json:"outpatientNumber,omitempty"`
+	// 科室名称
+	MedicalDepartmentName string `protobuf:"bytes,3,opt,name=medicalDepartmentName,proto3" json:"medicalDepartmentName,omitempty"`
+	// 科室编号代码
+	MedicalDepartmentId string `protobuf:"bytes,4,opt,name=medicalDepartmentId,proto3" json:"medicalDepartmentId,omitempty"`
+	// 患者名称
+	UserName string `protobuf:"bytes,5,opt,name=userName,proto3" json:"userName,omitempty"`
+	// 患者id
+	UserId int32 `protobuf:"varint,6,opt,name=userId,proto3" json:"userId,omitempty"`
+	// 性别代码 GB/T2261.1
+	Sex string `protobuf:"bytes,7,opt,name=sex,proto3" json:"sex,omitempty"`
+	// 出生日期 yyyy-mm-dd
+	Birthday string `protobuf:"bytes,8,opt,name=birthday,proto3" json:"birthday,omitempty"`
+	// 年龄(岁)
+	AgeYear string `protobuf:"bytes,9,opt,name=ageYear,proto3" json:"ageYear,omitempty"`
+	// 年龄(月)
+	AgeMonth string `protobuf:"bytes,10,opt,name=ageMonth,proto3" json:"ageMonth,omitempty"`
+	// 过敏史标志
+	IsAllergic int32 `protobuf:"varint,11,opt,name=isAllergic,proto3" json:"isAllergic,omitempty"`
+	// 就诊日期时间
+	DiagnosisDate string `protobuf:"bytes,12,opt,name=diagnosisDate,proto3" json:"diagnosisDate,omitempty"`
+	// 初诊标志代码 1 初诊 2 复诊
+	IsFirst int32 `protobuf:"varint,13,opt,name=isFirst,proto3" json:"isFirst,omitempty"`
+	// 接诊医生名称
+	ReceptionDoctorName string `protobuf:"bytes,14,opt,name=receptionDoctorName,proto3" json:"receptionDoctorName,omitempty"`
+	// 接诊医生id
+	ReceptionDoctorId int32 `protobuf:"varint,15,opt,name=receptionDoctorId,proto3" json:"receptionDoctorId,omitempty"`
+	// 接诊状态 (需要业务方提供同步)
+	ReceptionStatus int32 `protobuf:"varint,16,opt,name=receptionStatus,proto3" json:"receptionStatus,omitempty"`
+	// 主诉
+	Appeal string `protobuf:"bytes,17,opt,name=appeal,proto3" json:"appeal,omitempty"`
+	// 医疗机构组织机构代码 WS218-2002
+	MedicalOrganizationCode string `protobuf:"bytes,18,opt,name=medicalOrganizationCode,proto3" json:"medicalOrganizationCode,omitempty"`
+	// 辅助检查项目
+	AuxiliaryInspectionItems string `protobuf:"bytes,19,opt,name=auxiliaryInspectionItems,proto3" json:"auxiliaryInspectionItems,omitempty"`
+	// 初步诊断-西医诊断编码 ICD-10
+	FirstWesternMedicineCode string `protobuf:"bytes,20,opt,name=firstWesternMedicineCode,proto3" json:"firstWesternMedicineCode,omitempty"`
+	// 初步诊断-西医诊断名称
+	FirstWesternMedicineName string `protobuf:"bytes,21,opt,name=firstWesternMedicineName,proto3" json:"firstWesternMedicineName,omitempty"`
+	// 初步诊断-中医病名代码 GB/T15657
+	FirstTmcDiseaseCode string `protobuf:"bytes,22,opt,name=firstTmcDiseaseCode,proto3" json:"firstTmcDiseaseCode,omitempty"`
+	// 初步诊断-中医病名名称
+	FirstTmcDiseaseName string `protobuf:"bytes,23,opt,name=firstTmcDiseaseName,proto3" json:"firstTmcDiseaseName,omitempty"`
+	// 初步诊断-中医症候代码 GB/T15657
+	FirstTmcSymptomsCode string `protobuf:"bytes,24,opt,name=firstTmcSymptomsCode,proto3" json:"firstTmcSymptomsCode,omitempty"`
+	// 初步诊断-中医症候名称
+	FirstTmcSymptomsName string `protobuf:"bytes,25,opt,name=firstTmcSymptomsName,proto3" json:"firstTmcSymptomsName,omitempty"`
+	// 辨证依据
+	Evidence string `protobuf:"bytes,26,opt,name=evidence,proto3" json:"evidence,omitempty"`
+	// 治则治法 GBT/16751.3
+	Method string `protobuf:"bytes,27,opt,name=method,proto3" json:"method,omitempty"`
+	// 医嘱项目类型代码CV06.00.229
+	ProjectAdviceCode string `protobuf:"bytes,28,opt,name=projectAdviceCode,proto3" json:"projectAdviceCode,omitempty"`
+	// 医嘱项目内容
+	ProjectAdviceContent string `protobuf:"bytes,29,opt,name=projectAdviceContent,proto3" json:"projectAdviceContent,omitempty"`
+	// 医嘱备注信息
+	ProjectAdviceRemark string `protobuf:"bytes,30,opt,name=projectAdviceRemark,proto3" json:"projectAdviceRemark,omitempty"`
+	// 医嘱开立科室
+	AdviceDepartmentName string `protobuf:"bytes,31,opt,name=adviceDepartmentName,proto3" json:"adviceDepartmentName,omitempty"`
+	// 医嘱开立者签名
+	AdviceDepartmentUserName string `protobuf:"bytes,32,opt,name=adviceDepartmentUserName,proto3" json:"adviceDepartmentUserName,omitempty"`
+	// 医嘱开立日期时间
+	AdviceDepartmentDate string `protobuf:"bytes,33,opt,name=adviceDepartmentDate,proto3" json:"adviceDepartmentDate,omitempty"`
+	// 医嘱审核者签名
+	AdviceDepartmentExamineUserName string `protobuf:"bytes,34,opt,name=adviceDepartmentExamineUserName,proto3" json:"adviceDepartmentExamineUserName,omitempty"`
+	// 医嘱审核日期时间
+	AdviceDepartmentExamineDate string `protobuf:"bytes,35,opt,name=adviceDepartmentExamineDate,proto3" json:"adviceDepartmentExamineDate,omitempty"`
+	// 医嘱执行科室
+	ExecuteDepartmentName string `protobuf:"bytes,36,opt,name=executeDepartmentName,proto3" json:"executeDepartmentName,omitempty"`
+	// 医嘱执行者签名
 	ExecuteDepartmentExamineUserName string `protobuf:"bytes,37,opt,name=executeDepartmentExamineUserName,proto3" json:"executeDepartmentExamineUserName,omitempty"`
-	ExecuteDepartmentExamineDate     string `protobuf:"bytes,38,opt,name=executeDepartmentExamineDate,proto3" json:"executeDepartmentExamineDate,omitempty"`
-	AdviceStatus                     string `protobuf:"bytes,39,opt,name=adviceStatus,proto3" json:"adviceStatus,omitempty"`
-	CancelAdviceSignature            string `protobuf:"bytes,40,opt,name=cancelAdviceSignature,proto3" json:"cancelAdviceSignature,omitempty"`
-	CancelAdviceDate                 string `protobuf:"bytes,41,opt,name=cancelAdviceDate,proto3" json:"cancelAdviceDate,omitempty"`
-	ElectronicNumber                 string `protobuf:"bytes,42,opt,name=electronicNumber,proto3" json:"electronicNumber,omitempty"`
-	ResponsibleName                  string `protobuf:"bytes,43,opt,name=responsibleName,proto3" json:"responsibleName,omitempty"`
-	AllergicContent                  string `protobuf:"bytes,44,opt,name=allergicContent,proto3" json:"allergicContent,omitempty"`
-	MedicalHistory                   string `protobuf:"bytes,45,opt,name=medicalHistory,proto3" json:"medicalHistory,omitempty"`
-	PastHistory                      string `protobuf:"bytes,46,opt,name=pastHistory,proto3" json:"pastHistory,omitempty"`
-	PhysicalExamination              string `protobuf:"bytes,47,opt,name=physicalExamination,proto3" json:"physicalExamination,omitempty"`
-	Observations                     string `protobuf:"bytes,48,opt,name=observations,proto3" json:"observations,omitempty"`
-	AuxiliaryInspectionResult        string `protobuf:"bytes,49,opt,name=auxiliaryInspectionResult,proto3" json:"auxiliaryInspectionResult,omitempty"`
+	// 医嘱执行日期时间
+	ExecuteDepartmentExamineDate string `protobuf:"bytes,38,opt,name=executeDepartmentExamineDate,proto3" json:"executeDepartmentExamineDate,omitempty"`
+	// 医嘱执行状态
+	AdviceStatus string `protobuf:"bytes,39,opt,name=adviceStatus,proto3" json:"adviceStatus,omitempty"`
+	// 取消医嘱者签名
+	CancelAdviceSignature string `protobuf:"bytes,40,opt,name=cancelAdviceSignature,proto3" json:"cancelAdviceSignature,omitempty"`
+	// 医嘱取消日期时间
+	CancelAdviceDate string `protobuf:"bytes,41,opt,name=cancelAdviceDate,proto3" json:"cancelAdviceDate,omitempty"`
+	// 电子申请单编号
+	ElectronicNumber string `protobuf:"bytes,42,opt,name=electronicNumber,proto3" json:"electronicNumber,omitempty"`
+	// 医师签名
+	ResponsibleName string `protobuf:"bytes,43,opt,name=responsibleName,proto3" json:"responsibleName,omitempty"`
+	// 过敏史
+	AllergicContent string `protobuf:"bytes,44,opt,name=allergicContent,proto3" json:"allergicContent,omitempty"`
+	// 现病史
+	MedicalHistory string `protobuf:"bytes,45,opt,name=medicalHistory,proto3" json:"medicalHistory,omitempty"`
+	// 既往史
+	PastHistory string `protobuf:"bytes,46,opt,name=pastHistory,proto3" json:"pastHistory,omitempty"`
+	// 体格检查
+	PhysicalExamination string `protobuf:"bytes,47,opt,name=physicalExamination,proto3" json:"physicalExamination,omitempty"`
+	// 中医"四诊"观察结果
+	Observations string `protobuf:"bytes,48,opt,name=observations,proto3" json:"observations,omitempty"`
+	// 辅助检查结果
+	AuxiliaryInspectionResult string `protobuf:"bytes,49,opt,name=auxiliaryInspectionResult,proto3" json:"auxiliaryInspectionResult,omitempty"`
 }
 
 func (x *TMedicalRecordOutpatient) Reset() {
@@ -504,54 +553,102 @@ type CreateTMedicalRecordOutpatientRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	OutpatientNumber                 string `protobuf:"bytes,1,opt,name=outpatientNumber,proto3" json:"outpatientNumber,omitempty"`
-	MedicalDepartmentName            string `protobuf:"bytes,2,opt,name=medicalDepartmentName,proto3" json:"medicalDepartmentName,omitempty"`
-	MedicalDepartmentId              string `protobuf:"bytes,3,opt,name=medicalDepartmentId,proto3" json:"medicalDepartmentId,omitempty"`
-	UserName                         string `protobuf:"bytes,4,opt,name=userName,proto3" json:"userName,omitempty"`
-	UserId                           int32  `protobuf:"varint,5,opt,name=userId,proto3" json:"userId,omitempty"`
-	Sex                              string `protobuf:"bytes,6,opt,name=sex,proto3" json:"sex,omitempty"`
-	Birthday                         string `protobuf:"bytes,7,opt,name=birthday,proto3" json:"birthday,omitempty"`
-	AgeYear                          string `protobuf:"bytes,8,opt,name=ageYear,proto3" json:"ageYear,omitempty"`
-	AgeMonth                         string `protobuf:"bytes,9,opt,name=ageMonth,proto3" json:"ageMonth,omitempty"`
-	IsAllergic                       int32  `protobuf:"varint,10,opt,name=isAllergic,proto3" json:"isAllergic,omitempty"`
-	DiagnosisDate                    string `protobuf:"bytes,11,opt,name=diagnosisDate,proto3" json:"diagnosisDate,omitempty"`
-	IsFirst                          int32  `protobuf:"varint,12,opt,name=isFirst,proto3" json:"isFirst,omitempty"`
-	ReceptionDoctorName              string `protobuf:"bytes,13,opt,name=receptionDoctorName,proto3" json:"receptionDoctorName,omitempty"`
-	ReceptionDoctorId                int32  `protobuf:"varint,14,opt,name=receptionDoctorId,proto3" json:"receptionDoctorId,omitempty"`
-	ReceptionStatus                  int32  `protobuf:"varint,15,opt,name=receptionStatus,proto3" json:"receptionStatus,omitempty"`
-	Appeal                           string `protobuf:"bytes,16,opt,name=appeal,proto3" json:"appeal,omitempty"`
-	MedicalOrganizationCode          string `protobuf:"bytes,17,opt,name=medicalOrganizationCode,proto3" json:"medicalOrganizationCode,omitempty"`
-	AuxiliaryInspectionItems         string `protobuf:"bytes,18,opt,name=auxiliaryInspectionItems,proto3" json:"auxiliaryInspectionItems,omitempty"`
-	FirstWesternMedicineCode         string `protobuf:"bytes,19,opt,name=firstWesternMedicineCode,proto3" json:"firstWesternMedicineCode,omitempty"`
-	FirstWesternMedicineName         string `protobuf:"bytes,20,opt,name=firstWesternMedicineName,proto3" json:"firstWesternMedicineName,omitempty"`
-	FirstTmcDiseaseCode              string `protobuf:"bytes,21,opt,name=firstTmcDiseaseCode,proto3" json:"firstTmcDiseaseCode,omitempty"`
-	FirstTmcDiseaseName              string `protobuf:"bytes,22,opt,name=firstTmcDiseaseName,proto3" json:"firstTmcDiseaseName,omitempty"`
-	FirstTmcSymptomsCode             string `protobuf:"bytes,23,opt,name=firstTmcSymptomsCode,proto3" json:"firstTmcSymptomsCode,omitempty"`
-	FirstTmcSymptomsName             string `protobuf:"bytes,24,opt,name=firstTmcSymptomsName,proto3" json:"firstTmcSymptomsName,omitempty"`
-	Evidence                         string `protobuf:"bytes,25,opt,name=evidence,proto3" json:"evidence,omitempty"`
-	Method                           string `protobuf:"bytes,26,opt,name=method,proto3" json:"method,omitempty"`
-	ProjectAdviceCode                string `protobuf:"bytes,27,opt,name=projectAdviceCode,proto3" json:"projectAdviceCode,omitempty"`
-	ProjectAdviceContent             string `protobuf:"bytes,28,opt,name=projectAdviceContent,proto3" json:"projectAdviceContent,omitempty"`
-	ProjectAdviceRemark              string `protobuf:"bytes,29,opt,name=projectAdviceRemark,proto3" json:"projectAdviceRemark,omitempty"`
-	AdviceDepartmentName             string `protobuf:"bytes,30,opt,name=adviceDepartmentName,proto3" json:"adviceDepartmentName,omitempty"`
-	AdviceDepartmentUserName         string `protobuf:"bytes,31,opt,name=adviceDepartmentUserName,proto3" json:"adviceDepartmentUserName,omitempty"`
-	AdviceDepartmentDate             string `protobuf:"bytes,32,opt,name=adviceDepartmentDate,proto3" json:"adviceDepartmentDate,omitempty"`
-	AdviceDepartmentExamineUserName  string `protobuf:"bytes,33,opt,name=adviceDepartmentExamineUserName,proto3" json:"adviceDepartmentExamineUserName,omitempty"`
-	AdviceDepartmentExamineDate      string `protobuf:"bytes,34,opt,name=adviceDepartmentExamineDate,proto3" json:"adviceDepartmentExamineDate,omitempty"`
-	ExecuteDepartmentName            string `protobuf:"bytes,35,opt,name=executeDepartmentName,proto3" json:"executeDepartmentName,omitempty"`
+	// 门急诊号
+	OutpatientNumber string `protobuf:"bytes,1,opt,name=outpatientNumber,proto3" json:"outpatientNumber,omitempty"`
+	// 科室名称
+	MedicalDepartmentName string `protobuf:"bytes,2,opt,name=medicalDepartmentName,proto3" json:"medicalDepartmentName,omitempty"`
+	// 科室编号代码
+	MedicalDepartmentId string `protobuf:"bytes,3,opt,name=medicalDepartmentId,proto3" json:"medicalDepartmentId,omitempty"`
+	// 患者名称
+	UserName string `protobuf:"bytes,4,opt,name=userName,proto3" json:"userName,omitempty"`
+	// 患者id
+	UserId int32 `protobuf:"varint,5,opt,name=userId,proto3" json:"userId,omitempty"`
+	// 性别代码 GB/T2261.1
+	Sex string `protobuf:"bytes,6,opt,name=sex,proto3" json:"sex,omitempty"`
+	// 出生日期
+	Birthday string `protobuf:"bytes,7,opt,name=birthday,proto3" json:"birthday,omitempty"`
+	// 年龄(岁)
+	AgeYear string `protobuf:"bytes,8,opt,name=ageYear,proto3" json:"ageYear,omitempty"`
+	// 年龄(月)
+	AgeMonth string `protobuf:"bytes,9,opt,name=ageMonth,proto3" json:"ageMonth,omitempty"`
+	// 过敏史标志
+	IsAllergic int32 `protobuf:"varint,10,opt,name=isAllergic,proto3" json:"isAllergic,omitempty"`
+	// 就诊日期时间
+	DiagnosisDate string `protobuf:"bytes,11,opt,name=diagnosisDate,proto3" json:"diagnosisDate,omitempty"`
+	// 初诊标志代码 1 初诊 2 复诊
+	IsFirst int32 `protobuf:"varint,12,opt,name=isFirst,proto3" json:"isFirst,omitempty"`
+	// 接诊医生名称
+	ReceptionDoctorName string `protobuf:"bytes,13,opt,name=receptionDoctorName,proto3" json:"receptionDoctorName,omitempty"`
+	// 接诊医生id
+	ReceptionDoctorId int32 `protobuf:"varint,14,opt,name=receptionDoctorId,proto3" json:"receptionDoctorId,omitempty"`
+	// 接诊状态 (需要业务方提供同步)
+	ReceptionStatus int32 `protobuf:"varint,15,opt,name=receptionStatus,proto3" json:"receptionStatus,omitempty"`
+	// 主诉
+	Appeal string `protobuf:"bytes,16,opt,name=appeal,proto3" json:"appeal,omitempty"`
+	// 医疗机构组织机构代码 WS218-2002
+	MedicalOrganizationCode string `protobuf:"bytes,17,opt,name=medicalOrganizationCode,proto3" json:"medicalOrganizationCode,omitempty"`
+	// 辅助检查项目
+	AuxiliaryInspectionItems string `protobuf:"bytes,18,opt,name=auxiliaryInspectionItems,proto3" json:"auxiliaryInspectionItems,omitempty"`
+	// 初步诊断-西医诊断编码 ICD-10
+	FirstWesternMedicineCode string `protobuf:"bytes,19,opt,name=firstWesternMedicineCode,proto3" json:"firstWesternMedicineCode,omitempty"`
+	// /初步诊断-西医诊断名称
+	FirstWesternMedicineName string `protobuf:"bytes,20,opt,name=firstWesternMedicineName,proto3" json:"firstWesternMedicineName,omitempty"`
+	// 初步诊断-中医病名代码 GB/T15657
+	FirstTmcDiseaseCode string `protobuf:"bytes,21,opt,name=firstTmcDiseaseCode,proto3" json:"firstTmcDiseaseCode,omitempty"`
+	// 初步诊断-中医病名名称
+	FirstTmcDiseaseName string `protobuf:"bytes,22,opt,name=firstTmcDiseaseName,proto3" json:"firstTmcDiseaseName,omitempty"`
+	// 初步诊断-中医症候代码 GB/T15657
+	FirstTmcSymptomsCode string `protobuf:"bytes,23,opt,name=firstTmcSymptomsCode,proto3" json:"firstTmcSymptomsCode,omitempty"`
+	// 初步诊断-中医症候名称
+	FirstTmcSymptomsName string `protobuf:"bytes,24,opt,name=firstTmcSymptomsName,proto3" json:"firstTmcSymptomsName,omitempty"`
+	// 辨证依据
+	Evidence string `protobuf:"bytes,25,opt,name=evidence,proto3" json:"evidence,omitempty"`
+	// 治则治法 GBT/16751.3
+	Method string `protobuf:"bytes,26,opt,name=method,proto3" json:"method,omitempty"`
+	// 医嘱项目类型代码CV06.00.229
+	ProjectAdviceCode string `protobuf:"bytes,27,opt,name=projectAdviceCode,proto3" json:"projectAdviceCode,omitempty"`
+	// 医嘱项目内容
+	ProjectAdviceContent string `protobuf:"bytes,28,opt,name=projectAdviceContent,proto3" json:"projectAdviceContent,omitempty"`
+	// 医嘱备注信息
+	ProjectAdviceRemark string `protobuf:"bytes,29,opt,name=projectAdviceRemark,proto3" json:"projectAdviceRemark,omitempty"`
+	// 医嘱开立科室
+	AdviceDepartmentName string `protobuf:"bytes,30,opt,name=adviceDepartmentName,proto3" json:"adviceDepartmentName,omitempty"`
+	// 医嘱开立者签名
+	AdviceDepartmentUserName string `protobuf:"bytes,31,opt,name=adviceDepartmentUserName,proto3" json:"adviceDepartmentUserName,omitempty"`
+	// 医嘱开立日期时间
+	AdviceDepartmentDate string `protobuf:"bytes,32,opt,name=adviceDepartmentDate,proto3" json:"adviceDepartmentDate,omitempty"`
+	// 医嘱审核者签名
+	AdviceDepartmentExamineUserName string `protobuf:"bytes,33,opt,name=adviceDepartmentExamineUserName,proto3" json:"adviceDepartmentExamineUserName,omitempty"`
+	// 医嘱审核日期时间
+	AdviceDepartmentExamineDate string `protobuf:"bytes,34,opt,name=adviceDepartmentExamineDate,proto3" json:"adviceDepartmentExamineDate,omitempty"`
+	// 医嘱执行科室
+	ExecuteDepartmentName string `protobuf:"bytes,35,opt,name=executeDepartmentName,proto3" json:"executeDepartmentName,omitempty"`
+	// 医嘱执行者签名
 	ExecuteDepartmentExamineUserName string `protobuf:"bytes,36,opt,name=executeDepartmentExamineUserName,proto3" json:"executeDepartmentExamineUserName,omitempty"`
-	ExecuteDepartmentExamineDate     string `protobuf:"bytes,37,opt,name=executeDepartmentExamineDate,proto3" json:"executeDepartmentExamineDate,omitempty"`
-	AdviceStatus                     string `protobuf:"bytes,38,opt,name=adviceStatus,proto3" json:"adviceStatus,omitempty"`
-	CancelAdviceSignature            string `protobuf:"bytes,39,opt,name=cancelAdviceSignature,proto3" json:"cancelAdviceSignature,omitempty"`
-	CancelAdviceDate                 string `protobuf:"bytes,40,opt,name=cancelAdviceDate,proto3" json:"cancelAdviceDate,omitempty"`
-	ElectronicNumber                 string `protobuf:"bytes,41,opt,name=electronicNumber,proto3" json:"electronicNumber,omitempty"`
-	ResponsibleName                  string `protobuf:"bytes,42,opt,name=responsibleName,proto3" json:"responsibleName,omitempty"`
-	AllergicContent                  string `protobuf:"bytes,43,opt,name=allergicContent,proto3" json:"allergicContent,omitempty"`
-	MedicalHistory                   string `protobuf:"bytes,44,opt,name=medicalHistory,proto3" json:"medicalHistory,omitempty"`
-	PastHistory                      string `protobuf:"bytes,45,opt,name=pastHistory,proto3" json:"pastHistory,omitempty"`
-	PhysicalExamination              string `protobuf:"bytes,46,opt,name=physicalExamination,proto3" json:"physicalExamination,omitempty"`
-	Observations                     string `protobuf:"bytes,47,opt,name=observations,proto3" json:"observations,omitempty"`
-	AuxiliaryInspectionResult        string `protobuf:"bytes,48,opt,name=auxiliaryInspectionResult,proto3" json:"auxiliaryInspectionResult,omitempty"`
+	// 医嘱执行日期时间
+	ExecuteDepartmentExamineDate string `protobuf:"bytes,37,opt,name=executeDepartmentExamineDate,proto3" json:"executeDepartmentExamineDate,omitempty"`
+	// 医嘱执行状态
+	AdviceStatus string `protobuf:"bytes,38,opt,name=adviceStatus,proto3" json:"adviceStatus,omitempty"`
+	// 取消医嘱者签名
+	CancelAdviceSignature string `protobuf:"bytes,39,opt,name=cancelAdviceSignature,proto3" json:"cancelAdviceSignature,omitempty"`
+	// 医嘱取消日期时间
+	CancelAdviceDate string `protobuf:"bytes,40,opt,name=cancelAdviceDate,proto3" json:"cancelAdviceDate,omitempty"`
+	// 电子申请单编号
+	ElectronicNumber string `protobuf:"bytes,41,opt,name=electronicNumber,proto3" json:"electronicNumber,omitempty"`
+	// 医师签名
+	ResponsibleName string `protobuf:"bytes,42,opt,name=responsibleName,proto3" json:"responsibleName,omitempty"`
+	// 过敏史
+	AllergicContent string `protobuf:"bytes,43,opt,name=allergicContent,proto3" json:"allergicContent,omitempty"`
+	// 现病史
+	MedicalHistory string `protobuf:"bytes,44,opt,name=medicalHistory,proto3" json:"medicalHistory,omitempty"`
+	// 既往史
+	PastHistory string `protobuf:"bytes,45,opt,name=pastHistory,proto3" json:"pastHistory,omitempty"`
+	// 体格检查
+	PhysicalExamination string `protobuf:"bytes,46,opt,name=physicalExamination,proto3" json:"physicalExamination,omitempty"`
+	// 中医"四诊"观察结果
+	Observations string `protobuf:"bytes,47,opt,name=observations,proto3" json:"observations,omitempty"`
+	// 辅助检查结果
+	AuxiliaryInspectionResult string `protobuf:"bytes,48,opt,name=auxiliaryInspectionResult,proto3" json:"auxiliaryInspectionResult,omitempty"`
 }
 
 func (x *CreateTMedicalRecordOutpatientRequest) Reset() {
@@ -927,6 +1024,7 @@ type CreateTMedicalRecordOutpatientResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	// 添加结果
 	Result int32 `protobuf:"varint,1,opt,name=result,proto3" json:"result,omitempty"`
 }
 
@@ -974,55 +1072,104 @@ type UpdateTMedicalRecordOutpatientRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id                               int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	OutpatientNumber                 string `protobuf:"bytes,2,opt,name=outpatientNumber,proto3" json:"outpatientNumber,omitempty"`
-	MedicalDepartmentName            string `protobuf:"bytes,3,opt,name=medicalDepartmentName,proto3" json:"medicalDepartmentName,omitempty"`
-	MedicalDepartmentId              string `protobuf:"bytes,4,opt,name=medicalDepartmentId,proto3" json:"medicalDepartmentId,omitempty"`
-	UserName                         string `protobuf:"bytes,5,opt,name=userName,proto3" json:"userName,omitempty"`
-	UserId                           int32  `protobuf:"varint,6,opt,name=userId,proto3" json:"userId,omitempty"`
-	Sex                              string `protobuf:"bytes,7,opt,name=sex,proto3" json:"sex,omitempty"`
-	Birthday                         string `protobuf:"bytes,8,opt,name=birthday,proto3" json:"birthday,omitempty"`
-	AgeYear                          string `protobuf:"bytes,9,opt,name=ageYear,proto3" json:"ageYear,omitempty"`
-	AgeMonth                         string `protobuf:"bytes,10,opt,name=ageMonth,proto3" json:"ageMonth,omitempty"`
-	IsAllergic                       int32  `protobuf:"varint,11,opt,name=isAllergic,proto3" json:"isAllergic,omitempty"`
-	DiagnosisDate                    string `protobuf:"bytes,12,opt,name=diagnosisDate,proto3" json:"diagnosisDate,omitempty"`
-	IsFirst                          int32  `protobuf:"varint,13,opt,name=isFirst,proto3" json:"isFirst,omitempty"`
-	ReceptionDoctorName              string `protobuf:"bytes,14,opt,name=receptionDoctorName,proto3" json:"receptionDoctorName,omitempty"`
-	ReceptionDoctorId                int32  `protobuf:"varint,15,opt,name=receptionDoctorId,proto3" json:"receptionDoctorId,omitempty"`
-	ReceptionStatus                  int32  `protobuf:"varint,16,opt,name=receptionStatus,proto3" json:"receptionStatus,omitempty"`
-	Appeal                           string `protobuf:"bytes,17,opt,name=appeal,proto3" json:"appeal,omitempty"`
-	MedicalOrganizationCode          string `protobuf:"bytes,18,opt,name=medicalOrganizationCode,proto3" json:"medicalOrganizationCode,omitempty"`
-	AuxiliaryInspectionItems         string `protobuf:"bytes,19,opt,name=auxiliaryInspectionItems,proto3" json:"auxiliaryInspectionItems,omitempty"`
-	FirstWesternMedicineCode         string `protobuf:"bytes,20,opt,name=firstWesternMedicineCode,proto3" json:"firstWesternMedicineCode,omitempty"`
-	FirstWesternMedicineName         string `protobuf:"bytes,21,opt,name=firstWesternMedicineName,proto3" json:"firstWesternMedicineName,omitempty"`
-	FirstTmcDiseaseCode              string `protobuf:"bytes,22,opt,name=firstTmcDiseaseCode,proto3" json:"firstTmcDiseaseCode,omitempty"`
-	FirstTmcDiseaseName              string `protobuf:"bytes,23,opt,name=firstTmcDiseaseName,proto3" json:"firstTmcDiseaseName,omitempty"`
-	FirstTmcSymptomsCode             string `protobuf:"bytes,24,opt,name=firstTmcSymptomsCode,proto3" json:"firstTmcSymptomsCode,omitempty"`
-	FirstTmcSymptomsName             string `protobuf:"bytes,25,opt,name=firstTmcSymptomsName,proto3" json:"firstTmcSymptomsName,omitempty"`
-	Evidence                         string `protobuf:"bytes,26,opt,name=evidence,proto3" json:"evidence,omitempty"`
-	Method                           string `protobuf:"bytes,27,opt,name=method,proto3" json:"method,omitempty"`
-	ProjectAdviceCode                string `protobuf:"bytes,28,opt,name=projectAdviceCode,proto3" json:"projectAdviceCode,omitempty"`
-	ProjectAdviceContent             string `protobuf:"bytes,29,opt,name=projectAdviceContent,proto3" json:"projectAdviceContent,omitempty"`
-	ProjectAdviceRemark              string `protobuf:"bytes,30,opt,name=projectAdviceRemark,proto3" json:"projectAdviceRemark,omitempty"`
-	AdviceDepartmentName             string `protobuf:"bytes,31,opt,name=adviceDepartmentName,proto3" json:"adviceDepartmentName,omitempty"`
-	AdviceDepartmentUserName         string `protobuf:"bytes,32,opt,name=adviceDepartmentUserName,proto3" json:"adviceDepartmentUserName,omitempty"`
-	AdviceDepartmentDate             string `protobuf:"bytes,33,opt,name=adviceDepartmentDate,proto3" json:"adviceDepartmentDate,omitempty"`
-	AdviceDepartmentExamineUserName  string `protobuf:"bytes,34,opt,name=adviceDepartmentExamineUserName,proto3" json:"adviceDepartmentExamineUserName,omitempty"`
-	AdviceDepartmentExamineDate      string `protobuf:"bytes,35,opt,name=adviceDepartmentExamineDate,proto3" json:"adviceDepartmentExamineDate,omitempty"`
-	ExecuteDepartmentName            string `protobuf:"bytes,36,opt,name=executeDepartmentName,proto3" json:"executeDepartmentName,omitempty"`
+	// 主键id
+	Id int64 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	// 门急诊号
+	OutpatientNumber string `protobuf:"bytes,2,opt,name=outpatientNumber,proto3" json:"outpatientNumber,omitempty"`
+	// 科室名称
+	MedicalDepartmentName string `protobuf:"bytes,3,opt,name=medicalDepartmentName,proto3" json:"medicalDepartmentName,omitempty"`
+	// 科室编号代码
+	MedicalDepartmentId string `protobuf:"bytes,4,opt,name=medicalDepartmentId,proto3" json:"medicalDepartmentId,omitempty"`
+	// 患者名称
+	UserName string `protobuf:"bytes,5,opt,name=userName,proto3" json:"userName,omitempty"`
+	// 患者id
+	UserId int32 `protobuf:"varint,6,opt,name=userId,proto3" json:"userId,omitempty"`
+	// 性别代码 GB/T2261.1
+	Sex string `protobuf:"bytes,7,opt,name=sex,proto3" json:"sex,omitempty"`
+	// 出生日期 yyyy-mm-dd
+	Birthday string `protobuf:"bytes,8,opt,name=birthday,proto3" json:"birthday,omitempty"`
+	// 年龄(岁)
+	AgeYear string `protobuf:"bytes,9,opt,name=ageYear,proto3" json:"ageYear,omitempty"`
+	// 年龄(月)
+	AgeMonth string `protobuf:"bytes,10,opt,name=ageMonth,proto3" json:"ageMonth,omitempty"`
+	// 过敏史标志
+	IsAllergic int32 `protobuf:"varint,11,opt,name=isAllergic,proto3" json:"isAllergic,omitempty"`
+	// 就诊日期时间
+	DiagnosisDate string `protobuf:"bytes,12,opt,name=diagnosisDate,proto3" json:"diagnosisDate,omitempty"`
+	// 初诊标志代码 1 初诊 2 复诊
+	IsFirst int32 `protobuf:"varint,13,opt,name=isFirst,proto3" json:"isFirst,omitempty"`
+	// 接诊医生名称
+	ReceptionDoctorName string `protobuf:"bytes,14,opt,name=receptionDoctorName,proto3" json:"receptionDoctorName,omitempty"`
+	// 接诊医生id
+	ReceptionDoctorId int32 `protobuf:"varint,15,opt,name=receptionDoctorId,proto3" json:"receptionDoctorId,omitempty"`
+	// 接诊状态 (需要业务方提供同步)
+	ReceptionStatus int32 `protobuf:"varint,16,opt,name=receptionStatus,proto3" json:"receptionStatus,omitempty"`
+	// 主诉
+	Appeal string `protobuf:"bytes,17,opt,name=appeal,proto3" json:"appeal,omitempty"`
+	// 医疗机构组织机构代码 WS218-2002
+	MedicalOrganizationCode string `protobuf:"bytes,18,opt,name=medicalOrganizationCode,proto3" json:"medicalOrganizationCode,omitempty"`
+	// 辅助检查项目
+	AuxiliaryInspectionItems string `protobuf:"bytes,19,opt,name=auxiliaryInspectionItems,proto3" json:"auxiliaryInspectionItems,omitempty"`
+	// 初步诊断-西医诊断编码 ICD-10
+	FirstWesternMedicineCode string `protobuf:"bytes,20,opt,name=firstWesternMedicineCode,proto3" json:"firstWesternMedicineCode,omitempty"`
+	// 初步诊断-西医诊断名称
+	FirstWesternMedicineName string `protobuf:"bytes,21,opt,name=firstWesternMedicineName,proto3" json:"firstWesternMedicineName,omitempty"`
+	// 初步诊断-中医病名代码 GB/T15657
+	FirstTmcDiseaseCode string `protobuf:"bytes,22,opt,name=firstTmcDiseaseCode,proto3" json:"firstTmcDiseaseCode,omitempty"`
+	// 初步诊断-中医病名名称
+	FirstTmcDiseaseName string `protobuf:"bytes,23,opt,name=firstTmcDiseaseName,proto3" json:"firstTmcDiseaseName,omitempty"`
+	// 初步诊断-中医症候代码 GB/T15657
+	FirstTmcSymptomsCode string `protobuf:"bytes,24,opt,name=firstTmcSymptomsCode,proto3" json:"firstTmcSymptomsCode,omitempty"`
+	// 初步诊断-中医症候名称
+	FirstTmcSymptomsName string `protobuf:"bytes,25,opt,name=firstTmcSymptomsName,proto3" json:"firstTmcSymptomsName,omitempty"`
+	// 辨证依据
+	Evidence string `protobuf:"bytes,26,opt,name=evidence,proto3" json:"evidence,omitempty"`
+	// 治则治法 GBT/16751.3
+	Method string `protobuf:"bytes,27,opt,name=method,proto3" json:"method,omitempty"`
+	// 医嘱项目类型代码CV06.00.229
+	ProjectAdviceCode string `protobuf:"bytes,28,opt,name=projectAdviceCode,proto3" json:"projectAdviceCode,omitempty"`
+	// 医嘱项目内容
+	ProjectAdviceContent string `protobuf:"bytes,29,opt,name=projectAdviceContent,proto3" json:"projectAdviceContent,omitempty"`
+	// 医嘱备注信息
+	ProjectAdviceRemark string `protobuf:"bytes,30,opt,name=projectAdviceRemark,proto3" json:"projectAdviceRemark,omitempty"`
+	// 医嘱开立科室
+	AdviceDepartmentName string `protobuf:"bytes,31,opt,name=adviceDepartmentName,proto3" json:"adviceDepartmentName,omitempty"`
+	// 医嘱开立者签名
+	AdviceDepartmentUserName string `protobuf:"bytes,32,opt,name=adviceDepartmentUserName,proto3" json:"adviceDepartmentUserName,omitempty"`
+	// 医嘱开立日期时间
+	AdviceDepartmentDate string `protobuf:"bytes,33,opt,name=adviceDepartmentDate,proto3" json:"adviceDepartmentDate,omitempty"`
+	// 医嘱审核者签名
+	AdviceDepartmentExamineUserName string `protobuf:"bytes,34,opt,name=adviceDepartmentExamineUserName,proto3" json:"adviceDepartmentExamineUserName,omitempty"`
+	// 医嘱审核日期时间
+	AdviceDepartmentExamineDate string `protobuf:"bytes,35,opt,name=adviceDepartmentExamineDate,proto3" json:"adviceDepartmentExamineDate,omitempty"`
+	// 医嘱执行科室
+	ExecuteDepartmentName string `protobuf:"bytes,36,opt,name=executeDepartmentName,proto3" json:"executeDepartmentName,omitempty"`
+	// 医嘱执行者签名
 	ExecuteDepartmentExamineUserName string `protobuf:"bytes,37,opt,name=executeDepartmentExamineUserName,proto3" json:"executeDepartmentExamineUserName,omitempty"`
-	ExecuteDepartmentExamineDate     string `protobuf:"bytes,38,opt,name=executeDepartmentExamineDate,proto3" json:"executeDepartmentExamineDate,omitempty"`
-	AdviceStatus                     string `protobuf:"bytes,39,opt,name=adviceStatus,proto3" json:"adviceStatus,omitempty"`
-	CancelAdviceSignature            string `protobuf:"bytes,40,opt,name=cancelAdviceSignature,proto3" json:"cancelAdviceSignature,omitempty"`
-	CancelAdviceDate                 string `protobuf:"bytes,41,opt,name=cancelAdviceDate,proto3" json:"cancelAdviceDate,omitempty"`
-	ElectronicNumber                 string `protobuf:"bytes,42,opt,name=electronicNumber,proto3" json:"electronicNumber,omitempty"`
-	ResponsibleName                  string `protobuf:"bytes,43,opt,name=responsibleName,proto3" json:"responsibleName,omitempty"`
-	AllergicContent                  string `protobuf:"bytes,44,opt,name=allergicContent,proto3" json:"allergicContent,omitempty"`
-	MedicalHistory                   string `protobuf:"bytes,45,opt,name=medicalHistory,proto3" json:"medicalHistory,omitempty"`
-	PastHistory                      string `protobuf:"bytes,46,opt,name=pastHistory,proto3" json:"pastHistory,omitempty"`
-	PhysicalExamination              string `protobuf:"bytes,47,opt,name=physicalExamination,proto3" json:"physicalExamination,omitempty"`
-	Observations                     string `protobuf:"bytes,48,opt,name=observations,proto3" json:"observations,omitempty"`
-	AuxiliaryInspectionResult        string `protobuf:"bytes,49,opt,name=auxiliaryInspectionResult,proto3" json:"auxiliaryInspectionResult,omitempty"`
+	// 医嘱执行日期时间
+	ExecuteDepartmentExamineDate string `protobuf:"bytes,38,opt,name=executeDepartmentExamineDate,proto3" json:"executeDepartmentExamineDate,omitempty"`
+	// 医嘱执行状态
+	AdviceStatus string `protobuf:"bytes,39,opt,name=adviceStatus,proto3" json:"adviceStatus,omitempty"`
+	// 取消医嘱者签名
+	CancelAdviceSignature string `protobuf:"bytes,40,opt,name=cancelAdviceSignature,proto3" json:"cancelAdviceSignature,omitempty"`
+	// 医嘱取消日期时间
+	CancelAdviceDate string `protobuf:"bytes,41,opt,name=cancelAdviceDate,proto3" json:"cancelAdviceDate,omitempty"`
+	// 电子申请单编号
+	ElectronicNumber string `protobuf:"bytes,42,opt,name=electronicNumber,proto3" json:"electronicNumber,omitempty"`
+	// 医师签名
+	ResponsibleName string `protobuf:"bytes,43,opt,name=responsibleName,proto3" json:"responsibleName,omitempty"`
+	// 过敏史
+	AllergicContent string `protobuf:"bytes,44,opt,name=allergicContent,proto3" json:"allergicContent,omitempty"`
+	// 现病史
+	MedicalHistory string `protobuf:"bytes,45,opt,name=medicalHistory,proto3" json:"medicalHistory,omitempty"`
+	// 既往史
+	PastHistory string `protobuf:"bytes,46,opt,name=pastHistory,proto3" json:"pastHistory,omitempty"`
+	// 体格检查
+	PhysicalExamination string `protobuf:"bytes,47,opt,name=physicalExamination,proto3" json:"physicalExamination,omitempty"`
+	// 中医"四诊"观察结果
+	Observations string `protobuf:"bytes,48,opt,name=observations,proto3" json:"observations,omitempty"`
+	// 辅助检查结果
+	AuxiliaryInspectionResult string `protobuf:"bytes,49,opt,name=auxiliaryInspectionResult,proto3" json:"auxiliaryInspectionResult,omitempty"`
 }
 
 func (x *UpdateTMedicalRecordOutpatientRequest) Reset() {
@@ -1405,6 +1552,7 @@ type UpdateTMedicalRecordOutpatientResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	// 更新结果
 	Result int32 `protobuf:"varint,1,opt,name=result,proto3" json:"result,omitempty"`
 }
 
@@ -1452,8 +1600,18 @@ type QueryTMedicalRecordOutpatientRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id        int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	PatientId string `protobuf:"bytes,2,opt,name=patientId,proto3" json:"patientId,omitempty"`
+	// 主键
+	Id int64 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	// 患者id
+	UserId string `protobuf:"bytes,2,opt,name=userId,proto3" json:"userId,omitempty"`
+	// 创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+	StartTime string `protobuf:"bytes,3,opt,name=startTime,proto3" json:"startTime,omitempty"`
+	// 创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+	EndTime string `protobuf:"bytes,4,opt,name=endTime,proto3" json:"endTime,omitempty"`
+	// 页数
+	PageNum int32 `protobuf:"varint,5,opt,name=pageNum,proto3" json:"pageNum,omitempty"`
+	// 条数
+	PageSize int32 `protobuf:"varint,6,opt,name=pageSize,proto3" json:"pageSize,omitempty"`
 }
 
 func (x *QueryTMedicalRecordOutpatientRequest) Reset() {
@@ -1495,11 +1653,39 @@ func (x *QueryTMedicalRecordOutpatientRequest) GetId() int64 {
 	return 0
 }
 
-func (x *QueryTMedicalRecordOutpatientRequest) GetPatientId() string {
+func (x *QueryTMedicalRecordOutpatientRequest) GetUserId() string {
 	if x != nil {
-		return x.PatientId
+		return x.UserId
 	}
 	return ""
+}
+
+func (x *QueryTMedicalRecordOutpatientRequest) GetStartTime() string {
+	if x != nil {
+		return x.StartTime
+	}
+	return ""
+}
+
+func (x *QueryTMedicalRecordOutpatientRequest) GetEndTime() string {
+	if x != nil {
+		return x.EndTime
+	}
+	return ""
+}
+
+func (x *QueryTMedicalRecordOutpatientRequest) GetPageNum() int32 {
+	if x != nil {
+		return x.PageNum
+	}
+	return 0
+}
+
+func (x *QueryTMedicalRecordOutpatientRequest) GetPageSize() int32 {
+	if x != nil {
+		return x.PageSize
+	}
+	return 0
 }
 
 type ListMedicalRecordOutpatientResponse struct {
@@ -1507,6 +1693,7 @@ type ListMedicalRecordOutpatientResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	// list
 	Items []*TMedicalRecordOutpatient `protobuf:"bytes,1,rep,name=items,proto3" json:"items,omitempty"`
 }
 
@@ -1987,71 +2174,78 @@ var file_data_TMedicalRecordOutpatient_proto_rawDesc = []byte{
 	0x74, 0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64,
 	0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e,
 	0x73, 0x65, 0x12, 0x16, 0x0a, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x01, 0x20, 0x01,
-	0x28, 0x05, 0x52, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x22, 0x54, 0x0a, 0x24, 0x51, 0x75,
-	0x65, 0x72, 0x79, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72,
-	0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65,
-	0x73, 0x74, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02,
-	0x69, 0x64, 0x12, 0x1c, 0x0a, 0x09, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x18,
-	0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64,
-	0x22, 0x63, 0x0a, 0x23, 0x4c, 0x69, 0x73, 0x74, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52,
-	0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52,
-	0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x3c, 0x0a, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73,
-	0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x26, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65,
-	0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65,
-	0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x05,
-	0x69, 0x74, 0x65, 0x6d, 0x73, 0x32, 0xea, 0x05, 0x0a, 0x1e, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61,
+	0x28, 0x05, 0x52, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x22, 0xbc, 0x01, 0x0a, 0x24, 0x51,
+	0x75, 0x65, 0x72, 0x79, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f,
+	0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x71, 0x75,
+	0x65, 0x73, 0x74, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52,
+	0x02, 0x69, 0x64, 0x12, 0x16, 0x0a, 0x06, 0x75, 0x73, 0x65, 0x72, 0x49, 0x64, 0x18, 0x02, 0x20,
+	0x01, 0x28, 0x09, 0x52, 0x06, 0x75, 0x73, 0x65, 0x72, 0x49, 0x64, 0x12, 0x1c, 0x0a, 0x09, 0x73,
+	0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09,
+	0x73, 0x74, 0x61, 0x72, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x18, 0x0a, 0x07, 0x65, 0x6e, 0x64,
+	0x54, 0x69, 0x6d, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x65, 0x6e, 0x64, 0x54,
+	0x69, 0x6d, 0x65, 0x12, 0x18, 0x0a, 0x07, 0x70, 0x61, 0x67, 0x65, 0x4e, 0x75, 0x6d, 0x18, 0x05,
+	0x20, 0x01, 0x28, 0x05, 0x52, 0x07, 0x70, 0x61, 0x67, 0x65, 0x4e, 0x75, 0x6d, 0x12, 0x1a, 0x0a,
+	0x08, 0x70, 0x61, 0x67, 0x65, 0x53, 0x69, 0x7a, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x05, 0x52,
+	0x08, 0x70, 0x61, 0x67, 0x65, 0x53, 0x69, 0x7a, 0x65, 0x22, 0x63, 0x0a, 0x23, 0x4c, 0x69, 0x73,
+	0x74, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75,
+	0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65,
+	0x12, 0x3c, 0x0a, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32,
+	0x26, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x54,
+	0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74,
+	0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x32, 0xf2,
+	0x05, 0x0a, 0x1e, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64,
+	0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63,
+	0x65, 0x12, 0xa4, 0x01, 0x0a, 0x1b, 0x47, 0x65, 0x74, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61,
 	0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e,
-	0x74, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0xa4, 0x01, 0x0a, 0x1b, 0x47, 0x65, 0x74,
-	0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75,
-	0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x12, 0x30, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e,
-	0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x47, 0x65, 0x74, 0x54, 0x4d, 0x65, 0x64, 0x69,
-	0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69,
-	0x65, 0x6e, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x26, 0x2e, 0x64, 0x61, 0x74,
-	0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63,
-	0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65,
-	0x6e, 0x74, 0x22, 0x2b, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x25, 0x12, 0x23, 0x2f, 0x76, 0x31, 0x2f,
-	0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x2f, 0x6f,
-	0x75, 0x74, 0x5f, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x2f, 0x7b, 0x69, 0x64, 0x7d, 0x12,
-	0xb6, 0x01, 0x0a, 0x1e, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63,
-	0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65,
-	0x6e, 0x74, 0x12, 0x33, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61,
-	0x6c, 0x2e, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c,
-	0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74,
-	0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x34, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d,
-	0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x54, 0x4d, 0x65,
-	0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61,
-	0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x29, 0x82,
-	0xd3, 0xe4, 0x93, 0x02, 0x23, 0x22, 0x1e, 0x2f, 0x76, 0x31, 0x2f, 0x6d, 0x65, 0x64, 0x69, 0x63,
-	0x61, 0x6c, 0x2f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x2f, 0x6f, 0x75, 0x74, 0x5f, 0x70, 0x61,
-	0x74, 0x69, 0x65, 0x6e, 0x74, 0x3a, 0x01, 0x2a, 0x12, 0xb6, 0x01, 0x0a, 0x1e, 0x55, 0x70, 0x64,
+	0x74, 0x12, 0x30, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c,
+	0x2e, 0x47, 0x65, 0x74, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f,
+	0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x71, 0x75,
+	0x65, 0x73, 0x74, 0x1a, 0x26, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63,
+	0x61, 0x6c, 0x2e, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72,
+	0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x22, 0x2b, 0x82, 0xd3, 0xe4,
+	0x93, 0x02, 0x25, 0x12, 0x23, 0x2f, 0x76, 0x31, 0x2f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c,
+	0x2f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x2f, 0x6f, 0x75, 0x74, 0x5f, 0x70, 0x61, 0x74, 0x69,
+	0x65, 0x6e, 0x74, 0x2f, 0x7b, 0x69, 0x64, 0x7d, 0x12, 0xb6, 0x01, 0x0a, 0x1e, 0x43, 0x72, 0x65,
 	0x61, 0x74, 0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72,
 	0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x12, 0x33, 0x2e, 0x64, 0x61,
-	0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x55, 0x70, 0x64, 0x61, 0x74,
+	0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x43, 0x72, 0x65, 0x61, 0x74,
 	0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f,
 	0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
 	0x1a, 0x34, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e,
-	0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65,
+	0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65,
 	0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65,
-	0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x29, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x23, 0x1a, 0x1e,
+	0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x29, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x23, 0x22, 0x1e,
 	0x2f, 0x76, 0x31, 0x2f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2f, 0x72, 0x65, 0x63, 0x6f,
 	0x72, 0x64, 0x2f, 0x6f, 0x75, 0x74, 0x5f, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x3a, 0x01,
-	0x2a, 0x12, 0xae, 0x01, 0x0a, 0x1d, 0x51, 0x75, 0x65, 0x72, 0x79, 0x54, 0x4d, 0x65, 0x64, 0x69,
-	0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69,
-	0x65, 0x6e, 0x74, 0x12, 0x32, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63,
-	0x61, 0x6c, 0x2e, 0x51, 0x75, 0x65, 0x72, 0x79, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c,
-	0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74,
-	0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x31, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d,
-	0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x4c, 0x69, 0x73, 0x74, 0x4d, 0x65, 0x64, 0x69, 0x63,
+	0x2a, 0x12, 0xb6, 0x01, 0x0a, 0x1e, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x54, 0x4d, 0x65, 0x64,
+	0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74,
+	0x69, 0x65, 0x6e, 0x74, 0x12, 0x33, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69,
+	0x63, 0x61, 0x6c, 0x2e, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63,
 	0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65,
-	0x6e, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x26, 0x82, 0xd3, 0xe4, 0x93,
-	0x02, 0x20, 0x12, 0x1e, 0x2f, 0x76, 0x31, 0x2f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2f,
-	0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x2f, 0x6f, 0x75, 0x74, 0x5f, 0x70, 0x61, 0x74, 0x69, 0x65,
-	0x6e, 0x74, 0x42, 0x4f, 0x0a, 0x0c, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63,
-	0x61, 0x6c, 0x42, 0x17, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72,
-	0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5a, 0x26, 0x67, 0x69, 0x74,
-	0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68,
-	0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x64,
-	0x61, 0x74, 0x61, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x6e, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x34, 0x2e, 0x64, 0x61, 0x74, 0x61,
+	0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x54,
+	0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f, 0x75, 0x74,
+	0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22,
+	0x29, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x23, 0x1a, 0x1e, 0x2f, 0x76, 0x31, 0x2f, 0x6d, 0x65, 0x64,
+	0x69, 0x63, 0x61, 0x6c, 0x2f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x2f, 0x6f, 0x75, 0x74, 0x5f,
+	0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x3a, 0x01, 0x2a, 0x12, 0xb6, 0x01, 0x0a, 0x1d, 0x51,
+	0x75, 0x65, 0x72, 0x79, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f,
+	0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x12, 0x32, 0x2e, 0x64,
+	0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x51, 0x75, 0x65, 0x72,
+	0x79, 0x54, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x4f,
+	0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
+	0x1a, 0x31, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e,
+	0x4c, 0x69, 0x73, 0x74, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72,
+	0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f,
+	0x6e, 0x73, 0x65, 0x22, 0x2e, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x28, 0x22, 0x23, 0x2f, 0x76, 0x31,
+	0x2f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x2f,
+	0x6f, 0x75, 0x74, 0x5f, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x2f, 0x6c, 0x69, 0x73, 0x74,
+	0x3a, 0x01, 0x2a, 0x42, 0x4f, 0x0a, 0x0c, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69,
+	0x63, 0x61, 0x6c, 0x42, 0x17, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f,
+	0x72, 0x64, 0x4f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5a, 0x26, 0x67, 0x69,
+	0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70,
+	0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f,
+	0x64, 0x61, 0x74, 0x61, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (

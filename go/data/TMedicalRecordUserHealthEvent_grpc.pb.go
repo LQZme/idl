@@ -22,9 +22,13 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicalRecordUserHealthEventServiceClient interface {
+	// 通过主键id获取卫生事件数据
 	GetTMedicalRecordUserHealthEvent(ctx context.Context, in *GetTMedicalRecordUserHealthEventRequest, opts ...grpc.CallOption) (*TMedicalRecordUserHealthEvent, error)
+	// 添加卫生事件数据
 	CreateTMedicalRecordUserHealthEvent(ctx context.Context, in *CreateTMedicalRecordUserHealthEventRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordUserHealthEventResponse, error)
+	// 更新卫生事件数据
 	UpdateTMedicalRecordUserHealthEvent(ctx context.Context, in *UpdateTMedicalRecordUserHealthEventRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordUserHealthEventResponse, error)
+	// 分页时间维度查询卫生事件数据
 	QueryTMedicalRecordUserHealthEvent(ctx context.Context, in *QueryTMedicalRecordUserHealthEventRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserHealthEventResponse, error)
 }
 
@@ -76,9 +80,13 @@ func (c *medicalRecordUserHealthEventServiceClient) QueryTMedicalRecordUserHealt
 // All implementations must embed UnimplementedMedicalRecordUserHealthEventServiceServer
 // for forward compatibility
 type MedicalRecordUserHealthEventServiceServer interface {
+	// 通过主键id获取卫生事件数据
 	GetTMedicalRecordUserHealthEvent(context.Context, *GetTMedicalRecordUserHealthEventRequest) (*TMedicalRecordUserHealthEvent, error)
+	// 添加卫生事件数据
 	CreateTMedicalRecordUserHealthEvent(context.Context, *CreateTMedicalRecordUserHealthEventRequest) (*CreateTMedicalRecordUserHealthEventResponse, error)
+	// 更新卫生事件数据
 	UpdateTMedicalRecordUserHealthEvent(context.Context, *UpdateTMedicalRecordUserHealthEventRequest) (*UpdateTMedicalRecordUserHealthEventResponse, error)
+	// 分页时间维度查询卫生事件数据
 	QueryTMedicalRecordUserHealthEvent(context.Context, *QueryTMedicalRecordUserHealthEventRequest) (*ListMedicalRecordUserHealthEventResponse, error)
 	mustEmbedUnimplementedMedicalRecordUserHealthEventServiceServer()
 }

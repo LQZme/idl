@@ -3,6 +3,9 @@ package data.medical;
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
+ * <pre>
+ *电子病历-门(急)诊-留观数据
+ * </pre>
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
@@ -15,6 +18,37 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
   public static final String SERVICE_NAME = "data.medical.MedicalRecordOutpatientObserveService";
 
   // Static method descriptors that strictly reflect the proto.
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest,
+      data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> getGetTMedicalRecordOutpatientObserveMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTMedicalRecordOutpatientObserve",
+      requestType = data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest.class,
+      responseType = data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest,
+      data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> getGetTMedicalRecordOutpatientObserveMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest, data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> getGetTMedicalRecordOutpatientObserveMethod;
+    if ((getGetTMedicalRecordOutpatientObserveMethod = MedicalRecordOutpatientObserveServiceGrpc.getGetTMedicalRecordOutpatientObserveMethod) == null) {
+      synchronized (MedicalRecordOutpatientObserveServiceGrpc.class) {
+        if ((getGetTMedicalRecordOutpatientObserveMethod = MedicalRecordOutpatientObserveServiceGrpc.getGetTMedicalRecordOutpatientObserveMethod) == null) {
+          MedicalRecordOutpatientObserveServiceGrpc.getGetTMedicalRecordOutpatientObserveMethod = getGetTMedicalRecordOutpatientObserveMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest, data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTMedicalRecordOutpatientObserve"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordOutpatientObserveServiceMethodDescriptorSupplier("GetTMedicalRecordOutpatientObserve"))
+              .build();
+        }
+      }
+    }
+    return getGetTMedicalRecordOutpatientObserveMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest,
       data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse> getCreateTMedicalRecordOutpatientObserveMethod;
 
@@ -153,10 +187,26 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-留观数据
+   * </pre>
    */
   public static abstract class MedicalRecordOutpatientObserveServiceImplBase implements io.grpc.BindableService {
 
     /**
+     * <pre>
+     *通过主键id获取留观数据
+     * </pre>
+     */
+    public void getTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTMedicalRecordOutpatientObserveMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *添加留观数据
+     * </pre>
      */
     public void createTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse> responseObserver) {
@@ -164,6 +214,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新留观数据
+     * </pre>
      */
     public void updateTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse> responseObserver) {
@@ -171,6 +224,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询留观数据
+     * </pre>
      */
     public void queryTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse> responseObserver) {
@@ -179,6 +235,13 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+          .addMethod(
+            getGetTMedicalRecordOutpatientObserveMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest,
+                data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve>(
+                  this, METHODID_GET_TMEDICAL_RECORD_OUTPATIENT_OBSERVE)))
           .addMethod(
             getCreateTMedicalRecordOutpatientObserveMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -205,6 +268,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-留观数据
+   * </pre>
    */
   public static final class MedicalRecordOutpatientObserveServiceStub extends io.grpc.stub.AbstractAsyncStub<MedicalRecordOutpatientObserveServiceStub> {
     private MedicalRecordOutpatientObserveServiceStub(
@@ -219,6 +285,20 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取留观数据
+     * </pre>
+     */
+    public void getTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTMedicalRecordOutpatientObserveMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *添加留观数据
+     * </pre>
      */
     public void createTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse> responseObserver) {
@@ -227,6 +307,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新留观数据
+     * </pre>
      */
     public void updateTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse> responseObserver) {
@@ -235,6 +318,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询留观数据
+     * </pre>
      */
     public void queryTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse> responseObserver) {
@@ -244,6 +330,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-留观数据
+   * </pre>
    */
   public static final class MedicalRecordOutpatientObserveServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<MedicalRecordOutpatientObserveServiceBlockingStub> {
     private MedicalRecordOutpatientObserveServiceBlockingStub(
@@ -258,6 +347,19 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取留观数据
+     * </pre>
+     */
+    public data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve getTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTMedicalRecordOutpatientObserveMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *添加留观数据
+     * </pre>
      */
     public data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse createTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -265,6 +367,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新留观数据
+     * </pre>
      */
     public data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse updateTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -272,6 +377,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询留观数据
+     * </pre>
      */
     public data.medical.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse queryTMedicalRecordOutpatientObserve(data.medical.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -280,6 +388,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-留观数据
+   * </pre>
    */
   public static final class MedicalRecordOutpatientObserveServiceFutureStub extends io.grpc.stub.AbstractFutureStub<MedicalRecordOutpatientObserveServiceFutureStub> {
     private MedicalRecordOutpatientObserveServiceFutureStub(
@@ -294,6 +405,20 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取留观数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> getTMedicalRecordOutpatientObserve(
+        data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTMedicalRecordOutpatientObserveMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *添加留观数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse> createTMedicalRecordOutpatientObserve(
         data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest request) {
@@ -302,6 +427,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新留观数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveResponse> updateTMedicalRecordOutpatientObserve(
         data.medical.MedicalRecordOutpatientObserve.UpdateTMedicalRecordOutpatientObserveRequest request) {
@@ -310,6 +438,9 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询留观数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatientObserve.ListMedicalRecordOutpatientObserveResponse> queryTMedicalRecordOutpatientObserve(
         data.medical.MedicalRecordOutpatientObserve.QueryTMedicalRecordOutpatientObserveRequest request) {
@@ -318,9 +449,10 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     }
   }
 
-  private static final int METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT_OBSERVE = 0;
-  private static final int METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT_OBSERVE = 1;
-  private static final int METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT_OBSERVE = 2;
+  private static final int METHODID_GET_TMEDICAL_RECORD_OUTPATIENT_OBSERVE = 0;
+  private static final int METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT_OBSERVE = 1;
+  private static final int METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT_OBSERVE = 2;
+  private static final int METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT_OBSERVE = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -339,6 +471,10 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
+        case METHODID_GET_TMEDICAL_RECORD_OUTPATIENT_OBSERVE:
+          serviceImpl.getTMedicalRecordOutpatientObserve((data.medical.MedicalRecordOutpatientObserve.GetTMedicalRecordOutpatientObserveRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve>) responseObserver);
+          break;
         case METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT_OBSERVE:
           serviceImpl.createTMedicalRecordOutpatientObserve((data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientObserve.CreateTMedicalRecordOutpatientObserveResponse>) responseObserver);
@@ -412,6 +548,7 @@ public final class MedicalRecordOutpatientObserveServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MedicalRecordOutpatientObserveServiceFileDescriptorSupplier())
+              .addMethod(getGetTMedicalRecordOutpatientObserveMethod())
               .addMethod(getCreateTMedicalRecordOutpatientObserveMethod())
               .addMethod(getUpdateTMedicalRecordOutpatientObserveMethod())
               .addMethod(getQueryTMedicalRecordOutpatientObserveMethod())
