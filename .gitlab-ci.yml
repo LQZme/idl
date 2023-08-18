@@ -52,7 +52,8 @@ push_maven:
   script:
     - cd java
     - test "$CI_COMMIT_TAG" && PACKAGE_TAG=${CI_COMMIT_TAG} || PACKAGE_TAG=${CI_COMMIT_SHORT_SHA}
-    - mvn clean deploy -s settings.xml -DskipTests
+    - mvn clean package -s settings.xml -DskipTests
+    - mvn deploy -s settings.xml -DskipTests
   allow_failure: false
   when: on_success
   interruptible: true
