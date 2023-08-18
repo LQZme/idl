@@ -1,0 +1,2386 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TResidentHealthRecordsUserInspect.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ResidentHealthRecordsUserInspectService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/resident/health/inspect/info": {
+      "post": {
+        "summary": "添加居民健康档案健康体检信息",
+        "operationId": "ResidentHealthRecordsUserInspectService_CreateTResidentHealthRecordsUserInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTResidentHealthRecordsUserInspectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTResidentHealthRecordsUserInspectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInspectService"
+        ]
+      },
+      "put": {
+        "summary": "更新居民健康档案健康体检信息",
+        "operationId": "ResidentHealthRecordsUserInspectService_UpdateTResidentHealthRecordsUserInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTResidentHealthRecordsUserInspectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTResidentHealthRecordsUserInspectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInspectService"
+        ]
+      }
+    },
+    "/v1/resident/health/inspect/info/{id}": {
+      "get": {
+        "summary": "通过主键id获取居民健康档案健康体检信息",
+        "operationId": "ResidentHealthRecordsUserInspectService_GetTResidentHealthRecordsUserInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTResidentHealthRecordsUserInspect"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInspectService"
+        ]
+      }
+    },
+    "/v1/resident/health/inspect/list": {
+      "post": {
+        "summary": "分页居民健康档案健康体检信息",
+        "operationId": "ResidentHealthRecordsUserInspectService_QueryTResidentHealthRecordsUserInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListResidentHealthRecordsUserInspectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTResidentHealthRecordsUserInspectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInspectService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalCreateTResidentHealthRecordsUserInspectRequest": {
+      "type": "object",
+      "properties": {
+        "healthCode": {
+          "type": "string",
+          "title": "居民健康档案编号"
+        },
+        "inspectId": {
+          "type": "string",
+          "title": "体检表编号"
+        },
+        "userName": {
+          "type": "string",
+          "title": "本人姓名"
+        },
+        "responsibleName": {
+          "type": "string",
+          "title": "责任医师姓名"
+        },
+        "inspectDate": {
+          "type": "string",
+          "title": "检查日期"
+        },
+        "symptomCode": {
+          "type": "string",
+          "title": "症状代码"
+        },
+        "symptomName": {
+          "type": "string",
+          "title": "症状名称"
+        },
+        "temperature": {
+          "type": "string",
+          "title": "体温℃"
+        },
+        "pulseFrequency": {
+          "type": "string",
+          "title": "脉搏 次/min"
+        },
+        "respiratoryFrequency": {
+          "type": "string",
+          "title": "呼吸频率 次/min"
+        },
+        "leftContractionFrequency": {
+          "type": "string",
+          "title": "左侧收缩压 mmhg"
+        },
+        "leftDiastolicFrequency": {
+          "type": "string",
+          "title": "左侧舒张压 mmhg"
+        },
+        "rightContractionFrequency": {
+          "type": "string",
+          "title": "右侧收缩压 mmhg"
+        },
+        "rightDiastolicFrequency": {
+          "type": "string",
+          "title": "右侧舒张压 mmhg"
+        },
+        "height": {
+          "type": "string",
+          "title": "身高 cm"
+        },
+        "weight": {
+          "type": "string",
+          "title": "体重 kg"
+        },
+        "waistline": {
+          "type": "string",
+          "title": "腰围 cm"
+        },
+        "constitutionIndex": {
+          "type": "string",
+          "title": "体质指数"
+        },
+        "oldPeopleHealthStatusCode": {
+          "type": "string",
+          "title": "老年人健康状态自我评估代码 CV04.01.013"
+        },
+        "oldPeopleSelfCareCode": {
+          "type": "string",
+          "title": "老年人生活自理能力自我评估代码CV04.01.014"
+        },
+        "oldPeopleCognitiveResultCode": {
+          "type": "string",
+          "title": "老年人认知功能粗筛结果代码 1粗筛阴形 2粗筛阳性"
+        },
+        "oldPeopleCognitiveScore": {
+          "type": "string",
+          "title": "老年人认知功能评分"
+        },
+        "oldPeopleEmotionResultCode": {
+          "type": "string",
+          "title": "老年人情感状态粗筛结果代码 1粗筛阴性 2粗筛阳性"
+        },
+        "oldPeopleDepressedScore": {
+          "type": "string",
+          "title": "老年人抑郁评分"
+        },
+        "motionFrequency": {
+          "type": "string",
+          "title": "运动频率代码 CV03.00.111"
+        },
+        "motionTime": {
+          "type": "string",
+          "title": "运动时长(min)"
+        },
+        "exerciseTime": {
+          "type": "string",
+          "title": "坚持运动时间(月)"
+        },
+        "modeOfMotion": {
+          "type": "string",
+          "title": "运动方式说明"
+        },
+        "dietaryHabitCode": {
+          "type": "string",
+          "title": "饮食习惯代码CV03.00.107"
+        },
+        "smokingStatusCode": {
+          "type": "string",
+          "title": "吸烟状况代码 1 从不吸烟 2 过去吸,已戒烟 3吸烟"
+        },
+        "smokingVolume": {
+          "type": "string",
+          "title": "日吸烟量(支)"
+        },
+        "smokingAge": {
+          "type": "string",
+          "title": "开始吸烟年龄(岁)"
+        },
+        "quitSmokingAge": {
+          "type": "string",
+          "title": "戒烟年龄(岁)"
+        },
+        "drinkingFrequencyCode": {
+          "type": "string",
+          "title": "饮酒频率代码CV03.00.104"
+        },
+        "drinkingVolume": {
+          "type": "string",
+          "title": "日饮酒量(两)"
+        },
+        "isStopDrinking": {
+          "type": "integer",
+          "format": "int32",
+          "title": "戒烟标志"
+        },
+        "stopDrinkingAge": {
+          "type": "string",
+          "title": "戒烟年龄(岁)"
+        },
+        "drinkingAge": {
+          "type": "string",
+          "title": "开始饮酒年龄(岁)"
+        },
+        "isDrunkenness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "醉酒标志"
+        },
+        "typesOfDrinkingCode": {
+          "type": "string",
+          "title": "饮酒种类代码CV03.00.105"
+        },
+        "isOccupationalExposure": {
+          "type": "integer",
+          "format": "int32",
+          "title": "职业暴露标志"
+        },
+        "hazardousOccupationDesc": {
+          "type": "string",
+          "title": "有危害因素接触职业描述"
+        },
+        "hazardousOccupationDuration": {
+          "type": "string",
+          "title": "从事有危害因素职业时长"
+        },
+        "hazardousOccupationCode": {
+          "type": "string",
+          "title": "职业暴露危险因素种类代码CV03.00.203"
+        },
+        "hazardousOccupationName": {
+          "type": "string",
+          "title": "职业暴露危险因素名称"
+        },
+        "isProtectiveMeasures": {
+          "type": "integer",
+          "format": "int32",
+          "title": "职业防护措施标志"
+        },
+        "lipInspectResultCode": {
+          "type": "string",
+          "title": "口唇外观检查结果代码 CV04.10.007"
+        },
+        "toothCode": {
+          "type": "string",
+          "title": "齿列类别代码CV04.10.010"
+        },
+        "toothDesc": {
+          "type": "string",
+          "title": "齿列描述"
+        },
+        "throatInspectCode": {
+          "type": "string",
+          "title": "咽部检查结果代码 1 无充血 2 充血 3淋巴滤泡增生"
+        },
+        "leftEye": {
+          "type": "string",
+          "title": "左眼裸眼远视力值"
+        },
+        "rightEye": {
+          "type": "string",
+          "title": "右眼裸眼远视力值"
+        },
+        "leftCorrectEye": {
+          "type": "string",
+          "title": "左眼矫正远视力值"
+        },
+        "rightCorrectEye": {
+          "type": "string",
+          "title": "右眼矫正远视力值"
+        },
+        "hearingInspectResultCode": {
+          "type": "string",
+          "title": "听力检测结果代码 1 听见 2 听不清或无法听见"
+        },
+        "motionStatusCode": {
+          "type": "string",
+          "title": "运动功能状态代码 1 可顺利完成 2 无法独立完成其中任何一个动作"
+        },
+        "fundusInspectIsAbnormal": {
+          "type": "integer",
+          "format": "int32",
+          "title": "眼底检查结果异常标志"
+        },
+        "fundusInspectDesc": {
+          "type": "string",
+          "title": "眼底检查结果异常描述"
+        },
+        "skinInspectCode": {
+          "type": "string",
+          "title": "皮肤检查结果代码CV04.10.004"
+        },
+        "scleraInspectCode": {
+          "type": "string",
+          "title": "巩膜检查结果代码CV04.10.006"
+        },
+        "lymphNodeInspectCode": {
+          "type": "string",
+          "title": "淋巴结检查结果代码CV04.10.011"
+        },
+        "isBarrelChest": {
+          "type": "integer",
+          "format": "int32",
+          "title": "桶状胸标志"
+        },
+        "isPulmonaryBreathSounds": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肺部异常呼吸音标志"
+        },
+        "pulmonaryBreathSoundsDesc": {
+          "type": "string",
+          "title": "肺部异常呼吸音描述"
+        },
+        "isLungRale": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肺部罗音标志"
+        },
+        "lungRaleDesc": {
+          "type": "string",
+          "title": "肺部罗音描述"
+        },
+        "heartRate": {
+          "type": "string",
+          "title": "心率(次/min)"
+        },
+        "heartRateCode": {
+          "type": "string",
+          "title": "心律类别代码 l。 心律齐 2。 心律不齐 3。 心律绝对不齐"
+        },
+        "isCardiacMurmur": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心脏杂音标志"
+        },
+        "cardiacMurmurDesc": {
+          "type": "string",
+          "title": "心脏杂音描述"
+        },
+        "isAbdominalTenderness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部压痛标志"
+        },
+        "abdominalTendernessDesc": {
+          "type": "string",
+          "title": "腹部压痛描述"
+        },
+        "isAbdominalMass": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部包块标志"
+        },
+        "abdominalMassDesc": {
+          "type": "string",
+          "title": "腹部包块描述"
+        },
+        "isHepatomegaly": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肝大标志"
+        },
+        "hepatomegalyDesc": {
+          "type": "string",
+          "title": "肝大描述"
+        },
+        "isSplenomegaly": {
+          "type": "integer",
+          "format": "int32",
+          "title": "脾大标志"
+        },
+        "splenomegalyDesc": {
+          "type": "string",
+          "title": "脾大描述"
+        },
+        "isAbdominalMobilityDullness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部移动性浊音标志"
+        },
+        "abdominalMobilityDullnessDesc": {
+          "type": "string",
+          "title": "腹部移动性浊音描述"
+        },
+        "edemaOfLowerExtremitiesCode": {
+          "type": "string",
+          "title": "下肢水肿检查结果代码CV04.10.014"
+        },
+        "dorsalisPedisArteryPulsationCode": {
+          "type": "string",
+          "title": "足背动脉搏动代码CV04.10.015"
+        },
+        "anusInspectCode": {
+          "type": "string",
+          "title": "肛门指诊检查结果类别代码CV04.10.013"
+        },
+        "breastInspectCode": {
+          "type": "string",
+          "title": "乳腺检查结果代码CV04.10.012"
+        },
+        "isVulvaAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外阴异常标志"
+        },
+        "vulvaAbnormalitiesDesc": {
+          "type": "string",
+          "title": "外阴异常描述"
+        },
+        "isVaginalAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "阴道异常标志"
+        },
+        "vaginalAbnormalitiesDesc": {
+          "type": "string",
+          "title": "阴道异常描述"
+        },
+        "isCervicalAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫颈异常标志"
+        },
+        "cervicalAbnormalitiesDesc": {
+          "type": "string",
+          "title": "宫颈异常描述"
+        },
+        "isAbnormalUterineBody": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫体异常标志"
+        },
+        "abnormalUterineBodyDesc": {
+          "type": "string",
+          "title": "宫体异常描述"
+        },
+        "isAttachmentAbnormality": {
+          "type": "integer",
+          "format": "int32",
+          "title": "附件异常标志"
+        },
+        "attachmentAbnormalityDesc": {
+          "type": "string",
+          "title": "附件异常描述"
+        },
+        "otherResult": {
+          "type": "string",
+          "title": "其他查体结果"
+        },
+        "hemoglobin": {
+          "type": "string",
+          "title": "血红蛋白值 g/L"
+        },
+        "bloodCell": {
+          "type": "string",
+          "title": "白细胞计数值 (G/L)"
+        },
+        "platelet": {
+          "type": "string",
+          "title": "血小板计数值(G/L)"
+        },
+        "urinaryProteinInspectCode": {
+          "type": "string",
+          "title": "尿蛋白定性检测结果代码 CV04.50.015"
+        },
+        "urinaryProteinInspect": {
+          "type": "string",
+          "title": "尿蛋白定量检测值(mg/24h〉"
+        },
+        "glucoseInspectCode": {
+          "type": "string",
+          "title": "尿糖定性检测结果代码 CV04.50.015"
+        },
+        "glucoseInspect": {
+          "type": "string",
+          "title": "尿糖定量检测(mmol/L)"
+        },
+        "ketoneInspectCode": {
+          "type": "string",
+          "title": "尿酮体定性检测结果代码 CV04.50.015"
+        },
+        "urinaryOccultBloodCode": {
+          "type": "string",
+          "title": "尿潜血检测结果代码CV04.50.015"
+        },
+        "specificGravity": {
+          "type": "string",
+          "title": "尿比重"
+        },
+        "urinePh": {
+          "type": "string",
+          "title": "尿液酸碱度"
+        },
+        "urinaryMicroalbumin": {
+          "type": "string",
+          "title": "尿微量白蛋 白(mg/dL)"
+        },
+        "fastingGlucose": {
+          "type": "string",
+          "title": "空腹血糖值 (mmol/L)"
+        },
+        "postprandialGlucoseValue": {
+          "type": "string",
+          "title": "餐后2小时血糖值(mmol/L)"
+        },
+        "isElectrocardiogram": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心电图异常标志"
+        },
+        "electrocardiogramDesc": {
+          "type": "string",
+          "title": "心电图异常描述"
+        },
+        "isFecalOccultBlood": {
+          "type": "integer",
+          "format": "int32",
+          "title": "大便潜血标志"
+        },
+        "glycosylatedHemoglobinValue": {
+          "type": "string",
+          "title": "糖化血红蛋白值(%)"
+        },
+        "hdagCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒表面抗原检测结果代码 1阴性 2阳性"
+        },
+        "hdagECode": {
+          "type": "string",
+          "title": "乙型肝炎病毒e抗原检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒表耐抗体检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusEAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒e抗体检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusCoreAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒核心抗体检测结果代码 1阴性 2阳性"
+        },
+        "serumAlanineTransaminaseValue": {
+          "type": "string",
+          "title": "血清谷丙转氨酶值 (U/L)"
+        },
+        "serumGlutamicOxaloaceticRansaminaseValue": {
+          "type": "string",
+          "title": "血清谷草转氨酶值(U/L)"
+        },
+        "albumin": {
+          "type": "string",
+          "title": "白蛋白浓度(g/L)"
+        },
+        "totalBilirubin": {
+          "type": "string",
+          "title": "总胆红素值"
+        },
+        "comprehensiveBilirubin": {
+          "type": "string",
+          "title": "结合胆红素值"
+        },
+        "bloodCreatinine": {
+          "type": "string",
+          "title": "血肌酐值"
+        },
+        "bloodUreaNitrogenDetectionValue": {
+          "type": "string",
+          "title": "血尿素氮检测值"
+        },
+        "bloodPotassiumConcentration": {
+          "type": "string",
+          "title": "血钾浓度"
+        },
+        "bloodSodiumConcentration": {
+          "type": "string",
+          "title": "血钠浓度"
+        },
+        "totalCholesterol": {
+          "type": "string",
+          "title": "总胆固醇值"
+        },
+        "triglyceride": {
+          "type": "string",
+          "title": "甘油三酯值"
+        },
+        "serumLowDensityLipoproteinCholesterol": {
+          "type": "string",
+          "title": "血清低密度脂蛋白胆固醇检测值"
+        },
+        "serumHeighDensityLipoproteinCholesterol": {
+          "type": "string",
+          "title": "血清高密度脂蛋自胆固醇检测值"
+        },
+        "carcinoembryonicAntigenConcentrationValue": {
+          "type": "string",
+          "title": "癌胚抗原浓度值"
+        },
+        "isChestXPhotography": {
+          "type": "integer",
+          "format": "int32",
+          "title": "胸部X线检查异常标志"
+        },
+        "chestXPhotographyDesc": {
+          "type": "string",
+          "title": "胸部X线检查异常描述"
+        },
+        "isBUltrasoundExamination": {
+          "type": "integer",
+          "format": "int32",
+          "title": "B超检查异常标志"
+        },
+        "bUltrasoundExaminationDesc": {
+          "type": "string",
+          "title": "B超检查异常描述"
+        },
+        "isCervicalSmear": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫颈涂片异常标志"
+        },
+        "cervicalSmearDesc": {
+          "type": "string",
+          "title": "宫颈涂片异常描述"
+        },
+        "otherAuxiliaryExamination": {
+          "type": "string",
+          "title": "其他辅助检查"
+        },
+        "tmcConstitutionClassificationCode": {
+          "type": "string",
+          "title": "中医体质分类代码 CV05.01.005"
+        },
+        "healthProblemCode": {
+          "type": "string",
+          "title": "现存主要健康问题代码 ICD-10"
+        },
+        "tmcConstitutionClassificationResultCode": {
+          "type": "string",
+          "title": "中医体质分类判定结果代码  1是2基本是 3倾向是"
+        },
+        "hospitalizedDate": {
+          "type": "string",
+          "title": "入院日期"
+        },
+        "hospitalizedContent": {
+          "type": "string",
+          "title": "入院原因"
+        },
+        "dischargeDate": {
+          "type": "string",
+          "title": "出院日期"
+        },
+        "otherMedicalOrganizationCode": {
+          "type": "string",
+          "title": "曾住院医疗机构名称"
+        },
+        "otherInpatientNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "曾住院病案号"
+        },
+        "otherFamilyBedFacilitiesName": {
+          "type": "string",
+          "title": "曾建立家庭病床医疗机构名称"
+        },
+        "otherFamilyBedNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "曾建立家庭病床病案号"
+        },
+        "familyBedDate": {
+          "type": "string",
+          "title": "家庭病床见床日期"
+        },
+        "familyBedContent": {
+          "type": "string",
+          "title": "家庭病床建立原因"
+        },
+        "familyBedLeaveDate": {
+          "type": "string",
+          "title": "家庭病床撤床日期"
+        },
+        "tcmCode": {
+          "type": "string",
+          "title": "中药类别代码CV06.00.101"
+        },
+        "drugName": {
+          "type": "string",
+          "title": "药物名称"
+        },
+        "drugDosageFrequency": {
+          "type": "string",
+          "title": "药物使用频率"
+        },
+        "drugDosageUnit": {
+          "type": "string",
+          "title": "药物使用剂量单位"
+        },
+        "drugDosageCount": {
+          "type": "string",
+          "title": "药物使用次剂量"
+        },
+        "drugDosageTotal": {
+          "type": "string",
+          "title": "药物使用总剂量"
+        },
+        "drugChannelCode": {
+          "type": "string",
+          "title": "药物使用途径代码 CV06.00.102"
+        },
+        "medicationComplianceCode": {
+          "type": "string",
+          "title": "服药依从性代码 1规律 2间断 3 不服药"
+        },
+        "vaccineNameCode": {
+          "type": "string",
+          "title": "疫苗名称代码 CV08.50.001"
+        },
+        "vaccineBatchNumber": {
+          "type": "string",
+          "title": "疫苗批号"
+        },
+        "vaccineDate": {
+          "type": "string",
+          "title": "疫苗接种日期"
+        },
+        "vaccineCompanyName": {
+          "type": "string",
+          "title": "疫苗接种单位名称"
+        },
+        "isHealthEvaluate": {
+          "type": "integer",
+          "format": "int32",
+          "title": "健康评价异常标志"
+        },
+        "healthEvaluateDesc": {
+          "type": "string",
+          "title": "健康评价异常描述"
+        },
+        "healthGuidanceCode": {
+          "type": "string",
+          "title": "健康指导代码 1 纳入慢性病患者健康管理 2.建议复查 3,建议转诊"
+        },
+        "riskFactorControlCode": {
+          "type": "string",
+          "title": "危险因素控制建议代码 CV06.00.218"
+        },
+        "targetWeight": {
+          "type": "string",
+          "title": "目标体重"
+        },
+        "suggestedVaccinationNameCode": {
+          "type": "string",
+          "title": "建议接种疫苗名称代码"
+        }
+      }
+    },
+    "medicalCreateTResidentHealthRecordsUserInspectResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "添加结果"
+        }
+      }
+    },
+    "medicalListResidentHealthRecordsUserInspectResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTResidentHealthRecordsUserInspect"
+          },
+          "title": "list"
+        }
+      }
+    },
+    "medicalQueryTResidentHealthRecordsUserInspectRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        }
+      }
+    },
+    "medicalTResidentHealthRecordsUserInspect": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "居民健康档案编号"
+        },
+        "inspectId": {
+          "type": "string",
+          "title": "体检表编号"
+        },
+        "userName": {
+          "type": "string",
+          "title": "本人姓名"
+        },
+        "responsibleName": {
+          "type": "string",
+          "title": "责任医师姓名"
+        },
+        "inspectDate": {
+          "type": "string",
+          "title": "检查日期"
+        },
+        "symptomCode": {
+          "type": "string",
+          "title": "症状代码"
+        },
+        "symptomName": {
+          "type": "string",
+          "title": "症状名称"
+        },
+        "temperature": {
+          "type": "string",
+          "title": "体温℃"
+        },
+        "pulseFrequency": {
+          "type": "string",
+          "title": "脉搏 次/min"
+        },
+        "respiratoryFrequency": {
+          "type": "string",
+          "title": "呼吸频率 次/min"
+        },
+        "leftContractionFrequency": {
+          "type": "string",
+          "title": "左侧收缩压 mmhg"
+        },
+        "leftDiastolicFrequency": {
+          "type": "string",
+          "title": "左侧舒张压 mmhg"
+        },
+        "rightContractionFrequency": {
+          "type": "string",
+          "title": "右侧收缩压 mmhg"
+        },
+        "rightDiastolicFrequency": {
+          "type": "string",
+          "title": "右侧舒张压 mmhg"
+        },
+        "height": {
+          "type": "string",
+          "title": "身高 cm"
+        },
+        "weight": {
+          "type": "string",
+          "title": "体重 kg"
+        },
+        "waistline": {
+          "type": "string",
+          "title": "腰围 cm"
+        },
+        "constitutionIndex": {
+          "type": "string",
+          "title": "体质指数"
+        },
+        "oldPeopleHealthStatusCode": {
+          "type": "string",
+          "title": "老年人健康状态自我评估代码 CV04.01.013"
+        },
+        "oldPeopleSelfCareCode": {
+          "type": "string",
+          "title": "老年人生活自理能力自我评估代码CV04.01.014"
+        },
+        "oldPeopleCognitiveResultCode": {
+          "type": "string",
+          "title": "老年人认知功能粗筛结果代码 1粗筛阴形 2粗筛阳性"
+        },
+        "oldPeopleCognitiveScore": {
+          "type": "string",
+          "title": "老年人认知功能评分"
+        },
+        "oldPeopleEmotionResultCode": {
+          "type": "string",
+          "title": "老年人情感状态粗筛结果代码 1粗筛阴性 2粗筛阳性"
+        },
+        "oldPeopleDepressedScore": {
+          "type": "string",
+          "title": "老年人抑郁评分"
+        },
+        "motionFrequency": {
+          "type": "string",
+          "title": "运动频率代码 CV03.00.111"
+        },
+        "motionTime": {
+          "type": "string",
+          "title": "运动时长(min)"
+        },
+        "exerciseTime": {
+          "type": "string",
+          "title": "坚持运动时间(月)"
+        },
+        "modeOfMotion": {
+          "type": "string",
+          "title": "运动方式说明"
+        },
+        "dietaryHabitCode": {
+          "type": "string",
+          "title": "饮食习惯代码CV03.00.107"
+        },
+        "smokingStatusCode": {
+          "type": "string",
+          "title": "吸烟状况代码 1 从不吸烟 2 过去吸,已戒烟 3吸烟"
+        },
+        "smokingVolume": {
+          "type": "string",
+          "title": "日吸烟量(支)"
+        },
+        "smokingAge": {
+          "type": "string",
+          "title": "开始吸烟年龄(岁)"
+        },
+        "quitSmokingAge": {
+          "type": "string",
+          "title": "戒烟年龄(岁)"
+        },
+        "drinkingFrequencyCode": {
+          "type": "string",
+          "title": "饮酒频率代码CV03.00.104"
+        },
+        "drinkingVolume": {
+          "type": "string",
+          "title": "日饮酒量(两)"
+        },
+        "isStopDrinking": {
+          "type": "integer",
+          "format": "int32",
+          "title": "戒烟标志"
+        },
+        "stopDrinkingAge": {
+          "type": "string",
+          "title": "戒烟年龄(岁)"
+        },
+        "drinkingAge": {
+          "type": "string",
+          "title": "开始饮酒年龄(岁)"
+        },
+        "isDrunkenness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "醉酒标志"
+        },
+        "typesOfDrinkingCode": {
+          "type": "string",
+          "title": "饮酒种类代码CV03.00.105"
+        },
+        "isOccupationalExposure": {
+          "type": "integer",
+          "format": "int32",
+          "title": "职业暴露标志"
+        },
+        "hazardousOccupationDesc": {
+          "type": "string",
+          "title": "有危害因素接触职业描述"
+        },
+        "hazardousOccupationDuration": {
+          "type": "string",
+          "title": "从事有危害因素职业时长"
+        },
+        "hazardousOccupationCode": {
+          "type": "string",
+          "title": "职业暴露危险因素种类代码CV03.00.203"
+        },
+        "hazardousOccupationName": {
+          "type": "string",
+          "title": "职业暴露危险因素名称"
+        },
+        "isProtectiveMeasures": {
+          "type": "integer",
+          "format": "int32",
+          "title": "职业防护措施标志"
+        },
+        "lipInspectResultCode": {
+          "type": "string",
+          "title": "口唇外观检查结果代码 CV04.10.007"
+        },
+        "toothCode": {
+          "type": "string",
+          "title": "齿列类别代码CV04.10.010"
+        },
+        "toothDesc": {
+          "type": "string",
+          "title": "齿列描述"
+        },
+        "throatInspectCode": {
+          "type": "string",
+          "title": "咽部检查结果代码 1 无充血 2 充血 3淋巴滤泡增生"
+        },
+        "leftEye": {
+          "type": "string",
+          "title": "左眼裸眼远视力值"
+        },
+        "rightEye": {
+          "type": "string",
+          "title": "右眼裸眼远视力值"
+        },
+        "leftCorrectEye": {
+          "type": "string",
+          "title": "左眼矫正远视力值"
+        },
+        "rightCorrectEye": {
+          "type": "string",
+          "title": "右眼矫正远视力值"
+        },
+        "hearingInspectResultCode": {
+          "type": "string",
+          "title": "听力检测结果代码 1 听见 2 听不清或无法听见"
+        },
+        "motionStatusCode": {
+          "type": "string",
+          "title": "运动功能状态代码 1 可顺利完成 2 无法独立完成其中任何一个动作"
+        },
+        "fundusInspectIsAbnormal": {
+          "type": "integer",
+          "format": "int32",
+          "title": "眼底检查结果异常标志"
+        },
+        "fundusInspectDesc": {
+          "type": "string",
+          "title": "眼底检查结果异常描述"
+        },
+        "skinInspectCode": {
+          "type": "string",
+          "title": "皮肤检查结果代码CV04.10.004"
+        },
+        "scleraInspectCode": {
+          "type": "string",
+          "title": "巩膜检查结果代码CV04.10.006"
+        },
+        "lymphNodeInspectCode": {
+          "type": "string",
+          "title": "淋巴结检查结果代码CV04.10.011"
+        },
+        "isBarrelChest": {
+          "type": "integer",
+          "format": "int32",
+          "title": "桶状胸标志"
+        },
+        "isPulmonaryBreathSounds": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肺部异常呼吸音标志"
+        },
+        "pulmonaryBreathSoundsDesc": {
+          "type": "string",
+          "title": "肺部异常呼吸音描述"
+        },
+        "isLungRale": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肺部罗音标志"
+        },
+        "lungRaleDesc": {
+          "type": "string",
+          "title": "肺部罗音描述"
+        },
+        "heartRate": {
+          "type": "string",
+          "title": "心率(次/min)"
+        },
+        "heartRateCode": {
+          "type": "string",
+          "title": "心律类别代码 l。 心律齐 2。 心律不齐 3。 心律绝对不齐"
+        },
+        "isCardiacMurmur": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心脏杂音标志"
+        },
+        "cardiacMurmurDesc": {
+          "type": "string",
+          "title": "心脏杂音描述"
+        },
+        "isAbdominalTenderness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部压痛标志"
+        },
+        "abdominalTendernessDesc": {
+          "type": "string",
+          "title": "腹部压痛描述"
+        },
+        "isAbdominalMass": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部包块标志"
+        },
+        "abdominalMassDesc": {
+          "type": "string",
+          "title": "腹部包块描述"
+        },
+        "isHepatomegaly": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肝大标志"
+        },
+        "hepatomegalyDesc": {
+          "type": "string",
+          "title": "肝大描述"
+        },
+        "isSplenomegaly": {
+          "type": "integer",
+          "format": "int32",
+          "title": "脾大标志"
+        },
+        "splenomegalyDesc": {
+          "type": "string",
+          "title": "脾大描述"
+        },
+        "isAbdominalMobilityDullness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部移动性浊音标志"
+        },
+        "abdominalMobilityDullnessDesc": {
+          "type": "string",
+          "title": "腹部移动性浊音描述"
+        },
+        "edemaOfLowerExtremitiesCode": {
+          "type": "string",
+          "title": "下肢水肿检查结果代码CV04.10.014"
+        },
+        "dorsalisPedisArteryPulsationCode": {
+          "type": "string",
+          "title": "足背动脉搏动代码CV04.10.015"
+        },
+        "anusInspectCode": {
+          "type": "string",
+          "title": "肛门指诊检查结果类别代码CV04.10.013"
+        },
+        "breastInspectCode": {
+          "type": "string",
+          "title": "乳腺检查结果代码CV04.10.012"
+        },
+        "isVulvaAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外阴异常标志"
+        },
+        "vulvaAbnormalitiesDesc": {
+          "type": "string",
+          "title": "外阴异常描述"
+        },
+        "isVaginalAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "阴道异常标志"
+        },
+        "vaginalAbnormalitiesDesc": {
+          "type": "string",
+          "title": "阴道异常描述"
+        },
+        "isCervicalAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫颈异常标志"
+        },
+        "cervicalAbnormalitiesDesc": {
+          "type": "string",
+          "title": "宫颈异常描述"
+        },
+        "isAbnormalUterineBody": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫体异常标志"
+        },
+        "abnormalUterineBodyDesc": {
+          "type": "string",
+          "title": "宫体异常描述"
+        },
+        "isAttachmentAbnormality": {
+          "type": "integer",
+          "format": "int32",
+          "title": "附件异常标志"
+        },
+        "attachmentAbnormalityDesc": {
+          "type": "string",
+          "title": "附件异常描述"
+        },
+        "otherResult": {
+          "type": "string",
+          "title": "其他查体结果"
+        },
+        "hemoglobin": {
+          "type": "string",
+          "title": "血红蛋白值 g/L"
+        },
+        "bloodCell": {
+          "type": "string",
+          "title": "白细胞计数值 (G/L)"
+        },
+        "platelet": {
+          "type": "string",
+          "title": "血小板计数值(G/L)"
+        },
+        "urinaryProteinInspectCode": {
+          "type": "string",
+          "title": "尿蛋白定性检测结果代码 CV04.50.015"
+        },
+        "urinaryProteinInspect": {
+          "type": "string",
+          "title": "尿蛋白定量检测值(mg/24h〉"
+        },
+        "glucoseInspectCode": {
+          "type": "string",
+          "title": "尿糖定性检测结果代码 CV04.50.015"
+        },
+        "glucoseInspect": {
+          "type": "string",
+          "title": "尿糖定量检测(mmol/L)"
+        },
+        "ketoneInspectCode": {
+          "type": "string",
+          "title": "尿酮体定性检测结果代码 CV04.50.015"
+        },
+        "urinaryOccultBloodCode": {
+          "type": "string",
+          "title": "尿潜血检测结果代码CV04.50.015"
+        },
+        "specificGravity": {
+          "type": "string",
+          "title": "尿比重"
+        },
+        "urinePh": {
+          "type": "string",
+          "title": "尿液酸碱度"
+        },
+        "urinaryMicroalbumin": {
+          "type": "string",
+          "title": "尿微量白蛋 白(mg/dL)"
+        },
+        "fastingGlucose": {
+          "type": "string",
+          "title": "空腹血糖值 (mmol/L)"
+        },
+        "postprandialGlucoseValue": {
+          "type": "string",
+          "title": "餐后2小时血糖值(mmol/L)"
+        },
+        "isElectrocardiogram": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心电图异常标志"
+        },
+        "electrocardiogramDesc": {
+          "type": "string",
+          "title": "心电图异常描述"
+        },
+        "isFecalOccultBlood": {
+          "type": "integer",
+          "format": "int32",
+          "title": "大便潜血标志"
+        },
+        "glycosylatedHemoglobinValue": {
+          "type": "string",
+          "title": "糖化血红蛋白值(%)"
+        },
+        "hdagCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒表面抗原检测结果代码 1阴性 2阳性"
+        },
+        "hdagECode": {
+          "type": "string",
+          "title": "乙型肝炎病毒e抗原检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒表耐抗体检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusEAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒e抗体检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusCoreAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒核心抗体检测结果代码 1阴性 2阳性"
+        },
+        "serumAlanineTransaminaseValue": {
+          "type": "string",
+          "title": "血清谷丙转氨酶值 (U/L)"
+        },
+        "serumGlutamicOxaloaceticRansaminaseValue": {
+          "type": "string",
+          "title": "血清谷草转氨酶值(U/L)"
+        },
+        "albumin": {
+          "type": "string",
+          "title": "白蛋白浓度(g/L)"
+        },
+        "totalBilirubin": {
+          "type": "string",
+          "title": "总胆红素值"
+        },
+        "comprehensiveBilirubin": {
+          "type": "string",
+          "title": "结合胆红素值"
+        },
+        "bloodCreatinine": {
+          "type": "string",
+          "title": "血肌酐值"
+        },
+        "bloodUreaNitrogenDetectionValue": {
+          "type": "string",
+          "title": "血尿素氮检测值"
+        },
+        "bloodPotassiumConcentration": {
+          "type": "string",
+          "title": "血钾浓度"
+        },
+        "bloodSodiumConcentration": {
+          "type": "string",
+          "title": "血钠浓度"
+        },
+        "totalCholesterol": {
+          "type": "string",
+          "title": "总胆固醇值"
+        },
+        "triglyceride": {
+          "type": "string",
+          "title": "甘油三酯值"
+        },
+        "serumLowDensityLipoproteinCholesterol": {
+          "type": "string",
+          "title": "血清低密度脂蛋白胆固醇检测值"
+        },
+        "serumHeighDensityLipoproteinCholesterol": {
+          "type": "string",
+          "title": "血清高密度脂蛋自胆固醇检测值"
+        },
+        "carcinoembryonicAntigenConcentrationValue": {
+          "type": "string",
+          "title": "癌胚抗原浓度值"
+        },
+        "isChestXPhotography": {
+          "type": "integer",
+          "format": "int32",
+          "title": "胸部X线检查异常标志"
+        },
+        "chestXPhotographyDesc": {
+          "type": "string",
+          "title": "胸部X线检查异常描述"
+        },
+        "isBUltrasoundExamination": {
+          "type": "integer",
+          "format": "int32",
+          "title": "B超检查异常标志"
+        },
+        "bUltrasoundExaminationDesc": {
+          "type": "string",
+          "title": "B超检查异常描述"
+        },
+        "isCervicalSmear": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫颈涂片异常标志"
+        },
+        "cervicalSmearDesc": {
+          "type": "string",
+          "title": "宫颈涂片异常描述"
+        },
+        "otherAuxiliaryExamination": {
+          "type": "string",
+          "title": "其他辅助检查"
+        },
+        "tmcConstitutionClassificationCode": {
+          "type": "string",
+          "title": "中医体质分类代码 CV05.01.005"
+        },
+        "healthProblemCode": {
+          "type": "string",
+          "title": "现存主要健康问题代码 ICD-10"
+        },
+        "tmcConstitutionClassificationResultCode": {
+          "type": "string",
+          "title": "中医体质分类判定结果代码  1是2基本是 3倾向是"
+        },
+        "hospitalizedDate": {
+          "type": "string",
+          "title": "入院日期"
+        },
+        "hospitalizedContent": {
+          "type": "string",
+          "title": "入院原因"
+        },
+        "dischargeDate": {
+          "type": "string",
+          "title": "出院日期"
+        },
+        "otherMedicalOrganizationCode": {
+          "type": "string",
+          "title": "曾住院医疗机构名称"
+        },
+        "otherInpatientNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "曾住院病案号"
+        },
+        "otherFamilyBedFacilitiesName": {
+          "type": "string",
+          "title": "曾建立家庭病床医疗机构名称"
+        },
+        "otherFamilyBedNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "曾建立家庭病床病案号"
+        },
+        "familyBedDate": {
+          "type": "string",
+          "title": "家庭病床见床日期"
+        },
+        "familyBedContent": {
+          "type": "string",
+          "title": "家庭病床建立原因"
+        },
+        "familyBedLeaveDate": {
+          "type": "string",
+          "title": "家庭病床撤床日期"
+        },
+        "tcmCode": {
+          "type": "string",
+          "title": "中药类别代码CV06.00.101"
+        },
+        "drugName": {
+          "type": "string",
+          "title": "药物名称"
+        },
+        "drugDosageFrequency": {
+          "type": "string",
+          "title": "药物使用频率"
+        },
+        "drugDosageUnit": {
+          "type": "string",
+          "title": "药物使用剂量单位"
+        },
+        "drugDosageCount": {
+          "type": "string",
+          "title": "药物使用次剂量"
+        },
+        "drugDosageTotal": {
+          "type": "string",
+          "title": "药物使用总剂量"
+        },
+        "drugChannelCode": {
+          "type": "string",
+          "title": "药物使用途径代码 CV06.00.102"
+        },
+        "medicationComplianceCode": {
+          "type": "string",
+          "title": "服药依从性代码 1规律 2间断 3 不服药"
+        },
+        "vaccineNameCode": {
+          "type": "string",
+          "title": "疫苗名称代码 CV08.50.001"
+        },
+        "vaccineBatchNumber": {
+          "type": "string",
+          "title": "疫苗批号"
+        },
+        "vaccineDate": {
+          "type": "string",
+          "title": "疫苗接种日期"
+        },
+        "vaccineCompanyName": {
+          "type": "string",
+          "title": "疫苗接种单位名称"
+        },
+        "isHealthEvaluate": {
+          "type": "integer",
+          "format": "int32",
+          "title": "健康评价异常标志"
+        },
+        "healthEvaluateDesc": {
+          "type": "string",
+          "title": "健康评价异常描述"
+        },
+        "healthGuidanceCode": {
+          "type": "string",
+          "title": "健康指导代码 1 纳入慢性病患者健康管理 2.建议复查 3,建议转诊"
+        },
+        "riskFactorControlCode": {
+          "type": "string",
+          "title": "危险因素控制建议代码 CV06.00.218"
+        },
+        "targetWeight": {
+          "type": "string",
+          "title": "目标体重"
+        },
+        "suggestedVaccinationNameCode": {
+          "type": "string",
+          "title": "建议接种疫苗名称代码"
+        }
+      }
+    },
+    "medicalUpdateTResidentHealthRecordsUserInspectRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "居民健康档案编号"
+        },
+        "inspectId": {
+          "type": "string",
+          "title": "体检表编号"
+        },
+        "userName": {
+          "type": "string",
+          "title": "本人姓名"
+        },
+        "responsibleName": {
+          "type": "string",
+          "title": "责任医师姓名"
+        },
+        "inspectDate": {
+          "type": "string",
+          "title": "检查日期"
+        },
+        "symptomCode": {
+          "type": "string",
+          "title": "症状代码"
+        },
+        "symptomName": {
+          "type": "string",
+          "title": "症状名称"
+        },
+        "temperature": {
+          "type": "string",
+          "title": "体温℃"
+        },
+        "pulseFrequency": {
+          "type": "string",
+          "title": "脉搏 次/min"
+        },
+        "respiratoryFrequency": {
+          "type": "string",
+          "title": "呼吸频率 次/min"
+        },
+        "leftContractionFrequency": {
+          "type": "string",
+          "title": "左侧收缩压 mmhg"
+        },
+        "leftDiastolicFrequency": {
+          "type": "string",
+          "title": "左侧舒张压 mmhg"
+        },
+        "rightContractionFrequency": {
+          "type": "string",
+          "title": "右侧收缩压 mmhg"
+        },
+        "rightDiastolicFrequency": {
+          "type": "string",
+          "title": "右侧舒张压 mmhg"
+        },
+        "height": {
+          "type": "string",
+          "title": "身高 cm"
+        },
+        "weight": {
+          "type": "string",
+          "title": "体重 kg"
+        },
+        "waistline": {
+          "type": "string",
+          "title": "腰围 cm"
+        },
+        "constitutionIndex": {
+          "type": "string",
+          "title": "体质指数"
+        },
+        "oldPeopleHealthStatusCode": {
+          "type": "string",
+          "title": "老年人健康状态自我评估代码 CV04.01.013"
+        },
+        "oldPeopleSelfCareCode": {
+          "type": "string",
+          "title": "老年人生活自理能力自我评估代码CV04.01.014"
+        },
+        "oldPeopleCognitiveResultCode": {
+          "type": "string",
+          "title": "老年人认知功能粗筛结果代码 1粗筛阴形 2粗筛阳性"
+        },
+        "oldPeopleCognitiveScore": {
+          "type": "string",
+          "title": "老年人认知功能评分"
+        },
+        "oldPeopleEmotionResultCode": {
+          "type": "string",
+          "title": "老年人情感状态粗筛结果代码 1粗筛阴性 2粗筛阳性"
+        },
+        "oldPeopleDepressedScore": {
+          "type": "string",
+          "title": "老年人抑郁评分"
+        },
+        "motionFrequency": {
+          "type": "string",
+          "title": "运动频率代码 CV03.00.111"
+        },
+        "motionTime": {
+          "type": "string",
+          "title": "运动时长(min)"
+        },
+        "exerciseTime": {
+          "type": "string",
+          "title": "坚持运动时间(月)"
+        },
+        "modeOfMotion": {
+          "type": "string",
+          "title": "运动方式说明"
+        },
+        "dietaryHabitCode": {
+          "type": "string",
+          "title": "饮食习惯代码CV03.00.107"
+        },
+        "smokingStatusCode": {
+          "type": "string",
+          "title": "吸烟状况代码 1 从不吸烟 2 过去吸,已戒烟 3吸烟"
+        },
+        "smokingVolume": {
+          "type": "string",
+          "title": "日吸烟量(支)"
+        },
+        "smokingAge": {
+          "type": "string",
+          "title": "开始吸烟年龄(岁)"
+        },
+        "quitSmokingAge": {
+          "type": "string",
+          "title": "戒烟年龄(岁)"
+        },
+        "drinkingFrequencyCode": {
+          "type": "string",
+          "title": "饮酒频率代码CV03.00.104"
+        },
+        "drinkingVolume": {
+          "type": "string",
+          "title": "日饮酒量(两)"
+        },
+        "isStopDrinking": {
+          "type": "integer",
+          "format": "int32",
+          "title": "戒烟标志"
+        },
+        "stopDrinkingAge": {
+          "type": "string",
+          "title": "戒烟年龄(岁)"
+        },
+        "drinkingAge": {
+          "type": "string",
+          "title": "开始饮酒年龄(岁)"
+        },
+        "isDrunkenness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "醉酒标志"
+        },
+        "typesOfDrinkingCode": {
+          "type": "string",
+          "title": "饮酒种类代码CV03.00.105"
+        },
+        "isOccupationalExposure": {
+          "type": "integer",
+          "format": "int32",
+          "title": "职业暴露标志"
+        },
+        "hazardousOccupationDesc": {
+          "type": "string",
+          "title": "有危害因素接触职业描述"
+        },
+        "hazardousOccupationDuration": {
+          "type": "string",
+          "title": "从事有危害因素职业时长"
+        },
+        "hazardousOccupationCode": {
+          "type": "string",
+          "title": "职业暴露危险因素种类代码CV03.00.203"
+        },
+        "hazardousOccupationName": {
+          "type": "string",
+          "title": "职业暴露危险因素名称"
+        },
+        "isProtectiveMeasures": {
+          "type": "integer",
+          "format": "int32",
+          "title": "职业防护措施标志"
+        },
+        "lipInspectResultCode": {
+          "type": "string",
+          "title": "口唇外观检查结果代码 CV04.10.007"
+        },
+        "toothCode": {
+          "type": "string",
+          "title": "齿列类别代码CV04.10.010"
+        },
+        "toothDesc": {
+          "type": "string",
+          "title": "齿列描述"
+        },
+        "throatInspectCode": {
+          "type": "string",
+          "title": "咽部检查结果代码 1 无充血 2 充血 3淋巴滤泡增生"
+        },
+        "leftEye": {
+          "type": "string",
+          "title": "左眼裸眼远视力值"
+        },
+        "rightEye": {
+          "type": "string",
+          "title": "右眼裸眼远视力值"
+        },
+        "leftCorrectEye": {
+          "type": "string",
+          "title": "左眼矫正远视力值"
+        },
+        "rightCorrectEye": {
+          "type": "string",
+          "title": "右眼矫正远视力值"
+        },
+        "hearingInspectResultCode": {
+          "type": "string",
+          "title": "听力检测结果代码 1 听见 2 听不清或无法听见"
+        },
+        "motionStatusCode": {
+          "type": "string",
+          "title": "运动功能状态代码 1 可顺利完成 2 无法独立完成其中任何一个动作"
+        },
+        "fundusInspectIsAbnormal": {
+          "type": "integer",
+          "format": "int32",
+          "title": "眼底检查结果异常标志"
+        },
+        "fundusInspectDesc": {
+          "type": "string",
+          "title": "眼底检查结果异常描述"
+        },
+        "skinInspectCode": {
+          "type": "string",
+          "title": "皮肤检查结果代码CV04.10.004"
+        },
+        "scleraInspectCode": {
+          "type": "string",
+          "title": "巩膜检查结果代码CV04.10.006"
+        },
+        "lymphNodeInspectCode": {
+          "type": "string",
+          "title": "淋巴结检查结果代码CV04.10.011"
+        },
+        "isBarrelChest": {
+          "type": "integer",
+          "format": "int32",
+          "title": "桶状胸标志"
+        },
+        "isPulmonaryBreathSounds": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肺部异常呼吸音标志"
+        },
+        "pulmonaryBreathSoundsDesc": {
+          "type": "string",
+          "title": "肺部异常呼吸音描述"
+        },
+        "isLungRale": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肺部罗音标志"
+        },
+        "lungRaleDesc": {
+          "type": "string",
+          "title": "肺部罗音描述"
+        },
+        "heartRate": {
+          "type": "string",
+          "title": "心率(次/min)"
+        },
+        "heartRateCode": {
+          "type": "string",
+          "title": "心律类别代码 l。 心律齐 2。 心律不齐 3。 心律绝对不齐"
+        },
+        "isCardiacMurmur": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心脏杂音标志"
+        },
+        "cardiacMurmurDesc": {
+          "type": "string",
+          "title": "心脏杂音描述"
+        },
+        "isAbdominalTenderness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部压痛标志"
+        },
+        "abdominalTendernessDesc": {
+          "type": "string",
+          "title": "腹部压痛描述"
+        },
+        "isAbdominalMass": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部包块标志"
+        },
+        "abdominalMassDesc": {
+          "type": "string",
+          "title": "腹部包块描述"
+        },
+        "isHepatomegaly": {
+          "type": "integer",
+          "format": "int32",
+          "title": "肝大标志"
+        },
+        "hepatomegalyDesc": {
+          "type": "string",
+          "title": "肝大描述"
+        },
+        "isSplenomegaly": {
+          "type": "integer",
+          "format": "int32",
+          "title": "脾大标志"
+        },
+        "splenomegalyDesc": {
+          "type": "string",
+          "title": "脾大描述"
+        },
+        "isAbdominalMobilityDullness": {
+          "type": "integer",
+          "format": "int32",
+          "title": "腹部移动性浊音标志"
+        },
+        "abdominalMobilityDullnessDesc": {
+          "type": "string",
+          "title": "腹部移动性浊音描述"
+        },
+        "edemaOfLowerExtremitiesCode": {
+          "type": "string",
+          "title": "下肢水肿检查结果代码CV04.10.014"
+        },
+        "dorsalisPedisArteryPulsationCode": {
+          "type": "string",
+          "title": "足背动脉搏动代码CV04.10.015"
+        },
+        "anusInspectCode": {
+          "type": "string",
+          "title": "肛门指诊检查结果类别代码CV04.10.013"
+        },
+        "breastInspectCode": {
+          "type": "string",
+          "title": "乳腺检查结果代码CV04.10.012"
+        },
+        "isVulvaAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外阴异常标志"
+        },
+        "vulvaAbnormalitiesDesc": {
+          "type": "string",
+          "title": "外阴异常描述"
+        },
+        "isVaginalAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "阴道异常标志"
+        },
+        "vaginalAbnormalitiesDesc": {
+          "type": "string",
+          "title": "阴道异常描述"
+        },
+        "isCervicalAbnormalities": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫颈异常标志"
+        },
+        "cervicalAbnormalitiesDesc": {
+          "type": "string",
+          "title": "宫颈异常描述"
+        },
+        "isAbnormalUterineBody": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫体异常标志"
+        },
+        "abnormalUterineBodyDesc": {
+          "type": "string",
+          "title": "宫体异常描述"
+        },
+        "isAttachmentAbnormality": {
+          "type": "integer",
+          "format": "int32",
+          "title": "附件异常标志"
+        },
+        "attachmentAbnormalityDesc": {
+          "type": "string",
+          "title": "附件异常描述"
+        },
+        "otherResult": {
+          "type": "string",
+          "title": "其他查体结果"
+        },
+        "hemoglobin": {
+          "type": "string",
+          "title": "血红蛋白值 g/L"
+        },
+        "bloodCell": {
+          "type": "string",
+          "title": "白细胞计数值 (G/L)"
+        },
+        "platelet": {
+          "type": "string",
+          "title": "血小板计数值(G/L)"
+        },
+        "urinaryProteinInspectCode": {
+          "type": "string",
+          "title": "尿蛋白定性检测结果代码 CV04.50.015"
+        },
+        "urinaryProteinInspect": {
+          "type": "string",
+          "title": "尿蛋白定量检测值(mg/24h〉"
+        },
+        "glucoseInspectCode": {
+          "type": "string",
+          "title": "尿糖定性检测结果代码 CV04.50.015"
+        },
+        "glucoseInspect": {
+          "type": "string",
+          "title": "尿糖定量检测(mmol/L)"
+        },
+        "ketoneInspectCode": {
+          "type": "string",
+          "title": "尿酮体定性检测结果代码 CV04.50.015"
+        },
+        "urinaryOccultBloodCode": {
+          "type": "string",
+          "title": "尿潜血检测结果代码CV04.50.015"
+        },
+        "specificGravity": {
+          "type": "string",
+          "title": "尿比重"
+        },
+        "urinePh": {
+          "type": "string",
+          "title": "尿液酸碱度"
+        },
+        "urinaryMicroalbumin": {
+          "type": "string",
+          "title": "尿微量白蛋 白(mg/dL)"
+        },
+        "fastingGlucose": {
+          "type": "string",
+          "title": "空腹血糖值 (mmol/L)"
+        },
+        "postprandialGlucoseValue": {
+          "type": "string",
+          "title": "餐后2小时血糖值(mmol/L)"
+        },
+        "isElectrocardiogram": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心电图异常标志"
+        },
+        "electrocardiogramDesc": {
+          "type": "string",
+          "title": "心电图异常描述"
+        },
+        "isFecalOccultBlood": {
+          "type": "integer",
+          "format": "int32",
+          "title": "大便潜血标志"
+        },
+        "glycosylatedHemoglobinValue": {
+          "type": "string",
+          "title": "糖化血红蛋白值(%)"
+        },
+        "hdagCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒表面抗原检测结果代码 1阴性 2阳性"
+        },
+        "hdagECode": {
+          "type": "string",
+          "title": "乙型肝炎病毒e抗原检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒表耐抗体检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusEAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒e抗体检测结果代码 1阴性 2阳性"
+        },
+        "hepatitisVirusCoreAntibodyCode": {
+          "type": "string",
+          "title": "乙型肝炎病毒核心抗体检测结果代码 1阴性 2阳性"
+        },
+        "serumAlanineTransaminaseValue": {
+          "type": "string",
+          "title": "血清谷丙转氨酶值 (U/L)"
+        },
+        "serumGlutamicOxaloaceticRansaminaseValue": {
+          "type": "string",
+          "title": "血清谷草转氨酶值(U/L)"
+        },
+        "albumin": {
+          "type": "string",
+          "title": "白蛋白浓度(g/L)"
+        },
+        "totalBilirubin": {
+          "type": "string",
+          "title": "总胆红素值"
+        },
+        "comprehensiveBilirubin": {
+          "type": "string",
+          "title": "结合胆红素值"
+        },
+        "bloodCreatinine": {
+          "type": "string",
+          "title": "血肌酐值"
+        },
+        "bloodUreaNitrogenDetectionValue": {
+          "type": "string",
+          "title": "血尿素氮检测值"
+        },
+        "bloodPotassiumConcentration": {
+          "type": "string",
+          "title": "血钾浓度"
+        },
+        "bloodSodiumConcentration": {
+          "type": "string",
+          "title": "血钠浓度"
+        },
+        "totalCholesterol": {
+          "type": "string",
+          "title": "总胆固醇值"
+        },
+        "triglyceride": {
+          "type": "string",
+          "title": "甘油三酯值"
+        },
+        "serumLowDensityLipoproteinCholesterol": {
+          "type": "string",
+          "title": "血清低密度脂蛋白胆固醇检测值"
+        },
+        "serumHeighDensityLipoproteinCholesterol": {
+          "type": "string",
+          "title": "血清高密度脂蛋自胆固醇检测值"
+        },
+        "carcinoembryonicAntigenConcentrationValue": {
+          "type": "string",
+          "title": "癌胚抗原浓度值"
+        },
+        "isChestXPhotography": {
+          "type": "integer",
+          "format": "int32",
+          "title": "胸部X线检查异常标志"
+        },
+        "chestXPhotographyDesc": {
+          "type": "string",
+          "title": "胸部X线检查异常描述"
+        },
+        "isBUltrasoundExamination": {
+          "type": "integer",
+          "format": "int32",
+          "title": "B超检查异常标志"
+        },
+        "bUltrasoundExaminationDesc": {
+          "type": "string",
+          "title": "B超检查异常描述"
+        },
+        "isCervicalSmear": {
+          "type": "integer",
+          "format": "int32",
+          "title": "宫颈涂片异常标志"
+        },
+        "cervicalSmearDesc": {
+          "type": "string",
+          "title": "宫颈涂片异常描述"
+        },
+        "otherAuxiliaryExamination": {
+          "type": "string",
+          "title": "其他辅助检查"
+        },
+        "tmcConstitutionClassificationCode": {
+          "type": "string",
+          "title": "中医体质分类代码 CV05.01.005"
+        },
+        "healthProblemCode": {
+          "type": "string",
+          "title": "现存主要健康问题代码 ICD-10"
+        },
+        "tmcConstitutionClassificationResultCode": {
+          "type": "string",
+          "title": "中医体质分类判定结果代码  1是2基本是 3倾向是"
+        },
+        "hospitalizedDate": {
+          "type": "string",
+          "title": "入院日期"
+        },
+        "hospitalizedContent": {
+          "type": "string",
+          "title": "入院原因"
+        },
+        "dischargeDate": {
+          "type": "string",
+          "title": "出院日期"
+        },
+        "otherMedicalOrganizationCode": {
+          "type": "string",
+          "title": "曾住院医疗机构名称"
+        },
+        "otherInpatientNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "曾住院病案号"
+        },
+        "otherFamilyBedFacilitiesName": {
+          "type": "string",
+          "title": "曾建立家庭病床医疗机构名称"
+        },
+        "otherFamilyBedNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "曾建立家庭病床病案号"
+        },
+        "familyBedDate": {
+          "type": "string",
+          "title": "家庭病床见床日期"
+        },
+        "familyBedContent": {
+          "type": "string",
+          "title": "家庭病床建立原因"
+        },
+        "familyBedLeaveDate": {
+          "type": "string",
+          "title": "家庭病床撤床日期"
+        },
+        "tcmCode": {
+          "type": "string",
+          "title": "中药类别代码CV06.00.101"
+        },
+        "drugName": {
+          "type": "string",
+          "title": "药物名称"
+        },
+        "drugDosageFrequency": {
+          "type": "string",
+          "title": "药物使用频率"
+        },
+        "drugDosageUnit": {
+          "type": "string",
+          "title": "药物使用剂量单位"
+        },
+        "drugDosageCount": {
+          "type": "string",
+          "title": "药物使用次剂量"
+        },
+        "drugDosageTotal": {
+          "type": "string",
+          "title": "药物使用总剂量"
+        },
+        "drugChannelCode": {
+          "type": "string",
+          "title": "药物使用途径代码 CV06.00.102"
+        },
+        "medicationComplianceCode": {
+          "type": "string",
+          "title": "服药依从性代码 1规律 2间断 3 不服药"
+        },
+        "vaccineNameCode": {
+          "type": "string",
+          "title": "疫苗名称代码 CV08.50.001"
+        },
+        "vaccineBatchNumber": {
+          "type": "string",
+          "title": "疫苗批号"
+        },
+        "vaccineDate": {
+          "type": "string",
+          "title": "疫苗接种日期"
+        },
+        "vaccineCompanyName": {
+          "type": "string",
+          "title": "疫苗接种单位名称"
+        },
+        "isHealthEvaluate": {
+          "type": "integer",
+          "format": "int32",
+          "title": "健康评价异常标志"
+        },
+        "healthEvaluateDesc": {
+          "type": "string",
+          "title": "健康评价异常描述"
+        },
+        "healthGuidanceCode": {
+          "type": "string",
+          "title": "健康指导代码 1 纳入慢性病患者健康管理 2.建议复查 3,建议转诊"
+        },
+        "riskFactorControlCode": {
+          "type": "string",
+          "title": "危险因素控制建议代码 CV06.00.218"
+        },
+        "targetWeight": {
+          "type": "string",
+          "title": "目标体重"
+        },
+        "suggestedVaccinationNameCode": {
+          "type": "string",
+          "title": "建议接种疫苗名称代码"
+        }
+      }
+    },
+    "medicalUpdateTResidentHealthRecordsUserInspectResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
