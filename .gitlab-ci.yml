@@ -51,7 +51,8 @@ push_maven:
   image: harbor.yzygs.com/infrastructure/maven:3.9-amazoncorretto-11
   script:
     - cd java
-    - mvn clean deploy -s settings.yml -DskipTests
+    - test "$CI_COMMIT_TAG" && PACKAGE_TAG=${CI_COMMIT_TAG} || PACKAGE_TAG=${CI_COMMIT_SHORT_SHA}
+    - mvn clean deploy -s settings.xml -DskipTests
   allow_failure: false
   when: on_success
   interruptible: true
