@@ -5,29 +5,69 @@ package data.medical;
 option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserHealthInfo";
+import "google/api/annotations.proto";
 
+//电子病历-病历概要-基本健康信息数据
 service MedicalRecordUserHealthInfoService {
-  rpc GetTMedicalRecordUserHealthInfo(GetTMedicalRecordUserHealthInfoRequest) returns (TMedicalRecordUserHealthInfo) {}
-  rpc CreateTMedicalRecordUserHealthInfo(CreateTMedicalRecordUserHealthInfoRequest) returns (CreateTMedicalRecordUserHealthInfoResponse) {}
-  rpc UpdateTMedicalRecordUserHealthInfo(UpdateTMedicalRecordUserHealthInfoRequest) returns (UpdateTMedicalRecordUserHealthInfoResponse) {}
-  rpc QueryTMedicalRecordUserHealthInfo(QueryTMedicalRecordUserHealthInfoRequest) returns (ListMedicalRecordUserHealthInfoResponse) {}
+  //通过主键id获取患者基本健康信息数据
+  rpc GetTMedicalRecordUserHealthInfo(GetTMedicalRecordUserHealthInfoRequest) returns (TMedicalRecordUserHealthInfo) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/user/health/info/{id}"
+    };
+  }
+  //添加患者基本健康信息数据
+  rpc CreateTMedicalRecordUserHealthInfo(CreateTMedicalRecordUserHealthInfoRequest) returns (CreateTMedicalRecordUserHealthInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/user/health/info"
+      body: "*"
+    };
+  }
+  //更新患者基本健康信息数据
+  rpc UpdateTMedicalRecordUserHealthInfo(UpdateTMedicalRecordUserHealthInfoRequest) returns (UpdateTMedicalRecordUserHealthInfoResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/user/health/info"
+      body: "*"
+    };
+  }
+  //分页时间维度查询患者基本健康信息数据
+  rpc QueryTMedicalRecordUserHealthInfo(QueryTMedicalRecordUserHealthInfoRequest) returns (ListMedicalRecordUserHealthInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/user/health/list"
+      body: "*"
+    };
+  }
 }
 
 message TMedicalRecordUserHealthInfo {
+  //主键id
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //居民健康卡号
   string healthCardNumber = 3;
+  //ABO血型代码 CV04.50.005
   string aboCode = 4;
+  //RH血型代码 CV04.50.020
   string rhCode = 5;
+  //疾病史(包含外伤)
   string diseaseHistory = 6;
+  //传染病史
   string infectiousDiseaseHistory = 7;
+  //预防接种史
   string vaccinationHistory = 8;
+  //手术史
   string procedureHistory = 9;
+  //输血史
   string transfusionHistory = 10;
+  //过敏史
   string allergyHistory = 11;
+  //患者个人生活习惯有无烟酒等嗜好,职业与工作条件有无工业毒物,粉尘,放射性物质接触史,有无治游史的描述
   string personalHistory = 12;
+  //婚史
   string marriageHistory = 13;
+  //月经史
   string menstruationHistory = 14;
+  //家族史
   string familyHistory = 15;
 }
 
@@ -36,53 +76,95 @@ message GetTMedicalRecordUserHealthInfoRequest {
 }
 
 message CreateTMedicalRecordUserHealthInfoRequest {
+  //病人id
   string patientId = 1;
+  //居民健康卡号
   string healthCardNumber = 2;
+  //ABO血型代码 CV04.50.005
   string aboCode = 3;
+  //RH血型代码 CV04.50.020
   string rhCode = 4;
+  //疾病史(包含外伤)
   string diseaseHistory = 5;
+  //传染病史
   string infectiousDiseaseHistory = 6;
+  //预防接种史
   string vaccinationHistory = 7;
+  //手术史
   string procedureHistory = 8;
+  //输血史
   string transfusionHistory = 9;
+  //过敏史
   string allergyHistory = 10;
+  //患者个人生活习惯有无烟酒等嗜好,职业与工作条件有无工业毒物,粉尘,放射性物质接触史,有无治游史的描述
   string personalHistory = 11;
+  //婚史
   string marriageHistory = 12;
+  //月经史
   string menstruationHistory = 13;
+  //家族史
   string familyHistory = 14;
 }
 
 message CreateTMedicalRecordUserHealthInfoResponse {
+  //创建结果
   int32 result = 1;
 }
 
 
 message UpdateTMedicalRecordUserHealthInfoRequest {
+  //主键id
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //居民健康卡号
   string healthCardNumber = 3;
+  //ABO血型代码 CV04.50.005
   string aboCode = 4;
+  //RH血型代码 CV04.50.020
   string rhCode = 5;
+  //疾病史(包含外伤)
   string diseaseHistory = 6;
+  //传染病史
   string infectiousDiseaseHistory = 7;
+  //预防接种史
   string vaccinationHistory = 8;
+  //手术史
   string procedureHistory = 9;
+  //输血史
   string transfusionHistory = 10;
+  //过敏史
   string allergyHistory = 11;
+  //患者个人生活习惯有无烟酒等嗜好,职业与工作条件有无工业毒物,粉尘,放射性物质接触史,有无治游史的描述
   string personalHistory = 12;
+  //婚史
   string marriageHistory = 13;
+  //月经史
   string menstruationHistory = 14;
+  //家族史
   string familyHistory = 15;
 }
 
 message UpdateTMedicalRecordUserHealthInfoResponse {
+  //更新结果
   int32 result = 1;
 }
 
 message QueryTMedicalRecordUserHealthInfoRequest {
+  //主键id
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //创建日期-开始时间  yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间  yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
 }
 message ListMedicalRecordUserHealthInfoResponse {
+  //list
  repeated  TMedicalRecordUserHealthInfo items = 1;
 }

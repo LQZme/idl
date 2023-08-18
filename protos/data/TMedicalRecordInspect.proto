@@ -1,0 +1,466 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "MedicalRecordInspect";
+import "google/api/annotations.proto";
+
+//电子病历-检验检查记录-检查记录数据
+service MedicalRecordInspectService {
+  //通过主键id检查记录数据
+  rpc GetTMedicalRecordInspect(GetTMedicalRecordInspectRequest) returns (TMedicalRecordInspect) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/inspect/{id}"
+    };
+  };
+  //添加检查记录数据
+  rpc CreateTMedicalRecordInspect(CreateTMedicalRecordInspectRequest) returns (CreateTMedicalRecordInspectResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/inspect"
+      body: "*"
+    };
+  };
+  //更新检查记录数据
+  rpc UpdateTMedicalRecordInspect(UpdateTMedicalRecordInspectRequest) returns (UpdateTMedicalRecordInspectResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/inspect"
+      body: "*"
+    };
+  };
+  //分页时间维度查询检查记录数据
+  rpc QueryTMedicalRecordInspect(QueryTMedicalRecordInspectRequest) returns (ListMedicalRecordInspectResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/inspect/list"
+      body: "*"
+    };
+  };
+}
+
+message TMedicalRecordInspect {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218
+  string medicalOrganizationCode = 2;
+  //病人id
+  string patientId = 3;
+  //分组id
+  int32 groupId = 4;
+  //门急诊号
+  string outpatientNumber = 5;
+  //住院号
+  string inpatientNumber = 6;
+  //患者类型代码CV09.00.404
+  string userType = 7;
+  //患者姓名
+  string userName = 8;
+  //性别编码GB/T2261.1
+  string sex = 9;
+  //年龄(岁)
+  string ageYear = 10;
+  //年龄(月)
+  string ageMonth = 11;
+  //电话号码
+  string phone = 12;
+  //科室名称
+  string medicalDepartmentName = 13;
+  //科室id
+  int32 medicalDepartmentId = 14;
+  //病区名称
+  string hospitalAreaName = 15;
+  //病房号
+  string wardNumber = 16;
+  //病床号
+  int32 bedNumber = 17;
+  //电子申请单编号
+  int32 electronicNumber = 18;
+  //检查申请机构名称
+  string inspectInstitutionName = 19;
+  //检查申请科室
+  string inspectMedicalDepartmentName = 20;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 21;
+  //诊断机构名称
+  string diagnosisInstitutionName = 22;
+  //诊断日期
+  string diagnosisDate = 23;
+  //主诉
+  string appeal = 24;
+  //症状开始时间
+  string symptomStartDate = 25;
+  //症状停止时间
+  string symptomEndDate = 26;
+  //特殊检查标志
+  int32 checkMark = 27;
+  //操作编号 ICD-9-CM-3
+  string operationCode = 28;
+  //操作名称
+  string operationName = 29;
+  //操作部分代码CV06.00.227
+  string operationPositionCode = 30;
+  //介入物名称
+  string interventionalMaterialsName = 31;
+  //操作次数
+  string operationCount = 32;
+  //操作日期时间
+  string operationDate = 33;
+  //麻醉方法代码CV06.00.103
+  string narcotismCode = 34;
+  //麻醉中西医标识代码
+  int32 narcotismMarkCode = 35;
+  //麻醉医师签名
+  string narcotismDoctorName = 36;
+  //标本类别
+  string specimen = 37;
+  //检查标本号
+  string specimenCode = 38;
+  //标本状态
+  string specimenStatus = 39;
+  //标本固定液名称
+  string specimenLiquidName = 40;
+  //标本采样日期时间
+  string specimenDate = 41;
+  //接受标本日期时间
+  string acceptSpecimenDate = 42;
+  //检查方法名称
+  string inspectMethodName = 43;
+  //检查类别
+  string inspectType = 44;
+  //检查项目代码
+  string inspectProjectCode = 45;
+  //检查结果代码 1 正常2 异常3不确定
+  int32 inspectResultCode = 46;
+  //检查定量结果
+  string inspectResult = 47;
+  //检查定量结果计量单位
+  string inspectResultUnit = 48;
+  //检查技师签名
+  string inspectTechnicianName = 49;
+  //检查医师签名
+  string inspectDoctorName = 50;
+  //检查日期
+  string inspectDate = 51;
+  //检查报告单编号
+  int32 inspectReportNumber = 52;
+  //检查报告机构名称
+  string inspectReportInstitutionName = 53;
+  //检查报告科室
+  string inspectReportDepartmentName = 54;
+  //检查报告结果-客观所见
+  string inspectReportObjectiveResult = 55;
+  //检查报告结果-主观提示
+  string inspectReportSubjectivityResult = 56;
+  //检查报告备注
+  string inspectReportNote = 57;
+  //检查报告日期
+  string inspectReportDate = 58;
+  //报告医师签名
+  string reportDoctorName = 59;
+  //审核医师签名
+  string examineDoctorName = 60;
+  //症状描述
+  string symptomDescribe = 61;
+  //操作方法描述
+  string operationMethod = 62;
+  //麻醉观察结果
+  string narcotismResult = 63;
+  //诊疗过程描述
+  string description = 64;
+}
+
+
+message GetTMedicalRecordInspectRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordInspectRequest {
+  //医疗机构组织机构代码WS218
+  string medicalOrganizationCode = 1;
+  //病人id
+  string patientId = 2;
+  //分组id
+  int32 groupId = 3;
+  //门急诊号
+  string outpatientNumber = 4;
+  //住院号
+  string inpatientNumber = 5;
+  //患者类型代码CV09.00.404
+  string userType = 6;
+  //患者姓名
+  string userName = 7;
+  //性别编码GB/T2261.1
+  string sex = 8;
+  //年龄(岁)
+  string ageYear = 9;
+  //年龄(月)
+  string ageMonth = 10;
+  //电话号码
+  string phone = 11;
+  //科室名称
+  string medicalDepartmentName = 12;
+  //科室id
+  int32 medicalDepartmentId = 13;
+  //病区名称
+  string hospitalAreaName = 14;
+  //病房号
+  string wardNumber = 15;
+  //病床号
+  int32 bedNumber = 16;
+  //电子申请单编号
+  int32 electronicNumber = 17;
+  //检查申请机构名称
+  string inspectInstitutionName = 18;
+  //检查申请科室
+  string inspectMedicalDepartmentName = 19;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 20;
+  //诊断机构名称
+  string diagnosisInstitutionName = 21;
+  //诊断日期
+  string diagnosisDate = 22;
+  //主诉
+  string appeal = 23;
+  //症状开始时间
+  string symptomStartDate = 24;
+  //症状停止时间
+  string symptomEndDate = 25;
+  //特殊检查标志
+  int32 checkMark = 26;
+  //操作编号 ICD-9-CM-3
+  string operationCode = 27;
+  //操作名称
+  string operationName = 28;
+  //操作部分代码CV06.00.227
+  string operationPositionCode = 29;
+  //介入物名称
+  string interventionalMaterialsName = 30;
+  //操作次数
+  string operationCount = 31;
+  //操作日期时间
+  string operationDate = 32;
+  //麻醉方法代码CV06.00.103
+  string narcotismCode = 33;
+  //麻醉中西医标识代码
+  int32 narcotismMarkCode = 34;
+  //麻醉医师签名
+  string narcotismDoctorName = 35;
+  //标本类别
+  string specimen = 36;
+  //检查标本号
+  string specimenCode = 37;
+  //标本状态
+  string specimenStatus = 38;
+  //标本固定液名称
+  string specimenLiquidName = 39;
+  //标本采样日期时间
+  string specimenDate = 40;
+  //接受标本日期时间
+  string acceptSpecimenDate = 41;
+  //检查方法名称
+  string inspectMethodName = 42;
+  //检查类别
+  string inspectType = 43;
+  //检查项目代码
+  string inspectProjectCode = 44;
+  //检查结果代码 1 正常2 异常3不确定
+  int32 inspectResultCode = 45;
+  //检查定量结果
+  string inspectResult = 46;
+  //检查定量结果计量单位
+  string inspectResultUnit = 47;
+  //检查技师签名
+  string inspectTechnicianName = 48;
+  //检查医师签名
+  string inspectDoctorName = 49;
+  //检查日期
+  string inspectDate = 50;
+  //检查报告单编号
+  int32 inspectReportNumber = 51;
+  //检查报告机构名称
+  string inspectReportInstitutionName = 52;
+  //检查报告科室
+  string inspectReportDepartmentName = 53;
+  //检查报告结果-客观所见
+  string inspectReportObjectiveResult = 54;
+  //检查报告结果-主观提示
+  string inspectReportSubjectivityResult = 55;
+  //检查报告备注
+  string inspectReportNote = 56;
+  //检查报告日期
+  string inspectReportDate = 57;
+  //报告医师签名
+  string reportDoctorName = 58;
+  //审核医师签名
+  string examineDoctorName = 59;
+  //症状描述
+  string symptomDescribe = 60;
+  //操作方法描述
+  string operationMethod = 61;
+  //麻醉观察结果
+  string narcotismResult = 62;
+  //诊疗过程描述
+  string description = 63;
+}
+
+message CreateTMedicalRecordInspectResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordInspectRequest {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218
+  string medicalOrganizationCode = 2;
+  //病人id
+  string patientId = 3;
+  //分组id
+  int32 groupId = 4;
+  //门急诊号
+  string outpatientNumber = 5;
+  //住院号
+  string inpatientNumber = 6;
+  //患者类型代码CV09.00.404
+  string userType = 7;
+  //患者姓名
+  string userName = 8;
+  //性别编码GB/T2261.1
+  string sex = 9;
+  //年龄(岁)
+  string ageYear = 10;
+  //年龄(月)
+  string ageMonth = 11;
+  //电话号码
+  string phone = 12;
+  //科室名称
+  string medicalDepartmentName = 13;
+  //科室id
+  int32 medicalDepartmentId = 14;
+  //病区名称
+  string hospitalAreaName = 15;
+  //病房号
+  string wardNumber = 16;
+  //病床号
+  int32 bedNumber = 17;
+  //电子申请单编号
+  int32 electronicNumber = 18;
+  //检查申请机构名称
+  string inspectInstitutionName = 19;
+  //检查申请科室
+  string inspectMedicalDepartmentName = 20;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 21;
+  //诊断机构名称
+  string diagnosisInstitutionName = 22;
+  //诊断日期
+  string diagnosisDate = 23;
+  //主诉
+  string appeal = 24;
+  //症状开始时间
+  string symptomStartDate = 25;
+  //症状停止时间
+  string symptomEndDate = 26;
+  //特殊检查标志
+  int32 checkMark = 27;
+  //操作编号 ICD-9-CM-3
+  string operationCode = 28;
+  //操作名称
+  string operationName = 29;
+  //操作部分代码CV06.00.227
+  string operationPositionCode = 30;
+  //介入物名称
+  string interventionalMaterialsName = 31;
+  //操作次数
+  string operationCount = 32;
+  //操作日期时间
+  string operationDate = 33;
+  //麻醉方法代码CV06.00.103
+  string narcotismCode = 34;
+  //麻醉中西医标识代码
+  int32 narcotismMarkCode = 35;
+  //麻醉医师签名
+  string narcotismDoctorName = 36;
+  //标本类别
+  string specimen = 37;
+  //检查标本号
+  string specimenCode = 38;
+  //标本状态
+  string specimenStatus = 39;
+  //标本固定液名称
+  string specimenLiquidName = 40;
+  //标本采样日期时间
+  string specimenDate = 41;
+  //接受标本日期时间
+  string acceptSpecimenDate = 42;
+  //检查方法名称
+  string inspectMethodName = 43;
+  //检查类别
+  string inspectType = 44;
+  //检查项目代码
+  string inspectProjectCode = 45;
+  //检查结果代码 1 正常2 异常3不确定
+  int32 inspectResultCode = 46;
+  //检查定量结果
+  string inspectResult = 47;
+  //检查定量结果计量单位
+  string inspectResultUnit = 48;
+  //检查技师签名
+  string inspectTechnicianName = 49;
+  //检查医师签名
+  string inspectDoctorName = 50;
+  //检查日期
+  string inspectDate = 51;
+  //检查报告单编号
+  int32 inspectReportNumber = 52;
+  //检查报告机构名称
+  string inspectReportInstitutionName = 53;
+  //检查报告科室
+  string inspectReportDepartmentName = 54;
+  //检查报告结果-客观所见
+  string inspectReportObjectiveResult = 55;
+  //检查报告结果-主观提示
+  string inspectReportSubjectivityResult = 56;
+  //检查报告备注
+  string inspectReportNote = 57;
+  //检查报告日期
+  string inspectReportDate = 58;
+  //报告医师签名
+  string reportDoctorName = 59;
+  //审核医师签名
+  string examineDoctorName = 60;
+  //症状描述
+  string symptomDescribe = 61;
+  //操作方法描述
+  string operationMethod = 62;
+  //麻醉观察结果
+  string narcotismResult = 63;
+  //诊疗过程描述
+  string description = 64;
+}
+
+message UpdateTMedicalRecordInspectResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordInspectRequest {
+  //主键
+  int64 id = 1;
+  //患者id
+  string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+}
+
+message ListMedicalRecordInspectResponse {
+  //list
+ repeated TMedicalRecordInspect items =1 ;
+}

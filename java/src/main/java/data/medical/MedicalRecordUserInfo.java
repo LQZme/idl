@@ -19,17 +19,29 @@ public final class MedicalRecordUserInfo {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -37,11 +49,19 @@ public final class MedicalRecordUserInfo {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The healthCode.
      */
     java.lang.String getHealthCode();
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The bytes for healthCode.
      */
@@ -49,11 +69,19 @@ public final class MedicalRecordUserInfo {
         getHealthCodeBytes();
 
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The idCardCode.
      */
     java.lang.String getIdCardCode();
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The bytes for idCardCode.
      */
@@ -61,11 +89,19 @@ public final class MedicalRecordUserInfo {
         getIdCardCodeBytes();
 
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The idCardType.
      */
     java.lang.String getIdCardType();
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The bytes for idCardType.
      */
@@ -73,11 +109,19 @@ public final class MedicalRecordUserInfo {
         getIdCardTypeBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -85,11 +129,19 @@ public final class MedicalRecordUserInfo {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The insureType.
      */
     java.lang.String getInsureType();
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The bytes for insureType.
      */
@@ -97,11 +149,19 @@ public final class MedicalRecordUserInfo {
         getInsureTypeBytes();
 
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The bytes for name.
      */
@@ -109,11 +169,19 @@ public final class MedicalRecordUserInfo {
         getNameBytes();
 
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The bytes for birthday.
      */
@@ -121,11 +189,19 @@ public final class MedicalRecordUserInfo {
         getBirthdayBytes();
 
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The sex.
      */
     java.lang.String getSex();
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The bytes for sex.
      */
@@ -133,11 +209,19 @@ public final class MedicalRecordUserInfo {
         getSexBytes();
 
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The maritalStatus.
      */
     java.lang.String getMaritalStatus();
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The bytes for maritalStatus.
      */
@@ -145,11 +229,19 @@ public final class MedicalRecordUserInfo {
         getMaritalStatusBytes();
 
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The nation.
      */
     java.lang.String getNation();
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The bytes for nation.
      */
@@ -157,11 +249,19 @@ public final class MedicalRecordUserInfo {
         getNationBytes();
 
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The employment.
      */
     java.lang.String getEmployment();
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The bytes for employment.
      */
@@ -169,11 +269,19 @@ public final class MedicalRecordUserInfo {
         getEmploymentBytes();
 
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The companyName.
      */
     java.lang.String getCompanyName();
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The bytes for companyName.
      */
@@ -181,11 +289,19 @@ public final class MedicalRecordUserInfo {
         getCompanyNameBytes();
 
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The companyPhone.
      */
     java.lang.String getCompanyPhone();
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The bytes for companyPhone.
      */
@@ -193,11 +309,19 @@ public final class MedicalRecordUserInfo {
         getCompanyPhoneBytes();
 
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The addressType.
      */
     java.lang.String getAddressType();
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The bytes for addressType.
      */
@@ -205,11 +329,19 @@ public final class MedicalRecordUserInfo {
         getAddressTypeBytes();
 
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The province.
      */
     java.lang.String getProvince();
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The bytes for province.
      */
@@ -217,11 +349,19 @@ public final class MedicalRecordUserInfo {
         getProvinceBytes();
 
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The city.
      */
     java.lang.String getCity();
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The bytes for city.
      */
@@ -229,11 +369,19 @@ public final class MedicalRecordUserInfo {
         getCityBytes();
 
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The county.
      */
     java.lang.String getCounty();
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The bytes for county.
      */
@@ -241,11 +389,19 @@ public final class MedicalRecordUserInfo {
         getCountyBytes();
 
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The village.
      */
     java.lang.String getVillage();
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The bytes for village.
      */
@@ -253,11 +409,19 @@ public final class MedicalRecordUserInfo {
         getVillageBytes();
 
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The hamlet.
      */
     java.lang.String getHamlet();
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The bytes for hamlet.
      */
@@ -265,11 +429,19 @@ public final class MedicalRecordUserInfo {
         getHamletBytes();
 
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The houseNumber.
      */
     java.lang.String getHouseNumber();
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The bytes for houseNumber.
      */
@@ -277,11 +449,19 @@ public final class MedicalRecordUserInfo {
         getHouseNumberBytes();
 
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The postalCode.
      */
     java.lang.String getPostalCode();
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The bytes for postalCode.
      */
@@ -289,11 +469,19 @@ public final class MedicalRecordUserInfo {
         getPostalCodeBytes();
 
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The phone.
      */
     java.lang.String getPhone();
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The bytes for phone.
      */
@@ -301,11 +489,19 @@ public final class MedicalRecordUserInfo {
         getPhoneBytes();
 
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The contactsName.
      */
     java.lang.String getContactsName();
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The bytes for contactsName.
      */
@@ -313,11 +509,19 @@ public final class MedicalRecordUserInfo {
         getContactsNameBytes();
 
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The contactsPhone.
      */
     java.lang.String getContactsPhone();
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The bytes for contactsPhone.
      */
@@ -325,11 +529,19 @@ public final class MedicalRecordUserInfo {
         getContactsPhoneBytes();
 
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The archivesDate.
      */
     java.lang.String getArchivesDate();
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The bytes for archivesDate.
      */
@@ -337,11 +549,19 @@ public final class MedicalRecordUserInfo {
         getArchivesDateBytes();
 
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -349,11 +569,19 @@ public final class MedicalRecordUserInfo {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The archivesUserName.
      */
     java.lang.String getArchivesUserName();
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The bytes for archivesUserName.
      */
@@ -361,11 +589,19 @@ public final class MedicalRecordUserInfo {
         getArchivesUserNameBytes();
 
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -373,11 +609,19 @@ public final class MedicalRecordUserInfo {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -452,6 +696,10 @@ public final class MedicalRecordUserInfo {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -464,6 +712,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -481,6 +733,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -503,6 +759,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCode_ = "";
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The healthCode.
      */
@@ -520,6 +780,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The bytes for healthCode.
      */
@@ -542,6 +806,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object idCardCode_ = "";
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The idCardCode.
      */
@@ -559,6 +827,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The bytes for idCardCode.
      */
@@ -581,6 +853,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object idCardType_ = "";
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The idCardType.
      */
@@ -598,6 +874,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The bytes for idCardType.
      */
@@ -620,6 +900,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The healthCardNumber.
      */
@@ -637,6 +921,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -659,6 +947,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object insureType_ = "";
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The insureType.
      */
@@ -676,6 +968,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The bytes for insureType.
      */
@@ -698,6 +994,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The name.
      */
@@ -715,6 +1015,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The bytes for name.
      */
@@ -737,6 +1041,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The birthday.
      */
@@ -754,6 +1062,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The bytes for birthday.
      */
@@ -776,6 +1088,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sex_ = "";
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The sex.
      */
@@ -793,6 +1109,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The bytes for sex.
      */
@@ -815,6 +1135,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object maritalStatus_ = "";
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The maritalStatus.
      */
@@ -832,6 +1156,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The bytes for maritalStatus.
      */
@@ -854,6 +1182,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object nation_ = "";
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The nation.
      */
@@ -871,6 +1203,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The bytes for nation.
      */
@@ -893,6 +1229,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object employment_ = "";
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The employment.
      */
@@ -910,6 +1250,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The bytes for employment.
      */
@@ -932,6 +1276,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object companyName_ = "";
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The companyName.
      */
@@ -949,6 +1297,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The bytes for companyName.
      */
@@ -971,6 +1323,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object companyPhone_ = "";
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The companyPhone.
      */
@@ -988,6 +1344,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The bytes for companyPhone.
      */
@@ -1010,6 +1370,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object addressType_ = "";
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The addressType.
      */
@@ -1027,6 +1391,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The bytes for addressType.
      */
@@ -1049,6 +1417,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object province_ = "";
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The province.
      */
@@ -1066,6 +1438,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The bytes for province.
      */
@@ -1088,6 +1464,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object city_ = "";
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The city.
      */
@@ -1105,6 +1485,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The bytes for city.
      */
@@ -1127,6 +1511,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object county_ = "";
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The county.
      */
@@ -1144,6 +1532,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The bytes for county.
      */
@@ -1166,6 +1558,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object village_ = "";
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The village.
      */
@@ -1183,6 +1579,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The bytes for village.
      */
@@ -1205,6 +1605,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object hamlet_ = "";
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The hamlet.
      */
@@ -1222,6 +1626,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The bytes for hamlet.
      */
@@ -1244,6 +1652,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object houseNumber_ = "";
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The houseNumber.
      */
@@ -1261,6 +1673,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The bytes for houseNumber.
      */
@@ -1283,6 +1699,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object postalCode_ = "";
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The postalCode.
      */
@@ -1300,6 +1720,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The bytes for postalCode.
      */
@@ -1322,6 +1746,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object phone_ = "";
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The phone.
      */
@@ -1339,6 +1767,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The bytes for phone.
      */
@@ -1361,6 +1793,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object contactsName_ = "";
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The contactsName.
      */
@@ -1378,6 +1814,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The bytes for contactsName.
      */
@@ -1400,6 +1840,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object contactsPhone_ = "";
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The contactsPhone.
      */
@@ -1417,6 +1861,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The bytes for contactsPhone.
      */
@@ -1439,6 +1887,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object archivesDate_ = "";
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The archivesDate.
      */
@@ -1456,6 +1908,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The bytes for archivesDate.
      */
@@ -1478,6 +1934,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The medicalOrganizationCode.
      */
@@ -1495,6 +1955,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -1517,6 +1981,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object archivesUserName_ = "";
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The archivesUserName.
      */
@@ -1534,6 +2002,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The bytes for archivesUserName.
      */
@@ -1556,6 +2028,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The outpatientNumber.
      */
@@ -1573,6 +2049,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -1595,6 +2075,10 @@ public final class MedicalRecordUserInfo {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The inpatientNumber.
      */
@@ -1612,6 +2096,10 @@ public final class MedicalRecordUserInfo {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -2678,6 +3166,10 @@ public final class MedicalRecordUserInfo {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -2686,6 +3178,10 @@ public final class MedicalRecordUserInfo {
         return id_;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -2698,6 +3194,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -2710,6 +3210,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -2726,6 +3230,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -2743,6 +3251,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -2756,6 +3268,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -2766,6 +3282,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -2782,6 +3302,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object healthCode_ = "";
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @return The healthCode.
        */
@@ -2798,6 +3322,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @return The bytes for healthCode.
        */
@@ -2815,6 +3343,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @param value The healthCode to set.
        * @return This builder for chaining.
@@ -2828,6 +3360,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @return This builder for chaining.
        */
@@ -2838,6 +3374,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @param value The bytes for healthCode to set.
        * @return This builder for chaining.
@@ -2854,6 +3394,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object idCardCode_ = "";
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @return The idCardCode.
        */
@@ -2870,6 +3414,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @return The bytes for idCardCode.
        */
@@ -2887,6 +3435,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @param value The idCardCode to set.
        * @return This builder for chaining.
@@ -2900,6 +3452,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @return This builder for chaining.
        */
@@ -2910,6 +3466,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @param value The bytes for idCardCode to set.
        * @return This builder for chaining.
@@ -2926,6 +3486,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object idCardType_ = "";
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @return The idCardType.
        */
@@ -2942,6 +3506,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @return The bytes for idCardType.
        */
@@ -2959,6 +3527,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @param value The idCardType to set.
        * @return This builder for chaining.
@@ -2972,6 +3544,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @return This builder for chaining.
        */
@@ -2982,6 +3558,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @param value The bytes for idCardType to set.
        * @return This builder for chaining.
@@ -2998,6 +3578,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @return The healthCardNumber.
        */
@@ -3014,6 +3598,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -3031,6 +3619,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -3044,6 +3636,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @return This builder for chaining.
        */
@@ -3054,6 +3650,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -3070,6 +3670,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object insureType_ = "";
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @return The insureType.
        */
@@ -3086,6 +3690,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @return The bytes for insureType.
        */
@@ -3103,6 +3711,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @param value The insureType to set.
        * @return This builder for chaining.
@@ -3116,6 +3728,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @return This builder for chaining.
        */
@@ -3126,6 +3742,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @param value The bytes for insureType to set.
        * @return This builder for chaining.
@@ -3142,6 +3762,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return The name.
        */
@@ -3158,6 +3782,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return The bytes for name.
        */
@@ -3175,6 +3803,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -3188,6 +3820,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return This builder for chaining.
        */
@@ -3198,6 +3834,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -3214,6 +3854,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object birthday_ = "";
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @return The birthday.
        */
@@ -3230,6 +3874,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @return The bytes for birthday.
        */
@@ -3247,6 +3895,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
@@ -3260,6 +3912,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @return This builder for chaining.
        */
@@ -3270,6 +3926,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
@@ -3286,6 +3946,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object sex_ = "";
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @return The sex.
        */
@@ -3302,6 +3966,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @return The bytes for sex.
        */
@@ -3319,6 +3987,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @param value The sex to set.
        * @return This builder for chaining.
@@ -3332,6 +4004,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @return This builder for chaining.
        */
@@ -3342,6 +4018,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @param value The bytes for sex to set.
        * @return This builder for chaining.
@@ -3358,6 +4038,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object maritalStatus_ = "";
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @return The maritalStatus.
        */
@@ -3374,6 +4058,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @return The bytes for maritalStatus.
        */
@@ -3391,6 +4079,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @param value The maritalStatus to set.
        * @return This builder for chaining.
@@ -3404,6 +4096,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @return This builder for chaining.
        */
@@ -3414,6 +4110,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @param value The bytes for maritalStatus to set.
        * @return This builder for chaining.
@@ -3430,6 +4130,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object nation_ = "";
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @return The nation.
        */
@@ -3446,6 +4150,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @return The bytes for nation.
        */
@@ -3463,6 +4171,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @param value The nation to set.
        * @return This builder for chaining.
@@ -3476,6 +4188,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @return This builder for chaining.
        */
@@ -3486,6 +4202,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @param value The bytes for nation to set.
        * @return This builder for chaining.
@@ -3502,6 +4222,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object employment_ = "";
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @return The employment.
        */
@@ -3518,6 +4242,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @return The bytes for employment.
        */
@@ -3535,6 +4263,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @param value The employment to set.
        * @return This builder for chaining.
@@ -3548,6 +4280,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @return This builder for chaining.
        */
@@ -3558,6 +4294,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @param value The bytes for employment to set.
        * @return This builder for chaining.
@@ -3574,6 +4314,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object companyName_ = "";
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @return The companyName.
        */
@@ -3590,6 +4334,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @return The bytes for companyName.
        */
@@ -3607,6 +4355,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @param value The companyName to set.
        * @return This builder for chaining.
@@ -3620,6 +4372,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @return This builder for chaining.
        */
@@ -3630,6 +4386,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @param value The bytes for companyName to set.
        * @return This builder for chaining.
@@ -3646,6 +4406,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object companyPhone_ = "";
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @return The companyPhone.
        */
@@ -3662,6 +4426,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @return The bytes for companyPhone.
        */
@@ -3679,6 +4447,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @param value The companyPhone to set.
        * @return This builder for chaining.
@@ -3692,6 +4464,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @return This builder for chaining.
        */
@@ -3702,6 +4478,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @param value The bytes for companyPhone to set.
        * @return This builder for chaining.
@@ -3718,6 +4498,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object addressType_ = "";
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @return The addressType.
        */
@@ -3734,6 +4518,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @return The bytes for addressType.
        */
@@ -3751,6 +4539,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @param value The addressType to set.
        * @return This builder for chaining.
@@ -3764,6 +4556,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @return This builder for chaining.
        */
@@ -3774,6 +4570,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @param value The bytes for addressType to set.
        * @return This builder for chaining.
@@ -3790,6 +4590,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object province_ = "";
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @return The province.
        */
@@ -3806,6 +4610,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @return The bytes for province.
        */
@@ -3823,6 +4631,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @param value The province to set.
        * @return This builder for chaining.
@@ -3836,6 +4648,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @return This builder for chaining.
        */
@@ -3846,6 +4662,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @param value The bytes for province to set.
        * @return This builder for chaining.
@@ -3862,6 +4682,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object city_ = "";
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @return The city.
        */
@@ -3878,6 +4702,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @return The bytes for city.
        */
@@ -3895,6 +4723,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @param value The city to set.
        * @return This builder for chaining.
@@ -3908,6 +4740,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @return This builder for chaining.
        */
@@ -3918,6 +4754,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @param value The bytes for city to set.
        * @return This builder for chaining.
@@ -3934,6 +4774,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object county_ = "";
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @return The county.
        */
@@ -3950,6 +4794,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @return The bytes for county.
        */
@@ -3967,6 +4815,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @param value The county to set.
        * @return This builder for chaining.
@@ -3980,6 +4832,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @return This builder for chaining.
        */
@@ -3990,6 +4846,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @param value The bytes for county to set.
        * @return This builder for chaining.
@@ -4006,6 +4866,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object village_ = "";
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @return The village.
        */
@@ -4022,6 +4886,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @return The bytes for village.
        */
@@ -4039,6 +4907,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @param value The village to set.
        * @return This builder for chaining.
@@ -4052,6 +4924,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @return This builder for chaining.
        */
@@ -4062,6 +4938,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @param value The bytes for village to set.
        * @return This builder for chaining.
@@ -4078,6 +4958,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object hamlet_ = "";
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @return The hamlet.
        */
@@ -4094,6 +4978,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @return The bytes for hamlet.
        */
@@ -4111,6 +4999,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @param value The hamlet to set.
        * @return This builder for chaining.
@@ -4124,6 +5016,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @return This builder for chaining.
        */
@@ -4134,6 +5030,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @param value The bytes for hamlet to set.
        * @return This builder for chaining.
@@ -4150,6 +5050,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object houseNumber_ = "";
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @return The houseNumber.
        */
@@ -4166,6 +5070,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @return The bytes for houseNumber.
        */
@@ -4183,6 +5091,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @param value The houseNumber to set.
        * @return This builder for chaining.
@@ -4196,6 +5108,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @return This builder for chaining.
        */
@@ -4206,6 +5122,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @param value The bytes for houseNumber to set.
        * @return This builder for chaining.
@@ -4222,6 +5142,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object postalCode_ = "";
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @return The postalCode.
        */
@@ -4238,6 +5162,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @return The bytes for postalCode.
        */
@@ -4255,6 +5183,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @param value The postalCode to set.
        * @return This builder for chaining.
@@ -4268,6 +5200,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @return This builder for chaining.
        */
@@ -4278,6 +5214,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @param value The bytes for postalCode to set.
        * @return This builder for chaining.
@@ -4294,6 +5234,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object phone_ = "";
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @return The phone.
        */
@@ -4310,6 +5254,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @return The bytes for phone.
        */
@@ -4327,6 +5275,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @param value The phone to set.
        * @return This builder for chaining.
@@ -4340,6 +5292,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @return This builder for chaining.
        */
@@ -4350,6 +5306,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
@@ -4366,6 +5326,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object contactsName_ = "";
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @return The contactsName.
        */
@@ -4382,6 +5346,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @return The bytes for contactsName.
        */
@@ -4399,6 +5367,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @param value The contactsName to set.
        * @return This builder for chaining.
@@ -4412,6 +5384,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @return This builder for chaining.
        */
@@ -4422,6 +5398,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @param value The bytes for contactsName to set.
        * @return This builder for chaining.
@@ -4438,6 +5418,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object contactsPhone_ = "";
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @return The contactsPhone.
        */
@@ -4454,6 +5438,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @return The bytes for contactsPhone.
        */
@@ -4471,6 +5459,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @param value The contactsPhone to set.
        * @return This builder for chaining.
@@ -4484,6 +5476,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @return This builder for chaining.
        */
@@ -4494,6 +5490,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @param value The bytes for contactsPhone to set.
        * @return This builder for chaining.
@@ -4510,6 +5510,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object archivesDate_ = "";
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @return The archivesDate.
        */
@@ -4526,6 +5530,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @return The bytes for archivesDate.
        */
@@ -4543,6 +5551,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @param value The archivesDate to set.
        * @return This builder for chaining.
@@ -4556,6 +5568,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @return This builder for chaining.
        */
@@ -4566,6 +5582,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @param value The bytes for archivesDate to set.
        * @return This builder for chaining.
@@ -4582,6 +5602,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @return The medicalOrganizationCode.
        */
@@ -4598,6 +5622,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -4615,6 +5643,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -4628,6 +5660,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @return This builder for chaining.
        */
@@ -4638,6 +5674,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -4654,6 +5694,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object archivesUserName_ = "";
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @return The archivesUserName.
        */
@@ -4670,6 +5714,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @return The bytes for archivesUserName.
        */
@@ -4687,6 +5735,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @param value The archivesUserName to set.
        * @return This builder for chaining.
@@ -4700,6 +5752,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @return This builder for chaining.
        */
@@ -4710,6 +5766,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @param value The bytes for archivesUserName to set.
        * @return This builder for chaining.
@@ -4726,6 +5786,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @return The outpatientNumber.
        */
@@ -4742,6 +5806,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -4759,6 +5827,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -4772,6 +5844,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @return This builder for chaining.
        */
@@ -4782,6 +5858,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -4798,6 +5878,10 @@ public final class MedicalRecordUserInfo {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @return The inpatientNumber.
        */
@@ -4814,6 +5898,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -4831,6 +5919,10 @@ public final class MedicalRecordUserInfo {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -4844,6 +5936,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @return This builder for chaining.
        */
@@ -4854,6 +5950,10 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -4936,16 +6036,28 @@ public final class MedicalRecordUserInfo {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     int getUserMapCount();
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     boolean containsUserMap(
@@ -4957,11 +6069,19 @@ public final class MedicalRecordUserInfo {
     java.util.Map<java.lang.String, java.lang.String>
     getUserMap();
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     java.util.Map<java.lang.String, java.lang.String>
     getUserMapMap();
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     /* nullable */
@@ -4970,6 +6090,10 @@ java.lang.String getUserMapOrDefault(
         /* nullable */
 java.lang.String defaultValue);
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     java.lang.String getUserMapOrThrow(
@@ -5025,6 +6149,10 @@ java.lang.String defaultValue);
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -5060,6 +6188,10 @@ java.lang.String defaultValue);
       return internalGetUserMap().getMap().size();
     }
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
@@ -5077,6 +6209,10 @@ java.lang.String defaultValue);
       return getUserMapMap();
     }
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
@@ -5084,6 +6220,10 @@ java.lang.String defaultValue);
       return internalGetUserMap().getMap();
     }
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
@@ -5098,6 +6238,10 @@ java.lang.String defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
+     * <pre>
+     *测试map 后期删除
+     * </pre>
+     *
      * <code>map&lt;string, string&gt; userMap = 2;</code>
      */
     @java.lang.Override
@@ -5501,6 +6645,10 @@ java.lang.String defaultValue) {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -5509,6 +6657,10 @@ java.lang.String defaultValue) {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -5521,6 +6673,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -5558,6 +6714,10 @@ java.lang.String defaultValue) {
         return internalGetUserMap().getMap().size();
       }
       /**
+       * <pre>
+       *测试map 后期删除
+       * </pre>
+       *
        * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
@@ -5575,6 +6735,10 @@ java.lang.String defaultValue) {
         return getUserMapMap();
       }
       /**
+       * <pre>
+       *测试map 后期删除
+       * </pre>
+       *
        * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
@@ -5582,6 +6746,10 @@ java.lang.String defaultValue) {
         return internalGetUserMap().getMap();
       }
       /**
+       * <pre>
+       *测试map 后期删除
+       * </pre>
+       *
        * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
@@ -5596,6 +6764,10 @@ java.lang.String defaultValue) {
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
+       * <pre>
+       *测试map 后期删除
+       * </pre>
+       *
        * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       @java.lang.Override
@@ -5616,6 +6788,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *测试map 后期删除
+       * </pre>
+       *
        * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       public Builder removeUserMap(
@@ -5635,6 +6811,10 @@ java.lang.String defaultValue) {
         return internalGetMutableUserMap().getMutableMap();
       }
       /**
+       * <pre>
+       *测试map 后期删除
+       * </pre>
+       *
        * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       public Builder putUserMap(
@@ -5648,6 +6828,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *测试map 后期删除
+       * </pre>
+       *
        * <code>map&lt;string, string&gt; userMap = 2;</code>
        */
       public Builder putAllUserMap(
@@ -5766,6 +6950,10 @@ java.lang.String defaultValue);
         java.lang.String key);
   }
   /**
+   * <pre>
+   *没用 测试request后期删除
+   * </pre>
+   *
    * Protobuf type {@code data.medical.weiRequest}
    */
   public static final class weiRequest extends
@@ -6083,6 +7271,10 @@ java.lang.String defaultValue) {
       return builder;
     }
     /**
+     * <pre>
+     *没用 测试request后期删除
+     * </pre>
+     *
      * Protobuf type {@code data.medical.weiRequest}
      */
     public static final class Builder extends
@@ -6516,11 +7708,19 @@ java.lang.String defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The bytes for patientId.
      */
@@ -6528,11 +7728,19 @@ java.lang.String defaultValue) {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 2;</code>
      * @return The healthCode.
      */
     java.lang.String getHealthCode();
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 2;</code>
      * @return The bytes for healthCode.
      */
@@ -6540,11 +7748,19 @@ java.lang.String defaultValue) {
         getHealthCodeBytes();
 
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 3;</code>
      * @return The idCardCode.
      */
     java.lang.String getIdCardCode();
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 3;</code>
      * @return The bytes for idCardCode.
      */
@@ -6552,11 +7768,19 @@ java.lang.String defaultValue) {
         getIdCardCodeBytes();
 
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 4;</code>
      * @return The idCardType.
      */
     java.lang.String getIdCardType();
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 4;</code>
      * @return The bytes for idCardType.
      */
@@ -6564,11 +7788,19 @@ java.lang.String defaultValue) {
         getIdCardTypeBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 5;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 5;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -6576,11 +7808,19 @@ java.lang.String defaultValue) {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 6;</code>
      * @return The insureType.
      */
     java.lang.String getInsureType();
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 6;</code>
      * @return The bytes for insureType.
      */
@@ -6588,11 +7828,19 @@ java.lang.String defaultValue) {
         getInsureTypeBytes();
 
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 7;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 7;</code>
      * @return The bytes for name.
      */
@@ -6600,11 +7848,19 @@ java.lang.String defaultValue) {
         getNameBytes();
 
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The bytes for birthday.
      */
@@ -6612,11 +7868,19 @@ java.lang.String defaultValue) {
         getBirthdayBytes();
 
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 9;</code>
      * @return The sex.
      */
     java.lang.String getSex();
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 9;</code>
      * @return The bytes for sex.
      */
@@ -6624,11 +7888,19 @@ java.lang.String defaultValue) {
         getSexBytes();
 
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 10;</code>
      * @return The maritalStatus.
      */
     java.lang.String getMaritalStatus();
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 10;</code>
      * @return The bytes for maritalStatus.
      */
@@ -6636,11 +7908,19 @@ java.lang.String defaultValue) {
         getMaritalStatusBytes();
 
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 11;</code>
      * @return The nation.
      */
     java.lang.String getNation();
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 11;</code>
      * @return The bytes for nation.
      */
@@ -6648,11 +7928,19 @@ java.lang.String defaultValue) {
         getNationBytes();
 
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 12;</code>
      * @return The employment.
      */
     java.lang.String getEmployment();
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 12;</code>
      * @return The bytes for employment.
      */
@@ -6660,11 +7948,19 @@ java.lang.String defaultValue) {
         getEmploymentBytes();
 
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 13;</code>
      * @return The companyName.
      */
     java.lang.String getCompanyName();
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 13;</code>
      * @return The bytes for companyName.
      */
@@ -6672,11 +7968,19 @@ java.lang.String defaultValue) {
         getCompanyNameBytes();
 
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 14;</code>
      * @return The companyPhone.
      */
     java.lang.String getCompanyPhone();
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 14;</code>
      * @return The bytes for companyPhone.
      */
@@ -6684,11 +7988,19 @@ java.lang.String defaultValue) {
         getCompanyPhoneBytes();
 
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 15;</code>
      * @return The addressType.
      */
     java.lang.String getAddressType();
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 15;</code>
      * @return The bytes for addressType.
      */
@@ -6696,11 +8008,19 @@ java.lang.String defaultValue) {
         getAddressTypeBytes();
 
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 16;</code>
      * @return The province.
      */
     java.lang.String getProvince();
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 16;</code>
      * @return The bytes for province.
      */
@@ -6708,11 +8028,19 @@ java.lang.String defaultValue) {
         getProvinceBytes();
 
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 17;</code>
      * @return The city.
      */
     java.lang.String getCity();
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 17;</code>
      * @return The bytes for city.
      */
@@ -6720,11 +8048,19 @@ java.lang.String defaultValue) {
         getCityBytes();
 
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 18;</code>
      * @return The county.
      */
     java.lang.String getCounty();
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 18;</code>
      * @return The bytes for county.
      */
@@ -6732,11 +8068,19 @@ java.lang.String defaultValue) {
         getCountyBytes();
 
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 19;</code>
      * @return The village.
      */
     java.lang.String getVillage();
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 19;</code>
      * @return The bytes for village.
      */
@@ -6744,11 +8088,19 @@ java.lang.String defaultValue) {
         getVillageBytes();
 
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 20;</code>
      * @return The hamlet.
      */
     java.lang.String getHamlet();
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 20;</code>
      * @return The bytes for hamlet.
      */
@@ -6756,11 +8108,19 @@ java.lang.String defaultValue) {
         getHamletBytes();
 
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 21;</code>
      * @return The houseNumber.
      */
     java.lang.String getHouseNumber();
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 21;</code>
      * @return The bytes for houseNumber.
      */
@@ -6768,11 +8128,19 @@ java.lang.String defaultValue) {
         getHouseNumberBytes();
 
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 22;</code>
      * @return The postalCode.
      */
     java.lang.String getPostalCode();
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 22;</code>
      * @return The bytes for postalCode.
      */
@@ -6780,11 +8148,19 @@ java.lang.String defaultValue) {
         getPostalCodeBytes();
 
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 23;</code>
      * @return The phone.
      */
     java.lang.String getPhone();
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 23;</code>
      * @return The bytes for phone.
      */
@@ -6792,11 +8168,19 @@ java.lang.String defaultValue) {
         getPhoneBytes();
 
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 24;</code>
      * @return The contactsName.
      */
     java.lang.String getContactsName();
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 24;</code>
      * @return The bytes for contactsName.
      */
@@ -6804,11 +8188,19 @@ java.lang.String defaultValue) {
         getContactsNameBytes();
 
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 25;</code>
      * @return The contactsPhone.
      */
     java.lang.String getContactsPhone();
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 25;</code>
      * @return The bytes for contactsPhone.
      */
@@ -6816,11 +8208,19 @@ java.lang.String defaultValue) {
         getContactsPhoneBytes();
 
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 26;</code>
      * @return The archivesDate.
      */
     java.lang.String getArchivesDate();
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 26;</code>
      * @return The bytes for archivesDate.
      */
@@ -6828,11 +8228,19 @@ java.lang.String defaultValue) {
         getArchivesDateBytes();
 
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 27;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 27;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -6840,11 +8248,19 @@ java.lang.String defaultValue) {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 28;</code>
      * @return The archivesUserName.
      */
     java.lang.String getArchivesUserName();
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 28;</code>
      * @return The bytes for archivesUserName.
      */
@@ -6852,11 +8268,19 @@ java.lang.String defaultValue) {
         getArchivesUserNameBytes();
 
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 29;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 29;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -6864,11 +8288,19 @@ java.lang.String defaultValue) {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 30;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 30;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -6944,6 +8376,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The patientId.
      */
@@ -6961,6 +8397,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The bytes for patientId.
      */
@@ -6983,6 +8423,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCode_ = "";
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 2;</code>
      * @return The healthCode.
      */
@@ -7000,6 +8444,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 2;</code>
      * @return The bytes for healthCode.
      */
@@ -7022,6 +8470,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object idCardCode_ = "";
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 3;</code>
      * @return The idCardCode.
      */
@@ -7039,6 +8491,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 3;</code>
      * @return The bytes for idCardCode.
      */
@@ -7061,6 +8517,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object idCardType_ = "";
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 4;</code>
      * @return The idCardType.
      */
@@ -7078,6 +8538,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 4;</code>
      * @return The bytes for idCardType.
      */
@@ -7100,6 +8564,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 5;</code>
      * @return The healthCardNumber.
      */
@@ -7117,6 +8585,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 5;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -7139,6 +8611,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object insureType_ = "";
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 6;</code>
      * @return The insureType.
      */
@@ -7156,6 +8632,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 6;</code>
      * @return The bytes for insureType.
      */
@@ -7178,6 +8658,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 7;</code>
      * @return The name.
      */
@@ -7195,6 +8679,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 7;</code>
      * @return The bytes for name.
      */
@@ -7217,6 +8705,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The birthday.
      */
@@ -7234,6 +8726,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The bytes for birthday.
      */
@@ -7256,6 +8752,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sex_ = "";
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 9;</code>
      * @return The sex.
      */
@@ -7273,6 +8773,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 9;</code>
      * @return The bytes for sex.
      */
@@ -7295,6 +8799,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object maritalStatus_ = "";
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 10;</code>
      * @return The maritalStatus.
      */
@@ -7312,6 +8820,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 10;</code>
      * @return The bytes for maritalStatus.
      */
@@ -7334,6 +8846,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object nation_ = "";
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 11;</code>
      * @return The nation.
      */
@@ -7351,6 +8867,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 11;</code>
      * @return The bytes for nation.
      */
@@ -7373,6 +8893,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object employment_ = "";
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 12;</code>
      * @return The employment.
      */
@@ -7390,6 +8914,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 12;</code>
      * @return The bytes for employment.
      */
@@ -7412,6 +8940,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object companyName_ = "";
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 13;</code>
      * @return The companyName.
      */
@@ -7429,6 +8961,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 13;</code>
      * @return The bytes for companyName.
      */
@@ -7451,6 +8987,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object companyPhone_ = "";
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 14;</code>
      * @return The companyPhone.
      */
@@ -7468,6 +9008,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 14;</code>
      * @return The bytes for companyPhone.
      */
@@ -7490,6 +9034,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object addressType_ = "";
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 15;</code>
      * @return The addressType.
      */
@@ -7507,6 +9055,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 15;</code>
      * @return The bytes for addressType.
      */
@@ -7529,6 +9081,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object province_ = "";
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 16;</code>
      * @return The province.
      */
@@ -7546,6 +9102,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 16;</code>
      * @return The bytes for province.
      */
@@ -7568,6 +9128,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object city_ = "";
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 17;</code>
      * @return The city.
      */
@@ -7585,6 +9149,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 17;</code>
      * @return The bytes for city.
      */
@@ -7607,6 +9175,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object county_ = "";
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 18;</code>
      * @return The county.
      */
@@ -7624,6 +9196,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 18;</code>
      * @return The bytes for county.
      */
@@ -7646,6 +9222,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object village_ = "";
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 19;</code>
      * @return The village.
      */
@@ -7663,6 +9243,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 19;</code>
      * @return The bytes for village.
      */
@@ -7685,6 +9269,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object hamlet_ = "";
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 20;</code>
      * @return The hamlet.
      */
@@ -7702,6 +9290,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 20;</code>
      * @return The bytes for hamlet.
      */
@@ -7724,6 +9316,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object houseNumber_ = "";
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 21;</code>
      * @return The houseNumber.
      */
@@ -7741,6 +9337,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 21;</code>
      * @return The bytes for houseNumber.
      */
@@ -7763,6 +9363,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object postalCode_ = "";
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 22;</code>
      * @return The postalCode.
      */
@@ -7780,6 +9384,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 22;</code>
      * @return The bytes for postalCode.
      */
@@ -7802,6 +9410,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object phone_ = "";
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 23;</code>
      * @return The phone.
      */
@@ -7819,6 +9431,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 23;</code>
      * @return The bytes for phone.
      */
@@ -7841,6 +9457,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object contactsName_ = "";
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 24;</code>
      * @return The contactsName.
      */
@@ -7858,6 +9478,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 24;</code>
      * @return The bytes for contactsName.
      */
@@ -7880,6 +9504,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object contactsPhone_ = "";
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 25;</code>
      * @return The contactsPhone.
      */
@@ -7897,6 +9525,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 25;</code>
      * @return The bytes for contactsPhone.
      */
@@ -7919,6 +9551,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object archivesDate_ = "";
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 26;</code>
      * @return The archivesDate.
      */
@@ -7936,6 +9572,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 26;</code>
      * @return The bytes for archivesDate.
      */
@@ -7958,6 +9598,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 27;</code>
      * @return The medicalOrganizationCode.
      */
@@ -7975,6 +9619,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 27;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -7997,6 +9645,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object archivesUserName_ = "";
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 28;</code>
      * @return The archivesUserName.
      */
@@ -8014,6 +9666,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 28;</code>
      * @return The bytes for archivesUserName.
      */
@@ -8036,6 +9692,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 29;</code>
      * @return The outpatientNumber.
      */
@@ -8053,6 +9713,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 29;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -8075,6 +9739,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 30;</code>
      * @return The inpatientNumber.
      */
@@ -8092,6 +9760,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 30;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -9134,6 +10806,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return The patientId.
        */
@@ -9150,6 +10826,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return The bytes for patientId.
        */
@@ -9167,6 +10847,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -9180,6 +10864,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return This builder for chaining.
        */
@@ -9190,6 +10878,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -9206,6 +10898,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object healthCode_ = "";
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 2;</code>
        * @return The healthCode.
        */
@@ -9222,6 +10918,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 2;</code>
        * @return The bytes for healthCode.
        */
@@ -9239,6 +10939,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 2;</code>
        * @param value The healthCode to set.
        * @return This builder for chaining.
@@ -9252,6 +10956,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 2;</code>
        * @return This builder for chaining.
        */
@@ -9262,6 +10970,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 2;</code>
        * @param value The bytes for healthCode to set.
        * @return This builder for chaining.
@@ -9278,6 +10990,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object idCardCode_ = "";
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 3;</code>
        * @return The idCardCode.
        */
@@ -9294,6 +11010,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 3;</code>
        * @return The bytes for idCardCode.
        */
@@ -9311,6 +11031,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 3;</code>
        * @param value The idCardCode to set.
        * @return This builder for chaining.
@@ -9324,6 +11048,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 3;</code>
        * @return This builder for chaining.
        */
@@ -9334,6 +11062,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 3;</code>
        * @param value The bytes for idCardCode to set.
        * @return This builder for chaining.
@@ -9350,6 +11082,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object idCardType_ = "";
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 4;</code>
        * @return The idCardType.
        */
@@ -9366,6 +11102,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 4;</code>
        * @return The bytes for idCardType.
        */
@@ -9383,6 +11123,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 4;</code>
        * @param value The idCardType to set.
        * @return This builder for chaining.
@@ -9396,6 +11140,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 4;</code>
        * @return This builder for chaining.
        */
@@ -9406,6 +11154,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 4;</code>
        * @param value The bytes for idCardType to set.
        * @return This builder for chaining.
@@ -9422,6 +11174,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 5;</code>
        * @return The healthCardNumber.
        */
@@ -9438,6 +11194,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 5;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -9455,6 +11215,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 5;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -9468,6 +11232,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 5;</code>
        * @return This builder for chaining.
        */
@@ -9478,6 +11246,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 5;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -9494,6 +11266,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object insureType_ = "";
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 6;</code>
        * @return The insureType.
        */
@@ -9510,6 +11286,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 6;</code>
        * @return The bytes for insureType.
        */
@@ -9527,6 +11307,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 6;</code>
        * @param value The insureType to set.
        * @return This builder for chaining.
@@ -9540,6 +11324,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 6;</code>
        * @return This builder for chaining.
        */
@@ -9550,6 +11338,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 6;</code>
        * @param value The bytes for insureType to set.
        * @return This builder for chaining.
@@ -9566,6 +11358,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 7;</code>
        * @return The name.
        */
@@ -9582,6 +11378,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 7;</code>
        * @return The bytes for name.
        */
@@ -9599,6 +11399,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 7;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -9612,6 +11416,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 7;</code>
        * @return This builder for chaining.
        */
@@ -9622,6 +11430,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 7;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -9638,6 +11450,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object birthday_ = "";
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return The birthday.
        */
@@ -9654,6 +11470,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return The bytes for birthday.
        */
@@ -9671,6 +11491,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
@@ -9684,6 +11508,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return This builder for chaining.
        */
@@ -9694,6 +11522,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
@@ -9710,6 +11542,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object sex_ = "";
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 9;</code>
        * @return The sex.
        */
@@ -9726,6 +11562,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 9;</code>
        * @return The bytes for sex.
        */
@@ -9743,6 +11583,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 9;</code>
        * @param value The sex to set.
        * @return This builder for chaining.
@@ -9756,6 +11600,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 9;</code>
        * @return This builder for chaining.
        */
@@ -9766,6 +11614,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 9;</code>
        * @param value The bytes for sex to set.
        * @return This builder for chaining.
@@ -9782,6 +11634,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object maritalStatus_ = "";
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 10;</code>
        * @return The maritalStatus.
        */
@@ -9798,6 +11654,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 10;</code>
        * @return The bytes for maritalStatus.
        */
@@ -9815,6 +11675,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 10;</code>
        * @param value The maritalStatus to set.
        * @return This builder for chaining.
@@ -9828,6 +11692,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 10;</code>
        * @return This builder for chaining.
        */
@@ -9838,6 +11706,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 10;</code>
        * @param value The bytes for maritalStatus to set.
        * @return This builder for chaining.
@@ -9854,6 +11726,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object nation_ = "";
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 11;</code>
        * @return The nation.
        */
@@ -9870,6 +11746,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 11;</code>
        * @return The bytes for nation.
        */
@@ -9887,6 +11767,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 11;</code>
        * @param value The nation to set.
        * @return This builder for chaining.
@@ -9900,6 +11784,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 11;</code>
        * @return This builder for chaining.
        */
@@ -9910,6 +11798,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 11;</code>
        * @param value The bytes for nation to set.
        * @return This builder for chaining.
@@ -9926,6 +11818,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object employment_ = "";
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 12;</code>
        * @return The employment.
        */
@@ -9942,6 +11838,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 12;</code>
        * @return The bytes for employment.
        */
@@ -9959,6 +11859,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 12;</code>
        * @param value The employment to set.
        * @return This builder for chaining.
@@ -9972,6 +11876,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 12;</code>
        * @return This builder for chaining.
        */
@@ -9982,6 +11890,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 12;</code>
        * @param value The bytes for employment to set.
        * @return This builder for chaining.
@@ -9998,6 +11910,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object companyName_ = "";
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 13;</code>
        * @return The companyName.
        */
@@ -10014,6 +11930,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 13;</code>
        * @return The bytes for companyName.
        */
@@ -10031,6 +11951,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 13;</code>
        * @param value The companyName to set.
        * @return This builder for chaining.
@@ -10044,6 +11968,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 13;</code>
        * @return This builder for chaining.
        */
@@ -10054,6 +11982,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 13;</code>
        * @param value The bytes for companyName to set.
        * @return This builder for chaining.
@@ -10070,6 +12002,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object companyPhone_ = "";
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 14;</code>
        * @return The companyPhone.
        */
@@ -10086,6 +12022,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 14;</code>
        * @return The bytes for companyPhone.
        */
@@ -10103,6 +12043,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 14;</code>
        * @param value The companyPhone to set.
        * @return This builder for chaining.
@@ -10116,6 +12060,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 14;</code>
        * @return This builder for chaining.
        */
@@ -10126,6 +12074,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 14;</code>
        * @param value The bytes for companyPhone to set.
        * @return This builder for chaining.
@@ -10142,6 +12094,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object addressType_ = "";
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 15;</code>
        * @return The addressType.
        */
@@ -10158,6 +12114,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 15;</code>
        * @return The bytes for addressType.
        */
@@ -10175,6 +12135,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 15;</code>
        * @param value The addressType to set.
        * @return This builder for chaining.
@@ -10188,6 +12152,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 15;</code>
        * @return This builder for chaining.
        */
@@ -10198,6 +12166,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 15;</code>
        * @param value The bytes for addressType to set.
        * @return This builder for chaining.
@@ -10214,6 +12186,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object province_ = "";
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 16;</code>
        * @return The province.
        */
@@ -10230,6 +12206,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 16;</code>
        * @return The bytes for province.
        */
@@ -10247,6 +12227,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 16;</code>
        * @param value The province to set.
        * @return This builder for chaining.
@@ -10260,6 +12244,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 16;</code>
        * @return This builder for chaining.
        */
@@ -10270,6 +12258,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 16;</code>
        * @param value The bytes for province to set.
        * @return This builder for chaining.
@@ -10286,6 +12278,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object city_ = "";
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 17;</code>
        * @return The city.
        */
@@ -10302,6 +12298,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 17;</code>
        * @return The bytes for city.
        */
@@ -10319,6 +12319,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 17;</code>
        * @param value The city to set.
        * @return This builder for chaining.
@@ -10332,6 +12336,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 17;</code>
        * @return This builder for chaining.
        */
@@ -10342,6 +12350,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 17;</code>
        * @param value The bytes for city to set.
        * @return This builder for chaining.
@@ -10358,6 +12370,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object county_ = "";
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 18;</code>
        * @return The county.
        */
@@ -10374,6 +12390,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 18;</code>
        * @return The bytes for county.
        */
@@ -10391,6 +12411,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 18;</code>
        * @param value The county to set.
        * @return This builder for chaining.
@@ -10404,6 +12428,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 18;</code>
        * @return This builder for chaining.
        */
@@ -10414,6 +12442,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 18;</code>
        * @param value The bytes for county to set.
        * @return This builder for chaining.
@@ -10430,6 +12462,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object village_ = "";
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 19;</code>
        * @return The village.
        */
@@ -10446,6 +12482,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 19;</code>
        * @return The bytes for village.
        */
@@ -10463,6 +12503,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 19;</code>
        * @param value The village to set.
        * @return This builder for chaining.
@@ -10476,6 +12520,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 19;</code>
        * @return This builder for chaining.
        */
@@ -10486,6 +12534,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 19;</code>
        * @param value The bytes for village to set.
        * @return This builder for chaining.
@@ -10502,6 +12554,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object hamlet_ = "";
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 20;</code>
        * @return The hamlet.
        */
@@ -10518,6 +12574,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 20;</code>
        * @return The bytes for hamlet.
        */
@@ -10535,6 +12595,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 20;</code>
        * @param value The hamlet to set.
        * @return This builder for chaining.
@@ -10548,6 +12612,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 20;</code>
        * @return This builder for chaining.
        */
@@ -10558,6 +12626,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 20;</code>
        * @param value The bytes for hamlet to set.
        * @return This builder for chaining.
@@ -10574,6 +12646,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object houseNumber_ = "";
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 21;</code>
        * @return The houseNumber.
        */
@@ -10590,6 +12666,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 21;</code>
        * @return The bytes for houseNumber.
        */
@@ -10607,6 +12687,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 21;</code>
        * @param value The houseNumber to set.
        * @return This builder for chaining.
@@ -10620,6 +12704,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 21;</code>
        * @return This builder for chaining.
        */
@@ -10630,6 +12718,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 21;</code>
        * @param value The bytes for houseNumber to set.
        * @return This builder for chaining.
@@ -10646,6 +12738,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object postalCode_ = "";
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 22;</code>
        * @return The postalCode.
        */
@@ -10662,6 +12758,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 22;</code>
        * @return The bytes for postalCode.
        */
@@ -10679,6 +12779,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 22;</code>
        * @param value The postalCode to set.
        * @return This builder for chaining.
@@ -10692,6 +12796,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 22;</code>
        * @return This builder for chaining.
        */
@@ -10702,6 +12810,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 22;</code>
        * @param value The bytes for postalCode to set.
        * @return This builder for chaining.
@@ -10718,6 +12830,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object phone_ = "";
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 23;</code>
        * @return The phone.
        */
@@ -10734,6 +12850,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 23;</code>
        * @return The bytes for phone.
        */
@@ -10751,6 +12871,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 23;</code>
        * @param value The phone to set.
        * @return This builder for chaining.
@@ -10764,6 +12888,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 23;</code>
        * @return This builder for chaining.
        */
@@ -10774,6 +12902,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 23;</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
@@ -10790,6 +12922,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object contactsName_ = "";
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 24;</code>
        * @return The contactsName.
        */
@@ -10806,6 +12942,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 24;</code>
        * @return The bytes for contactsName.
        */
@@ -10823,6 +12963,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 24;</code>
        * @param value The contactsName to set.
        * @return This builder for chaining.
@@ -10836,6 +12980,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 24;</code>
        * @return This builder for chaining.
        */
@@ -10846,6 +12994,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 24;</code>
        * @param value The bytes for contactsName to set.
        * @return This builder for chaining.
@@ -10862,6 +13014,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object contactsPhone_ = "";
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 25;</code>
        * @return The contactsPhone.
        */
@@ -10878,6 +13034,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 25;</code>
        * @return The bytes for contactsPhone.
        */
@@ -10895,6 +13055,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 25;</code>
        * @param value The contactsPhone to set.
        * @return This builder for chaining.
@@ -10908,6 +13072,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 25;</code>
        * @return This builder for chaining.
        */
@@ -10918,6 +13086,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 25;</code>
        * @param value The bytes for contactsPhone to set.
        * @return This builder for chaining.
@@ -10934,6 +13106,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object archivesDate_ = "";
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 26;</code>
        * @return The archivesDate.
        */
@@ -10950,6 +13126,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 26;</code>
        * @return The bytes for archivesDate.
        */
@@ -10967,6 +13147,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 26;</code>
        * @param value The archivesDate to set.
        * @return This builder for chaining.
@@ -10980,6 +13164,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 26;</code>
        * @return This builder for chaining.
        */
@@ -10990,6 +13178,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 26;</code>
        * @param value The bytes for archivesDate to set.
        * @return This builder for chaining.
@@ -11006,6 +13198,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 27;</code>
        * @return The medicalOrganizationCode.
        */
@@ -11022,6 +13218,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 27;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -11039,6 +13239,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 27;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -11052,6 +13256,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 27;</code>
        * @return This builder for chaining.
        */
@@ -11062,6 +13270,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 27;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -11078,6 +13290,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object archivesUserName_ = "";
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 28;</code>
        * @return The archivesUserName.
        */
@@ -11094,6 +13310,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 28;</code>
        * @return The bytes for archivesUserName.
        */
@@ -11111,6 +13331,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 28;</code>
        * @param value The archivesUserName to set.
        * @return This builder for chaining.
@@ -11124,6 +13348,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 28;</code>
        * @return This builder for chaining.
        */
@@ -11134,6 +13362,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 28;</code>
        * @param value The bytes for archivesUserName to set.
        * @return This builder for chaining.
@@ -11150,6 +13382,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 29;</code>
        * @return The outpatientNumber.
        */
@@ -11166,6 +13402,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 29;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -11183,6 +13423,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 29;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -11196,6 +13440,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 29;</code>
        * @return This builder for chaining.
        */
@@ -11206,6 +13454,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 29;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -11222,6 +13474,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 30;</code>
        * @return The inpatientNumber.
        */
@@ -11238,6 +13494,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 30;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -11255,6 +13515,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 30;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -11268,6 +13532,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 30;</code>
        * @return This builder for chaining.
        */
@@ -11278,6 +13546,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 30;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -11360,6 +13632,10 @@ java.lang.String defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *创建结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -11403,6 +13679,10 @@ java.lang.String defaultValue) {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *创建结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -11738,6 +14018,10 @@ java.lang.String defaultValue) {
 
       private int result_ ;
       /**
+       * <pre>
+       *创建结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -11746,6 +14030,10 @@ java.lang.String defaultValue) {
         return result_;
       }
       /**
+       * <pre>
+       *创建结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -11758,6 +14046,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *创建结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -11836,17 +14128,29 @@ java.lang.String defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -11854,11 +14158,19 @@ java.lang.String defaultValue) {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The healthCode.
      */
     java.lang.String getHealthCode();
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The bytes for healthCode.
      */
@@ -11866,11 +14178,19 @@ java.lang.String defaultValue) {
         getHealthCodeBytes();
 
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The idCardCode.
      */
     java.lang.String getIdCardCode();
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The bytes for idCardCode.
      */
@@ -11878,11 +14198,19 @@ java.lang.String defaultValue) {
         getIdCardCodeBytes();
 
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The idCardType.
      */
     java.lang.String getIdCardType();
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The bytes for idCardType.
      */
@@ -11890,11 +14218,19 @@ java.lang.String defaultValue) {
         getIdCardTypeBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -11902,11 +14238,19 @@ java.lang.String defaultValue) {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The insureType.
      */
     java.lang.String getInsureType();
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The bytes for insureType.
      */
@@ -11914,11 +14258,19 @@ java.lang.String defaultValue) {
         getInsureTypeBytes();
 
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The bytes for name.
      */
@@ -11926,11 +14278,19 @@ java.lang.String defaultValue) {
         getNameBytes();
 
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The bytes for birthday.
      */
@@ -11938,11 +14298,19 @@ java.lang.String defaultValue) {
         getBirthdayBytes();
 
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The sex.
      */
     java.lang.String getSex();
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The bytes for sex.
      */
@@ -11950,11 +14318,19 @@ java.lang.String defaultValue) {
         getSexBytes();
 
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The maritalStatus.
      */
     java.lang.String getMaritalStatus();
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The bytes for maritalStatus.
      */
@@ -11962,11 +14338,19 @@ java.lang.String defaultValue) {
         getMaritalStatusBytes();
 
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The nation.
      */
     java.lang.String getNation();
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The bytes for nation.
      */
@@ -11974,11 +14358,19 @@ java.lang.String defaultValue) {
         getNationBytes();
 
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The employment.
      */
     java.lang.String getEmployment();
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The bytes for employment.
      */
@@ -11986,11 +14378,19 @@ java.lang.String defaultValue) {
         getEmploymentBytes();
 
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The companyName.
      */
     java.lang.String getCompanyName();
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The bytes for companyName.
      */
@@ -11998,11 +14398,19 @@ java.lang.String defaultValue) {
         getCompanyNameBytes();
 
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The companyPhone.
      */
     java.lang.String getCompanyPhone();
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The bytes for companyPhone.
      */
@@ -12010,11 +14418,19 @@ java.lang.String defaultValue) {
         getCompanyPhoneBytes();
 
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The addressType.
      */
     java.lang.String getAddressType();
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The bytes for addressType.
      */
@@ -12022,11 +14438,19 @@ java.lang.String defaultValue) {
         getAddressTypeBytes();
 
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The province.
      */
     java.lang.String getProvince();
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The bytes for province.
      */
@@ -12034,11 +14458,19 @@ java.lang.String defaultValue) {
         getProvinceBytes();
 
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The city.
      */
     java.lang.String getCity();
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The bytes for city.
      */
@@ -12046,11 +14478,19 @@ java.lang.String defaultValue) {
         getCityBytes();
 
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The county.
      */
     java.lang.String getCounty();
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The bytes for county.
      */
@@ -12058,11 +14498,19 @@ java.lang.String defaultValue) {
         getCountyBytes();
 
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The village.
      */
     java.lang.String getVillage();
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The bytes for village.
      */
@@ -12070,11 +14518,19 @@ java.lang.String defaultValue) {
         getVillageBytes();
 
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The hamlet.
      */
     java.lang.String getHamlet();
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The bytes for hamlet.
      */
@@ -12082,11 +14538,19 @@ java.lang.String defaultValue) {
         getHamletBytes();
 
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The houseNumber.
      */
     java.lang.String getHouseNumber();
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The bytes for houseNumber.
      */
@@ -12094,11 +14558,19 @@ java.lang.String defaultValue) {
         getHouseNumberBytes();
 
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The postalCode.
      */
     java.lang.String getPostalCode();
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The bytes for postalCode.
      */
@@ -12106,11 +14578,19 @@ java.lang.String defaultValue) {
         getPostalCodeBytes();
 
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The phone.
      */
     java.lang.String getPhone();
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The bytes for phone.
      */
@@ -12118,11 +14598,19 @@ java.lang.String defaultValue) {
         getPhoneBytes();
 
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The contactsName.
      */
     java.lang.String getContactsName();
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The bytes for contactsName.
      */
@@ -12130,11 +14618,19 @@ java.lang.String defaultValue) {
         getContactsNameBytes();
 
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The contactsPhone.
      */
     java.lang.String getContactsPhone();
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The bytes for contactsPhone.
      */
@@ -12142,11 +14638,19 @@ java.lang.String defaultValue) {
         getContactsPhoneBytes();
 
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The archivesDate.
      */
     java.lang.String getArchivesDate();
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The bytes for archivesDate.
      */
@@ -12154,11 +14658,19 @@ java.lang.String defaultValue) {
         getArchivesDateBytes();
 
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -12166,11 +14678,19 @@ java.lang.String defaultValue) {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The archivesUserName.
      */
     java.lang.String getArchivesUserName();
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The bytes for archivesUserName.
      */
@@ -12178,11 +14698,19 @@ java.lang.String defaultValue) {
         getArchivesUserNameBytes();
 
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -12190,11 +14718,19 @@ java.lang.String defaultValue) {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -12269,6 +14805,10 @@ java.lang.String defaultValue) {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -12281,6 +14821,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -12298,6 +14842,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -12320,6 +14868,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCode_ = "";
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The healthCode.
      */
@@ -12337,6 +14889,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *健康档案编号
+     * </pre>
+     *
      * <code>string healthCode = 3;</code>
      * @return The bytes for healthCode.
      */
@@ -12359,6 +14915,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object idCardCode_ = "";
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The idCardCode.
      */
@@ -12376,6 +14936,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *身份证号
+     * </pre>
+     *
      * <code>string idCardCode = 4;</code>
      * @return The bytes for idCardCode.
      */
@@ -12398,6 +14962,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object idCardType_ = "";
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The idCardType.
      */
@@ -12415,6 +14983,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *身份证号类型 CV02.01.101
+     * </pre>
+     *
      * <code>string idCardType = 5;</code>
      * @return The bytes for idCardType.
      */
@@ -12437,6 +15009,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The healthCardNumber.
      */
@@ -12454,6 +15030,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 6;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -12476,6 +15056,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object insureType_ = "";
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The insureType.
      */
@@ -12493,6 +15077,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *医疗保险编码 CV02.01.204
+     * </pre>
+     *
      * <code>string insureType = 7;</code>
      * @return The bytes for insureType.
      */
@@ -12515,6 +15103,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The name.
      */
@@ -12532,6 +15124,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The bytes for name.
      */
@@ -12554,6 +15150,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The birthday.
      */
@@ -12571,6 +15171,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者出生年月日 yyyy-MM-dd
+     * </pre>
+     *
      * <code>string birthday = 9;</code>
      * @return The bytes for birthday.
      */
@@ -12593,6 +15197,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sex_ = "";
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The sex.
      */
@@ -12610,6 +15218,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *性别 GB/T 2261.1
+     * </pre>
+     *
      * <code>string sex = 10;</code>
      * @return The bytes for sex.
      */
@@ -12632,6 +15244,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object maritalStatus_ = "";
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The maritalStatus.
      */
@@ -12649,6 +15265,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *婚姻状况 GB/T2261.2
+     * </pre>
+     *
      * <code>string maritalStatus = 11;</code>
      * @return The bytes for maritalStatus.
      */
@@ -12671,6 +15291,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object nation_ = "";
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The nation.
      */
@@ -12688,6 +15312,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *民族GB/T3304
+     * </pre>
+     *
      * <code>string nation = 12;</code>
      * @return The bytes for nation.
      */
@@ -12710,6 +15338,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object employment_ = "";
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The employment.
      */
@@ -12727,6 +15359,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *职业GB/T2261.4
+     * </pre>
+     *
      * <code>string employment = 13;</code>
      * @return The bytes for employment.
      */
@@ -12749,6 +15385,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object companyName_ = "";
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The companyName.
      */
@@ -12766,6 +15406,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者所在公司名称
+     * </pre>
+     *
      * <code>string companyName = 14;</code>
      * @return The bytes for companyName.
      */
@@ -12788,6 +15432,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object companyPhone_ = "";
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The companyPhone.
      */
@@ -12805,6 +15453,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者所在公司电话(包括国际国内区号,和分机号)
+     * </pre>
+     *
      * <code>string companyPhone = 15;</code>
      * @return The bytes for companyPhone.
      */
@@ -12827,6 +15479,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object addressType_ = "";
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The addressType.
      */
@@ -12844,6 +15500,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *地址类别代码CV02.01.205
+     * </pre>
+     *
      * <code>string addressType = 16;</code>
      * @return The bytes for addressType.
      */
@@ -12866,6 +15526,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object province_ = "";
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The province.
      */
@@ -12883,6 +15547,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *省(自治区,直辖市)
+     * </pre>
+     *
      * <code>string province = 17;</code>
      * @return The bytes for province.
      */
@@ -12905,6 +15573,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object city_ = "";
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The city.
      */
@@ -12922,6 +15594,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *市(地区,州)
+     * </pre>
+     *
      * <code>string city = 18;</code>
      * @return The bytes for city.
      */
@@ -12944,6 +15620,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object county_ = "";
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The county.
      */
@@ -12961,6 +15641,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *县(区)
+     * </pre>
+     *
      * <code>string county = 19;</code>
      * @return The bytes for county.
      */
@@ -12983,6 +15667,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object village_ = "";
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The village.
      */
@@ -13000,6 +15688,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *乡(镇,街道办事处)
+     * </pre>
+     *
      * <code>string village = 20;</code>
      * @return The bytes for village.
      */
@@ -13022,6 +15714,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object hamlet_ = "";
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The hamlet.
      */
@@ -13039,6 +15735,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *村(街,路,弄等)
+     * </pre>
+     *
      * <code>string hamlet = 21;</code>
      * @return The bytes for hamlet.
      */
@@ -13061,6 +15761,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object houseNumber_ = "";
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The houseNumber.
      */
@@ -13078,6 +15782,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *门牌号
+     * </pre>
+     *
      * <code>string houseNumber = 22;</code>
      * @return The bytes for houseNumber.
      */
@@ -13100,6 +15808,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object postalCode_ = "";
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The postalCode.
      */
@@ -13117,6 +15829,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *邮政编码
+     * </pre>
+     *
      * <code>string postalCode = 23;</code>
      * @return The bytes for postalCode.
      */
@@ -13139,6 +15855,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object phone_ = "";
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The phone.
      */
@@ -13156,6 +15876,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
      * <code>string phone = 24;</code>
      * @return The bytes for phone.
      */
@@ -13178,6 +15902,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object contactsName_ = "";
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The contactsName.
      */
@@ -13195,6 +15923,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *联系人姓名
+     * </pre>
+     *
      * <code>string contactsName = 25;</code>
      * @return The bytes for contactsName.
      */
@@ -13217,6 +15949,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object contactsPhone_ = "";
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The contactsPhone.
      */
@@ -13234,6 +15970,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *联系人手机号
+     * </pre>
+     *
      * <code>string contactsPhone = 26;</code>
      * @return The bytes for contactsPhone.
      */
@@ -13256,6 +15996,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object archivesDate_ = "";
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The archivesDate.
      */
@@ -13273,6 +16017,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *建档日期
+     * </pre>
+     *
      * <code>string archivesDate = 27;</code>
      * @return The bytes for archivesDate.
      */
@@ -13295,6 +16043,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The medicalOrganizationCode.
      */
@@ -13312,6 +16064,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *建档医疗组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 28;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -13334,6 +16090,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object archivesUserName_ = "";
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The archivesUserName.
      */
@@ -13351,6 +16111,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *建档者姓名
+     * </pre>
+     *
      * <code>string archivesUserName = 29;</code>
      * @return The bytes for archivesUserName.
      */
@@ -13373,6 +16137,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The outpatientNumber.
      */
@@ -13390,6 +16158,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *门诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 30;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -13412,6 +16184,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The inpatientNumber.
      */
@@ -13429,6 +16205,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 31;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -14495,6 +17275,10 @@ java.lang.String defaultValue) {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -14503,6 +17287,10 @@ java.lang.String defaultValue) {
         return id_;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -14515,6 +17303,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -14527,6 +17319,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -14543,6 +17339,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -14560,6 +17360,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -14573,6 +17377,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -14583,6 +17391,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -14599,6 +17411,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object healthCode_ = "";
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @return The healthCode.
        */
@@ -14615,6 +17431,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @return The bytes for healthCode.
        */
@@ -14632,6 +17452,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @param value The healthCode to set.
        * @return This builder for chaining.
@@ -14645,6 +17469,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @return This builder for chaining.
        */
@@ -14655,6 +17483,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *健康档案编号
+       * </pre>
+       *
        * <code>string healthCode = 3;</code>
        * @param value The bytes for healthCode to set.
        * @return This builder for chaining.
@@ -14671,6 +17503,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object idCardCode_ = "";
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @return The idCardCode.
        */
@@ -14687,6 +17523,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @return The bytes for idCardCode.
        */
@@ -14704,6 +17544,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @param value The idCardCode to set.
        * @return This builder for chaining.
@@ -14717,6 +17561,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @return This builder for chaining.
        */
@@ -14727,6 +17575,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号
+       * </pre>
+       *
        * <code>string idCardCode = 4;</code>
        * @param value The bytes for idCardCode to set.
        * @return This builder for chaining.
@@ -14743,6 +17595,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object idCardType_ = "";
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @return The idCardType.
        */
@@ -14759,6 +17615,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @return The bytes for idCardType.
        */
@@ -14776,6 +17636,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @param value The idCardType to set.
        * @return This builder for chaining.
@@ -14789,6 +17653,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @return This builder for chaining.
        */
@@ -14799,6 +17667,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证号类型 CV02.01.101
+       * </pre>
+       *
        * <code>string idCardType = 5;</code>
        * @param value The bytes for idCardType to set.
        * @return This builder for chaining.
@@ -14815,6 +17687,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @return The healthCardNumber.
        */
@@ -14831,6 +17707,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -14848,6 +17728,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -14861,6 +17745,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @return This builder for chaining.
        */
@@ -14871,6 +17759,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 6;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -14887,6 +17779,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object insureType_ = "";
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @return The insureType.
        */
@@ -14903,6 +17799,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @return The bytes for insureType.
        */
@@ -14920,6 +17820,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @param value The insureType to set.
        * @return This builder for chaining.
@@ -14933,6 +17837,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @return This builder for chaining.
        */
@@ -14943,6 +17851,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *医疗保险编码 CV02.01.204
+       * </pre>
+       *
        * <code>string insureType = 7;</code>
        * @param value The bytes for insureType to set.
        * @return This builder for chaining.
@@ -14959,6 +17871,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return The name.
        */
@@ -14975,6 +17891,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return The bytes for name.
        */
@@ -14992,6 +17912,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -15005,6 +17929,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return This builder for chaining.
        */
@@ -15015,6 +17943,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -15031,6 +17963,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object birthday_ = "";
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @return The birthday.
        */
@@ -15047,6 +17983,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @return The bytes for birthday.
        */
@@ -15064,6 +18004,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
@@ -15077,6 +18021,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @return This builder for chaining.
        */
@@ -15087,6 +18035,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者出生年月日 yyyy-MM-dd
+       * </pre>
+       *
        * <code>string birthday = 9;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
@@ -15103,6 +18055,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object sex_ = "";
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @return The sex.
        */
@@ -15119,6 +18075,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @return The bytes for sex.
        */
@@ -15136,6 +18096,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @param value The sex to set.
        * @return This builder for chaining.
@@ -15149,6 +18113,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @return This builder for chaining.
        */
@@ -15159,6 +18127,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *性别 GB/T 2261.1
+       * </pre>
+       *
        * <code>string sex = 10;</code>
        * @param value The bytes for sex to set.
        * @return This builder for chaining.
@@ -15175,6 +18147,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object maritalStatus_ = "";
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @return The maritalStatus.
        */
@@ -15191,6 +18167,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @return The bytes for maritalStatus.
        */
@@ -15208,6 +18188,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @param value The maritalStatus to set.
        * @return This builder for chaining.
@@ -15221,6 +18205,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @return This builder for chaining.
        */
@@ -15231,6 +18219,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *婚姻状况 GB/T2261.2
+       * </pre>
+       *
        * <code>string maritalStatus = 11;</code>
        * @param value The bytes for maritalStatus to set.
        * @return This builder for chaining.
@@ -15247,6 +18239,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object nation_ = "";
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @return The nation.
        */
@@ -15263,6 +18259,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @return The bytes for nation.
        */
@@ -15280,6 +18280,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @param value The nation to set.
        * @return This builder for chaining.
@@ -15293,6 +18297,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @return This builder for chaining.
        */
@@ -15303,6 +18311,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *民族GB/T3304
+       * </pre>
+       *
        * <code>string nation = 12;</code>
        * @param value The bytes for nation to set.
        * @return This builder for chaining.
@@ -15319,6 +18331,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object employment_ = "";
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @return The employment.
        */
@@ -15335,6 +18351,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @return The bytes for employment.
        */
@@ -15352,6 +18372,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @param value The employment to set.
        * @return This builder for chaining.
@@ -15365,6 +18389,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @return This builder for chaining.
        */
@@ -15375,6 +18403,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *职业GB/T2261.4
+       * </pre>
+       *
        * <code>string employment = 13;</code>
        * @param value The bytes for employment to set.
        * @return This builder for chaining.
@@ -15391,6 +18423,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object companyName_ = "";
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @return The companyName.
        */
@@ -15407,6 +18443,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @return The bytes for companyName.
        */
@@ -15424,6 +18464,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @param value The companyName to set.
        * @return This builder for chaining.
@@ -15437,6 +18481,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @return This builder for chaining.
        */
@@ -15447,6 +18495,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司名称
+       * </pre>
+       *
        * <code>string companyName = 14;</code>
        * @param value The bytes for companyName to set.
        * @return This builder for chaining.
@@ -15463,6 +18515,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object companyPhone_ = "";
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @return The companyPhone.
        */
@@ -15479,6 +18535,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @return The bytes for companyPhone.
        */
@@ -15496,6 +18556,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @param value The companyPhone to set.
        * @return This builder for chaining.
@@ -15509,6 +18573,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @return This builder for chaining.
        */
@@ -15519,6 +18587,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者所在公司电话(包括国际国内区号,和分机号)
+       * </pre>
+       *
        * <code>string companyPhone = 15;</code>
        * @param value The bytes for companyPhone to set.
        * @return This builder for chaining.
@@ -15535,6 +18607,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object addressType_ = "";
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @return The addressType.
        */
@@ -15551,6 +18627,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @return The bytes for addressType.
        */
@@ -15568,6 +18648,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @param value The addressType to set.
        * @return This builder for chaining.
@@ -15581,6 +18665,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @return This builder for chaining.
        */
@@ -15591,6 +18679,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *地址类别代码CV02.01.205
+       * </pre>
+       *
        * <code>string addressType = 16;</code>
        * @param value The bytes for addressType to set.
        * @return This builder for chaining.
@@ -15607,6 +18699,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object province_ = "";
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @return The province.
        */
@@ -15623,6 +18719,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @return The bytes for province.
        */
@@ -15640,6 +18740,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @param value The province to set.
        * @return This builder for chaining.
@@ -15653,6 +18757,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @return This builder for chaining.
        */
@@ -15663,6 +18771,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *省(自治区,直辖市)
+       * </pre>
+       *
        * <code>string province = 17;</code>
        * @param value The bytes for province to set.
        * @return This builder for chaining.
@@ -15679,6 +18791,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object city_ = "";
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @return The city.
        */
@@ -15695,6 +18811,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @return The bytes for city.
        */
@@ -15712,6 +18832,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @param value The city to set.
        * @return This builder for chaining.
@@ -15725,6 +18849,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @return This builder for chaining.
        */
@@ -15735,6 +18863,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *市(地区,州)
+       * </pre>
+       *
        * <code>string city = 18;</code>
        * @param value The bytes for city to set.
        * @return This builder for chaining.
@@ -15751,6 +18883,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object county_ = "";
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @return The county.
        */
@@ -15767,6 +18903,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @return The bytes for county.
        */
@@ -15784,6 +18924,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @param value The county to set.
        * @return This builder for chaining.
@@ -15797,6 +18941,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @return This builder for chaining.
        */
@@ -15807,6 +18955,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *县(区)
+       * </pre>
+       *
        * <code>string county = 19;</code>
        * @param value The bytes for county to set.
        * @return This builder for chaining.
@@ -15823,6 +18975,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object village_ = "";
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @return The village.
        */
@@ -15839,6 +18995,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @return The bytes for village.
        */
@@ -15856,6 +19016,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @param value The village to set.
        * @return This builder for chaining.
@@ -15869,6 +19033,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @return This builder for chaining.
        */
@@ -15879,6 +19047,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *乡(镇,街道办事处)
+       * </pre>
+       *
        * <code>string village = 20;</code>
        * @param value The bytes for village to set.
        * @return This builder for chaining.
@@ -15895,6 +19067,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object hamlet_ = "";
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @return The hamlet.
        */
@@ -15911,6 +19087,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @return The bytes for hamlet.
        */
@@ -15928,6 +19108,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @param value The hamlet to set.
        * @return This builder for chaining.
@@ -15941,6 +19125,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @return This builder for chaining.
        */
@@ -15951,6 +19139,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *村(街,路,弄等)
+       * </pre>
+       *
        * <code>string hamlet = 21;</code>
        * @param value The bytes for hamlet to set.
        * @return This builder for chaining.
@@ -15967,6 +19159,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object houseNumber_ = "";
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @return The houseNumber.
        */
@@ -15983,6 +19179,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @return The bytes for houseNumber.
        */
@@ -16000,6 +19200,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @param value The houseNumber to set.
        * @return This builder for chaining.
@@ -16013,6 +19217,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @return This builder for chaining.
        */
@@ -16023,6 +19231,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门牌号
+       * </pre>
+       *
        * <code>string houseNumber = 22;</code>
        * @param value The bytes for houseNumber to set.
        * @return This builder for chaining.
@@ -16039,6 +19251,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object postalCode_ = "";
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @return The postalCode.
        */
@@ -16055,6 +19271,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @return The bytes for postalCode.
        */
@@ -16072,6 +19292,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @param value The postalCode to set.
        * @return This builder for chaining.
@@ -16085,6 +19309,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @return This builder for chaining.
        */
@@ -16095,6 +19323,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *邮政编码
+       * </pre>
+       *
        * <code>string postalCode = 23;</code>
        * @param value The bytes for postalCode to set.
        * @return This builder for chaining.
@@ -16111,6 +19343,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object phone_ = "";
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @return The phone.
        */
@@ -16127,6 +19363,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @return The bytes for phone.
        */
@@ -16144,6 +19384,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @param value The phone to set.
        * @return This builder for chaining.
@@ -16157,6 +19401,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @return This builder for chaining.
        */
@@ -16167,6 +19415,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
        * <code>string phone = 24;</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
@@ -16183,6 +19435,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object contactsName_ = "";
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @return The contactsName.
        */
@@ -16199,6 +19455,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @return The bytes for contactsName.
        */
@@ -16216,6 +19476,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @param value The contactsName to set.
        * @return This builder for chaining.
@@ -16229,6 +19493,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @return This builder for chaining.
        */
@@ -16239,6 +19507,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人姓名
+       * </pre>
+       *
        * <code>string contactsName = 25;</code>
        * @param value The bytes for contactsName to set.
        * @return This builder for chaining.
@@ -16255,6 +19527,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object contactsPhone_ = "";
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @return The contactsPhone.
        */
@@ -16271,6 +19547,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @return The bytes for contactsPhone.
        */
@@ -16288,6 +19568,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @param value The contactsPhone to set.
        * @return This builder for chaining.
@@ -16301,6 +19585,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @return This builder for chaining.
        */
@@ -16311,6 +19599,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *联系人手机号
+       * </pre>
+       *
        * <code>string contactsPhone = 26;</code>
        * @param value The bytes for contactsPhone to set.
        * @return This builder for chaining.
@@ -16327,6 +19619,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object archivesDate_ = "";
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @return The archivesDate.
        */
@@ -16343,6 +19639,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @return The bytes for archivesDate.
        */
@@ -16360,6 +19660,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @param value The archivesDate to set.
        * @return This builder for chaining.
@@ -16373,6 +19677,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @return This builder for chaining.
        */
@@ -16383,6 +19691,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档日期
+       * </pre>
+       *
        * <code>string archivesDate = 27;</code>
        * @param value The bytes for archivesDate to set.
        * @return This builder for chaining.
@@ -16399,6 +19711,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @return The medicalOrganizationCode.
        */
@@ -16415,6 +19731,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -16432,6 +19752,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -16445,6 +19769,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @return This builder for chaining.
        */
@@ -16455,6 +19783,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档医疗组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 28;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -16471,6 +19803,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object archivesUserName_ = "";
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @return The archivesUserName.
        */
@@ -16487,6 +19823,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @return The bytes for archivesUserName.
        */
@@ -16504,6 +19844,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @param value The archivesUserName to set.
        * @return This builder for chaining.
@@ -16517,6 +19861,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @return This builder for chaining.
        */
@@ -16527,6 +19875,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *建档者姓名
+       * </pre>
+       *
        * <code>string archivesUserName = 29;</code>
        * @param value The bytes for archivesUserName to set.
        * @return This builder for chaining.
@@ -16543,6 +19895,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @return The outpatientNumber.
        */
@@ -16559,6 +19915,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -16576,6 +19936,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -16589,6 +19953,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @return This builder for chaining.
        */
@@ -16599,6 +19967,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *门诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 30;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -16615,6 +19987,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @return The inpatientNumber.
        */
@@ -16631,6 +20007,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -16648,6 +20028,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -16661,6 +20045,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @return This builder for chaining.
        */
@@ -16671,6 +20059,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 31;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -16753,6 +20145,10 @@ java.lang.String defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -16796,6 +20192,10 @@ java.lang.String defaultValue) {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -17131,6 +20531,10 @@ java.lang.String defaultValue) {
 
       private int result_ ;
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -17139,6 +20543,10 @@ java.lang.String defaultValue) {
         return result_;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -17151,6 +20559,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -17229,22 +20641,94 @@ java.lang.String defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
     com.google.protobuf.ByteString
         getPatientIdBytes();
+
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
+
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    int getPageNum();
+
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    int getPageSize();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserInfoRequest}
@@ -17260,6 +20744,8 @@ java.lang.String defaultValue) {
     }
     private QueryTMedicalRecordUserInfoRequest() {
       patientId_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -17285,6 +20771,10 @@ java.lang.String defaultValue) {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -17297,6 +20787,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -17314,6 +20808,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -17330,6 +20828,130 @@ java.lang.String defaultValue) {
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int STARTTIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENDTIME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PAGENUM_FIELD_NUMBER = 5;
+    private int pageNum_ = 0;
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    @java.lang.Override
+    public int getPageNum() {
+      return pageNum_;
+    }
+
+    public static final int PAGESIZE_FIELD_NUMBER = 6;
+    private int pageSize_ = 0;
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public int getPageSize() {
+      return pageSize_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -17352,6 +20974,18 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        output.writeInt32(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        output.writeInt32(6, pageSize_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17367,6 +21001,20 @@ java.lang.String defaultValue) {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -17387,6 +21035,14 @@ java.lang.String defaultValue) {
           != other.getId()) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
+      if (getPageNum()
+          != other.getPageNum()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17403,6 +21059,14 @@ java.lang.String defaultValue) {
           getId());
       hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
+      hash = (37 * hash) + PAGENUM_FIELD_NUMBER;
+      hash = (53 * hash) + getPageNum();
+      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (53 * hash) + getPageSize();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17536,6 +21200,10 @@ java.lang.String defaultValue) {
         bitField0_ = 0;
         id_ = 0L;
         patientId_ = "";
+        startTime_ = "";
+        endTime_ = "";
+        pageNum_ = 0;
+        pageSize_ = 0;
         return this;
       }
 
@@ -17574,6 +21242,18 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.pageNum_ = pageNum_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -17629,6 +21309,22 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getPageNum() != 0) {
+          setPageNum(other.getPageNum());
+        }
+        if (other.getPageSize() != 0) {
+          setPageSize(other.getPageSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -17665,6 +21361,26 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                pageNum_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                pageSize_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17684,6 +21400,10 @@ java.lang.String defaultValue) {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -17692,6 +21412,10 @@ java.lang.String defaultValue) {
         return id_;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -17704,6 +21428,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -17716,6 +21444,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -17732,6 +21464,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -17749,6 +21485,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -17762,6 +21502,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -17772,6 +21516,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -17782,6 +21530,278 @@ java.lang.String defaultValue) {
         checkByteStringIsUtf8(value);
         patientId_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int pageNum_ ;
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return The pageNum.
+       */
+      @java.lang.Override
+      public int getPageNum() {
+        return pageNum_;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @param value The pageNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageNum(int value) {
+
+        pageNum_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageNum() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        pageNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pageSize_ ;
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public int getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(int value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        pageSize_ = 0;
         onChanged();
         return this;
       }
@@ -17854,24 +21874,44 @@ java.lang.String defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     java.util.List<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> 
         getItemsList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getItems(int index);
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     int getItemsCount();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     java.util.List<? extends data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> 
         getItemsOrBuilderList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getItemsOrBuilder(
@@ -17917,6 +21957,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private java.util.List<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> items_;
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     @java.lang.Override
@@ -17924,6 +21968,10 @@ java.lang.String defaultValue) {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     @java.lang.Override
@@ -17932,6 +21980,10 @@ java.lang.String defaultValue) {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     @java.lang.Override
@@ -17939,6 +21991,10 @@ java.lang.String defaultValue) {
       return items_.size();
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     @java.lang.Override
@@ -17946,6 +22002,10 @@ java.lang.String defaultValue) {
       return items_.get(index);
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
      */
     @java.lang.Override
@@ -18341,6 +22401,10 @@ java.lang.String defaultValue) {
           data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> itemsBuilder_;
 
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getItemsList() {
@@ -18351,6 +22415,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public int getItemsCount() {
@@ -18361,6 +22429,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getItems(int index) {
@@ -18371,6 +22443,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder setItems(
@@ -18388,6 +22464,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder setItems(
@@ -18402,6 +22482,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder addItems(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
@@ -18418,6 +22502,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder addItems(
@@ -18435,6 +22523,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder addItems(
@@ -18449,6 +22541,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder addItems(
@@ -18463,6 +22559,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder addAllItems(
@@ -18478,6 +22578,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder clearItems() {
@@ -18491,6 +22595,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public Builder removeItems(int index) {
@@ -18504,6 +22612,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder getItemsBuilder(
@@ -18511,6 +22623,10 @@ java.lang.String defaultValue) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getItemsOrBuilder(
@@ -18521,6 +22637,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public java.util.List<? extends data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> 
@@ -18532,6 +22652,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder addItemsBuilder() {
@@ -18539,6 +22663,10 @@ java.lang.String defaultValue) {
             data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder addItemsBuilder(
@@ -18547,6 +22675,10 @@ java.lang.String defaultValue) {
             index, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserInfo items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder> 
@@ -18756,33 +22888,35 @@ java.lang.String defaultValue) {
       "\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020outpa" +
       "tientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 \001" +
       "(\t\"6\n$UpdateTMedicalRecordUserInfoRespon" +
-      "se\022\016\n\006result\030\001 \001(\005\"C\n\"QueryTMedicalRecor" +
-      "dUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientI" +
-      "d\030\002 \001(\t\"X\n!ListMedicalRecordUserInfoResp" +
-      "onse\0223\n\005items\030\001 \003(\0132$.data.medical.TMedi" +
-      "calRecordUserInfo2\253\006\n\034MedicalRecordUserI" +
-      "nfoService\022\234\001\n\031GetTMedicalRecordUserInfo" +
-      "\022..data.medical.GetTMedicalRecordUserInf" +
-      "oRequest\032$.data.medical.TMedicalRecordUs" +
-      "erInfo\")\202\323\344\223\002#\022!/v1/medical/record/user/" +
-      "info/{id}\022\256\001\n\034CreateTMedicalRecordUserIn" +
-      "fo\0221.data.medical.CreateTMedicalRecordUs" +
-      "erInfoRequest\0322.data.medical.CreateTMedi" +
-      "calRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/m" +
-      "edical/record/user/info:\001*\022\256\001\n\034UpdateTMe" +
-      "dicalRecordUserInfo\0221.data.medical.Updat" +
-      "eTMedicalRecordUserInfoRequest\0322.data.me" +
-      "dical.UpdateTMedicalRecordUserInfoRespon" +
-      "se\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/info" +
-      ":\001*\022\246\001\n\033QueryTMedicalRecordUserInfo\0220.da" +
-      "ta.medical.QueryTMedicalRecordUserInfoRe" +
-      "quest\032/.data.medical.ListMedicalRecordUs" +
-      "erInfoResponse\"$\202\323\344\223\002\036\022\034/v1/medical/reco" +
-      "rd/user/info\022a\n\013subUserInfo\022\030.data.medic" +
-      "al.weiRequest\0322.data.medical.UpdateTMedi" +
-      "calRecordUserInfoResponse\"\000(\0010\001BM\n\014data." +
-      "medicalB\025MedicalRecordUserInfoZ&gitlab.y" +
-      "zygs.com/physician/idl/go/datab\006proto3"
+      "se\022\016\n\006result\030\001 \001(\005\"\212\001\n\"QueryTMedicalReco" +
+      "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
+      "Id\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004" +
+      " \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"" +
+      "X\n!ListMedicalRecordUserInfoResponse\0223\n\005" +
+      "items\030\001 \003(\0132$.data.medical.TMedicalRecor" +
+      "dUserInfo2\256\006\n\034MedicalRecordUserInfoServi" +
+      "ce\022\234\001\n\031GetTMedicalRecordUserInfo\022..data." +
+      "medical.GetTMedicalRecordUserInfoRequest" +
+      "\032$.data.medical.TMedicalRecordUserInfo\")" +
+      "\202\323\344\223\002#\022!/v1/medical/record/user/info/{id" +
+      "}\022\256\001\n\034CreateTMedicalRecordUserInfo\0221.dat" +
+      "a.medical.CreateTMedicalRecordUserInfoRe" +
+      "quest\0322.data.medical.CreateTMedicalRecor" +
+      "dUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/r" +
+      "ecord/user/info:\001*\022\256\001\n\034UpdateTMedicalRec" +
+      "ordUserInfo\0221.data.medical.UpdateTMedica" +
+      "lRecordUserInfoRequest\0322.data.medical.Up" +
+      "dateTMedicalRecordUserInfoResponse\"\'\202\323\344\223" +
+      "\002!\032\034/v1/medical/record/user/info:\001*\022\251\001\n\033" +
+      "QueryTMedicalRecordUserInfo\0220.data.medic" +
+      "al.QueryTMedicalRecordUserInfoRequest\032/." +
+      "data.medical.ListMedicalRecordUserInfoRe" +
+      "sponse\"\'\202\323\344\223\002!\"\034/v1/medical/record/user/" +
+      "list:\001*\022a\n\013subUserInfo\022\030.data.medical.we" +
+      "iRequest\0322.data.medical.UpdateTMedicalRe" +
+      "cordUserInfoResponse\"\000(\0010\001BM\n\014data.medic" +
+      "alB\025MedicalRecordUserInfoZ&gitlab.yzygs." +
+      "com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18848,7 +22982,7 @@ java.lang.String defaultValue) {
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", });
+        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", });
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new

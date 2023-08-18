@@ -31,6 +31,58 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
+func request_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordOutpatientObserveServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq GetTMedicalRecordOutpatientObserveRequest
+	var metadata runtime.ServerMetadata
+
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	}
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	}
+
+	msg, err := client.GetTMedicalRecordOutpatientObserve(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordOutpatientObserveServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq GetTMedicalRecordOutpatientObserveRequest
+	var metadata runtime.ServerMetadata
+
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	}
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	}
+
+	msg, err := server.GetTMedicalRecordOutpatientObserve(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
 func request_MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordOutpatientObserveServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq CreateTMedicalRecordOutpatientObserveRequest
 	var metadata runtime.ServerMetadata
@@ -139,6 +191,31 @@ func local_request_MedicalRecordOutpatientObserveService_QueryTMedicalRecordOutp
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterMedicalRecordOutpatientObserveServiceHandlerFromEndpoint instead.
 func RegisterMedicalRecordOutpatientObserveServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server MedicalRecordOutpatientObserveServiceServer) error {
 
+	mux.Handle("GET", pattern_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/GetTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe/{id}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("POST", pattern_MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
@@ -147,7 +224,7 @@ func RegisterMedicalRecordOutpatientObserveServiceHandlerServer(ctx context.Cont
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/CreateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordOutpatientObserveService/CreateTMedicalRecordOutpatientObserve"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/CreateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -164,7 +241,7 @@ func RegisterMedicalRecordOutpatientObserveServiceHandlerServer(ctx context.Cont
 
 	})
 
-	mux.Handle("POST", pattern_MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -172,7 +249,7 @@ func RegisterMedicalRecordOutpatientObserveServiceHandlerServer(ctx context.Cont
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/UpdateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordOutpatientObserveService/UpdateTMedicalRecordOutpatientObserve"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/UpdateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -197,7 +274,7 @@ func RegisterMedicalRecordOutpatientObserveServiceHandlerServer(ctx context.Cont
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/QueryTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordOutpatientObserveService/QueryTMedicalRecordOutpatientObserve"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/QueryTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -255,13 +332,35 @@ func RegisterMedicalRecordOutpatientObserveServiceHandler(ctx context.Context, m
 // "MedicalRecordOutpatientObserveServiceClient" to call the correct interceptors.
 func RegisterMedicalRecordOutpatientObserveServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client MedicalRecordOutpatientObserveServiceClient) error {
 
+	mux.Handle("GET", pattern_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/GetTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe/{id}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("POST", pattern_MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/CreateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordOutpatientObserveService/CreateTMedicalRecordOutpatientObserve"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/CreateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -277,13 +376,13 @@ func RegisterMedicalRecordOutpatientObserveServiceHandlerClient(ctx context.Cont
 
 	})
 
-	mux.Handle("POST", pattern_MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/UpdateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordOutpatientObserveService/UpdateTMedicalRecordOutpatientObserve"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/UpdateTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -305,7 +404,7 @@ func RegisterMedicalRecordOutpatientObserveServiceHandlerClient(ctx context.Cont
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/QueryTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordOutpatientObserveService/QueryTMedicalRecordOutpatientObserve"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordOutpatientObserveService/QueryTMedicalRecordOutpatientObserve", runtime.WithHTTPPathPattern("/v1/medical/record/observe/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -325,14 +424,18 @@ func RegisterMedicalRecordOutpatientObserveServiceHandlerClient(ctx context.Cont
 }
 
 var (
-	pattern_MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.MedicalRecordOutpatientObserveService", "CreateTMedicalRecordOutpatientObserve"}, ""))
+	pattern_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"v1", "medical", "record", "observe", "id"}, ""))
 
-	pattern_MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.MedicalRecordOutpatientObserveService", "UpdateTMedicalRecordOutpatientObserve"}, ""))
+	pattern_MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "medical", "record", "observe"}, ""))
 
-	pattern_MedicalRecordOutpatientObserveService_QueryTMedicalRecordOutpatientObserve_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.MedicalRecordOutpatientObserveService", "QueryTMedicalRecordOutpatientObserve"}, ""))
+	pattern_MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "medical", "record", "observe"}, ""))
+
+	pattern_MedicalRecordOutpatientObserveService_QueryTMedicalRecordOutpatientObserve_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4}, []string{"v1", "medical", "record", "observe", "list"}, ""))
 )
 
 var (
+	forward_MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_0 = runtime.ForwardResponseMessage
+
 	forward_MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_0 = runtime.ForwardResponseMessage
 
 	forward_MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve_0 = runtime.ForwardResponseMessage

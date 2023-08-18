@@ -22,10 +22,15 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicalRecordUserInfoServiceClient interface {
+	// 通过主键id获取患者基本信息数据
 	GetTMedicalRecordUserInfo(ctx context.Context, in *GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*TMedicalRecordUserInfo, error)
+	// 添加患者基本信息数据
 	CreateTMedicalRecordUserInfo(ctx context.Context, in *CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordUserInfoResponse, error)
+	// 更新患者基本信息数据
 	UpdateTMedicalRecordUserInfo(ctx context.Context, in *UpdateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordUserInfoResponse, error)
+	// 分页时间维度查询患者基本信息数据列表
 	QueryTMedicalRecordUserInfo(ctx context.Context, in *QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserInfoResponse, error)
+	// 订阅测试接口(后期删除)
 	SubUserInfo(ctx context.Context, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error)
 }
 
@@ -108,10 +113,15 @@ func (x *medicalRecordUserInfoServiceSubUserInfoClient) Recv() (*UpdateTMedicalR
 // All implementations must embed UnimplementedMedicalRecordUserInfoServiceServer
 // for forward compatibility
 type MedicalRecordUserInfoServiceServer interface {
+	// 通过主键id获取患者基本信息数据
 	GetTMedicalRecordUserInfo(context.Context, *GetTMedicalRecordUserInfoRequest) (*TMedicalRecordUserInfo, error)
+	// 添加患者基本信息数据
 	CreateTMedicalRecordUserInfo(context.Context, *CreateTMedicalRecordUserInfoRequest) (*CreateTMedicalRecordUserInfoResponse, error)
+	// 更新患者基本信息数据
 	UpdateTMedicalRecordUserInfo(context.Context, *UpdateTMedicalRecordUserInfoRequest) (*UpdateTMedicalRecordUserInfoResponse, error)
+	// 分页时间维度查询患者基本信息数据列表
 	QueryTMedicalRecordUserInfo(context.Context, *QueryTMedicalRecordUserInfoRequest) (*ListMedicalRecordUserInfoResponse, error)
+	// 订阅测试接口(后期删除)
 	SubUserInfo(MedicalRecordUserInfoService_SubUserInfoServer) error
 	mustEmbedUnimplementedMedicalRecordUserInfoServiceServer()
 }

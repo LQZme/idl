@@ -1,0 +1,266 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "MedicalRecordOutpatientWesternPrescription";
+import "google/api/annotations.proto";
+
+//电子病历-门(急)诊处方-西药处方数据
+service MedicalRecordOutpatientWesternPrescriptionService {
+  //通过主键id获取西药处方数据
+  rpc GetTMedicalRecordOutpatientWesternPrescription(GetTMedicalRecordOutpatientWesternPrescriptionRequest) returns (TMedicalRecordOutpatientWesternPrescription) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/out_patient/western/{id}"
+    };
+  };
+  //添加西药处方数据
+  rpc CreateTMedicalRecordOutpatientWesternPrescription(CreateTMedicalRecordOutpatientWesternPrescriptionRequest) returns (CreateTMedicalRecordOutpatientWesternPrescriptionResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/out_patient/western/info"
+      body: "*"
+    };
+  };
+  //更新西药处方数据
+  rpc UpdateTMedicalRecordOutpatientWesternPrescription(UpdateTMedicalRecordOutpatientWesternPrescriptionRequest) returns (UpdateTMedicalRecordOutpatientWesternPrescriptionResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/out_patient/western/info"
+      body: "*"
+    };
+  };
+  //分页时间维度查询西药处方数据
+  rpc QueryTMedicalRecordOutpatientWesternPrescription(QueryTMedicalRecordOutpatientWesternPrescriptionRequest) returns (ListMedicalRecordOutpatientWesternPrescriptionResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/out_patient/western/list"
+      body: "*"
+    };
+  };
+}
+
+message TMedicalRecordOutpatientWesternPrescription {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 2;
+  //门急诊号
+  string outpatientNumber = 3;
+  //处方编号
+  string prescriptionNumber = 4;
+  //处方开立日期
+  string prescriptionCreateDate = 5;
+  //处方有效天数
+  int32 prescriptionDays = 6;
+  //处方开立科室名称
+  string prescriptionDepartmentName = 7;
+  //处方开立科室id
+  int32 prescriptionDepartmentId = 8;
+  //患者姓名
+  string userName = 9;
+  //患者id
+  int32 userId = 10;
+  //性别代码 GB/T2261.1
+  string sex = 11;
+  //年龄(年)
+  string ageYear = 12;
+  //年龄(月)
+  string ageMonth = 13;
+  //疾病诊断编码ICD-10
+  string diseaseCoding = 14;
+  //药物名称
+  string drugName = 15;
+  //药物规格
+  string drugUnit = 16;
+  //药物剂型代码 CV08.50.002
+  string drugDosageCode = 17;
+  //药物使用次剂量
+  string drugDosageCount = 18;
+  //药物使用剂量单位
+  string drugDosageUnit = 19;
+  //药物使用频次代码 CV06.00.228
+  string drugDosageFrequencyCode = 20;
+  //用药途径代码 CV06.00.102
+  string drugChannelCode = 21;
+  //药物使用总剂量
+  string drugDosageTotal = 22;
+  //处方药品组号
+  string prescriptionDrugsCode = 23;
+  //处方开立医师签名
+  string prescriptionDrugsDoctor = 24;
+  //处方审核药剂师签名
+  string prescriptionExamineDoctor = 25;
+  //处方调配药剂师签名
+  string prescriptionFormulaDoctor = 26;
+  //处方核对药剂师签名
+  string prescriptionCheckDoctor = 27;
+  //处方发药药剂师签名
+  string prescriptionGrantDoctor = 28;
+  //处方备注信息
+  string prescriptionNote = 29;
+  //处方药品金额
+  double prescriptionDrugsAmount = 30;
+}
+
+
+
+message GetTMedicalRecordOutpatientWesternPrescriptionRequest {
+  //主键id
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordOutpatientWesternPrescriptionRequest {
+
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 1;
+  //门急诊号
+  string outpatientNumber = 2;
+  //处方编号
+  string prescriptionNumber = 3;
+  //处方开立日期
+  string prescriptionCreateDate = 4;
+  //处方有效天数
+  int32 prescriptionDays = 5;
+  //处方开立科室名称
+  string prescriptionDepartmentName = 6;
+  //处方开立科室id
+  int32 prescriptionDepartmentId = 7;
+  //患者姓名
+  string userName = 8;
+  //患者id
+  int32 userId = 9;
+  //性别代码 GB/T2261.1
+  string sex = 10;
+  //年龄(年)
+  string ageYear = 11;
+  //年龄(月)
+  string ageMonth = 12;
+  //疾病诊断编码ICD-10
+  string diseaseCoding = 13;
+  //药物名称
+  string drugName = 14;
+  //药物规格
+  string drugUnit = 15;
+  //药物剂型代码 CV08.50.002
+  string drugDosageCode = 16;
+  //药物使用次剂量
+  string drugDosageCount = 17;
+  //药物使用剂量单位
+  string drugDosageUnit = 18;
+  //药物使用频次代码 CV06.00.228
+  string drugDosageFrequencyCode = 19;
+  //用药途径代码 CV06.00.102
+  string drugChannelCode = 20;
+  //药物使用总剂量
+  string drugDosageTotal = 21;
+  //处方药品组号
+  string prescriptionDrugsCode = 22;
+  //处方开立医师签名
+  string prescriptionDrugsDoctor = 23;
+  //处方审核药剂师签名
+  string prescriptionExamineDoctor = 24;
+  //处方调配药剂师签名
+  string prescriptionFormulaDoctor = 25;
+  //处方核对药剂师签名
+  string prescriptionCheckDoctor = 26;
+  //处方发药药剂师签名
+  string prescriptionGrantDoctor = 27;
+  //处方备注信息
+  string prescriptionNote = 28;
+  //处方药品金额
+  double prescriptionDrugsAmount = 29;
+}
+
+message CreateTMedicalRecordOutpatientWesternPrescriptionResponse {
+  //创建结果
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordOutpatientWesternPrescriptionRequest {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 2;
+  //门急诊号
+  string outpatientNumber = 3;
+  //处方编号
+  string prescriptionNumber = 4;
+  //处方开立日期
+  string prescriptionCreateDate = 5;
+  //处方有效天数
+  int32 prescriptionDays = 6;
+  //处方开立科室名称
+  string prescriptionDepartmentName = 7;
+  //处方开立科室id
+  int32 prescriptionDepartmentId = 8;
+  //患者姓名
+  string userName = 9;
+  //患者id
+  int32 userId = 10;
+  //性别代码 GB/T2261.1
+  string sex = 11;
+  //年龄(年)
+  string ageYear = 12;
+  //年龄(月)
+  string ageMonth = 13;
+  //疾病诊断编码ICD-10
+  string diseaseCoding = 14;
+  //药物名称
+  string drugName = 15;
+  //药物规格
+  string drugUnit = 16;
+  //药物剂型代码 CV08.50.002
+  string drugDosageCode = 17;
+  //药物使用次剂量
+  string drugDosageCount = 18;
+  //药物使用剂量单位
+  string drugDosageUnit = 19;
+  //药物使用频次代码 CV06.00.228
+  string drugDosageFrequencyCode = 20;
+  //用药途径代码 CV06.00.102
+  string drugChannelCode = 21;
+  //药物使用总剂量
+  string drugDosageTotal = 22;
+  //处方药品组号
+  string prescriptionDrugsCode = 23;
+  //处方开立医师签名
+  string prescriptionDrugsDoctor = 24;
+  //处方审核药剂师签名
+  string prescriptionExamineDoctor = 25;
+  //处方调配药剂师签名
+  string prescriptionFormulaDoctor = 26;
+  //处方核对药剂师签名
+  string prescriptionCheckDoctor = 27;
+  //处方发药药剂师签名
+  string prescriptionGrantDoctor = 28;
+  //处方备注信息
+  string prescriptionNote = 29;
+  //处方药品金额
+  double prescriptionDrugsAmount = 30;
+}
+
+message UpdateTMedicalRecordOutpatientWesternPrescriptionResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordOutpatientWesternPrescriptionRequest {
+  //主键
+  int64 id = 1;
+  //患者id
+  string userId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+}
+
+
+message ListMedicalRecordOutpatientWesternPrescriptionResponse {
+  //list
+  repeated TMedicalRecordOutpatientWesternPrescription items = 1;
+}

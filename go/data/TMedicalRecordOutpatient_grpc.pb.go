@@ -22,9 +22,13 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicalRecordOutpatientServiceClient interface {
+	// 通过主键id获取病历数据
 	GetTMedicalRecordOutpatient(ctx context.Context, in *GetTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*TMedicalRecordOutpatient, error)
+	// 添加病历数据
 	CreateTMedicalRecordOutpatient(ctx context.Context, in *CreateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientResponse, error)
+	// 更新病历数据
 	UpdateTMedicalRecordOutpatient(ctx context.Context, in *UpdateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientResponse, error)
+	// 分页时间维度查询病历数据
 	QueryTMedicalRecordOutpatient(ctx context.Context, in *QueryTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*ListMedicalRecordOutpatientResponse, error)
 }
 
@@ -76,9 +80,13 @@ func (c *medicalRecordOutpatientServiceClient) QueryTMedicalRecordOutpatient(ctx
 // All implementations must embed UnimplementedMedicalRecordOutpatientServiceServer
 // for forward compatibility
 type MedicalRecordOutpatientServiceServer interface {
+	// 通过主键id获取病历数据
 	GetTMedicalRecordOutpatient(context.Context, *GetTMedicalRecordOutpatientRequest) (*TMedicalRecordOutpatient, error)
+	// 添加病历数据
 	CreateTMedicalRecordOutpatient(context.Context, *CreateTMedicalRecordOutpatientRequest) (*CreateTMedicalRecordOutpatientResponse, error)
+	// 更新病历数据
 	UpdateTMedicalRecordOutpatient(context.Context, *UpdateTMedicalRecordOutpatientRequest) (*UpdateTMedicalRecordOutpatientResponse, error)
+	// 分页时间维度查询病历数据
 	QueryTMedicalRecordOutpatient(context.Context, *QueryTMedicalRecordOutpatientRequest) (*ListMedicalRecordOutpatientResponse, error)
 	mustEmbedUnimplementedMedicalRecordOutpatientServiceServer()
 }

@@ -1,0 +1,344 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "ResidentHealthRecordsUserInfo";
+import "google/api/annotations.proto";
+
+//城乡居民健康档案-个人基本信息
+service ResidentHealthRecordsUserInfoService {
+  //通过主键id获取居民健康档案个人基本信息
+  rpc GetTResidentHealthRecordsUserInfo(GetTResidentHealthRecordsUserInfoRequest) returns (TResidentHealthRecordsUserInfo) {
+    option (google.api.http) = {
+      get: "/v1/resident/health/info/{id}"
+    };
+  };
+  //添加居民健康档案个人基本信息
+  rpc CreateTResidentHealthRecordsUserInfo(CreateTResidentHealthRecordsUserInfoRequest) returns (CreateTResidentHealthRecordsUserInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/resident/health/info"
+      body: "*"
+    };
+  };
+  //更新居民健康档案个人基本信息
+  rpc UpdateTResidentHealthRecordsUserInfo(UpdateTResidentHealthRecordsUserInfoRequest) returns (UpdateTResidentHealthRecordsUserInfoResponse) {
+    option (google.api.http) = {
+      put: "/v1/resident/health/info"
+      body: "*"
+    };
+  };
+  //分页居民健康档案个人基本信息
+  rpc QueryTResidentHealthRecordsUserInfo(QueryTResidentHealthRecordsUserInfoRequest) returns (ListResidentHealthRecordsUserInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/resident/health/list"
+      body: "*"
+    };
+  };
+}
+
+message TResidentHealthRecordsUserInfo {
+  //主键id
+  int64 id = 1;
+  //居民健康档案编号
+  string healthCode = 2;
+  //本人姓名
+  string userName = 3;
+  //性别代码GB/T2261
+  string sex = 4;
+  //生日
+  string birthday = 5;
+  //身份证类别代码CV02.01.101
+  string idCardCode = 6;
+  //身份证号
+  string idCard = 7;
+  //工作单位名称
+  string companyName = 8;
+  //本人电话
+  string phone = 9;
+  //联系人姓名
+  string contactName = 10;
+  //联系人电话
+  string contactPhone = 11;
+  //常驻地址户籍标志
+  int32 isDomicile = 12;
+  //民族GB/T3304
+  string nation = 13;
+  //ABO血型代码
+  string abo = 14;
+  //RH血型代码
+  string rh = 15;
+  //学历代码GB/T4658
+  string educationCode = 16;
+  //职业类别代码GB/T6565
+  string careerCode = 17;
+  //婚姻状况代码GB/T2261.2
+  string marriageCode = 18;
+  //医疗费用支付方式代码CV07.10.003
+  string paymentCode = 19;
+  //药物过敏史标志
+  int32 isAllergy = 20;
+  //药物过敏原CV05.01.038
+  string allergySource = 21;
+  //环境危险因素暴露类别代码CV03.00.301
+  string riskFactorsCode = 22;
+  //既往患病种类代码CV02.10.005
+  string diseaseHistoryCode = 23;
+  //既往患病确诊日期
+  string diseaseHistoryDate = 24;
+  //手术史标志
+  int32 isProcedureHistory = 25;
+  //手术史
+  string procedureHistory = 26;
+  //手术操作日期时间
+  string procedureDate = 27;
+  //外伤史标志
+  int32 isTrauma = 28;
+  //外伤名称
+  string traumaName = 29;
+  //外伤发生日期时间
+  string traumaDate = 30;
+  //输血史标志
+  int32 isTransfusion = 31;
+  //输血原因
+  string transfusionReason = 32;
+  //输血日期时间
+  string transfusionDate = 33;
+  //家族性疾病名称代码CV02.10.005
+  string familyDiseasesCode = 34;
+  //患者与本人关系GB/T4761
+  string relationshipCode = 35;
+  //遗传性疾病史
+  string geneticDiseasesHistory = 36;
+  //残疾情况代码CV05.10.001
+  string diseaseSituationCode = 37;
+  //家庭厨房排风设施标识
+  int32 isKitchenExhaust = 38;
+  //家庭厨房排风设施类别代码CV03.00.302
+  string kitchenExhaustCode = 39;
+  //家庭燃料类型类别代码CV03.00.303
+  string fuelCode = 40;
+  //家庭饮水的类别代码CV03.00.115
+  string potableWaterCode = 41;
+  //家庭厕所类别代码CV03.00.304
+  string toiletCode = 42;
+  //1 单设 2室内 3室外
+  string livestockCode = 43;
+}
+
+
+
+
+
+message GetTResidentHealthRecordsUserInfoRequest {
+  int64 id = 1;
+}
+
+message CreateTResidentHealthRecordsUserInfoRequest {
+
+  //居民健康档案编号
+  string healthCode = 1;
+  //本人姓名
+  string userName = 2;
+  //性别代码GB/T2261
+  string sex = 3;
+  //生日
+  string birthday = 4;
+  //身份证类别代码CV02.01.101
+  string idCardCode = 5;
+  //身份证号
+  string idCard = 6;
+  //工作单位名称
+  string companyName = 7;
+  //本人电话
+  string phone = 8;
+  //联系人姓名
+  string contactName = 9;
+  //联系人电话
+  string contactPhone = 10;
+  //常驻地址户籍标志
+  int32 isDomicile = 11;
+  //民族GB/T3304
+  string nation = 12;
+  //ABO血型代码
+  string abo = 13;
+  //RH血型代码
+  string rh = 14;
+  //学历代码GB/T4658
+  string educationCode = 15;
+  //职业类别代码GB/T6565
+  string careerCode = 16;
+  //婚姻状况代码GB/T2261.2
+  string marriageCode = 17;
+  //医疗费用支付方式代码CV07.10.003
+  string paymentCode = 18;
+  //药物过敏史标志
+  int32 isAllergy = 19;
+  //药物过敏原CV05.01.038
+  string allergySource = 20;
+  //环境危险因素暴露类别代码CV03.00.301
+  string riskFactorsCode = 21;
+  //既往患病种类代码CV02.10.005
+  string diseaseHistoryCode = 22;
+  //既往患病确诊日期
+  string diseaseHistoryDate = 23;
+  //手术史标志
+  int32 isProcedureHistory = 24;
+  //手术史
+  string procedureHistory = 25;
+  //手术操作日期时间
+  string procedureDate = 26;
+  //外伤史标志
+  int32 isTrauma = 27;
+  //外伤名称
+  string traumaName = 28;
+  //外伤发生日期时间
+  string traumaDate = 29;
+  //输血史标志
+  int32 isTransfusion = 30;
+  //输血原因
+  string transfusionReason = 31;
+  //输血日期时间
+  string transfusionDate = 32;
+  //家族性疾病名称代码CV02.10.005
+  string familyDiseasesCode = 33;
+  //患者与本人关系GB/T4761
+  string relationshipCode = 34;
+  //遗传性疾病史
+  string geneticDiseasesHistory = 35;
+  //残疾情况代码CV05.10.001
+  string diseaseSituationCode = 36;
+  //家庭厨房排风设施标识
+  int32 isKitchenExhaust = 37;
+  //家庭厨房排风设施类别代码CV03.00.302
+  string kitchenExhaustCode = 38;
+  //家庭燃料类型类别代码CV03.00.303
+  string fuelCode = 39;
+  //家庭饮水的类别代码CV03.00.115
+  string potableWaterCode = 40;
+  //家庭厕所类别代码CV03.00.304
+  string toiletCode = 41;
+  //1 单设 2室内 3室外
+  string livestockCode = 42;
+}
+
+message CreateTResidentHealthRecordsUserInfoResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+
+message UpdateTResidentHealthRecordsUserInfoRequest {
+  //主键id
+  int64 id = 1;
+  //居民健康档案编号
+  string healthCode = 2;
+  //本人姓名
+  string userName = 3;
+  //性别代码GB/T2261
+  string sex = 4;
+  //生日
+  string birthday = 5;
+  //身份证类别代码CV02.01.101
+  string idCardCode = 6;
+  //身份证号
+  string idCard = 7;
+  //工作单位名称
+  string companyName = 8;
+  //本人电话
+  string phone = 9;
+  //联系人姓名
+  string contactName = 10;
+  //联系人电话
+  string contactPhone = 11;
+  //常驻地址户籍标志
+  int32 isDomicile = 12;
+  //民族GB/T3304
+  string nation = 13;
+  //ABO血型代码
+  string abo = 14;
+  //RH血型代码
+  string rh = 15;
+  //学历代码GB/T4658
+  string educationCode = 16;
+  //职业类别代码GB/T6565
+  string careerCode = 17;
+  //婚姻状况代码GB/T2261.2
+  string marriageCode = 18;
+  //医疗费用支付方式代码CV07.10.003
+  string paymentCode = 19;
+  //药物过敏史标志
+  int32 isAllergy = 20;
+  //药物过敏原CV05.01.038
+  string allergySource = 21;
+  //环境危险因素暴露类别代码CV03.00.301
+  string riskFactorsCode = 22;
+  //既往患病种类代码CV02.10.005
+  string diseaseHistoryCode = 23;
+  //既往患病确诊日期
+  string diseaseHistoryDate = 24;
+  //手术史标志
+  int32 isProcedureHistory = 25;
+  //手术史
+  string procedureHistory = 26;
+  //手术操作日期时间
+  string procedureDate = 27;
+  //外伤史标志
+  int32 isTrauma = 28;
+  //外伤名称
+  string traumaName = 29;
+  //外伤发生日期时间
+  string traumaDate = 30;
+  //输血史标志
+  int32 isTransfusion = 31;
+  //输血原因
+  string transfusionReason = 32;
+  //输血日期时间
+  string transfusionDate = 33;
+  //家族性疾病名称代码CV02.10.005
+  string familyDiseasesCode = 34;
+  //患者与本人关系GB/T4761
+  string relationshipCode = 35;
+  //遗传性疾病史
+  string geneticDiseasesHistory = 36;
+  //残疾情况代码CV05.10.001
+  string diseaseSituationCode = 37;
+  //家庭厨房排风设施标识
+  int32 isKitchenExhaust = 38;
+  //家庭厨房排风设施类别代码CV03.00.302
+  string kitchenExhaustCode = 39;
+  //家庭燃料类型类别代码CV03.00.303
+  string fuelCode = 40;
+  //家庭饮水的类别代码CV03.00.115
+  string potableWaterCode = 41;
+  //家庭厕所类别代码CV03.00.304
+  string toiletCode = 42;
+  //1 单设 2室内 3室外
+  string livestockCode = 43;
+}
+
+message UpdateTResidentHealthRecordsUserInfoResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTResidentHealthRecordsUserInfoRequest {
+  //主键
+  int64 id = 1;
+  //患者id
+  string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+}
+
+message ListResidentHealthRecordsUserInfoResponse {
+  //list
+ repeated TResidentHealthRecordsUserInfo items =1 ;
+}

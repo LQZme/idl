@@ -6,23 +6,58 @@ package data.medical;
 option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserMedicalExpense";
+import "google/api/annotations.proto";
 
+//电子病历-病历概要-医疗费用记录数据
 service MedicalRecordUserMedicalExpenseService {
-  rpc GetTMedicalRecordUserMedicalExpense(GetTMedicalRecordUserMedicalExpenseRequest) returns (TMedicalRecordUserMedicalExpense) {}
-  rpc CreateTMedicalRecordUserMedicalExpense(CreateTMedicalRecordUserMedicalExpenseRequest) returns (CreateTMedicalRecordUserMedicalExpenseResponse) {}
-  rpc UpdateTMedicalRecordUserMedicalExpense(UpdateTMedicalRecordUserMedicalExpenseRequest) returns (UpdateTMedicalRecordUserMedicalExpenseResponse) {}
-  rpc QueryTMedicalRecordUserMedicalExpense(QueryTMedicalRecordUserMedicalExpenseRequest) returns (ListMedicalRecordUserMedicalExpenseResponse) {}
+  //通过主键id获取医疗费用记录数据
+  rpc GetTMedicalRecordUserMedicalExpense(GetTMedicalRecordUserMedicalExpenseRequest) returns (TMedicalRecordUserMedicalExpense) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/user/expense/{id}"
+    };
+  }
+  //添加医疗费用记录数据
+  rpc CreateTMedicalRecordUserMedicalExpense(CreateTMedicalRecordUserMedicalExpenseRequest) returns (CreateTMedicalRecordUserMedicalExpenseResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/user/expense/{id}"
+      body: "*"
+    };
+  }
+  //更新医疗费用记录数据
+  rpc UpdateTMedicalRecordUserMedicalExpense(UpdateTMedicalRecordUserMedicalExpenseRequest) returns (UpdateTMedicalRecordUserMedicalExpenseResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/user/expense/{id}"
+      body: "*"
+    };
+  }
+  //分页时间维度查询医疗费用记录数据
+  rpc QueryTMedicalRecordUserMedicalExpense(QueryTMedicalRecordUserMedicalExpenseRequest) returns (ListMedicalRecordUserMedicalExpenseResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/user/expense/list"
+      body: "*"
+    };
+  }
 }
 
 message TMedicalRecordUserMedicalExpense {
+
+  //主键id
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //居民健康卡号
   string healthCardNumber = 3;
+  //门(急)诊号
   string outpatientNumber = 4;
+  //住院号
   string inpatientNumber = 5;
+  //医疗付费方式CV07.10.005
   string medicalPaymentMethod = 6;
+  //门诊费用金额
   double outpatientExpenses = 7;
+  //住院费用金额
   double hospitalizationExpenses = 8;
+  //个人承担费用金额
   double personalExpenses = 9;
 }
 
@@ -31,42 +66,72 @@ message GetTMedicalRecordUserMedicalExpenseRequest {
 }
 
 message CreateTMedicalRecordUserMedicalExpenseRequest {
+  //病人id
   string patientId = 1;
+  //居民健康卡号
   string healthCardNumber = 2;
+  //门(急)诊号
   string outpatientNumber = 3;
+  //住院号
   string inpatientNumber = 4;
+  //医疗付费方式CV07.10.005
   string medicalPaymentMethod = 5;
+  //门诊费用金额
   double outpatientExpenses = 6;
+  //住院费用金额
   double hospitalizationExpenses = 7;
+  //个人承担费用金额
   double personalExpenses = 8;
 }
 
 message CreateTMedicalRecordUserMedicalExpenseResponse {
+  //添加结果
   int32 result = 1;
 }
 
 
 message UpdateTMedicalRecordUserMedicalExpenseRequest {
+  //主键id
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //居民健康卡号
   string healthCardNumber = 3;
+  //门(急)诊号
   string outpatientNumber = 4;
+  //住院号
   string inpatientNumber = 5;
+  //医疗付费方式CV07.10.005
   string medicalPaymentMethod = 6;
+  //门诊费用金额
   double outpatientExpenses = 7;
+  //住院费用金额
   double hospitalizationExpenses = 8;
+  //个人承担费用金额
   double personalExpenses = 9;
 }
 
 message UpdateTMedicalRecordUserMedicalExpenseResponse {
+  //更新结果
   int32 result = 1;
 }
 
 message QueryTMedicalRecordUserMedicalExpenseRequest {
+  //主键
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
 }
 
 message ListMedicalRecordUserMedicalExpenseResponse {
+  //list
  repeated TMedicalRecordUserMedicalExpense items = 1;
 }

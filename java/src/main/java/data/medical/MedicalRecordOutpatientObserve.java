@@ -19,17 +19,29 @@ public final class MedicalRecordOutpatientObserve {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -37,11 +49,19 @@ public final class MedicalRecordOutpatientObserve {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The medicalDepartmentName.
      */
     java.lang.String getMedicalDepartmentName();
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -49,17 +69,29 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalDepartmentNameBytes();
 
     /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
      * <code>int32 medicalDepartmentId = 4;</code>
      * @return The medicalDepartmentId.
      */
     int getMedicalDepartmentId();
 
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The userName.
      */
     java.lang.String getUserName();
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The bytes for userName.
      */
@@ -67,17 +99,29 @@ public final class MedicalRecordOutpatientObserve {
         getUserNameBytes();
 
     /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
      * <code>int32 userId = 6;</code>
      * @return The userId.
      */
     int getUserId();
 
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The sex.
      */
     java.lang.String getSex();
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The bytes for sex.
      */
@@ -85,11 +129,19 @@ public final class MedicalRecordOutpatientObserve {
         getSexBytes();
 
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The bytes for birthday.
      */
@@ -97,11 +149,19 @@ public final class MedicalRecordOutpatientObserve {
         getBirthdayBytes();
 
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The ageYear.
      */
     java.lang.String getAgeYear();
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The bytes for ageYear.
      */
@@ -109,11 +169,19 @@ public final class MedicalRecordOutpatientObserve {
         getAgeYearBytes();
 
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The ageMonth.
      */
     java.lang.String getAgeMonth();
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The bytes for ageMonth.
      */
@@ -121,17 +189,29 @@ public final class MedicalRecordOutpatientObserve {
         getAgeMonthBytes();
 
     /**
+     * <pre>
+     *过敏史标志
+     * </pre>
+     *
      * <code>int32 isAllergic = 11;</code>
      * @return The isAllergic.
      */
     int getIsAllergic();
 
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The diagnosisDate.
      */
     java.lang.String getDiagnosisDate();
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -139,17 +219,29 @@ public final class MedicalRecordOutpatientObserve {
         getDiagnosisDateBytes();
 
     /**
+     * <pre>
+     *初诊标志代码 1 初诊 2 复诊
+     * </pre>
+     *
      * <code>int32 isFirst = 13;</code>
      * @return The isFirst.
      */
     int getIsFirst();
 
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The observeDate.
      */
     java.lang.String getObserveDate();
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The bytes for observeDate.
      */
@@ -157,11 +249,19 @@ public final class MedicalRecordOutpatientObserve {
         getObserveDateBytes();
 
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The appeal.
      */
     java.lang.String getAppeal();
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The bytes for appeal.
      */
@@ -169,11 +269,19 @@ public final class MedicalRecordOutpatientObserve {
         getAppealBytes();
 
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -181,11 +289,19 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The auxiliaryInspectionItems.
      */
     java.lang.String getAuxiliaryInspectionItems();
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The bytes for auxiliaryInspectionItems.
      */
@@ -193,11 +309,19 @@ public final class MedicalRecordOutpatientObserve {
         getAuxiliaryInspectionItemsBytes();
 
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The firstWesternMedicineCode.
      */
     java.lang.String getFirstWesternMedicineCode();
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The bytes for firstWesternMedicineCode.
      */
@@ -205,11 +329,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The firstWesternMedicineName.
      */
     java.lang.String getFirstWesternMedicineName();
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The bytes for firstWesternMedicineName.
      */
@@ -217,11 +349,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstWesternMedicineNameBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The firstTmcDiseaseCode.
      */
     java.lang.String getFirstTmcDiseaseCode();
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The bytes for firstTmcDiseaseCode.
      */
@@ -229,11 +369,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcDiseaseCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The firstTmcDiseaseName.
      */
     java.lang.String getFirstTmcDiseaseName();
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The bytes for firstTmcDiseaseName.
      */
@@ -241,11 +389,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcDiseaseNameBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The firstTmcSymptomsCode.
      */
     java.lang.String getFirstTmcSymptomsCode();
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The bytes for firstTmcSymptomsCode.
      */
@@ -253,11 +409,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcSymptomsCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The firstTmcSymptomsName.
      */
     java.lang.String getFirstTmcSymptomsName();
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The bytes for firstTmcSymptomsName.
      */
@@ -265,11 +429,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcSymptomsNameBytes();
 
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The evidence.
      */
     java.lang.String getEvidence();
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The bytes for evidence.
      */
@@ -277,11 +449,19 @@ public final class MedicalRecordOutpatientObserve {
         getEvidenceBytes();
 
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The method.
      */
     java.lang.String getMethod();
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The bytes for method.
      */
@@ -289,11 +469,19 @@ public final class MedicalRecordOutpatientObserve {
         getMethodBytes();
 
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The projectAdviceCode.
      */
     java.lang.String getProjectAdviceCode();
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The bytes for projectAdviceCode.
      */
@@ -301,11 +489,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceCodeBytes();
 
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The projectAdviceContent.
      */
     java.lang.String getProjectAdviceContent();
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The bytes for projectAdviceContent.
      */
@@ -313,11 +509,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceContentBytes();
 
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The projectAdviceRemark.
      */
     java.lang.String getProjectAdviceRemark();
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The bytes for projectAdviceRemark.
      */
@@ -325,11 +529,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceRemarkBytes();
 
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The adviceDepartmentName.
      */
     java.lang.String getAdviceDepartmentName();
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The bytes for adviceDepartmentName.
      */
@@ -337,11 +549,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentNameBytes();
 
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The adviceDepartmentUserName.
      */
     java.lang.String getAdviceDepartmentUserName();
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The bytes for adviceDepartmentUserName.
      */
@@ -349,11 +569,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The adviceDepartmentDate.
      */
     java.lang.String getAdviceDepartmentDate();
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The bytes for adviceDepartmentDate.
      */
@@ -361,11 +589,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentDateBytes();
 
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The adviceDepartmentExamineUserName.
      */
     java.lang.String getAdviceDepartmentExamineUserName();
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The bytes for adviceDepartmentExamineUserName.
      */
@@ -373,11 +609,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentExamineUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The adviceDepartmentExamineDate.
      */
     java.lang.String getAdviceDepartmentExamineDate();
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The bytes for adviceDepartmentExamineDate.
      */
@@ -385,11 +629,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentExamineDateBytes();
 
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The executeDepartmentName.
      */
     java.lang.String getExecuteDepartmentName();
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The bytes for executeDepartmentName.
      */
@@ -397,11 +649,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentNameBytes();
 
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The executeDepartmentExamineUserName.
      */
     java.lang.String getExecuteDepartmentExamineUserName();
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The bytes for executeDepartmentExamineUserName.
      */
@@ -409,11 +669,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentExamineUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The executeDepartmentExamineDate.
      */
     java.lang.String getExecuteDepartmentExamineDate();
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The bytes for executeDepartmentExamineDate.
      */
@@ -421,11 +689,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentExamineDateBytes();
 
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The adviceStatus.
      */
     java.lang.String getAdviceStatus();
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The bytes for adviceStatus.
      */
@@ -433,11 +709,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceStatusBytes();
 
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The cancelAdviceSignature.
      */
     java.lang.String getCancelAdviceSignature();
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The bytes for cancelAdviceSignature.
      */
@@ -445,11 +729,19 @@ public final class MedicalRecordOutpatientObserve {
         getCancelAdviceSignatureBytes();
 
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The cancelAdviceDate.
      */
     java.lang.String getCancelAdviceDate();
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The bytes for cancelAdviceDate.
      */
@@ -457,11 +749,19 @@ public final class MedicalRecordOutpatientObserve {
         getCancelAdviceDateBytes();
 
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The electronicNumber.
      */
     java.lang.String getElectronicNumber();
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The bytes for electronicNumber.
      */
@@ -469,11 +769,19 @@ public final class MedicalRecordOutpatientObserve {
         getElectronicNumberBytes();
 
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The responsibleName.
      */
     java.lang.String getResponsibleName();
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The bytes for responsibleName.
      */
@@ -481,11 +789,19 @@ public final class MedicalRecordOutpatientObserve {
         getResponsibleNameBytes();
 
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The rescueStartDate.
      */
     java.lang.String getRescueStartDate();
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The bytes for rescueStartDate.
      */
@@ -493,11 +809,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueStartDateBytes();
 
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The rescueEndDate.
      */
     java.lang.String getRescueEndDate();
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The bytes for rescueEndDate.
      */
@@ -505,11 +829,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueEndDateBytes();
 
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The operationName.
      */
     java.lang.String getOperationName();
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The bytes for operationName.
      */
@@ -517,11 +849,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationNameBytes();
 
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The operationCode.
      */
     java.lang.String getOperationCode();
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The bytes for operationCode.
      */
@@ -529,11 +869,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationCodeBytes();
 
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The operationPositionName.
      */
     java.lang.String getOperationPositionName();
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The bytes for operationPositionName.
      */
@@ -541,11 +889,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationPositionNameBytes();
 
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The interventionalMaterialsName.
      */
     java.lang.String getInterventionalMaterialsName();
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The bytes for interventionalMaterialsName.
      */
@@ -553,11 +909,19 @@ public final class MedicalRecordOutpatientObserve {
         getInterventionalMaterialsNameBytes();
 
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The operationCount.
      */
     java.lang.String getOperationCount();
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The bytes for operationCount.
      */
@@ -565,11 +929,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationCountBytes();
 
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The recordDate.
      */
     java.lang.String getRecordDate();
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The bytes for recordDate.
      */
@@ -577,11 +949,19 @@ public final class MedicalRecordOutpatientObserve {
         getRecordDateBytes();
 
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The note.
      */
     java.lang.String getNote();
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The bytes for note.
      */
@@ -589,11 +969,19 @@ public final class MedicalRecordOutpatientObserve {
         getNoteBytes();
 
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The technicalPositionCode.
      */
     java.lang.String getTechnicalPositionCode();
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The bytes for technicalPositionCode.
      */
@@ -601,11 +989,19 @@ public final class MedicalRecordOutpatientObserve {
         getTechnicalPositionCodeBytes();
 
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The userDestination.
      */
     java.lang.String getUserDestination();
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The bytes for userDestination.
      */
@@ -613,11 +1009,19 @@ public final class MedicalRecordOutpatientObserve {
         getUserDestinationBytes();
 
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The personnel.
      */
     java.lang.String getPersonnel();
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The bytes for personnel.
      */
@@ -625,11 +1029,19 @@ public final class MedicalRecordOutpatientObserve {
         getPersonnelBytes();
 
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The allergicContent.
      */
     java.lang.String getAllergicContent();
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The bytes for allergicContent.
      */
@@ -637,11 +1049,19 @@ public final class MedicalRecordOutpatientObserve {
         getAllergicContentBytes();
 
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The medicalHistory.
      */
     java.lang.String getMedicalHistory();
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The bytes for medicalHistory.
      */
@@ -649,11 +1069,19 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalHistoryBytes();
 
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The pastHistory.
      */
     java.lang.String getPastHistory();
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The bytes for pastHistory.
      */
@@ -661,11 +1089,19 @@ public final class MedicalRecordOutpatientObserve {
         getPastHistoryBytes();
 
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The physicalExamination.
      */
     java.lang.String getPhysicalExamination();
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The bytes for physicalExamination.
      */
@@ -673,11 +1109,19 @@ public final class MedicalRecordOutpatientObserve {
         getPhysicalExaminationBytes();
 
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The observations.
      */
     java.lang.String getObservations();
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The bytes for observations.
      */
@@ -685,11 +1129,19 @@ public final class MedicalRecordOutpatientObserve {
         getObservationsBytes();
 
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The auxiliaryInspectionResult.
      */
     java.lang.String getAuxiliaryInspectionResult();
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The bytes for auxiliaryInspectionResult.
      */
@@ -697,11 +1149,19 @@ public final class MedicalRecordOutpatientObserve {
         getAuxiliaryInspectionResultBytes();
 
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The diseaseRecord.
      */
     java.lang.String getDiseaseRecord();
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The bytes for diseaseRecord.
      */
@@ -709,11 +1169,19 @@ public final class MedicalRecordOutpatientObserve {
         getDiseaseRecordBytes();
 
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The rescueRecords.
      */
     java.lang.String getRescueRecords();
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The bytes for rescueRecords.
      */
@@ -721,11 +1189,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueRecordsBytes();
 
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The operationMethod.
      */
     java.lang.String getOperationMethod();
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The bytes for operationMethod.
      */
@@ -827,6 +1303,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -839,6 +1319,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The outpatientNumber.
      */
@@ -856,6 +1340,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -878,6 +1366,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalDepartmentName_ = "";
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The medicalDepartmentName.
      */
@@ -895,6 +1387,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -916,6 +1412,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int MEDICALDEPARTMENTID_FIELD_NUMBER = 4;
     private int medicalDepartmentId_ = 0;
     /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
      * <code>int32 medicalDepartmentId = 4;</code>
      * @return The medicalDepartmentId.
      */
@@ -928,6 +1428,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userName_ = "";
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The userName.
      */
@@ -945,6 +1449,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The bytes for userName.
      */
@@ -966,6 +1474,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int USERID_FIELD_NUMBER = 6;
     private int userId_ = 0;
     /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
      * <code>int32 userId = 6;</code>
      * @return The userId.
      */
@@ -978,6 +1490,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sex_ = "";
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The sex.
      */
@@ -995,6 +1511,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The bytes for sex.
      */
@@ -1017,6 +1537,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The birthday.
      */
@@ -1034,6 +1558,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The bytes for birthday.
      */
@@ -1056,6 +1584,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object ageYear_ = "";
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The ageYear.
      */
@@ -1073,6 +1605,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The bytes for ageYear.
      */
@@ -1095,6 +1631,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object ageMonth_ = "";
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The ageMonth.
      */
@@ -1112,6 +1652,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The bytes for ageMonth.
      */
@@ -1133,6 +1677,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ISALLERGIC_FIELD_NUMBER = 11;
     private int isAllergic_ = 0;
     /**
+     * <pre>
+     *过敏史标志
+     * </pre>
+     *
      * <code>int32 isAllergic = 11;</code>
      * @return The isAllergic.
      */
@@ -1145,6 +1693,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisDate_ = "";
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The diagnosisDate.
      */
@@ -1162,6 +1714,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -1183,6 +1739,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ISFIRST_FIELD_NUMBER = 13;
     private int isFirst_ = 0;
     /**
+     * <pre>
+     *初诊标志代码 1 初诊 2 复诊
+     * </pre>
+     *
      * <code>int32 isFirst = 13;</code>
      * @return The isFirst.
      */
@@ -1195,6 +1755,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object observeDate_ = "";
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The observeDate.
      */
@@ -1212,6 +1776,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The bytes for observeDate.
      */
@@ -1234,6 +1802,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object appeal_ = "";
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The appeal.
      */
@@ -1251,6 +1823,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The bytes for appeal.
      */
@@ -1273,6 +1849,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The medicalOrganizationCode.
      */
@@ -1290,6 +1870,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -1312,6 +1896,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object auxiliaryInspectionItems_ = "";
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The auxiliaryInspectionItems.
      */
@@ -1329,6 +1917,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The bytes for auxiliaryInspectionItems.
      */
@@ -1351,6 +1943,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstWesternMedicineCode_ = "";
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The firstWesternMedicineCode.
      */
@@ -1368,6 +1964,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The bytes for firstWesternMedicineCode.
      */
@@ -1390,6 +1990,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstWesternMedicineName_ = "";
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The firstWesternMedicineName.
      */
@@ -1407,6 +2011,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The bytes for firstWesternMedicineName.
      */
@@ -1429,6 +2037,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcDiseaseCode_ = "";
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The firstTmcDiseaseCode.
      */
@@ -1446,6 +2058,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The bytes for firstTmcDiseaseCode.
      */
@@ -1468,6 +2084,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcDiseaseName_ = "";
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The firstTmcDiseaseName.
      */
@@ -1485,6 +2105,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The bytes for firstTmcDiseaseName.
      */
@@ -1507,6 +2131,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcSymptomsCode_ = "";
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The firstTmcSymptomsCode.
      */
@@ -1524,6 +2152,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The bytes for firstTmcSymptomsCode.
      */
@@ -1546,6 +2178,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcSymptomsName_ = "";
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The firstTmcSymptomsName.
      */
@@ -1563,6 +2199,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The bytes for firstTmcSymptomsName.
      */
@@ -1585,6 +2225,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object evidence_ = "";
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The evidence.
      */
@@ -1602,6 +2246,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The bytes for evidence.
      */
@@ -1624,6 +2272,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object method_ = "";
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The method.
      */
@@ -1641,6 +2293,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The bytes for method.
      */
@@ -1663,6 +2319,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceCode_ = "";
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The projectAdviceCode.
      */
@@ -1680,6 +2340,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The bytes for projectAdviceCode.
      */
@@ -1702,6 +2366,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceContent_ = "";
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The projectAdviceContent.
      */
@@ -1719,6 +2387,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The bytes for projectAdviceContent.
      */
@@ -1741,6 +2413,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceRemark_ = "";
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The projectAdviceRemark.
      */
@@ -1758,6 +2434,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The bytes for projectAdviceRemark.
      */
@@ -1780,6 +2460,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentName_ = "";
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The adviceDepartmentName.
      */
@@ -1797,6 +2481,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The bytes for adviceDepartmentName.
      */
@@ -1819,6 +2507,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentUserName_ = "";
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The adviceDepartmentUserName.
      */
@@ -1836,6 +2528,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The bytes for adviceDepartmentUserName.
      */
@@ -1858,6 +2554,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentDate_ = "";
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The adviceDepartmentDate.
      */
@@ -1875,6 +2575,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The bytes for adviceDepartmentDate.
      */
@@ -1897,6 +2601,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentExamineUserName_ = "";
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The adviceDepartmentExamineUserName.
      */
@@ -1914,6 +2622,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The bytes for adviceDepartmentExamineUserName.
      */
@@ -1936,6 +2648,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentExamineDate_ = "";
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The adviceDepartmentExamineDate.
      */
@@ -1953,6 +2669,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The bytes for adviceDepartmentExamineDate.
      */
@@ -1975,6 +2695,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentName_ = "";
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The executeDepartmentName.
      */
@@ -1992,6 +2716,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The bytes for executeDepartmentName.
      */
@@ -2014,6 +2742,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentExamineUserName_ = "";
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The executeDepartmentExamineUserName.
      */
@@ -2031,6 +2763,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The bytes for executeDepartmentExamineUserName.
      */
@@ -2053,6 +2789,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentExamineDate_ = "";
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The executeDepartmentExamineDate.
      */
@@ -2070,6 +2810,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The bytes for executeDepartmentExamineDate.
      */
@@ -2092,6 +2836,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceStatus_ = "";
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The adviceStatus.
      */
@@ -2109,6 +2857,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The bytes for adviceStatus.
      */
@@ -2131,6 +2883,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object cancelAdviceSignature_ = "";
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The cancelAdviceSignature.
      */
@@ -2148,6 +2904,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The bytes for cancelAdviceSignature.
      */
@@ -2170,6 +2930,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object cancelAdviceDate_ = "";
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The cancelAdviceDate.
      */
@@ -2187,6 +2951,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The bytes for cancelAdviceDate.
      */
@@ -2209,6 +2977,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object electronicNumber_ = "";
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The electronicNumber.
      */
@@ -2226,6 +2998,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The bytes for electronicNumber.
      */
@@ -2248,6 +3024,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object responsibleName_ = "";
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The responsibleName.
      */
@@ -2265,6 +3045,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The bytes for responsibleName.
      */
@@ -2287,6 +3071,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueStartDate_ = "";
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The rescueStartDate.
      */
@@ -2304,6 +3092,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The bytes for rescueStartDate.
      */
@@ -2326,6 +3118,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueEndDate_ = "";
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The rescueEndDate.
      */
@@ -2343,6 +3139,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The bytes for rescueEndDate.
      */
@@ -2365,6 +3165,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationName_ = "";
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The operationName.
      */
@@ -2382,6 +3186,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The bytes for operationName.
      */
@@ -2404,6 +3212,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCode_ = "";
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The operationCode.
      */
@@ -2421,6 +3233,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The bytes for operationCode.
      */
@@ -2443,6 +3259,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationPositionName_ = "";
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The operationPositionName.
      */
@@ -2460,6 +3280,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The bytes for operationPositionName.
      */
@@ -2482,6 +3306,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object interventionalMaterialsName_ = "";
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The interventionalMaterialsName.
      */
@@ -2499,6 +3327,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The bytes for interventionalMaterialsName.
      */
@@ -2521,6 +3353,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCount_ = "";
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The operationCount.
      */
@@ -2538,6 +3374,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The bytes for operationCount.
      */
@@ -2560,6 +3400,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object recordDate_ = "";
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The recordDate.
      */
@@ -2577,6 +3421,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The bytes for recordDate.
      */
@@ -2599,6 +3447,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object note_ = "";
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The note.
      */
@@ -2616,6 +3468,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The bytes for note.
      */
@@ -2638,6 +3494,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object technicalPositionCode_ = "";
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The technicalPositionCode.
      */
@@ -2655,6 +3515,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The bytes for technicalPositionCode.
      */
@@ -2677,6 +3541,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userDestination_ = "";
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The userDestination.
      */
@@ -2694,6 +3562,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The bytes for userDestination.
      */
@@ -2716,6 +3588,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object personnel_ = "";
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The personnel.
      */
@@ -2733,6 +3609,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The bytes for personnel.
      */
@@ -2755,6 +3635,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object allergicContent_ = "";
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The allergicContent.
      */
@@ -2772,6 +3656,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The bytes for allergicContent.
      */
@@ -2794,6 +3682,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalHistory_ = "";
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The medicalHistory.
      */
@@ -2811,6 +3703,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The bytes for medicalHistory.
      */
@@ -2833,6 +3729,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object pastHistory_ = "";
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The pastHistory.
      */
@@ -2850,6 +3750,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The bytes for pastHistory.
      */
@@ -2872,6 +3776,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object physicalExamination_ = "";
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The physicalExamination.
      */
@@ -2889,6 +3797,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The bytes for physicalExamination.
      */
@@ -2911,6 +3823,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object observations_ = "";
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The observations.
      */
@@ -2928,6 +3844,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The bytes for observations.
      */
@@ -2950,6 +3870,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object auxiliaryInspectionResult_ = "";
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The auxiliaryInspectionResult.
      */
@@ -2967,6 +3891,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The bytes for auxiliaryInspectionResult.
      */
@@ -2989,6 +3917,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diseaseRecord_ = "";
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The diseaseRecord.
      */
@@ -3006,6 +3938,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The bytes for diseaseRecord.
      */
@@ -3028,6 +3964,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueRecords_ = "";
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The rescueRecords.
      */
@@ -3045,6 +3985,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The bytes for rescueRecords.
      */
@@ -3067,6 +4011,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationMethod_ = "";
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The operationMethod.
      */
@@ -3084,6 +4032,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The bytes for operationMethod.
      */
@@ -4897,6 +5849,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -4905,6 +5861,10 @@ public final class MedicalRecordOutpatientObserve {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -4917,6 +5877,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -4929,6 +5893,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @return The outpatientNumber.
        */
@@ -4945,6 +5913,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -4962,6 +5934,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -4975,6 +5951,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @return This builder for chaining.
        */
@@ -4985,6 +5965,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -5001,6 +5985,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalDepartmentName_ = "";
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @return The medicalDepartmentName.
        */
@@ -5017,6 +6005,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @return The bytes for medicalDepartmentName.
        */
@@ -5034,6 +6026,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @param value The medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -5047,6 +6043,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @return This builder for chaining.
        */
@@ -5057,6 +6057,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @param value The bytes for medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -5073,6 +6077,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int medicalDepartmentId_ ;
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 4;</code>
        * @return The medicalDepartmentId.
        */
@@ -5081,6 +6089,10 @@ public final class MedicalRecordOutpatientObserve {
         return medicalDepartmentId_;
       }
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 4;</code>
        * @param value The medicalDepartmentId to set.
        * @return This builder for chaining.
@@ -5093,6 +6105,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 4;</code>
        * @return This builder for chaining.
        */
@@ -5105,6 +6121,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object userName_ = "";
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @return The userName.
        */
@@ -5121,6 +6141,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @return The bytes for userName.
        */
@@ -5138,6 +6162,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @param value The userName to set.
        * @return This builder for chaining.
@@ -5151,6 +6179,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @return This builder for chaining.
        */
@@ -5161,6 +6193,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @param value The bytes for userName to set.
        * @return This builder for chaining.
@@ -5177,6 +6213,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int userId_ ;
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 6;</code>
        * @return The userId.
        */
@@ -5185,6 +6225,10 @@ public final class MedicalRecordOutpatientObserve {
         return userId_;
       }
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 6;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
@@ -5197,6 +6241,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 6;</code>
        * @return This builder for chaining.
        */
@@ -5209,6 +6257,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object sex_ = "";
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @return The sex.
        */
@@ -5225,6 +6277,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @return The bytes for sex.
        */
@@ -5242,6 +6298,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @param value The sex to set.
        * @return This builder for chaining.
@@ -5255,6 +6315,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @return This builder for chaining.
        */
@@ -5265,6 +6329,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @param value The bytes for sex to set.
        * @return This builder for chaining.
@@ -5281,6 +6349,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object birthday_ = "";
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return The birthday.
        */
@@ -5297,6 +6369,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return The bytes for birthday.
        */
@@ -5314,6 +6390,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
@@ -5327,6 +6407,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return This builder for chaining.
        */
@@ -5337,6 +6421,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
@@ -5353,6 +6441,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object ageYear_ = "";
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @return The ageYear.
        */
@@ -5369,6 +6461,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @return The bytes for ageYear.
        */
@@ -5386,6 +6482,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @param value The ageYear to set.
        * @return This builder for chaining.
@@ -5399,6 +6499,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @return This builder for chaining.
        */
@@ -5409,6 +6513,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @param value The bytes for ageYear to set.
        * @return This builder for chaining.
@@ -5425,6 +6533,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object ageMonth_ = "";
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @return The ageMonth.
        */
@@ -5441,6 +6553,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @return The bytes for ageMonth.
        */
@@ -5458,6 +6574,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @param value The ageMonth to set.
        * @return This builder for chaining.
@@ -5471,6 +6591,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @return This builder for chaining.
        */
@@ -5481,6 +6605,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @param value The bytes for ageMonth to set.
        * @return This builder for chaining.
@@ -5497,6 +6625,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int isAllergic_ ;
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 11;</code>
        * @return The isAllergic.
        */
@@ -5505,6 +6637,10 @@ public final class MedicalRecordOutpatientObserve {
         return isAllergic_;
       }
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 11;</code>
        * @param value The isAllergic to set.
        * @return This builder for chaining.
@@ -5517,6 +6653,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 11;</code>
        * @return This builder for chaining.
        */
@@ -5529,6 +6669,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object diagnosisDate_ = "";
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @return The diagnosisDate.
        */
@@ -5545,6 +6689,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @return The bytes for diagnosisDate.
        */
@@ -5562,6 +6710,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @param value The diagnosisDate to set.
        * @return This builder for chaining.
@@ -5575,6 +6727,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @return This builder for chaining.
        */
@@ -5585,6 +6741,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @param value The bytes for diagnosisDate to set.
        * @return This builder for chaining.
@@ -5601,6 +6761,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int isFirst_ ;
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 13;</code>
        * @return The isFirst.
        */
@@ -5609,6 +6773,10 @@ public final class MedicalRecordOutpatientObserve {
         return isFirst_;
       }
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 13;</code>
        * @param value The isFirst to set.
        * @return This builder for chaining.
@@ -5621,6 +6789,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 13;</code>
        * @return This builder for chaining.
        */
@@ -5633,6 +6805,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object observeDate_ = "";
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @return The observeDate.
        */
@@ -5649,6 +6825,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @return The bytes for observeDate.
        */
@@ -5666,6 +6846,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @param value The observeDate to set.
        * @return This builder for chaining.
@@ -5679,6 +6863,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @return This builder for chaining.
        */
@@ -5689,6 +6877,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @param value The bytes for observeDate to set.
        * @return This builder for chaining.
@@ -5705,6 +6897,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object appeal_ = "";
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @return The appeal.
        */
@@ -5721,6 +6917,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @return The bytes for appeal.
        */
@@ -5738,6 +6938,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @param value The appeal to set.
        * @return This builder for chaining.
@@ -5751,6 +6955,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @return This builder for chaining.
        */
@@ -5761,6 +6969,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @param value The bytes for appeal to set.
        * @return This builder for chaining.
@@ -5777,6 +6989,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @return The medicalOrganizationCode.
        */
@@ -5793,6 +7009,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -5810,6 +7030,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -5823,6 +7047,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @return This builder for chaining.
        */
@@ -5833,6 +7061,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -5849,6 +7081,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object auxiliaryInspectionItems_ = "";
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @return The auxiliaryInspectionItems.
        */
@@ -5865,6 +7101,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @return The bytes for auxiliaryInspectionItems.
        */
@@ -5882,6 +7122,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @param value The auxiliaryInspectionItems to set.
        * @return This builder for chaining.
@@ -5895,6 +7139,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @return This builder for chaining.
        */
@@ -5905,6 +7153,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @param value The bytes for auxiliaryInspectionItems to set.
        * @return This builder for chaining.
@@ -5921,6 +7173,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstWesternMedicineCode_ = "";
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @return The firstWesternMedicineCode.
        */
@@ -5937,6 +7193,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @return The bytes for firstWesternMedicineCode.
        */
@@ -5954,6 +7214,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @param value The firstWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -5967,6 +7231,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @return This builder for chaining.
        */
@@ -5977,6 +7245,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @param value The bytes for firstWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -5993,6 +7265,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstWesternMedicineName_ = "";
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @return The firstWesternMedicineName.
        */
@@ -6009,6 +7285,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @return The bytes for firstWesternMedicineName.
        */
@@ -6026,6 +7306,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @param value The firstWesternMedicineName to set.
        * @return This builder for chaining.
@@ -6039,6 +7323,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @return This builder for chaining.
        */
@@ -6049,6 +7337,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @param value The bytes for firstWesternMedicineName to set.
        * @return This builder for chaining.
@@ -6065,6 +7357,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcDiseaseCode_ = "";
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @return The firstTmcDiseaseCode.
        */
@@ -6081,6 +7377,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @return The bytes for firstTmcDiseaseCode.
        */
@@ -6098,6 +7398,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @param value The firstTmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -6111,6 +7415,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @return This builder for chaining.
        */
@@ -6121,6 +7429,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @param value The bytes for firstTmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -6137,6 +7449,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcDiseaseName_ = "";
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @return The firstTmcDiseaseName.
        */
@@ -6153,6 +7469,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @return The bytes for firstTmcDiseaseName.
        */
@@ -6170,6 +7490,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @param value The firstTmcDiseaseName to set.
        * @return This builder for chaining.
@@ -6183,6 +7507,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @return This builder for chaining.
        */
@@ -6193,6 +7521,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @param value The bytes for firstTmcDiseaseName to set.
        * @return This builder for chaining.
@@ -6209,6 +7541,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcSymptomsCode_ = "";
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @return The firstTmcSymptomsCode.
        */
@@ -6225,6 +7561,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @return The bytes for firstTmcSymptomsCode.
        */
@@ -6242,6 +7582,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @param value The firstTmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -6255,6 +7599,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @return This builder for chaining.
        */
@@ -6265,6 +7613,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @param value The bytes for firstTmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -6281,6 +7633,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcSymptomsName_ = "";
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @return The firstTmcSymptomsName.
        */
@@ -6297,6 +7653,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @return The bytes for firstTmcSymptomsName.
        */
@@ -6314,6 +7674,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @param value The firstTmcSymptomsName to set.
        * @return This builder for chaining.
@@ -6327,6 +7691,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @return This builder for chaining.
        */
@@ -6337,6 +7705,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @param value The bytes for firstTmcSymptomsName to set.
        * @return This builder for chaining.
@@ -6353,6 +7725,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object evidence_ = "";
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @return The evidence.
        */
@@ -6369,6 +7745,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @return The bytes for evidence.
        */
@@ -6386,6 +7766,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @param value The evidence to set.
        * @return This builder for chaining.
@@ -6399,6 +7783,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @return This builder for chaining.
        */
@@ -6409,6 +7797,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @param value The bytes for evidence to set.
        * @return This builder for chaining.
@@ -6425,6 +7817,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object method_ = "";
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @return The method.
        */
@@ -6441,6 +7837,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @return The bytes for method.
        */
@@ -6458,6 +7858,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @param value The method to set.
        * @return This builder for chaining.
@@ -6471,6 +7875,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @return This builder for chaining.
        */
@@ -6481,6 +7889,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @param value The bytes for method to set.
        * @return This builder for chaining.
@@ -6497,6 +7909,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceCode_ = "";
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @return The projectAdviceCode.
        */
@@ -6513,6 +7929,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @return The bytes for projectAdviceCode.
        */
@@ -6530,6 +7950,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @param value The projectAdviceCode to set.
        * @return This builder for chaining.
@@ -6543,6 +7967,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @return This builder for chaining.
        */
@@ -6553,6 +7981,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @param value The bytes for projectAdviceCode to set.
        * @return This builder for chaining.
@@ -6569,6 +8001,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceContent_ = "";
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @return The projectAdviceContent.
        */
@@ -6585,6 +8021,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @return The bytes for projectAdviceContent.
        */
@@ -6602,6 +8042,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @param value The projectAdviceContent to set.
        * @return This builder for chaining.
@@ -6615,6 +8059,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @return This builder for chaining.
        */
@@ -6625,6 +8073,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @param value The bytes for projectAdviceContent to set.
        * @return This builder for chaining.
@@ -6641,6 +8093,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceRemark_ = "";
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @return The projectAdviceRemark.
        */
@@ -6657,6 +8113,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @return The bytes for projectAdviceRemark.
        */
@@ -6674,6 +8134,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @param value The projectAdviceRemark to set.
        * @return This builder for chaining.
@@ -6687,6 +8151,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @return This builder for chaining.
        */
@@ -6697,6 +8165,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @param value The bytes for projectAdviceRemark to set.
        * @return This builder for chaining.
@@ -6713,6 +8185,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentName_ = "";
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @return The adviceDepartmentName.
        */
@@ -6729,6 +8205,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @return The bytes for adviceDepartmentName.
        */
@@ -6746,6 +8226,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @param value The adviceDepartmentName to set.
        * @return This builder for chaining.
@@ -6759,6 +8243,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @return This builder for chaining.
        */
@@ -6769,6 +8257,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @param value The bytes for adviceDepartmentName to set.
        * @return This builder for chaining.
@@ -6785,6 +8277,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentUserName_ = "";
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @return The adviceDepartmentUserName.
        */
@@ -6801,6 +8297,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @return The bytes for adviceDepartmentUserName.
        */
@@ -6818,6 +8318,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @param value The adviceDepartmentUserName to set.
        * @return This builder for chaining.
@@ -6831,6 +8335,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @return This builder for chaining.
        */
@@ -6841,6 +8349,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @param value The bytes for adviceDepartmentUserName to set.
        * @return This builder for chaining.
@@ -6857,6 +8369,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentDate_ = "";
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @return The adviceDepartmentDate.
        */
@@ -6873,6 +8389,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @return The bytes for adviceDepartmentDate.
        */
@@ -6890,6 +8410,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @param value The adviceDepartmentDate to set.
        * @return This builder for chaining.
@@ -6903,6 +8427,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @return This builder for chaining.
        */
@@ -6913,6 +8441,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @param value The bytes for adviceDepartmentDate to set.
        * @return This builder for chaining.
@@ -6929,6 +8461,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentExamineUserName_ = "";
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @return The adviceDepartmentExamineUserName.
        */
@@ -6945,6 +8481,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @return The bytes for adviceDepartmentExamineUserName.
        */
@@ -6962,6 +8502,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @param value The adviceDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -6975,6 +8519,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @return This builder for chaining.
        */
@@ -6985,6 +8533,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @param value The bytes for adviceDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -7001,6 +8553,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentExamineDate_ = "";
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @return The adviceDepartmentExamineDate.
        */
@@ -7017,6 +8573,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @return The bytes for adviceDepartmentExamineDate.
        */
@@ -7034,6 +8594,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @param value The adviceDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -7047,6 +8611,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @return This builder for chaining.
        */
@@ -7057,6 +8625,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @param value The bytes for adviceDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -7073,6 +8645,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentName_ = "";
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @return The executeDepartmentName.
        */
@@ -7089,6 +8665,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @return The bytes for executeDepartmentName.
        */
@@ -7106,6 +8686,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @param value The executeDepartmentName to set.
        * @return This builder for chaining.
@@ -7119,6 +8703,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @return This builder for chaining.
        */
@@ -7129,6 +8717,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @param value The bytes for executeDepartmentName to set.
        * @return This builder for chaining.
@@ -7145,6 +8737,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentExamineUserName_ = "";
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @return The executeDepartmentExamineUserName.
        */
@@ -7161,6 +8757,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @return The bytes for executeDepartmentExamineUserName.
        */
@@ -7178,6 +8778,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @param value The executeDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -7191,6 +8795,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @return This builder for chaining.
        */
@@ -7201,6 +8809,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @param value The bytes for executeDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -7217,6 +8829,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentExamineDate_ = "";
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @return The executeDepartmentExamineDate.
        */
@@ -7233,6 +8849,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @return The bytes for executeDepartmentExamineDate.
        */
@@ -7250,6 +8870,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @param value The executeDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -7263,6 +8887,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @return This builder for chaining.
        */
@@ -7273,6 +8901,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @param value The bytes for executeDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -7289,6 +8921,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceStatus_ = "";
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @return The adviceStatus.
        */
@@ -7305,6 +8941,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @return The bytes for adviceStatus.
        */
@@ -7322,6 +8962,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @param value The adviceStatus to set.
        * @return This builder for chaining.
@@ -7335,6 +8979,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @return This builder for chaining.
        */
@@ -7345,6 +8993,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @param value The bytes for adviceStatus to set.
        * @return This builder for chaining.
@@ -7361,6 +9013,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object cancelAdviceSignature_ = "";
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @return The cancelAdviceSignature.
        */
@@ -7377,6 +9033,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @return The bytes for cancelAdviceSignature.
        */
@@ -7394,6 +9054,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @param value The cancelAdviceSignature to set.
        * @return This builder for chaining.
@@ -7407,6 +9071,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @return This builder for chaining.
        */
@@ -7417,6 +9085,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @param value The bytes for cancelAdviceSignature to set.
        * @return This builder for chaining.
@@ -7433,6 +9105,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object cancelAdviceDate_ = "";
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @return The cancelAdviceDate.
        */
@@ -7449,6 +9125,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @return The bytes for cancelAdviceDate.
        */
@@ -7466,6 +9146,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @param value The cancelAdviceDate to set.
        * @return This builder for chaining.
@@ -7479,6 +9163,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @return This builder for chaining.
        */
@@ -7489,6 +9177,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @param value The bytes for cancelAdviceDate to set.
        * @return This builder for chaining.
@@ -7505,6 +9197,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object electronicNumber_ = "";
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @return The electronicNumber.
        */
@@ -7521,6 +9217,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @return The bytes for electronicNumber.
        */
@@ -7538,6 +9238,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @param value The electronicNumber to set.
        * @return This builder for chaining.
@@ -7551,6 +9255,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @return This builder for chaining.
        */
@@ -7561,6 +9269,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @param value The bytes for electronicNumber to set.
        * @return This builder for chaining.
@@ -7577,6 +9289,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object responsibleName_ = "";
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @return The responsibleName.
        */
@@ -7593,6 +9309,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @return The bytes for responsibleName.
        */
@@ -7610,6 +9330,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @param value The responsibleName to set.
        * @return This builder for chaining.
@@ -7623,6 +9347,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @return This builder for chaining.
        */
@@ -7633,6 +9361,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @param value The bytes for responsibleName to set.
        * @return This builder for chaining.
@@ -7649,6 +9381,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueStartDate_ = "";
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @return The rescueStartDate.
        */
@@ -7665,6 +9401,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @return The bytes for rescueStartDate.
        */
@@ -7682,6 +9422,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @param value The rescueStartDate to set.
        * @return This builder for chaining.
@@ -7695,6 +9439,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @return This builder for chaining.
        */
@@ -7705,6 +9453,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @param value The bytes for rescueStartDate to set.
        * @return This builder for chaining.
@@ -7721,6 +9473,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueEndDate_ = "";
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @return The rescueEndDate.
        */
@@ -7737,6 +9493,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @return The bytes for rescueEndDate.
        */
@@ -7754,6 +9514,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @param value The rescueEndDate to set.
        * @return This builder for chaining.
@@ -7767,6 +9531,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @return This builder for chaining.
        */
@@ -7777,6 +9545,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @param value The bytes for rescueEndDate to set.
        * @return This builder for chaining.
@@ -7793,6 +9565,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationName_ = "";
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @return The operationName.
        */
@@ -7809,6 +9585,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @return The bytes for operationName.
        */
@@ -7826,6 +9606,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @param value The operationName to set.
        * @return This builder for chaining.
@@ -7839,6 +9623,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @return This builder for chaining.
        */
@@ -7849,6 +9637,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @param value The bytes for operationName to set.
        * @return This builder for chaining.
@@ -7865,6 +9657,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationCode_ = "";
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @return The operationCode.
        */
@@ -7881,6 +9677,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @return The bytes for operationCode.
        */
@@ -7898,6 +9698,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @param value The operationCode to set.
        * @return This builder for chaining.
@@ -7911,6 +9715,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @return This builder for chaining.
        */
@@ -7921,6 +9729,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @param value The bytes for operationCode to set.
        * @return This builder for chaining.
@@ -7937,6 +9749,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationPositionName_ = "";
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @return The operationPositionName.
        */
@@ -7953,6 +9769,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @return The bytes for operationPositionName.
        */
@@ -7970,6 +9790,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @param value The operationPositionName to set.
        * @return This builder for chaining.
@@ -7983,6 +9807,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @return This builder for chaining.
        */
@@ -7993,6 +9821,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @param value The bytes for operationPositionName to set.
        * @return This builder for chaining.
@@ -8009,6 +9841,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object interventionalMaterialsName_ = "";
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @return The interventionalMaterialsName.
        */
@@ -8025,6 +9861,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @return The bytes for interventionalMaterialsName.
        */
@@ -8042,6 +9882,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @param value The interventionalMaterialsName to set.
        * @return This builder for chaining.
@@ -8055,6 +9899,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @return This builder for chaining.
        */
@@ -8065,6 +9913,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @param value The bytes for interventionalMaterialsName to set.
        * @return This builder for chaining.
@@ -8081,6 +9933,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationCount_ = "";
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @return The operationCount.
        */
@@ -8097,6 +9953,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @return The bytes for operationCount.
        */
@@ -8114,6 +9974,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @param value The operationCount to set.
        * @return This builder for chaining.
@@ -8127,6 +9991,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @return This builder for chaining.
        */
@@ -8137,6 +10005,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @param value The bytes for operationCount to set.
        * @return This builder for chaining.
@@ -8153,6 +10025,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object recordDate_ = "";
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @return The recordDate.
        */
@@ -8169,6 +10045,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @return The bytes for recordDate.
        */
@@ -8186,6 +10066,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @param value The recordDate to set.
        * @return This builder for chaining.
@@ -8199,6 +10083,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @return This builder for chaining.
        */
@@ -8209,6 +10097,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @param value The bytes for recordDate to set.
        * @return This builder for chaining.
@@ -8225,6 +10117,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object note_ = "";
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @return The note.
        */
@@ -8241,6 +10137,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @return The bytes for note.
        */
@@ -8258,6 +10158,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @param value The note to set.
        * @return This builder for chaining.
@@ -8271,6 +10175,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @return This builder for chaining.
        */
@@ -8281,6 +10189,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @param value The bytes for note to set.
        * @return This builder for chaining.
@@ -8297,6 +10209,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object technicalPositionCode_ = "";
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @return The technicalPositionCode.
        */
@@ -8313,6 +10229,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @return The bytes for technicalPositionCode.
        */
@@ -8330,6 +10250,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @param value The technicalPositionCode to set.
        * @return This builder for chaining.
@@ -8343,6 +10267,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @return This builder for chaining.
        */
@@ -8353,6 +10281,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @param value The bytes for technicalPositionCode to set.
        * @return This builder for chaining.
@@ -8369,6 +10301,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object userDestination_ = "";
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @return The userDestination.
        */
@@ -8385,6 +10321,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @return The bytes for userDestination.
        */
@@ -8402,6 +10342,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @param value The userDestination to set.
        * @return This builder for chaining.
@@ -8415,6 +10359,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @return This builder for chaining.
        */
@@ -8425,6 +10373,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @param value The bytes for userDestination to set.
        * @return This builder for chaining.
@@ -8441,6 +10393,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object personnel_ = "";
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @return The personnel.
        */
@@ -8457,6 +10413,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @return The bytes for personnel.
        */
@@ -8474,6 +10434,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @param value The personnel to set.
        * @return This builder for chaining.
@@ -8487,6 +10451,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @return This builder for chaining.
        */
@@ -8497,6 +10465,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @param value The bytes for personnel to set.
        * @return This builder for chaining.
@@ -8513,6 +10485,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object allergicContent_ = "";
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @return The allergicContent.
        */
@@ -8529,6 +10505,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @return The bytes for allergicContent.
        */
@@ -8546,6 +10526,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @param value The allergicContent to set.
        * @return This builder for chaining.
@@ -8559,6 +10543,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @return This builder for chaining.
        */
@@ -8569,6 +10557,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @param value The bytes for allergicContent to set.
        * @return This builder for chaining.
@@ -8585,6 +10577,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalHistory_ = "";
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @return The medicalHistory.
        */
@@ -8601,6 +10597,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @return The bytes for medicalHistory.
        */
@@ -8618,6 +10618,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @param value The medicalHistory to set.
        * @return This builder for chaining.
@@ -8631,6 +10635,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @return This builder for chaining.
        */
@@ -8641,6 +10649,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @param value The bytes for medicalHistory to set.
        * @return This builder for chaining.
@@ -8657,6 +10669,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object pastHistory_ = "";
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @return The pastHistory.
        */
@@ -8673,6 +10689,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @return The bytes for pastHistory.
        */
@@ -8690,6 +10710,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @param value The pastHistory to set.
        * @return This builder for chaining.
@@ -8703,6 +10727,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @return This builder for chaining.
        */
@@ -8713,6 +10741,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @param value The bytes for pastHistory to set.
        * @return This builder for chaining.
@@ -8729,6 +10761,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object physicalExamination_ = "";
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @return The physicalExamination.
        */
@@ -8745,6 +10781,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @return The bytes for physicalExamination.
        */
@@ -8762,6 +10802,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @param value The physicalExamination to set.
        * @return This builder for chaining.
@@ -8775,6 +10819,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @return This builder for chaining.
        */
@@ -8785,6 +10833,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @param value The bytes for physicalExamination to set.
        * @return This builder for chaining.
@@ -8801,6 +10853,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object observations_ = "";
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @return The observations.
        */
@@ -8817,6 +10873,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @return The bytes for observations.
        */
@@ -8834,6 +10894,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @param value The observations to set.
        * @return This builder for chaining.
@@ -8847,6 +10911,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @return This builder for chaining.
        */
@@ -8857,6 +10925,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @param value The bytes for observations to set.
        * @return This builder for chaining.
@@ -8873,6 +10945,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object auxiliaryInspectionResult_ = "";
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @return The auxiliaryInspectionResult.
        */
@@ -8889,6 +10965,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @return The bytes for auxiliaryInspectionResult.
        */
@@ -8906,6 +10986,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @param value The auxiliaryInspectionResult to set.
        * @return This builder for chaining.
@@ -8919,6 +11003,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @return This builder for chaining.
        */
@@ -8929,6 +11017,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @param value The bytes for auxiliaryInspectionResult to set.
        * @return This builder for chaining.
@@ -8945,6 +11037,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object diseaseRecord_ = "";
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @return The diseaseRecord.
        */
@@ -8961,6 +11057,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @return The bytes for diseaseRecord.
        */
@@ -8978,6 +11078,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @param value The diseaseRecord to set.
        * @return This builder for chaining.
@@ -8991,6 +11095,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @return This builder for chaining.
        */
@@ -9001,6 +11109,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @param value The bytes for diseaseRecord to set.
        * @return This builder for chaining.
@@ -9017,6 +11129,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueRecords_ = "";
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @return The rescueRecords.
        */
@@ -9033,6 +11149,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @return The bytes for rescueRecords.
        */
@@ -9050,6 +11170,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @param value The rescueRecords to set.
        * @return This builder for chaining.
@@ -9063,6 +11187,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @return This builder for chaining.
        */
@@ -9073,6 +11201,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @param value The bytes for rescueRecords to set.
        * @return This builder for chaining.
@@ -9089,6 +11221,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationMethod_ = "";
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @return The operationMethod.
        */
@@ -9105,6 +11241,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @return The bytes for operationMethod.
        */
@@ -9122,6 +11262,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @param value The operationMethod to set.
        * @return This builder for chaining.
@@ -9135,6 +11279,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @return This builder for chaining.
        */
@@ -9145,6 +11293,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @param value The bytes for operationMethod to set.
        * @return This builder for chaining.
@@ -9704,11 +11856,19 @@ public final class MedicalRecordOutpatientObserve {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 1;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 1;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -9716,11 +11876,19 @@ public final class MedicalRecordOutpatientObserve {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 2;</code>
      * @return The medicalDepartmentName.
      */
     java.lang.String getMedicalDepartmentName();
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 2;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -9728,17 +11896,29 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalDepartmentNameBytes();
 
     /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
      * <code>int32 medicalDepartmentId = 3;</code>
      * @return The medicalDepartmentId.
      */
     int getMedicalDepartmentId();
 
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 4;</code>
      * @return The userName.
      */
     java.lang.String getUserName();
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 4;</code>
      * @return The bytes for userName.
      */
@@ -9746,17 +11926,29 @@ public final class MedicalRecordOutpatientObserve {
         getUserNameBytes();
 
     /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
      * <code>int32 userId = 5;</code>
      * @return The userId.
      */
     int getUserId();
 
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 6;</code>
      * @return The sex.
      */
     java.lang.String getSex();
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 6;</code>
      * @return The bytes for sex.
      */
@@ -9764,11 +11956,19 @@ public final class MedicalRecordOutpatientObserve {
         getSexBytes();
 
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 7;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 7;</code>
      * @return The bytes for birthday.
      */
@@ -9776,11 +11976,19 @@ public final class MedicalRecordOutpatientObserve {
         getBirthdayBytes();
 
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 8;</code>
      * @return The ageYear.
      */
     java.lang.String getAgeYear();
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 8;</code>
      * @return The bytes for ageYear.
      */
@@ -9788,11 +11996,19 @@ public final class MedicalRecordOutpatientObserve {
         getAgeYearBytes();
 
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 9;</code>
      * @return The ageMonth.
      */
     java.lang.String getAgeMonth();
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 9;</code>
      * @return The bytes for ageMonth.
      */
@@ -9800,17 +12016,29 @@ public final class MedicalRecordOutpatientObserve {
         getAgeMonthBytes();
 
     /**
+     * <pre>
+     *过敏史标志
+     * </pre>
+     *
      * <code>int32 isAllergic = 10;</code>
      * @return The isAllergic.
      */
     int getIsAllergic();
 
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 11;</code>
      * @return The diagnosisDate.
      */
     java.lang.String getDiagnosisDate();
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 11;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -9818,17 +12046,29 @@ public final class MedicalRecordOutpatientObserve {
         getDiagnosisDateBytes();
 
     /**
+     * <pre>
+     *初诊标志代码 1 初诊 2 复诊
+     * </pre>
+     *
      * <code>int32 isFirst = 12;</code>
      * @return The isFirst.
      */
     int getIsFirst();
 
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 13;</code>
      * @return The observeDate.
      */
     java.lang.String getObserveDate();
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 13;</code>
      * @return The bytes for observeDate.
      */
@@ -9836,11 +12076,19 @@ public final class MedicalRecordOutpatientObserve {
         getObserveDateBytes();
 
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 14;</code>
      * @return The appeal.
      */
     java.lang.String getAppeal();
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 14;</code>
      * @return The bytes for appeal.
      */
@@ -9848,11 +12096,19 @@ public final class MedicalRecordOutpatientObserve {
         getAppealBytes();
 
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 15;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 15;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -9860,11 +12116,19 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 16;</code>
      * @return The auxiliaryInspectionItems.
      */
     java.lang.String getAuxiliaryInspectionItems();
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 16;</code>
      * @return The bytes for auxiliaryInspectionItems.
      */
@@ -9872,11 +12136,19 @@ public final class MedicalRecordOutpatientObserve {
         getAuxiliaryInspectionItemsBytes();
 
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 17;</code>
      * @return The firstWesternMedicineCode.
      */
     java.lang.String getFirstWesternMedicineCode();
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 17;</code>
      * @return The bytes for firstWesternMedicineCode.
      */
@@ -9884,11 +12156,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 18;</code>
      * @return The firstWesternMedicineName.
      */
     java.lang.String getFirstWesternMedicineName();
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 18;</code>
      * @return The bytes for firstWesternMedicineName.
      */
@@ -9896,11 +12176,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstWesternMedicineNameBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 19;</code>
      * @return The firstTmcDiseaseCode.
      */
     java.lang.String getFirstTmcDiseaseCode();
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 19;</code>
      * @return The bytes for firstTmcDiseaseCode.
      */
@@ -9908,11 +12196,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcDiseaseCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 20;</code>
      * @return The firstTmcDiseaseName.
      */
     java.lang.String getFirstTmcDiseaseName();
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 20;</code>
      * @return The bytes for firstTmcDiseaseName.
      */
@@ -9920,11 +12216,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcDiseaseNameBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 21;</code>
      * @return The firstTmcSymptomsCode.
      */
     java.lang.String getFirstTmcSymptomsCode();
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 21;</code>
      * @return The bytes for firstTmcSymptomsCode.
      */
@@ -9932,11 +12236,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcSymptomsCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 22;</code>
      * @return The firstTmcSymptomsName.
      */
     java.lang.String getFirstTmcSymptomsName();
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 22;</code>
      * @return The bytes for firstTmcSymptomsName.
      */
@@ -9944,11 +12256,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcSymptomsNameBytes();
 
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 23;</code>
      * @return The evidence.
      */
     java.lang.String getEvidence();
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 23;</code>
      * @return The bytes for evidence.
      */
@@ -9956,11 +12276,19 @@ public final class MedicalRecordOutpatientObserve {
         getEvidenceBytes();
 
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 24;</code>
      * @return The method.
      */
     java.lang.String getMethod();
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 24;</code>
      * @return The bytes for method.
      */
@@ -9968,11 +12296,19 @@ public final class MedicalRecordOutpatientObserve {
         getMethodBytes();
 
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 25;</code>
      * @return The projectAdviceCode.
      */
     java.lang.String getProjectAdviceCode();
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 25;</code>
      * @return The bytes for projectAdviceCode.
      */
@@ -9980,11 +12316,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceCodeBytes();
 
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 26;</code>
      * @return The projectAdviceContent.
      */
     java.lang.String getProjectAdviceContent();
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 26;</code>
      * @return The bytes for projectAdviceContent.
      */
@@ -9992,11 +12336,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceContentBytes();
 
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 27;</code>
      * @return The projectAdviceRemark.
      */
     java.lang.String getProjectAdviceRemark();
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 27;</code>
      * @return The bytes for projectAdviceRemark.
      */
@@ -10004,11 +12356,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceRemarkBytes();
 
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 28;</code>
      * @return The adviceDepartmentName.
      */
     java.lang.String getAdviceDepartmentName();
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 28;</code>
      * @return The bytes for adviceDepartmentName.
      */
@@ -10016,11 +12376,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentNameBytes();
 
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 29;</code>
      * @return The adviceDepartmentUserName.
      */
     java.lang.String getAdviceDepartmentUserName();
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 29;</code>
      * @return The bytes for adviceDepartmentUserName.
      */
@@ -10028,11 +12396,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 30;</code>
      * @return The adviceDepartmentDate.
      */
     java.lang.String getAdviceDepartmentDate();
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 30;</code>
      * @return The bytes for adviceDepartmentDate.
      */
@@ -10040,11 +12416,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentDateBytes();
 
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 31;</code>
      * @return The adviceDepartmentExamineUserName.
      */
     java.lang.String getAdviceDepartmentExamineUserName();
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 31;</code>
      * @return The bytes for adviceDepartmentExamineUserName.
      */
@@ -10052,11 +12436,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentExamineUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 32;</code>
      * @return The adviceDepartmentExamineDate.
      */
     java.lang.String getAdviceDepartmentExamineDate();
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 32;</code>
      * @return The bytes for adviceDepartmentExamineDate.
      */
@@ -10064,11 +12456,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentExamineDateBytes();
 
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 33;</code>
      * @return The executeDepartmentName.
      */
     java.lang.String getExecuteDepartmentName();
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 33;</code>
      * @return The bytes for executeDepartmentName.
      */
@@ -10076,11 +12476,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentNameBytes();
 
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 34;</code>
      * @return The executeDepartmentExamineUserName.
      */
     java.lang.String getExecuteDepartmentExamineUserName();
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 34;</code>
      * @return The bytes for executeDepartmentExamineUserName.
      */
@@ -10088,11 +12496,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentExamineUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 35;</code>
      * @return The executeDepartmentExamineDate.
      */
     java.lang.String getExecuteDepartmentExamineDate();
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 35;</code>
      * @return The bytes for executeDepartmentExamineDate.
      */
@@ -10100,11 +12516,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentExamineDateBytes();
 
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 36;</code>
      * @return The adviceStatus.
      */
     java.lang.String getAdviceStatus();
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 36;</code>
      * @return The bytes for adviceStatus.
      */
@@ -10112,11 +12536,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceStatusBytes();
 
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 37;</code>
      * @return The cancelAdviceSignature.
      */
     java.lang.String getCancelAdviceSignature();
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 37;</code>
      * @return The bytes for cancelAdviceSignature.
      */
@@ -10124,11 +12556,19 @@ public final class MedicalRecordOutpatientObserve {
         getCancelAdviceSignatureBytes();
 
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 38;</code>
      * @return The cancelAdviceDate.
      */
     java.lang.String getCancelAdviceDate();
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 38;</code>
      * @return The bytes for cancelAdviceDate.
      */
@@ -10136,11 +12576,19 @@ public final class MedicalRecordOutpatientObserve {
         getCancelAdviceDateBytes();
 
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 39;</code>
      * @return The electronicNumber.
      */
     java.lang.String getElectronicNumber();
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 39;</code>
      * @return The bytes for electronicNumber.
      */
@@ -10148,11 +12596,19 @@ public final class MedicalRecordOutpatientObserve {
         getElectronicNumberBytes();
 
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 40;</code>
      * @return The responsibleName.
      */
     java.lang.String getResponsibleName();
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 40;</code>
      * @return The bytes for responsibleName.
      */
@@ -10160,11 +12616,19 @@ public final class MedicalRecordOutpatientObserve {
         getResponsibleNameBytes();
 
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 41;</code>
      * @return The rescueStartDate.
      */
     java.lang.String getRescueStartDate();
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 41;</code>
      * @return The bytes for rescueStartDate.
      */
@@ -10172,11 +12636,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueStartDateBytes();
 
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 42;</code>
      * @return The rescueEndDate.
      */
     java.lang.String getRescueEndDate();
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 42;</code>
      * @return The bytes for rescueEndDate.
      */
@@ -10184,11 +12656,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueEndDateBytes();
 
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 43;</code>
      * @return The operationName.
      */
     java.lang.String getOperationName();
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 43;</code>
      * @return The bytes for operationName.
      */
@@ -10196,11 +12676,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationNameBytes();
 
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 44;</code>
      * @return The operationCode.
      */
     java.lang.String getOperationCode();
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 44;</code>
      * @return The bytes for operationCode.
      */
@@ -10208,11 +12696,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationCodeBytes();
 
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 45;</code>
      * @return The operationPositionName.
      */
     java.lang.String getOperationPositionName();
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 45;</code>
      * @return The bytes for operationPositionName.
      */
@@ -10220,11 +12716,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationPositionNameBytes();
 
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 46;</code>
      * @return The interventionalMaterialsName.
      */
     java.lang.String getInterventionalMaterialsName();
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 46;</code>
      * @return The bytes for interventionalMaterialsName.
      */
@@ -10232,11 +12736,19 @@ public final class MedicalRecordOutpatientObserve {
         getInterventionalMaterialsNameBytes();
 
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 47;</code>
      * @return The operationCount.
      */
     java.lang.String getOperationCount();
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 47;</code>
      * @return The bytes for operationCount.
      */
@@ -10244,11 +12756,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationCountBytes();
 
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 48;</code>
      * @return The recordDate.
      */
     java.lang.String getRecordDate();
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 48;</code>
      * @return The bytes for recordDate.
      */
@@ -10256,11 +12776,19 @@ public final class MedicalRecordOutpatientObserve {
         getRecordDateBytes();
 
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 49;</code>
      * @return The note.
      */
     java.lang.String getNote();
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 49;</code>
      * @return The bytes for note.
      */
@@ -10268,11 +12796,19 @@ public final class MedicalRecordOutpatientObserve {
         getNoteBytes();
 
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 50;</code>
      * @return The technicalPositionCode.
      */
     java.lang.String getTechnicalPositionCode();
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 50;</code>
      * @return The bytes for technicalPositionCode.
      */
@@ -10280,11 +12816,19 @@ public final class MedicalRecordOutpatientObserve {
         getTechnicalPositionCodeBytes();
 
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 51;</code>
      * @return The userDestination.
      */
     java.lang.String getUserDestination();
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 51;</code>
      * @return The bytes for userDestination.
      */
@@ -10292,11 +12836,19 @@ public final class MedicalRecordOutpatientObserve {
         getUserDestinationBytes();
 
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 52;</code>
      * @return The personnel.
      */
     java.lang.String getPersonnel();
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 52;</code>
      * @return The bytes for personnel.
      */
@@ -10304,11 +12856,19 @@ public final class MedicalRecordOutpatientObserve {
         getPersonnelBytes();
 
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 53;</code>
      * @return The allergicContent.
      */
     java.lang.String getAllergicContent();
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 53;</code>
      * @return The bytes for allergicContent.
      */
@@ -10316,11 +12876,19 @@ public final class MedicalRecordOutpatientObserve {
         getAllergicContentBytes();
 
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 54;</code>
      * @return The medicalHistory.
      */
     java.lang.String getMedicalHistory();
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 54;</code>
      * @return The bytes for medicalHistory.
      */
@@ -10328,11 +12896,19 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalHistoryBytes();
 
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 55;</code>
      * @return The pastHistory.
      */
     java.lang.String getPastHistory();
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 55;</code>
      * @return The bytes for pastHistory.
      */
@@ -10340,11 +12916,19 @@ public final class MedicalRecordOutpatientObserve {
         getPastHistoryBytes();
 
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 56;</code>
      * @return The physicalExamination.
      */
     java.lang.String getPhysicalExamination();
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 56;</code>
      * @return The bytes for physicalExamination.
      */
@@ -10352,11 +12936,19 @@ public final class MedicalRecordOutpatientObserve {
         getPhysicalExaminationBytes();
 
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 57;</code>
      * @return The observations.
      */
     java.lang.String getObservations();
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 57;</code>
      * @return The bytes for observations.
      */
@@ -10364,11 +12956,19 @@ public final class MedicalRecordOutpatientObserve {
         getObservationsBytes();
 
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 58;</code>
      * @return The auxiliaryInspectionResult.
      */
     java.lang.String getAuxiliaryInspectionResult();
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 58;</code>
      * @return The bytes for auxiliaryInspectionResult.
      */
@@ -10376,11 +12976,19 @@ public final class MedicalRecordOutpatientObserve {
         getAuxiliaryInspectionResultBytes();
 
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 59;</code>
      * @return The diseaseRecord.
      */
     java.lang.String getDiseaseRecord();
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 59;</code>
      * @return The bytes for diseaseRecord.
      */
@@ -10388,11 +12996,19 @@ public final class MedicalRecordOutpatientObserve {
         getDiseaseRecordBytes();
 
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 60;</code>
      * @return The rescueRecords.
      */
     java.lang.String getRescueRecords();
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 60;</code>
      * @return The bytes for rescueRecords.
      */
@@ -10400,11 +13016,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueRecordsBytes();
 
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 61;</code>
      * @return The operationMethod.
      */
     java.lang.String getOperationMethod();
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 61;</code>
      * @return The bytes for operationMethod.
      */
@@ -10507,6 +13131,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 1;</code>
      * @return The outpatientNumber.
      */
@@ -10524,6 +13152,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 1;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -10546,6 +13178,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalDepartmentName_ = "";
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 2;</code>
      * @return The medicalDepartmentName.
      */
@@ -10563,6 +13199,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 2;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -10584,6 +13224,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int MEDICALDEPARTMENTID_FIELD_NUMBER = 3;
     private int medicalDepartmentId_ = 0;
     /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
      * <code>int32 medicalDepartmentId = 3;</code>
      * @return The medicalDepartmentId.
      */
@@ -10596,6 +13240,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userName_ = "";
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 4;</code>
      * @return The userName.
      */
@@ -10613,6 +13261,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 4;</code>
      * @return The bytes for userName.
      */
@@ -10634,6 +13286,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int USERID_FIELD_NUMBER = 5;
     private int userId_ = 0;
     /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
      * <code>int32 userId = 5;</code>
      * @return The userId.
      */
@@ -10646,6 +13302,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sex_ = "";
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 6;</code>
      * @return The sex.
      */
@@ -10663,6 +13323,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 6;</code>
      * @return The bytes for sex.
      */
@@ -10685,6 +13349,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 7;</code>
      * @return The birthday.
      */
@@ -10702,6 +13370,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 7;</code>
      * @return The bytes for birthday.
      */
@@ -10724,6 +13396,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object ageYear_ = "";
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 8;</code>
      * @return The ageYear.
      */
@@ -10741,6 +13417,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 8;</code>
      * @return The bytes for ageYear.
      */
@@ -10763,6 +13443,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object ageMonth_ = "";
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 9;</code>
      * @return The ageMonth.
      */
@@ -10780,6 +13464,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 9;</code>
      * @return The bytes for ageMonth.
      */
@@ -10801,6 +13489,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ISALLERGIC_FIELD_NUMBER = 10;
     private int isAllergic_ = 0;
     /**
+     * <pre>
+     *过敏史标志
+     * </pre>
+     *
      * <code>int32 isAllergic = 10;</code>
      * @return The isAllergic.
      */
@@ -10813,6 +13505,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisDate_ = "";
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 11;</code>
      * @return The diagnosisDate.
      */
@@ -10830,6 +13526,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 11;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -10851,6 +13551,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ISFIRST_FIELD_NUMBER = 12;
     private int isFirst_ = 0;
     /**
+     * <pre>
+     *初诊标志代码 1 初诊 2 复诊
+     * </pre>
+     *
      * <code>int32 isFirst = 12;</code>
      * @return The isFirst.
      */
@@ -10863,6 +13567,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object observeDate_ = "";
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 13;</code>
      * @return The observeDate.
      */
@@ -10880,6 +13588,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 13;</code>
      * @return The bytes for observeDate.
      */
@@ -10902,6 +13614,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object appeal_ = "";
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 14;</code>
      * @return The appeal.
      */
@@ -10919,6 +13635,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 14;</code>
      * @return The bytes for appeal.
      */
@@ -10941,6 +13661,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 15;</code>
      * @return The medicalOrganizationCode.
      */
@@ -10958,6 +13682,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 15;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -10980,6 +13708,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object auxiliaryInspectionItems_ = "";
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 16;</code>
      * @return The auxiliaryInspectionItems.
      */
@@ -10997,6 +13729,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 16;</code>
      * @return The bytes for auxiliaryInspectionItems.
      */
@@ -11019,6 +13755,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstWesternMedicineCode_ = "";
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 17;</code>
      * @return The firstWesternMedicineCode.
      */
@@ -11036,6 +13776,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 17;</code>
      * @return The bytes for firstWesternMedicineCode.
      */
@@ -11058,6 +13802,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstWesternMedicineName_ = "";
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 18;</code>
      * @return The firstWesternMedicineName.
      */
@@ -11075,6 +13823,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 18;</code>
      * @return The bytes for firstWesternMedicineName.
      */
@@ -11097,6 +13849,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcDiseaseCode_ = "";
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 19;</code>
      * @return The firstTmcDiseaseCode.
      */
@@ -11114,6 +13870,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 19;</code>
      * @return The bytes for firstTmcDiseaseCode.
      */
@@ -11136,6 +13896,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcDiseaseName_ = "";
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 20;</code>
      * @return The firstTmcDiseaseName.
      */
@@ -11153,6 +13917,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 20;</code>
      * @return The bytes for firstTmcDiseaseName.
      */
@@ -11175,6 +13943,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcSymptomsCode_ = "";
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 21;</code>
      * @return The firstTmcSymptomsCode.
      */
@@ -11192,6 +13964,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 21;</code>
      * @return The bytes for firstTmcSymptomsCode.
      */
@@ -11214,6 +13990,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcSymptomsName_ = "";
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 22;</code>
      * @return The firstTmcSymptomsName.
      */
@@ -11231,6 +14011,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 22;</code>
      * @return The bytes for firstTmcSymptomsName.
      */
@@ -11253,6 +14037,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object evidence_ = "";
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 23;</code>
      * @return The evidence.
      */
@@ -11270,6 +14058,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 23;</code>
      * @return The bytes for evidence.
      */
@@ -11292,6 +14084,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object method_ = "";
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 24;</code>
      * @return The method.
      */
@@ -11309,6 +14105,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 24;</code>
      * @return The bytes for method.
      */
@@ -11331,6 +14131,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceCode_ = "";
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 25;</code>
      * @return The projectAdviceCode.
      */
@@ -11348,6 +14152,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 25;</code>
      * @return The bytes for projectAdviceCode.
      */
@@ -11370,6 +14178,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceContent_ = "";
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 26;</code>
      * @return The projectAdviceContent.
      */
@@ -11387,6 +14199,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 26;</code>
      * @return The bytes for projectAdviceContent.
      */
@@ -11409,6 +14225,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceRemark_ = "";
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 27;</code>
      * @return The projectAdviceRemark.
      */
@@ -11426,6 +14246,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 27;</code>
      * @return The bytes for projectAdviceRemark.
      */
@@ -11448,6 +14272,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentName_ = "";
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 28;</code>
      * @return The adviceDepartmentName.
      */
@@ -11465,6 +14293,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 28;</code>
      * @return The bytes for adviceDepartmentName.
      */
@@ -11487,6 +14319,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentUserName_ = "";
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 29;</code>
      * @return The adviceDepartmentUserName.
      */
@@ -11504,6 +14340,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 29;</code>
      * @return The bytes for adviceDepartmentUserName.
      */
@@ -11526,6 +14366,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentDate_ = "";
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 30;</code>
      * @return The adviceDepartmentDate.
      */
@@ -11543,6 +14387,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 30;</code>
      * @return The bytes for adviceDepartmentDate.
      */
@@ -11565,6 +14413,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentExamineUserName_ = "";
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 31;</code>
      * @return The adviceDepartmentExamineUserName.
      */
@@ -11582,6 +14434,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 31;</code>
      * @return The bytes for adviceDepartmentExamineUserName.
      */
@@ -11604,6 +14460,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentExamineDate_ = "";
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 32;</code>
      * @return The adviceDepartmentExamineDate.
      */
@@ -11621,6 +14481,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 32;</code>
      * @return The bytes for adviceDepartmentExamineDate.
      */
@@ -11643,6 +14507,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentName_ = "";
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 33;</code>
      * @return The executeDepartmentName.
      */
@@ -11660,6 +14528,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 33;</code>
      * @return The bytes for executeDepartmentName.
      */
@@ -11682,6 +14554,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentExamineUserName_ = "";
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 34;</code>
      * @return The executeDepartmentExamineUserName.
      */
@@ -11699,6 +14575,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 34;</code>
      * @return The bytes for executeDepartmentExamineUserName.
      */
@@ -11721,6 +14601,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentExamineDate_ = "";
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 35;</code>
      * @return The executeDepartmentExamineDate.
      */
@@ -11738,6 +14622,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 35;</code>
      * @return The bytes for executeDepartmentExamineDate.
      */
@@ -11760,6 +14648,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceStatus_ = "";
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 36;</code>
      * @return The adviceStatus.
      */
@@ -11777,6 +14669,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 36;</code>
      * @return The bytes for adviceStatus.
      */
@@ -11799,6 +14695,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object cancelAdviceSignature_ = "";
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 37;</code>
      * @return The cancelAdviceSignature.
      */
@@ -11816,6 +14716,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 37;</code>
      * @return The bytes for cancelAdviceSignature.
      */
@@ -11838,6 +14742,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object cancelAdviceDate_ = "";
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 38;</code>
      * @return The cancelAdviceDate.
      */
@@ -11855,6 +14763,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 38;</code>
      * @return The bytes for cancelAdviceDate.
      */
@@ -11877,6 +14789,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object electronicNumber_ = "";
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 39;</code>
      * @return The electronicNumber.
      */
@@ -11894,6 +14810,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 39;</code>
      * @return The bytes for electronicNumber.
      */
@@ -11916,6 +14836,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object responsibleName_ = "";
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 40;</code>
      * @return The responsibleName.
      */
@@ -11933,6 +14857,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 40;</code>
      * @return The bytes for responsibleName.
      */
@@ -11955,6 +14883,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueStartDate_ = "";
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 41;</code>
      * @return The rescueStartDate.
      */
@@ -11972,6 +14904,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 41;</code>
      * @return The bytes for rescueStartDate.
      */
@@ -11994,6 +14930,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueEndDate_ = "";
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 42;</code>
      * @return The rescueEndDate.
      */
@@ -12011,6 +14951,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 42;</code>
      * @return The bytes for rescueEndDate.
      */
@@ -12033,6 +14977,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationName_ = "";
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 43;</code>
      * @return The operationName.
      */
@@ -12050,6 +14998,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 43;</code>
      * @return The bytes for operationName.
      */
@@ -12072,6 +15024,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCode_ = "";
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 44;</code>
      * @return The operationCode.
      */
@@ -12089,6 +15045,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 44;</code>
      * @return The bytes for operationCode.
      */
@@ -12111,6 +15071,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationPositionName_ = "";
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 45;</code>
      * @return The operationPositionName.
      */
@@ -12128,6 +15092,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 45;</code>
      * @return The bytes for operationPositionName.
      */
@@ -12150,6 +15118,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object interventionalMaterialsName_ = "";
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 46;</code>
      * @return The interventionalMaterialsName.
      */
@@ -12167,6 +15139,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 46;</code>
      * @return The bytes for interventionalMaterialsName.
      */
@@ -12189,6 +15165,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCount_ = "";
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 47;</code>
      * @return The operationCount.
      */
@@ -12206,6 +15186,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 47;</code>
      * @return The bytes for operationCount.
      */
@@ -12228,6 +15212,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object recordDate_ = "";
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 48;</code>
      * @return The recordDate.
      */
@@ -12245,6 +15233,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 48;</code>
      * @return The bytes for recordDate.
      */
@@ -12267,6 +15259,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object note_ = "";
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 49;</code>
      * @return The note.
      */
@@ -12284,6 +15280,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 49;</code>
      * @return The bytes for note.
      */
@@ -12306,6 +15306,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object technicalPositionCode_ = "";
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 50;</code>
      * @return The technicalPositionCode.
      */
@@ -12323,6 +15327,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 50;</code>
      * @return The bytes for technicalPositionCode.
      */
@@ -12345,6 +15353,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userDestination_ = "";
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 51;</code>
      * @return The userDestination.
      */
@@ -12362,6 +15374,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 51;</code>
      * @return The bytes for userDestination.
      */
@@ -12384,6 +15400,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object personnel_ = "";
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 52;</code>
      * @return The personnel.
      */
@@ -12401,6 +15421,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 52;</code>
      * @return The bytes for personnel.
      */
@@ -12423,6 +15447,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object allergicContent_ = "";
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 53;</code>
      * @return The allergicContent.
      */
@@ -12440,6 +15468,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 53;</code>
      * @return The bytes for allergicContent.
      */
@@ -12462,6 +15494,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalHistory_ = "";
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 54;</code>
      * @return The medicalHistory.
      */
@@ -12479,6 +15515,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 54;</code>
      * @return The bytes for medicalHistory.
      */
@@ -12501,6 +15541,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object pastHistory_ = "";
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 55;</code>
      * @return The pastHistory.
      */
@@ -12518,6 +15562,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 55;</code>
      * @return The bytes for pastHistory.
      */
@@ -12540,6 +15588,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object physicalExamination_ = "";
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 56;</code>
      * @return The physicalExamination.
      */
@@ -12557,6 +15609,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 56;</code>
      * @return The bytes for physicalExamination.
      */
@@ -12579,6 +15635,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object observations_ = "";
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 57;</code>
      * @return The observations.
      */
@@ -12596,6 +15656,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 57;</code>
      * @return The bytes for observations.
      */
@@ -12618,6 +15682,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object auxiliaryInspectionResult_ = "";
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 58;</code>
      * @return The auxiliaryInspectionResult.
      */
@@ -12635,6 +15703,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 58;</code>
      * @return The bytes for auxiliaryInspectionResult.
      */
@@ -12657,6 +15729,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diseaseRecord_ = "";
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 59;</code>
      * @return The diseaseRecord.
      */
@@ -12674,6 +15750,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 59;</code>
      * @return The bytes for diseaseRecord.
      */
@@ -12696,6 +15776,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueRecords_ = "";
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 60;</code>
      * @return The rescueRecords.
      */
@@ -12713,6 +15797,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 60;</code>
      * @return The bytes for rescueRecords.
      */
@@ -12735,6 +15823,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationMethod_ = "";
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 61;</code>
      * @return The operationMethod.
      */
@@ -12752,6 +15844,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 61;</code>
      * @return The bytes for operationMethod.
      */
@@ -14541,6 +17637,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 1;</code>
        * @return The outpatientNumber.
        */
@@ -14557,6 +17657,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 1;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -14574,6 +17678,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 1;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -14587,6 +17695,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 1;</code>
        * @return This builder for chaining.
        */
@@ -14597,6 +17709,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 1;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -14613,6 +17729,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalDepartmentName_ = "";
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 2;</code>
        * @return The medicalDepartmentName.
        */
@@ -14629,6 +17749,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 2;</code>
        * @return The bytes for medicalDepartmentName.
        */
@@ -14646,6 +17770,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 2;</code>
        * @param value The medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -14659,6 +17787,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 2;</code>
        * @return This builder for chaining.
        */
@@ -14669,6 +17801,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 2;</code>
        * @param value The bytes for medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -14685,6 +17821,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int medicalDepartmentId_ ;
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 3;</code>
        * @return The medicalDepartmentId.
        */
@@ -14693,6 +17833,10 @@ public final class MedicalRecordOutpatientObserve {
         return medicalDepartmentId_;
       }
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 3;</code>
        * @param value The medicalDepartmentId to set.
        * @return This builder for chaining.
@@ -14705,6 +17849,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 3;</code>
        * @return This builder for chaining.
        */
@@ -14717,6 +17865,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object userName_ = "";
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 4;</code>
        * @return The userName.
        */
@@ -14733,6 +17885,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 4;</code>
        * @return The bytes for userName.
        */
@@ -14750,6 +17906,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 4;</code>
        * @param value The userName to set.
        * @return This builder for chaining.
@@ -14763,6 +17923,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 4;</code>
        * @return This builder for chaining.
        */
@@ -14773,6 +17937,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 4;</code>
        * @param value The bytes for userName to set.
        * @return This builder for chaining.
@@ -14789,6 +17957,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int userId_ ;
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 5;</code>
        * @return The userId.
        */
@@ -14797,6 +17969,10 @@ public final class MedicalRecordOutpatientObserve {
         return userId_;
       }
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 5;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
@@ -14809,6 +17985,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 5;</code>
        * @return This builder for chaining.
        */
@@ -14821,6 +18001,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object sex_ = "";
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 6;</code>
        * @return The sex.
        */
@@ -14837,6 +18021,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 6;</code>
        * @return The bytes for sex.
        */
@@ -14854,6 +18042,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 6;</code>
        * @param value The sex to set.
        * @return This builder for chaining.
@@ -14867,6 +18059,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 6;</code>
        * @return This builder for chaining.
        */
@@ -14877,6 +18073,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 6;</code>
        * @param value The bytes for sex to set.
        * @return This builder for chaining.
@@ -14893,6 +18093,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object birthday_ = "";
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 7;</code>
        * @return The birthday.
        */
@@ -14909,6 +18113,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 7;</code>
        * @return The bytes for birthday.
        */
@@ -14926,6 +18134,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 7;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
@@ -14939,6 +18151,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 7;</code>
        * @return This builder for chaining.
        */
@@ -14949,6 +18165,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 7;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
@@ -14965,6 +18185,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object ageYear_ = "";
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 8;</code>
        * @return The ageYear.
        */
@@ -14981,6 +18205,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 8;</code>
        * @return The bytes for ageYear.
        */
@@ -14998,6 +18226,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 8;</code>
        * @param value The ageYear to set.
        * @return This builder for chaining.
@@ -15011,6 +18243,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 8;</code>
        * @return This builder for chaining.
        */
@@ -15021,6 +18257,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 8;</code>
        * @param value The bytes for ageYear to set.
        * @return This builder for chaining.
@@ -15037,6 +18277,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object ageMonth_ = "";
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 9;</code>
        * @return The ageMonth.
        */
@@ -15053,6 +18297,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 9;</code>
        * @return The bytes for ageMonth.
        */
@@ -15070,6 +18318,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 9;</code>
        * @param value The ageMonth to set.
        * @return This builder for chaining.
@@ -15083,6 +18335,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 9;</code>
        * @return This builder for chaining.
        */
@@ -15093,6 +18349,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 9;</code>
        * @param value The bytes for ageMonth to set.
        * @return This builder for chaining.
@@ -15109,6 +18369,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int isAllergic_ ;
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 10;</code>
        * @return The isAllergic.
        */
@@ -15117,6 +18381,10 @@ public final class MedicalRecordOutpatientObserve {
         return isAllergic_;
       }
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 10;</code>
        * @param value The isAllergic to set.
        * @return This builder for chaining.
@@ -15129,6 +18397,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 10;</code>
        * @return This builder for chaining.
        */
@@ -15141,6 +18413,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object diagnosisDate_ = "";
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 11;</code>
        * @return The diagnosisDate.
        */
@@ -15157,6 +18433,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 11;</code>
        * @return The bytes for diagnosisDate.
        */
@@ -15174,6 +18454,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 11;</code>
        * @param value The diagnosisDate to set.
        * @return This builder for chaining.
@@ -15187,6 +18471,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 11;</code>
        * @return This builder for chaining.
        */
@@ -15197,6 +18485,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 11;</code>
        * @param value The bytes for diagnosisDate to set.
        * @return This builder for chaining.
@@ -15213,6 +18505,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int isFirst_ ;
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 12;</code>
        * @return The isFirst.
        */
@@ -15221,6 +18517,10 @@ public final class MedicalRecordOutpatientObserve {
         return isFirst_;
       }
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 12;</code>
        * @param value The isFirst to set.
        * @return This builder for chaining.
@@ -15233,6 +18533,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 12;</code>
        * @return This builder for chaining.
        */
@@ -15245,6 +18549,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object observeDate_ = "";
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 13;</code>
        * @return The observeDate.
        */
@@ -15261,6 +18569,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 13;</code>
        * @return The bytes for observeDate.
        */
@@ -15278,6 +18590,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 13;</code>
        * @param value The observeDate to set.
        * @return This builder for chaining.
@@ -15291,6 +18607,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 13;</code>
        * @return This builder for chaining.
        */
@@ -15301,6 +18621,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 13;</code>
        * @param value The bytes for observeDate to set.
        * @return This builder for chaining.
@@ -15317,6 +18641,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object appeal_ = "";
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 14;</code>
        * @return The appeal.
        */
@@ -15333,6 +18661,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 14;</code>
        * @return The bytes for appeal.
        */
@@ -15350,6 +18682,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 14;</code>
        * @param value The appeal to set.
        * @return This builder for chaining.
@@ -15363,6 +18699,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 14;</code>
        * @return This builder for chaining.
        */
@@ -15373,6 +18713,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 14;</code>
        * @param value The bytes for appeal to set.
        * @return This builder for chaining.
@@ -15389,6 +18733,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 15;</code>
        * @return The medicalOrganizationCode.
        */
@@ -15405,6 +18753,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 15;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -15422,6 +18774,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 15;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -15435,6 +18791,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 15;</code>
        * @return This builder for chaining.
        */
@@ -15445,6 +18805,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 15;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -15461,6 +18825,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object auxiliaryInspectionItems_ = "";
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 16;</code>
        * @return The auxiliaryInspectionItems.
        */
@@ -15477,6 +18845,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 16;</code>
        * @return The bytes for auxiliaryInspectionItems.
        */
@@ -15494,6 +18866,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 16;</code>
        * @param value The auxiliaryInspectionItems to set.
        * @return This builder for chaining.
@@ -15507,6 +18883,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 16;</code>
        * @return This builder for chaining.
        */
@@ -15517,6 +18897,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 16;</code>
        * @param value The bytes for auxiliaryInspectionItems to set.
        * @return This builder for chaining.
@@ -15533,6 +18917,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstWesternMedicineCode_ = "";
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 17;</code>
        * @return The firstWesternMedicineCode.
        */
@@ -15549,6 +18937,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 17;</code>
        * @return The bytes for firstWesternMedicineCode.
        */
@@ -15566,6 +18958,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 17;</code>
        * @param value The firstWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -15579,6 +18975,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 17;</code>
        * @return This builder for chaining.
        */
@@ -15589,6 +18989,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 17;</code>
        * @param value The bytes for firstWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -15605,6 +19009,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstWesternMedicineName_ = "";
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 18;</code>
        * @return The firstWesternMedicineName.
        */
@@ -15621,6 +19029,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 18;</code>
        * @return The bytes for firstWesternMedicineName.
        */
@@ -15638,6 +19050,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 18;</code>
        * @param value The firstWesternMedicineName to set.
        * @return This builder for chaining.
@@ -15651,6 +19067,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 18;</code>
        * @return This builder for chaining.
        */
@@ -15661,6 +19081,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 18;</code>
        * @param value The bytes for firstWesternMedicineName to set.
        * @return This builder for chaining.
@@ -15677,6 +19101,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcDiseaseCode_ = "";
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 19;</code>
        * @return The firstTmcDiseaseCode.
        */
@@ -15693,6 +19121,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 19;</code>
        * @return The bytes for firstTmcDiseaseCode.
        */
@@ -15710,6 +19142,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 19;</code>
        * @param value The firstTmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -15723,6 +19159,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 19;</code>
        * @return This builder for chaining.
        */
@@ -15733,6 +19173,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 19;</code>
        * @param value The bytes for firstTmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -15749,6 +19193,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcDiseaseName_ = "";
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 20;</code>
        * @return The firstTmcDiseaseName.
        */
@@ -15765,6 +19213,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 20;</code>
        * @return The bytes for firstTmcDiseaseName.
        */
@@ -15782,6 +19234,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 20;</code>
        * @param value The firstTmcDiseaseName to set.
        * @return This builder for chaining.
@@ -15795,6 +19251,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 20;</code>
        * @return This builder for chaining.
        */
@@ -15805,6 +19265,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 20;</code>
        * @param value The bytes for firstTmcDiseaseName to set.
        * @return This builder for chaining.
@@ -15821,6 +19285,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcSymptomsCode_ = "";
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 21;</code>
        * @return The firstTmcSymptomsCode.
        */
@@ -15837,6 +19305,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 21;</code>
        * @return The bytes for firstTmcSymptomsCode.
        */
@@ -15854,6 +19326,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 21;</code>
        * @param value The firstTmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -15867,6 +19343,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 21;</code>
        * @return This builder for chaining.
        */
@@ -15877,6 +19357,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 21;</code>
        * @param value The bytes for firstTmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -15893,6 +19377,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcSymptomsName_ = "";
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 22;</code>
        * @return The firstTmcSymptomsName.
        */
@@ -15909,6 +19397,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 22;</code>
        * @return The bytes for firstTmcSymptomsName.
        */
@@ -15926,6 +19418,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 22;</code>
        * @param value The firstTmcSymptomsName to set.
        * @return This builder for chaining.
@@ -15939,6 +19435,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 22;</code>
        * @return This builder for chaining.
        */
@@ -15949,6 +19449,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 22;</code>
        * @param value The bytes for firstTmcSymptomsName to set.
        * @return This builder for chaining.
@@ -15965,6 +19469,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object evidence_ = "";
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 23;</code>
        * @return The evidence.
        */
@@ -15981,6 +19489,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 23;</code>
        * @return The bytes for evidence.
        */
@@ -15998,6 +19510,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 23;</code>
        * @param value The evidence to set.
        * @return This builder for chaining.
@@ -16011,6 +19527,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 23;</code>
        * @return This builder for chaining.
        */
@@ -16021,6 +19541,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 23;</code>
        * @param value The bytes for evidence to set.
        * @return This builder for chaining.
@@ -16037,6 +19561,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object method_ = "";
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 24;</code>
        * @return The method.
        */
@@ -16053,6 +19581,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 24;</code>
        * @return The bytes for method.
        */
@@ -16070,6 +19602,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 24;</code>
        * @param value The method to set.
        * @return This builder for chaining.
@@ -16083,6 +19619,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 24;</code>
        * @return This builder for chaining.
        */
@@ -16093,6 +19633,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 24;</code>
        * @param value The bytes for method to set.
        * @return This builder for chaining.
@@ -16109,6 +19653,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceCode_ = "";
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 25;</code>
        * @return The projectAdviceCode.
        */
@@ -16125,6 +19673,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 25;</code>
        * @return The bytes for projectAdviceCode.
        */
@@ -16142,6 +19694,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 25;</code>
        * @param value The projectAdviceCode to set.
        * @return This builder for chaining.
@@ -16155,6 +19711,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 25;</code>
        * @return This builder for chaining.
        */
@@ -16165,6 +19725,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 25;</code>
        * @param value The bytes for projectAdviceCode to set.
        * @return This builder for chaining.
@@ -16181,6 +19745,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceContent_ = "";
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 26;</code>
        * @return The projectAdviceContent.
        */
@@ -16197,6 +19765,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 26;</code>
        * @return The bytes for projectAdviceContent.
        */
@@ -16214,6 +19786,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 26;</code>
        * @param value The projectAdviceContent to set.
        * @return This builder for chaining.
@@ -16227,6 +19803,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 26;</code>
        * @return This builder for chaining.
        */
@@ -16237,6 +19817,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 26;</code>
        * @param value The bytes for projectAdviceContent to set.
        * @return This builder for chaining.
@@ -16253,6 +19837,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceRemark_ = "";
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 27;</code>
        * @return The projectAdviceRemark.
        */
@@ -16269,6 +19857,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 27;</code>
        * @return The bytes for projectAdviceRemark.
        */
@@ -16286,6 +19878,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 27;</code>
        * @param value The projectAdviceRemark to set.
        * @return This builder for chaining.
@@ -16299,6 +19895,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 27;</code>
        * @return This builder for chaining.
        */
@@ -16309,6 +19909,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 27;</code>
        * @param value The bytes for projectAdviceRemark to set.
        * @return This builder for chaining.
@@ -16325,6 +19929,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentName_ = "";
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 28;</code>
        * @return The adviceDepartmentName.
        */
@@ -16341,6 +19949,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 28;</code>
        * @return The bytes for adviceDepartmentName.
        */
@@ -16358,6 +19970,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 28;</code>
        * @param value The adviceDepartmentName to set.
        * @return This builder for chaining.
@@ -16371,6 +19987,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 28;</code>
        * @return This builder for chaining.
        */
@@ -16381,6 +20001,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 28;</code>
        * @param value The bytes for adviceDepartmentName to set.
        * @return This builder for chaining.
@@ -16397,6 +20021,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentUserName_ = "";
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 29;</code>
        * @return The adviceDepartmentUserName.
        */
@@ -16413,6 +20041,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 29;</code>
        * @return The bytes for adviceDepartmentUserName.
        */
@@ -16430,6 +20062,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 29;</code>
        * @param value The adviceDepartmentUserName to set.
        * @return This builder for chaining.
@@ -16443,6 +20079,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 29;</code>
        * @return This builder for chaining.
        */
@@ -16453,6 +20093,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 29;</code>
        * @param value The bytes for adviceDepartmentUserName to set.
        * @return This builder for chaining.
@@ -16469,6 +20113,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentDate_ = "";
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 30;</code>
        * @return The adviceDepartmentDate.
        */
@@ -16485,6 +20133,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 30;</code>
        * @return The bytes for adviceDepartmentDate.
        */
@@ -16502,6 +20154,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 30;</code>
        * @param value The adviceDepartmentDate to set.
        * @return This builder for chaining.
@@ -16515,6 +20171,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 30;</code>
        * @return This builder for chaining.
        */
@@ -16525,6 +20185,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 30;</code>
        * @param value The bytes for adviceDepartmentDate to set.
        * @return This builder for chaining.
@@ -16541,6 +20205,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentExamineUserName_ = "";
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 31;</code>
        * @return The adviceDepartmentExamineUserName.
        */
@@ -16557,6 +20225,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 31;</code>
        * @return The bytes for adviceDepartmentExamineUserName.
        */
@@ -16574,6 +20246,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 31;</code>
        * @param value The adviceDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -16587,6 +20263,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 31;</code>
        * @return This builder for chaining.
        */
@@ -16597,6 +20277,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 31;</code>
        * @param value The bytes for adviceDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -16613,6 +20297,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentExamineDate_ = "";
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 32;</code>
        * @return The adviceDepartmentExamineDate.
        */
@@ -16629,6 +20317,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 32;</code>
        * @return The bytes for adviceDepartmentExamineDate.
        */
@@ -16646,6 +20338,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 32;</code>
        * @param value The adviceDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -16659,6 +20355,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 32;</code>
        * @return This builder for chaining.
        */
@@ -16669,6 +20369,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 32;</code>
        * @param value The bytes for adviceDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -16685,6 +20389,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentName_ = "";
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 33;</code>
        * @return The executeDepartmentName.
        */
@@ -16701,6 +20409,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 33;</code>
        * @return The bytes for executeDepartmentName.
        */
@@ -16718,6 +20430,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 33;</code>
        * @param value The executeDepartmentName to set.
        * @return This builder for chaining.
@@ -16731,6 +20447,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 33;</code>
        * @return This builder for chaining.
        */
@@ -16741,6 +20461,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 33;</code>
        * @param value The bytes for executeDepartmentName to set.
        * @return This builder for chaining.
@@ -16757,6 +20481,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentExamineUserName_ = "";
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 34;</code>
        * @return The executeDepartmentExamineUserName.
        */
@@ -16773,6 +20501,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 34;</code>
        * @return The bytes for executeDepartmentExamineUserName.
        */
@@ -16790,6 +20522,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 34;</code>
        * @param value The executeDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -16803,6 +20539,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 34;</code>
        * @return This builder for chaining.
        */
@@ -16813,6 +20553,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 34;</code>
        * @param value The bytes for executeDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -16829,6 +20573,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentExamineDate_ = "";
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 35;</code>
        * @return The executeDepartmentExamineDate.
        */
@@ -16845,6 +20593,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 35;</code>
        * @return The bytes for executeDepartmentExamineDate.
        */
@@ -16862,6 +20614,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 35;</code>
        * @param value The executeDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -16875,6 +20631,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 35;</code>
        * @return This builder for chaining.
        */
@@ -16885,6 +20645,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 35;</code>
        * @param value The bytes for executeDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -16901,6 +20665,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceStatus_ = "";
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 36;</code>
        * @return The adviceStatus.
        */
@@ -16917,6 +20685,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 36;</code>
        * @return The bytes for adviceStatus.
        */
@@ -16934,6 +20706,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 36;</code>
        * @param value The adviceStatus to set.
        * @return This builder for chaining.
@@ -16947,6 +20723,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 36;</code>
        * @return This builder for chaining.
        */
@@ -16957,6 +20737,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 36;</code>
        * @param value The bytes for adviceStatus to set.
        * @return This builder for chaining.
@@ -16973,6 +20757,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object cancelAdviceSignature_ = "";
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 37;</code>
        * @return The cancelAdviceSignature.
        */
@@ -16989,6 +20777,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 37;</code>
        * @return The bytes for cancelAdviceSignature.
        */
@@ -17006,6 +20798,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 37;</code>
        * @param value The cancelAdviceSignature to set.
        * @return This builder for chaining.
@@ -17019,6 +20815,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 37;</code>
        * @return This builder for chaining.
        */
@@ -17029,6 +20829,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 37;</code>
        * @param value The bytes for cancelAdviceSignature to set.
        * @return This builder for chaining.
@@ -17045,6 +20849,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object cancelAdviceDate_ = "";
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 38;</code>
        * @return The cancelAdviceDate.
        */
@@ -17061,6 +20869,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 38;</code>
        * @return The bytes for cancelAdviceDate.
        */
@@ -17078,6 +20890,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 38;</code>
        * @param value The cancelAdviceDate to set.
        * @return This builder for chaining.
@@ -17091,6 +20907,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 38;</code>
        * @return This builder for chaining.
        */
@@ -17101,6 +20921,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 38;</code>
        * @param value The bytes for cancelAdviceDate to set.
        * @return This builder for chaining.
@@ -17117,6 +20941,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object electronicNumber_ = "";
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 39;</code>
        * @return The electronicNumber.
        */
@@ -17133,6 +20961,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 39;</code>
        * @return The bytes for electronicNumber.
        */
@@ -17150,6 +20982,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 39;</code>
        * @param value The electronicNumber to set.
        * @return This builder for chaining.
@@ -17163,6 +20999,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 39;</code>
        * @return This builder for chaining.
        */
@@ -17173,6 +21013,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 39;</code>
        * @param value The bytes for electronicNumber to set.
        * @return This builder for chaining.
@@ -17189,6 +21033,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object responsibleName_ = "";
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 40;</code>
        * @return The responsibleName.
        */
@@ -17205,6 +21053,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 40;</code>
        * @return The bytes for responsibleName.
        */
@@ -17222,6 +21074,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 40;</code>
        * @param value The responsibleName to set.
        * @return This builder for chaining.
@@ -17235,6 +21091,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 40;</code>
        * @return This builder for chaining.
        */
@@ -17245,6 +21105,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 40;</code>
        * @param value The bytes for responsibleName to set.
        * @return This builder for chaining.
@@ -17261,6 +21125,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueStartDate_ = "";
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 41;</code>
        * @return The rescueStartDate.
        */
@@ -17277,6 +21145,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 41;</code>
        * @return The bytes for rescueStartDate.
        */
@@ -17294,6 +21166,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 41;</code>
        * @param value The rescueStartDate to set.
        * @return This builder for chaining.
@@ -17307,6 +21183,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 41;</code>
        * @return This builder for chaining.
        */
@@ -17317,6 +21197,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 41;</code>
        * @param value The bytes for rescueStartDate to set.
        * @return This builder for chaining.
@@ -17333,6 +21217,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueEndDate_ = "";
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 42;</code>
        * @return The rescueEndDate.
        */
@@ -17349,6 +21237,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 42;</code>
        * @return The bytes for rescueEndDate.
        */
@@ -17366,6 +21258,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 42;</code>
        * @param value The rescueEndDate to set.
        * @return This builder for chaining.
@@ -17379,6 +21275,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 42;</code>
        * @return This builder for chaining.
        */
@@ -17389,6 +21289,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 42;</code>
        * @param value The bytes for rescueEndDate to set.
        * @return This builder for chaining.
@@ -17405,6 +21309,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationName_ = "";
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 43;</code>
        * @return The operationName.
        */
@@ -17421,6 +21329,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 43;</code>
        * @return The bytes for operationName.
        */
@@ -17438,6 +21350,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 43;</code>
        * @param value The operationName to set.
        * @return This builder for chaining.
@@ -17451,6 +21367,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 43;</code>
        * @return This builder for chaining.
        */
@@ -17461,6 +21381,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 43;</code>
        * @param value The bytes for operationName to set.
        * @return This builder for chaining.
@@ -17477,6 +21401,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationCode_ = "";
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 44;</code>
        * @return The operationCode.
        */
@@ -17493,6 +21421,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 44;</code>
        * @return The bytes for operationCode.
        */
@@ -17510,6 +21442,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 44;</code>
        * @param value The operationCode to set.
        * @return This builder for chaining.
@@ -17523,6 +21459,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 44;</code>
        * @return This builder for chaining.
        */
@@ -17533,6 +21473,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 44;</code>
        * @param value The bytes for operationCode to set.
        * @return This builder for chaining.
@@ -17549,6 +21493,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationPositionName_ = "";
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 45;</code>
        * @return The operationPositionName.
        */
@@ -17565,6 +21513,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 45;</code>
        * @return The bytes for operationPositionName.
        */
@@ -17582,6 +21534,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 45;</code>
        * @param value The operationPositionName to set.
        * @return This builder for chaining.
@@ -17595,6 +21551,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 45;</code>
        * @return This builder for chaining.
        */
@@ -17605,6 +21565,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 45;</code>
        * @param value The bytes for operationPositionName to set.
        * @return This builder for chaining.
@@ -17621,6 +21585,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object interventionalMaterialsName_ = "";
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 46;</code>
        * @return The interventionalMaterialsName.
        */
@@ -17637,6 +21605,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 46;</code>
        * @return The bytes for interventionalMaterialsName.
        */
@@ -17654,6 +21626,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 46;</code>
        * @param value The interventionalMaterialsName to set.
        * @return This builder for chaining.
@@ -17667,6 +21643,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 46;</code>
        * @return This builder for chaining.
        */
@@ -17677,6 +21657,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 46;</code>
        * @param value The bytes for interventionalMaterialsName to set.
        * @return This builder for chaining.
@@ -17693,6 +21677,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationCount_ = "";
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 47;</code>
        * @return The operationCount.
        */
@@ -17709,6 +21697,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 47;</code>
        * @return The bytes for operationCount.
        */
@@ -17726,6 +21718,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 47;</code>
        * @param value The operationCount to set.
        * @return This builder for chaining.
@@ -17739,6 +21735,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 47;</code>
        * @return This builder for chaining.
        */
@@ -17749,6 +21749,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 47;</code>
        * @param value The bytes for operationCount to set.
        * @return This builder for chaining.
@@ -17765,6 +21769,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object recordDate_ = "";
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 48;</code>
        * @return The recordDate.
        */
@@ -17781,6 +21789,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 48;</code>
        * @return The bytes for recordDate.
        */
@@ -17798,6 +21810,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 48;</code>
        * @param value The recordDate to set.
        * @return This builder for chaining.
@@ -17811,6 +21827,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 48;</code>
        * @return This builder for chaining.
        */
@@ -17821,6 +21841,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 48;</code>
        * @param value The bytes for recordDate to set.
        * @return This builder for chaining.
@@ -17837,6 +21861,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object note_ = "";
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 49;</code>
        * @return The note.
        */
@@ -17853,6 +21881,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 49;</code>
        * @return The bytes for note.
        */
@@ -17870,6 +21902,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 49;</code>
        * @param value The note to set.
        * @return This builder for chaining.
@@ -17883,6 +21919,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 49;</code>
        * @return This builder for chaining.
        */
@@ -17893,6 +21933,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 49;</code>
        * @param value The bytes for note to set.
        * @return This builder for chaining.
@@ -17909,6 +21953,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object technicalPositionCode_ = "";
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 50;</code>
        * @return The technicalPositionCode.
        */
@@ -17925,6 +21973,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 50;</code>
        * @return The bytes for technicalPositionCode.
        */
@@ -17942,6 +21994,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 50;</code>
        * @param value The technicalPositionCode to set.
        * @return This builder for chaining.
@@ -17955,6 +22011,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 50;</code>
        * @return This builder for chaining.
        */
@@ -17965,6 +22025,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 50;</code>
        * @param value The bytes for technicalPositionCode to set.
        * @return This builder for chaining.
@@ -17981,6 +22045,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object userDestination_ = "";
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 51;</code>
        * @return The userDestination.
        */
@@ -17997,6 +22065,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 51;</code>
        * @return The bytes for userDestination.
        */
@@ -18014,6 +22086,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 51;</code>
        * @param value The userDestination to set.
        * @return This builder for chaining.
@@ -18027,6 +22103,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 51;</code>
        * @return This builder for chaining.
        */
@@ -18037,6 +22117,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 51;</code>
        * @param value The bytes for userDestination to set.
        * @return This builder for chaining.
@@ -18053,6 +22137,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object personnel_ = "";
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 52;</code>
        * @return The personnel.
        */
@@ -18069,6 +22157,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 52;</code>
        * @return The bytes for personnel.
        */
@@ -18086,6 +22178,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 52;</code>
        * @param value The personnel to set.
        * @return This builder for chaining.
@@ -18099,6 +22195,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 52;</code>
        * @return This builder for chaining.
        */
@@ -18109,6 +22209,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 52;</code>
        * @param value The bytes for personnel to set.
        * @return This builder for chaining.
@@ -18125,6 +22229,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object allergicContent_ = "";
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 53;</code>
        * @return The allergicContent.
        */
@@ -18141,6 +22249,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 53;</code>
        * @return The bytes for allergicContent.
        */
@@ -18158,6 +22270,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 53;</code>
        * @param value The allergicContent to set.
        * @return This builder for chaining.
@@ -18171,6 +22287,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 53;</code>
        * @return This builder for chaining.
        */
@@ -18181,6 +22301,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 53;</code>
        * @param value The bytes for allergicContent to set.
        * @return This builder for chaining.
@@ -18197,6 +22321,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalHistory_ = "";
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 54;</code>
        * @return The medicalHistory.
        */
@@ -18213,6 +22341,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 54;</code>
        * @return The bytes for medicalHistory.
        */
@@ -18230,6 +22362,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 54;</code>
        * @param value The medicalHistory to set.
        * @return This builder for chaining.
@@ -18243,6 +22379,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 54;</code>
        * @return This builder for chaining.
        */
@@ -18253,6 +22393,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 54;</code>
        * @param value The bytes for medicalHistory to set.
        * @return This builder for chaining.
@@ -18269,6 +22413,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object pastHistory_ = "";
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 55;</code>
        * @return The pastHistory.
        */
@@ -18285,6 +22433,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 55;</code>
        * @return The bytes for pastHistory.
        */
@@ -18302,6 +22454,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 55;</code>
        * @param value The pastHistory to set.
        * @return This builder for chaining.
@@ -18315,6 +22471,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 55;</code>
        * @return This builder for chaining.
        */
@@ -18325,6 +22485,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 55;</code>
        * @param value The bytes for pastHistory to set.
        * @return This builder for chaining.
@@ -18341,6 +22505,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object physicalExamination_ = "";
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 56;</code>
        * @return The physicalExamination.
        */
@@ -18357,6 +22525,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 56;</code>
        * @return The bytes for physicalExamination.
        */
@@ -18374,6 +22546,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 56;</code>
        * @param value The physicalExamination to set.
        * @return This builder for chaining.
@@ -18387,6 +22563,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 56;</code>
        * @return This builder for chaining.
        */
@@ -18397,6 +22577,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 56;</code>
        * @param value The bytes for physicalExamination to set.
        * @return This builder for chaining.
@@ -18413,6 +22597,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object observations_ = "";
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 57;</code>
        * @return The observations.
        */
@@ -18429,6 +22617,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 57;</code>
        * @return The bytes for observations.
        */
@@ -18446,6 +22638,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 57;</code>
        * @param value The observations to set.
        * @return This builder for chaining.
@@ -18459,6 +22655,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 57;</code>
        * @return This builder for chaining.
        */
@@ -18469,6 +22669,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 57;</code>
        * @param value The bytes for observations to set.
        * @return This builder for chaining.
@@ -18485,6 +22689,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object auxiliaryInspectionResult_ = "";
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 58;</code>
        * @return The auxiliaryInspectionResult.
        */
@@ -18501,6 +22709,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 58;</code>
        * @return The bytes for auxiliaryInspectionResult.
        */
@@ -18518,6 +22730,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 58;</code>
        * @param value The auxiliaryInspectionResult to set.
        * @return This builder for chaining.
@@ -18531,6 +22747,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 58;</code>
        * @return This builder for chaining.
        */
@@ -18541,6 +22761,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 58;</code>
        * @param value The bytes for auxiliaryInspectionResult to set.
        * @return This builder for chaining.
@@ -18557,6 +22781,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object diseaseRecord_ = "";
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 59;</code>
        * @return The diseaseRecord.
        */
@@ -18573,6 +22801,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 59;</code>
        * @return The bytes for diseaseRecord.
        */
@@ -18590,6 +22822,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 59;</code>
        * @param value The diseaseRecord to set.
        * @return This builder for chaining.
@@ -18603,6 +22839,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 59;</code>
        * @return This builder for chaining.
        */
@@ -18613,6 +22853,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 59;</code>
        * @param value The bytes for diseaseRecord to set.
        * @return This builder for chaining.
@@ -18629,6 +22873,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueRecords_ = "";
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 60;</code>
        * @return The rescueRecords.
        */
@@ -18645,6 +22893,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 60;</code>
        * @return The bytes for rescueRecords.
        */
@@ -18662,6 +22914,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 60;</code>
        * @param value The rescueRecords to set.
        * @return This builder for chaining.
@@ -18675,6 +22931,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 60;</code>
        * @return This builder for chaining.
        */
@@ -18685,6 +22945,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 60;</code>
        * @param value The bytes for rescueRecords to set.
        * @return This builder for chaining.
@@ -18701,6 +22965,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationMethod_ = "";
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 61;</code>
        * @return The operationMethod.
        */
@@ -18717,6 +22985,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 61;</code>
        * @return The bytes for operationMethod.
        */
@@ -18734,6 +23006,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 61;</code>
        * @param value The operationMethod to set.
        * @return This builder for chaining.
@@ -18747,6 +23023,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 61;</code>
        * @return This builder for chaining.
        */
@@ -18757,6 +23037,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 61;</code>
        * @param value The bytes for operationMethod to set.
        * @return This builder for chaining.
@@ -18839,6 +23123,10 @@ public final class MedicalRecordOutpatientObserve {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *添加结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -18882,6 +23170,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *添加结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -19217,6 +23509,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int result_ ;
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -19225,6 +23521,10 @@ public final class MedicalRecordOutpatientObserve {
         return result_;
       }
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -19237,6 +23537,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -19315,17 +23619,29 @@ public final class MedicalRecordOutpatientObserve {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -19333,11 +23649,19 @@ public final class MedicalRecordOutpatientObserve {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The medicalDepartmentName.
      */
     java.lang.String getMedicalDepartmentName();
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -19345,17 +23669,29 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalDepartmentNameBytes();
 
     /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
      * <code>int32 medicalDepartmentId = 4;</code>
      * @return The medicalDepartmentId.
      */
     int getMedicalDepartmentId();
 
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The userName.
      */
     java.lang.String getUserName();
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The bytes for userName.
      */
@@ -19363,17 +23699,29 @@ public final class MedicalRecordOutpatientObserve {
         getUserNameBytes();
 
     /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
      * <code>int32 userId = 6;</code>
      * @return The userId.
      */
     int getUserId();
 
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The sex.
      */
     java.lang.String getSex();
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The bytes for sex.
      */
@@ -19381,11 +23729,19 @@ public final class MedicalRecordOutpatientObserve {
         getSexBytes();
 
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The bytes for birthday.
      */
@@ -19393,11 +23749,19 @@ public final class MedicalRecordOutpatientObserve {
         getBirthdayBytes();
 
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The ageYear.
      */
     java.lang.String getAgeYear();
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The bytes for ageYear.
      */
@@ -19405,11 +23769,19 @@ public final class MedicalRecordOutpatientObserve {
         getAgeYearBytes();
 
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The ageMonth.
      */
     java.lang.String getAgeMonth();
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The bytes for ageMonth.
      */
@@ -19417,17 +23789,29 @@ public final class MedicalRecordOutpatientObserve {
         getAgeMonthBytes();
 
     /**
+     * <pre>
+     *过敏史标志
+     * </pre>
+     *
      * <code>int32 isAllergic = 11;</code>
      * @return The isAllergic.
      */
     int getIsAllergic();
 
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The diagnosisDate.
      */
     java.lang.String getDiagnosisDate();
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -19435,17 +23819,29 @@ public final class MedicalRecordOutpatientObserve {
         getDiagnosisDateBytes();
 
     /**
+     * <pre>
+     *初诊标志代码 1 初诊 2 复诊
+     * </pre>
+     *
      * <code>int32 isFirst = 13;</code>
      * @return The isFirst.
      */
     int getIsFirst();
 
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The observeDate.
      */
     java.lang.String getObserveDate();
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The bytes for observeDate.
      */
@@ -19453,11 +23849,19 @@ public final class MedicalRecordOutpatientObserve {
         getObserveDateBytes();
 
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The appeal.
      */
     java.lang.String getAppeal();
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The bytes for appeal.
      */
@@ -19465,11 +23869,19 @@ public final class MedicalRecordOutpatientObserve {
         getAppealBytes();
 
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -19477,11 +23889,19 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The auxiliaryInspectionItems.
      */
     java.lang.String getAuxiliaryInspectionItems();
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The bytes for auxiliaryInspectionItems.
      */
@@ -19489,11 +23909,19 @@ public final class MedicalRecordOutpatientObserve {
         getAuxiliaryInspectionItemsBytes();
 
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The firstWesternMedicineCode.
      */
     java.lang.String getFirstWesternMedicineCode();
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The bytes for firstWesternMedicineCode.
      */
@@ -19501,11 +23929,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The firstWesternMedicineName.
      */
     java.lang.String getFirstWesternMedicineName();
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The bytes for firstWesternMedicineName.
      */
@@ -19513,11 +23949,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstWesternMedicineNameBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The firstTmcDiseaseCode.
      */
     java.lang.String getFirstTmcDiseaseCode();
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The bytes for firstTmcDiseaseCode.
      */
@@ -19525,11 +23969,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcDiseaseCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The firstTmcDiseaseName.
      */
     java.lang.String getFirstTmcDiseaseName();
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The bytes for firstTmcDiseaseName.
      */
@@ -19537,11 +23989,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcDiseaseNameBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The firstTmcSymptomsCode.
      */
     java.lang.String getFirstTmcSymptomsCode();
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The bytes for firstTmcSymptomsCode.
      */
@@ -19549,11 +24009,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcSymptomsCodeBytes();
 
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The firstTmcSymptomsName.
      */
     java.lang.String getFirstTmcSymptomsName();
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The bytes for firstTmcSymptomsName.
      */
@@ -19561,11 +24029,19 @@ public final class MedicalRecordOutpatientObserve {
         getFirstTmcSymptomsNameBytes();
 
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The evidence.
      */
     java.lang.String getEvidence();
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The bytes for evidence.
      */
@@ -19573,11 +24049,19 @@ public final class MedicalRecordOutpatientObserve {
         getEvidenceBytes();
 
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The method.
      */
     java.lang.String getMethod();
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The bytes for method.
      */
@@ -19585,11 +24069,19 @@ public final class MedicalRecordOutpatientObserve {
         getMethodBytes();
 
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The projectAdviceCode.
      */
     java.lang.String getProjectAdviceCode();
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The bytes for projectAdviceCode.
      */
@@ -19597,11 +24089,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceCodeBytes();
 
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The projectAdviceContent.
      */
     java.lang.String getProjectAdviceContent();
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The bytes for projectAdviceContent.
      */
@@ -19609,11 +24109,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceContentBytes();
 
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The projectAdviceRemark.
      */
     java.lang.String getProjectAdviceRemark();
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The bytes for projectAdviceRemark.
      */
@@ -19621,11 +24129,19 @@ public final class MedicalRecordOutpatientObserve {
         getProjectAdviceRemarkBytes();
 
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The adviceDepartmentName.
      */
     java.lang.String getAdviceDepartmentName();
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The bytes for adviceDepartmentName.
      */
@@ -19633,11 +24149,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentNameBytes();
 
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The adviceDepartmentUserName.
      */
     java.lang.String getAdviceDepartmentUserName();
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The bytes for adviceDepartmentUserName.
      */
@@ -19645,11 +24169,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The adviceDepartmentDate.
      */
     java.lang.String getAdviceDepartmentDate();
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The bytes for adviceDepartmentDate.
      */
@@ -19657,11 +24189,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentDateBytes();
 
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The adviceDepartmentExamineUserName.
      */
     java.lang.String getAdviceDepartmentExamineUserName();
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The bytes for adviceDepartmentExamineUserName.
      */
@@ -19669,11 +24209,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentExamineUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The adviceDepartmentExamineDate.
      */
     java.lang.String getAdviceDepartmentExamineDate();
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The bytes for adviceDepartmentExamineDate.
      */
@@ -19681,11 +24229,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceDepartmentExamineDateBytes();
 
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The executeDepartmentName.
      */
     java.lang.String getExecuteDepartmentName();
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The bytes for executeDepartmentName.
      */
@@ -19693,11 +24249,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentNameBytes();
 
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The executeDepartmentExamineUserName.
      */
     java.lang.String getExecuteDepartmentExamineUserName();
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The bytes for executeDepartmentExamineUserName.
      */
@@ -19705,11 +24269,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentExamineUserNameBytes();
 
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The executeDepartmentExamineDate.
      */
     java.lang.String getExecuteDepartmentExamineDate();
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The bytes for executeDepartmentExamineDate.
      */
@@ -19717,11 +24289,19 @@ public final class MedicalRecordOutpatientObserve {
         getExecuteDepartmentExamineDateBytes();
 
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The adviceStatus.
      */
     java.lang.String getAdviceStatus();
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The bytes for adviceStatus.
      */
@@ -19729,11 +24309,19 @@ public final class MedicalRecordOutpatientObserve {
         getAdviceStatusBytes();
 
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The cancelAdviceSignature.
      */
     java.lang.String getCancelAdviceSignature();
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The bytes for cancelAdviceSignature.
      */
@@ -19741,11 +24329,19 @@ public final class MedicalRecordOutpatientObserve {
         getCancelAdviceSignatureBytes();
 
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The cancelAdviceDate.
      */
     java.lang.String getCancelAdviceDate();
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The bytes for cancelAdviceDate.
      */
@@ -19753,11 +24349,19 @@ public final class MedicalRecordOutpatientObserve {
         getCancelAdviceDateBytes();
 
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The electronicNumber.
      */
     java.lang.String getElectronicNumber();
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The bytes for electronicNumber.
      */
@@ -19765,11 +24369,19 @@ public final class MedicalRecordOutpatientObserve {
         getElectronicNumberBytes();
 
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The responsibleName.
      */
     java.lang.String getResponsibleName();
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The bytes for responsibleName.
      */
@@ -19777,11 +24389,19 @@ public final class MedicalRecordOutpatientObserve {
         getResponsibleNameBytes();
 
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The rescueStartDate.
      */
     java.lang.String getRescueStartDate();
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The bytes for rescueStartDate.
      */
@@ -19789,11 +24409,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueStartDateBytes();
 
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The rescueEndDate.
      */
     java.lang.String getRescueEndDate();
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The bytes for rescueEndDate.
      */
@@ -19801,11 +24429,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueEndDateBytes();
 
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The operationName.
      */
     java.lang.String getOperationName();
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The bytes for operationName.
      */
@@ -19813,11 +24449,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationNameBytes();
 
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The operationCode.
      */
     java.lang.String getOperationCode();
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The bytes for operationCode.
      */
@@ -19825,11 +24469,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationCodeBytes();
 
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The operationPositionName.
      */
     java.lang.String getOperationPositionName();
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The bytes for operationPositionName.
      */
@@ -19837,11 +24489,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationPositionNameBytes();
 
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The interventionalMaterialsName.
      */
     java.lang.String getInterventionalMaterialsName();
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The bytes for interventionalMaterialsName.
      */
@@ -19849,11 +24509,19 @@ public final class MedicalRecordOutpatientObserve {
         getInterventionalMaterialsNameBytes();
 
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The operationCount.
      */
     java.lang.String getOperationCount();
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The bytes for operationCount.
      */
@@ -19861,11 +24529,19 @@ public final class MedicalRecordOutpatientObserve {
         getOperationCountBytes();
 
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The recordDate.
      */
     java.lang.String getRecordDate();
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The bytes for recordDate.
      */
@@ -19873,11 +24549,19 @@ public final class MedicalRecordOutpatientObserve {
         getRecordDateBytes();
 
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The note.
      */
     java.lang.String getNote();
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The bytes for note.
      */
@@ -19885,11 +24569,19 @@ public final class MedicalRecordOutpatientObserve {
         getNoteBytes();
 
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The technicalPositionCode.
      */
     java.lang.String getTechnicalPositionCode();
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The bytes for technicalPositionCode.
      */
@@ -19897,11 +24589,19 @@ public final class MedicalRecordOutpatientObserve {
         getTechnicalPositionCodeBytes();
 
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The userDestination.
      */
     java.lang.String getUserDestination();
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The bytes for userDestination.
      */
@@ -19909,11 +24609,19 @@ public final class MedicalRecordOutpatientObserve {
         getUserDestinationBytes();
 
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The personnel.
      */
     java.lang.String getPersonnel();
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The bytes for personnel.
      */
@@ -19921,11 +24629,19 @@ public final class MedicalRecordOutpatientObserve {
         getPersonnelBytes();
 
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The allergicContent.
      */
     java.lang.String getAllergicContent();
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The bytes for allergicContent.
      */
@@ -19933,11 +24649,19 @@ public final class MedicalRecordOutpatientObserve {
         getAllergicContentBytes();
 
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The medicalHistory.
      */
     java.lang.String getMedicalHistory();
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The bytes for medicalHistory.
      */
@@ -19945,11 +24669,19 @@ public final class MedicalRecordOutpatientObserve {
         getMedicalHistoryBytes();
 
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The pastHistory.
      */
     java.lang.String getPastHistory();
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The bytes for pastHistory.
      */
@@ -19957,11 +24689,19 @@ public final class MedicalRecordOutpatientObserve {
         getPastHistoryBytes();
 
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The physicalExamination.
      */
     java.lang.String getPhysicalExamination();
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The bytes for physicalExamination.
      */
@@ -19969,11 +24709,19 @@ public final class MedicalRecordOutpatientObserve {
         getPhysicalExaminationBytes();
 
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The observations.
      */
     java.lang.String getObservations();
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The bytes for observations.
      */
@@ -19981,11 +24729,19 @@ public final class MedicalRecordOutpatientObserve {
         getObservationsBytes();
 
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The auxiliaryInspectionResult.
      */
     java.lang.String getAuxiliaryInspectionResult();
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The bytes for auxiliaryInspectionResult.
      */
@@ -19993,11 +24749,19 @@ public final class MedicalRecordOutpatientObserve {
         getAuxiliaryInspectionResultBytes();
 
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The diseaseRecord.
      */
     java.lang.String getDiseaseRecord();
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The bytes for diseaseRecord.
      */
@@ -20005,11 +24769,19 @@ public final class MedicalRecordOutpatientObserve {
         getDiseaseRecordBytes();
 
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The rescueRecords.
      */
     java.lang.String getRescueRecords();
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The bytes for rescueRecords.
      */
@@ -20017,11 +24789,19 @@ public final class MedicalRecordOutpatientObserve {
         getRescueRecordsBytes();
 
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The operationMethod.
      */
     java.lang.String getOperationMethod();
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The bytes for operationMethod.
      */
@@ -20123,6 +24903,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -20135,6 +24919,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The outpatientNumber.
      */
@@ -20152,6 +24940,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *门急诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 2;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -20174,6 +24966,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalDepartmentName_ = "";
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The medicalDepartmentName.
      */
@@ -20191,6 +24987,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 3;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -20212,6 +25012,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int MEDICALDEPARTMENTID_FIELD_NUMBER = 4;
     private int medicalDepartmentId_ = 0;
     /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
      * <code>int32 medicalDepartmentId = 4;</code>
      * @return The medicalDepartmentId.
      */
@@ -20224,6 +25028,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userName_ = "";
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The userName.
      */
@@ -20241,6 +25049,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
      * <code>string userName = 5;</code>
      * @return The bytes for userName.
      */
@@ -20262,6 +25074,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int USERID_FIELD_NUMBER = 6;
     private int userId_ = 0;
     /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
      * <code>int32 userId = 6;</code>
      * @return The userId.
      */
@@ -20274,6 +25090,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sex_ = "";
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The sex.
      */
@@ -20291,6 +25111,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *性别代码 GB/T2261.1
+     * </pre>
+     *
      * <code>string sex = 7;</code>
      * @return The bytes for sex.
      */
@@ -20313,6 +25137,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The birthday.
      */
@@ -20330,6 +25158,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *出生日期
+     * </pre>
+     *
      * <code>string birthday = 8;</code>
      * @return The bytes for birthday.
      */
@@ -20352,6 +25184,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object ageYear_ = "";
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The ageYear.
      */
@@ -20369,6 +25205,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *年龄(岁)
+     * </pre>
+     *
      * <code>string ageYear = 9;</code>
      * @return The bytes for ageYear.
      */
@@ -20391,6 +25231,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object ageMonth_ = "";
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The ageMonth.
      */
@@ -20408,6 +25252,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *年龄(月)
+     * </pre>
+     *
      * <code>string ageMonth = 10;</code>
      * @return The bytes for ageMonth.
      */
@@ -20429,6 +25277,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ISALLERGIC_FIELD_NUMBER = 11;
     private int isAllergic_ = 0;
     /**
+     * <pre>
+     *过敏史标志
+     * </pre>
+     *
      * <code>int32 isAllergic = 11;</code>
      * @return The isAllergic.
      */
@@ -20441,6 +25293,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisDate_ = "";
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The diagnosisDate.
      */
@@ -20458,6 +25314,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 12;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -20479,6 +25339,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ISFIRST_FIELD_NUMBER = 13;
     private int isFirst_ = 0;
     /**
+     * <pre>
+     *初诊标志代码 1 初诊 2 复诊
+     * </pre>
+     *
      * <code>int32 isFirst = 13;</code>
      * @return The isFirst.
      */
@@ -20491,6 +25355,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object observeDate_ = "";
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The observeDate.
      */
@@ -20508,6 +25376,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *收入观察室日期时间
+     * </pre>
+     *
      * <code>string observeDate = 14;</code>
      * @return The bytes for observeDate.
      */
@@ -20530,6 +25402,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object appeal_ = "";
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The appeal.
      */
@@ -20547,6 +25423,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *主诉
+     * </pre>
+     *
      * <code>string appeal = 15;</code>
      * @return The bytes for appeal.
      */
@@ -20569,6 +25449,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The medicalOrganizationCode.
      */
@@ -20586,6 +25470,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医疗机构组织机构代码
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 16;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -20608,6 +25496,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object auxiliaryInspectionItems_ = "";
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The auxiliaryInspectionItems.
      */
@@ -20625,6 +25517,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辅助检查项目
+     * </pre>
+     *
      * <code>string auxiliaryInspectionItems = 17;</code>
      * @return The bytes for auxiliaryInspectionItems.
      */
@@ -20647,6 +25543,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstWesternMedicineCode_ = "";
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The firstWesternMedicineCode.
      */
@@ -20664,6 +25564,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string firstWesternMedicineCode = 18;</code>
      * @return The bytes for firstWesternMedicineCode.
      */
@@ -20686,6 +25590,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstWesternMedicineName_ = "";
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The firstWesternMedicineName.
      */
@@ -20703,6 +25611,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-西医诊断名称
+     * </pre>
+     *
      * <code>string firstWesternMedicineName = 19;</code>
      * @return The bytes for firstWesternMedicineName.
      */
@@ -20725,6 +25637,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcDiseaseCode_ = "";
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The firstTmcDiseaseCode.
      */
@@ -20742,6 +25658,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcDiseaseCode = 20;</code>
      * @return The bytes for firstTmcDiseaseCode.
      */
@@ -20764,6 +25684,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcDiseaseName_ = "";
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The firstTmcDiseaseName.
      */
@@ -20781,6 +25705,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医病名名称
+     * </pre>
+     *
      * <code>string firstTmcDiseaseName = 21;</code>
      * @return The bytes for firstTmcDiseaseName.
      */
@@ -20803,6 +25731,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcSymptomsCode_ = "";
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The firstTmcSymptomsCode.
      */
@@ -20820,6 +25752,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string firstTmcSymptomsCode = 22;</code>
      * @return The bytes for firstTmcSymptomsCode.
      */
@@ -20842,6 +25778,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object firstTmcSymptomsName_ = "";
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The firstTmcSymptomsName.
      */
@@ -20859,6 +25799,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *初步诊断-中医症候名称
+     * </pre>
+     *
      * <code>string firstTmcSymptomsName = 23;</code>
      * @return The bytes for firstTmcSymptomsName.
      */
@@ -20881,6 +25825,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object evidence_ = "";
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The evidence.
      */
@@ -20898,6 +25846,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辨证依据
+     * </pre>
+     *
      * <code>string evidence = 24;</code>
      * @return The bytes for evidence.
      */
@@ -20920,6 +25872,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object method_ = "";
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The method.
      */
@@ -20937,6 +25893,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *治则治法 GBT/16751.3
+     * </pre>
+     *
      * <code>string method = 25;</code>
      * @return The bytes for method.
      */
@@ -20959,6 +25919,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceCode_ = "";
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The projectAdviceCode.
      */
@@ -20976,6 +25940,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱项目类型代码CV06.00.229
+     * </pre>
+     *
      * <code>string projectAdviceCode = 26;</code>
      * @return The bytes for projectAdviceCode.
      */
@@ -20998,6 +25966,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceContent_ = "";
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The projectAdviceContent.
      */
@@ -21015,6 +25987,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱项目内容
+     * </pre>
+     *
      * <code>string projectAdviceContent = 27;</code>
      * @return The bytes for projectAdviceContent.
      */
@@ -21037,6 +26013,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object projectAdviceRemark_ = "";
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The projectAdviceRemark.
      */
@@ -21054,6 +26034,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱备注信息
+     * </pre>
+     *
      * <code>string projectAdviceRemark = 28;</code>
      * @return The bytes for projectAdviceRemark.
      */
@@ -21076,6 +26060,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentName_ = "";
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The adviceDepartmentName.
      */
@@ -21093,6 +26081,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立科室
+     * </pre>
+     *
      * <code>string adviceDepartmentName = 29;</code>
      * @return The bytes for adviceDepartmentName.
      */
@@ -21115,6 +26107,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentUserName_ = "";
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The adviceDepartmentUserName.
      */
@@ -21132,6 +26128,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentUserName = 30;</code>
      * @return The bytes for adviceDepartmentUserName.
      */
@@ -21154,6 +26154,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentDate_ = "";
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The adviceDepartmentDate.
      */
@@ -21171,6 +26175,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱开立日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentDate = 31;</code>
      * @return The bytes for adviceDepartmentDate.
      */
@@ -21193,6 +26201,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentExamineUserName_ = "";
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The adviceDepartmentExamineUserName.
      */
@@ -21210,6 +26222,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱审核者签名
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineUserName = 32;</code>
      * @return The bytes for adviceDepartmentExamineUserName.
      */
@@ -21232,6 +26248,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceDepartmentExamineDate_ = "";
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The adviceDepartmentExamineDate.
      */
@@ -21249,6 +26269,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱审核日期时间
+     * </pre>
+     *
      * <code>string adviceDepartmentExamineDate = 33;</code>
      * @return The bytes for adviceDepartmentExamineDate.
      */
@@ -21271,6 +26295,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentName_ = "";
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The executeDepartmentName.
      */
@@ -21288,6 +26316,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行科室
+     * </pre>
+     *
      * <code>string executeDepartmentName = 34;</code>
      * @return The bytes for executeDepartmentName.
      */
@@ -21310,6 +26342,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentExamineUserName_ = "";
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The executeDepartmentExamineUserName.
      */
@@ -21327,6 +26363,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行者签名
+     * </pre>
+     *
      * <code>string executeDepartmentExamineUserName = 35;</code>
      * @return The bytes for executeDepartmentExamineUserName.
      */
@@ -21349,6 +26389,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object executeDepartmentExamineDate_ = "";
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The executeDepartmentExamineDate.
      */
@@ -21366,6 +26410,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行日期时间
+     * </pre>
+     *
      * <code>string executeDepartmentExamineDate = 36;</code>
      * @return The bytes for executeDepartmentExamineDate.
      */
@@ -21388,6 +26436,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object adviceStatus_ = "";
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The adviceStatus.
      */
@@ -21405,6 +26457,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱执行状态
+     * </pre>
+     *
      * <code>string adviceStatus = 37;</code>
      * @return The bytes for adviceStatus.
      */
@@ -21427,6 +26483,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object cancelAdviceSignature_ = "";
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The cancelAdviceSignature.
      */
@@ -21444,6 +26504,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *取消医嘱者签名
+     * </pre>
+     *
      * <code>string cancelAdviceSignature = 38;</code>
      * @return The bytes for cancelAdviceSignature.
      */
@@ -21466,6 +26530,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object cancelAdviceDate_ = "";
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The cancelAdviceDate.
      */
@@ -21483,6 +26551,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医嘱取消日期时间
+     * </pre>
+     *
      * <code>string cancelAdviceDate = 39;</code>
      * @return The bytes for cancelAdviceDate.
      */
@@ -21505,6 +26577,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object electronicNumber_ = "";
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The electronicNumber.
      */
@@ -21522,6 +26598,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *电子申请单编号
+     * </pre>
+     *
      * <code>string electronicNumber = 40;</code>
      * @return The bytes for electronicNumber.
      */
@@ -21544,6 +26624,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object responsibleName_ = "";
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The responsibleName.
      */
@@ -21561,6 +26645,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *医师签名
+     * </pre>
+     *
      * <code>string responsibleName = 41;</code>
      * @return The bytes for responsibleName.
      */
@@ -21583,6 +26671,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueStartDate_ = "";
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The rescueStartDate.
      */
@@ -21600,6 +26692,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救开始日期时间
+     * </pre>
+     *
      * <code>string rescueStartDate = 42;</code>
      * @return The bytes for rescueStartDate.
      */
@@ -21622,6 +26718,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueEndDate_ = "";
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The rescueEndDate.
      */
@@ -21639,6 +26739,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救结束日期时间
+     * </pre>
+     *
      * <code>string rescueEndDate = 43;</code>
      * @return The bytes for rescueEndDate.
      */
@@ -21661,6 +26765,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationName_ = "";
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The operationName.
      */
@@ -21678,6 +26786,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作名称 按照ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationName = 44;</code>
      * @return The bytes for operationName.
      */
@@ -21700,6 +26812,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCode_ = "";
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The operationCode.
      */
@@ -21717,6 +26833,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 45;</code>
      * @return The bytes for operationCode.
      */
@@ -21739,6 +26859,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationPositionName_ = "";
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The operationPositionName.
      */
@@ -21756,6 +26880,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作目标部位名称
+     * </pre>
+     *
      * <code>string operationPositionName = 46;</code>
      * @return The bytes for operationPositionName.
      */
@@ -21778,6 +26906,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object interventionalMaterialsName_ = "";
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The interventionalMaterialsName.
      */
@@ -21795,6 +26927,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *介入物名称
+     * </pre>
+     *
      * <code>string interventionalMaterialsName = 47;</code>
      * @return The bytes for interventionalMaterialsName.
      */
@@ -21817,6 +26953,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCount_ = "";
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The operationCount.
      */
@@ -21834,6 +26974,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作次数
+     * </pre>
+     *
      * <code>string operationCount = 48;</code>
      * @return The bytes for operationCount.
      */
@@ -21856,6 +27000,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object recordDate_ = "";
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The recordDate.
      */
@@ -21873,6 +27021,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *记录日期时间
+     * </pre>
+     *
      * <code>string recordDate = 49;</code>
      * @return The bytes for recordDate.
      */
@@ -21895,6 +27047,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object note_ = "";
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The note.
      */
@@ -21912,6 +27068,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *注意事项
+     * </pre>
+     *
      * <code>string note = 50;</code>
      * @return The bytes for note.
      */
@@ -21934,6 +27094,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object technicalPositionCode_ = "";
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The technicalPositionCode.
      */
@@ -21951,6 +27115,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *专业技术职务类别代码 CV08.30.005
+     * </pre>
+     *
      * <code>string technicalPositionCode = 51;</code>
      * @return The bytes for technicalPositionCode.
      */
@@ -21973,6 +27141,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userDestination_ = "";
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The userDestination.
      */
@@ -21990,6 +27162,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *患者去向代码
+     * </pre>
+     *
      * <code>string userDestination = 52;</code>
      * @return The bytes for userDestination.
      */
@@ -22012,6 +27188,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object personnel_ = "";
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The personnel.
      */
@@ -22029,6 +27209,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *参与抢救人员名单
+     * </pre>
+     *
      * <code>string personnel = 53;</code>
      * @return The bytes for personnel.
      */
@@ -22051,6 +27235,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object allergicContent_ = "";
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The allergicContent.
      */
@@ -22068,6 +27256,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *过敏史
+     * </pre>
+     *
      * <code>string allergicContent = 54;</code>
      * @return The bytes for allergicContent.
      */
@@ -22090,6 +27282,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalHistory_ = "";
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The medicalHistory.
      */
@@ -22107,6 +27303,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *现病史
+     * </pre>
+     *
      * <code>string medicalHistory = 55;</code>
      * @return The bytes for medicalHistory.
      */
@@ -22129,6 +27329,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object pastHistory_ = "";
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The pastHistory.
      */
@@ -22146,6 +27350,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *既往史
+     * </pre>
+     *
      * <code>string pastHistory = 56;</code>
      * @return The bytes for pastHistory.
      */
@@ -22168,6 +27376,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object physicalExamination_ = "";
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The physicalExamination.
      */
@@ -22185,6 +27397,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *体格检查
+     * </pre>
+     *
      * <code>string physicalExamination = 57;</code>
      * @return The bytes for physicalExamination.
      */
@@ -22207,6 +27423,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object observations_ = "";
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The observations.
      */
@@ -22224,6 +27444,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *中医"四诊"观察结果
+     * </pre>
+     *
      * <code>string observations = 58;</code>
      * @return The bytes for observations.
      */
@@ -22246,6 +27470,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object auxiliaryInspectionResult_ = "";
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The auxiliaryInspectionResult.
      */
@@ -22263,6 +27491,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *辅助检查结果
+     * </pre>
+     *
      * <code>string auxiliaryInspectionResult = 59;</code>
      * @return The bytes for auxiliaryInspectionResult.
      */
@@ -22285,6 +27517,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diseaseRecord_ = "";
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The diseaseRecord.
      */
@@ -22302,6 +27538,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *急诊留观病程记录
+     * </pre>
+     *
      * <code>string diseaseRecord = 60;</code>
      * @return The bytes for diseaseRecord.
      */
@@ -22324,6 +27564,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rescueRecords_ = "";
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The rescueRecords.
      */
@@ -22341,6 +27585,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *抢救记录
+     * </pre>
+     *
      * <code>string rescueRecords = 61;</code>
      * @return The bytes for rescueRecords.
      */
@@ -22363,6 +27611,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationMethod_ = "";
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The operationMethod.
      */
@@ -22380,6 +27632,10 @@ public final class MedicalRecordOutpatientObserve {
       }
     }
     /**
+     * <pre>
+     *手术及操作方法
+     * </pre>
+     *
      * <code>string operationMethod = 62;</code>
      * @return The bytes for operationMethod.
      */
@@ -24193,6 +29449,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -24201,6 +29461,10 @@ public final class MedicalRecordOutpatientObserve {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -24213,6 +29477,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -24225,6 +29493,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @return The outpatientNumber.
        */
@@ -24241,6 +29513,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -24258,6 +29534,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -24271,6 +29551,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @return This builder for chaining.
        */
@@ -24281,6 +29565,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *门急诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 2;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -24297,6 +29585,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalDepartmentName_ = "";
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @return The medicalDepartmentName.
        */
@@ -24313,6 +29605,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @return The bytes for medicalDepartmentName.
        */
@@ -24330,6 +29626,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @param value The medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -24343,6 +29643,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @return This builder for chaining.
        */
@@ -24353,6 +29657,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 3;</code>
        * @param value The bytes for medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -24369,6 +29677,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int medicalDepartmentId_ ;
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 4;</code>
        * @return The medicalDepartmentId.
        */
@@ -24377,6 +29689,10 @@ public final class MedicalRecordOutpatientObserve {
         return medicalDepartmentId_;
       }
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 4;</code>
        * @param value The medicalDepartmentId to set.
        * @return This builder for chaining.
@@ -24389,6 +29705,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
        * <code>int32 medicalDepartmentId = 4;</code>
        * @return This builder for chaining.
        */
@@ -24401,6 +29721,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object userName_ = "";
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @return The userName.
        */
@@ -24417,6 +29741,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @return The bytes for userName.
        */
@@ -24434,6 +29762,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @param value The userName to set.
        * @return This builder for chaining.
@@ -24447,6 +29779,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @return This builder for chaining.
        */
@@ -24457,6 +29793,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
        * <code>string userName = 5;</code>
        * @param value The bytes for userName to set.
        * @return This builder for chaining.
@@ -24473,6 +29813,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int userId_ ;
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 6;</code>
        * @return The userId.
        */
@@ -24481,6 +29825,10 @@ public final class MedicalRecordOutpatientObserve {
         return userId_;
       }
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 6;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
@@ -24493,6 +29841,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
        * <code>int32 userId = 6;</code>
        * @return This builder for chaining.
        */
@@ -24505,6 +29857,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object sex_ = "";
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @return The sex.
        */
@@ -24521,6 +29877,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @return The bytes for sex.
        */
@@ -24538,6 +29898,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @param value The sex to set.
        * @return This builder for chaining.
@@ -24551,6 +29915,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @return This builder for chaining.
        */
@@ -24561,6 +29929,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *性别代码 GB/T2261.1
+       * </pre>
+       *
        * <code>string sex = 7;</code>
        * @param value The bytes for sex to set.
        * @return This builder for chaining.
@@ -24577,6 +29949,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object birthday_ = "";
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return The birthday.
        */
@@ -24593,6 +29969,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return The bytes for birthday.
        */
@@ -24610,6 +29990,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
@@ -24623,6 +30007,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @return This builder for chaining.
        */
@@ -24633,6 +30021,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *出生日期
+       * </pre>
+       *
        * <code>string birthday = 8;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
@@ -24649,6 +30041,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object ageYear_ = "";
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @return The ageYear.
        */
@@ -24665,6 +30061,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @return The bytes for ageYear.
        */
@@ -24682,6 +30082,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @param value The ageYear to set.
        * @return This builder for chaining.
@@ -24695,6 +30099,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @return This builder for chaining.
        */
@@ -24705,6 +30113,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(岁)
+       * </pre>
+       *
        * <code>string ageYear = 9;</code>
        * @param value The bytes for ageYear to set.
        * @return This builder for chaining.
@@ -24721,6 +30133,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object ageMonth_ = "";
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @return The ageMonth.
        */
@@ -24737,6 +30153,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @return The bytes for ageMonth.
        */
@@ -24754,6 +30174,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @param value The ageMonth to set.
        * @return This builder for chaining.
@@ -24767,6 +30191,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @return This builder for chaining.
        */
@@ -24777,6 +30205,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *年龄(月)
+       * </pre>
+       *
        * <code>string ageMonth = 10;</code>
        * @param value The bytes for ageMonth to set.
        * @return This builder for chaining.
@@ -24793,6 +30225,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int isAllergic_ ;
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 11;</code>
        * @return The isAllergic.
        */
@@ -24801,6 +30237,10 @@ public final class MedicalRecordOutpatientObserve {
         return isAllergic_;
       }
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 11;</code>
        * @param value The isAllergic to set.
        * @return This builder for chaining.
@@ -24813,6 +30253,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史标志
+       * </pre>
+       *
        * <code>int32 isAllergic = 11;</code>
        * @return This builder for chaining.
        */
@@ -24825,6 +30269,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object diagnosisDate_ = "";
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @return The diagnosisDate.
        */
@@ -24841,6 +30289,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @return The bytes for diagnosisDate.
        */
@@ -24858,6 +30310,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @param value The diagnosisDate to set.
        * @return This builder for chaining.
@@ -24871,6 +30327,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @return This builder for chaining.
        */
@@ -24881,6 +30341,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 12;</code>
        * @param value The bytes for diagnosisDate to set.
        * @return This builder for chaining.
@@ -24897,6 +30361,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int isFirst_ ;
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 13;</code>
        * @return The isFirst.
        */
@@ -24905,6 +30373,10 @@ public final class MedicalRecordOutpatientObserve {
         return isFirst_;
       }
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 13;</code>
        * @param value The isFirst to set.
        * @return This builder for chaining.
@@ -24917,6 +30389,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初诊标志代码 1 初诊 2 复诊
+       * </pre>
+       *
        * <code>int32 isFirst = 13;</code>
        * @return This builder for chaining.
        */
@@ -24929,6 +30405,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object observeDate_ = "";
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @return The observeDate.
        */
@@ -24945,6 +30425,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @return The bytes for observeDate.
        */
@@ -24962,6 +30446,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @param value The observeDate to set.
        * @return This builder for chaining.
@@ -24975,6 +30463,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @return This builder for chaining.
        */
@@ -24985,6 +30477,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *收入观察室日期时间
+       * </pre>
+       *
        * <code>string observeDate = 14;</code>
        * @param value The bytes for observeDate to set.
        * @return This builder for chaining.
@@ -25001,6 +30497,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object appeal_ = "";
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @return The appeal.
        */
@@ -25017,6 +30517,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @return The bytes for appeal.
        */
@@ -25034,6 +30538,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @param value The appeal to set.
        * @return This builder for chaining.
@@ -25047,6 +30555,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @return This builder for chaining.
        */
@@ -25057,6 +30569,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主诉
+       * </pre>
+       *
        * <code>string appeal = 15;</code>
        * @param value The bytes for appeal to set.
        * @return This builder for chaining.
@@ -25073,6 +30589,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @return The medicalOrganizationCode.
        */
@@ -25089,6 +30609,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -25106,6 +30630,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -25119,6 +30647,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @return This builder for chaining.
        */
@@ -25129,6 +30661,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 16;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -25145,6 +30681,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object auxiliaryInspectionItems_ = "";
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @return The auxiliaryInspectionItems.
        */
@@ -25161,6 +30701,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @return The bytes for auxiliaryInspectionItems.
        */
@@ -25178,6 +30722,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @param value The auxiliaryInspectionItems to set.
        * @return This builder for chaining.
@@ -25191,6 +30739,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @return This builder for chaining.
        */
@@ -25201,6 +30753,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查项目
+       * </pre>
+       *
        * <code>string auxiliaryInspectionItems = 17;</code>
        * @param value The bytes for auxiliaryInspectionItems to set.
        * @return This builder for chaining.
@@ -25217,6 +30773,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstWesternMedicineCode_ = "";
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @return The firstWesternMedicineCode.
        */
@@ -25233,6 +30793,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @return The bytes for firstWesternMedicineCode.
        */
@@ -25250,6 +30814,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @param value The firstWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -25263,6 +30831,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @return This builder for chaining.
        */
@@ -25273,6 +30845,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string firstWesternMedicineCode = 18;</code>
        * @param value The bytes for firstWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -25289,6 +30865,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstWesternMedicineName_ = "";
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @return The firstWesternMedicineName.
        */
@@ -25305,6 +30885,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @return The bytes for firstWesternMedicineName.
        */
@@ -25322,6 +30906,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @param value The firstWesternMedicineName to set.
        * @return This builder for chaining.
@@ -25335,6 +30923,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @return This builder for chaining.
        */
@@ -25345,6 +30937,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-西医诊断名称
+       * </pre>
+       *
        * <code>string firstWesternMedicineName = 19;</code>
        * @param value The bytes for firstWesternMedicineName to set.
        * @return This builder for chaining.
@@ -25361,6 +30957,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcDiseaseCode_ = "";
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @return The firstTmcDiseaseCode.
        */
@@ -25377,6 +30977,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @return The bytes for firstTmcDiseaseCode.
        */
@@ -25394,6 +30998,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @param value The firstTmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -25407,6 +31015,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @return This builder for chaining.
        */
@@ -25417,6 +31029,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcDiseaseCode = 20;</code>
        * @param value The bytes for firstTmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -25433,6 +31049,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcDiseaseName_ = "";
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @return The firstTmcDiseaseName.
        */
@@ -25449,6 +31069,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @return The bytes for firstTmcDiseaseName.
        */
@@ -25466,6 +31090,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @param value The firstTmcDiseaseName to set.
        * @return This builder for chaining.
@@ -25479,6 +31107,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @return This builder for chaining.
        */
@@ -25489,6 +31121,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医病名名称
+       * </pre>
+       *
        * <code>string firstTmcDiseaseName = 21;</code>
        * @param value The bytes for firstTmcDiseaseName to set.
        * @return This builder for chaining.
@@ -25505,6 +31141,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcSymptomsCode_ = "";
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @return The firstTmcSymptomsCode.
        */
@@ -25521,6 +31161,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @return The bytes for firstTmcSymptomsCode.
        */
@@ -25538,6 +31182,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @param value The firstTmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -25551,6 +31199,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @return This builder for chaining.
        */
@@ -25561,6 +31213,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string firstTmcSymptomsCode = 22;</code>
        * @param value The bytes for firstTmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -25577,6 +31233,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object firstTmcSymptomsName_ = "";
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @return The firstTmcSymptomsName.
        */
@@ -25593,6 +31253,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @return The bytes for firstTmcSymptomsName.
        */
@@ -25610,6 +31274,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @param value The firstTmcSymptomsName to set.
        * @return This builder for chaining.
@@ -25623,6 +31291,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @return This builder for chaining.
        */
@@ -25633,6 +31305,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *初步诊断-中医症候名称
+       * </pre>
+       *
        * <code>string firstTmcSymptomsName = 23;</code>
        * @param value The bytes for firstTmcSymptomsName to set.
        * @return This builder for chaining.
@@ -25649,6 +31325,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object evidence_ = "";
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @return The evidence.
        */
@@ -25665,6 +31345,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @return The bytes for evidence.
        */
@@ -25682,6 +31366,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @param value The evidence to set.
        * @return This builder for chaining.
@@ -25695,6 +31383,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @return This builder for chaining.
        */
@@ -25705,6 +31397,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辨证依据
+       * </pre>
+       *
        * <code>string evidence = 24;</code>
        * @param value The bytes for evidence to set.
        * @return This builder for chaining.
@@ -25721,6 +31417,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object method_ = "";
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @return The method.
        */
@@ -25737,6 +31437,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @return The bytes for method.
        */
@@ -25754,6 +31458,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @param value The method to set.
        * @return This builder for chaining.
@@ -25767,6 +31475,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @return This builder for chaining.
        */
@@ -25777,6 +31489,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *治则治法 GBT/16751.3
+       * </pre>
+       *
        * <code>string method = 25;</code>
        * @param value The bytes for method to set.
        * @return This builder for chaining.
@@ -25793,6 +31509,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceCode_ = "";
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @return The projectAdviceCode.
        */
@@ -25809,6 +31529,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @return The bytes for projectAdviceCode.
        */
@@ -25826,6 +31550,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @param value The projectAdviceCode to set.
        * @return This builder for chaining.
@@ -25839,6 +31567,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @return This builder for chaining.
        */
@@ -25849,6 +31581,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目类型代码CV06.00.229
+       * </pre>
+       *
        * <code>string projectAdviceCode = 26;</code>
        * @param value The bytes for projectAdviceCode to set.
        * @return This builder for chaining.
@@ -25865,6 +31601,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceContent_ = "";
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @return The projectAdviceContent.
        */
@@ -25881,6 +31621,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @return The bytes for projectAdviceContent.
        */
@@ -25898,6 +31642,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @param value The projectAdviceContent to set.
        * @return This builder for chaining.
@@ -25911,6 +31659,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @return This builder for chaining.
        */
@@ -25921,6 +31673,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱项目内容
+       * </pre>
+       *
        * <code>string projectAdviceContent = 27;</code>
        * @param value The bytes for projectAdviceContent to set.
        * @return This builder for chaining.
@@ -25937,6 +31693,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object projectAdviceRemark_ = "";
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @return The projectAdviceRemark.
        */
@@ -25953,6 +31713,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @return The bytes for projectAdviceRemark.
        */
@@ -25970,6 +31734,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @param value The projectAdviceRemark to set.
        * @return This builder for chaining.
@@ -25983,6 +31751,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @return This builder for chaining.
        */
@@ -25993,6 +31765,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱备注信息
+       * </pre>
+       *
        * <code>string projectAdviceRemark = 28;</code>
        * @param value The bytes for projectAdviceRemark to set.
        * @return This builder for chaining.
@@ -26009,6 +31785,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentName_ = "";
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @return The adviceDepartmentName.
        */
@@ -26025,6 +31805,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @return The bytes for adviceDepartmentName.
        */
@@ -26042,6 +31826,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @param value The adviceDepartmentName to set.
        * @return This builder for chaining.
@@ -26055,6 +31843,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @return This builder for chaining.
        */
@@ -26065,6 +31857,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立科室
+       * </pre>
+       *
        * <code>string adviceDepartmentName = 29;</code>
        * @param value The bytes for adviceDepartmentName to set.
        * @return This builder for chaining.
@@ -26081,6 +31877,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentUserName_ = "";
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @return The adviceDepartmentUserName.
        */
@@ -26097,6 +31897,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @return The bytes for adviceDepartmentUserName.
        */
@@ -26114,6 +31918,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @param value The adviceDepartmentUserName to set.
        * @return This builder for chaining.
@@ -26127,6 +31935,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @return This builder for chaining.
        */
@@ -26137,6 +31949,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentUserName = 30;</code>
        * @param value The bytes for adviceDepartmentUserName to set.
        * @return This builder for chaining.
@@ -26153,6 +31969,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentDate_ = "";
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @return The adviceDepartmentDate.
        */
@@ -26169,6 +31989,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @return The bytes for adviceDepartmentDate.
        */
@@ -26186,6 +32010,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @param value The adviceDepartmentDate to set.
        * @return This builder for chaining.
@@ -26199,6 +32027,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @return This builder for chaining.
        */
@@ -26209,6 +32041,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱开立日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentDate = 31;</code>
        * @param value The bytes for adviceDepartmentDate to set.
        * @return This builder for chaining.
@@ -26225,6 +32061,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentExamineUserName_ = "";
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @return The adviceDepartmentExamineUserName.
        */
@@ -26241,6 +32081,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @return The bytes for adviceDepartmentExamineUserName.
        */
@@ -26258,6 +32102,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @param value The adviceDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -26271,6 +32119,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @return This builder for chaining.
        */
@@ -26281,6 +32133,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核者签名
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineUserName = 32;</code>
        * @param value The bytes for adviceDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -26297,6 +32153,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceDepartmentExamineDate_ = "";
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @return The adviceDepartmentExamineDate.
        */
@@ -26313,6 +32173,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @return The bytes for adviceDepartmentExamineDate.
        */
@@ -26330,6 +32194,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @param value The adviceDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -26343,6 +32211,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @return This builder for chaining.
        */
@@ -26353,6 +32225,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱审核日期时间
+       * </pre>
+       *
        * <code>string adviceDepartmentExamineDate = 33;</code>
        * @param value The bytes for adviceDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -26369,6 +32245,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentName_ = "";
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @return The executeDepartmentName.
        */
@@ -26385,6 +32265,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @return The bytes for executeDepartmentName.
        */
@@ -26402,6 +32286,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @param value The executeDepartmentName to set.
        * @return This builder for chaining.
@@ -26415,6 +32303,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @return This builder for chaining.
        */
@@ -26425,6 +32317,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行科室
+       * </pre>
+       *
        * <code>string executeDepartmentName = 34;</code>
        * @param value The bytes for executeDepartmentName to set.
        * @return This builder for chaining.
@@ -26441,6 +32337,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentExamineUserName_ = "";
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @return The executeDepartmentExamineUserName.
        */
@@ -26457,6 +32357,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @return The bytes for executeDepartmentExamineUserName.
        */
@@ -26474,6 +32378,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @param value The executeDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -26487,6 +32395,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @return This builder for chaining.
        */
@@ -26497,6 +32409,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行者签名
+       * </pre>
+       *
        * <code>string executeDepartmentExamineUserName = 35;</code>
        * @param value The bytes for executeDepartmentExamineUserName to set.
        * @return This builder for chaining.
@@ -26513,6 +32429,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object executeDepartmentExamineDate_ = "";
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @return The executeDepartmentExamineDate.
        */
@@ -26529,6 +32449,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @return The bytes for executeDepartmentExamineDate.
        */
@@ -26546,6 +32470,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @param value The executeDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -26559,6 +32487,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @return This builder for chaining.
        */
@@ -26569,6 +32501,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行日期时间
+       * </pre>
+       *
        * <code>string executeDepartmentExamineDate = 36;</code>
        * @param value The bytes for executeDepartmentExamineDate to set.
        * @return This builder for chaining.
@@ -26585,6 +32521,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object adviceStatus_ = "";
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @return The adviceStatus.
        */
@@ -26601,6 +32541,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @return The bytes for adviceStatus.
        */
@@ -26618,6 +32562,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @param value The adviceStatus to set.
        * @return This builder for chaining.
@@ -26631,6 +32579,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @return This builder for chaining.
        */
@@ -26641,6 +32593,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱执行状态
+       * </pre>
+       *
        * <code>string adviceStatus = 37;</code>
        * @param value The bytes for adviceStatus to set.
        * @return This builder for chaining.
@@ -26657,6 +32613,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object cancelAdviceSignature_ = "";
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @return The cancelAdviceSignature.
        */
@@ -26673,6 +32633,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @return The bytes for cancelAdviceSignature.
        */
@@ -26690,6 +32654,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @param value The cancelAdviceSignature to set.
        * @return This builder for chaining.
@@ -26703,6 +32671,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @return This builder for chaining.
        */
@@ -26713,6 +32685,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *取消医嘱者签名
+       * </pre>
+       *
        * <code>string cancelAdviceSignature = 38;</code>
        * @param value The bytes for cancelAdviceSignature to set.
        * @return This builder for chaining.
@@ -26729,6 +32705,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object cancelAdviceDate_ = "";
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @return The cancelAdviceDate.
        */
@@ -26745,6 +32725,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @return The bytes for cancelAdviceDate.
        */
@@ -26762,6 +32746,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @param value The cancelAdviceDate to set.
        * @return This builder for chaining.
@@ -26775,6 +32763,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @return This builder for chaining.
        */
@@ -26785,6 +32777,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医嘱取消日期时间
+       * </pre>
+       *
        * <code>string cancelAdviceDate = 39;</code>
        * @param value The bytes for cancelAdviceDate to set.
        * @return This builder for chaining.
@@ -26801,6 +32797,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object electronicNumber_ = "";
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @return The electronicNumber.
        */
@@ -26817,6 +32817,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @return The bytes for electronicNumber.
        */
@@ -26834,6 +32838,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @param value The electronicNumber to set.
        * @return This builder for chaining.
@@ -26847,6 +32855,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @return This builder for chaining.
        */
@@ -26857,6 +32869,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *电子申请单编号
+       * </pre>
+       *
        * <code>string electronicNumber = 40;</code>
        * @param value The bytes for electronicNumber to set.
        * @return This builder for chaining.
@@ -26873,6 +32889,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object responsibleName_ = "";
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @return The responsibleName.
        */
@@ -26889,6 +32909,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @return The bytes for responsibleName.
        */
@@ -26906,6 +32930,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @param value The responsibleName to set.
        * @return This builder for chaining.
@@ -26919,6 +32947,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @return This builder for chaining.
        */
@@ -26929,6 +32961,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *医师签名
+       * </pre>
+       *
        * <code>string responsibleName = 41;</code>
        * @param value The bytes for responsibleName to set.
        * @return This builder for chaining.
@@ -26945,6 +32981,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueStartDate_ = "";
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @return The rescueStartDate.
        */
@@ -26961,6 +33001,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @return The bytes for rescueStartDate.
        */
@@ -26978,6 +33022,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @param value The rescueStartDate to set.
        * @return This builder for chaining.
@@ -26991,6 +33039,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @return This builder for chaining.
        */
@@ -27001,6 +33053,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救开始日期时间
+       * </pre>
+       *
        * <code>string rescueStartDate = 42;</code>
        * @param value The bytes for rescueStartDate to set.
        * @return This builder for chaining.
@@ -27017,6 +33073,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueEndDate_ = "";
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @return The rescueEndDate.
        */
@@ -27033,6 +33093,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @return The bytes for rescueEndDate.
        */
@@ -27050,6 +33114,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @param value The rescueEndDate to set.
        * @return This builder for chaining.
@@ -27063,6 +33131,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @return This builder for chaining.
        */
@@ -27073,6 +33145,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救结束日期时间
+       * </pre>
+       *
        * <code>string rescueEndDate = 43;</code>
        * @param value The bytes for rescueEndDate to set.
        * @return This builder for chaining.
@@ -27089,6 +33165,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationName_ = "";
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @return The operationName.
        */
@@ -27105,6 +33185,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @return The bytes for operationName.
        */
@@ -27122,6 +33206,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @param value The operationName to set.
        * @return This builder for chaining.
@@ -27135,6 +33223,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @return This builder for chaining.
        */
@@ -27145,6 +33237,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作名称 按照ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationName = 44;</code>
        * @param value The bytes for operationName to set.
        * @return This builder for chaining.
@@ -27161,6 +33257,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationCode_ = "";
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @return The operationCode.
        */
@@ -27177,6 +33277,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @return The bytes for operationCode.
        */
@@ -27194,6 +33298,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @param value The operationCode to set.
        * @return This builder for chaining.
@@ -27207,6 +33315,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @return This builder for chaining.
        */
@@ -27217,6 +33329,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 45;</code>
        * @param value The bytes for operationCode to set.
        * @return This builder for chaining.
@@ -27233,6 +33349,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationPositionName_ = "";
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @return The operationPositionName.
        */
@@ -27249,6 +33369,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @return The bytes for operationPositionName.
        */
@@ -27266,6 +33390,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @param value The operationPositionName to set.
        * @return This builder for chaining.
@@ -27279,6 +33407,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @return This builder for chaining.
        */
@@ -27289,6 +33421,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作目标部位名称
+       * </pre>
+       *
        * <code>string operationPositionName = 46;</code>
        * @param value The bytes for operationPositionName to set.
        * @return This builder for chaining.
@@ -27305,6 +33441,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object interventionalMaterialsName_ = "";
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @return The interventionalMaterialsName.
        */
@@ -27321,6 +33461,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @return The bytes for interventionalMaterialsName.
        */
@@ -27338,6 +33482,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @param value The interventionalMaterialsName to set.
        * @return This builder for chaining.
@@ -27351,6 +33499,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @return This builder for chaining.
        */
@@ -27361,6 +33513,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *介入物名称
+       * </pre>
+       *
        * <code>string interventionalMaterialsName = 47;</code>
        * @param value The bytes for interventionalMaterialsName to set.
        * @return This builder for chaining.
@@ -27377,6 +33533,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationCount_ = "";
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @return The operationCount.
        */
@@ -27393,6 +33553,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @return The bytes for operationCount.
        */
@@ -27410,6 +33574,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @param value The operationCount to set.
        * @return This builder for chaining.
@@ -27423,6 +33591,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @return This builder for chaining.
        */
@@ -27433,6 +33605,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作次数
+       * </pre>
+       *
        * <code>string operationCount = 48;</code>
        * @param value The bytes for operationCount to set.
        * @return This builder for chaining.
@@ -27449,6 +33625,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object recordDate_ = "";
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @return The recordDate.
        */
@@ -27465,6 +33645,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @return The bytes for recordDate.
        */
@@ -27482,6 +33666,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @param value The recordDate to set.
        * @return This builder for chaining.
@@ -27495,6 +33683,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @return This builder for chaining.
        */
@@ -27505,6 +33697,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *记录日期时间
+       * </pre>
+       *
        * <code>string recordDate = 49;</code>
        * @param value The bytes for recordDate to set.
        * @return This builder for chaining.
@@ -27521,6 +33717,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object note_ = "";
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @return The note.
        */
@@ -27537,6 +33737,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @return The bytes for note.
        */
@@ -27554,6 +33758,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @param value The note to set.
        * @return This builder for chaining.
@@ -27567,6 +33775,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @return This builder for chaining.
        */
@@ -27577,6 +33789,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *注意事项
+       * </pre>
+       *
        * <code>string note = 50;</code>
        * @param value The bytes for note to set.
        * @return This builder for chaining.
@@ -27593,6 +33809,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object technicalPositionCode_ = "";
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @return The technicalPositionCode.
        */
@@ -27609,6 +33829,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @return The bytes for technicalPositionCode.
        */
@@ -27626,6 +33850,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @param value The technicalPositionCode to set.
        * @return This builder for chaining.
@@ -27639,6 +33867,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @return This builder for chaining.
        */
@@ -27649,6 +33881,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *专业技术职务类别代码 CV08.30.005
+       * </pre>
+       *
        * <code>string technicalPositionCode = 51;</code>
        * @param value The bytes for technicalPositionCode to set.
        * @return This builder for chaining.
@@ -27665,6 +33901,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object userDestination_ = "";
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @return The userDestination.
        */
@@ -27681,6 +33921,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @return The bytes for userDestination.
        */
@@ -27698,6 +33942,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @param value The userDestination to set.
        * @return This builder for chaining.
@@ -27711,6 +33959,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @return This builder for chaining.
        */
@@ -27721,6 +33973,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *患者去向代码
+       * </pre>
+       *
        * <code>string userDestination = 52;</code>
        * @param value The bytes for userDestination to set.
        * @return This builder for chaining.
@@ -27737,6 +33993,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object personnel_ = "";
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @return The personnel.
        */
@@ -27753,6 +34013,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @return The bytes for personnel.
        */
@@ -27770,6 +34034,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @param value The personnel to set.
        * @return This builder for chaining.
@@ -27783,6 +34051,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @return This builder for chaining.
        */
@@ -27793,6 +34065,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *参与抢救人员名单
+       * </pre>
+       *
        * <code>string personnel = 53;</code>
        * @param value The bytes for personnel to set.
        * @return This builder for chaining.
@@ -27809,6 +34085,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object allergicContent_ = "";
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @return The allergicContent.
        */
@@ -27825,6 +34105,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @return The bytes for allergicContent.
        */
@@ -27842,6 +34126,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @param value The allergicContent to set.
        * @return This builder for chaining.
@@ -27855,6 +34143,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @return This builder for chaining.
        */
@@ -27865,6 +34157,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *过敏史
+       * </pre>
+       *
        * <code>string allergicContent = 54;</code>
        * @param value The bytes for allergicContent to set.
        * @return This builder for chaining.
@@ -27881,6 +34177,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object medicalHistory_ = "";
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @return The medicalHistory.
        */
@@ -27897,6 +34197,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @return The bytes for medicalHistory.
        */
@@ -27914,6 +34218,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @param value The medicalHistory to set.
        * @return This builder for chaining.
@@ -27927,6 +34235,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @return This builder for chaining.
        */
@@ -27937,6 +34249,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *现病史
+       * </pre>
+       *
        * <code>string medicalHistory = 55;</code>
        * @param value The bytes for medicalHistory to set.
        * @return This builder for chaining.
@@ -27953,6 +34269,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object pastHistory_ = "";
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @return The pastHistory.
        */
@@ -27969,6 +34289,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @return The bytes for pastHistory.
        */
@@ -27986,6 +34310,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @param value The pastHistory to set.
        * @return This builder for chaining.
@@ -27999,6 +34327,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @return This builder for chaining.
        */
@@ -28009,6 +34341,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *既往史
+       * </pre>
+       *
        * <code>string pastHistory = 56;</code>
        * @param value The bytes for pastHistory to set.
        * @return This builder for chaining.
@@ -28025,6 +34361,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object physicalExamination_ = "";
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @return The physicalExamination.
        */
@@ -28041,6 +34381,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @return The bytes for physicalExamination.
        */
@@ -28058,6 +34402,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @param value The physicalExamination to set.
        * @return This builder for chaining.
@@ -28071,6 +34419,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @return This builder for chaining.
        */
@@ -28081,6 +34433,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *体格检查
+       * </pre>
+       *
        * <code>string physicalExamination = 57;</code>
        * @param value The bytes for physicalExamination to set.
        * @return This builder for chaining.
@@ -28097,6 +34453,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object observations_ = "";
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @return The observations.
        */
@@ -28113,6 +34473,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @return The bytes for observations.
        */
@@ -28130,6 +34494,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @param value The observations to set.
        * @return This builder for chaining.
@@ -28143,6 +34511,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @return This builder for chaining.
        */
@@ -28153,6 +34525,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *中医"四诊"观察结果
+       * </pre>
+       *
        * <code>string observations = 58;</code>
        * @param value The bytes for observations to set.
        * @return This builder for chaining.
@@ -28169,6 +34545,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object auxiliaryInspectionResult_ = "";
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @return The auxiliaryInspectionResult.
        */
@@ -28185,6 +34565,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @return The bytes for auxiliaryInspectionResult.
        */
@@ -28202,6 +34586,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @param value The auxiliaryInspectionResult to set.
        * @return This builder for chaining.
@@ -28215,6 +34603,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @return This builder for chaining.
        */
@@ -28225,6 +34617,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *辅助检查结果
+       * </pre>
+       *
        * <code>string auxiliaryInspectionResult = 59;</code>
        * @param value The bytes for auxiliaryInspectionResult to set.
        * @return This builder for chaining.
@@ -28241,6 +34637,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object diseaseRecord_ = "";
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @return The diseaseRecord.
        */
@@ -28257,6 +34657,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @return The bytes for diseaseRecord.
        */
@@ -28274,6 +34678,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @param value The diseaseRecord to set.
        * @return This builder for chaining.
@@ -28287,6 +34695,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @return This builder for chaining.
        */
@@ -28297,6 +34709,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *急诊留观病程记录
+       * </pre>
+       *
        * <code>string diseaseRecord = 60;</code>
        * @param value The bytes for diseaseRecord to set.
        * @return This builder for chaining.
@@ -28313,6 +34729,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object rescueRecords_ = "";
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @return The rescueRecords.
        */
@@ -28329,6 +34749,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @return The bytes for rescueRecords.
        */
@@ -28346,6 +34770,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @param value The rescueRecords to set.
        * @return This builder for chaining.
@@ -28359,6 +34787,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @return This builder for chaining.
        */
@@ -28369,6 +34801,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *抢救记录
+       * </pre>
+       *
        * <code>string rescueRecords = 61;</code>
        * @param value The bytes for rescueRecords to set.
        * @return This builder for chaining.
@@ -28385,6 +34821,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private java.lang.Object operationMethod_ = "";
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @return The operationMethod.
        */
@@ -28401,6 +34841,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @return The bytes for operationMethod.
        */
@@ -28418,6 +34862,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @param value The operationMethod to set.
        * @return This builder for chaining.
@@ -28431,6 +34879,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @return This builder for chaining.
        */
@@ -28441,6 +34893,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作方法
+       * </pre>
+       *
        * <code>string operationMethod = 62;</code>
        * @param value The bytes for operationMethod to set.
        * @return This builder for chaining.
@@ -28523,6 +34979,10 @@ public final class MedicalRecordOutpatientObserve {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -28566,6 +35026,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -28901,6 +35365,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private int result_ ;
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -28909,6 +35377,10 @@ public final class MedicalRecordOutpatientObserve {
         return result_;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -28921,6 +35393,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -28999,22 +35475,94 @@ public final class MedicalRecordOutpatientObserve {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
-     * <code>string patientId = 2;</code>
-     * @return The patientId.
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string userId = 2;</code>
+     * @return The userId.
      */
-    java.lang.String getPatientId();
+    java.lang.String getUserId();
     /**
-     * <code>string patientId = 2;</code>
-     * @return The bytes for patientId.
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string userId = 2;</code>
+     * @return The bytes for userId.
      */
     com.google.protobuf.ByteString
-        getPatientIdBytes();
+        getUserIdBytes();
+
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
+
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    int getPageNum();
+
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    int getPageSize();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordOutpatientObserveRequest}
@@ -29029,7 +35577,9 @@ public final class MedicalRecordOutpatientObserve {
       super(builder);
     }
     private QueryTMedicalRecordOutpatientObserveRequest() {
-      patientId_ = "";
+      userId_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -29055,6 +35605,10 @@ public final class MedicalRecordOutpatientObserve {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -29063,43 +35617,175 @@ public final class MedicalRecordOutpatientObserve {
       return id_;
     }
 
-    public static final int PATIENTID_FIELD_NUMBER = 2;
+    public static final int USERID_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object patientId_ = "";
+    private volatile java.lang.Object userId_ = "";
     /**
-     * <code>string patientId = 2;</code>
-     * @return The patientId.
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string userId = 2;</code>
+     * @return The userId.
      */
     @java.lang.Override
-    public java.lang.String getPatientId() {
-      java.lang.Object ref = patientId_;
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        patientId_ = s;
+        userId_ = s;
         return s;
       }
     }
     /**
-     * <code>string patientId = 2;</code>
-     * @return The bytes for patientId.
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string userId = 2;</code>
+     * @return The bytes for userId.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPatientIdBytes() {
-      java.lang.Object ref = patientId_;
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        patientId_ = b;
+        userId_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int STARTTIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENDTIME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PAGENUM_FIELD_NUMBER = 5;
+    private int pageNum_ = 0;
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    @java.lang.Override
+    public int getPageNum() {
+      return pageNum_;
+    }
+
+    public static final int PAGESIZE_FIELD_NUMBER = 6;
+    private int pageSize_ = 0;
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public int getPageSize() {
+      return pageSize_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -29119,8 +35805,20 @@ public final class MedicalRecordOutpatientObserve {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        output.writeInt32(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        output.writeInt32(6, pageSize_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -29135,8 +35833,22 @@ public final class MedicalRecordOutpatientObserve {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -29155,8 +35867,16 @@ public final class MedicalRecordOutpatientObserve {
 
       if (getId()
           != other.getId()) return false;
-      if (!getPatientId()
-          .equals(other.getPatientId())) return false;
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
+      if (getPageNum()
+          != other.getPageNum()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -29171,8 +35891,16 @@ public final class MedicalRecordOutpatientObserve {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
-      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + USERID_FIELD_NUMBER;
+      hash = (53 * hash) + getUserId().hashCode();
+      hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
+      hash = (37 * hash) + PAGENUM_FIELD_NUMBER;
+      hash = (53 * hash) + getPageNum();
+      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (53 * hash) + getPageSize();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -29305,7 +36033,11 @@ public final class MedicalRecordOutpatientObserve {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        patientId_ = "";
+        userId_ = "";
+        startTime_ = "";
+        endTime_ = "";
+        pageNum_ = 0;
+        pageSize_ = 0;
         return this;
       }
 
@@ -29343,7 +36075,19 @@ public final class MedicalRecordOutpatientObserve {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.patientId_ = patientId_;
+          result.userId_ = userId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.pageNum_ = pageNum_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -29394,10 +36138,26 @@ public final class MedicalRecordOutpatientObserve {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        if (!other.getPatientId().isEmpty()) {
-          patientId_ = other.patientId_;
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
           bitField0_ |= 0x00000002;
           onChanged();
+        }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getPageNum() != 0) {
+          setPageNum(other.getPageNum());
+        }
+        if (other.getPageSize() != 0) {
+          setPageSize(other.getPageSize());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -29431,10 +36191,30 @@ public final class MedicalRecordOutpatientObserve {
                 break;
               } // case 8
               case 18: {
-                patientId_ = input.readStringRequireUtf8();
+                userId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                pageNum_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                pageSize_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -29454,6 +36234,10 @@ public final class MedicalRecordOutpatientObserve {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -29462,6 +36246,10 @@ public final class MedicalRecordOutpatientObserve {
         return id_;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -29474,6 +36262,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -29484,74 +36276,366 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
 
-      private java.lang.Object patientId_ = "";
+      private java.lang.Object userId_ = "";
       /**
-       * <code>string patientId = 2;</code>
-       * @return The patientId.
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string userId = 2;</code>
+       * @return The userId.
        */
-      public java.lang.String getPatientId() {
-        java.lang.Object ref = patientId_;
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          patientId_ = s;
+          userId_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string patientId = 2;</code>
-       * @return The bytes for patientId.
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string userId = 2;</code>
+       * @return The bytes for userId.
        */
       public com.google.protobuf.ByteString
-          getPatientIdBytes() {
-        java.lang.Object ref = patientId_;
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          patientId_ = b;
+          userId_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string patientId = 2;</code>
-       * @param value The patientId to set.
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string userId = 2;</code>
+       * @param value The userId to set.
        * @return This builder for chaining.
        */
-      public Builder setPatientId(
+      public Builder setUserId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        patientId_ = value;
+        userId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string patientId = 2;</code>
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string userId = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPatientId() {
-        patientId_ = getDefaultInstance().getPatientId();
+      public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string patientId = 2;</code>
-       * @param value The bytes for patientId to set.
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string userId = 2;</code>
+       * @param value The bytes for userId to set.
        * @return This builder for chaining.
        */
-      public Builder setPatientIdBytes(
+      public Builder setUserIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        patientId_ = value;
+        userId_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int pageNum_ ;
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return The pageNum.
+       */
+      @java.lang.Override
+      public int getPageNum() {
+        return pageNum_;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @param value The pageNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageNum(int value) {
+
+        pageNum_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageNum() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        pageNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pageSize_ ;
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public int getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(int value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        pageSize_ = 0;
         onChanged();
         return this;
       }
@@ -29624,24 +36708,44 @@ public final class MedicalRecordOutpatientObserve {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     java.util.List<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> 
         getItemsList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve getItems(int index);
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     int getItemsCount();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     java.util.List<? extends data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder> 
         getItemsOrBuilderList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder getItemsOrBuilder(
@@ -29687,6 +36791,10 @@ public final class MedicalRecordOutpatientObserve {
     @SuppressWarnings("serial")
     private java.util.List<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> items_;
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
@@ -29694,6 +36802,10 @@ public final class MedicalRecordOutpatientObserve {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
@@ -29702,6 +36814,10 @@ public final class MedicalRecordOutpatientObserve {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
@@ -29709,6 +36825,10 @@ public final class MedicalRecordOutpatientObserve {
       return items_.size();
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
@@ -29716,6 +36836,10 @@ public final class MedicalRecordOutpatientObserve {
       return items_.get(index);
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
      */
     @java.lang.Override
@@ -30111,6 +37235,10 @@ public final class MedicalRecordOutpatientObserve {
           data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve, data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder, data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder> itemsBuilder_;
 
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve> getItemsList() {
@@ -30121,6 +37249,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public int getItemsCount() {
@@ -30131,6 +37263,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve getItems(int index) {
@@ -30141,6 +37277,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder setItems(
@@ -30158,6 +37298,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder setItems(
@@ -30172,6 +37316,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve value) {
@@ -30188,6 +37336,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(
@@ -30205,6 +37357,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(
@@ -30219,6 +37375,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addItems(
@@ -30233,6 +37393,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder addAllItems(
@@ -30248,6 +37412,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder clearItems() {
@@ -30261,6 +37429,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public Builder removeItems(int index) {
@@ -30274,6 +37446,10 @@ public final class MedicalRecordOutpatientObserve {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder getItemsBuilder(
@@ -30281,6 +37457,10 @@ public final class MedicalRecordOutpatientObserve {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder getItemsOrBuilder(
@@ -30291,6 +37471,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public java.util.List<? extends data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserveOrBuilder> 
@@ -30302,6 +37486,10 @@ public final class MedicalRecordOutpatientObserve {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder addItemsBuilder() {
@@ -30309,6 +37497,10 @@ public final class MedicalRecordOutpatientObserve {
             data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder addItemsBuilder(
@@ -30317,6 +37509,10 @@ public final class MedicalRecordOutpatientObserve {
             index, data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordOutpatientObserve items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordOutpatientObserve.TMedicalRecordOutpatientObserve.Builder> 
@@ -30451,159 +37647,170 @@ public final class MedicalRecordOutpatientObserve {
   static {
     java.lang.String[] descriptorData = {
       "\n*data/TMedicalRecordOutpatientObserve.p" +
-      "roto\022\014data.medical\"\344\014\n\037TMedicalRecordOut" +
-      "patientObserve\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatient" +
-      "Number\030\002 \001(\t\022\035\n\025medicalDepartmentName\030\003 " +
-      "\001(\t\022\033\n\023medicalDepartmentId\030\004 \001(\005\022\020\n\010user" +
-      "Name\030\005 \001(\t\022\016\n\006userId\030\006 \001(\005\022\013\n\003sex\030\007 \001(\t\022" +
-      "\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ag" +
-      "eMonth\030\n \001(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025\n\rdiag" +
-      "nosisDate\030\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\023\n\013obse" +
-      "rveDate\030\016 \001(\t\022\016\n\006appeal\030\017 \001(\t\022\037\n\027medical" +
-      "OrganizationCode\030\020 \001(\t\022 \n\030auxiliaryInspe" +
-      "ctionItems\030\021 \001(\t\022 \n\030firstWesternMedicine" +
-      "Code\030\022 \001(\t\022 \n\030firstWesternMedicineName\030\023" +
-      " \001(\t\022\033\n\023firstTmcDiseaseCode\030\024 \001(\t\022\033\n\023fir" +
-      "stTmcDiseaseName\030\025 \001(\t\022\034\n\024firstTmcSympto" +
-      "msCode\030\026 \001(\t\022\034\n\024firstTmcSymptomsName\030\027 \001" +
-      "(\t\022\020\n\010evidence\030\030 \001(\t\022\016\n\006method\030\031 \001(\t\022\031\n\021" +
-      "projectAdviceCode\030\032 \001(\t\022\034\n\024projectAdvice" +
-      "Content\030\033 \001(\t\022\033\n\023projectAdviceRemark\030\034 \001" +
-      "(\t\022\034\n\024adviceDepartmentName\030\035 \001(\t\022 \n\030advi" +
-      "ceDepartmentUserName\030\036 \001(\t\022\034\n\024adviceDepa" +
-      "rtmentDate\030\037 \001(\t\022\'\n\037adviceDepartmentExam" +
-      "ineUserName\030  \001(\t\022#\n\033adviceDepartmentExa" +
-      "mineDate\030! \001(\t\022\035\n\025executeDepartmentName\030" +
-      "\" \001(\t\022(\n executeDepartmentExamineUserNam" +
-      "e\030# \001(\t\022$\n\034executeDepartmentExamineDate\030" +
-      "$ \001(\t\022\024\n\014adviceStatus\030% \001(\t\022\035\n\025cancelAdv" +
-      "iceSignature\030& \001(\t\022\030\n\020cancelAdviceDate\030\'" +
-      " \001(\t\022\030\n\020electronicNumber\030( \001(\t\022\027\n\017respon" +
-      "sibleName\030) \001(\t\022\027\n\017rescueStartDate\030* \001(\t" +
-      "\022\025\n\rrescueEndDate\030+ \001(\t\022\025\n\roperationName" +
-      "\030, \001(\t\022\025\n\roperationCode\030- \001(\t\022\035\n\025operati" +
-      "onPositionName\030. \001(\t\022#\n\033interventionalMa" +
-      "terialsName\030/ \001(\t\022\026\n\016operationCount\0300 \001(" +
-      "\t\022\022\n\nrecordDate\0301 \001(\t\022\014\n\004note\0302 \001(\t\022\035\n\025t" +
-      "echnicalPositionCode\0303 \001(\t\022\027\n\017userDestin" +
-      "ation\0304 \001(\t\022\021\n\tpersonnel\0305 \001(\t\022\027\n\017allerg" +
-      "icContent\0306 \001(\t\022\026\n\016medicalHistory\0307 \001(\t\022" +
-      "\023\n\013pastHistory\0308 \001(\t\022\033\n\023physicalExaminat" +
-      "ion\0309 \001(\t\022\024\n\014observations\030: \001(\t\022!\n\031auxil" +
-      "iaryInspectionResult\030; \001(\t\022\025\n\rdiseaseRec" +
-      "ord\030< \001(\t\022\025\n\rrescueRecords\030= \001(\t\022\027\n\017oper" +
-      "ationMethod\030> \001(\t\"7\n)GetTMedicalRecordOu" +
-      "tpatientObserveRequest\022\n\n\002id\030\001 \001(\003\"\345\014\n,C" +
-      "reateTMedicalRecordOutpatientObserveRequ" +
-      "est\022\030\n\020outpatientNumber\030\001 \001(\t\022\035\n\025medical" +
-      "DepartmentName\030\002 \001(\t\022\033\n\023medicalDepartmen" +
-      "tId\030\003 \001(\005\022\020\n\010userName\030\004 \001(\t\022\016\n\006userId\030\005 " +
-      "\001(\005\022\013\n\003sex\030\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022\017\n\007ag" +
-      "eYear\030\010 \001(\t\022\020\n\010ageMonth\030\t \001(\t\022\022\n\nisAller" +
-      "gic\030\n \001(\005\022\025\n\rdiagnosisDate\030\013 \001(\t\022\017\n\007isFi" +
-      "rst\030\014 \001(\005\022\023\n\013observeDate\030\r \001(\t\022\016\n\006appeal" +
-      "\030\016 \001(\t\022\037\n\027medicalOrganizationCode\030\017 \001(\t\022" +
-      " \n\030auxiliaryInspectionItems\030\020 \001(\t\022 \n\030fir" +
-      "stWesternMedicineCode\030\021 \001(\t\022 \n\030firstWest" +
-      "ernMedicineName\030\022 \001(\t\022\033\n\023firstTmcDisease" +
-      "Code\030\023 \001(\t\022\033\n\023firstTmcDiseaseName\030\024 \001(\t\022" +
-      "\034\n\024firstTmcSymptomsCode\030\025 \001(\t\022\034\n\024firstTm" +
-      "cSymptomsName\030\026 \001(\t\022\020\n\010evidence\030\027 \001(\t\022\016\n" +
-      "\006method\030\030 \001(\t\022\031\n\021projectAdviceCode\030\031 \001(\t" +
-      "\022\034\n\024projectAdviceContent\030\032 \001(\t\022\033\n\023projec" +
-      "tAdviceRemark\030\033 \001(\t\022\034\n\024adviceDepartmentN" +
-      "ame\030\034 \001(\t\022 \n\030adviceDepartmentUserName\030\035 " +
-      "\001(\t\022\034\n\024adviceDepartmentDate\030\036 \001(\t\022\'\n\037adv" +
-      "iceDepartmentExamineUserName\030\037 \001(\t\022#\n\033ad" +
-      "viceDepartmentExamineDate\030  \001(\t\022\035\n\025execu" +
-      "teDepartmentName\030! \001(\t\022(\n executeDepartm" +
-      "entExamineUserName\030\" \001(\t\022$\n\034executeDepar" +
-      "tmentExamineDate\030# \001(\t\022\024\n\014adviceStatus\030$" +
-      " \001(\t\022\035\n\025cancelAdviceSignature\030% \001(\t\022\030\n\020c" +
-      "ancelAdviceDate\030& \001(\t\022\030\n\020electronicNumbe" +
-      "r\030\' \001(\t\022\027\n\017responsibleName\030( \001(\t\022\027\n\017resc" +
-      "ueStartDate\030) \001(\t\022\025\n\rrescueEndDate\030* \001(\t" +
-      "\022\025\n\roperationName\030+ \001(\t\022\025\n\roperationCode" +
-      "\030, \001(\t\022\035\n\025operationPositionName\030- \001(\t\022#\n" +
-      "\033interventionalMaterialsName\030. \001(\t\022\026\n\016op" +
-      "erationCount\030/ \001(\t\022\022\n\nrecordDate\0300 \001(\t\022\014" +
-      "\n\004note\0301 \001(\t\022\035\n\025technicalPositionCode\0302 " +
-      "\001(\t\022\027\n\017userDestination\0303 \001(\t\022\021\n\tpersonne" +
-      "l\0304 \001(\t\022\027\n\017allergicContent\0305 \001(\t\022\026\n\016medi" +
-      "calHistory\0306 \001(\t\022\023\n\013pastHistory\0307 \001(\t\022\033\n" +
-      "\023physicalExamination\0308 \001(\t\022\024\n\014observatio" +
-      "ns\0309 \001(\t\022!\n\031auxiliaryInspectionResult\030: " +
-      "\001(\t\022\025\n\rdiseaseRecord\030; \001(\t\022\025\n\rrescueReco" +
-      "rds\030< \001(\t\022\027\n\017operationMethod\030= \001(\t\"?\n-Cr" +
-      "eateTMedicalRecordOutpatientObserveRespo" +
-      "nse\022\016\n\006result\030\001 \001(\005\"\361\014\n,UpdateTMedicalRe" +
-      "cordOutpatientObserveRequest\022\n\n\002id\030\001 \001(\003" +
-      "\022\030\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medicalDep" +
-      "artmentName\030\003 \001(\t\022\033\n\023medicalDepartmentId" +
-      "\030\004 \001(\005\022\020\n\010userName\030\005 \001(\t\022\016\n\006userId\030\006 \001(\005" +
-      "\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYe" +
-      "ar\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic" +
-      "\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirst" +
-      "\030\r \001(\005\022\023\n\013observeDate\030\016 \001(\t\022\016\n\006appeal\030\017 " +
-      "\001(\t\022\037\n\027medicalOrganizationCode\030\020 \001(\t\022 \n\030" +
-      "auxiliaryInspectionItems\030\021 \001(\t\022 \n\030firstW" +
-      "esternMedicineCode\030\022 \001(\t\022 \n\030firstWestern" +
-      "MedicineName\030\023 \001(\t\022\033\n\023firstTmcDiseaseCod" +
-      "e\030\024 \001(\t\022\033\n\023firstTmcDiseaseName\030\025 \001(\t\022\034\n\024" +
-      "firstTmcSymptomsCode\030\026 \001(\t\022\034\n\024firstTmcSy" +
-      "mptomsName\030\027 \001(\t\022\020\n\010evidence\030\030 \001(\t\022\016\n\006me" +
-      "thod\030\031 \001(\t\022\031\n\021projectAdviceCode\030\032 \001(\t\022\034\n" +
-      "\024projectAdviceContent\030\033 \001(\t\022\033\n\023projectAd" +
-      "viceRemark\030\034 \001(\t\022\034\n\024adviceDepartmentName" +
-      "\030\035 \001(\t\022 \n\030adviceDepartmentUserName\030\036 \001(\t" +
-      "\022\034\n\024adviceDepartmentDate\030\037 \001(\t\022\'\n\037advice" +
-      "DepartmentExamineUserName\030  \001(\t\022#\n\033advic" +
-      "eDepartmentExamineDate\030! \001(\t\022\035\n\025executeD" +
-      "epartmentName\030\" \001(\t\022(\n executeDepartment" +
-      "ExamineUserName\030# \001(\t\022$\n\034executeDepartme" +
-      "ntExamineDate\030$ \001(\t\022\024\n\014adviceStatus\030% \001(" +
-      "\t\022\035\n\025cancelAdviceSignature\030& \001(\t\022\030\n\020canc" +
-      "elAdviceDate\030\' \001(\t\022\030\n\020electronicNumber\030(" +
-      " \001(\t\022\027\n\017responsibleName\030) \001(\t\022\027\n\017rescueS" +
-      "tartDate\030* \001(\t\022\025\n\rrescueEndDate\030+ \001(\t\022\025\n" +
-      "\roperationName\030, \001(\t\022\025\n\roperationCode\030- " +
-      "\001(\t\022\035\n\025operationPositionName\030. \001(\t\022#\n\033in" +
-      "terventionalMaterialsName\030/ \001(\t\022\026\n\016opera" +
-      "tionCount\0300 \001(\t\022\022\n\nrecordDate\0301 \001(\t\022\014\n\004n" +
-      "ote\0302 \001(\t\022\035\n\025technicalPositionCode\0303 \001(\t" +
-      "\022\027\n\017userDestination\0304 \001(\t\022\021\n\tpersonnel\0305" +
-      " \001(\t\022\027\n\017allergicContent\0306 \001(\t\022\026\n\016medical" +
-      "History\0307 \001(\t\022\023\n\013pastHistory\0308 \001(\t\022\033\n\023ph" +
-      "ysicalExamination\0309 \001(\t\022\024\n\014observations\030" +
-      ": \001(\t\022!\n\031auxiliaryInspectionResult\030; \001(\t" +
-      "\022\025\n\rdiseaseRecord\030< \001(\t\022\025\n\rrescueRecords" +
-      "\030= \001(\t\022\027\n\017operationMethod\030> \001(\t\"?\n-Updat" +
-      "eTMedicalRecordOutpatientObserveResponse" +
-      "\022\016\n\006result\030\001 \001(\005\"L\n+QueryTMedicalRecordO" +
-      "utpatientObserveRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tp" +
-      "atientId\030\002 \001(\t\"j\n*ListMedicalRecordOutpa" +
-      "tientObserveResponse\022<\n\005items\030\001 \003(\0132-.da" +
-      "ta.medical.TMedicalRecordOutpatientObser" +
-      "ve2\221\004\n%MedicalRecordOutpatientObserveSer" +
-      "vice\022\242\001\n%CreateTMedicalRecordOutpatientO" +
-      "bserve\022:.data.medical.CreateTMedicalReco" +
-      "rdOutpatientObserveRequest\032;.data.medica" +
-      "l.CreateTMedicalRecordOutpatientObserveR" +
-      "esponse\"\000\022\242\001\n%UpdateTMedicalRecordOutpat" +
+      "roto\022\014data.medical\032\034google/api/annotatio" +
+      "ns.proto\"\344\014\n\037TMedicalRecordOutpatientObs" +
+      "erve\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatientNumber\030\002 \001" +
+      "(\t\022\035\n\025medicalDepartmentName\030\003 \001(\t\022\033\n\023med" +
+      "icalDepartmentId\030\004 \001(\005\022\020\n\010userName\030\005 \001(\t" +
+      "\022\016\n\006userId\030\006 \001(\005\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthda" +
+      "y\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMonth\030\n \001" +
+      "(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025\n\rdiagnosisDate\030" +
+      "\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\023\n\013observeDate\030\016 " +
+      "\001(\t\022\016\n\006appeal\030\017 \001(\t\022\037\n\027medicalOrganizati" +
+      "onCode\030\020 \001(\t\022 \n\030auxiliaryInspectionItems" +
+      "\030\021 \001(\t\022 \n\030firstWesternMedicineCode\030\022 \001(\t" +
+      "\022 \n\030firstWesternMedicineName\030\023 \001(\t\022\033\n\023fi" +
+      "rstTmcDiseaseCode\030\024 \001(\t\022\033\n\023firstTmcDisea" +
+      "seName\030\025 \001(\t\022\034\n\024firstTmcSymptomsCode\030\026 \001" +
+      "(\t\022\034\n\024firstTmcSymptomsName\030\027 \001(\t\022\020\n\010evid" +
+      "ence\030\030 \001(\t\022\016\n\006method\030\031 \001(\t\022\031\n\021projectAdv" +
+      "iceCode\030\032 \001(\t\022\034\n\024projectAdviceContent\030\033 " +
+      "\001(\t\022\033\n\023projectAdviceRemark\030\034 \001(\t\022\034\n\024advi" +
+      "ceDepartmentName\030\035 \001(\t\022 \n\030adviceDepartme" +
+      "ntUserName\030\036 \001(\t\022\034\n\024adviceDepartmentDate" +
+      "\030\037 \001(\t\022\'\n\037adviceDepartmentExamineUserNam" +
+      "e\030  \001(\t\022#\n\033adviceDepartmentExamineDate\030!" +
+      " \001(\t\022\035\n\025executeDepartmentName\030\" \001(\t\022(\n e" +
+      "xecuteDepartmentExamineUserName\030# \001(\t\022$\n" +
+      "\034executeDepartmentExamineDate\030$ \001(\t\022\024\n\014a" +
+      "dviceStatus\030% \001(\t\022\035\n\025cancelAdviceSignatu" +
+      "re\030& \001(\t\022\030\n\020cancelAdviceDate\030\' \001(\t\022\030\n\020el" +
+      "ectronicNumber\030( \001(\t\022\027\n\017responsibleName\030" +
+      ") \001(\t\022\027\n\017rescueStartDate\030* \001(\t\022\025\n\rrescue" +
+      "EndDate\030+ \001(\t\022\025\n\roperationName\030, \001(\t\022\025\n\r" +
+      "operationCode\030- \001(\t\022\035\n\025operationPosition" +
+      "Name\030. \001(\t\022#\n\033interventionalMaterialsNam" +
+      "e\030/ \001(\t\022\026\n\016operationCount\0300 \001(\t\022\022\n\nrecor" +
+      "dDate\0301 \001(\t\022\014\n\004note\0302 \001(\t\022\035\n\025technicalPo" +
+      "sitionCode\0303 \001(\t\022\027\n\017userDestination\0304 \001(" +
+      "\t\022\021\n\tpersonnel\0305 \001(\t\022\027\n\017allergicContent\030" +
+      "6 \001(\t\022\026\n\016medicalHistory\0307 \001(\t\022\023\n\013pastHis" +
+      "tory\0308 \001(\t\022\033\n\023physicalExamination\0309 \001(\t\022" +
+      "\024\n\014observations\030: \001(\t\022!\n\031auxiliaryInspec" +
+      "tionResult\030; \001(\t\022\025\n\rdiseaseRecord\030< \001(\t\022" +
+      "\025\n\rrescueRecords\030= \001(\t\022\027\n\017operationMetho" +
+      "d\030> \001(\t\"7\n)GetTMedicalRecordOutpatientOb" +
+      "serveRequest\022\n\n\002id\030\001 \001(\003\"\345\014\n,CreateTMedi" +
+      "calRecordOutpatientObserveRequest\022\030\n\020out" +
+      "patientNumber\030\001 \001(\t\022\035\n\025medicalDepartment" +
+      "Name\030\002 \001(\t\022\033\n\023medicalDepartmentId\030\003 \001(\005\022" +
+      "\020\n\010userName\030\004 \001(\t\022\016\n\006userId\030\005 \001(\005\022\013\n\003sex" +
+      "\030\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022\017\n\007ageYear\030\010 \001(" +
+      "\t\022\020\n\010ageMonth\030\t \001(\t\022\022\n\nisAllergic\030\n \001(\005\022" +
+      "\025\n\rdiagnosisDate\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(\005\022" +
+      "\023\n\013observeDate\030\r \001(\t\022\016\n\006appeal\030\016 \001(\t\022\037\n\027" +
+      "medicalOrganizationCode\030\017 \001(\t\022 \n\030auxilia" +
+      "ryInspectionItems\030\020 \001(\t\022 \n\030firstWesternM" +
+      "edicineCode\030\021 \001(\t\022 \n\030firstWesternMedicin" +
+      "eName\030\022 \001(\t\022\033\n\023firstTmcDiseaseCode\030\023 \001(\t" +
+      "\022\033\n\023firstTmcDiseaseName\030\024 \001(\t\022\034\n\024firstTm" +
+      "cSymptomsCode\030\025 \001(\t\022\034\n\024firstTmcSymptomsN" +
+      "ame\030\026 \001(\t\022\020\n\010evidence\030\027 \001(\t\022\016\n\006method\030\030 " +
+      "\001(\t\022\031\n\021projectAdviceCode\030\031 \001(\t\022\034\n\024projec" +
+      "tAdviceContent\030\032 \001(\t\022\033\n\023projectAdviceRem" +
+      "ark\030\033 \001(\t\022\034\n\024adviceDepartmentName\030\034 \001(\t\022" +
+      " \n\030adviceDepartmentUserName\030\035 \001(\t\022\034\n\024adv" +
+      "iceDepartmentDate\030\036 \001(\t\022\'\n\037adviceDepartm" +
+      "entExamineUserName\030\037 \001(\t\022#\n\033adviceDepart" +
+      "mentExamineDate\030  \001(\t\022\035\n\025executeDepartme" +
+      "ntName\030! \001(\t\022(\n executeDepartmentExamine" +
+      "UserName\030\" \001(\t\022$\n\034executeDepartmentExami" +
+      "neDate\030# \001(\t\022\024\n\014adviceStatus\030$ \001(\t\022\035\n\025ca" +
+      "ncelAdviceSignature\030% \001(\t\022\030\n\020cancelAdvic" +
+      "eDate\030& \001(\t\022\030\n\020electronicNumber\030\' \001(\t\022\027\n" +
+      "\017responsibleName\030( \001(\t\022\027\n\017rescueStartDat" +
+      "e\030) \001(\t\022\025\n\rrescueEndDate\030* \001(\t\022\025\n\roperat" +
+      "ionName\030+ \001(\t\022\025\n\roperationCode\030, \001(\t\022\035\n\025" +
+      "operationPositionName\030- \001(\t\022#\n\033intervent" +
+      "ionalMaterialsName\030. \001(\t\022\026\n\016operationCou" +
+      "nt\030/ \001(\t\022\022\n\nrecordDate\0300 \001(\t\022\014\n\004note\0301 \001" +
+      "(\t\022\035\n\025technicalPositionCode\0302 \001(\t\022\027\n\017use" +
+      "rDestination\0303 \001(\t\022\021\n\tpersonnel\0304 \001(\t\022\027\n" +
+      "\017allergicContent\0305 \001(\t\022\026\n\016medicalHistory" +
+      "\0306 \001(\t\022\023\n\013pastHistory\0307 \001(\t\022\033\n\023physicalE" +
+      "xamination\0308 \001(\t\022\024\n\014observations\0309 \001(\t\022!" +
+      "\n\031auxiliaryInspectionResult\030: \001(\t\022\025\n\rdis" +
+      "easeRecord\030; \001(\t\022\025\n\rrescueRecords\030< \001(\t\022" +
+      "\027\n\017operationMethod\030= \001(\t\"?\n-CreateTMedic" +
+      "alRecordOutpatientObserveResponse\022\016\n\006res" +
+      "ult\030\001 \001(\005\"\361\014\n,UpdateTMedicalRecordOutpat" +
+      "ientObserveRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020outpat" +
+      "ientNumber\030\002 \001(\t\022\035\n\025medicalDepartmentNam" +
+      "e\030\003 \001(\t\022\033\n\023medicalDepartmentId\030\004 \001(\005\022\020\n\010" +
+      "userName\030\005 \001(\t\022\016\n\006userId\030\006 \001(\005\022\013\n\003sex\030\007 " +
+      "\001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020" +
+      "\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025\n\r" +
+      "diagnosisDate\030\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\023\n\013" +
+      "observeDate\030\016 \001(\t\022\016\n\006appeal\030\017 \001(\t\022\037\n\027med" +
+      "icalOrganizationCode\030\020 \001(\t\022 \n\030auxiliaryI" +
+      "nspectionItems\030\021 \001(\t\022 \n\030firstWesternMedi" +
+      "cineCode\030\022 \001(\t\022 \n\030firstWesternMedicineNa" +
+      "me\030\023 \001(\t\022\033\n\023firstTmcDiseaseCode\030\024 \001(\t\022\033\n" +
+      "\023firstTmcDiseaseName\030\025 \001(\t\022\034\n\024firstTmcSy" +
+      "mptomsCode\030\026 \001(\t\022\034\n\024firstTmcSymptomsName" +
+      "\030\027 \001(\t\022\020\n\010evidence\030\030 \001(\t\022\016\n\006method\030\031 \001(\t" +
+      "\022\031\n\021projectAdviceCode\030\032 \001(\t\022\034\n\024projectAd" +
+      "viceContent\030\033 \001(\t\022\033\n\023projectAdviceRemark" +
+      "\030\034 \001(\t\022\034\n\024adviceDepartmentName\030\035 \001(\t\022 \n\030" +
+      "adviceDepartmentUserName\030\036 \001(\t\022\034\n\024advice" +
+      "DepartmentDate\030\037 \001(\t\022\'\n\037adviceDepartment" +
+      "ExamineUserName\030  \001(\t\022#\n\033adviceDepartmen" +
+      "tExamineDate\030! \001(\t\022\035\n\025executeDepartmentN" +
+      "ame\030\" \001(\t\022(\n executeDepartmentExamineUse" +
+      "rName\030# \001(\t\022$\n\034executeDepartmentExamineD" +
+      "ate\030$ \001(\t\022\024\n\014adviceStatus\030% \001(\t\022\035\n\025cance" +
+      "lAdviceSignature\030& \001(\t\022\030\n\020cancelAdviceDa" +
+      "te\030\' \001(\t\022\030\n\020electronicNumber\030( \001(\t\022\027\n\017re" +
+      "sponsibleName\030) \001(\t\022\027\n\017rescueStartDate\030*" +
+      " \001(\t\022\025\n\rrescueEndDate\030+ \001(\t\022\025\n\roperation" +
+      "Name\030, \001(\t\022\025\n\roperationCode\030- \001(\t\022\035\n\025ope" +
+      "rationPositionName\030. \001(\t\022#\n\033intervention" +
+      "alMaterialsName\030/ \001(\t\022\026\n\016operationCount\030" +
+      "0 \001(\t\022\022\n\nrecordDate\0301 \001(\t\022\014\n\004note\0302 \001(\t\022" +
+      "\035\n\025technicalPositionCode\0303 \001(\t\022\027\n\017userDe" +
+      "stination\0304 \001(\t\022\021\n\tpersonnel\0305 \001(\t\022\027\n\017al" +
+      "lergicContent\0306 \001(\t\022\026\n\016medicalHistory\0307 " +
+      "\001(\t\022\023\n\013pastHistory\0308 \001(\t\022\033\n\023physicalExam" +
+      "ination\0309 \001(\t\022\024\n\014observations\030: \001(\t\022!\n\031a" +
+      "uxiliaryInspectionResult\030; \001(\t\022\025\n\rdiseas" +
+      "eRecord\030< \001(\t\022\025\n\rrescueRecords\030= \001(\t\022\027\n\017" +
+      "operationMethod\030> \001(\t\"?\n-UpdateTMedicalR" +
+      "ecordOutpatientObserveResponse\022\016\n\006result" +
+      "\030\001 \001(\005\"\220\001\n+QueryTMedicalRecordOutpatient" +
+      "ObserveRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006userId\030\002 \001" +
+      "(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017" +
+      "\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"j\n*Lis" +
+      "tMedicalRecordOutpatientObserveResponse\022" +
+      "<\n\005items\030\001 \003(\0132-.data.medical.TMedicalRe" +
+      "cordOutpatientObserve2\275\006\n%MedicalRecordO" +
+      "utpatientObserveService\022\265\001\n\"GetTMedicalR" +
+      "ecordOutpatientObserve\0227.data.medical.Ge" +
+      "tTMedicalRecordOutpatientObserveRequest\032" +
+      "-.data.medical.TMedicalRecordOutpatientO" +
+      "bserve\"\'\202\323\344\223\002!\022\037/v1/medical/record/obser" +
+      "ve/{id}\022\307\001\n%CreateTMedicalRecordOutpatie" +
+      "ntObserve\022:.data.medical.CreateTMedicalR" +
+      "ecordOutpatientObserveRequest\032;.data.med" +
+      "ical.CreateTMedicalRecordOutpatientObser" +
+      "veResponse\"%\202\323\344\223\002\037\"\032/v1/medical/record/o" +
+      "bserve:\001*\022\307\001\n%UpdateTMedicalRecordOutpat" +
       "ientObserve\022:.data.medical.UpdateTMedica" +
       "lRecordOutpatientObserveRequest\032;.data.m" +
       "edical.UpdateTMedicalRecordOutpatientObs" +
-      "erveResponse\"\000\022\235\001\n$QueryTMedicalRecordOu" +
-      "tpatientObserve\0229.data.medical.QueryTMed" +
-      "icalRecordOutpatientObserveRequest\0328.dat" +
-      "a.medical.ListMedicalRecordOutpatientObs" +
-      "erveResponse\"\000BV\n\014data.medicalB\036MedicalR" +
-      "ecordOutpatientObserveZ&gitlab.yzygs.com" +
-      "/physician/idl/go/datab\006proto3"
+      "erveResponse\"%\202\323\344\223\002\037\032\032/v1/medical/record" +
+      "/observe:\001*\022\307\001\n$QueryTMedicalRecordOutpa" +
+      "tientObserve\0229.data.medical.QueryTMedica" +
+      "lRecordOutpatientObserveRequest\0328.data.m" +
+      "edical.ListMedicalRecordOutpatientObserv" +
+      "eResponse\"*\202\323\344\223\002$\"\037/v1/medical/record/ob" +
+      "serve/list:\001*BV\n\014data.medicalB\036MedicalRe" +
+      "cordOutpatientObserveZ&gitlab.yzygs.com/" +
+      "physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_data_medical_TMedicalRecordOutpatientObserve_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -30646,13 +37853,19 @@ public final class MedicalRecordOutpatientObserve {
     internal_static_data_medical_QueryTMedicalRecordOutpatientObserveRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordOutpatientObserveRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", });
+        new java.lang.String[] { "Id", "UserId", "StartTime", "EndTime", "PageNum", "PageSize", });
     internal_static_data_medical_ListMedicalRecordOutpatientObserveResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_ListMedicalRecordOutpatientObserveResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordOutpatientObserveResponse_descriptor,
         new java.lang.String[] { "Items", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

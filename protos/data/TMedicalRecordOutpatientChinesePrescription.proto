@@ -1,0 +1,315 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "MedicalRecordOutpatientChinesePrescription";
+import "google/api/annotations.proto";
+
+//电子病历-门(急)诊处方-中处方数据
+service MedicalRecordOutpatientChinesePrescriptionService {
+  //通过主键id获取中处方数据
+  rpc GetTMedicalRecordOutpatientChinesePrescription(GetTMedicalRecordOutpatientChinesePrescriptionRequest) returns (TMedicalRecordOutpatientChinesePrescription) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/out_patient/chinese/{id}"
+    };
+  };
+  //添加中处方数据
+  rpc CreateTMedicalRecordOutpatientChinesePrescription(CreateTMedicalRecordOutpatientChinesePrescriptionRequest) returns (CreateTMedicalRecordOutpatientChinesePrescriptionResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/out_patient/chinese/info"
+      body: "*"
+    };
+  };
+  //更新中处方数据
+  rpc UpdateTMedicalRecordOutpatientChinesePrescription(UpdateTMedicalRecordOutpatientChinesePrescriptionRequest) returns (UpdateTMedicalRecordOutpatientChinesePrescriptionResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/out_patient/chinese/info"
+      body: "*"
+    };
+  };
+  //分页时间维度查询中处方数据
+  rpc QueryTMedicalRecordOutpatientChinesePrescription(QueryTMedicalRecordOutpatientChinesePrescriptionRequest) returns (ListMedicalRecordOutpatientChinesePrescriptionResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/out_patient/chinese/list"
+      body: "*"
+    };
+  };
+}
+
+message TMedicalRecordOutpatientChinesePrescription {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 2;
+  //门急诊号
+  string outpatientNumber = 3;
+  //处方编号
+  string prescriptionNumber = 4;
+  //处方类别代码 1 中药饮片处方 2 中成药处方
+  string prescriptionType = 5;
+  //处方开立日期
+  string prescriptionCreateDate = 6;
+  //处方有效天数
+  int32 prescriptionDays = 7;
+  //处方开立科室名称
+  string prescriptionDepartmentName = 8;
+  //处方开立科室id
+  int32 prescriptionDepartmentId = 9;
+  //患者姓名
+  string userName = 10;
+  //患者id
+  int32 userId = 11;
+  //性别代码 GB/T2261.1
+  string sex = 12;
+  //年龄(岁)
+  string ageYear = 13;
+  //年龄(月)
+  string ageMonth = 14;
+  //西医诊断编码ICD-10
+  string westernDiseaseCoding = 15;
+  //中医病名代码GB/T15657
+  string tmcDiseaseCode = 16;
+  //中医症候代码GB/T15657
+  string tmcSymptomsCode = 17;
+  //药物名称
+  string drugName = 18;
+  //药物规格
+  string drugUnit = 19;
+  //药物剂型代码 CV08.50.002
+  string drugDosageCode = 20;
+  //药物使用次剂量
+  string drugDosageCount = 21;
+  //药物使用剂量单位
+  string drugDosageUnit = 22;
+  //药物使用频次代码CV06.00.228
+  string drugDosageFrequencyCode = 23;
+  //用药途径代码CV06.00.102
+  string drugChannelCode = 24;
+  //药物使用总剂量
+  string drugDosageTotal = 25;
+  //处方药品租号
+  string prescriptionDrugsCode = 26;
+  //中药饮片剂数
+  string tmcDecoctionCount = 27;
+  //中药饮片煎煮法
+  string tmcDecoctionMethod = 28;
+  //中药用药方法
+  string tmcUseMethod = 29;
+  //治则治法GB/T16751.3
+  string method = 30;
+  //处方开立医师签名
+  string prescriptionDrugsDoctor = 31;
+  //处方审核药剂师签名
+  string prescriptionExamineDoctor = 32;
+  //处方调配药剂师签名
+  string prescriptionFormulaDoctor = 33;
+  //处方核对药剂师签名
+  string prescriptionCheckDoctor = 34;
+  //处方发药药剂师签名
+  string prescriptionGrantDoctor = 35;
+  //处方备注信息
+  string prescriptionNote = 36;
+  //处方药品金额
+  double prescriptionDrugsAmount = 37;
+  //中药饮片处方
+  string tmcDecoctionPrescription = 38;
+}
+
+
+
+
+message GetTMedicalRecordOutpatientChinesePrescriptionRequest {
+  //主键id
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
+
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 1;
+  //门急诊号
+  string outpatientNumber = 2;
+  //处方编号
+  string prescriptionNumber = 3;
+  //处方类别代码 1 中药饮片处方 2 中成药处方
+  string prescriptionType = 4;
+  //处方开立日期
+  string prescriptionCreateDate = 5;
+  //处方有效天数
+  int32 prescriptionDays = 6;
+  //处方开立科室名称
+  string prescriptionDepartmentName = 7;
+  //处方开立科室id
+  int32 prescriptionDepartmentId = 8;
+  //患者姓名
+  string userName = 9;
+  //患者id
+  int32 userId = 10;
+  //性别代码 GB/T2261.1
+  string sex = 11;
+  //年龄(岁)
+  string ageYear = 12;
+  //年龄(月)
+  string ageMonth = 13;
+  //西医诊断编码ICD-10
+  string westernDiseaseCoding = 14;
+  //中医病名代码GB/T15657
+  string tmcDiseaseCode = 15;
+  //中医症候代码GB/T15657
+  string tmcSymptomsCode = 16;
+  //药物名称
+  string drugName = 17;
+  //药物规格
+  string drugUnit = 18;
+  //药物剂型代码 CV08.50.002
+  string drugDosageCode = 19;
+  //药物使用次剂量
+  string drugDosageCount = 20;
+  //药物使用剂量单位
+  string drugDosageUnit = 21;
+  //药物使用频次代码CV06.00.228
+  string drugDosageFrequencyCode = 22;
+  //用药途径代码CV06.00.102
+  string drugChannelCode = 23;
+  //药物使用总剂量
+  string drugDosageTotal = 24;
+  //处方药品租号
+  string prescriptionDrugsCode = 25;
+  //中药饮片剂数
+  string tmcDecoctionCount = 26;
+  //中药饮片煎煮法
+  string tmcDecoctionMethod = 27;
+  //中药用药方法
+  string tmcUseMethod = 28;
+  //治则治法GB/T16751.3
+  string method = 29;
+  //处方开立医师签名
+  string prescriptionDrugsDoctor = 30;
+  //处方审核药剂师签名
+  string prescriptionExamineDoctor = 31;
+  //处方调配药剂师签名
+  string prescriptionFormulaDoctor = 32;
+  //处方核对药剂师签名
+  string prescriptionCheckDoctor = 33;
+  //处方发药药剂师签名
+  string prescriptionGrantDoctor = 34;
+  //处方备注信息
+  string prescriptionNote = 35;
+  //处方药品金额
+  double prescriptionDrugsAmount = 36;
+  //中药饮片处方
+  string tmcDecoctionPrescription = 37;
+}
+
+message CreateTMedicalRecordOutpatientChinesePrescriptionResponse {
+  //创建结果
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 2;
+  //门急诊号
+  string outpatientNumber = 3;
+  //处方编号
+  string prescriptionNumber = 4;
+  //处方类别代码 1 中药饮片处方 2 中成药处方
+  string prescriptionType = 5;
+  //处方开立日期
+  string prescriptionCreateDate = 6;
+  //处方有效天数
+  int32 prescriptionDays = 7;
+  //处方开立科室名称
+  string prescriptionDepartmentName = 8;
+  //处方开立科室id
+  int32 prescriptionDepartmentId = 9;
+  //患者姓名
+  string userName = 10;
+  //患者id
+  int32 userId = 11;
+  //性别代码 GB/T2261.1
+  string sex = 12;
+  //年龄(岁)
+  string ageYear = 13;
+  //年龄(月)
+  string ageMonth = 14;
+  //西医诊断编码ICD-10
+  string westernDiseaseCoding = 15;
+  //中医病名代码GB/T15657
+  string tmcDiseaseCode = 16;
+  //中医症候代码GB/T15657
+  string tmcSymptomsCode = 17;
+  //药物名称
+  string drugName = 18;
+  //药物规格
+  string drugUnit = 19;
+  //药物剂型代码 CV08.50.002
+  string drugDosageCode = 20;
+  //药物使用次剂量
+  string drugDosageCount = 21;
+  //药物使用剂量单位
+  string drugDosageUnit = 22;
+  //药物使用频次代码CV06.00.228
+  string drugDosageFrequencyCode = 23;
+  //用药途径代码CV06.00.102
+  string drugChannelCode = 24;
+  //药物使用总剂量
+  string drugDosageTotal = 25;
+  //处方药品租号
+  string prescriptionDrugsCode = 26;
+  //中药饮片剂数
+  string tmcDecoctionCount = 27;
+  //中药饮片煎煮法
+  string tmcDecoctionMethod = 28;
+  //中药用药方法
+  string tmcUseMethod = 29;
+  //治则治法GB/T16751.3
+  string method = 30;
+  //处方开立医师签名
+  string prescriptionDrugsDoctor = 31;
+  //处方审核药剂师签名
+  string prescriptionExamineDoctor = 32;
+  //处方调配药剂师签名
+  string prescriptionFormulaDoctor = 33;
+  //处方核对药剂师签名
+  string prescriptionCheckDoctor = 34;
+  //处方发药药剂师签名
+  string prescriptionGrantDoctor = 35;
+  //处方备注信息
+  string prescriptionNote = 36;
+  //处方药品金额
+  double prescriptionDrugsAmount = 37;
+  //中药饮片处方
+  string tmcDecoctionPrescription = 38;
+}
+
+message UpdateTMedicalRecordOutpatientChinesePrescriptionResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordOutpatientChinesePrescriptionRequest {
+  //主键
+  int64 id = 1;
+  //患者id
+  string userId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+}
+
+
+message ListMedicalRecordOutpatientChinesePrescriptionResponse {
+  //list
+  repeated TMedicalRecordOutpatientChinesePrescription items = 1;
+}

@@ -22,8 +22,13 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicalRecordOutpatientObserveServiceClient interface {
+	// 通过主键id获取留观数据
+	GetTMedicalRecordOutpatientObserve(ctx context.Context, in *GetTMedicalRecordOutpatientObserveRequest, opts ...grpc.CallOption) (*TMedicalRecordOutpatientObserve, error)
+	// 添加留观数据
 	CreateTMedicalRecordOutpatientObserve(ctx context.Context, in *CreateTMedicalRecordOutpatientObserveRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientObserveResponse, error)
+	// 更新留观数据
 	UpdateTMedicalRecordOutpatientObserve(ctx context.Context, in *UpdateTMedicalRecordOutpatientObserveRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientObserveResponse, error)
+	// 分页时间维度查询留观数据
 	QueryTMedicalRecordOutpatientObserve(ctx context.Context, in *QueryTMedicalRecordOutpatientObserveRequest, opts ...grpc.CallOption) (*ListMedicalRecordOutpatientObserveResponse, error)
 }
 
@@ -33,6 +38,15 @@ type medicalRecordOutpatientObserveServiceClient struct {
 
 func NewMedicalRecordOutpatientObserveServiceClient(cc grpc.ClientConnInterface) MedicalRecordOutpatientObserveServiceClient {
 	return &medicalRecordOutpatientObserveServiceClient{cc}
+}
+
+func (c *medicalRecordOutpatientObserveServiceClient) GetTMedicalRecordOutpatientObserve(ctx context.Context, in *GetTMedicalRecordOutpatientObserveRequest, opts ...grpc.CallOption) (*TMedicalRecordOutpatientObserve, error) {
+	out := new(TMedicalRecordOutpatientObserve)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordOutpatientObserveService/GetTMedicalRecordOutpatientObserve", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
 }
 
 func (c *medicalRecordOutpatientObserveServiceClient) CreateTMedicalRecordOutpatientObserve(ctx context.Context, in *CreateTMedicalRecordOutpatientObserveRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientObserveResponse, error) {
@@ -66,8 +80,13 @@ func (c *medicalRecordOutpatientObserveServiceClient) QueryTMedicalRecordOutpati
 // All implementations must embed UnimplementedMedicalRecordOutpatientObserveServiceServer
 // for forward compatibility
 type MedicalRecordOutpatientObserveServiceServer interface {
+	// 通过主键id获取留观数据
+	GetTMedicalRecordOutpatientObserve(context.Context, *GetTMedicalRecordOutpatientObserveRequest) (*TMedicalRecordOutpatientObserve, error)
+	// 添加留观数据
 	CreateTMedicalRecordOutpatientObserve(context.Context, *CreateTMedicalRecordOutpatientObserveRequest) (*CreateTMedicalRecordOutpatientObserveResponse, error)
+	// 更新留观数据
 	UpdateTMedicalRecordOutpatientObserve(context.Context, *UpdateTMedicalRecordOutpatientObserveRequest) (*UpdateTMedicalRecordOutpatientObserveResponse, error)
+	// 分页时间维度查询留观数据
 	QueryTMedicalRecordOutpatientObserve(context.Context, *QueryTMedicalRecordOutpatientObserveRequest) (*ListMedicalRecordOutpatientObserveResponse, error)
 	mustEmbedUnimplementedMedicalRecordOutpatientObserveServiceServer()
 }
@@ -76,6 +95,9 @@ type MedicalRecordOutpatientObserveServiceServer interface {
 type UnimplementedMedicalRecordOutpatientObserveServiceServer struct {
 }
 
+func (UnimplementedMedicalRecordOutpatientObserveServiceServer) GetTMedicalRecordOutpatientObserve(context.Context, *GetTMedicalRecordOutpatientObserveRequest) (*TMedicalRecordOutpatientObserve, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTMedicalRecordOutpatientObserve not implemented")
+}
 func (UnimplementedMedicalRecordOutpatientObserveServiceServer) CreateTMedicalRecordOutpatientObserve(context.Context, *CreateTMedicalRecordOutpatientObserveRequest) (*CreateTMedicalRecordOutpatientObserveResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTMedicalRecordOutpatientObserve not implemented")
 }
@@ -97,6 +119,24 @@ type UnsafeMedicalRecordOutpatientObserveServiceServer interface {
 
 func RegisterMedicalRecordOutpatientObserveServiceServer(s grpc.ServiceRegistrar, srv MedicalRecordOutpatientObserveServiceServer) {
 	s.RegisterService(&MedicalRecordOutpatientObserveService_ServiceDesc, srv)
+}
+
+func _MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetTMedicalRecordOutpatientObserveRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordOutpatientObserveServiceServer).GetTMedicalRecordOutpatientObserve(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordOutpatientObserveService/GetTMedicalRecordOutpatientObserve",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordOutpatientObserveServiceServer).GetTMedicalRecordOutpatientObserve(ctx, req.(*GetTMedicalRecordOutpatientObserveRequest))
+	}
+	return interceptor(ctx, in, info, handler)
 }
 
 func _MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -160,6 +200,10 @@ var MedicalRecordOutpatientObserveService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "data.medical.MedicalRecordOutpatientObserveService",
 	HandlerType: (*MedicalRecordOutpatientObserveServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "GetTMedicalRecordOutpatientObserve",
+			Handler:    _MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve_Handler,
+		},
 		{
 			MethodName: "CreateTMedicalRecordOutpatientObserve",
 			Handler:    _MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve_Handler,

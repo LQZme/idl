@@ -790,6 +790,14 @@ func (m *QueryTMedicalRecordUserHealthInfoRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	// no validation rules for PageNum
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return QueryTMedicalRecordUserHealthInfoRequestMultiError(errors)
 	}

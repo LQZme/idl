@@ -3,6 +3,9 @@ package data.medical;
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
+ * <pre>
+ *电子病历-门(急)诊-病历数据
+ * </pre>
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
@@ -184,10 +187,16 @@ public final class MedicalRecordOutpatientServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-病历数据
+   * </pre>
    */
   public static abstract class MedicalRecordOutpatientServiceImplBase implements io.grpc.BindableService {
 
     /**
+     * <pre>
+     *通过主键id获取病历数据
+     * </pre>
      */
     public void getTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> responseObserver) {
@@ -195,6 +204,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加病历数据
+     * </pre>
      */
     public void createTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> responseObserver) {
@@ -202,6 +214,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新病历数据
+     * </pre>
      */
     public void updateTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> responseObserver) {
@@ -209,6 +224,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询病历数据
+     * </pre>
      */
     public void queryTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> responseObserver) {
@@ -250,6 +268,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-病历数据
+   * </pre>
    */
   public static final class MedicalRecordOutpatientServiceStub extends io.grpc.stub.AbstractAsyncStub<MedicalRecordOutpatientServiceStub> {
     private MedicalRecordOutpatientServiceStub(
@@ -264,6 +285,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取病历数据
+     * </pre>
      */
     public void getTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> responseObserver) {
@@ -272,6 +296,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加病历数据
+     * </pre>
      */
     public void createTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> responseObserver) {
@@ -280,6 +307,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新病历数据
+     * </pre>
      */
     public void updateTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> responseObserver) {
@@ -288,6 +318,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询病历数据
+     * </pre>
      */
     public void queryTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> responseObserver) {
@@ -297,6 +330,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-病历数据
+   * </pre>
    */
   public static final class MedicalRecordOutpatientServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<MedicalRecordOutpatientServiceBlockingStub> {
     private MedicalRecordOutpatientServiceBlockingStub(
@@ -311,6 +347,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取病历数据
+     * </pre>
      */
     public data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient getTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -318,6 +357,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加病历数据
+     * </pre>
      */
     public data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse createTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -325,6 +367,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新病历数据
+     * </pre>
      */
     public data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse updateTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -332,6 +377,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询病历数据
+     * </pre>
      */
     public data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse queryTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -340,6 +388,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-门(急)诊-病历数据
+   * </pre>
    */
   public static final class MedicalRecordOutpatientServiceFutureStub extends io.grpc.stub.AbstractFutureStub<MedicalRecordOutpatientServiceFutureStub> {
     private MedicalRecordOutpatientServiceFutureStub(
@@ -354,6 +405,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取病历数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> getTMedicalRecordOutpatient(
         data.medical.MedicalRecordOutpatient.GetTMedicalRecordOutpatientRequest request) {
@@ -362,6 +416,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加病历数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> createTMedicalRecordOutpatient(
         data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request) {
@@ -370,6 +427,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新病历数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> updateTMedicalRecordOutpatient(
         data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest request) {
@@ -378,6 +438,9 @@ public final class MedicalRecordOutpatientServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询病历数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> queryTMedicalRecordOutpatient(
         data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request) {

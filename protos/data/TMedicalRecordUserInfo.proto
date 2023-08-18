@@ -7,159 +7,274 @@ option java_package = "data.medical";
 option java_outer_classname = "MedicalRecordUserInfo";
 import "google/api/annotations.proto";
 
+//电子病历-病历概要-患者基本信息数据
 service MedicalRecordUserInfoService {
+  //通过主键id获取患者基本信息数据
   rpc GetTMedicalRecordUserInfo(GetTMedicalRecordUserInfoRequest) returns (TMedicalRecordUserInfo) {
     option (google.api.http) = {
       get: "/v1/medical/record/user/info/{id}"
     };
   };
+  //添加患者基本信息数据
   rpc CreateTMedicalRecordUserInfo(CreateTMedicalRecordUserInfoRequest) returns (CreateTMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
       post: "/v1/medical/record/user/info"
       body: "*"
     };
   };
+  //更新患者基本信息数据
   rpc UpdateTMedicalRecordUserInfo(UpdateTMedicalRecordUserInfoRequest) returns (UpdateTMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
       put: "/v1/medical/record/user/info"
       body: "*"
     };
   };
+  //分页时间维度查询患者基本信息数据列表
   rpc QueryTMedicalRecordUserInfo(QueryTMedicalRecordUserInfoRequest) returns (ListMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
-      get: "/v1/medical/record/user/info"
+      post: "/v1/medical/record/user/list"
+      body: "*"
     };
   };
+  //订阅测试接口(后期删除)
   rpc subUserInfo (stream weiRequest) returns (stream UpdateTMedicalRecordUserInfoResponse) {};
 }
 
 message TMedicalRecordUserInfo {
+  //主键
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //健康档案编号
   string healthCode = 3;
+  //身份证号
   string idCardCode = 4;
+  //身份证号类型 CV02.01.101
   string idCardType = 5;
+  //居民健康卡号
   string healthCardNumber = 6;
+  //医疗保险编码 CV02.01.204
   string insureType = 7;
+  //患者姓名
   string name = 8;
+  //患者出生年月日 yyyy-MM-dd
   string birthday = 9;
+  //性别 GB/T 2261.1
   string sex = 10;
+  //婚姻状况 GB/T2261.2
   string maritalStatus = 11;
+  //民族GB/T3304
   string nation = 12;
+  //职业GB/T2261.4
   string employment = 13;
+  //患者所在公司名称
   string companyName = 14;
+  //患者所在公司电话(包括国际国内区号,和分机号)
   string companyPhone = 15;
+  //地址类别代码CV02.01.205
   string addressType = 16;
+  //省(自治区,直辖市)
   string province = 17;
+  //市(地区,州)
   string city = 18;
+  //县(区)
   string county = 19;
+  //乡(镇,街道办事处)
   string village = 20;
+  //村(街,路,弄等)
   string hamlet = 21;
+  //门牌号
   string houseNumber = 22;
+  //邮政编码
   string postalCode = 23;
+  //患者手机号
   string phone = 24;
+  //联系人姓名
   string contactsName = 25;
+  //联系人手机号
   string contactsPhone = 26;
+  //建档日期
   string archivesDate = 27;
+  //建档医疗组织机构代码 WS218-2002
   string medicalOrganizationCode = 28;
+  //建档者姓名
   string archivesUserName = 29;
+  //门诊号
   string outpatientNumber = 30;
+  //住院号
   string inpatientNumber = 31;
 }
 
+
 message GetTMedicalRecordUserInfoRequest {
+  //主键id
   int64 id = 1;
+  //测试map 后期删除
   map<string,string> userMap = 2;
 }
 
+//没用 测试request后期删除
 message weiRequest {
   int64 id = 1;
   map<string,string> userWeiMap = 2;
 }
 
 message CreateTMedicalRecordUserInfoRequest {
+  //病人id
   string patientId = 1;
+  //健康档案编号
   string healthCode = 2;
+  //身份证号
   string idCardCode = 3;
+  //身份证号类型 CV02.01.101
   string idCardType = 4;
+  //居民健康卡号
   string healthCardNumber = 5;
+  //医疗保险编码 CV02.01.204
   string insureType = 6;
+  //患者姓名
   string name = 7;
+  //患者出生年月日 yyyy-MM-dd
   string birthday = 8;
+  //性别 GB/T 2261.1
   string sex = 9;
+  //婚姻状况 GB/T2261.2
   string maritalStatus = 10;
+  //民族GB/T3304
   string nation = 11;
+  //职业GB/T2261.4
   string employment = 12;
+  //患者所在公司名称
   string companyName = 13;
+  //患者所在公司电话(包括国际国内区号,和分机号)
   string companyPhone = 14;
+  //地址类别代码CV02.01.205
   string addressType = 15;
+  //省(自治区,直辖市)
   string province = 16;
+  //市(地区,州)
   string city = 17;
+  //县(区)
   string county = 18;
+  //乡(镇,街道办事处)
   string village = 19;
+  //村(街,路,弄等)
   string hamlet = 20;
+  //门牌号
   string houseNumber = 21;
+  //邮政编码
   string postalCode = 22;
+  //患者手机号
   string phone = 23;
+  //联系人姓名
   string contactsName = 24;
+  //联系人手机号
   string contactsPhone = 25;
+  //建档日期
   string archivesDate = 26;
+  //建档医疗组织机构代码 WS218-2002
   string medicalOrganizationCode = 27;
+  //建档者姓名
   string archivesUserName = 28;
+  //门诊号
   string outpatientNumber = 29;
+  //住院号
   string inpatientNumber = 30;
 }
 
 message CreateTMedicalRecordUserInfoResponse {
+  //创建结果
   int32 result = 1;
 }
 
 
 message UpdateTMedicalRecordUserInfoRequest {
+  //主键
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //健康档案编号
   string healthCode = 3;
+  //身份证号
   string idCardCode = 4;
+  //身份证号类型 CV02.01.101
   string idCardType = 5;
+  //居民健康卡号
   string healthCardNumber = 6;
+  //医疗保险编码 CV02.01.204
   string insureType = 7;
+  //患者姓名
   string name = 8;
+  //患者出生年月日 yyyy-MM-dd
   string birthday = 9;
+  //性别 GB/T 2261.1
   string sex = 10;
+  //婚姻状况 GB/T2261.2
   string maritalStatus = 11;
+  //民族GB/T3304
   string nation = 12;
+  //职业GB/T2261.4
   string employment = 13;
+  //患者所在公司名称
   string companyName = 14;
+  //患者所在公司电话(包括国际国内区号,和分机号)
   string companyPhone = 15;
+  //地址类别代码CV02.01.205
   string addressType = 16;
+  //省(自治区,直辖市)
   string province = 17;
+  //市(地区,州)
   string city = 18;
+  //县(区)
   string county = 19;
+  //乡(镇,街道办事处)
   string village = 20;
+  //村(街,路,弄等)
   string hamlet = 21;
+  //门牌号
   string houseNumber = 22;
+  //邮政编码
   string postalCode = 23;
+  //患者手机号
   string phone = 24;
+  //联系人姓名
   string contactsName = 25;
+  //联系人手机号
   string contactsPhone = 26;
+  //建档日期
   string archivesDate = 27;
+  //建档医疗组织机构代码 WS218-2002
   string medicalOrganizationCode = 28;
+  //建档者姓名
   string archivesUserName = 29;
+  //门诊号
   string outpatientNumber = 30;
+  //住院号
   string inpatientNumber = 31;
 }
 
 message UpdateTMedicalRecordUserInfoResponse {
-
+  //更新结果
   int32 result = 1;
 }
 
 message QueryTMedicalRecordUserInfoRequest {
+  //主键
   int64 id = 1;
+  //病人id
   string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
 }
 
 
 message ListMedicalRecordUserInfoResponse {
+  //list
   repeated TMedicalRecordUserInfo items = 1;
 }

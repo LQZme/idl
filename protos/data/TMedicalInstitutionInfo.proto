@@ -1,0 +1,163 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "MedicalInstitutionInfo";
+import "google/api/annotations.proto";
+
+//电子病历-医疗机构-信息数据
+service MedicalInstitutionInfoService {
+  //通过主键id获取医疗机构信息数据
+  rpc GetTMedicalInstitutionInfo(GetTMedicalInstitutionInfoRequest) returns (TMedicalInstitutionInfo) {
+    option (google.api.http) = {
+      get: "/v1/medical/institution/info/{id}"
+    };
+  };
+  //添加医疗机构信息数据
+  rpc CreateTMedicalInstitutionInfo(CreateTMedicalInstitutionInfoRequest) returns (CreateTMedicalInstitutionInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/institution/info"
+      body: "*"
+    };
+  };
+  //更新医疗机构信息数据
+  rpc UpdateTMedicalInstitutionInfo(UpdateTMedicalInstitutionInfoRequest) returns (UpdateTMedicalInstitutionInfoResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/institution/info"
+      body: "*"
+    };
+  };
+  //分页时间维度查询医疗机构信息数据
+  rpc QueryTMedicalInstitutionInfo(QueryTMedicalInstitutionInfoRequest) returns (ListMedicalInstitutionInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/institution/list"
+      body: "*"
+    };
+  };
+}
+
+message TMedicalInstitutionInfo {
+  //主键id
+  int64 id = 1;
+  //医疗机构名称
+  string medicalName = 2;
+  //医疗机构组织机构代码
+  string medicalOrganizationCode = 3;
+  //医疗机构联系电话
+  string medicalPhone = 4;
+  //医疗机构负责人(法人)姓名
+  string medicalCorporationName = 5;
+  //医疗机构负责人(法人)电话
+  string medicalCorporationPhone = 6;
+  //省(自治区,直辖市)
+  string province = 7;
+  //市(地区,州)
+  string city = 8;
+  //县(区)
+  string county = 9;
+  //乡(镇,街道办事处)
+  string village = 10;
+  //村(街,路,弄等)
+  string hamlet = 11;
+  //门牌号码
+  string houseNumber = 12;
+  //邮政编码
+  string postalCode = 13;
+}
+
+
+
+
+message GetTMedicalInstitutionInfoRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalInstitutionInfoRequest {
+
+  //医疗机构名称
+  string medicalName = 1;
+  //医疗机构组织机构代码
+  string medicalOrganizationCode = 2;
+  //医疗机构联系电话
+  string medicalPhone = 3;
+  //医疗机构负责人(法人)姓名
+  string medicalCorporationName = 4;
+  //医疗机构负责人(法人)电话
+  string medicalCorporationPhone = 5;
+  //省(自治区,直辖市)
+  string province = 6;
+  //市(地区,州)
+  string city = 7;
+  //县(区)
+  string county = 8;
+  //乡(镇,街道办事处)
+  string village = 9;
+  //村(街,路,弄等)
+  string hamlet = 10;
+  //门牌号码
+  string houseNumber = 11;
+  //邮政编码
+  string postalCode = 12;
+}
+
+message CreateTMedicalInstitutionInfoResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalInstitutionInfoRequest {
+  //主键id
+  int64 id = 1;
+  //医疗机构名称
+  string medicalName = 2;
+  //医疗机构组织机构代码
+  string medicalOrganizationCode = 3;
+  //医疗机构联系电话
+  string medicalPhone = 4;
+  //医疗机构负责人(法人)姓名
+  string medicalCorporationName = 5;
+  //医疗机构负责人(法人)电话
+  string medicalCorporationPhone = 6;
+  //省(自治区,直辖市)
+  string province = 7;
+  //市(地区,州)
+  string city = 8;
+  //县(区)
+  string county = 9;
+  //乡(镇,街道办事处)
+  string village = 10;
+  //村(街,路,弄等)
+  string hamlet = 11;
+  //门牌号码
+  string houseNumber = 12;
+  //邮政编码
+  string postalCode = 13;
+}
+
+message UpdateTMedicalInstitutionInfoResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTMedicalInstitutionInfoRequest {
+  //主键
+  int64 id = 1;
+  //患者id
+  string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+}
+
+message ListMedicalInstitutionInfoResponse {
+  //list
+ repeated TMedicalInstitutionInfo items =1 ;
+}

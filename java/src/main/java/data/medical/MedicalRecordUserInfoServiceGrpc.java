@@ -3,6 +3,9 @@ package data.medical;
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
+ * <pre>
+ *电子病历-病历概要-患者基本信息数据
+ * </pre>
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
@@ -215,10 +218,16 @@ public final class MedicalRecordUserInfoServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-患者基本信息数据
+   * </pre>
    */
   public static abstract class MedicalRecordUserInfoServiceImplBase implements io.grpc.BindableService {
 
     /**
+     * <pre>
+     *通过主键id获取患者基本信息数据
+     * </pre>
      */
     public void getTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
@@ -226,6 +235,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加患者基本信息数据
+     * </pre>
      */
     public void createTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -233,6 +245,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新患者基本信息数据
+     * </pre>
      */
     public void updateTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -240,6 +255,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询患者基本信息数据列表
+     * </pre>
      */
     public void queryTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
@@ -247,6 +265,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *订阅测试接口(后期删除)
+     * </pre>
      */
     public io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.weiRequest> subUserInfo(
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -295,6 +316,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-患者基本信息数据
+   * </pre>
    */
   public static final class MedicalRecordUserInfoServiceStub extends io.grpc.stub.AbstractAsyncStub<MedicalRecordUserInfoServiceStub> {
     private MedicalRecordUserInfoServiceStub(
@@ -309,6 +333,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取患者基本信息数据
+     * </pre>
      */
     public void getTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
@@ -317,6 +344,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加患者基本信息数据
+     * </pre>
      */
     public void createTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -325,6 +355,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新患者基本信息数据
+     * </pre>
      */
     public void updateTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -333,6 +366,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询患者基本信息数据列表
+     * </pre>
      */
     public void queryTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
@@ -341,6 +377,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *订阅测试接口(后期删除)
+     * </pre>
      */
     public io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.weiRequest> subUserInfo(
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -350,6 +389,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-患者基本信息数据
+   * </pre>
    */
   public static final class MedicalRecordUserInfoServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<MedicalRecordUserInfoServiceBlockingStub> {
     private MedicalRecordUserInfoServiceBlockingStub(
@@ -364,6 +406,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取患者基本信息数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -371,6 +416,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加患者基本信息数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse createTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -378,6 +426,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新患者基本信息数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse updateTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -385,6 +436,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询患者基本信息数据列表
+     * </pre>
      */
     public data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse queryTMedicalRecordUserInfo(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -393,6 +447,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-患者基本信息数据
+   * </pre>
    */
   public static final class MedicalRecordUserInfoServiceFutureStub extends io.grpc.stub.AbstractFutureStub<MedicalRecordUserInfoServiceFutureStub> {
     private MedicalRecordUserInfoServiceFutureStub(
@@ -407,6 +464,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取患者基本信息数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getTMedicalRecordUserInfo(
         data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
@@ -415,6 +475,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加患者基本信息数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> createTMedicalRecordUserInfo(
         data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
@@ -423,6 +486,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新患者基本信息数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> updateTMedicalRecordUserInfo(
         data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request) {
@@ -431,6 +497,9 @@ public final class MedicalRecordUserInfoServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询患者基本信息数据列表
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> queryTMedicalRecordUserInfo(
         data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {

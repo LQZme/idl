@@ -19,17 +19,29 @@ public final class MedicalRecordUserHealthEvent {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -37,11 +49,19 @@ public final class MedicalRecordUserHealthEvent {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -49,11 +69,19 @@ public final class MedicalRecordUserHealthEvent {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -61,11 +89,19 @@ public final class MedicalRecordUserHealthEvent {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The medicalDepartmentName.
      */
     java.lang.String getMedicalDepartmentName();
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -73,11 +109,19 @@ public final class MedicalRecordUserHealthEvent {
         getMedicalDepartmentNameBytes();
 
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The userType.
      */
     java.lang.String getUserType();
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The bytes for userType.
      */
@@ -85,11 +129,19 @@ public final class MedicalRecordUserHealthEvent {
         getUserTypeBytes();
 
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -97,11 +149,19 @@ public final class MedicalRecordUserHealthEvent {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -109,11 +169,19 @@ public final class MedicalRecordUserHealthEvent {
         getInpatientNumberBytes();
 
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The diagnosisDate.
      */
     java.lang.String getDiagnosisDate();
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -121,11 +189,19 @@ public final class MedicalRecordUserHealthEvent {
         getDiagnosisDateBytes();
 
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The hospitalizedDate.
      */
     java.lang.String getHospitalizedDate();
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The bytes for hospitalizedDate.
      */
@@ -133,11 +209,19 @@ public final class MedicalRecordUserHealthEvent {
         getHospitalizedDateBytes();
 
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The dischargeDate.
      */
     java.lang.String getDischargeDate();
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The bytes for dischargeDate.
      */
@@ -145,11 +229,19 @@ public final class MedicalRecordUserHealthEvent {
         getDischargeDateBytes();
 
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The sickenDate.
      */
     java.lang.String getSickenDate();
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The bytes for sickenDate.
      */
@@ -157,11 +249,19 @@ public final class MedicalRecordUserHealthEvent {
         getSickenDateBytes();
 
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The westernMedicineCode.
      */
     java.lang.String getWesternMedicineCode();
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The bytes for westernMedicineCode.
      */
@@ -169,11 +269,19 @@ public final class MedicalRecordUserHealthEvent {
         getWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The tmcDiseaseCode.
      */
     java.lang.String getTmcDiseaseCode();
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The bytes for tmcDiseaseCode.
      */
@@ -181,11 +289,19 @@ public final class MedicalRecordUserHealthEvent {
         getTmcDiseaseCodeBytes();
 
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The tmcSymptomsCode.
      */
     java.lang.String getTmcSymptomsCode();
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The bytes for tmcSymptomsCode.
      */
@@ -193,11 +309,19 @@ public final class MedicalRecordUserHealthEvent {
         getTmcSymptomsCodeBytes();
 
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The otherWesternMedicineCode.
      */
     java.lang.String getOtherWesternMedicineCode();
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The bytes for otherWesternMedicineCode.
      */
@@ -205,11 +329,19 @@ public final class MedicalRecordUserHealthEvent {
         getOtherWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The operationCode.
      */
     java.lang.String getOperationCode();
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The bytes for operationCode.
      */
@@ -217,11 +349,19 @@ public final class MedicalRecordUserHealthEvent {
         getOperationCodeBytes();
 
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The drugName.
      */
     java.lang.String getDrugName();
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The bytes for drugName.
      */
@@ -229,11 +369,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugNameBytes();
 
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The drugUse.
      */
     java.lang.String getDrugUse();
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The bytes for drugUse.
      */
@@ -241,11 +389,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugUseBytes();
 
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The drugReactions.
      */
     java.lang.String getDrugReactions();
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The bytes for drugReactions.
      */
@@ -253,11 +409,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugReactionsBytes();
 
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The tcmCode.
      */
     java.lang.String getTcmCode();
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The bytes for tcmCode.
      */
@@ -265,11 +429,19 @@ public final class MedicalRecordUserHealthEvent {
         getTcmCodeBytes();
 
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The causeOfDeath.
      */
     java.lang.String getCauseOfDeath();
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The bytes for causeOfDeath.
      */
@@ -277,11 +449,19 @@ public final class MedicalRecordUserHealthEvent {
         getCauseOfDeathBytes();
 
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The outcomeOfTheCondition.
      */
     java.lang.String getOutcomeOfTheCondition();
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The bytes for outcomeOfTheCondition.
      */
@@ -289,11 +469,19 @@ public final class MedicalRecordUserHealthEvent {
         getOutcomeOfTheConditionBytes();
 
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The responsibleName.
      */
     java.lang.String getResponsibleName();
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The bytes for responsibleName.
      */
@@ -301,11 +489,19 @@ public final class MedicalRecordUserHealthEvent {
         getResponsibleNameBytes();
 
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The diagnosisContent.
      */
     java.lang.String getDiagnosisContent();
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The bytes for diagnosisContent.
      */
@@ -313,11 +509,19 @@ public final class MedicalRecordUserHealthEvent {
         getDiagnosisContentBytes();
 
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The otherDisposals.
      */
     java.lang.String getOtherDisposals();
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The bytes for otherDisposals.
      */
@@ -387,6 +591,10 @@ public final class MedicalRecordUserHealthEvent {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -399,6 +607,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -416,6 +628,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -438,6 +654,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
@@ -455,6 +675,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -477,6 +701,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The medicalOrganizationCode.
      */
@@ -494,6 +722,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -516,6 +748,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalDepartmentName_ = "";
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The medicalDepartmentName.
      */
@@ -533,6 +769,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -555,6 +795,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userType_ = "";
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The userType.
      */
@@ -572,6 +816,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The bytes for userType.
      */
@@ -594,6 +842,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The outpatientNumber.
      */
@@ -611,6 +863,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -633,6 +889,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The inpatientNumber.
      */
@@ -650,6 +910,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -672,6 +936,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisDate_ = "";
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The diagnosisDate.
      */
@@ -689,6 +957,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -711,6 +983,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object hospitalizedDate_ = "";
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The hospitalizedDate.
      */
@@ -728,6 +1004,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The bytes for hospitalizedDate.
      */
@@ -750,6 +1030,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object dischargeDate_ = "";
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The dischargeDate.
      */
@@ -767,6 +1051,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The bytes for dischargeDate.
      */
@@ -789,6 +1077,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sickenDate_ = "";
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The sickenDate.
      */
@@ -806,6 +1098,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The bytes for sickenDate.
      */
@@ -828,6 +1124,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object westernMedicineCode_ = "";
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The westernMedicineCode.
      */
@@ -845,6 +1145,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The bytes for westernMedicineCode.
      */
@@ -867,6 +1171,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcDiseaseCode_ = "";
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The tmcDiseaseCode.
      */
@@ -884,6 +1192,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The bytes for tmcDiseaseCode.
      */
@@ -906,6 +1218,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcSymptomsCode_ = "";
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The tmcSymptomsCode.
      */
@@ -923,6 +1239,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The bytes for tmcSymptomsCode.
      */
@@ -945,6 +1265,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object otherWesternMedicineCode_ = "";
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The otherWesternMedicineCode.
      */
@@ -962,6 +1286,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The bytes for otherWesternMedicineCode.
      */
@@ -984,6 +1312,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCode_ = "";
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The operationCode.
      */
@@ -1001,6 +1333,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The bytes for operationCode.
      */
@@ -1023,6 +1359,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugName_ = "";
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The drugName.
      */
@@ -1040,6 +1380,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The bytes for drugName.
      */
@@ -1062,6 +1406,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugUse_ = "";
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The drugUse.
      */
@@ -1079,6 +1427,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The bytes for drugUse.
      */
@@ -1101,6 +1453,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugReactions_ = "";
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The drugReactions.
      */
@@ -1118,6 +1474,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The bytes for drugReactions.
      */
@@ -1140,6 +1500,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tcmCode_ = "";
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The tcmCode.
      */
@@ -1157,6 +1521,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The bytes for tcmCode.
      */
@@ -1179,6 +1547,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object causeOfDeath_ = "";
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The causeOfDeath.
      */
@@ -1196,6 +1568,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The bytes for causeOfDeath.
      */
@@ -1218,6 +1594,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outcomeOfTheCondition_ = "";
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The outcomeOfTheCondition.
      */
@@ -1235,6 +1615,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The bytes for outcomeOfTheCondition.
      */
@@ -1257,6 +1641,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object responsibleName_ = "";
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The responsibleName.
      */
@@ -1274,6 +1662,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The bytes for responsibleName.
      */
@@ -1296,6 +1688,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisContent_ = "";
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The diagnosisContent.
      */
@@ -1313,6 +1709,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The bytes for diagnosisContent.
      */
@@ -1335,6 +1735,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object otherDisposals_ = "";
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The otherDisposals.
      */
@@ -1352,6 +1756,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The bytes for otherDisposals.
      */
@@ -2298,6 +2706,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -2306,6 +2718,10 @@ public final class MedicalRecordUserHealthEvent {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -2318,6 +2734,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -2330,6 +2750,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -2346,6 +2770,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -2363,6 +2791,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -2376,6 +2808,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -2386,6 +2822,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -2402,6 +2842,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The healthCardNumber.
        */
@@ -2418,6 +2862,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -2435,6 +2883,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -2448,6 +2900,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return This builder for chaining.
        */
@@ -2458,6 +2914,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -2474,6 +2934,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @return The medicalOrganizationCode.
        */
@@ -2490,6 +2954,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -2507,6 +2975,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -2520,6 +2992,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @return This builder for chaining.
        */
@@ -2530,6 +3006,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -2546,6 +3026,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object medicalDepartmentName_ = "";
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @return The medicalDepartmentName.
        */
@@ -2562,6 +3046,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @return The bytes for medicalDepartmentName.
        */
@@ -2579,6 +3067,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @param value The medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -2592,6 +3084,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @return This builder for chaining.
        */
@@ -2602,6 +3098,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @param value The bytes for medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -2618,6 +3118,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object userType_ = "";
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @return The userType.
        */
@@ -2634,6 +3138,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @return The bytes for userType.
        */
@@ -2651,6 +3159,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @param value The userType to set.
        * @return This builder for chaining.
@@ -2664,6 +3176,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @return This builder for chaining.
        */
@@ -2674,6 +3190,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @param value The bytes for userType to set.
        * @return This builder for chaining.
@@ -2690,6 +3210,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @return The outpatientNumber.
        */
@@ -2706,6 +3230,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -2723,6 +3251,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -2736,6 +3268,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @return This builder for chaining.
        */
@@ -2746,6 +3282,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -2762,6 +3302,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @return The inpatientNumber.
        */
@@ -2778,6 +3322,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -2795,6 +3343,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -2808,6 +3360,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @return This builder for chaining.
        */
@@ -2818,6 +3374,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -2834,6 +3394,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object diagnosisDate_ = "";
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @return The diagnosisDate.
        */
@@ -2850,6 +3414,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @return The bytes for diagnosisDate.
        */
@@ -2867,6 +3435,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @param value The diagnosisDate to set.
        * @return This builder for chaining.
@@ -2880,6 +3452,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @return This builder for chaining.
        */
@@ -2890,6 +3466,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @param value The bytes for diagnosisDate to set.
        * @return This builder for chaining.
@@ -2906,6 +3486,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object hospitalizedDate_ = "";
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @return The hospitalizedDate.
        */
@@ -2922,6 +3506,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @return The bytes for hospitalizedDate.
        */
@@ -2939,6 +3527,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @param value The hospitalizedDate to set.
        * @return This builder for chaining.
@@ -2952,6 +3544,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @return This builder for chaining.
        */
@@ -2962,6 +3558,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @param value The bytes for hospitalizedDate to set.
        * @return This builder for chaining.
@@ -2978,6 +3578,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object dischargeDate_ = "";
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @return The dischargeDate.
        */
@@ -2994,6 +3598,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @return The bytes for dischargeDate.
        */
@@ -3011,6 +3619,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @param value The dischargeDate to set.
        * @return This builder for chaining.
@@ -3024,6 +3636,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @return This builder for chaining.
        */
@@ -3034,6 +3650,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @param value The bytes for dischargeDate to set.
        * @return This builder for chaining.
@@ -3050,6 +3670,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object sickenDate_ = "";
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @return The sickenDate.
        */
@@ -3066,6 +3690,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @return The bytes for sickenDate.
        */
@@ -3083,6 +3711,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @param value The sickenDate to set.
        * @return This builder for chaining.
@@ -3096,6 +3728,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @return This builder for chaining.
        */
@@ -3106,6 +3742,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @param value The bytes for sickenDate to set.
        * @return This builder for chaining.
@@ -3122,6 +3762,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object westernMedicineCode_ = "";
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @return The westernMedicineCode.
        */
@@ -3138,6 +3782,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @return The bytes for westernMedicineCode.
        */
@@ -3155,6 +3803,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @param value The westernMedicineCode to set.
        * @return This builder for chaining.
@@ -3168,6 +3820,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @return This builder for chaining.
        */
@@ -3178,6 +3834,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @param value The bytes for westernMedicineCode to set.
        * @return This builder for chaining.
@@ -3194,6 +3854,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tmcDiseaseCode_ = "";
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @return The tmcDiseaseCode.
        */
@@ -3210,6 +3874,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @return The bytes for tmcDiseaseCode.
        */
@@ -3227,6 +3895,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @param value The tmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -3240,6 +3912,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @return This builder for chaining.
        */
@@ -3250,6 +3926,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @param value The bytes for tmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -3266,6 +3946,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tmcSymptomsCode_ = "";
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @return The tmcSymptomsCode.
        */
@@ -3282,6 +3966,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @return The bytes for tmcSymptomsCode.
        */
@@ -3299,6 +3987,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @param value The tmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -3312,6 +4004,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @return This builder for chaining.
        */
@@ -3322,6 +4018,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @param value The bytes for tmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -3338,6 +4038,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object otherWesternMedicineCode_ = "";
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @return The otherWesternMedicineCode.
        */
@@ -3354,6 +4058,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @return The bytes for otherWesternMedicineCode.
        */
@@ -3371,6 +4079,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @param value The otherWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -3384,6 +4096,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @return This builder for chaining.
        */
@@ -3394,6 +4110,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @param value The bytes for otherWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -3410,6 +4130,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object operationCode_ = "";
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @return The operationCode.
        */
@@ -3426,6 +4150,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @return The bytes for operationCode.
        */
@@ -3443,6 +4171,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @param value The operationCode to set.
        * @return This builder for chaining.
@@ -3456,6 +4188,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @return This builder for chaining.
        */
@@ -3466,6 +4202,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @param value The bytes for operationCode to set.
        * @return This builder for chaining.
@@ -3482,6 +4222,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugName_ = "";
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @return The drugName.
        */
@@ -3498,6 +4242,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @return The bytes for drugName.
        */
@@ -3515,6 +4263,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @param value The drugName to set.
        * @return This builder for chaining.
@@ -3528,6 +4280,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @return This builder for chaining.
        */
@@ -3538,6 +4294,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @param value The bytes for drugName to set.
        * @return This builder for chaining.
@@ -3554,6 +4314,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugUse_ = "";
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @return The drugUse.
        */
@@ -3570,6 +4334,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @return The bytes for drugUse.
        */
@@ -3587,6 +4355,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @param value The drugUse to set.
        * @return This builder for chaining.
@@ -3600,6 +4372,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @return This builder for chaining.
        */
@@ -3610,6 +4386,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @param value The bytes for drugUse to set.
        * @return This builder for chaining.
@@ -3626,6 +4406,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugReactions_ = "";
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @return The drugReactions.
        */
@@ -3642,6 +4426,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @return The bytes for drugReactions.
        */
@@ -3659,6 +4447,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @param value The drugReactions to set.
        * @return This builder for chaining.
@@ -3672,6 +4464,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @return This builder for chaining.
        */
@@ -3682,6 +4478,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @param value The bytes for drugReactions to set.
        * @return This builder for chaining.
@@ -3698,6 +4498,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tcmCode_ = "";
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @return The tcmCode.
        */
@@ -3714,6 +4518,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @return The bytes for tcmCode.
        */
@@ -3731,6 +4539,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @param value The tcmCode to set.
        * @return This builder for chaining.
@@ -3744,6 +4556,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @return This builder for chaining.
        */
@@ -3754,6 +4570,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @param value The bytes for tcmCode to set.
        * @return This builder for chaining.
@@ -3770,6 +4590,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object causeOfDeath_ = "";
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @return The causeOfDeath.
        */
@@ -3786,6 +4610,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @return The bytes for causeOfDeath.
        */
@@ -3803,6 +4631,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @param value The causeOfDeath to set.
        * @return This builder for chaining.
@@ -3816,6 +4648,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @return This builder for chaining.
        */
@@ -3826,6 +4662,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @param value The bytes for causeOfDeath to set.
        * @return This builder for chaining.
@@ -3842,6 +4682,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object outcomeOfTheCondition_ = "";
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @return The outcomeOfTheCondition.
        */
@@ -3858,6 +4702,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @return The bytes for outcomeOfTheCondition.
        */
@@ -3875,6 +4723,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @param value The outcomeOfTheCondition to set.
        * @return This builder for chaining.
@@ -3888,6 +4740,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @return This builder for chaining.
        */
@@ -3898,6 +4754,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @param value The bytes for outcomeOfTheCondition to set.
        * @return This builder for chaining.
@@ -3914,6 +4774,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object responsibleName_ = "";
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @return The responsibleName.
        */
@@ -3930,6 +4794,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @return The bytes for responsibleName.
        */
@@ -3947,6 +4815,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @param value The responsibleName to set.
        * @return This builder for chaining.
@@ -3960,6 +4832,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @return This builder for chaining.
        */
@@ -3970,6 +4846,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @param value The bytes for responsibleName to set.
        * @return This builder for chaining.
@@ -3986,6 +4866,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object diagnosisContent_ = "";
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @return The diagnosisContent.
        */
@@ -4002,6 +4886,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @return The bytes for diagnosisContent.
        */
@@ -4019,6 +4907,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @param value The diagnosisContent to set.
        * @return This builder for chaining.
@@ -4032,6 +4924,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @return This builder for chaining.
        */
@@ -4042,6 +4938,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @param value The bytes for diagnosisContent to set.
        * @return This builder for chaining.
@@ -4058,6 +4958,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object otherDisposals_ = "";
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @return The otherDisposals.
        */
@@ -4074,6 +4978,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @return The bytes for otherDisposals.
        */
@@ -4091,6 +4999,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @param value The otherDisposals to set.
        * @return This builder for chaining.
@@ -4104,6 +5016,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @return This builder for chaining.
        */
@@ -4114,6 +5030,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @param value The bytes for otherDisposals to set.
        * @return This builder for chaining.
@@ -4673,11 +5593,19 @@ public final class MedicalRecordUserHealthEvent {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The bytes for patientId.
      */
@@ -4685,11 +5613,19 @@ public final class MedicalRecordUserHealthEvent {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -4697,11 +5633,19 @@ public final class MedicalRecordUserHealthEvent {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 3;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 3;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -4709,11 +5653,19 @@ public final class MedicalRecordUserHealthEvent {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 4;</code>
      * @return The medicalDepartmentName.
      */
     java.lang.String getMedicalDepartmentName();
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 4;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -4721,11 +5673,19 @@ public final class MedicalRecordUserHealthEvent {
         getMedicalDepartmentNameBytes();
 
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 5;</code>
      * @return The userType.
      */
     java.lang.String getUserType();
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 5;</code>
      * @return The bytes for userType.
      */
@@ -4733,11 +5693,19 @@ public final class MedicalRecordUserHealthEvent {
         getUserTypeBytes();
 
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 6;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 6;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -4745,11 +5713,19 @@ public final class MedicalRecordUserHealthEvent {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 7;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 7;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -4757,11 +5733,19 @@ public final class MedicalRecordUserHealthEvent {
         getInpatientNumberBytes();
 
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 8;</code>
      * @return The diagnosisDate.
      */
     java.lang.String getDiagnosisDate();
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 8;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -4769,11 +5753,19 @@ public final class MedicalRecordUserHealthEvent {
         getDiagnosisDateBytes();
 
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 9;</code>
      * @return The hospitalizedDate.
      */
     java.lang.String getHospitalizedDate();
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 9;</code>
      * @return The bytes for hospitalizedDate.
      */
@@ -4781,11 +5773,19 @@ public final class MedicalRecordUserHealthEvent {
         getHospitalizedDateBytes();
 
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 10;</code>
      * @return The dischargeDate.
      */
     java.lang.String getDischargeDate();
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 10;</code>
      * @return The bytes for dischargeDate.
      */
@@ -4793,11 +5793,19 @@ public final class MedicalRecordUserHealthEvent {
         getDischargeDateBytes();
 
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 11;</code>
      * @return The sickenDate.
      */
     java.lang.String getSickenDate();
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 11;</code>
      * @return The bytes for sickenDate.
      */
@@ -4805,11 +5813,19 @@ public final class MedicalRecordUserHealthEvent {
         getSickenDateBytes();
 
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 12;</code>
      * @return The westernMedicineCode.
      */
     java.lang.String getWesternMedicineCode();
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 12;</code>
      * @return The bytes for westernMedicineCode.
      */
@@ -4817,11 +5833,19 @@ public final class MedicalRecordUserHealthEvent {
         getWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 13;</code>
      * @return The tmcDiseaseCode.
      */
     java.lang.String getTmcDiseaseCode();
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 13;</code>
      * @return The bytes for tmcDiseaseCode.
      */
@@ -4829,11 +5853,19 @@ public final class MedicalRecordUserHealthEvent {
         getTmcDiseaseCodeBytes();
 
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 14;</code>
      * @return The tmcSymptomsCode.
      */
     java.lang.String getTmcSymptomsCode();
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 14;</code>
      * @return The bytes for tmcSymptomsCode.
      */
@@ -4841,11 +5873,19 @@ public final class MedicalRecordUserHealthEvent {
         getTmcSymptomsCodeBytes();
 
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 15;</code>
      * @return The otherWesternMedicineCode.
      */
     java.lang.String getOtherWesternMedicineCode();
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 15;</code>
      * @return The bytes for otherWesternMedicineCode.
      */
@@ -4853,11 +5893,19 @@ public final class MedicalRecordUserHealthEvent {
         getOtherWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 16;</code>
      * @return The operationCode.
      */
     java.lang.String getOperationCode();
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 16;</code>
      * @return The bytes for operationCode.
      */
@@ -4865,11 +5913,19 @@ public final class MedicalRecordUserHealthEvent {
         getOperationCodeBytes();
 
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 17;</code>
      * @return The drugName.
      */
     java.lang.String getDrugName();
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 17;</code>
      * @return The bytes for drugName.
      */
@@ -4877,11 +5933,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugNameBytes();
 
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 18;</code>
      * @return The drugUse.
      */
     java.lang.String getDrugUse();
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 18;</code>
      * @return The bytes for drugUse.
      */
@@ -4889,11 +5953,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugUseBytes();
 
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 19;</code>
      * @return The drugReactions.
      */
     java.lang.String getDrugReactions();
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 19;</code>
      * @return The bytes for drugReactions.
      */
@@ -4901,11 +5973,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugReactionsBytes();
 
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 20;</code>
      * @return The tcmCode.
      */
     java.lang.String getTcmCode();
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 20;</code>
      * @return The bytes for tcmCode.
      */
@@ -4913,11 +5993,19 @@ public final class MedicalRecordUserHealthEvent {
         getTcmCodeBytes();
 
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 21;</code>
      * @return The causeOfDeath.
      */
     java.lang.String getCauseOfDeath();
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 21;</code>
      * @return The bytes for causeOfDeath.
      */
@@ -4925,11 +6013,19 @@ public final class MedicalRecordUserHealthEvent {
         getCauseOfDeathBytes();
 
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 22;</code>
      * @return The outcomeOfTheCondition.
      */
     java.lang.String getOutcomeOfTheCondition();
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 22;</code>
      * @return The bytes for outcomeOfTheCondition.
      */
@@ -4937,11 +6033,19 @@ public final class MedicalRecordUserHealthEvent {
         getOutcomeOfTheConditionBytes();
 
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 23;</code>
      * @return The responsibleName.
      */
     java.lang.String getResponsibleName();
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 23;</code>
      * @return The bytes for responsibleName.
      */
@@ -4949,11 +6053,19 @@ public final class MedicalRecordUserHealthEvent {
         getResponsibleNameBytes();
 
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 24;</code>
      * @return The diagnosisContent.
      */
     java.lang.String getDiagnosisContent();
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 24;</code>
      * @return The bytes for diagnosisContent.
      */
@@ -4961,11 +6073,19 @@ public final class MedicalRecordUserHealthEvent {
         getDiagnosisContentBytes();
 
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 25;</code>
      * @return The otherDisposals.
      */
     java.lang.String getOtherDisposals();
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 25;</code>
      * @return The bytes for otherDisposals.
      */
@@ -5036,6 +6156,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The patientId.
      */
@@ -5053,6 +6177,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The bytes for patientId.
      */
@@ -5075,6 +6203,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The healthCardNumber.
      */
@@ -5092,6 +6224,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -5114,6 +6250,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 3;</code>
      * @return The medicalOrganizationCode.
      */
@@ -5131,6 +6271,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 3;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -5153,6 +6297,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalDepartmentName_ = "";
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 4;</code>
      * @return The medicalDepartmentName.
      */
@@ -5170,6 +6318,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 4;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -5192,6 +6344,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userType_ = "";
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 5;</code>
      * @return The userType.
      */
@@ -5209,6 +6365,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 5;</code>
      * @return The bytes for userType.
      */
@@ -5231,6 +6391,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 6;</code>
      * @return The outpatientNumber.
      */
@@ -5248,6 +6412,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 6;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -5270,6 +6438,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 7;</code>
      * @return The inpatientNumber.
      */
@@ -5287,6 +6459,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 7;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -5309,6 +6485,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisDate_ = "";
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 8;</code>
      * @return The diagnosisDate.
      */
@@ -5326,6 +6506,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 8;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -5348,6 +6532,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object hospitalizedDate_ = "";
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 9;</code>
      * @return The hospitalizedDate.
      */
@@ -5365,6 +6553,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 9;</code>
      * @return The bytes for hospitalizedDate.
      */
@@ -5387,6 +6579,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object dischargeDate_ = "";
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 10;</code>
      * @return The dischargeDate.
      */
@@ -5404,6 +6600,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 10;</code>
      * @return The bytes for dischargeDate.
      */
@@ -5426,6 +6626,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sickenDate_ = "";
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 11;</code>
      * @return The sickenDate.
      */
@@ -5443,6 +6647,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 11;</code>
      * @return The bytes for sickenDate.
      */
@@ -5465,6 +6673,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object westernMedicineCode_ = "";
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 12;</code>
      * @return The westernMedicineCode.
      */
@@ -5482,6 +6694,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 12;</code>
      * @return The bytes for westernMedicineCode.
      */
@@ -5504,6 +6720,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcDiseaseCode_ = "";
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 13;</code>
      * @return The tmcDiseaseCode.
      */
@@ -5521,6 +6741,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 13;</code>
      * @return The bytes for tmcDiseaseCode.
      */
@@ -5543,6 +6767,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcSymptomsCode_ = "";
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 14;</code>
      * @return The tmcSymptomsCode.
      */
@@ -5560,6 +6788,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 14;</code>
      * @return The bytes for tmcSymptomsCode.
      */
@@ -5582,6 +6814,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object otherWesternMedicineCode_ = "";
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 15;</code>
      * @return The otherWesternMedicineCode.
      */
@@ -5599,6 +6835,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 15;</code>
      * @return The bytes for otherWesternMedicineCode.
      */
@@ -5621,6 +6861,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCode_ = "";
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 16;</code>
      * @return The operationCode.
      */
@@ -5638,6 +6882,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 16;</code>
      * @return The bytes for operationCode.
      */
@@ -5660,6 +6908,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugName_ = "";
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 17;</code>
      * @return The drugName.
      */
@@ -5677,6 +6929,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 17;</code>
      * @return The bytes for drugName.
      */
@@ -5699,6 +6955,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugUse_ = "";
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 18;</code>
      * @return The drugUse.
      */
@@ -5716,6 +6976,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 18;</code>
      * @return The bytes for drugUse.
      */
@@ -5738,6 +7002,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugReactions_ = "";
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 19;</code>
      * @return The drugReactions.
      */
@@ -5755,6 +7023,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 19;</code>
      * @return The bytes for drugReactions.
      */
@@ -5777,6 +7049,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tcmCode_ = "";
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 20;</code>
      * @return The tcmCode.
      */
@@ -5794,6 +7070,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 20;</code>
      * @return The bytes for tcmCode.
      */
@@ -5816,6 +7096,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object causeOfDeath_ = "";
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 21;</code>
      * @return The causeOfDeath.
      */
@@ -5833,6 +7117,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 21;</code>
      * @return The bytes for causeOfDeath.
      */
@@ -5855,6 +7143,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outcomeOfTheCondition_ = "";
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 22;</code>
      * @return The outcomeOfTheCondition.
      */
@@ -5872,6 +7164,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 22;</code>
      * @return The bytes for outcomeOfTheCondition.
      */
@@ -5894,6 +7190,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object responsibleName_ = "";
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 23;</code>
      * @return The responsibleName.
      */
@@ -5911,6 +7211,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 23;</code>
      * @return The bytes for responsibleName.
      */
@@ -5933,6 +7237,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisContent_ = "";
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 24;</code>
      * @return The diagnosisContent.
      */
@@ -5950,6 +7258,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 24;</code>
      * @return The bytes for diagnosisContent.
      */
@@ -5972,6 +7284,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object otherDisposals_ = "";
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 25;</code>
      * @return The otherDisposals.
      */
@@ -5989,6 +7305,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 25;</code>
      * @return The bytes for otherDisposals.
      */
@@ -6911,6 +8231,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return The patientId.
        */
@@ -6927,6 +8251,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return The bytes for patientId.
        */
@@ -6944,6 +8272,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -6957,6 +8289,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return This builder for chaining.
        */
@@ -6967,6 +8303,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -6983,6 +8323,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @return The healthCardNumber.
        */
@@ -6999,6 +8343,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -7016,6 +8364,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -7029,6 +8381,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @return This builder for chaining.
        */
@@ -7039,6 +8395,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -7055,6 +8415,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 3;</code>
        * @return The medicalOrganizationCode.
        */
@@ -7071,6 +8435,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 3;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -7088,6 +8456,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 3;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -7101,6 +8473,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 3;</code>
        * @return This builder for chaining.
        */
@@ -7111,6 +8487,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 3;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -7127,6 +8507,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object medicalDepartmentName_ = "";
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 4;</code>
        * @return The medicalDepartmentName.
        */
@@ -7143,6 +8527,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 4;</code>
        * @return The bytes for medicalDepartmentName.
        */
@@ -7160,6 +8548,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 4;</code>
        * @param value The medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -7173,6 +8565,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 4;</code>
        * @return This builder for chaining.
        */
@@ -7183,6 +8579,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 4;</code>
        * @param value The bytes for medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -7199,6 +8599,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object userType_ = "";
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 5;</code>
        * @return The userType.
        */
@@ -7215,6 +8619,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 5;</code>
        * @return The bytes for userType.
        */
@@ -7232,6 +8640,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 5;</code>
        * @param value The userType to set.
        * @return This builder for chaining.
@@ -7245,6 +8657,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 5;</code>
        * @return This builder for chaining.
        */
@@ -7255,6 +8671,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 5;</code>
        * @param value The bytes for userType to set.
        * @return This builder for chaining.
@@ -7271,6 +8691,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 6;</code>
        * @return The outpatientNumber.
        */
@@ -7287,6 +8711,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 6;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -7304,6 +8732,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 6;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -7317,6 +8749,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 6;</code>
        * @return This builder for chaining.
        */
@@ -7327,6 +8763,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 6;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -7343,6 +8783,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 7;</code>
        * @return The inpatientNumber.
        */
@@ -7359,6 +8803,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 7;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -7376,6 +8824,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 7;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -7389,6 +8841,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 7;</code>
        * @return This builder for chaining.
        */
@@ -7399,6 +8855,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 7;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -7415,6 +8875,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object diagnosisDate_ = "";
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 8;</code>
        * @return The diagnosisDate.
        */
@@ -7431,6 +8895,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 8;</code>
        * @return The bytes for diagnosisDate.
        */
@@ -7448,6 +8916,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 8;</code>
        * @param value The diagnosisDate to set.
        * @return This builder for chaining.
@@ -7461,6 +8933,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 8;</code>
        * @return This builder for chaining.
        */
@@ -7471,6 +8947,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 8;</code>
        * @param value The bytes for diagnosisDate to set.
        * @return This builder for chaining.
@@ -7487,6 +8967,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object hospitalizedDate_ = "";
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 9;</code>
        * @return The hospitalizedDate.
        */
@@ -7503,6 +8987,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 9;</code>
        * @return The bytes for hospitalizedDate.
        */
@@ -7520,6 +9008,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 9;</code>
        * @param value The hospitalizedDate to set.
        * @return This builder for chaining.
@@ -7533,6 +9025,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 9;</code>
        * @return This builder for chaining.
        */
@@ -7543,6 +9039,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 9;</code>
        * @param value The bytes for hospitalizedDate to set.
        * @return This builder for chaining.
@@ -7559,6 +9059,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object dischargeDate_ = "";
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 10;</code>
        * @return The dischargeDate.
        */
@@ -7575,6 +9079,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 10;</code>
        * @return The bytes for dischargeDate.
        */
@@ -7592,6 +9100,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 10;</code>
        * @param value The dischargeDate to set.
        * @return This builder for chaining.
@@ -7605,6 +9117,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 10;</code>
        * @return This builder for chaining.
        */
@@ -7615,6 +9131,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 10;</code>
        * @param value The bytes for dischargeDate to set.
        * @return This builder for chaining.
@@ -7631,6 +9151,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object sickenDate_ = "";
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 11;</code>
        * @return The sickenDate.
        */
@@ -7647,6 +9171,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 11;</code>
        * @return The bytes for sickenDate.
        */
@@ -7664,6 +9192,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 11;</code>
        * @param value The sickenDate to set.
        * @return This builder for chaining.
@@ -7677,6 +9209,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 11;</code>
        * @return This builder for chaining.
        */
@@ -7687,6 +9223,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 11;</code>
        * @param value The bytes for sickenDate to set.
        * @return This builder for chaining.
@@ -7703,6 +9243,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object westernMedicineCode_ = "";
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 12;</code>
        * @return The westernMedicineCode.
        */
@@ -7719,6 +9263,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 12;</code>
        * @return The bytes for westernMedicineCode.
        */
@@ -7736,6 +9284,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 12;</code>
        * @param value The westernMedicineCode to set.
        * @return This builder for chaining.
@@ -7749,6 +9301,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 12;</code>
        * @return This builder for chaining.
        */
@@ -7759,6 +9315,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 12;</code>
        * @param value The bytes for westernMedicineCode to set.
        * @return This builder for chaining.
@@ -7775,6 +9335,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tmcDiseaseCode_ = "";
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 13;</code>
        * @return The tmcDiseaseCode.
        */
@@ -7791,6 +9355,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 13;</code>
        * @return The bytes for tmcDiseaseCode.
        */
@@ -7808,6 +9376,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 13;</code>
        * @param value The tmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -7821,6 +9393,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 13;</code>
        * @return This builder for chaining.
        */
@@ -7831,6 +9407,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 13;</code>
        * @param value The bytes for tmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -7847,6 +9427,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tmcSymptomsCode_ = "";
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 14;</code>
        * @return The tmcSymptomsCode.
        */
@@ -7863,6 +9447,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 14;</code>
        * @return The bytes for tmcSymptomsCode.
        */
@@ -7880,6 +9468,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 14;</code>
        * @param value The tmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -7893,6 +9485,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 14;</code>
        * @return This builder for chaining.
        */
@@ -7903,6 +9499,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 14;</code>
        * @param value The bytes for tmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -7919,6 +9519,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object otherWesternMedicineCode_ = "";
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 15;</code>
        * @return The otherWesternMedicineCode.
        */
@@ -7935,6 +9539,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 15;</code>
        * @return The bytes for otherWesternMedicineCode.
        */
@@ -7952,6 +9560,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 15;</code>
        * @param value The otherWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -7965,6 +9577,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 15;</code>
        * @return This builder for chaining.
        */
@@ -7975,6 +9591,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 15;</code>
        * @param value The bytes for otherWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -7991,6 +9611,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object operationCode_ = "";
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 16;</code>
        * @return The operationCode.
        */
@@ -8007,6 +9631,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 16;</code>
        * @return The bytes for operationCode.
        */
@@ -8024,6 +9652,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 16;</code>
        * @param value The operationCode to set.
        * @return This builder for chaining.
@@ -8037,6 +9669,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 16;</code>
        * @return This builder for chaining.
        */
@@ -8047,6 +9683,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 16;</code>
        * @param value The bytes for operationCode to set.
        * @return This builder for chaining.
@@ -8063,6 +9703,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugName_ = "";
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 17;</code>
        * @return The drugName.
        */
@@ -8079,6 +9723,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 17;</code>
        * @return The bytes for drugName.
        */
@@ -8096,6 +9744,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 17;</code>
        * @param value The drugName to set.
        * @return This builder for chaining.
@@ -8109,6 +9761,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 17;</code>
        * @return This builder for chaining.
        */
@@ -8119,6 +9775,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 17;</code>
        * @param value The bytes for drugName to set.
        * @return This builder for chaining.
@@ -8135,6 +9795,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugUse_ = "";
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 18;</code>
        * @return The drugUse.
        */
@@ -8151,6 +9815,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 18;</code>
        * @return The bytes for drugUse.
        */
@@ -8168,6 +9836,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 18;</code>
        * @param value The drugUse to set.
        * @return This builder for chaining.
@@ -8181,6 +9853,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 18;</code>
        * @return This builder for chaining.
        */
@@ -8191,6 +9867,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 18;</code>
        * @param value The bytes for drugUse to set.
        * @return This builder for chaining.
@@ -8207,6 +9887,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugReactions_ = "";
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 19;</code>
        * @return The drugReactions.
        */
@@ -8223,6 +9907,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 19;</code>
        * @return The bytes for drugReactions.
        */
@@ -8240,6 +9928,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 19;</code>
        * @param value The drugReactions to set.
        * @return This builder for chaining.
@@ -8253,6 +9945,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 19;</code>
        * @return This builder for chaining.
        */
@@ -8263,6 +9959,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 19;</code>
        * @param value The bytes for drugReactions to set.
        * @return This builder for chaining.
@@ -8279,6 +9979,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tcmCode_ = "";
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 20;</code>
        * @return The tcmCode.
        */
@@ -8295,6 +9999,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 20;</code>
        * @return The bytes for tcmCode.
        */
@@ -8312,6 +10020,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 20;</code>
        * @param value The tcmCode to set.
        * @return This builder for chaining.
@@ -8325,6 +10037,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 20;</code>
        * @return This builder for chaining.
        */
@@ -8335,6 +10051,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 20;</code>
        * @param value The bytes for tcmCode to set.
        * @return This builder for chaining.
@@ -8351,6 +10071,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object causeOfDeath_ = "";
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 21;</code>
        * @return The causeOfDeath.
        */
@@ -8367,6 +10091,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 21;</code>
        * @return The bytes for causeOfDeath.
        */
@@ -8384,6 +10112,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 21;</code>
        * @param value The causeOfDeath to set.
        * @return This builder for chaining.
@@ -8397,6 +10129,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 21;</code>
        * @return This builder for chaining.
        */
@@ -8407,6 +10143,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 21;</code>
        * @param value The bytes for causeOfDeath to set.
        * @return This builder for chaining.
@@ -8423,6 +10163,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object outcomeOfTheCondition_ = "";
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 22;</code>
        * @return The outcomeOfTheCondition.
        */
@@ -8439,6 +10183,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 22;</code>
        * @return The bytes for outcomeOfTheCondition.
        */
@@ -8456,6 +10204,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 22;</code>
        * @param value The outcomeOfTheCondition to set.
        * @return This builder for chaining.
@@ -8469,6 +10221,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 22;</code>
        * @return This builder for chaining.
        */
@@ -8479,6 +10235,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 22;</code>
        * @param value The bytes for outcomeOfTheCondition to set.
        * @return This builder for chaining.
@@ -8495,6 +10255,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object responsibleName_ = "";
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 23;</code>
        * @return The responsibleName.
        */
@@ -8511,6 +10275,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 23;</code>
        * @return The bytes for responsibleName.
        */
@@ -8528,6 +10296,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 23;</code>
        * @param value The responsibleName to set.
        * @return This builder for chaining.
@@ -8541,6 +10313,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 23;</code>
        * @return This builder for chaining.
        */
@@ -8551,6 +10327,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 23;</code>
        * @param value The bytes for responsibleName to set.
        * @return This builder for chaining.
@@ -8567,6 +10347,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object diagnosisContent_ = "";
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 24;</code>
        * @return The diagnosisContent.
        */
@@ -8583,6 +10367,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 24;</code>
        * @return The bytes for diagnosisContent.
        */
@@ -8600,6 +10388,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 24;</code>
        * @param value The diagnosisContent to set.
        * @return This builder for chaining.
@@ -8613,6 +10405,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 24;</code>
        * @return This builder for chaining.
        */
@@ -8623,6 +10419,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 24;</code>
        * @param value The bytes for diagnosisContent to set.
        * @return This builder for chaining.
@@ -8639,6 +10439,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object otherDisposals_ = "";
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 25;</code>
        * @return The otherDisposals.
        */
@@ -8655,6 +10459,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 25;</code>
        * @return The bytes for otherDisposals.
        */
@@ -8672,6 +10480,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 25;</code>
        * @param value The otherDisposals to set.
        * @return This builder for chaining.
@@ -8685,6 +10497,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 25;</code>
        * @return This builder for chaining.
        */
@@ -8695,6 +10511,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 25;</code>
        * @param value The bytes for otherDisposals to set.
        * @return This builder for chaining.
@@ -8777,6 +10597,10 @@ public final class MedicalRecordUserHealthEvent {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *添加结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -8820,6 +10644,10 @@ public final class MedicalRecordUserHealthEvent {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *添加结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -9155,6 +10983,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private int result_ ;
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -9163,6 +10995,10 @@ public final class MedicalRecordUserHealthEvent {
         return result_;
       }
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -9175,6 +11011,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -9253,17 +11093,29 @@ public final class MedicalRecordUserHealthEvent {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -9271,11 +11123,19 @@ public final class MedicalRecordUserHealthEvent {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -9283,11 +11143,19 @@ public final class MedicalRecordUserHealthEvent {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The medicalOrganizationCode.
      */
     java.lang.String getMedicalOrganizationCode();
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -9295,11 +11163,19 @@ public final class MedicalRecordUserHealthEvent {
         getMedicalOrganizationCodeBytes();
 
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The medicalDepartmentName.
      */
     java.lang.String getMedicalDepartmentName();
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -9307,11 +11183,19 @@ public final class MedicalRecordUserHealthEvent {
         getMedicalDepartmentNameBytes();
 
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The userType.
      */
     java.lang.String getUserType();
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The bytes for userType.
      */
@@ -9319,11 +11203,19 @@ public final class MedicalRecordUserHealthEvent {
         getUserTypeBytes();
 
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -9331,11 +11223,19 @@ public final class MedicalRecordUserHealthEvent {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -9343,11 +11243,19 @@ public final class MedicalRecordUserHealthEvent {
         getInpatientNumberBytes();
 
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The diagnosisDate.
      */
     java.lang.String getDiagnosisDate();
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -9355,11 +11263,19 @@ public final class MedicalRecordUserHealthEvent {
         getDiagnosisDateBytes();
 
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The hospitalizedDate.
      */
     java.lang.String getHospitalizedDate();
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The bytes for hospitalizedDate.
      */
@@ -9367,11 +11283,19 @@ public final class MedicalRecordUserHealthEvent {
         getHospitalizedDateBytes();
 
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The dischargeDate.
      */
     java.lang.String getDischargeDate();
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The bytes for dischargeDate.
      */
@@ -9379,11 +11303,19 @@ public final class MedicalRecordUserHealthEvent {
         getDischargeDateBytes();
 
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The sickenDate.
      */
     java.lang.String getSickenDate();
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The bytes for sickenDate.
      */
@@ -9391,11 +11323,19 @@ public final class MedicalRecordUserHealthEvent {
         getSickenDateBytes();
 
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The westernMedicineCode.
      */
     java.lang.String getWesternMedicineCode();
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The bytes for westernMedicineCode.
      */
@@ -9403,11 +11343,19 @@ public final class MedicalRecordUserHealthEvent {
         getWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The tmcDiseaseCode.
      */
     java.lang.String getTmcDiseaseCode();
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The bytes for tmcDiseaseCode.
      */
@@ -9415,11 +11363,19 @@ public final class MedicalRecordUserHealthEvent {
         getTmcDiseaseCodeBytes();
 
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The tmcSymptomsCode.
      */
     java.lang.String getTmcSymptomsCode();
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The bytes for tmcSymptomsCode.
      */
@@ -9427,11 +11383,19 @@ public final class MedicalRecordUserHealthEvent {
         getTmcSymptomsCodeBytes();
 
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The otherWesternMedicineCode.
      */
     java.lang.String getOtherWesternMedicineCode();
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The bytes for otherWesternMedicineCode.
      */
@@ -9439,11 +11403,19 @@ public final class MedicalRecordUserHealthEvent {
         getOtherWesternMedicineCodeBytes();
 
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The operationCode.
      */
     java.lang.String getOperationCode();
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The bytes for operationCode.
      */
@@ -9451,11 +11423,19 @@ public final class MedicalRecordUserHealthEvent {
         getOperationCodeBytes();
 
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The drugName.
      */
     java.lang.String getDrugName();
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The bytes for drugName.
      */
@@ -9463,11 +11443,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugNameBytes();
 
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The drugUse.
      */
     java.lang.String getDrugUse();
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The bytes for drugUse.
      */
@@ -9475,11 +11463,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugUseBytes();
 
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The drugReactions.
      */
     java.lang.String getDrugReactions();
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The bytes for drugReactions.
      */
@@ -9487,11 +11483,19 @@ public final class MedicalRecordUserHealthEvent {
         getDrugReactionsBytes();
 
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The tcmCode.
      */
     java.lang.String getTcmCode();
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The bytes for tcmCode.
      */
@@ -9499,11 +11503,19 @@ public final class MedicalRecordUserHealthEvent {
         getTcmCodeBytes();
 
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The causeOfDeath.
      */
     java.lang.String getCauseOfDeath();
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The bytes for causeOfDeath.
      */
@@ -9511,11 +11523,19 @@ public final class MedicalRecordUserHealthEvent {
         getCauseOfDeathBytes();
 
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The outcomeOfTheCondition.
      */
     java.lang.String getOutcomeOfTheCondition();
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The bytes for outcomeOfTheCondition.
      */
@@ -9523,11 +11543,19 @@ public final class MedicalRecordUserHealthEvent {
         getOutcomeOfTheConditionBytes();
 
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The responsibleName.
      */
     java.lang.String getResponsibleName();
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The bytes for responsibleName.
      */
@@ -9535,11 +11563,19 @@ public final class MedicalRecordUserHealthEvent {
         getResponsibleNameBytes();
 
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The diagnosisContent.
      */
     java.lang.String getDiagnosisContent();
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The bytes for diagnosisContent.
      */
@@ -9547,11 +11583,19 @@ public final class MedicalRecordUserHealthEvent {
         getDiagnosisContentBytes();
 
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The otherDisposals.
      */
     java.lang.String getOtherDisposals();
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The bytes for otherDisposals.
      */
@@ -9621,6 +11665,10 @@ public final class MedicalRecordUserHealthEvent {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -9633,6 +11681,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -9650,6 +11702,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -9672,6 +11728,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
@@ -9689,6 +11749,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -9711,6 +11775,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalOrganizationCode_ = "";
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The medicalOrganizationCode.
      */
@@ -9728,6 +11796,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *医疗机构组织机构代码 WS218-2002
+     * </pre>
+     *
      * <code>string medicalOrganizationCode = 4;</code>
      * @return The bytes for medicalOrganizationCode.
      */
@@ -9750,6 +11822,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalDepartmentName_ = "";
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The medicalDepartmentName.
      */
@@ -9767,6 +11843,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *医疗机构科室名称
+     * </pre>
+     *
      * <code>string medicalDepartmentName = 5;</code>
      * @return The bytes for medicalDepartmentName.
      */
@@ -9789,6 +11869,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userType_ = "";
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The userType.
      */
@@ -9806,6 +11890,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *患者类型代码 CV09.00.404
+     * </pre>
+     *
      * <code>string userType = 6;</code>
      * @return The bytes for userType.
      */
@@ -9828,6 +11916,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The outpatientNumber.
      */
@@ -9845,6 +11937,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 7;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -9867,6 +11963,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The inpatientNumber.
      */
@@ -9884,6 +11984,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 8;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -9906,6 +12010,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisDate_ = "";
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The diagnosisDate.
      */
@@ -9923,6 +12031,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *就诊日期时间
+     * </pre>
+     *
      * <code>string diagnosisDate = 9;</code>
      * @return The bytes for diagnosisDate.
      */
@@ -9945,6 +12057,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object hospitalizedDate_ = "";
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The hospitalizedDate.
      */
@@ -9962,6 +12078,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *入院日期时间
+     * </pre>
+     *
      * <code>string hospitalizedDate = 10;</code>
      * @return The bytes for hospitalizedDate.
      */
@@ -9984,6 +12104,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object dischargeDate_ = "";
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The dischargeDate.
      */
@@ -10001,6 +12125,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *出院日期时间
+     * </pre>
+     *
      * <code>string dischargeDate = 11;</code>
      * @return The bytes for dischargeDate.
      */
@@ -10023,6 +12151,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object sickenDate_ = "";
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The sickenDate.
      */
@@ -10040,6 +12172,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *发病日期时间
+     * </pre>
+     *
      * <code>string sickenDate = 12;</code>
      * @return The bytes for sickenDate.
      */
@@ -10062,6 +12198,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object westernMedicineCode_ = "";
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The westernMedicineCode.
      */
@@ -10079,6 +12219,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *西医诊断编码 ICD-10
+     * </pre>
+     *
      * <code>string westernMedicineCode = 13;</code>
      * @return The bytes for westernMedicineCode.
      */
@@ -10101,6 +12245,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcDiseaseCode_ = "";
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The tmcDiseaseCode.
      */
@@ -10118,6 +12266,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中医病名代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcDiseaseCode = 14;</code>
      * @return The bytes for tmcDiseaseCode.
      */
@@ -10140,6 +12292,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tmcSymptomsCode_ = "";
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The tmcSymptomsCode.
      */
@@ -10157,6 +12313,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中医症候代码 GB/T15657
+     * </pre>
+     *
      * <code>string tmcSymptomsCode = 15;</code>
      * @return The bytes for tmcSymptomsCode.
      */
@@ -10179,6 +12339,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object otherWesternMedicineCode_ = "";
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The otherWesternMedicineCode.
      */
@@ -10196,6 +12360,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *其他西医诊断编码ICD-10
+     * </pre>
+     *
      * <code>string otherWesternMedicineCode = 16;</code>
      * @return The bytes for otherWesternMedicineCode.
      */
@@ -10218,6 +12386,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationCode_ = "";
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The operationCode.
      */
@@ -10235,6 +12407,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *手术及操作编码 ICD-9-CM-3
+     * </pre>
+     *
      * <code>string operationCode = 17;</code>
      * @return The bytes for operationCode.
      */
@@ -10257,6 +12433,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugName_ = "";
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The drugName.
      */
@@ -10274,6 +12454,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *关键药物名称
+     * </pre>
+     *
      * <code>string drugName = 18;</code>
      * @return The bytes for drugName.
      */
@@ -10296,6 +12480,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugUse_ = "";
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The drugUse.
      */
@@ -10313,6 +12501,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *关键药物用法
+     * </pre>
+     *
      * <code>string drugUse = 19;</code>
      * @return The bytes for drugUse.
      */
@@ -10335,6 +12527,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object drugReactions_ = "";
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The drugReactions.
      */
@@ -10352,6 +12548,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *药物不良反应情况
+     * </pre>
+     *
      * <code>string drugReactions = 20;</code>
      * @return The bytes for drugReactions.
      */
@@ -10374,6 +12574,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object tcmCode_ = "";
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The tcmCode.
      */
@@ -10391,6 +12595,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *中药使用类别代码 CV06.00.101
+     * </pre>
+     *
      * <code>string tcmCode = 21;</code>
      * @return The bytes for tcmCode.
      */
@@ -10413,6 +12621,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object causeOfDeath_ = "";
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The causeOfDeath.
      */
@@ -10430,6 +12642,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *根本死因代码ICD-10
+     * </pre>
+     *
      * <code>string causeOfDeath = 22;</code>
      * @return The bytes for causeOfDeath.
      */
@@ -10452,6 +12668,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outcomeOfTheCondition_ = "";
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The outcomeOfTheCondition.
      */
@@ -10469,6 +12689,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *病情转归代码CV05.10.010
+     * </pre>
+     *
      * <code>string outcomeOfTheCondition = 23;</code>
      * @return The bytes for outcomeOfTheCondition.
      */
@@ -10491,6 +12715,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object responsibleName_ = "";
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The responsibleName.
      */
@@ -10508,6 +12736,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *责任医师名称
+     * </pre>
+     *
      * <code>string responsibleName = 24;</code>
      * @return The bytes for responsibleName.
      */
@@ -10530,6 +12762,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object diagnosisContent_ = "";
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The diagnosisContent.
      */
@@ -10547,6 +12783,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *就诊原因
+     * </pre>
+     *
      * <code>string diagnosisContent = 25;</code>
      * @return The bytes for diagnosisContent.
      */
@@ -10569,6 +12809,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object otherDisposals_ = "";
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The otherDisposals.
      */
@@ -10586,6 +12830,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *其他医院处置
+     * </pre>
+     *
      * <code>string otherDisposals = 26;</code>
      * @return The bytes for otherDisposals.
      */
@@ -11532,6 +13780,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -11540,6 +13792,10 @@ public final class MedicalRecordUserHealthEvent {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -11552,6 +13808,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -11564,6 +13824,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -11580,6 +13844,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -11597,6 +13865,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -11610,6 +13882,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -11620,6 +13896,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -11636,6 +13916,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The healthCardNumber.
        */
@@ -11652,6 +13936,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -11669,6 +13957,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -11682,6 +13974,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return This builder for chaining.
        */
@@ -11692,6 +13988,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -11708,6 +14008,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @return The medicalOrganizationCode.
        */
@@ -11724,6 +14028,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @return The bytes for medicalOrganizationCode.
        */
@@ -11741,6 +14049,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @param value The medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -11754,6 +14066,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @return This builder for chaining.
        */
@@ -11764,6 +14080,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构组织机构代码 WS218-2002
+       * </pre>
+       *
        * <code>string medicalOrganizationCode = 4;</code>
        * @param value The bytes for medicalOrganizationCode to set.
        * @return This builder for chaining.
@@ -11780,6 +14100,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object medicalDepartmentName_ = "";
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @return The medicalDepartmentName.
        */
@@ -11796,6 +14120,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @return The bytes for medicalDepartmentName.
        */
@@ -11813,6 +14141,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @param value The medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -11826,6 +14158,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @return This builder for chaining.
        */
@@ -11836,6 +14172,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *医疗机构科室名称
+       * </pre>
+       *
        * <code>string medicalDepartmentName = 5;</code>
        * @param value The bytes for medicalDepartmentName to set.
        * @return This builder for chaining.
@@ -11852,6 +14192,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object userType_ = "";
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @return The userType.
        */
@@ -11868,6 +14212,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @return The bytes for userType.
        */
@@ -11885,6 +14233,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @param value The userType to set.
        * @return This builder for chaining.
@@ -11898,6 +14250,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @return This builder for chaining.
        */
@@ -11908,6 +14264,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *患者类型代码 CV09.00.404
+       * </pre>
+       *
        * <code>string userType = 6;</code>
        * @param value The bytes for userType to set.
        * @return This builder for chaining.
@@ -11924,6 +14284,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @return The outpatientNumber.
        */
@@ -11940,6 +14304,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -11957,6 +14325,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -11970,6 +14342,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @return This builder for chaining.
        */
@@ -11980,6 +14356,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 7;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -11996,6 +14376,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @return The inpatientNumber.
        */
@@ -12012,6 +14396,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -12029,6 +14417,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -12042,6 +14434,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @return This builder for chaining.
        */
@@ -12052,6 +14448,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 8;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -12068,6 +14468,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object diagnosisDate_ = "";
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @return The diagnosisDate.
        */
@@ -12084,6 +14488,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @return The bytes for diagnosisDate.
        */
@@ -12101,6 +14509,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @param value The diagnosisDate to set.
        * @return This builder for chaining.
@@ -12114,6 +14526,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @return This builder for chaining.
        */
@@ -12124,6 +14540,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊日期时间
+       * </pre>
+       *
        * <code>string diagnosisDate = 9;</code>
        * @param value The bytes for diagnosisDate to set.
        * @return This builder for chaining.
@@ -12140,6 +14560,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object hospitalizedDate_ = "";
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @return The hospitalizedDate.
        */
@@ -12156,6 +14580,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @return The bytes for hospitalizedDate.
        */
@@ -12173,6 +14601,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @param value The hospitalizedDate to set.
        * @return This builder for chaining.
@@ -12186,6 +14618,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @return This builder for chaining.
        */
@@ -12196,6 +14632,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *入院日期时间
+       * </pre>
+       *
        * <code>string hospitalizedDate = 10;</code>
        * @param value The bytes for hospitalizedDate to set.
        * @return This builder for chaining.
@@ -12212,6 +14652,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object dischargeDate_ = "";
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @return The dischargeDate.
        */
@@ -12228,6 +14672,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @return The bytes for dischargeDate.
        */
@@ -12245,6 +14693,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @param value The dischargeDate to set.
        * @return This builder for chaining.
@@ -12258,6 +14710,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @return This builder for chaining.
        */
@@ -12268,6 +14724,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *出院日期时间
+       * </pre>
+       *
        * <code>string dischargeDate = 11;</code>
        * @param value The bytes for dischargeDate to set.
        * @return This builder for chaining.
@@ -12284,6 +14744,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object sickenDate_ = "";
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @return The sickenDate.
        */
@@ -12300,6 +14764,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @return The bytes for sickenDate.
        */
@@ -12317,6 +14785,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @param value The sickenDate to set.
        * @return This builder for chaining.
@@ -12330,6 +14802,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @return This builder for chaining.
        */
@@ -12340,6 +14816,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *发病日期时间
+       * </pre>
+       *
        * <code>string sickenDate = 12;</code>
        * @param value The bytes for sickenDate to set.
        * @return This builder for chaining.
@@ -12356,6 +14836,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object westernMedicineCode_ = "";
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @return The westernMedicineCode.
        */
@@ -12372,6 +14856,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @return The bytes for westernMedicineCode.
        */
@@ -12389,6 +14877,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @param value The westernMedicineCode to set.
        * @return This builder for chaining.
@@ -12402,6 +14894,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @return This builder for chaining.
        */
@@ -12412,6 +14908,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *西医诊断编码 ICD-10
+       * </pre>
+       *
        * <code>string westernMedicineCode = 13;</code>
        * @param value The bytes for westernMedicineCode to set.
        * @return This builder for chaining.
@@ -12428,6 +14928,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tmcDiseaseCode_ = "";
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @return The tmcDiseaseCode.
        */
@@ -12444,6 +14948,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @return The bytes for tmcDiseaseCode.
        */
@@ -12461,6 +14969,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @param value The tmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -12474,6 +14986,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @return This builder for chaining.
        */
@@ -12484,6 +15000,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医病名代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcDiseaseCode = 14;</code>
        * @param value The bytes for tmcDiseaseCode to set.
        * @return This builder for chaining.
@@ -12500,6 +15020,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tmcSymptomsCode_ = "";
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @return The tmcSymptomsCode.
        */
@@ -12516,6 +15040,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @return The bytes for tmcSymptomsCode.
        */
@@ -12533,6 +15061,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @param value The tmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -12546,6 +15078,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @return This builder for chaining.
        */
@@ -12556,6 +15092,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中医症候代码 GB/T15657
+       * </pre>
+       *
        * <code>string tmcSymptomsCode = 15;</code>
        * @param value The bytes for tmcSymptomsCode to set.
        * @return This builder for chaining.
@@ -12572,6 +15112,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object otherWesternMedicineCode_ = "";
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @return The otherWesternMedicineCode.
        */
@@ -12588,6 +15132,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @return The bytes for otherWesternMedicineCode.
        */
@@ -12605,6 +15153,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @param value The otherWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -12618,6 +15170,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @return This builder for chaining.
        */
@@ -12628,6 +15184,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他西医诊断编码ICD-10
+       * </pre>
+       *
        * <code>string otherWesternMedicineCode = 16;</code>
        * @param value The bytes for otherWesternMedicineCode to set.
        * @return This builder for chaining.
@@ -12644,6 +15204,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object operationCode_ = "";
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @return The operationCode.
        */
@@ -12660,6 +15224,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @return The bytes for operationCode.
        */
@@ -12677,6 +15245,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @param value The operationCode to set.
        * @return This builder for chaining.
@@ -12690,6 +15262,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @return This builder for chaining.
        */
@@ -12700,6 +15276,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *手术及操作编码 ICD-9-CM-3
+       * </pre>
+       *
        * <code>string operationCode = 17;</code>
        * @param value The bytes for operationCode to set.
        * @return This builder for chaining.
@@ -12716,6 +15296,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugName_ = "";
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @return The drugName.
        */
@@ -12732,6 +15316,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @return The bytes for drugName.
        */
@@ -12749,6 +15337,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @param value The drugName to set.
        * @return This builder for chaining.
@@ -12762,6 +15354,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @return This builder for chaining.
        */
@@ -12772,6 +15368,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物名称
+       * </pre>
+       *
        * <code>string drugName = 18;</code>
        * @param value The bytes for drugName to set.
        * @return This builder for chaining.
@@ -12788,6 +15388,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugUse_ = "";
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @return The drugUse.
        */
@@ -12804,6 +15408,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @return The bytes for drugUse.
        */
@@ -12821,6 +15429,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @param value The drugUse to set.
        * @return This builder for chaining.
@@ -12834,6 +15446,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @return This builder for chaining.
        */
@@ -12844,6 +15460,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *关键药物用法
+       * </pre>
+       *
        * <code>string drugUse = 19;</code>
        * @param value The bytes for drugUse to set.
        * @return This builder for chaining.
@@ -12860,6 +15480,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object drugReactions_ = "";
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @return The drugReactions.
        */
@@ -12876,6 +15500,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @return The bytes for drugReactions.
        */
@@ -12893,6 +15521,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @param value The drugReactions to set.
        * @return This builder for chaining.
@@ -12906,6 +15538,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @return This builder for chaining.
        */
@@ -12916,6 +15552,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *药物不良反应情况
+       * </pre>
+       *
        * <code>string drugReactions = 20;</code>
        * @param value The bytes for drugReactions to set.
        * @return This builder for chaining.
@@ -12932,6 +15572,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object tcmCode_ = "";
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @return The tcmCode.
        */
@@ -12948,6 +15592,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @return The bytes for tcmCode.
        */
@@ -12965,6 +15613,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @param value The tcmCode to set.
        * @return This builder for chaining.
@@ -12978,6 +15630,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @return This builder for chaining.
        */
@@ -12988,6 +15644,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *中药使用类别代码 CV06.00.101
+       * </pre>
+       *
        * <code>string tcmCode = 21;</code>
        * @param value The bytes for tcmCode to set.
        * @return This builder for chaining.
@@ -13004,6 +15664,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object causeOfDeath_ = "";
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @return The causeOfDeath.
        */
@@ -13020,6 +15684,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @return The bytes for causeOfDeath.
        */
@@ -13037,6 +15705,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @param value The causeOfDeath to set.
        * @return This builder for chaining.
@@ -13050,6 +15722,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @return This builder for chaining.
        */
@@ -13060,6 +15736,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *根本死因代码ICD-10
+       * </pre>
+       *
        * <code>string causeOfDeath = 22;</code>
        * @param value The bytes for causeOfDeath to set.
        * @return This builder for chaining.
@@ -13076,6 +15756,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object outcomeOfTheCondition_ = "";
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @return The outcomeOfTheCondition.
        */
@@ -13092,6 +15776,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @return The bytes for outcomeOfTheCondition.
        */
@@ -13109,6 +15797,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @param value The outcomeOfTheCondition to set.
        * @return This builder for chaining.
@@ -13122,6 +15814,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @return This builder for chaining.
        */
@@ -13132,6 +15828,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病情转归代码CV05.10.010
+       * </pre>
+       *
        * <code>string outcomeOfTheCondition = 23;</code>
        * @param value The bytes for outcomeOfTheCondition to set.
        * @return This builder for chaining.
@@ -13148,6 +15848,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object responsibleName_ = "";
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @return The responsibleName.
        */
@@ -13164,6 +15868,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @return The bytes for responsibleName.
        */
@@ -13181,6 +15889,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @param value The responsibleName to set.
        * @return This builder for chaining.
@@ -13194,6 +15906,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @return This builder for chaining.
        */
@@ -13204,6 +15920,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *责任医师名称
+       * </pre>
+       *
        * <code>string responsibleName = 24;</code>
        * @param value The bytes for responsibleName to set.
        * @return This builder for chaining.
@@ -13220,6 +15940,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object diagnosisContent_ = "";
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @return The diagnosisContent.
        */
@@ -13236,6 +15960,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @return The bytes for diagnosisContent.
        */
@@ -13253,6 +15981,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @param value The diagnosisContent to set.
        * @return This builder for chaining.
@@ -13266,6 +15998,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @return This builder for chaining.
        */
@@ -13276,6 +16012,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *就诊原因
+       * </pre>
+       *
        * <code>string diagnosisContent = 25;</code>
        * @param value The bytes for diagnosisContent to set.
        * @return This builder for chaining.
@@ -13292,6 +16032,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object otherDisposals_ = "";
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @return The otherDisposals.
        */
@@ -13308,6 +16052,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @return The bytes for otherDisposals.
        */
@@ -13325,6 +16073,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @param value The otherDisposals to set.
        * @return This builder for chaining.
@@ -13338,6 +16090,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @return This builder for chaining.
        */
@@ -13348,6 +16104,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *其他医院处置
+       * </pre>
+       *
        * <code>string otherDisposals = 26;</code>
        * @param value The bytes for otherDisposals to set.
        * @return This builder for chaining.
@@ -13430,6 +16190,10 @@ public final class MedicalRecordUserHealthEvent {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -13473,6 +16237,10 @@ public final class MedicalRecordUserHealthEvent {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -13808,6 +16576,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private int result_ ;
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -13816,6 +16588,10 @@ public final class MedicalRecordUserHealthEvent {
         return result_;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -13828,6 +16604,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -13906,22 +16686,94 @@ public final class MedicalRecordUserHealthEvent {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
     com.google.protobuf.ByteString
         getPatientIdBytes();
+
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
+
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    int getPageNum();
+
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    int getPageSize();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserHealthEventRequest}
@@ -13937,6 +16789,8 @@ public final class MedicalRecordUserHealthEvent {
     }
     private QueryTMedicalRecordUserHealthEventRequest() {
       patientId_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -13962,6 +16816,10 @@ public final class MedicalRecordUserHealthEvent {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -13974,6 +16832,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -13991,6 +16853,10 @@ public final class MedicalRecordUserHealthEvent {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -14007,6 +16873,130 @@ public final class MedicalRecordUserHealthEvent {
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int STARTTIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENDTIME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PAGENUM_FIELD_NUMBER = 5;
+    private int pageNum_ = 0;
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    @java.lang.Override
+    public int getPageNum() {
+      return pageNum_;
+    }
+
+    public static final int PAGESIZE_FIELD_NUMBER = 6;
+    private int pageSize_ = 0;
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public int getPageSize() {
+      return pageSize_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -14029,6 +17019,18 @@ public final class MedicalRecordUserHealthEvent {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        output.writeInt32(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        output.writeInt32(6, pageSize_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14044,6 +17046,20 @@ public final class MedicalRecordUserHealthEvent {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14064,6 +17080,14 @@ public final class MedicalRecordUserHealthEvent {
           != other.getId()) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
+      if (getPageNum()
+          != other.getPageNum()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14080,6 +17104,14 @@ public final class MedicalRecordUserHealthEvent {
           getId());
       hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
+      hash = (37 * hash) + PAGENUM_FIELD_NUMBER;
+      hash = (53 * hash) + getPageNum();
+      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (53 * hash) + getPageSize();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14213,6 +17245,10 @@ public final class MedicalRecordUserHealthEvent {
         bitField0_ = 0;
         id_ = 0L;
         patientId_ = "";
+        startTime_ = "";
+        endTime_ = "";
+        pageNum_ = 0;
+        pageSize_ = 0;
         return this;
       }
 
@@ -14251,6 +17287,18 @@ public final class MedicalRecordUserHealthEvent {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.pageNum_ = pageNum_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -14306,6 +17354,22 @@ public final class MedicalRecordUserHealthEvent {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getPageNum() != 0) {
+          setPageNum(other.getPageNum());
+        }
+        if (other.getPageSize() != 0) {
+          setPageSize(other.getPageSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14342,6 +17406,26 @@ public final class MedicalRecordUserHealthEvent {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                pageNum_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                pageSize_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14361,6 +17445,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -14369,6 +17457,10 @@ public final class MedicalRecordUserHealthEvent {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -14381,6 +17473,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -14393,6 +17489,10 @@ public final class MedicalRecordUserHealthEvent {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -14409,6 +17509,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -14426,6 +17530,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -14439,6 +17547,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -14449,6 +17561,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -14459,6 +17575,278 @@ public final class MedicalRecordUserHealthEvent {
         checkByteStringIsUtf8(value);
         patientId_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd hh:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int pageNum_ ;
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return The pageNum.
+       */
+      @java.lang.Override
+      public int getPageNum() {
+        return pageNum_;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @param value The pageNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageNum(int value) {
+
+        pageNum_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageNum() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        pageNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pageSize_ ;
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public int getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(int value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        pageSize_ = 0;
         onChanged();
         return this;
       }
@@ -14531,24 +17919,44 @@ public final class MedicalRecordUserHealthEvent {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     java.util.List<data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent> 
         getItemsList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent getItems(int index);
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     int getItemsCount();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     java.util.List<? extends data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEventOrBuilder> 
         getItemsOrBuilderList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEventOrBuilder getItemsOrBuilder(
@@ -14594,6 +18002,10 @@ public final class MedicalRecordUserHealthEvent {
     @SuppressWarnings("serial")
     private java.util.List<data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent> items_;
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     @java.lang.Override
@@ -14601,6 +18013,10 @@ public final class MedicalRecordUserHealthEvent {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     @java.lang.Override
@@ -14609,6 +18025,10 @@ public final class MedicalRecordUserHealthEvent {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     @java.lang.Override
@@ -14616,6 +18036,10 @@ public final class MedicalRecordUserHealthEvent {
       return items_.size();
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     @java.lang.Override
@@ -14623,6 +18047,10 @@ public final class MedicalRecordUserHealthEvent {
       return items_.get(index);
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
      */
     @java.lang.Override
@@ -15018,6 +18446,10 @@ public final class MedicalRecordUserHealthEvent {
           data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent, data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent.Builder, data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEventOrBuilder> itemsBuilder_;
 
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent> getItemsList() {
@@ -15028,6 +18460,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public int getItemsCount() {
@@ -15038,6 +18474,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent getItems(int index) {
@@ -15048,6 +18488,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder setItems(
@@ -15065,6 +18509,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder setItems(
@@ -15079,6 +18527,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder addItems(data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent value) {
@@ -15095,6 +18547,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder addItems(
@@ -15112,6 +18568,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder addItems(
@@ -15126,6 +18586,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder addItems(
@@ -15140,6 +18604,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder addAllItems(
@@ -15155,6 +18623,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder clearItems() {
@@ -15168,6 +18640,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public Builder removeItems(int index) {
@@ -15181,6 +18657,10 @@ public final class MedicalRecordUserHealthEvent {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent.Builder getItemsBuilder(
@@ -15188,6 +18668,10 @@ public final class MedicalRecordUserHealthEvent {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEventOrBuilder getItemsOrBuilder(
@@ -15198,6 +18682,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public java.util.List<? extends data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEventOrBuilder> 
@@ -15209,6 +18697,10 @@ public final class MedicalRecordUserHealthEvent {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent.Builder addItemsBuilder() {
@@ -15216,6 +18708,10 @@ public final class MedicalRecordUserHealthEvent {
             data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent.Builder addItemsBuilder(
@@ -15224,6 +18720,10 @@ public final class MedicalRecordUserHealthEvent {
             index, data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserHealthEvent items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent.Builder> 
@@ -15358,88 +18858,96 @@ public final class MedicalRecordUserHealthEvent {
   static {
     java.lang.String[] descriptorData = {
       "\n(data/TMedicalRecordUserHealthEvent.pro" +
-      "to\022\014data.medical\"\213\005\n\035TMedicalRecordUserH" +
-      "ealthEvent\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(" +
-      "\t\022\030\n\020healthCardNumber\030\003 \001(\t\022\037\n\027medicalOr" +
-      "ganizationCode\030\004 \001(\t\022\035\n\025medicalDepartmen" +
-      "tName\030\005 \001(\t\022\020\n\010userType\030\006 \001(\t\022\030\n\020outpati" +
-      "entNumber\030\007 \001(\t\022\027\n\017inpatientNumber\030\010 \001(\t" +
-      "\022\025\n\rdiagnosisDate\030\t \001(\t\022\030\n\020hospitalizedD" +
-      "ate\030\n \001(\t\022\025\n\rdischargeDate\030\013 \001(\t\022\022\n\nsick" +
-      "enDate\030\014 \001(\t\022\033\n\023westernMedicineCode\030\r \001(" +
-      "\t\022\026\n\016tmcDiseaseCode\030\016 \001(\t\022\027\n\017tmcSymptoms" +
-      "Code\030\017 \001(\t\022 \n\030otherWesternMedicineCode\030\020" +
-      " \001(\t\022\025\n\roperationCode\030\021 \001(\t\022\020\n\010drugName\030" +
-      "\022 \001(\t\022\017\n\007drugUse\030\023 \001(\t\022\025\n\rdrugReactions\030" +
-      "\024 \001(\t\022\017\n\007tcmCode\030\025 \001(\t\022\024\n\014causeOfDeath\030\026" +
-      " \001(\t\022\035\n\025outcomeOfTheCondition\030\027 \001(\t\022\027\n\017r" +
-      "esponsibleName\030\030 \001(\t\022\030\n\020diagnosisContent" +
-      "\030\031 \001(\t\022\026\n\016otherDisposals\030\032 \001(\t\"5\n\'GetTMe" +
-      "dicalRecordUserHealthEventRequest\022\n\n\002id\030" +
-      "\001 \001(\003\"\214\005\n*CreateTMedicalRecordUserHealth" +
-      "EventRequest\022\021\n\tpatientId\030\001 \001(\t\022\030\n\020healt" +
-      "hCardNumber\030\002 \001(\t\022\037\n\027medicalOrganization" +
-      "Code\030\003 \001(\t\022\035\n\025medicalDepartmentName\030\004 \001(" +
-      "\t\022\020\n\010userType\030\005 \001(\t\022\030\n\020outpatientNumber\030" +
-      "\006 \001(\t\022\027\n\017inpatientNumber\030\007 \001(\t\022\025\n\rdiagno" +
-      "sisDate\030\010 \001(\t\022\030\n\020hospitalizedDate\030\t \001(\t\022" +
-      "\025\n\rdischargeDate\030\n \001(\t\022\022\n\nsickenDate\030\013 \001" +
-      "(\t\022\033\n\023westernMedicineCode\030\014 \001(\t\022\026\n\016tmcDi" +
-      "seaseCode\030\r \001(\t\022\027\n\017tmcSymptomsCode\030\016 \001(\t" +
-      "\022 \n\030otherWesternMedicineCode\030\017 \001(\t\022\025\n\rop" +
-      "erationCode\030\020 \001(\t\022\020\n\010drugName\030\021 \001(\t\022\017\n\007d" +
-      "rugUse\030\022 \001(\t\022\025\n\rdrugReactions\030\023 \001(\t\022\017\n\007t" +
-      "cmCode\030\024 \001(\t\022\024\n\014causeOfDeath\030\025 \001(\t\022\035\n\025ou" +
-      "tcomeOfTheCondition\030\026 \001(\t\022\027\n\017responsible" +
-      "Name\030\027 \001(\t\022\030\n\020diagnosisContent\030\030 \001(\t\022\026\n\016" +
-      "otherDisposals\030\031 \001(\t\"=\n+CreateTMedicalRe" +
+      "to\022\014data.medical\032\034google/api/annotations" +
+      ".proto\"\213\005\n\035TMedicalRecordUserHealthEvent" +
+      "\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\030\n\020healt" +
+      "hCardNumber\030\003 \001(\t\022\037\n\027medicalOrganization" +
+      "Code\030\004 \001(\t\022\035\n\025medicalDepartmentName\030\005 \001(" +
+      "\t\022\020\n\010userType\030\006 \001(\t\022\030\n\020outpatientNumber\030" +
+      "\007 \001(\t\022\027\n\017inpatientNumber\030\010 \001(\t\022\025\n\rdiagno" +
+      "sisDate\030\t \001(\t\022\030\n\020hospitalizedDate\030\n \001(\t\022" +
+      "\025\n\rdischargeDate\030\013 \001(\t\022\022\n\nsickenDate\030\014 \001" +
+      "(\t\022\033\n\023westernMedicineCode\030\r \001(\t\022\026\n\016tmcDi" +
+      "seaseCode\030\016 \001(\t\022\027\n\017tmcSymptomsCode\030\017 \001(\t" +
+      "\022 \n\030otherWesternMedicineCode\030\020 \001(\t\022\025\n\rop" +
+      "erationCode\030\021 \001(\t\022\020\n\010drugName\030\022 \001(\t\022\017\n\007d" +
+      "rugUse\030\023 \001(\t\022\025\n\rdrugReactions\030\024 \001(\t\022\017\n\007t" +
+      "cmCode\030\025 \001(\t\022\024\n\014causeOfDeath\030\026 \001(\t\022\035\n\025ou" +
+      "tcomeOfTheCondition\030\027 \001(\t\022\027\n\017responsible" +
+      "Name\030\030 \001(\t\022\030\n\020diagnosisContent\030\031 \001(\t\022\026\n\016" +
+      "otherDisposals\030\032 \001(\t\"5\n\'GetTMedicalRecor" +
+      "dUserHealthEventRequest\022\n\n\002id\030\001 \001(\003\"\214\005\n*" +
+      "CreateTMedicalRecordUserHealthEventReque" +
+      "st\022\021\n\tpatientId\030\001 \001(\t\022\030\n\020healthCardNumbe" +
+      "r\030\002 \001(\t\022\037\n\027medicalOrganizationCode\030\003 \001(\t" +
+      "\022\035\n\025medicalDepartmentName\030\004 \001(\t\022\020\n\010userT" +
+      "ype\030\005 \001(\t\022\030\n\020outpatientNumber\030\006 \001(\t\022\027\n\017i" +
+      "npatientNumber\030\007 \001(\t\022\025\n\rdiagnosisDate\030\010 " +
+      "\001(\t\022\030\n\020hospitalizedDate\030\t \001(\t\022\025\n\rdischar" +
+      "geDate\030\n \001(\t\022\022\n\nsickenDate\030\013 \001(\t\022\033\n\023west" +
+      "ernMedicineCode\030\014 \001(\t\022\026\n\016tmcDiseaseCode\030" +
+      "\r \001(\t\022\027\n\017tmcSymptomsCode\030\016 \001(\t\022 \n\030otherW" +
+      "esternMedicineCode\030\017 \001(\t\022\025\n\roperationCod" +
+      "e\030\020 \001(\t\022\020\n\010drugName\030\021 \001(\t\022\017\n\007drugUse\030\022 \001" +
+      "(\t\022\025\n\rdrugReactions\030\023 \001(\t\022\017\n\007tcmCode\030\024 \001" +
+      "(\t\022\024\n\014causeOfDeath\030\025 \001(\t\022\035\n\025outcomeOfThe" +
+      "Condition\030\026 \001(\t\022\027\n\017responsibleName\030\027 \001(\t" +
+      "\022\030\n\020diagnosisContent\030\030 \001(\t\022\026\n\016otherDispo" +
+      "sals\030\031 \001(\t\"=\n+CreateTMedicalRecordUserHe" +
+      "althEventResponse\022\016\n\006result\030\001 \001(\005\"\230\005\n*Up" +
+      "dateTMedicalRecordUserHealthEventRequest" +
+      "\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\030\n\020healt" +
+      "hCardNumber\030\003 \001(\t\022\037\n\027medicalOrganization" +
+      "Code\030\004 \001(\t\022\035\n\025medicalDepartmentName\030\005 \001(" +
+      "\t\022\020\n\010userType\030\006 \001(\t\022\030\n\020outpatientNumber\030" +
+      "\007 \001(\t\022\027\n\017inpatientNumber\030\010 \001(\t\022\025\n\rdiagno" +
+      "sisDate\030\t \001(\t\022\030\n\020hospitalizedDate\030\n \001(\t\022" +
+      "\025\n\rdischargeDate\030\013 \001(\t\022\022\n\nsickenDate\030\014 \001" +
+      "(\t\022\033\n\023westernMedicineCode\030\r \001(\t\022\026\n\016tmcDi" +
+      "seaseCode\030\016 \001(\t\022\027\n\017tmcSymptomsCode\030\017 \001(\t" +
+      "\022 \n\030otherWesternMedicineCode\030\020 \001(\t\022\025\n\rop" +
+      "erationCode\030\021 \001(\t\022\020\n\010drugName\030\022 \001(\t\022\017\n\007d" +
+      "rugUse\030\023 \001(\t\022\025\n\rdrugReactions\030\024 \001(\t\022\017\n\007t" +
+      "cmCode\030\025 \001(\t\022\024\n\014causeOfDeath\030\026 \001(\t\022\035\n\025ou" +
+      "tcomeOfTheCondition\030\027 \001(\t\022\027\n\017responsible" +
+      "Name\030\030 \001(\t\022\030\n\020diagnosisContent\030\031 \001(\t\022\026\n\016" +
+      "otherDisposals\030\032 \001(\t\"=\n+UpdateTMedicalRe" +
       "cordUserHealthEventResponse\022\016\n\006result\030\001 " +
-      "\001(\005\"\230\005\n*UpdateTMedicalRecordUserHealthEv" +
-      "entRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(" +
-      "\t\022\030\n\020healthCardNumber\030\003 \001(\t\022\037\n\027medicalOr" +
-      "ganizationCode\030\004 \001(\t\022\035\n\025medicalDepartmen" +
-      "tName\030\005 \001(\t\022\020\n\010userType\030\006 \001(\t\022\030\n\020outpati" +
-      "entNumber\030\007 \001(\t\022\027\n\017inpatientNumber\030\010 \001(\t" +
-      "\022\025\n\rdiagnosisDate\030\t \001(\t\022\030\n\020hospitalizedD" +
-      "ate\030\n \001(\t\022\025\n\rdischargeDate\030\013 \001(\t\022\022\n\nsick" +
-      "enDate\030\014 \001(\t\022\033\n\023westernMedicineCode\030\r \001(" +
-      "\t\022\026\n\016tmcDiseaseCode\030\016 \001(\t\022\027\n\017tmcSymptoms" +
-      "Code\030\017 \001(\t\022 \n\030otherWesternMedicineCode\030\020" +
-      " \001(\t\022\025\n\roperationCode\030\021 \001(\t\022\020\n\010drugName\030" +
-      "\022 \001(\t\022\017\n\007drugUse\030\023 \001(\t\022\025\n\rdrugReactions\030" +
-      "\024 \001(\t\022\017\n\007tcmCode\030\025 \001(\t\022\024\n\014causeOfDeath\030\026" +
-      " \001(\t\022\035\n\025outcomeOfTheCondition\030\027 \001(\t\022\027\n\017r" +
-      "esponsibleName\030\030 \001(\t\022\030\n\020diagnosisContent" +
-      "\030\031 \001(\t\022\026\n\016otherDisposals\030\032 \001(\t\"=\n+Update" +
-      "TMedicalRecordUserHealthEventResponse\022\016\n" +
-      "\006result\030\001 \001(\005\"J\n)QueryTMedicalRecordUser" +
-      "HealthEventRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatien" +
-      "tId\030\002 \001(\t\"f\n(ListMedicalRecordUserHealth" +
-      "EventResponse\022:\n\005items\030\001 \003(\0132+.data.medi" +
-      "cal.TMedicalRecordUserHealthEvent2\210\005\n#Me" +
-      "dicalRecordUserHealthEventService\022\210\001\n Ge" +
-      "tTMedicalRecordUserHealthEvent\0225.data.me" +
-      "dical.GetTMedicalRecordUserHealthEventRe" +
-      "quest\032+.data.medical.TMedicalRecordUserH" +
-      "ealthEvent\"\000\022\234\001\n#CreateTMedicalRecordUse" +
-      "rHealthEvent\0228.data.medical.CreateTMedic" +
-      "alRecordUserHealthEventRequest\0329.data.me" +
-      "dical.CreateTMedicalRecordUserHealthEven" +
-      "tResponse\"\000\022\234\001\n#UpdateTMedicalRecordUser" +
-      "HealthEvent\0228.data.medical.UpdateTMedica" +
-      "lRecordUserHealthEventRequest\0329.data.med" +
-      "ical.UpdateTMedicalRecordUserHealthEvent" +
-      "Response\"\000\022\227\001\n\"QueryTMedicalRecordUserHe" +
-      "althEvent\0227.data.medical.QueryTMedicalRe" +
-      "cordUserHealthEventRequest\0326.data.medica" +
-      "l.ListMedicalRecordUserHealthEventRespon" +
-      "se\"\000BT\n\014data.medicalB\034MedicalRecordUserH" +
-      "ealthEventZ&gitlab.yzygs.com/physician/i" +
-      "dl/go/datab\006proto3"
+      "\001(\005\"\221\001\n)QueryTMedicalRecordUserHealthEve" +
+      "ntRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t" +
+      "\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007" +
+      "pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"f\n(ListM" +
+      "edicalRecordUserHealthEventResponse\022:\n\005i" +
+      "tems\030\001 \003(\0132+.data.medical.TMedicalRecord" +
+      "UserHealthEvent2\313\006\n#MedicalRecordUserHea" +
+      "lthEventService\022\271\001\n GetTMedicalRecordUse" +
+      "rHealthEvent\0225.data.medical.GetTMedicalR" +
+      "ecordUserHealthEventRequest\032+.data.medic" +
+      "al.TMedicalRecordUserHealthEvent\"1\202\323\344\223\002+" +
+      "\022)/v1/medical/record/user/health/event/{" +
+      "id}\022\313\001\n#CreateTMedicalRecordUserHealthEv" +
+      "ent\0228.data.medical.CreateTMedicalRecordU" +
+      "serHealthEventRequest\0329.data.medical.Cre" +
+      "ateTMedicalRecordUserHealthEventResponse" +
+      "\"/\202\323\344\223\002)\"$/v1/medical/record/user/health" +
+      "/event:\001*\022\313\001\n#UpdateTMedicalRecordUserHe" +
+      "althEvent\0228.data.medical.UpdateTMedicalR" +
+      "ecordUserHealthEventRequest\0329.data.medic" +
+      "al.UpdateTMedicalRecordUserHealthEventRe" +
+      "sponse\"/\202\323\344\223\002)\032$/v1/medical/record/user/" +
+      "health/event:\001*\022\313\001\n\"QueryTMedicalRecordU" +
+      "serHealthEvent\0227.data.medical.QueryTMedi" +
+      "calRecordUserHealthEventRequest\0326.data.m" +
+      "edical.ListMedicalRecordUserHealthEventR" +
+      "esponse\"4\202\323\344\223\002.\")/v1/medical/record/user" +
+      "/health/event/list:\001*BT\n\014data.medicalB\034M" +
+      "edicalRecordUserHealthEventZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_data_medical_TMedicalRecordUserHealthEvent_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -15482,13 +18990,19 @@ public final class MedicalRecordUserHealthEvent {
     internal_static_data_medical_QueryTMedicalRecordUserHealthEventRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserHealthEventRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", });
+        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", });
     internal_static_data_medical_ListMedicalRecordUserHealthEventResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_ListMedicalRecordUserHealthEventResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserHealthEventResponse_descriptor,
         new java.lang.String[] { "Items", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

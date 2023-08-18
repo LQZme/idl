@@ -22,9 +22,13 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicalRecordUserHealthInfoServiceClient interface {
+	// 通过主键id获取患者基本健康信息数据
 	GetTMedicalRecordUserHealthInfo(ctx context.Context, in *GetTMedicalRecordUserHealthInfoRequest, opts ...grpc.CallOption) (*TMedicalRecordUserHealthInfo, error)
+	// 添加患者基本健康信息数据
 	CreateTMedicalRecordUserHealthInfo(ctx context.Context, in *CreateTMedicalRecordUserHealthInfoRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordUserHealthInfoResponse, error)
+	// 更新患者基本健康信息数据
 	UpdateTMedicalRecordUserHealthInfo(ctx context.Context, in *UpdateTMedicalRecordUserHealthInfoRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordUserHealthInfoResponse, error)
+	// 分页时间维度查询患者基本健康信息数据
 	QueryTMedicalRecordUserHealthInfo(ctx context.Context, in *QueryTMedicalRecordUserHealthInfoRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserHealthInfoResponse, error)
 }
 
@@ -76,9 +80,13 @@ func (c *medicalRecordUserHealthInfoServiceClient) QueryTMedicalRecordUserHealth
 // All implementations must embed UnimplementedMedicalRecordUserHealthInfoServiceServer
 // for forward compatibility
 type MedicalRecordUserHealthInfoServiceServer interface {
+	// 通过主键id获取患者基本健康信息数据
 	GetTMedicalRecordUserHealthInfo(context.Context, *GetTMedicalRecordUserHealthInfoRequest) (*TMedicalRecordUserHealthInfo, error)
+	// 添加患者基本健康信息数据
 	CreateTMedicalRecordUserHealthInfo(context.Context, *CreateTMedicalRecordUserHealthInfoRequest) (*CreateTMedicalRecordUserHealthInfoResponse, error)
+	// 更新患者基本健康信息数据
 	UpdateTMedicalRecordUserHealthInfo(context.Context, *UpdateTMedicalRecordUserHealthInfoRequest) (*UpdateTMedicalRecordUserHealthInfoResponse, error)
+	// 分页时间维度查询患者基本健康信息数据
 	QueryTMedicalRecordUserHealthInfo(context.Context, *QueryTMedicalRecordUserHealthInfoRequest) (*ListMedicalRecordUserHealthInfoResponse, error)
 	mustEmbedUnimplementedMedicalRecordUserHealthInfoServiceServer()
 }

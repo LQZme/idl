@@ -3,6 +3,9 @@ package data.medical;
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
+ * <pre>
+ *电子病历-病历概要-卫生事件数据
+ * </pre>
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
@@ -184,10 +187,16 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-卫生事件数据
+   * </pre>
    */
   public static abstract class MedicalRecordUserHealthEventServiceImplBase implements io.grpc.BindableService {
 
     /**
+     * <pre>
+     *通过主键id获取卫生事件数据
+     * </pre>
      */
     public void getTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.GetTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent> responseObserver) {
@@ -195,6 +204,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加卫生事件数据
+     * </pre>
      */
     public void createTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventResponse> responseObserver) {
@@ -202,6 +214,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新卫生事件数据
+     * </pre>
      */
     public void updateTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventResponse> responseObserver) {
@@ -209,6 +224,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询卫生事件数据
+     * </pre>
      */
     public void queryTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.QueryTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.ListMedicalRecordUserHealthEventResponse> responseObserver) {
@@ -250,6 +268,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-卫生事件数据
+   * </pre>
    */
   public static final class MedicalRecordUserHealthEventServiceStub extends io.grpc.stub.AbstractAsyncStub<MedicalRecordUserHealthEventServiceStub> {
     private MedicalRecordUserHealthEventServiceStub(
@@ -264,6 +285,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取卫生事件数据
+     * </pre>
      */
     public void getTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.GetTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent> responseObserver) {
@@ -272,6 +296,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加卫生事件数据
+     * </pre>
      */
     public void createTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventResponse> responseObserver) {
@@ -280,6 +307,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新卫生事件数据
+     * </pre>
      */
     public void updateTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventResponse> responseObserver) {
@@ -288,6 +318,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询卫生事件数据
+     * </pre>
      */
     public void queryTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.QueryTMedicalRecordUserHealthEventRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserHealthEvent.ListMedicalRecordUserHealthEventResponse> responseObserver) {
@@ -297,6 +330,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-卫生事件数据
+   * </pre>
    */
   public static final class MedicalRecordUserHealthEventServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<MedicalRecordUserHealthEventServiceBlockingStub> {
     private MedicalRecordUserHealthEventServiceBlockingStub(
@@ -311,6 +347,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取卫生事件数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent getTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.GetTMedicalRecordUserHealthEventRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -318,6 +357,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加卫生事件数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventResponse createTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -325,6 +367,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新卫生事件数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventResponse updateTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -332,6 +377,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询卫生事件数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserHealthEvent.ListMedicalRecordUserHealthEventResponse queryTMedicalRecordUserHealthEvent(data.medical.MedicalRecordUserHealthEvent.QueryTMedicalRecordUserHealthEventRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -340,6 +388,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-卫生事件数据
+   * </pre>
    */
   public static final class MedicalRecordUserHealthEventServiceFutureStub extends io.grpc.stub.AbstractFutureStub<MedicalRecordUserHealthEventServiceFutureStub> {
     private MedicalRecordUserHealthEventServiceFutureStub(
@@ -354,6 +405,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取卫生事件数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserHealthEvent.TMedicalRecordUserHealthEvent> getTMedicalRecordUserHealthEvent(
         data.medical.MedicalRecordUserHealthEvent.GetTMedicalRecordUserHealthEventRequest request) {
@@ -362,6 +416,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加卫生事件数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventResponse> createTMedicalRecordUserHealthEvent(
         data.medical.MedicalRecordUserHealthEvent.CreateTMedicalRecordUserHealthEventRequest request) {
@@ -370,6 +427,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新卫生事件数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventResponse> updateTMedicalRecordUserHealthEvent(
         data.medical.MedicalRecordUserHealthEvent.UpdateTMedicalRecordUserHealthEventRequest request) {
@@ -378,6 +438,9 @@ public final class MedicalRecordUserHealthEventServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询卫生事件数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserHealthEvent.ListMedicalRecordUserHealthEventResponse> queryTMedicalRecordUserHealthEvent(
         data.medical.MedicalRecordUserHealthEvent.QueryTMedicalRecordUserHealthEventRequest request) {
