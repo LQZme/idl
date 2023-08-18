@@ -1,0 +1,348 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "MedicalRecordExamine";
+import "google/api/annotations.proto";
+
+//电子病历-检验检查记录-检验记录数据
+service MedicalRecordExamineService {
+  //通过主键id检验记录数据
+  rpc GetTMedicalRecordExamine(GetTMedicalRecordExamineRequest) returns (TMedicalRecordExamine) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/examine/{id}"
+    };
+  };
+  //添加检验记录数据
+  rpc CreateTMedicalRecordExamine(CreateTMedicalRecordExamineRequest) returns (CreateTMedicalRecordExamineResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/examine"
+      body: "*"
+    };
+  };
+  //更新检验记录数据
+  rpc UpdateTMedicalRecordExamine(UpdateTMedicalRecordExamineRequest) returns (UpdateTMedicalRecordExamineResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/examine"
+      body: "*"
+    };
+  };
+  //分页时间维度查询检验记录数据
+  rpc QueryTMedicalRecordExamine(QueryTMedicalRecordExamineRequest) returns (ListMedicalRecordExamineResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/examine/list"
+      body: "*"
+    };
+  };
+}
+
+message TMedicalRecordExamine {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218
+  string medicalOrganizationCode = 2;
+  //病人id
+  string patientId = 3;
+  //分组id
+  int32 groupId = 4;
+  //门急诊号
+  string outpatientNumber = 5;
+  //住院号
+  string inpatientNumber = 6;
+  //患者类型代码CV09.00.404
+  string userType = 7;
+  //患者姓名
+  string userName = 8;
+  //性别编码GB/T2261.1
+  string sex = 9;
+  //年龄(岁)
+  string ageYear = 10;
+  //年龄(月)
+  string ageMonth = 11;
+  //电话号码
+  string phone = 12;
+  //科室名称
+  string medicalDepartmentName = 13;
+  //病区名称
+  string hospitalAreaName = 14;
+  //病房号
+  string wardNumber = 15;
+  //病床号
+  int32 bedNumber = 16;
+  //电子申请单编号
+  int32 electronicNumber = 17;
+  //检查申请机构名称
+  string inspectInstitutionName = 18;
+  //检查申请科室
+  string inspectMedicalDepartmentName = 19;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 20;
+  //诊断机构名称
+  string diagnosisInstitutionName = 21;
+  //诊断日期
+  string diagnosisDate = 22;
+  //标本类别
+  string specimen = 23;
+  //检查标本号
+  string specimenCode = 24;
+  //标本状态
+  string specimenStatus = 25;
+  //标本采样日期时间
+  string specimenDate = 26;
+  //接受标本日期时间
+  string acceptSpecimenDate = 27;
+  //检查方法名称
+  string inspectMethodName = 28;
+  //检查类别
+  string inspectType = 29;
+  //检查项目代码
+  string inspectProjectCode = 30;
+  //检查结果代码 1 正常2 异常3不确定
+  int32 inspectResultCode = 31;
+  //检查定量结果
+  string inspectResult = 32;
+  //检查定量结果计量单位
+  string inspectResultUnit = 33;
+  //检查技师签名
+  string inspectTechnicianName = 34;
+  //检查医师签名
+  string inspectDoctorName = 35;
+  //检查日期
+  string inspectDate = 36;
+  //检查报告单编号
+  int32 inspectReportNumber = 37;
+  //检查报告机构名称
+  string inspectReportInstitutionName = 38;
+  //检查报告科室
+  string inspectReportDepartmentName = 39;
+  //检查报告结果
+  string inspectReportResult = 40;
+  //检查报告备注
+  string inspectReportNote = 41;
+  //检查报告日期
+  string inspectReportDate = 42;
+  //报告医师签名
+  string reportDoctorName = 43;
+  //审核医师签名
+  string examineDoctorName = 44;
+}
+
+
+
+message GetTMedicalRecordExamineRequest {
+  int64 id = 1;
+}
+
+message CreateTMedicalRecordExamineRequest {
+
+  //医疗机构组织机构代码WS218
+  string medicalOrganizationCode = 1;
+  //病人id
+  string patientId = 2;
+  //分组id
+  int32 groupId = 3;
+  //门急诊号
+  string outpatientNumber = 4;
+  //住院号
+  string inpatientNumber = 5;
+  //患者类型代码CV09.00.404
+  string userType = 6;
+  //患者姓名
+  string userName = 7;
+  //性别编码GB/T2261.1
+  string sex = 8;
+  //年龄(岁)
+  string ageYear = 9;
+  //年龄(月)
+  string ageMonth = 10;
+  //电话号码
+  string phone = 11;
+  //科室名称
+  string medicalDepartmentName = 12;
+  //病区名称
+  string hospitalAreaName = 13;
+  //病房号
+  string wardNumber = 14;
+  //病床号
+  int32 bedNumber = 15;
+  //电子申请单编号
+  int32 electronicNumber = 16;
+  //检查申请机构名称
+  string inspectInstitutionName = 17;
+  //检查申请科室
+  string inspectMedicalDepartmentName = 18;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 19;
+  //诊断机构名称
+  string diagnosisInstitutionName = 20;
+  //诊断日期
+  string diagnosisDate = 21;
+  //标本类别
+  string specimen = 22;
+  //检查标本号
+  string specimenCode = 23;
+  //标本状态
+  string specimenStatus = 24;
+  //标本采样日期时间
+  string specimenDate = 25;
+  //接受标本日期时间
+  string acceptSpecimenDate = 26;
+  //检查方法名称
+  string inspectMethodName = 27;
+  //检查类别
+  string inspectType = 28;
+  //检查项目代码
+  string inspectProjectCode = 29;
+  //检查结果代码 1 正常2 异常3不确定
+  int32 inspectResultCode = 30;
+  //检查定量结果
+  string inspectResult = 31;
+  //检查定量结果计量单位
+  string inspectResultUnit = 32;
+  //检查技师签名
+  string inspectTechnicianName = 33;
+  //检查医师签名
+  string inspectDoctorName = 34;
+  //检查日期
+  string inspectDate = 35;
+  //检查报告单编号
+  int32 inspectReportNumber = 36;
+  //检查报告机构名称
+  string inspectReportInstitutionName = 37;
+  //检查报告科室
+  string inspectReportDepartmentName = 38;
+  //检查报告结果
+  string inspectReportResult = 39;
+  //检查报告备注
+  string inspectReportNote = 40;
+  //检查报告日期
+  string inspectReportDate = 41;
+  //报告医师签名
+  string reportDoctorName = 42;
+  //审核医师签名
+  string examineDoctorName = 43;
+}
+
+message CreateTMedicalRecordExamineResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+
+message UpdateTMedicalRecordExamineRequest {
+  //主键id
+  int64 id = 1;
+  //医疗机构组织机构代码WS218
+  string medicalOrganizationCode = 2;
+  //病人id
+  string patientId = 3;
+  //分组id
+  int32 groupId = 4;
+  //门急诊号
+  string outpatientNumber = 5;
+  //住院号
+  string inpatientNumber = 6;
+  //患者类型代码CV09.00.404
+  string userType = 7;
+  //患者姓名
+  string userName = 8;
+  //性别编码GB/T2261.1
+  string sex = 9;
+  //年龄(岁)
+  string ageYear = 10;
+  //年龄(月)
+  string ageMonth = 11;
+  //电话号码
+  string phone = 12;
+  //科室名称
+  string medicalDepartmentName = 13;
+  //病区名称
+  string hospitalAreaName = 14;
+  //病房号
+  string wardNumber = 15;
+  //病床号
+  int32 bedNumber = 16;
+  //电子申请单编号
+  int32 electronicNumber = 17;
+  //检查申请机构名称
+  string inspectInstitutionName = 18;
+  //检查申请科室
+  string inspectMedicalDepartmentName = 19;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 20;
+  //诊断机构名称
+  string diagnosisInstitutionName = 21;
+  //诊断日期
+  string diagnosisDate = 22;
+  //标本类别
+  string specimen = 23;
+  //检查标本号
+  string specimenCode = 24;
+  //标本状态
+  string specimenStatus = 25;
+  //标本采样日期时间
+  string specimenDate = 26;
+  //接受标本日期时间
+  string acceptSpecimenDate = 27;
+  //检查方法名称
+  string inspectMethodName = 28;
+  //检查类别
+  string inspectType = 29;
+  //检查项目代码
+  string inspectProjectCode = 30;
+  //检查结果代码 1 正常2 异常3不确定
+  int32 inspectResultCode = 31;
+  //检查定量结果
+  string inspectResult = 32;
+  //检查定量结果计量单位
+  string inspectResultUnit = 33;
+  //检查技师签名
+  string inspectTechnicianName = 34;
+  //检查医师签名
+  string inspectDoctorName = 35;
+  //检查日期
+  string inspectDate = 36;
+  //检查报告单编号
+  int32 inspectReportNumber = 37;
+  //检查报告机构名称
+  string inspectReportInstitutionName = 38;
+  //检查报告科室
+  string inspectReportDepartmentName = 39;
+  //检查报告结果
+  string inspectReportResult = 40;
+  //检查报告备注
+  string inspectReportNote = 41;
+  //检查报告日期
+  string inspectReportDate = 42;
+  //报告医师签名
+  string reportDoctorName = 43;
+  //审核医师签名
+  string examineDoctorName = 44;
+}
+
+message UpdateTMedicalRecordExamineResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTMedicalRecordExamineRequest {
+  //主键
+  int64 id = 1;
+  //患者id
+  string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+}
+
+message ListMedicalRecordExamineResponse {
+  //list
+ repeated TMedicalRecordExamine items =1 ;
+}

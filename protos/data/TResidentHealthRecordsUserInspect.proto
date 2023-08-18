@@ -1,0 +1,1106 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "ResidentHealthRecordsUserInspect";
+import "google/api/annotations.proto";
+
+//城乡居民健康档案-健康体检信息
+service ResidentHealthRecordsUserInspectService {
+  //通过主键id获取居民健康档案健康体检信息
+  rpc GetTResidentHealthRecordsUserInspect(GetTResidentHealthRecordsUserInspectRequest) returns (TResidentHealthRecordsUserInspect) {
+    option (google.api.http) = {
+      get: "/v1/resident/health/inspect/info/{id}"
+    };
+  };
+  //添加居民健康档案健康体检信息
+  rpc CreateTResidentHealthRecordsUserInspect(CreateTResidentHealthRecordsUserInspectRequest) returns (CreateTResidentHealthRecordsUserInspectResponse) {
+    option (google.api.http) = {
+      post: "/v1/resident/health/inspect/info"
+      body: "*"
+    };
+  };
+  //更新居民健康档案健康体检信息
+  rpc UpdateTResidentHealthRecordsUserInspect(UpdateTResidentHealthRecordsUserInspectRequest) returns (UpdateTResidentHealthRecordsUserInspectResponse) {
+    option (google.api.http) = {
+      put: "/v1/resident/health/inspect/info"
+      body: "*"
+    };
+  };
+  //分页居民健康档案健康体检信息
+  rpc QueryTResidentHealthRecordsUserInspect(QueryTResidentHealthRecordsUserInspectRequest) returns (ListResidentHealthRecordsUserInspectResponse) {
+    option (google.api.http) = {
+      post: "/v1/resident/health/inspect/list"
+      body: "*"
+    };
+  };
+}
+
+message TResidentHealthRecordsUserInspect {
+  //主键id
+  int64 id = 1;
+  //居民健康档案编号
+  string healthCode = 2;
+  //体检表编号
+  string inspectId = 3;
+  //本人姓名
+  string userName = 4;
+  //责任医师姓名
+  string responsibleName = 5;
+  //检查日期
+  string inspectDate = 6;
+  //症状代码
+  string symptomCode = 7;
+  //症状名称
+  string symptomName = 8;
+  //体温℃
+  string temperature = 9;
+  //脉搏 次/min
+  string pulseFrequency = 10;
+  //呼吸频率 次/min
+  string respiratoryFrequency = 11;
+  //左侧收缩压 mmhg
+  string leftContractionFrequency = 12;
+  //左侧舒张压 mmhg
+  string leftDiastolicFrequency = 13;
+  //右侧收缩压 mmhg
+  string rightContractionFrequency = 14;
+  //右侧舒张压 mmhg
+  string rightDiastolicFrequency = 15;
+  //身高 cm
+  string height = 16;
+  //体重 kg
+  string weight = 17;
+  //腰围 cm
+  string waistline = 18;
+  //体质指数
+  string constitutionIndex = 19;
+  //老年人健康状态自我评估代码 CV04.01.013
+  string oldPeopleHealthStatusCode = 20;
+  //老年人生活自理能力自我评估代码CV04.01.014
+  string oldPeopleSelfCareCode = 21;
+  //老年人认知功能粗筛结果代码 1粗筛阴形 2粗筛阳性
+  string oldPeopleCognitiveResultCode = 22;
+  //老年人认知功能评分
+  string oldPeopleCognitiveScore = 23;
+  //老年人情感状态粗筛结果代码 1粗筛阴性 2粗筛阳性
+  string oldPeopleEmotionResultCode = 24;
+  //老年人抑郁评分
+  string oldPeopleDepressedScore = 25;
+  //运动频率代码 CV03.00.111
+  string motionFrequency = 26;
+  //运动时长(min)
+  string motionTime = 27;
+  //坚持运动时间(月)
+  string exerciseTime = 28;
+  //运动方式说明
+  string modeOfMotion = 29;
+  //饮食习惯代码CV03.00.107
+  string dietaryHabitCode = 30;
+  //吸烟状况代码 1 从不吸烟 2 过去吸,已戒烟 3吸烟
+  string smokingStatusCode = 31;
+  //日吸烟量(支)
+  string smokingVolume = 32;
+  //开始吸烟年龄(岁)
+  string smokingAge = 33;
+  //戒烟年龄(岁)
+  string quitSmokingAge = 34;
+  //饮酒频率代码CV03.00.104
+  string drinkingFrequencyCode = 35;
+  //日饮酒量(两)
+  string drinkingVolume = 36;
+  //戒烟标志
+  int32 isStopDrinking = 37;
+  //戒烟年龄(岁)
+  string stopDrinkingAge = 38;
+  //开始饮酒年龄(岁)
+  string drinkingAge = 39;
+  //醉酒标志
+  int32 isDrunkenness = 40;
+  //饮酒种类代码CV03.00.105
+  string typesOfDrinkingCode = 41;
+  //职业暴露标志
+  int32 isOccupationalExposure = 42;
+  //有危害因素接触职业描述
+  string hazardousOccupationDesc = 43;
+  //从事有危害因素职业时长
+  string hazardousOccupationDuration = 44;
+  //职业暴露危险因素种类代码CV03.00.203
+  string hazardousOccupationCode = 45;
+  //职业暴露危险因素名称
+  string hazardousOccupationName = 46;
+  //职业防护措施标志
+  int32 isProtectiveMeasures = 47;
+  //口唇外观检查结果代码 CV04.10.007
+  string lipInspectResultCode = 48;
+  //齿列类别代码CV04.10.010
+  string toothCode = 49;
+  //齿列描述
+  string toothDesc = 50;
+  //咽部检查结果代码 1 无充血 2 充血 3淋巴滤泡增生
+  string throatInspectCode = 51;
+  //左眼裸眼远视力值
+  string leftEye = 52;
+  //右眼裸眼远视力值
+  string rightEye = 53;
+  //左眼矫正远视力值
+  string leftCorrectEye = 54;
+  //右眼矫正远视力值
+  string rightCorrectEye = 55;
+  //听力检测结果代码 1 听见 2 听不清或无法听见
+  string hearingInspectResultCode = 56;
+  //运动功能状态代码 1 可顺利完成 2 无法独立完成其中任何一个动作
+  string motionStatusCode = 57;
+  //眼底检查结果异常标志
+  int32 fundusInspectIsAbnormal = 58;
+  //眼底检查结果异常描述
+  string fundusInspectDesc = 59;
+  //皮肤检查结果代码CV04.10.004
+  string skinInspectCode = 60;
+  //巩膜检查结果代码CV04.10.006
+  string scleraInspectCode = 61;
+  //淋巴结检查结果代码CV04.10.011
+  string lymphNodeInspectCode = 62;
+  //桶状胸标志
+  int32 isBarrelChest = 63;
+  //肺部异常呼吸音标志
+  int32 isPulmonaryBreathSounds = 64;
+  //肺部异常呼吸音描述
+  string pulmonaryBreathSoundsDesc = 65;
+  //肺部罗音标志
+  int32 isLungRale = 66;
+  //肺部罗音描述
+  string lungRaleDesc = 67;
+  //心率(次/min)
+  string heartRate = 68;
+  //心律类别代码 l。 心律齐 2。 心律不齐 3。 心律绝对不齐
+  string heartRateCode = 69;
+  //心脏杂音标志
+  int32 isCardiacMurmur = 70;
+  //心脏杂音描述
+  string cardiacMurmurDesc = 71;
+  //腹部压痛标志
+  int32 isAbdominalTenderness = 72;
+  //腹部压痛描述
+  string abdominalTendernessDesc = 73;
+  //腹部包块标志
+  int32 isAbdominalMass = 74;
+  //腹部包块描述
+  string abdominalMassDesc = 75;
+  //肝大标志
+  int32 isHepatomegaly = 76;
+  //肝大描述
+  string hepatomegalyDesc = 77;
+  //脾大标志
+  int32 isSplenomegaly = 78;
+  //脾大描述
+  string splenomegalyDesc = 79;
+  //腹部移动性浊音标志
+  int32 isAbdominalMobilityDullness = 80;
+  //腹部移动性浊音描述
+  string abdominalMobilityDullnessDesc = 81;
+  //下肢水肿检查结果代码CV04.10.014
+  string edemaOfLowerExtremitiesCode = 82;
+  //足背动脉搏动代码CV04.10.015
+  string dorsalisPedisArteryPulsationCode = 83;
+  //肛门指诊检查结果类别代码CV04.10.013
+  string anusInspectCode = 84;
+  //乳腺检查结果代码CV04.10.012
+  string breastInspectCode = 85;
+  //外阴异常标志
+  int32 isVulvaAbnormalities = 86;
+  //外阴异常描述
+  string vulvaAbnormalitiesDesc = 87;
+  //阴道异常标志
+  int32 isVaginalAbnormalities = 88;
+  //阴道异常描述
+  string vaginalAbnormalitiesDesc = 89;
+  //宫颈异常标志
+  int32 isCervicalAbnormalities = 90;
+  //宫颈异常描述
+  string cervicalAbnormalitiesDesc = 91;
+  //宫体异常标志
+  int32 isAbnormalUterineBody = 92;
+  //宫体异常描述
+  string abnormalUterineBodyDesc = 93;
+  //附件异常标志
+  int32 isAttachmentAbnormality = 94;
+  //附件异常描述
+  string attachmentAbnormalityDesc = 95;
+  //其他查体结果
+  string otherResult = 96;
+  //血红蛋白值 g/L
+  string hemoglobin = 97;
+  //白细胞计数值 (G/L)
+  string bloodCell = 98;
+  //血小板计数值(G/L)
+  string platelet = 99;
+  //尿蛋白定性检测结果代码 CV04.50.015
+  string urinaryProteinInspectCode = 100;
+  //尿蛋白定量检测值(mg/24h〉
+  string urinaryProteinInspect = 101;
+  //尿糖定性检测结果代码 CV04.50.015
+  string glucoseInspectCode = 102;
+  //尿糖定量检测(mmol/L)
+  string glucoseInspect = 103;
+  //尿酮体定性检测结果代码 CV04.50.015
+  string ketoneInspectCode = 104;
+  //尿潜血检测结果代码CV04.50.015
+  string urinaryOccultBloodCode = 105;
+  //尿比重
+  string specificGravity = 106;
+  //尿液酸碱度
+  string urinePh = 107;
+  //尿微量白蛋 白(mg/dL)
+  string urinaryMicroalbumin = 108;
+  //空腹血糖值 (mmol/L)
+  string fastingGlucose = 109;
+  //餐后2小时血糖值(mmol/L)
+  string postprandialGlucoseValue = 110;
+  //心电图异常标志
+  int32 isElectrocardiogram = 111;
+  //心电图异常描述
+  string electrocardiogramDesc = 112;
+  //大便潜血标志
+  int32 isFecalOccultBlood = 113;
+  //糖化血红蛋白值(%)
+  string glycosylatedHemoglobinValue = 114;
+  //乙型肝炎病毒表面抗原检测结果代码 1阴性 2阳性
+  string hdagCode = 115;
+  //乙型肝炎病毒e抗原检测结果代码 1阴性 2阳性
+  string hdagECode = 116;
+  //乙型肝炎病毒表耐抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusAntibodyCode = 117;
+  //乙型肝炎病毒e抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusEAntibodyCode = 118;
+  //乙型肝炎病毒核心抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusCoreAntibodyCode = 119;
+  //血清谷丙转氨酶值 (U/L)
+  string serumAlanineTransaminaseValue = 120;
+  //血清谷草转氨酶值(U/L)
+  string serumGlutamicOxaloaceticRansaminaseValue = 121;
+  //白蛋白浓度(g/L)
+  string albumin = 122;
+  //总胆红素值
+  string totalBilirubin = 123;
+  //结合胆红素值
+  string comprehensiveBilirubin = 124;
+  //血肌酐值
+  string bloodCreatinine = 125;
+  //血尿素氮检测值
+  string bloodUreaNitrogenDetectionValue = 126;
+  //血钾浓度
+  string bloodPotassiumConcentration = 127;
+  //血钠浓度
+  string bloodSodiumConcentration = 128;
+  //总胆固醇值
+  string totalCholesterol = 129;
+  //甘油三酯值
+  string triglyceride = 130;
+  //血清低密度脂蛋白胆固醇检测值
+  string serumLowDensityLipoproteinCholesterol = 131;
+  //血清高密度脂蛋自胆固醇检测值
+  string serumHeighDensityLipoproteinCholesterol = 132;
+  //癌胚抗原浓度值
+  string carcinoembryonicAntigenConcentrationValue = 133;
+  //胸部X线检查异常标志
+  int32 isChestXPhotography = 134;
+  //胸部X线检查异常描述
+  string chestXPhotographyDesc = 135;
+  //B超检查异常标志
+  int32 isBUltrasoundExamination = 136;
+  //B超检查异常描述
+  string bUltrasoundExaminationDesc = 137;
+  //宫颈涂片异常标志
+  int32 isCervicalSmear = 138;
+  //宫颈涂片异常描述
+  string cervicalSmearDesc = 139;
+  //其他辅助检查
+  string otherAuxiliaryExamination = 140;
+  //中医体质分类代码 CV05.01.005
+  string tmcConstitutionClassificationCode = 141;
+  //现存主要健康问题代码 ICD-10
+  string healthProblemCode = 142;
+  //中医体质分类判定结果代码  1是2基本是 3倾向是
+  string tmcConstitutionClassificationResultCode = 143;
+  //入院日期
+  string hospitalizedDate = 144;
+  //入院原因
+  string hospitalizedContent = 145;
+  //出院日期
+  string dischargeDate = 146;
+  //曾住院医疗机构名称
+  string otherMedicalOrganizationCode = 147;
+  //曾住院病案号
+  int32 otherInpatientNumber = 148;
+  //曾建立家庭病床医疗机构名称
+  string otherFamilyBedFacilitiesName = 149;
+  //曾建立家庭病床病案号
+  int32 otherFamilyBedNumber = 150;
+  //家庭病床见床日期
+  string familyBedDate = 151;
+  //家庭病床建立原因
+  string familyBedContent = 152;
+  //家庭病床撤床日期
+  string familyBedLeaveDate = 153;
+  //中药类别代码CV06.00.101
+  string tcmCode = 154;
+  //药物名称
+  string drugName = 155;
+  //药物使用频率
+  string drugDosageFrequency = 156;
+  //药物使用剂量单位
+  string drugDosageUnit = 157;
+  //药物使用次剂量
+  string drugDosageCount = 158;
+  //药物使用总剂量
+  string drugDosageTotal = 159;
+  //药物使用途径代码 CV06.00.102
+  string drugChannelCode = 160;
+  //服药依从性代码 1规律 2间断 3 不服药
+  string medicationComplianceCode = 161;
+  //疫苗名称代码 CV08.50.001
+  string vaccineNameCode = 162;
+  //疫苗批号
+  string vaccineBatchNumber = 163;
+  //疫苗接种日期
+  string vaccineDate = 164;
+  //疫苗接种单位名称
+  string vaccineCompanyName = 165;
+  //健康评价异常标志
+  int32 isHealthEvaluate = 166;
+  //健康评价异常描述
+  string healthEvaluateDesc = 167;
+  //健康指导代码 1 纳入慢性病患者健康管理 2.建议复查 3,建议转诊
+  string healthGuidanceCode = 168;
+  //危险因素控制建议代码 CV06.00.218
+  string riskFactorControlCode = 169;
+  //目标体重
+  string targetWeight = 170;
+  //建议接种疫苗名称代码
+  string suggestedVaccinationNameCode = 171;
+}
+
+message GetTResidentHealthRecordsUserInspectRequest {
+  int64 id = 1;
+}
+
+message CreateTResidentHealthRecordsUserInspectRequest {
+
+  //居民健康档案编号
+  string healthCode = 1;
+  //体检表编号
+  string inspectId = 2;
+  //本人姓名
+  string userName = 3;
+  //责任医师姓名
+  string responsibleName = 4;
+  //检查日期
+  string inspectDate = 5;
+  //症状代码
+  string symptomCode = 6;
+  //症状名称
+  string symptomName = 7;
+  //体温℃
+  string temperature = 8;
+  //脉搏 次/min
+  string pulseFrequency = 9;
+  //呼吸频率 次/min
+  string respiratoryFrequency = 10;
+  //左侧收缩压 mmhg
+  string leftContractionFrequency = 11;
+  //左侧舒张压 mmhg
+  string leftDiastolicFrequency = 12;
+  //右侧收缩压 mmhg
+  string rightContractionFrequency = 13;
+  //右侧舒张压 mmhg
+  string rightDiastolicFrequency = 14;
+  //身高 cm
+  string height = 15;
+  //体重 kg
+  string weight = 16;
+  //腰围 cm
+  string waistline = 17;
+  //体质指数
+  string constitutionIndex = 18;
+  //老年人健康状态自我评估代码 CV04.01.013
+  string oldPeopleHealthStatusCode = 19;
+  //老年人生活自理能力自我评估代码CV04.01.014
+  string oldPeopleSelfCareCode = 20;
+  //老年人认知功能粗筛结果代码 1粗筛阴形 2粗筛阳性
+  string oldPeopleCognitiveResultCode = 21;
+  //老年人认知功能评分
+  string oldPeopleCognitiveScore = 22;
+  //老年人情感状态粗筛结果代码 1粗筛阴性 2粗筛阳性
+  string oldPeopleEmotionResultCode = 23;
+  //老年人抑郁评分
+  string oldPeopleDepressedScore = 24;
+  //运动频率代码 CV03.00.111
+  string motionFrequency = 25;
+  //运动时长(min)
+  string motionTime = 26;
+  //坚持运动时间(月)
+  string exerciseTime = 27;
+  //运动方式说明
+  string modeOfMotion = 28;
+  //饮食习惯代码CV03.00.107
+  string dietaryHabitCode = 29;
+  //吸烟状况代码 1 从不吸烟 2 过去吸,已戒烟 3吸烟
+  string smokingStatusCode = 30;
+  //日吸烟量(支)
+  string smokingVolume = 31;
+  //开始吸烟年龄(岁)
+  string smokingAge = 32;
+  //戒烟年龄(岁)
+  string quitSmokingAge = 33;
+  //饮酒频率代码CV03.00.104
+  string drinkingFrequencyCode = 34;
+  //日饮酒量(两)
+  string drinkingVolume = 35;
+  //戒烟标志
+  int32 isStopDrinking = 36;
+  //戒烟年龄(岁)
+  string stopDrinkingAge = 37;
+  //开始饮酒年龄(岁)
+  string drinkingAge = 38;
+  //醉酒标志
+  int32 isDrunkenness = 39;
+  //饮酒种类代码CV03.00.105
+  string typesOfDrinkingCode = 40;
+  //职业暴露标志
+  int32 isOccupationalExposure = 41;
+  //有危害因素接触职业描述
+  string hazardousOccupationDesc = 42;
+  //从事有危害因素职业时长
+  string hazardousOccupationDuration = 43;
+  //职业暴露危险因素种类代码CV03.00.203
+  string hazardousOccupationCode = 44;
+  //职业暴露危险因素名称
+  string hazardousOccupationName = 45;
+  //职业防护措施标志
+  int32 isProtectiveMeasures = 46;
+  //口唇外观检查结果代码 CV04.10.007
+  string lipInspectResultCode = 47;
+  //齿列类别代码CV04.10.010
+  string toothCode = 48;
+  //齿列描述
+  string toothDesc = 49;
+  //咽部检查结果代码 1 无充血 2 充血 3淋巴滤泡增生
+  string throatInspectCode = 50;
+  //左眼裸眼远视力值
+  string leftEye = 51;
+  //右眼裸眼远视力值
+  string rightEye = 52;
+  //左眼矫正远视力值
+  string leftCorrectEye = 53;
+  //右眼矫正远视力值
+  string rightCorrectEye = 54;
+  //听力检测结果代码 1 听见 2 听不清或无法听见
+  string hearingInspectResultCode = 55;
+  //运动功能状态代码 1 可顺利完成 2 无法独立完成其中任何一个动作
+  string motionStatusCode = 56;
+  //眼底检查结果异常标志
+  int32 fundusInspectIsAbnormal = 57;
+  //眼底检查结果异常描述
+  string fundusInspectDesc = 58;
+  //皮肤检查结果代码CV04.10.004
+  string skinInspectCode = 59;
+  //巩膜检查结果代码CV04.10.006
+  string scleraInspectCode = 60;
+  //淋巴结检查结果代码CV04.10.011
+  string lymphNodeInspectCode = 61;
+  //桶状胸标志
+  int32 isBarrelChest = 62;
+  //肺部异常呼吸音标志
+  int32 isPulmonaryBreathSounds = 63;
+  //肺部异常呼吸音描述
+  string pulmonaryBreathSoundsDesc = 64;
+  //肺部罗音标志
+  int32 isLungRale = 65;
+  //肺部罗音描述
+  string lungRaleDesc = 66;
+  //心率(次/min)
+  string heartRate = 67;
+  //心律类别代码 l。 心律齐 2。 心律不齐 3。 心律绝对不齐
+  string heartRateCode = 68;
+  //心脏杂音标志
+  int32 isCardiacMurmur = 69;
+  //心脏杂音描述
+  string cardiacMurmurDesc = 70;
+  //腹部压痛标志
+  int32 isAbdominalTenderness = 71;
+  //腹部压痛描述
+  string abdominalTendernessDesc = 72;
+  //腹部包块标志
+  int32 isAbdominalMass = 73;
+  //腹部包块描述
+  string abdominalMassDesc = 74;
+  //肝大标志
+  int32 isHepatomegaly = 75;
+  //肝大描述
+  string hepatomegalyDesc = 76;
+  //脾大标志
+  int32 isSplenomegaly = 77;
+  //脾大描述
+  string splenomegalyDesc = 78;
+  //腹部移动性浊音标志
+  int32 isAbdominalMobilityDullness = 79;
+  //腹部移动性浊音描述
+  string abdominalMobilityDullnessDesc = 80;
+  //下肢水肿检查结果代码CV04.10.014
+  string edemaOfLowerExtremitiesCode = 81;
+  //足背动脉搏动代码CV04.10.015
+  string dorsalisPedisArteryPulsationCode = 82;
+  //肛门指诊检查结果类别代码CV04.10.013
+  string anusInspectCode = 83;
+  //乳腺检查结果代码CV04.10.012
+  string breastInspectCode = 84;
+  //外阴异常标志
+  int32 isVulvaAbnormalities = 85;
+  //外阴异常描述
+  string vulvaAbnormalitiesDesc = 86;
+  //阴道异常标志
+  int32 isVaginalAbnormalities = 87;
+  //阴道异常描述
+  string vaginalAbnormalitiesDesc = 88;
+  //宫颈异常标志
+  int32 isCervicalAbnormalities = 89;
+  //宫颈异常描述
+  string cervicalAbnormalitiesDesc = 90;
+  //宫体异常标志
+  int32 isAbnormalUterineBody = 91;
+  //宫体异常描述
+  string abnormalUterineBodyDesc = 92;
+  //附件异常标志
+  int32 isAttachmentAbnormality = 93;
+  //附件异常描述
+  string attachmentAbnormalityDesc = 94;
+  //其他查体结果
+  string otherResult = 95;
+  //血红蛋白值 g/L
+  string hemoglobin = 96;
+  //白细胞计数值 (G/L)
+  string bloodCell = 97;
+  //血小板计数值(G/L)
+  string platelet = 98;
+  //尿蛋白定性检测结果代码 CV04.50.015
+  string urinaryProteinInspectCode = 99;
+  //尿蛋白定量检测值(mg/24h〉
+  string urinaryProteinInspect = 100;
+  //尿糖定性检测结果代码 CV04.50.015
+  string glucoseInspectCode = 101;
+  //尿糖定量检测(mmol/L)
+  string glucoseInspect = 102;
+  //尿酮体定性检测结果代码 CV04.50.015
+  string ketoneInspectCode = 103;
+  //尿潜血检测结果代码CV04.50.015
+  string urinaryOccultBloodCode = 104;
+  //尿比重
+  string specificGravity = 105;
+  //尿液酸碱度
+  string urinePh = 106;
+  //尿微量白蛋 白(mg/dL)
+  string urinaryMicroalbumin = 107;
+  //空腹血糖值 (mmol/L)
+  string fastingGlucose = 108;
+  //餐后2小时血糖值(mmol/L)
+  string postprandialGlucoseValue = 109;
+  //心电图异常标志
+  int32 isElectrocardiogram = 110;
+  //心电图异常描述
+  string electrocardiogramDesc = 111;
+  //大便潜血标志
+  int32 isFecalOccultBlood = 112;
+  //糖化血红蛋白值(%)
+  string glycosylatedHemoglobinValue = 113;
+  //乙型肝炎病毒表面抗原检测结果代码 1阴性 2阳性
+  string hdagCode = 114;
+  //乙型肝炎病毒e抗原检测结果代码 1阴性 2阳性
+  string hdagECode = 115;
+  //乙型肝炎病毒表耐抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusAntibodyCode = 116;
+  //乙型肝炎病毒e抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusEAntibodyCode = 117;
+  //乙型肝炎病毒核心抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusCoreAntibodyCode = 118;
+  //血清谷丙转氨酶值 (U/L)
+  string serumAlanineTransaminaseValue = 119;
+  //血清谷草转氨酶值(U/L)
+  string serumGlutamicOxaloaceticRansaminaseValue = 120;
+  //白蛋白浓度(g/L)
+  string albumin = 121;
+  //总胆红素值
+  string totalBilirubin = 122;
+  //结合胆红素值
+  string comprehensiveBilirubin = 123;
+  //血肌酐值
+  string bloodCreatinine = 124;
+  //血尿素氮检测值
+  string bloodUreaNitrogenDetectionValue = 125;
+  //血钾浓度
+  string bloodPotassiumConcentration = 126;
+  //血钠浓度
+  string bloodSodiumConcentration = 127;
+  //总胆固醇值
+  string totalCholesterol = 128;
+  //甘油三酯值
+  string triglyceride = 129;
+  //血清低密度脂蛋白胆固醇检测值
+  string serumLowDensityLipoproteinCholesterol = 130;
+  //血清高密度脂蛋自胆固醇检测值
+  string serumHeighDensityLipoproteinCholesterol = 131;
+  //癌胚抗原浓度值
+  string carcinoembryonicAntigenConcentrationValue = 132;
+  //胸部X线检查异常标志
+  int32 isChestXPhotography = 133;
+  //胸部X线检查异常描述
+  string chestXPhotographyDesc = 134;
+  //B超检查异常标志
+  int32 isBUltrasoundExamination = 135;
+  //B超检查异常描述
+  string bUltrasoundExaminationDesc = 136;
+  //宫颈涂片异常标志
+  int32 isCervicalSmear = 137;
+  //宫颈涂片异常描述
+  string cervicalSmearDesc = 138;
+  //其他辅助检查
+  string otherAuxiliaryExamination = 139;
+  //中医体质分类代码 CV05.01.005
+  string tmcConstitutionClassificationCode = 140;
+  //现存主要健康问题代码 ICD-10
+  string healthProblemCode = 141;
+  //中医体质分类判定结果代码  1是2基本是 3倾向是
+  string tmcConstitutionClassificationResultCode = 142;
+  //入院日期
+  string hospitalizedDate = 143;
+  //入院原因
+  string hospitalizedContent = 144;
+  //出院日期
+  string dischargeDate = 145;
+  //曾住院医疗机构名称
+  string otherMedicalOrganizationCode = 146;
+  //曾住院病案号
+  int32 otherInpatientNumber = 147;
+  //曾建立家庭病床医疗机构名称
+  string otherFamilyBedFacilitiesName = 148;
+  //曾建立家庭病床病案号
+  int32 otherFamilyBedNumber = 149;
+  //家庭病床见床日期
+  string familyBedDate = 150;
+  //家庭病床建立原因
+  string familyBedContent = 151;
+  //家庭病床撤床日期
+  string familyBedLeaveDate = 152;
+  //中药类别代码CV06.00.101
+  string tcmCode = 153;
+  //药物名称
+  string drugName = 154;
+  //药物使用频率
+  string drugDosageFrequency = 155;
+  //药物使用剂量单位
+  string drugDosageUnit = 156;
+  //药物使用次剂量
+  string drugDosageCount = 157;
+  //药物使用总剂量
+  string drugDosageTotal = 158;
+  //药物使用途径代码 CV06.00.102
+  string drugChannelCode = 159;
+  //服药依从性代码 1规律 2间断 3 不服药
+  string medicationComplianceCode = 160;
+  //疫苗名称代码 CV08.50.001
+  string vaccineNameCode = 161;
+  //疫苗批号
+  string vaccineBatchNumber = 162;
+  //疫苗接种日期
+  string vaccineDate = 163;
+  //疫苗接种单位名称
+  string vaccineCompanyName = 164;
+  //健康评价异常标志
+  int32 isHealthEvaluate = 165;
+  //健康评价异常描述
+  string healthEvaluateDesc = 166;
+  //健康指导代码 1 纳入慢性病患者健康管理 2.建议复查 3,建议转诊
+  string healthGuidanceCode = 167;
+  //危险因素控制建议代码 CV06.00.218
+  string riskFactorControlCode = 168;
+  //目标体重
+  string targetWeight = 169;
+  //建议接种疫苗名称代码
+  string suggestedVaccinationNameCode = 170;
+}
+
+message CreateTResidentHealthRecordsUserInspectResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+
+message UpdateTResidentHealthRecordsUserInspectRequest {
+  //主键id
+  int64 id = 1;
+  //居民健康档案编号
+  string healthCode = 2;
+  //体检表编号
+  string inspectId = 3;
+  //本人姓名
+  string userName = 4;
+  //责任医师姓名
+  string responsibleName = 5;
+  //检查日期
+  string inspectDate = 6;
+  //症状代码
+  string symptomCode = 7;
+  //症状名称
+  string symptomName = 8;
+  //体温℃
+  string temperature = 9;
+  //脉搏 次/min
+  string pulseFrequency = 10;
+  //呼吸频率 次/min
+  string respiratoryFrequency = 11;
+  //左侧收缩压 mmhg
+  string leftContractionFrequency = 12;
+  //左侧舒张压 mmhg
+  string leftDiastolicFrequency = 13;
+  //右侧收缩压 mmhg
+  string rightContractionFrequency = 14;
+  //右侧舒张压 mmhg
+  string rightDiastolicFrequency = 15;
+  //身高 cm
+  string height = 16;
+  //体重 kg
+  string weight = 17;
+  //腰围 cm
+  string waistline = 18;
+  //体质指数
+  string constitutionIndex = 19;
+  //老年人健康状态自我评估代码 CV04.01.013
+  string oldPeopleHealthStatusCode = 20;
+  //老年人生活自理能力自我评估代码CV04.01.014
+  string oldPeopleSelfCareCode = 21;
+  //老年人认知功能粗筛结果代码 1粗筛阴形 2粗筛阳性
+  string oldPeopleCognitiveResultCode = 22;
+  //老年人认知功能评分
+  string oldPeopleCognitiveScore = 23;
+  //老年人情感状态粗筛结果代码 1粗筛阴性 2粗筛阳性
+  string oldPeopleEmotionResultCode = 24;
+  //老年人抑郁评分
+  string oldPeopleDepressedScore = 25;
+  //运动频率代码 CV03.00.111
+  string motionFrequency = 26;
+  //运动时长(min)
+  string motionTime = 27;
+  //坚持运动时间(月)
+  string exerciseTime = 28;
+  //运动方式说明
+  string modeOfMotion = 29;
+  //饮食习惯代码CV03.00.107
+  string dietaryHabitCode = 30;
+  //吸烟状况代码 1 从不吸烟 2 过去吸,已戒烟 3吸烟
+  string smokingStatusCode = 31;
+  //日吸烟量(支)
+  string smokingVolume = 32;
+  //开始吸烟年龄(岁)
+  string smokingAge = 33;
+  //戒烟年龄(岁)
+  string quitSmokingAge = 34;
+  //饮酒频率代码CV03.00.104
+  string drinkingFrequencyCode = 35;
+  //日饮酒量(两)
+  string drinkingVolume = 36;
+  //戒烟标志
+  int32 isStopDrinking = 37;
+  //戒烟年龄(岁)
+  string stopDrinkingAge = 38;
+  //开始饮酒年龄(岁)
+  string drinkingAge = 39;
+  //醉酒标志
+  int32 isDrunkenness = 40;
+  //饮酒种类代码CV03.00.105
+  string typesOfDrinkingCode = 41;
+  //职业暴露标志
+  int32 isOccupationalExposure = 42;
+  //有危害因素接触职业描述
+  string hazardousOccupationDesc = 43;
+  //从事有危害因素职业时长
+  string hazardousOccupationDuration = 44;
+  //职业暴露危险因素种类代码CV03.00.203
+  string hazardousOccupationCode = 45;
+  //职业暴露危险因素名称
+  string hazardousOccupationName = 46;
+  //职业防护措施标志
+  int32 isProtectiveMeasures = 47;
+  //口唇外观检查结果代码 CV04.10.007
+  string lipInspectResultCode = 48;
+  //齿列类别代码CV04.10.010
+  string toothCode = 49;
+  //齿列描述
+  string toothDesc = 50;
+  //咽部检查结果代码 1 无充血 2 充血 3淋巴滤泡增生
+  string throatInspectCode = 51;
+  //左眼裸眼远视力值
+  string leftEye = 52;
+  //右眼裸眼远视力值
+  string rightEye = 53;
+  //左眼矫正远视力值
+  string leftCorrectEye = 54;
+  //右眼矫正远视力值
+  string rightCorrectEye = 55;
+  //听力检测结果代码 1 听见 2 听不清或无法听见
+  string hearingInspectResultCode = 56;
+  //运动功能状态代码 1 可顺利完成 2 无法独立完成其中任何一个动作
+  string motionStatusCode = 57;
+  //眼底检查结果异常标志
+  int32 fundusInspectIsAbnormal = 58;
+  //眼底检查结果异常描述
+  string fundusInspectDesc = 59;
+  //皮肤检查结果代码CV04.10.004
+  string skinInspectCode = 60;
+  //巩膜检查结果代码CV04.10.006
+  string scleraInspectCode = 61;
+  //淋巴结检查结果代码CV04.10.011
+  string lymphNodeInspectCode = 62;
+  //桶状胸标志
+  int32 isBarrelChest = 63;
+  //肺部异常呼吸音标志
+  int32 isPulmonaryBreathSounds = 64;
+  //肺部异常呼吸音描述
+  string pulmonaryBreathSoundsDesc = 65;
+  //肺部罗音标志
+  int32 isLungRale = 66;
+  //肺部罗音描述
+  string lungRaleDesc = 67;
+  //心率(次/min)
+  string heartRate = 68;
+  //心律类别代码 l。 心律齐 2。 心律不齐 3。 心律绝对不齐
+  string heartRateCode = 69;
+  //心脏杂音标志
+  int32 isCardiacMurmur = 70;
+  //心脏杂音描述
+  string cardiacMurmurDesc = 71;
+  //腹部压痛标志
+  int32 isAbdominalTenderness = 72;
+  //腹部压痛描述
+  string abdominalTendernessDesc = 73;
+  //腹部包块标志
+  int32 isAbdominalMass = 74;
+  //腹部包块描述
+  string abdominalMassDesc = 75;
+  //肝大标志
+  int32 isHepatomegaly = 76;
+  //肝大描述
+  string hepatomegalyDesc = 77;
+  //脾大标志
+  int32 isSplenomegaly = 78;
+  //脾大描述
+  string splenomegalyDesc = 79;
+  //腹部移动性浊音标志
+  int32 isAbdominalMobilityDullness = 80;
+  //腹部移动性浊音描述
+  string abdominalMobilityDullnessDesc = 81;
+  //下肢水肿检查结果代码CV04.10.014
+  string edemaOfLowerExtremitiesCode = 82;
+  //足背动脉搏动代码CV04.10.015
+  string dorsalisPedisArteryPulsationCode = 83;
+  //肛门指诊检查结果类别代码CV04.10.013
+  string anusInspectCode = 84;
+  //乳腺检查结果代码CV04.10.012
+  string breastInspectCode = 85;
+  //外阴异常标志
+  int32 isVulvaAbnormalities = 86;
+  //外阴异常描述
+  string vulvaAbnormalitiesDesc = 87;
+  //阴道异常标志
+  int32 isVaginalAbnormalities = 88;
+  //阴道异常描述
+  string vaginalAbnormalitiesDesc = 89;
+  //宫颈异常标志
+  int32 isCervicalAbnormalities = 90;
+  //宫颈异常描述
+  string cervicalAbnormalitiesDesc = 91;
+  //宫体异常标志
+  int32 isAbnormalUterineBody = 92;
+  //宫体异常描述
+  string abnormalUterineBodyDesc = 93;
+  //附件异常标志
+  int32 isAttachmentAbnormality = 94;
+  //附件异常描述
+  string attachmentAbnormalityDesc = 95;
+  //其他查体结果
+  string otherResult = 96;
+  //血红蛋白值 g/L
+  string hemoglobin = 97;
+  //白细胞计数值 (G/L)
+  string bloodCell = 98;
+  //血小板计数值(G/L)
+  string platelet = 99;
+  //尿蛋白定性检测结果代码 CV04.50.015
+  string urinaryProteinInspectCode = 100;
+  //尿蛋白定量检测值(mg/24h〉
+  string urinaryProteinInspect = 101;
+  //尿糖定性检测结果代码 CV04.50.015
+  string glucoseInspectCode = 102;
+  //尿糖定量检测(mmol/L)
+  string glucoseInspect = 103;
+  //尿酮体定性检测结果代码 CV04.50.015
+  string ketoneInspectCode = 104;
+  //尿潜血检测结果代码CV04.50.015
+  string urinaryOccultBloodCode = 105;
+  //尿比重
+  string specificGravity = 106;
+  //尿液酸碱度
+  string urinePh = 107;
+  //尿微量白蛋 白(mg/dL)
+  string urinaryMicroalbumin = 108;
+  //空腹血糖值 (mmol/L)
+  string fastingGlucose = 109;
+  //餐后2小时血糖值(mmol/L)
+  string postprandialGlucoseValue = 110;
+  //心电图异常标志
+  int32 isElectrocardiogram = 111;
+  //心电图异常描述
+  string electrocardiogramDesc = 112;
+  //大便潜血标志
+  int32 isFecalOccultBlood = 113;
+  //糖化血红蛋白值(%)
+  string glycosylatedHemoglobinValue = 114;
+  //乙型肝炎病毒表面抗原检测结果代码 1阴性 2阳性
+  string hdagCode = 115;
+  //乙型肝炎病毒e抗原检测结果代码 1阴性 2阳性
+  string hdagECode = 116;
+  //乙型肝炎病毒表耐抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusAntibodyCode = 117;
+  //乙型肝炎病毒e抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusEAntibodyCode = 118;
+  //乙型肝炎病毒核心抗体检测结果代码 1阴性 2阳性
+  string hepatitisVirusCoreAntibodyCode = 119;
+  //血清谷丙转氨酶值 (U/L)
+  string serumAlanineTransaminaseValue = 120;
+  //血清谷草转氨酶值(U/L)
+  string serumGlutamicOxaloaceticRansaminaseValue = 121;
+  //白蛋白浓度(g/L)
+  string albumin = 122;
+  //总胆红素值
+  string totalBilirubin = 123;
+  //结合胆红素值
+  string comprehensiveBilirubin = 124;
+  //血肌酐值
+  string bloodCreatinine = 125;
+  //血尿素氮检测值
+  string bloodUreaNitrogenDetectionValue = 126;
+  //血钾浓度
+  string bloodPotassiumConcentration = 127;
+  //血钠浓度
+  string bloodSodiumConcentration = 128;
+  //总胆固醇值
+  string totalCholesterol = 129;
+  //甘油三酯值
+  string triglyceride = 130;
+  //血清低密度脂蛋白胆固醇检测值
+  string serumLowDensityLipoproteinCholesterol = 131;
+  //血清高密度脂蛋自胆固醇检测值
+  string serumHeighDensityLipoproteinCholesterol = 132;
+  //癌胚抗原浓度值
+  string carcinoembryonicAntigenConcentrationValue = 133;
+  //胸部X线检查异常标志
+  int32 isChestXPhotography = 134;
+  //胸部X线检查异常描述
+  string chestXPhotographyDesc = 135;
+  //B超检查异常标志
+  int32 isBUltrasoundExamination = 136;
+  //B超检查异常描述
+  string bUltrasoundExaminationDesc = 137;
+  //宫颈涂片异常标志
+  int32 isCervicalSmear = 138;
+  //宫颈涂片异常描述
+  string cervicalSmearDesc = 139;
+  //其他辅助检查
+  string otherAuxiliaryExamination = 140;
+  //中医体质分类代码 CV05.01.005
+  string tmcConstitutionClassificationCode = 141;
+  //现存主要健康问题代码 ICD-10
+  string healthProblemCode = 142;
+  //中医体质分类判定结果代码  1是2基本是 3倾向是
+  string tmcConstitutionClassificationResultCode = 143;
+  //入院日期
+  string hospitalizedDate = 144;
+  //入院原因
+  string hospitalizedContent = 145;
+  //出院日期
+  string dischargeDate = 146;
+  //曾住院医疗机构名称
+  string otherMedicalOrganizationCode = 147;
+  //曾住院病案号
+  int32 otherInpatientNumber = 148;
+  //曾建立家庭病床医疗机构名称
+  string otherFamilyBedFacilitiesName = 149;
+  //曾建立家庭病床病案号
+  int32 otherFamilyBedNumber = 150;
+  //家庭病床见床日期
+  string familyBedDate = 151;
+  //家庭病床建立原因
+  string familyBedContent = 152;
+  //家庭病床撤床日期
+  string familyBedLeaveDate = 153;
+  //中药类别代码CV06.00.101
+  string tcmCode = 154;
+  //药物名称
+  string drugName = 155;
+  //药物使用频率
+  string drugDosageFrequency = 156;
+  //药物使用剂量单位
+  string drugDosageUnit = 157;
+  //药物使用次剂量
+  string drugDosageCount = 158;
+  //药物使用总剂量
+  string drugDosageTotal = 159;
+  //药物使用途径代码 CV06.00.102
+  string drugChannelCode = 160;
+  //服药依从性代码 1规律 2间断 3 不服药
+  string medicationComplianceCode = 161;
+  //疫苗名称代码 CV08.50.001
+  string vaccineNameCode = 162;
+  //疫苗批号
+  string vaccineBatchNumber = 163;
+  //疫苗接种日期
+  string vaccineDate = 164;
+  //疫苗接种单位名称
+  string vaccineCompanyName = 165;
+  //健康评价异常标志
+  int32 isHealthEvaluate = 166;
+  //健康评价异常描述
+  string healthEvaluateDesc = 167;
+  //健康指导代码 1 纳入慢性病患者健康管理 2.建议复查 3,建议转诊
+  string healthGuidanceCode = 168;
+  //危险因素控制建议代码 CV06.00.218
+  string riskFactorControlCode = 169;
+  //目标体重
+  string targetWeight = 170;
+  //建议接种疫苗名称代码
+  string suggestedVaccinationNameCode = 171;
+}
+
+message UpdateTResidentHealthRecordsUserInspectResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTResidentHealthRecordsUserInspectRequest {
+  //主键
+  int64 id = 1;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 2;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 3;
+  //页数
+  int32 pageNum = 4;
+  //条数
+  int32 pageSize =5
+}
+
+message ListResidentHealthRecordsUserInspectResponse {
+  //list
+ repeated TResidentHealthRecordsUserInspect items =1 ;
+}
