@@ -1,0 +1,1049 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TMedicalRecordInspect.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicalRecordInspectService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/medical/record/inspect": {
+      "post": {
+        "summary": "添加检查记录数据",
+        "operationId": "MedicalRecordInspectService_CreateTMedicalRecordInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordInspectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordInspectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      },
+      "put": {
+        "summary": "更新检查记录数据",
+        "operationId": "MedicalRecordInspectService_UpdateTMedicalRecordInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordInspectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordInspectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      }
+    },
+    "/v1/medical/record/inspect/list": {
+      "post": {
+        "summary": "分页时间维度查询检查记录数据",
+        "operationId": "MedicalRecordInspectService_QueryTMedicalRecordInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListMedicalRecordInspectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTMedicalRecordInspectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      }
+    },
+    "/v1/medical/record/inspect/{id}": {
+      "get": {
+        "summary": "通过主键id检查记录数据",
+        "operationId": "MedicalRecordInspectService_GetTMedicalRecordInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTMedicalRecordInspect"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalCreateTMedicalRecordInspectRequest": {
+      "type": "object",
+      "properties": {
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码WS218"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "groupId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分组id"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门急诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "userType": {
+          "type": "string",
+          "title": "患者类型代码CV09.00.404"
+        },
+        "userName": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别编码GB/T2261.1"
+        },
+        "ageYear": {
+          "type": "string",
+          "title": "年龄(岁)"
+        },
+        "ageMonth": {
+          "type": "string",
+          "title": "年龄(月)"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号码"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "medicalDepartmentId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "科室id"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "wardNumber": {
+          "type": "string",
+          "title": "病房号"
+        },
+        "bedNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "病床号"
+        },
+        "electronicNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "电子申请单编号"
+        },
+        "inspectInstitutionName": {
+          "type": "string",
+          "title": "检查申请机构名称"
+        },
+        "inspectMedicalDepartmentName": {
+          "type": "string",
+          "title": "检查申请科室"
+        },
+        "diseaseCoding": {
+          "type": "string",
+          "title": "疾病诊断编码 ICD-10"
+        },
+        "diagnosisInstitutionName": {
+          "type": "string",
+          "title": "诊断机构名称"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "诊断日期"
+        },
+        "appeal": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "symptomStartDate": {
+          "type": "string",
+          "title": "症状开始时间"
+        },
+        "symptomEndDate": {
+          "type": "string",
+          "title": "症状停止时间"
+        },
+        "checkMark": {
+          "type": "integer",
+          "format": "int32",
+          "title": "特殊检查标志"
+        },
+        "operationCode": {
+          "type": "string",
+          "title": "操作编号 ICD-9-CM-3"
+        },
+        "operationName": {
+          "type": "string",
+          "title": "操作名称"
+        },
+        "operationPositionCode": {
+          "type": "string",
+          "title": "操作部分代码CV06.00.227"
+        },
+        "interventionalMaterialsName": {
+          "type": "string",
+          "title": "介入物名称"
+        },
+        "operationCount": {
+          "type": "string",
+          "title": "操作次数"
+        },
+        "operationDate": {
+          "type": "string",
+          "title": "操作日期时间"
+        },
+        "narcotismCode": {
+          "type": "string",
+          "title": "麻醉方法代码CV06.00.103"
+        },
+        "narcotismMarkCode": {
+          "type": "integer",
+          "format": "int32",
+          "title": "麻醉中西医标识代码"
+        },
+        "narcotismDoctorName": {
+          "type": "string",
+          "title": "麻醉医师签名"
+        },
+        "specimen": {
+          "type": "string",
+          "title": "标本类别"
+        },
+        "specimenCode": {
+          "type": "string",
+          "title": "检查标本号"
+        },
+        "specimenStatus": {
+          "type": "string",
+          "title": "标本状态"
+        },
+        "specimenLiquidName": {
+          "type": "string",
+          "title": "标本固定液名称"
+        },
+        "specimenDate": {
+          "type": "string",
+          "title": "标本采样日期时间"
+        },
+        "acceptSpecimenDate": {
+          "type": "string",
+          "title": "接受标本日期时间"
+        },
+        "inspectMethodName": {
+          "type": "string",
+          "title": "检查方法名称"
+        },
+        "inspectType": {
+          "type": "string",
+          "title": "检查类别"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查项目代码"
+        },
+        "inspectResultCode": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查结果代码 1 正常2 异常3不确定"
+        },
+        "inspectResult": {
+          "type": "string",
+          "title": "检查定量结果"
+        },
+        "inspectResultUnit": {
+          "type": "string",
+          "title": "检查定量结果计量单位"
+        },
+        "inspectTechnicianName": {
+          "type": "string",
+          "title": "检查技师签名"
+        },
+        "inspectDoctorName": {
+          "type": "string",
+          "title": "检查医师签名"
+        },
+        "inspectDate": {
+          "type": "string",
+          "title": "检查日期"
+        },
+        "inspectReportNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查报告单编号"
+        },
+        "inspectReportInstitutionName": {
+          "type": "string",
+          "title": "检查报告机构名称"
+        },
+        "inspectReportDepartmentName": {
+          "type": "string",
+          "title": "检查报告科室"
+        },
+        "inspectReportObjectiveResult": {
+          "type": "string",
+          "title": "检查报告结果-客观所见"
+        },
+        "inspectReportSubjectivityResult": {
+          "type": "string",
+          "title": "检查报告结果-主观提示"
+        },
+        "inspectReportNote": {
+          "type": "string",
+          "title": "检查报告备注"
+        },
+        "inspectReportDate": {
+          "type": "string",
+          "title": "检查报告日期"
+        },
+        "reportDoctorName": {
+          "type": "string",
+          "title": "报告医师签名"
+        },
+        "examineDoctorName": {
+          "type": "string",
+          "title": "审核医师签名"
+        },
+        "symptomDescribe": {
+          "type": "string",
+          "title": "症状描述"
+        },
+        "operationMethod": {
+          "type": "string",
+          "title": "操作方法描述"
+        },
+        "narcotismResult": {
+          "type": "string",
+          "title": "麻醉观察结果"
+        },
+        "description": {
+          "type": "string",
+          "title": "诊疗过程描述"
+        }
+      }
+    },
+    "medicalCreateTMedicalRecordInspectResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "添加结果"
+        }
+      }
+    },
+    "medicalListMedicalRecordInspectResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTMedicalRecordInspect"
+          },
+          "title": "list"
+        }
+      }
+    },
+    "medicalQueryTMedicalRecordInspectRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        }
+      }
+    },
+    "medicalTMedicalRecordInspect": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码WS218"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "groupId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分组id"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门急诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "userType": {
+          "type": "string",
+          "title": "患者类型代码CV09.00.404"
+        },
+        "userName": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别编码GB/T2261.1"
+        },
+        "ageYear": {
+          "type": "string",
+          "title": "年龄(岁)"
+        },
+        "ageMonth": {
+          "type": "string",
+          "title": "年龄(月)"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号码"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "medicalDepartmentId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "科室id"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "wardNumber": {
+          "type": "string",
+          "title": "病房号"
+        },
+        "bedNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "病床号"
+        },
+        "electronicNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "电子申请单编号"
+        },
+        "inspectInstitutionName": {
+          "type": "string",
+          "title": "检查申请机构名称"
+        },
+        "inspectMedicalDepartmentName": {
+          "type": "string",
+          "title": "检查申请科室"
+        },
+        "diseaseCoding": {
+          "type": "string",
+          "title": "疾病诊断编码 ICD-10"
+        },
+        "diagnosisInstitutionName": {
+          "type": "string",
+          "title": "诊断机构名称"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "诊断日期"
+        },
+        "appeal": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "symptomStartDate": {
+          "type": "string",
+          "title": "症状开始时间"
+        },
+        "symptomEndDate": {
+          "type": "string",
+          "title": "症状停止时间"
+        },
+        "checkMark": {
+          "type": "integer",
+          "format": "int32",
+          "title": "特殊检查标志"
+        },
+        "operationCode": {
+          "type": "string",
+          "title": "操作编号 ICD-9-CM-3"
+        },
+        "operationName": {
+          "type": "string",
+          "title": "操作名称"
+        },
+        "operationPositionCode": {
+          "type": "string",
+          "title": "操作部分代码CV06.00.227"
+        },
+        "interventionalMaterialsName": {
+          "type": "string",
+          "title": "介入物名称"
+        },
+        "operationCount": {
+          "type": "string",
+          "title": "操作次数"
+        },
+        "operationDate": {
+          "type": "string",
+          "title": "操作日期时间"
+        },
+        "narcotismCode": {
+          "type": "string",
+          "title": "麻醉方法代码CV06.00.103"
+        },
+        "narcotismMarkCode": {
+          "type": "integer",
+          "format": "int32",
+          "title": "麻醉中西医标识代码"
+        },
+        "narcotismDoctorName": {
+          "type": "string",
+          "title": "麻醉医师签名"
+        },
+        "specimen": {
+          "type": "string",
+          "title": "标本类别"
+        },
+        "specimenCode": {
+          "type": "string",
+          "title": "检查标本号"
+        },
+        "specimenStatus": {
+          "type": "string",
+          "title": "标本状态"
+        },
+        "specimenLiquidName": {
+          "type": "string",
+          "title": "标本固定液名称"
+        },
+        "specimenDate": {
+          "type": "string",
+          "title": "标本采样日期时间"
+        },
+        "acceptSpecimenDate": {
+          "type": "string",
+          "title": "接受标本日期时间"
+        },
+        "inspectMethodName": {
+          "type": "string",
+          "title": "检查方法名称"
+        },
+        "inspectType": {
+          "type": "string",
+          "title": "检查类别"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查项目代码"
+        },
+        "inspectResultCode": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查结果代码 1 正常2 异常3不确定"
+        },
+        "inspectResult": {
+          "type": "string",
+          "title": "检查定量结果"
+        },
+        "inspectResultUnit": {
+          "type": "string",
+          "title": "检查定量结果计量单位"
+        },
+        "inspectTechnicianName": {
+          "type": "string",
+          "title": "检查技师签名"
+        },
+        "inspectDoctorName": {
+          "type": "string",
+          "title": "检查医师签名"
+        },
+        "inspectDate": {
+          "type": "string",
+          "title": "检查日期"
+        },
+        "inspectReportNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查报告单编号"
+        },
+        "inspectReportInstitutionName": {
+          "type": "string",
+          "title": "检查报告机构名称"
+        },
+        "inspectReportDepartmentName": {
+          "type": "string",
+          "title": "检查报告科室"
+        },
+        "inspectReportObjectiveResult": {
+          "type": "string",
+          "title": "检查报告结果-客观所见"
+        },
+        "inspectReportSubjectivityResult": {
+          "type": "string",
+          "title": "检查报告结果-主观提示"
+        },
+        "inspectReportNote": {
+          "type": "string",
+          "title": "检查报告备注"
+        },
+        "inspectReportDate": {
+          "type": "string",
+          "title": "检查报告日期"
+        },
+        "reportDoctorName": {
+          "type": "string",
+          "title": "报告医师签名"
+        },
+        "examineDoctorName": {
+          "type": "string",
+          "title": "审核医师签名"
+        },
+        "symptomDescribe": {
+          "type": "string",
+          "title": "症状描述"
+        },
+        "operationMethod": {
+          "type": "string",
+          "title": "操作方法描述"
+        },
+        "narcotismResult": {
+          "type": "string",
+          "title": "麻醉观察结果"
+        },
+        "description": {
+          "type": "string",
+          "title": "诊疗过程描述"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordInspectRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码WS218"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "groupId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分组id"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门急诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "userType": {
+          "type": "string",
+          "title": "患者类型代码CV09.00.404"
+        },
+        "userName": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别编码GB/T2261.1"
+        },
+        "ageYear": {
+          "type": "string",
+          "title": "年龄(岁)"
+        },
+        "ageMonth": {
+          "type": "string",
+          "title": "年龄(月)"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号码"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "medicalDepartmentId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "科室id"
+        },
+        "hospitalAreaName": {
+          "type": "string",
+          "title": "病区名称"
+        },
+        "wardNumber": {
+          "type": "string",
+          "title": "病房号"
+        },
+        "bedNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "病床号"
+        },
+        "electronicNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "电子申请单编号"
+        },
+        "inspectInstitutionName": {
+          "type": "string",
+          "title": "检查申请机构名称"
+        },
+        "inspectMedicalDepartmentName": {
+          "type": "string",
+          "title": "检查申请科室"
+        },
+        "diseaseCoding": {
+          "type": "string",
+          "title": "疾病诊断编码 ICD-10"
+        },
+        "diagnosisInstitutionName": {
+          "type": "string",
+          "title": "诊断机构名称"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "诊断日期"
+        },
+        "appeal": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "symptomStartDate": {
+          "type": "string",
+          "title": "症状开始时间"
+        },
+        "symptomEndDate": {
+          "type": "string",
+          "title": "症状停止时间"
+        },
+        "checkMark": {
+          "type": "integer",
+          "format": "int32",
+          "title": "特殊检查标志"
+        },
+        "operationCode": {
+          "type": "string",
+          "title": "操作编号 ICD-9-CM-3"
+        },
+        "operationName": {
+          "type": "string",
+          "title": "操作名称"
+        },
+        "operationPositionCode": {
+          "type": "string",
+          "title": "操作部分代码CV06.00.227"
+        },
+        "interventionalMaterialsName": {
+          "type": "string",
+          "title": "介入物名称"
+        },
+        "operationCount": {
+          "type": "string",
+          "title": "操作次数"
+        },
+        "operationDate": {
+          "type": "string",
+          "title": "操作日期时间"
+        },
+        "narcotismCode": {
+          "type": "string",
+          "title": "麻醉方法代码CV06.00.103"
+        },
+        "narcotismMarkCode": {
+          "type": "integer",
+          "format": "int32",
+          "title": "麻醉中西医标识代码"
+        },
+        "narcotismDoctorName": {
+          "type": "string",
+          "title": "麻醉医师签名"
+        },
+        "specimen": {
+          "type": "string",
+          "title": "标本类别"
+        },
+        "specimenCode": {
+          "type": "string",
+          "title": "检查标本号"
+        },
+        "specimenStatus": {
+          "type": "string",
+          "title": "标本状态"
+        },
+        "specimenLiquidName": {
+          "type": "string",
+          "title": "标本固定液名称"
+        },
+        "specimenDate": {
+          "type": "string",
+          "title": "标本采样日期时间"
+        },
+        "acceptSpecimenDate": {
+          "type": "string",
+          "title": "接受标本日期时间"
+        },
+        "inspectMethodName": {
+          "type": "string",
+          "title": "检查方法名称"
+        },
+        "inspectType": {
+          "type": "string",
+          "title": "检查类别"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查项目代码"
+        },
+        "inspectResultCode": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查结果代码 1 正常2 异常3不确定"
+        },
+        "inspectResult": {
+          "type": "string",
+          "title": "检查定量结果"
+        },
+        "inspectResultUnit": {
+          "type": "string",
+          "title": "检查定量结果计量单位"
+        },
+        "inspectTechnicianName": {
+          "type": "string",
+          "title": "检查技师签名"
+        },
+        "inspectDoctorName": {
+          "type": "string",
+          "title": "检查医师签名"
+        },
+        "inspectDate": {
+          "type": "string",
+          "title": "检查日期"
+        },
+        "inspectReportNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查报告单编号"
+        },
+        "inspectReportInstitutionName": {
+          "type": "string",
+          "title": "检查报告机构名称"
+        },
+        "inspectReportDepartmentName": {
+          "type": "string",
+          "title": "检查报告科室"
+        },
+        "inspectReportObjectiveResult": {
+          "type": "string",
+          "title": "检查报告结果-客观所见"
+        },
+        "inspectReportSubjectivityResult": {
+          "type": "string",
+          "title": "检查报告结果-主观提示"
+        },
+        "inspectReportNote": {
+          "type": "string",
+          "title": "检查报告备注"
+        },
+        "inspectReportDate": {
+          "type": "string",
+          "title": "检查报告日期"
+        },
+        "reportDoctorName": {
+          "type": "string",
+          "title": "报告医师签名"
+        },
+        "examineDoctorName": {
+          "type": "string",
+          "title": "审核医师签名"
+        },
+        "symptomDescribe": {
+          "type": "string",
+          "title": "症状描述"
+        },
+        "operationMethod": {
+          "type": "string",
+          "title": "操作方法描述"
+        },
+        "narcotismResult": {
+          "type": "string",
+          "title": "麻醉观察结果"
+        },
+        "description": {
+          "type": "string",
+          "title": "诊疗过程描述"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordInspectResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
