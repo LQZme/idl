@@ -1,6 +1,8 @@
 # IDL
 ### 基于proto文件生成go/java的结构于grpc interface，实现interface并启动server即可发起rpc调用
 
+![](./images/circulation_mode.png)
+
 #### 镜像： harbor.yzygs.com/infrastructure/protoc:23.4-gateway
 
 #### protoc gen的时候一些依赖的安装 （protoc --proto_path=/usr/local/include ）
