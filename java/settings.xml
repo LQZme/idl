@@ -1,79 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
 
-    <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
-    
     <localRepository>./repository</localRepository>
-
+    <interactiveMode>true</interactiveMode>
+    <offline>false</offline>
     <pluginGroups>
-
     </pluginGroups>
-
     <proxies>
-
     </proxies>
-
     <servers>
-
-    
-    <server>
-    <id>ihawk-maven</id>
-    <username>weizhuang</username>
-    <password>yzy2023</password>
-    </server>
+        <server>
+            <id>ihawk-maven</id>
+            <username>weizhuang</username>
+            <password>yzy2023</password>
+        </server>
     </servers>
-
     <mirrors>
-    <mirror>
-    <id>aliyunmaven</id>
-    <mirrorOf>*</mirrorOf>
-    <name>阿里云公共仓库</name>
-    <url>https://maven.aliyun.com/repository/public</url>
-    </mirror>
     </mirrors>
-
-    <profiles>
-
     <profile>
-    <id>ihawk</id>
-    <repositories>
-    <repository>
-    <id>ihawk-maven</id>
-    <url>http://maven.yzygs.com/repository/maven-public/</url>
-    <layout>default</layout>
-    
-    <snapshots>
-    <enabled>true</enabled>
-    <updatePolicy>always</updatePolicy>
-    </snapshots>
-    
-    <releases>
-    <enabled>true</enabled>
-    <updatePolicy>always</updatePolicy>
-    </releases>
-    </repository>
-    </repositories>
-    
-    <pluginRepositories>
-    <pluginRepository>
-    <id>ihawk-maven</id>
-    <url>http://maven.yzygs.com/repository/maven-public/</url>
-    <layout>default</layout>
-    <snapshots>
-    <enabled>true</enabled>
-    <updatePolicy>always</updatePolicy>
-    </snapshots>
-    <releases>
-    <enabled>true</enabled>
-    <updatePolicy>always</updatePolicy>
-    </releases>
-    </pluginRepository>
-    </pluginRepositories>
+        <id>ihawk</id>
+        <repositories>
+            <repository>
+                <id>ihawk-maven</id>
+                <url>http://maven.yzygs.com/repository/maven-public/</url>
+                <layout>default</layout>
+                <snapshots>
+                    <enabled>true</enabled>
+                    <updatePolicy>always</updatePolicy>
+                </snapshots>
+                <releases>
+                    <enabled>true</enabled>
+                    <updatePolicy>always</updatePolicy>
+                </releases>
+            </repository>
+        </repositories>
+        <pluginRepositories>
+            <pluginRepository>
+                <id>ihawk-maven</id>
+                <url>http://maven.yzygs.com/repository/maven-public/</url>
+                <layout>default</layout>
+                <snapshots>
+                    <enabled>true</enabled>
+                    <updatePolicy>always</updatePolicy>
+                </snapshots>
+                <releases>
+                    <enabled>true</enabled>
+                    <updatePolicy>always</updatePolicy>
+                </releases>
+            </pluginRepository>
+        </pluginRepositories>
     </profile>
-    </profiles>
-
     <activeProfiles>
-    <activeProfile>ihawk</activeProfile>
+        <activeProfile>ihawk</activeProfile>
     </activeProfiles>
-    </settings>
+</settings>
