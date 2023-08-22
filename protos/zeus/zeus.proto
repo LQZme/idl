@@ -73,7 +73,7 @@ message DiseaseOptionInfo {
 message GetDiseaseInfoRequest {
   string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
   string disease_code = 2[(validate.rules).string.ignore_empty = true]; // 病/症编码
-  repeated string option_code_list = 3[(validate.rules).string.ignore_empty = true]; // 编码列表
+  repeated string option_code_list = 3[(validate.rules).repeated.ignore_empty = true]; // 编码列表
 }
 
 message GetDiseaseInfoResponse {
