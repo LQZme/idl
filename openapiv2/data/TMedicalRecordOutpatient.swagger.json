@@ -381,7 +381,8 @@
           "title": "主键"
         },
         "userId": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "患者id"
         },
         "startTime": {
