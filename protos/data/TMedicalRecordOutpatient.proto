@@ -279,7 +279,7 @@ message UpdateTMedicalRecordOutpatientRequest {
   string receptionDoctorName = 14;
   //接诊医生id
   int32 receptionDoctorId = 15;
-  //接诊状态 (需要业务方提供同步)
+  //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 16;
   //主诉
   string appeal = 17;
@@ -367,6 +367,13 @@ message QueryTMedicalRecordOutpatientRequest {
   int32 pageNum = 5;
   //条数
   int32 pageSize =6;
+  //医疗机构组织机构代码
+  string medicalOrganizationCode = 7;
+  //科室编号代码
+  string medicalDepartmentId = 8;
+  //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
+  int32 receptionStatus = 9;
+
 }
 
 message ListMedicalRecordOutpatientResponse {
