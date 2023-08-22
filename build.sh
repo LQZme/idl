@@ -39,6 +39,11 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --validate_opt=paths=source_relative \
     "${PROTOFILE}"
 
+   # Check return code, exit if failed
+  if [ $? -ne 0 ]; then
+    echo "Error generating ${PROTOFILE}"
+    exit 1
+  fi
   echo gen success
 
 done
