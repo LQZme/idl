@@ -87,6 +87,6 @@
 ### [zeus/zeus.swagger.json](zeus/zeus.swagger.json)
 - [GET] /v1/zeus/consultation 获取问诊列表
 - [GET] /v1/zeus/disease 获取疾病列表
-- [POST] /v1/zeus/disease_info 获取证型结果
-- [POST] /v1/zeus/treatment_plan 获取治疗方案
+- [GET] /v1/zeus/disease_info 获取证型结果
+- [GET] /v1/zeus/treatment_plan 获取治疗方案
 ---
