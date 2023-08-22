@@ -86,7 +86,7 @@
       }
     },
     "/v1/zeus/disease_info": {
-      "post": {
+      "get": {
         "summary": "获取证型结果",
         "operationId": "ZeusService_GetDiseaseInfo",
         "responses": {
@@ -105,12 +105,29 @@
         },
         "parameters": [
           {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/zeusGetDiseaseInfoRequest"
-            }
+            "name": "diseaseName",
+            "description": "病/症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "diseaseCode",
+            "description": "病/症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "optionCodeList",
+            "description": "编码列表",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
           }
         ],
         "tags": [
@@ -119,7 +136,7 @@
       }
     },
     "/v1/zeus/treatment_plan": {
-      "post": {
+      "get": {
         "summary": "获取治疗方案",
         "operationId": "ZeusService_GetTreatmentPlan",
         "responses": {
@@ -138,12 +155,32 @@
         },
         "parameters": [
           {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/zeusGetTreatmentPlanRequest"
-            }
+            "name": "diseaseName",
+            "description": "病/症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "syndrome",
+            "description": "证候",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "diseaseCode",
+            "description": "病/症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "syndromeCode",
+            "description": "证候编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -335,26 +372,6 @@
         }
       }
     },
-    "zeusGetDiseaseInfoRequest": {
-      "type": "object",
-      "properties": {
-        "diseaseName": {
-          "type": "string",
-          "title": "病/症名称"
-        },
-        "diseaseCode": {
-          "type": "string",
-          "title": "病/症编码"
-        },
-        "optionCodeList": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "编码列表"
-        }
-      }
-    },
     "zeusGetDiseaseInfoResponse": {
       "type": "object",
       "properties": {
@@ -367,28 +384,58 @@
         }
       }
     },
-    "zeusGetTreatmentPlanRequest": {
+    "zeusGetTreatmentPlanResponse": {
       "type": "object",
       "properties": {
-        "diseaseName": {
-          "type": "string",
-          "title": "病/症名称"
-        },
-        "syndrome": {
-          "type": "string",
-          "title": "证候"
-        },
-        "diseaseCode": {
-          "type": "string",
-          "title": "病/症编码"
-        },
-        "syndromeCode": {
-          "type": "string",
-          "title": "证候编码"
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusTreatmentPlan"
+          },
+          "title": "治疗方案列表"
         }
       }
     },
-    "zeusGetTreatmentPlanResponse": {
+    "zeusGranularPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "方剂id"
+        },
+        "name": {
+          "type": "string",
+          "title": "方剂名称"
+        },
+        "addOrSubtract": {
+          "type": "string",
+          "title": "随证加减"
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusData"
+          },
+          "title": "药材信息"
+        }
+      }
+    },
+    "zeusOptionName": {
+      "type": "object",
+      "properties": {
+        "optionName": {
+          "type": "string",
+          "title": "选项名称"
+        },
+        "optionCode": {
+          "type": "string",
+          "title": "选项编码"
+        }
+      }
+    },
+    "zeusTreatmentPlan": {
       "type": "object",
       "properties": {
         "granularPrescriptionInfo": {
@@ -434,44 +481,6 @@
         "referenceFiles": {
           "type": "string",
           "title": "参考文献"
-        }
-      }
-    },
-    "zeusGranularPrescriptionInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "title": "方剂id"
-        },
-        "name": {
-          "type": "string",
-          "title": "方剂名称"
-        },
-        "addOrSubtract": {
-          "type": "string",
-          "title": "随证加减"
-        },
-        "data": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/zeusData"
-          },
-          "title": "药材信息"
-        }
-      }
-    },
-    "zeusOptionName": {
-      "type": "object",
-      "properties": {
-        "optionName": {
-          "type": "string",
-          "title": "选项名称"
-        },
-        "optionCode": {
-          "type": "string",
-          "title": "选项编码"
         }
       }
     }
