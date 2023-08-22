@@ -359,7 +359,7 @@ message QueryTMedicalRecordOutpatientRequest {
   //主键
   int64 id = 1;
   //患者id
-  string userId = 2;
+  int32 userId = 2;
   //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
   string startTime = 3;
   //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
