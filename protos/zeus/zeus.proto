@@ -116,7 +116,7 @@ message GetTreatmentPlanResponse {
 }
 
 message Data {
-  string drugId = 1; // 药材id
+  string drug_id = 1; // 药材id
   string name = 2; // 药材名称
   string unit = 3; // 单位
   int64 quantity = 4; // 数量
