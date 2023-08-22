@@ -16,6 +16,10 @@ build-job:
     - sh build.sh
     - tree
     - cd ${CI_PROJECT_DIR}
+    - cd openapiv2
+    - chmod +x gen
+    - ./gen
+    - cd ${CI_PROJECT_DIR}
     - git add .
     - git status
     - |
