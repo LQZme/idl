@@ -43,9 +43,9 @@ message DiseaseListResponse {
 }
 
 message Disease {
-  string disease_name = 1[(validate.rules).message.required = true]; // 病/症名称
-  string disease_code = 2[(validate.rules).message.required = true]; // 病/症编码
-  string disease_type = 3[(validate.rules).message.required = true]; // 病/症类型 B-病 Z-症
+  string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
+  string disease_code = 2[(validate.rules).string.ignore_empty = true]; // 病/症编码
+  string disease_type = 3[(validate.rules).string.ignore_empty = true]; // 病/症类型 B-病 Z-症
 }
 
 message ConsultationListResponse {
@@ -71,9 +71,9 @@ message DiseaseOptionInfo {
 
 
 message GetDiseaseInfoRequest {
-  string disease_name = 1[(validate.rules).message.required = true]; // 病/症名称
-  string disease_code = 2[(validate.rules).message.required = true]; // 病/症编码
-  repeated string option_code_list = 3[(validate.rules).message.required = true]; // 编码列表
+  string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
+  string disease_code = 2[(validate.rules).string.ignore_empty = true]; // 病/症编码
+  repeated string option_code_list = 3[(validate.rules).string.ignore_empty = true]; // 编码列表
 }
 
 message GetDiseaseInfoResponse {
@@ -94,10 +94,10 @@ message DiseaseInfo {
 }
 
 message GetTreatmentPlanRequest {
-  string disease_name = 1[(validate.rules).message.required = true]; // 病/症名称
-  string syndrome = 2[(validate.rules).message.required = true]; // 证候
-  string disease_code = 3[(validate.rules).message.required = true]; // 病/症编码
-  string syndrome_code = 4[(validate.rules).message.required = true]; // 证候编码
+  string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
+  string syndrome = 2[(validate.rules).string.ignore_empty = true]; // 证候
+  string disease_code = 3[(validate.rules).string.ignore_empty = true]; // 病/症编码
+  string syndrome_code = 4[(validate.rules).string.ignore_empty = true]; // 证候编码
 }
 
 
