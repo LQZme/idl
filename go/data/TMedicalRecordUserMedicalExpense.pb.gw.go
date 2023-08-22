@@ -35,12 +35,21 @@ func request_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedical
 	var protoReq GetTMedicalRecordUserMedicalExpenseRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := client.GetTMedicalRecordUserMedicalExpense(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -52,12 +61,21 @@ func local_request_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserM
 	var protoReq GetTMedicalRecordUserMedicalExpenseRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := server.GetTMedicalRecordUserMedicalExpense(ctx, &protoReq)
@@ -173,7 +191,7 @@ func local_request_MedicalRecordUserMedicalExpenseService_QueryTMedicalRecordUse
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterMedicalRecordUserMedicalExpenseServiceHandlerFromEndpoint instead.
 func RegisterMedicalRecordUserMedicalExpenseServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server MedicalRecordUserMedicalExpenseServiceServer) error {
 
-	mux.Handle("POST", pattern_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -181,7 +199,7 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerServer(ctx context.Con
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/GetTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/GetTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/GetTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/info/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -206,7 +224,7 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerServer(ctx context.Con
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/CreateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/CreateTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/CreateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -223,7 +241,7 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerServer(ctx context.Con
 
 	})
 
-	mux.Handle("POST", pattern_MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -231,7 +249,7 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerServer(ctx context.Con
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/UpdateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/UpdateTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/UpdateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -256,7 +274,7 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerServer(ctx context.Con
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/QueryTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/QueryTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/QueryTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -314,13 +332,13 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandler(ctx context.Context, 
 // "MedicalRecordUserMedicalExpenseServiceClient" to call the correct interceptors.
 func RegisterMedicalRecordUserMedicalExpenseServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client MedicalRecordUserMedicalExpenseServiceClient) error {
 
-	mux.Handle("POST", pattern_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/GetTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/GetTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/GetTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/info/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -342,7 +360,7 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerClient(ctx context.Con
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/CreateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/CreateTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/CreateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -358,13 +376,13 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerClient(ctx context.Con
 
 	})
 
-	mux.Handle("POST", pattern_MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/UpdateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/UpdateTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/UpdateTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -386,7 +404,7 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerClient(ctx context.Con
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/QueryTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/data.medical.MedicalRecordUserMedicalExpenseService/QueryTMedicalRecordUserMedicalExpense"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserMedicalExpenseService/QueryTMedicalRecordUserMedicalExpense", runtime.WithHTTPPathPattern("/v1/medical/record/user/expense/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -406,13 +424,13 @@ func RegisterMedicalRecordUserMedicalExpenseServiceHandlerClient(ctx context.Con
 }
 
 var (
-	pattern_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.MedicalRecordUserMedicalExpenseService", "GetTMedicalRecordUserMedicalExpense"}, ""))
+	pattern_MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5, 1, 0, 4, 1, 5, 6}, []string{"v1", "medical", "record", "user", "expense", "info", "id"}, ""))
 
-	pattern_MedicalRecordUserMedicalExpenseService_CreateTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.MedicalRecordUserMedicalExpenseService", "CreateTMedicalRecordUserMedicalExpense"}, ""))
+	pattern_MedicalRecordUserMedicalExpenseService_CreateTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "medical", "record", "user", "expense", "info"}, ""))
 
-	pattern_MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.MedicalRecordUserMedicalExpenseService", "UpdateTMedicalRecordUserMedicalExpense"}, ""))
+	pattern_MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "medical", "record", "user", "expense", "info"}, ""))
 
-	pattern_MedicalRecordUserMedicalExpenseService_QueryTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.MedicalRecordUserMedicalExpenseService", "QueryTMedicalRecordUserMedicalExpense"}, ""))
+	pattern_MedicalRecordUserMedicalExpenseService_QueryTMedicalRecordUserMedicalExpense_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "medical", "record", "user", "expense", "list"}, ""))
 )
 
 var (

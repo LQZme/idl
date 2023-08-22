@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/medical/record/out_patient": {
+    "/v1/medical/record/out_patient/info": {
       "post": {
         "summary": "添加病历数据",
         "operationId": "MedicalRecordOutpatientService_CreateTMedicalRecordOutpatient",
