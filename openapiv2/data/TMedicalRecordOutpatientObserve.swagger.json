@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/medical/record/observe": {
+    "/v1/medical/record/observe/info": {
       "post": {
         "summary": "添加留观数据",
         "operationId": "MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve",

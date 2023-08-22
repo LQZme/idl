@@ -22,9 +22,13 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicalRecordUserMedicalExpenseServiceClient interface {
+	// 通过主键id获取医疗费用记录数据
 	GetTMedicalRecordUserMedicalExpense(ctx context.Context, in *GetTMedicalRecordUserMedicalExpenseRequest, opts ...grpc.CallOption) (*TMedicalRecordUserMedicalExpense, error)
+	// 添加医疗费用记录数据
 	CreateTMedicalRecordUserMedicalExpense(ctx context.Context, in *CreateTMedicalRecordUserMedicalExpenseRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordUserMedicalExpenseResponse, error)
+	// 更新医疗费用记录数据
 	UpdateTMedicalRecordUserMedicalExpense(ctx context.Context, in *UpdateTMedicalRecordUserMedicalExpenseRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordUserMedicalExpenseResponse, error)
+	// 分页时间维度查询医疗费用记录数据
 	QueryTMedicalRecordUserMedicalExpense(ctx context.Context, in *QueryTMedicalRecordUserMedicalExpenseRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserMedicalExpenseResponse, error)
 }
 
@@ -76,9 +80,13 @@ func (c *medicalRecordUserMedicalExpenseServiceClient) QueryTMedicalRecordUserMe
 // All implementations must embed UnimplementedMedicalRecordUserMedicalExpenseServiceServer
 // for forward compatibility
 type MedicalRecordUserMedicalExpenseServiceServer interface {
+	// 通过主键id获取医疗费用记录数据
 	GetTMedicalRecordUserMedicalExpense(context.Context, *GetTMedicalRecordUserMedicalExpenseRequest) (*TMedicalRecordUserMedicalExpense, error)
+	// 添加医疗费用记录数据
 	CreateTMedicalRecordUserMedicalExpense(context.Context, *CreateTMedicalRecordUserMedicalExpenseRequest) (*CreateTMedicalRecordUserMedicalExpenseResponse, error)
+	// 更新医疗费用记录数据
 	UpdateTMedicalRecordUserMedicalExpense(context.Context, *UpdateTMedicalRecordUserMedicalExpenseRequest) (*UpdateTMedicalRecordUserMedicalExpenseResponse, error)
+	// 分页时间维度查询医疗费用记录数据
 	QueryTMedicalRecordUserMedicalExpense(context.Context, *QueryTMedicalRecordUserMedicalExpenseRequest) (*ListMedicalRecordUserMedicalExpenseResponse, error)
 	mustEmbedUnimplementedMedicalRecordUserMedicalExpenseServiceServer()
 }

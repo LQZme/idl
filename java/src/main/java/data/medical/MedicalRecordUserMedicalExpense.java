@@ -19,17 +19,29 @@ public final class MedicalRecordUserMedicalExpense {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -37,11 +49,19 @@ public final class MedicalRecordUserMedicalExpense {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -49,11 +69,19 @@ public final class MedicalRecordUserMedicalExpense {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -61,11 +89,19 @@ public final class MedicalRecordUserMedicalExpense {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -73,11 +109,19 @@ public final class MedicalRecordUserMedicalExpense {
         getInpatientNumberBytes();
 
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The medicalPaymentMethod.
      */
     java.lang.String getMedicalPaymentMethod();
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The bytes for medicalPaymentMethod.
      */
@@ -85,18 +129,30 @@ public final class MedicalRecordUserMedicalExpense {
         getMedicalPaymentMethodBytes();
 
     /**
+     * <pre>
+     *门诊费用金额
+     * </pre>
+     *
      * <code>double outpatientExpenses = 7;</code>
      * @return The outpatientExpenses.
      */
     double getOutpatientExpenses();
 
     /**
+     * <pre>
+     *住院费用金额
+     * </pre>
+     *
      * <code>double hospitalizationExpenses = 8;</code>
      * @return The hospitalizationExpenses.
      */
     double getHospitalizationExpenses();
 
     /**
+     * <pre>
+     *个人承担费用金额
+     * </pre>
+     *
      * <code>double personalExpenses = 9;</code>
      * @return The personalExpenses.
      */
@@ -145,6 +201,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -157,6 +217,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -174,6 +238,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -196,6 +264,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
@@ -213,6 +285,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -235,6 +311,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The outpatientNumber.
      */
@@ -252,6 +332,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -274,6 +358,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The inpatientNumber.
      */
@@ -291,6 +379,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -313,6 +405,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalPaymentMethod_ = "";
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The medicalPaymentMethod.
      */
@@ -330,6 +426,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The bytes for medicalPaymentMethod.
      */
@@ -351,6 +451,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int OUTPATIENTEXPENSES_FIELD_NUMBER = 7;
     private double outpatientExpenses_ = 0D;
     /**
+     * <pre>
+     *门诊费用金额
+     * </pre>
+     *
      * <code>double outpatientExpenses = 7;</code>
      * @return The outpatientExpenses.
      */
@@ -362,6 +466,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int HOSPITALIZATIONEXPENSES_FIELD_NUMBER = 8;
     private double hospitalizationExpenses_ = 0D;
     /**
+     * <pre>
+     *住院费用金额
+     * </pre>
+     *
      * <code>double hospitalizationExpenses = 8;</code>
      * @return The hospitalizationExpenses.
      */
@@ -373,6 +481,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int PERSONALEXPENSES_FIELD_NUMBER = 9;
     private double personalExpenses_ = 0D;
     /**
+     * <pre>
+     *个人承担费用金额
+     * </pre>
+     *
      * <code>double personalExpenses = 9;</code>
      * @return The personalExpenses.
      */
@@ -904,6 +1016,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -912,6 +1028,10 @@ public final class MedicalRecordUserMedicalExpense {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -924,6 +1044,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -936,6 +1060,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -952,6 +1080,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -969,6 +1101,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -982,6 +1118,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -992,6 +1132,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -1008,6 +1152,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The healthCardNumber.
        */
@@ -1024,6 +1172,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -1041,6 +1193,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -1054,6 +1210,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return This builder for chaining.
        */
@@ -1064,6 +1224,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -1080,6 +1244,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @return The outpatientNumber.
        */
@@ -1096,6 +1264,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -1113,6 +1285,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -1126,6 +1302,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @return This builder for chaining.
        */
@@ -1136,6 +1316,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -1152,6 +1336,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @return The inpatientNumber.
        */
@@ -1168,6 +1356,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -1185,6 +1377,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -1198,6 +1394,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @return This builder for chaining.
        */
@@ -1208,6 +1408,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -1224,6 +1428,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object medicalPaymentMethod_ = "";
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @return The medicalPaymentMethod.
        */
@@ -1240,6 +1448,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @return The bytes for medicalPaymentMethod.
        */
@@ -1257,6 +1469,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @param value The medicalPaymentMethod to set.
        * @return This builder for chaining.
@@ -1270,6 +1486,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @return This builder for chaining.
        */
@@ -1280,6 +1500,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @param value The bytes for medicalPaymentMethod to set.
        * @return This builder for chaining.
@@ -1296,6 +1520,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double outpatientExpenses_ ;
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 7;</code>
        * @return The outpatientExpenses.
        */
@@ -1304,6 +1532,10 @@ public final class MedicalRecordUserMedicalExpense {
         return outpatientExpenses_;
       }
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 7;</code>
        * @param value The outpatientExpenses to set.
        * @return This builder for chaining.
@@ -1316,6 +1548,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 7;</code>
        * @return This builder for chaining.
        */
@@ -1328,6 +1564,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double hospitalizationExpenses_ ;
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 8;</code>
        * @return The hospitalizationExpenses.
        */
@@ -1336,6 +1576,10 @@ public final class MedicalRecordUserMedicalExpense {
         return hospitalizationExpenses_;
       }
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 8;</code>
        * @param value The hospitalizationExpenses to set.
        * @return This builder for chaining.
@@ -1348,6 +1592,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 8;</code>
        * @return This builder for chaining.
        */
@@ -1360,6 +1608,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double personalExpenses_ ;
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 9;</code>
        * @return The personalExpenses.
        */
@@ -1368,6 +1620,10 @@ public final class MedicalRecordUserMedicalExpense {
         return personalExpenses_;
       }
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 9;</code>
        * @param value The personalExpenses to set.
        * @return This builder for chaining.
@@ -1380,6 +1636,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 9;</code>
        * @return This builder for chaining.
        */
@@ -1935,11 +2195,19 @@ public final class MedicalRecordUserMedicalExpense {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The bytes for patientId.
      */
@@ -1947,11 +2215,19 @@ public final class MedicalRecordUserMedicalExpense {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -1959,11 +2235,19 @@ public final class MedicalRecordUserMedicalExpense {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 3;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 3;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -1971,11 +2255,19 @@ public final class MedicalRecordUserMedicalExpense {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 4;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 4;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -1983,11 +2275,19 @@ public final class MedicalRecordUserMedicalExpense {
         getInpatientNumberBytes();
 
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 5;</code>
      * @return The medicalPaymentMethod.
      */
     java.lang.String getMedicalPaymentMethod();
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 5;</code>
      * @return The bytes for medicalPaymentMethod.
      */
@@ -1995,18 +2295,30 @@ public final class MedicalRecordUserMedicalExpense {
         getMedicalPaymentMethodBytes();
 
     /**
+     * <pre>
+     *门诊费用金额
+     * </pre>
+     *
      * <code>double outpatientExpenses = 6;</code>
      * @return The outpatientExpenses.
      */
     double getOutpatientExpenses();
 
     /**
+     * <pre>
+     *住院费用金额
+     * </pre>
+     *
      * <code>double hospitalizationExpenses = 7;</code>
      * @return The hospitalizationExpenses.
      */
     double getHospitalizationExpenses();
 
     /**
+     * <pre>
+     *个人承担费用金额
+     * </pre>
+     *
      * <code>double personalExpenses = 8;</code>
      * @return The personalExpenses.
      */
@@ -2056,6 +2368,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The patientId.
      */
@@ -2073,6 +2389,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 1;</code>
      * @return The bytes for patientId.
      */
@@ -2095,6 +2415,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The healthCardNumber.
      */
@@ -2112,6 +2436,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 2;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -2134,6 +2462,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 3;</code>
      * @return The outpatientNumber.
      */
@@ -2151,6 +2483,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 3;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -2173,6 +2509,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 4;</code>
      * @return The inpatientNumber.
      */
@@ -2190,6 +2530,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 4;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -2212,6 +2556,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalPaymentMethod_ = "";
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 5;</code>
      * @return The medicalPaymentMethod.
      */
@@ -2229,6 +2577,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 5;</code>
      * @return The bytes for medicalPaymentMethod.
      */
@@ -2250,6 +2602,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int OUTPATIENTEXPENSES_FIELD_NUMBER = 6;
     private double outpatientExpenses_ = 0D;
     /**
+     * <pre>
+     *门诊费用金额
+     * </pre>
+     *
      * <code>double outpatientExpenses = 6;</code>
      * @return The outpatientExpenses.
      */
@@ -2261,6 +2617,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int HOSPITALIZATIONEXPENSES_FIELD_NUMBER = 7;
     private double hospitalizationExpenses_ = 0D;
     /**
+     * <pre>
+     *住院费用金额
+     * </pre>
+     *
      * <code>double hospitalizationExpenses = 7;</code>
      * @return The hospitalizationExpenses.
      */
@@ -2272,6 +2632,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int PERSONALEXPENSES_FIELD_NUMBER = 8;
     private double personalExpenses_ = 0D;
     /**
+     * <pre>
+     *个人承担费用金额
+     * </pre>
+     *
      * <code>double personalExpenses = 8;</code>
      * @return The personalExpenses.
      */
@@ -2779,6 +3143,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return The patientId.
        */
@@ -2795,6 +3163,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return The bytes for patientId.
        */
@@ -2812,6 +3184,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -2825,6 +3201,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @return This builder for chaining.
        */
@@ -2835,6 +3215,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 1;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -2851,6 +3235,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @return The healthCardNumber.
        */
@@ -2867,6 +3255,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -2884,6 +3276,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -2897,6 +3293,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @return This builder for chaining.
        */
@@ -2907,6 +3307,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 2;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -2923,6 +3327,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 3;</code>
        * @return The outpatientNumber.
        */
@@ -2939,6 +3347,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 3;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -2956,6 +3368,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 3;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -2969,6 +3385,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 3;</code>
        * @return This builder for chaining.
        */
@@ -2979,6 +3399,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 3;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -2995,6 +3419,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 4;</code>
        * @return The inpatientNumber.
        */
@@ -3011,6 +3439,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 4;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -3028,6 +3460,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 4;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -3041,6 +3477,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 4;</code>
        * @return This builder for chaining.
        */
@@ -3051,6 +3491,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 4;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -3067,6 +3511,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object medicalPaymentMethod_ = "";
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 5;</code>
        * @return The medicalPaymentMethod.
        */
@@ -3083,6 +3531,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 5;</code>
        * @return The bytes for medicalPaymentMethod.
        */
@@ -3100,6 +3552,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 5;</code>
        * @param value The medicalPaymentMethod to set.
        * @return This builder for chaining.
@@ -3113,6 +3569,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 5;</code>
        * @return This builder for chaining.
        */
@@ -3123,6 +3583,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 5;</code>
        * @param value The bytes for medicalPaymentMethod to set.
        * @return This builder for chaining.
@@ -3139,6 +3603,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double outpatientExpenses_ ;
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 6;</code>
        * @return The outpatientExpenses.
        */
@@ -3147,6 +3615,10 @@ public final class MedicalRecordUserMedicalExpense {
         return outpatientExpenses_;
       }
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 6;</code>
        * @param value The outpatientExpenses to set.
        * @return This builder for chaining.
@@ -3159,6 +3631,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 6;</code>
        * @return This builder for chaining.
        */
@@ -3171,6 +3647,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double hospitalizationExpenses_ ;
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 7;</code>
        * @return The hospitalizationExpenses.
        */
@@ -3179,6 +3659,10 @@ public final class MedicalRecordUserMedicalExpense {
         return hospitalizationExpenses_;
       }
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 7;</code>
        * @param value The hospitalizationExpenses to set.
        * @return This builder for chaining.
@@ -3191,6 +3675,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 7;</code>
        * @return This builder for chaining.
        */
@@ -3203,6 +3691,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double personalExpenses_ ;
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 8;</code>
        * @return The personalExpenses.
        */
@@ -3211,6 +3703,10 @@ public final class MedicalRecordUserMedicalExpense {
         return personalExpenses_;
       }
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 8;</code>
        * @param value The personalExpenses to set.
        * @return This builder for chaining.
@@ -3223,6 +3719,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 8;</code>
        * @return This builder for chaining.
        */
@@ -3301,6 +3801,10 @@ public final class MedicalRecordUserMedicalExpense {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *添加结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -3344,6 +3848,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *添加结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -3679,6 +4187,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private int result_ ;
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -3687,6 +4199,10 @@ public final class MedicalRecordUserMedicalExpense {
         return result_;
       }
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -3699,6 +4215,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *添加结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -3777,17 +4297,29 @@ public final class MedicalRecordUserMedicalExpense {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -3795,11 +4327,19 @@ public final class MedicalRecordUserMedicalExpense {
         getPatientIdBytes();
 
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
     java.lang.String getHealthCardNumber();
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -3807,11 +4347,19 @@ public final class MedicalRecordUserMedicalExpense {
         getHealthCardNumberBytes();
 
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -3819,11 +4367,19 @@ public final class MedicalRecordUserMedicalExpense {
         getOutpatientNumberBytes();
 
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -3831,11 +4387,19 @@ public final class MedicalRecordUserMedicalExpense {
         getInpatientNumberBytes();
 
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The medicalPaymentMethod.
      */
     java.lang.String getMedicalPaymentMethod();
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The bytes for medicalPaymentMethod.
      */
@@ -3843,18 +4407,30 @@ public final class MedicalRecordUserMedicalExpense {
         getMedicalPaymentMethodBytes();
 
     /**
+     * <pre>
+     *门诊费用金额
+     * </pre>
+     *
      * <code>double outpatientExpenses = 7;</code>
      * @return The outpatientExpenses.
      */
     double getOutpatientExpenses();
 
     /**
+     * <pre>
+     *住院费用金额
+     * </pre>
+     *
      * <code>double hospitalizationExpenses = 8;</code>
      * @return The hospitalizationExpenses.
      */
     double getHospitalizationExpenses();
 
     /**
+     * <pre>
+     *个人承担费用金额
+     * </pre>
+     *
      * <code>double personalExpenses = 9;</code>
      * @return The personalExpenses.
      */
@@ -3903,6 +4479,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键id
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -3915,6 +4495,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -3932,6 +4516,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -3954,6 +4542,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object healthCardNumber_ = "";
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The healthCardNumber.
      */
@@ -3971,6 +4563,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *居民健康卡号
+     * </pre>
+     *
      * <code>string healthCardNumber = 3;</code>
      * @return The bytes for healthCardNumber.
      */
@@ -3993,6 +4589,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The outpatientNumber.
      */
@@ -4010,6 +4610,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *门(急)诊号
+     * </pre>
+     *
      * <code>string outpatientNumber = 4;</code>
      * @return The bytes for outpatientNumber.
      */
@@ -4032,6 +4636,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The inpatientNumber.
      */
@@ -4049,6 +4657,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *住院号
+     * </pre>
+     *
      * <code>string inpatientNumber = 5;</code>
      * @return The bytes for inpatientNumber.
      */
@@ -4071,6 +4683,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object medicalPaymentMethod_ = "";
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The medicalPaymentMethod.
      */
@@ -4088,6 +4704,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *医疗付费方式CV07.10.005
+     * </pre>
+     *
      * <code>string medicalPaymentMethod = 6;</code>
      * @return The bytes for medicalPaymentMethod.
      */
@@ -4109,6 +4729,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int OUTPATIENTEXPENSES_FIELD_NUMBER = 7;
     private double outpatientExpenses_ = 0D;
     /**
+     * <pre>
+     *门诊费用金额
+     * </pre>
+     *
      * <code>double outpatientExpenses = 7;</code>
      * @return The outpatientExpenses.
      */
@@ -4120,6 +4744,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int HOSPITALIZATIONEXPENSES_FIELD_NUMBER = 8;
     private double hospitalizationExpenses_ = 0D;
     /**
+     * <pre>
+     *住院费用金额
+     * </pre>
+     *
      * <code>double hospitalizationExpenses = 8;</code>
      * @return The hospitalizationExpenses.
      */
@@ -4131,6 +4759,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int PERSONALEXPENSES_FIELD_NUMBER = 9;
     private double personalExpenses_ = 0D;
     /**
+     * <pre>
+     *个人承担费用金额
+     * </pre>
+     *
      * <code>double personalExpenses = 9;</code>
      * @return The personalExpenses.
      */
@@ -4662,6 +5294,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -4670,6 +5306,10 @@ public final class MedicalRecordUserMedicalExpense {
         return id_;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -4682,6 +5322,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *主键id
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -4694,6 +5338,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -4710,6 +5358,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -4727,6 +5379,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -4740,6 +5396,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -4750,6 +5410,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -4766,6 +5430,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object healthCardNumber_ = "";
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The healthCardNumber.
        */
@@ -4782,6 +5450,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return The bytes for healthCardNumber.
        */
@@ -4799,6 +5471,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The healthCardNumber to set.
        * @return This builder for chaining.
@@ -4812,6 +5488,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @return This builder for chaining.
        */
@@ -4822,6 +5502,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *居民健康卡号
+       * </pre>
+       *
        * <code>string healthCardNumber = 3;</code>
        * @param value The bytes for healthCardNumber to set.
        * @return This builder for chaining.
@@ -4838,6 +5522,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object outpatientNumber_ = "";
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @return The outpatientNumber.
        */
@@ -4854,6 +5542,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @return The bytes for outpatientNumber.
        */
@@ -4871,6 +5563,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
@@ -4884,6 +5580,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @return This builder for chaining.
        */
@@ -4894,6 +5594,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门(急)诊号
+       * </pre>
+       *
        * <code>string outpatientNumber = 4;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
@@ -4910,6 +5614,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object inpatientNumber_ = "";
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @return The inpatientNumber.
        */
@@ -4926,6 +5634,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @return The bytes for inpatientNumber.
        */
@@ -4943,6 +5655,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
@@ -4956,6 +5672,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @return This builder for chaining.
        */
@@ -4966,6 +5686,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院号
+       * </pre>
+       *
        * <code>string inpatientNumber = 5;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
@@ -4982,6 +5706,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object medicalPaymentMethod_ = "";
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @return The medicalPaymentMethod.
        */
@@ -4998,6 +5726,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @return The bytes for medicalPaymentMethod.
        */
@@ -5015,6 +5747,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @param value The medicalPaymentMethod to set.
        * @return This builder for chaining.
@@ -5028,6 +5764,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @return This builder for chaining.
        */
@@ -5038,6 +5778,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *医疗付费方式CV07.10.005
+       * </pre>
+       *
        * <code>string medicalPaymentMethod = 6;</code>
        * @param value The bytes for medicalPaymentMethod to set.
        * @return This builder for chaining.
@@ -5054,6 +5798,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double outpatientExpenses_ ;
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 7;</code>
        * @return The outpatientExpenses.
        */
@@ -5062,6 +5810,10 @@ public final class MedicalRecordUserMedicalExpense {
         return outpatientExpenses_;
       }
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 7;</code>
        * @param value The outpatientExpenses to set.
        * @return This builder for chaining.
@@ -5074,6 +5826,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *门诊费用金额
+       * </pre>
+       *
        * <code>double outpatientExpenses = 7;</code>
        * @return This builder for chaining.
        */
@@ -5086,6 +5842,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double hospitalizationExpenses_ ;
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 8;</code>
        * @return The hospitalizationExpenses.
        */
@@ -5094,6 +5854,10 @@ public final class MedicalRecordUserMedicalExpense {
         return hospitalizationExpenses_;
       }
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 8;</code>
        * @param value The hospitalizationExpenses to set.
        * @return This builder for chaining.
@@ -5106,6 +5870,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *住院费用金额
+       * </pre>
+       *
        * <code>double hospitalizationExpenses = 8;</code>
        * @return This builder for chaining.
        */
@@ -5118,6 +5886,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private double personalExpenses_ ;
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 9;</code>
        * @return The personalExpenses.
        */
@@ -5126,6 +5898,10 @@ public final class MedicalRecordUserMedicalExpense {
         return personalExpenses_;
       }
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 9;</code>
        * @param value The personalExpenses to set.
        * @return This builder for chaining.
@@ -5138,6 +5914,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *个人承担费用金额
+       * </pre>
+       *
        * <code>double personalExpenses = 9;</code>
        * @return This builder for chaining.
        */
@@ -5216,6 +5996,10 @@ public final class MedicalRecordUserMedicalExpense {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -5259,6 +6043,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int RESULT_FIELD_NUMBER = 1;
     private int result_ = 0;
     /**
+     * <pre>
+     *更新结果
+     * </pre>
+     *
      * <code>int32 result = 1;</code>
      * @return The result.
      */
@@ -5594,6 +6382,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private int result_ ;
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return The result.
        */
@@ -5602,6 +6394,10 @@ public final class MedicalRecordUserMedicalExpense {
         return result_;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @param value The result to set.
        * @return This builder for chaining.
@@ -5614,6 +6410,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *更新结果
+       * </pre>
+       *
        * <code>int32 result = 1;</code>
        * @return This builder for chaining.
        */
@@ -5692,22 +6492,94 @@ public final class MedicalRecordUserMedicalExpense {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
     long getId();
 
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
     java.lang.String getPatientId();
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
     com.google.protobuf.ByteString
         getPatientIdBytes();
+
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
+
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    int getPageNum();
+
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    int getPageSize();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserMedicalExpenseRequest}
@@ -5723,6 +6595,8 @@ public final class MedicalRecordUserMedicalExpense {
     }
     private QueryTMedicalRecordUserMedicalExpenseRequest() {
       patientId_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -5748,6 +6622,10 @@ public final class MedicalRecordUserMedicalExpense {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     *主键
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -5760,6 +6638,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The patientId.
      */
@@ -5777,6 +6659,10 @@ public final class MedicalRecordUserMedicalExpense {
       }
     }
     /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
      * <code>string patientId = 2;</code>
      * @return The bytes for patientId.
      */
@@ -5793,6 +6679,130 @@ public final class MedicalRecordUserMedicalExpense {
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int STARTTIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string startTime = 3;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENDTIME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string endTime = 4;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PAGENUM_FIELD_NUMBER = 5;
+    private int pageNum_ = 0;
+    /**
+     * <pre>
+     *页数
+     * </pre>
+     *
+     * <code>int32 pageNum = 5;</code>
+     * @return The pageNum.
+     */
+    @java.lang.Override
+    public int getPageNum() {
+      return pageNum_;
+    }
+
+    public static final int PAGESIZE_FIELD_NUMBER = 6;
+    private int pageSize_ = 0;
+    /**
+     * <pre>
+     *条数
+     * </pre>
+     *
+     * <code>int32 pageSize = 6;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public int getPageSize() {
+      return pageSize_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -5815,6 +6825,18 @@ public final class MedicalRecordUserMedicalExpense {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        output.writeInt32(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        output.writeInt32(6, pageSize_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5830,6 +6852,20 @@ public final class MedicalRecordUserMedicalExpense {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, endTime_);
+      }
+      if (pageNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, pageNum_);
+      }
+      if (pageSize_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5850,6 +6886,14 @@ public final class MedicalRecordUserMedicalExpense {
           != other.getId()) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
+      if (getPageNum()
+          != other.getPageNum()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5866,6 +6910,14 @@ public final class MedicalRecordUserMedicalExpense {
           getId());
       hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
+      hash = (37 * hash) + PAGENUM_FIELD_NUMBER;
+      hash = (53 * hash) + getPageNum();
+      hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
+      hash = (53 * hash) + getPageSize();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5999,6 +7051,10 @@ public final class MedicalRecordUserMedicalExpense {
         bitField0_ = 0;
         id_ = 0L;
         patientId_ = "";
+        startTime_ = "";
+        endTime_ = "";
+        pageNum_ = 0;
+        pageSize_ = 0;
         return this;
       }
 
@@ -6037,6 +7093,18 @@ public final class MedicalRecordUserMedicalExpense {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.pageNum_ = pageNum_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -6092,6 +7160,22 @@ public final class MedicalRecordUserMedicalExpense {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getPageNum() != 0) {
+          setPageNum(other.getPageNum());
+        }
+        if (other.getPageSize() != 0) {
+          setPageSize(other.getPageSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6128,6 +7212,26 @@ public final class MedicalRecordUserMedicalExpense {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                pageNum_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                pageSize_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6147,6 +7251,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private long id_ ;
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -6155,6 +7263,10 @@ public final class MedicalRecordUserMedicalExpense {
         return id_;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -6167,6 +7279,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *主键
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -6179,6 +7295,10 @@ public final class MedicalRecordUserMedicalExpense {
 
       private java.lang.Object patientId_ = "";
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The patientId.
        */
@@ -6195,6 +7315,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return The bytes for patientId.
        */
@@ -6212,6 +7336,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
@@ -6225,6 +7353,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @return This builder for chaining.
        */
@@ -6235,6 +7367,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
        * <code>string patientId = 2;</code>
        * @param value The bytes for patientId to set.
        * @return This builder for chaining.
@@ -6245,6 +7381,278 @@ public final class MedicalRecordUserMedicalExpense {
         checkByteStringIsUtf8(value);
         patientId_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string startTime = 3;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string endTime = 4;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int pageNum_ ;
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return The pageNum.
+       */
+      @java.lang.Override
+      public int getPageNum() {
+        return pageNum_;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @param value The pageNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageNum(int value) {
+
+        pageNum_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *页数
+       * </pre>
+       *
+       * <code>int32 pageNum = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageNum() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        pageNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pageSize_ ;
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public int getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(int value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条数
+       * </pre>
+       *
+       * <code>int32 pageSize = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        pageSize_ = 0;
         onChanged();
         return this;
       }
@@ -6317,24 +7725,44 @@ public final class MedicalRecordUserMedicalExpense {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     java.util.List<data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> 
         getItemsList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense getItems(int index);
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     int getItemsCount();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     java.util.List<? extends data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder> 
         getItemsOrBuilderList();
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder getItemsOrBuilder(
@@ -6380,6 +7808,10 @@ public final class MedicalRecordUserMedicalExpense {
     @SuppressWarnings("serial")
     private java.util.List<data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> items_;
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
@@ -6387,6 +7819,10 @@ public final class MedicalRecordUserMedicalExpense {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
@@ -6395,6 +7831,10 @@ public final class MedicalRecordUserMedicalExpense {
       return items_;
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
@@ -6402,6 +7842,10 @@ public final class MedicalRecordUserMedicalExpense {
       return items_.size();
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
@@ -6409,6 +7853,10 @@ public final class MedicalRecordUserMedicalExpense {
       return items_.get(index);
     }
     /**
+     * <pre>
+     *list
+     * </pre>
+     *
      * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
      */
     @java.lang.Override
@@ -6804,6 +8252,10 @@ public final class MedicalRecordUserMedicalExpense {
           data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense, data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder, data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder> itemsBuilder_;
 
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> getItemsList() {
@@ -6814,6 +8266,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public int getItemsCount() {
@@ -6824,6 +8280,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense getItems(int index) {
@@ -6834,6 +8294,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder setItems(
@@ -6851,6 +8315,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder setItems(
@@ -6865,6 +8333,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense value) {
@@ -6881,6 +8353,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(
@@ -6898,6 +8374,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(
@@ -6912,6 +8392,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addItems(
@@ -6926,6 +8410,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder addAllItems(
@@ -6941,6 +8429,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder clearItems() {
@@ -6954,6 +8446,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public Builder removeItems(int index) {
@@ -6967,6 +8463,10 @@ public final class MedicalRecordUserMedicalExpense {
         return this;
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder getItemsBuilder(
@@ -6974,6 +8474,10 @@ public final class MedicalRecordUserMedicalExpense {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder getItemsOrBuilder(
@@ -6984,6 +8488,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public java.util.List<? extends data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder> 
@@ -6995,6 +8503,10 @@ public final class MedicalRecordUserMedicalExpense {
         }
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder addItemsBuilder() {
@@ -7002,6 +8514,10 @@ public final class MedicalRecordUserMedicalExpense {
             data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder addItemsBuilder(
@@ -7010,6 +8526,10 @@ public final class MedicalRecordUserMedicalExpense {
             index, data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.getDefaultInstance());
       }
       /**
+       * <pre>
+       *list
+       * </pre>
+       *
        * <code>repeated .data.medical.TMedicalRecordUserMedicalExpense items = 1;</code>
        */
       public java.util.List<data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense.Builder> 
@@ -7144,60 +8664,68 @@ public final class MedicalRecordUserMedicalExpense {
   static {
     java.lang.String[] descriptorData = {
       "\n+data/TMedicalRecordUserMedicalExpense." +
-      "proto\022\014data.medical\"\203\002\n TMedicalRecordUs" +
-      "erMedicalExpense\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientI" +
-      "d\030\002 \001(\t\022\030\n\020healthCardNumber\030\003 \001(\t\022\030\n\020out" +
-      "patientNumber\030\004 \001(\t\022\027\n\017inpatientNumber\030\005" +
-      " \001(\t\022\034\n\024medicalPaymentMethod\030\006 \001(\t\022\032\n\022ou" +
-      "tpatientExpenses\030\007 \001(\001\022\037\n\027hospitalizatio" +
-      "nExpenses\030\010 \001(\001\022\030\n\020personalExpenses\030\t \001(" +
-      "\001\"8\n*GetTMedicalRecordUserMedicalExpense" +
-      "Request\022\n\n\002id\030\001 \001(\003\"\204\002\n-CreateTMedicalRe" +
-      "cordUserMedicalExpenseRequest\022\021\n\tpatient" +
-      "Id\030\001 \001(\t\022\030\n\020healthCardNumber\030\002 \001(\t\022\030\n\020ou" +
-      "tpatientNumber\030\003 \001(\t\022\027\n\017inpatientNumber\030" +
-      "\004 \001(\t\022\034\n\024medicalPaymentMethod\030\005 \001(\t\022\032\n\022o" +
-      "utpatientExpenses\030\006 \001(\001\022\037\n\027hospitalizati" +
-      "onExpenses\030\007 \001(\001\022\030\n\020personalExpenses\030\010 \001" +
-      "(\001\"@\n.CreateTMedicalRecordUserMedicalExp" +
-      "enseResponse\022\016\n\006result\030\001 \001(\005\"\220\002\n-UpdateT" +
-      "MedicalRecordUserMedicalExpenseRequest\022\n" +
-      "\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\030\n\020healthC" +
-      "ardNumber\030\003 \001(\t\022\030\n\020outpatientNumber\030\004 \001(" +
-      "\t\022\027\n\017inpatientNumber\030\005 \001(\t\022\034\n\024medicalPay" +
-      "mentMethod\030\006 \001(\t\022\032\n\022outpatientExpenses\030\007" +
-      " \001(\001\022\037\n\027hospitalizationExpenses\030\010 \001(\001\022\030\n" +
-      "\020personalExpenses\030\t \001(\001\"@\n.UpdateTMedica" +
-      "lRecordUserMedicalExpenseResponse\022\016\n\006res" +
-      "ult\030\001 \001(\005\"M\n,QueryTMedicalRecordUserMedi" +
-      "calExpenseRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
-      "Id\030\002 \001(\t\"l\n+ListMedicalRecordUserMedical" +
-      "ExpenseResponse\022=\n\005items\030\001 \003(\0132..data.me" +
-      "dical.TMedicalRecordUserMedicalExpense2\257" +
-      "\005\n&MedicalRecordUserMedicalExpenseServic" +
-      "e\022\221\001\n#GetTMedicalRecordUserMedicalExpens" +
-      "e\0228.data.medical.GetTMedicalRecordUserMe" +
-      "dicalExpenseRequest\032..data.medical.TMedi" +
-      "calRecordUserMedicalExpense\"\000\022\245\001\n&Create" +
-      "TMedicalRecordUserMedicalExpense\022;.data." +
-      "medical.CreateTMedicalRecordUserMedicalE" +
-      "xpenseRequest\032<.data.medical.CreateTMedi" +
-      "calRecordUserMedicalExpenseResponse\"\000\022\245\001" +
-      "\n&UpdateTMedicalRecordUserMedicalExpense" +
-      "\022;.data.medical.UpdateTMedicalRecordUser" +
-      "MedicalExpenseRequest\032<.data.medical.Upd" +
-      "ateTMedicalRecordUserMedicalExpenseRespo" +
-      "nse\"\000\022\240\001\n%QueryTMedicalRecordUserMedical" +
-      "Expense\022:.data.medical.QueryTMedicalReco" +
-      "rdUserMedicalExpenseRequest\0329.data.medic" +
-      "al.ListMedicalRecordUserMedicalExpenseRe" +
-      "sponse\"\000BW\n\014data.medicalB\037MedicalRecordU" +
-      "serMedicalExpenseZ&gitlab.yzygs.com/phys" +
-      "ician/idl/go/datab\006proto3"
+      "proto\022\014data.medical\032\034google/api/annotati" +
+      "ons.proto\"\203\002\n TMedicalRecordUserMedicalE" +
+      "xpense\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\030\n" +
+      "\020healthCardNumber\030\003 \001(\t\022\030\n\020outpatientNum" +
+      "ber\030\004 \001(\t\022\027\n\017inpatientNumber\030\005 \001(\t\022\034\n\024me" +
+      "dicalPaymentMethod\030\006 \001(\t\022\032\n\022outpatientEx" +
+      "penses\030\007 \001(\001\022\037\n\027hospitalizationExpenses\030" +
+      "\010 \001(\001\022\030\n\020personalExpenses\030\t \001(\001\"8\n*GetTM" +
+      "edicalRecordUserMedicalExpenseRequest\022\n\n" +
+      "\002id\030\001 \001(\003\"\204\002\n-CreateTMedicalRecordUserMe" +
+      "dicalExpenseRequest\022\021\n\tpatientId\030\001 \001(\t\022\030" +
+      "\n\020healthCardNumber\030\002 \001(\t\022\030\n\020outpatientNu" +
+      "mber\030\003 \001(\t\022\027\n\017inpatientNumber\030\004 \001(\t\022\034\n\024m" +
+      "edicalPaymentMethod\030\005 \001(\t\022\032\n\022outpatientE" +
+      "xpenses\030\006 \001(\001\022\037\n\027hospitalizationExpenses" +
+      "\030\007 \001(\001\022\030\n\020personalExpenses\030\010 \001(\001\"@\n.Crea" +
+      "teTMedicalRecordUserMedicalExpenseRespon" +
+      "se\022\016\n\006result\030\001 \001(\005\"\220\002\n-UpdateTMedicalRec" +
+      "ordUserMedicalExpenseRequest\022\n\n\002id\030\001 \001(\003" +
+      "\022\021\n\tpatientId\030\002 \001(\t\022\030\n\020healthCardNumber\030" +
+      "\003 \001(\t\022\030\n\020outpatientNumber\030\004 \001(\t\022\027\n\017inpat" +
+      "ientNumber\030\005 \001(\t\022\034\n\024medicalPaymentMethod" +
+      "\030\006 \001(\t\022\032\n\022outpatientExpenses\030\007 \001(\001\022\037\n\027ho" +
+      "spitalizationExpenses\030\010 \001(\001\022\030\n\020personalE" +
+      "xpenses\030\t \001(\001\"@\n.UpdateTMedicalRecordUse" +
+      "rMedicalExpenseResponse\022\016\n\006result\030\001 \001(\005\"" +
+      "\224\001\n,QueryTMedicalRecordUserMedicalExpens" +
+      "eRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022" +
+      "\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007p" +
+      "ageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"l\n+ListMe" +
+      "dicalRecordUserMedicalExpenseResponse\022=\n" +
+      "\005items\030\001 \003(\0132..data.medical.TMedicalReco" +
+      "rdUserMedicalExpense2\355\006\n&MedicalRecordUs" +
+      "erMedicalExpenseService\022\302\001\n#GetTMedicalR" +
+      "ecordUserMedicalExpense\0228.data.medical.G" +
+      "etTMedicalRecordUserMedicalExpenseReques" +
+      "t\032..data.medical.TMedicalRecordUserMedic" +
+      "alExpense\"1\202\323\344\223\002+\022)/v1/medical/record/us" +
+      "er/expense/info/{id}\022\324\001\n&CreateTMedicalR" +
+      "ecordUserMedicalExpense\022;.data.medical.C" +
+      "reateTMedicalRecordUserMedicalExpenseReq" +
+      "uest\032<.data.medical.CreateTMedicalRecord" +
+      "UserMedicalExpenseResponse\"/\202\323\344\223\002)\"$/v1/" +
+      "medical/record/user/expense/info:\001*\022\324\001\n&" +
+      "UpdateTMedicalRecordUserMedicalExpense\022;" +
+      ".data.medical.UpdateTMedicalRecordUserMe" +
+      "dicalExpenseRequest\032<.data.medical.Updat" +
+      "eTMedicalRecordUserMedicalExpenseRespons" +
+      "e\"/\202\323\344\223\002)\032$/v1/medical/record/user/expen" +
+      "se/info:\001*\022\317\001\n%QueryTMedicalRecordUserMe" +
+      "dicalExpense\022:.data.medical.QueryTMedica" +
+      "lRecordUserMedicalExpenseRequest\0329.data." +
+      "medical.ListMedicalRecordUserMedicalExpe" +
+      "nseResponse\"/\202\323\344\223\002)\"$/v1/medical/record/" +
+      "user/expense/list:\001*BW\n\014data.medicalB\037Me" +
+      "dicalRecordUserMedicalExpenseZ&gitlab.yz" +
+      "ygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_data_medical_TMedicalRecordUserMedicalExpense_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -7240,13 +8768,19 @@ public final class MedicalRecordUserMedicalExpense {
     internal_static_data_medical_QueryTMedicalRecordUserMedicalExpenseRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserMedicalExpenseRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", });
+        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", });
     internal_static_data_medical_ListMedicalRecordUserMedicalExpenseResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserMedicalExpenseResponse_descriptor,
         new java.lang.String[] { "Items", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

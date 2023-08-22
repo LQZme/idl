@@ -30305,28 +30305,29 @@ public final class MedicalRecordOutpatient {
       "e\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(" +
       "\005\022\020\n\010pageSize\030\006 \001(\005\"\\\n#ListMedicalRecord" +
       "OutpatientResponse\0225\n\005items\030\001 \003(\0132&.data" +
-      ".medical.TMedicalRecordOutpatient2\362\005\n\036Me" +
+      ".medical.TMedicalRecordOutpatient2\374\005\n\036Me" +
       "dicalRecordOutpatientService\022\244\001\n\033GetTMed" +
       "icalRecordOutpatient\0220.data.medical.GetT" +
       "MedicalRecordOutpatientRequest\032&.data.me" +
       "dical.TMedicalRecordOutpatient\"+\202\323\344\223\002%\022#" +
-      "/v1/medical/record/out_patient/{id}\022\266\001\n\036" +
+      "/v1/medical/record/out_patient/{id}\022\273\001\n\036" +
       "CreateTMedicalRecordOutpatient\0223.data.me" +
       "dical.CreateTMedicalRecordOutpatientRequ" +
       "est\0324.data.medical.CreateTMedicalRecordO" +
-      "utpatientResponse\")\202\323\344\223\002#\"\036/v1/medical/r" +
-      "ecord/out_patient:\001*\022\266\001\n\036UpdateTMedicalR" +
-      "ecordOutpatient\0223.data.medical.UpdateTMe" +
-      "dicalRecordOutpatientRequest\0324.data.medi" +
-      "cal.UpdateTMedicalRecordOutpatientRespon" +
-      "se\")\202\323\344\223\002#\032\036/v1/medical/record/out_patie" +
-      "nt:\001*\022\266\001\n\035QueryTMedicalRecordOutpatient\022" +
-      "2.data.medical.QueryTMedicalRecordOutpat" +
-      "ientRequest\0321.data.medical.ListMedicalRe" +
-      "cordOutpatientResponse\".\202\323\344\223\002(\"#/v1/medi" +
-      "cal/record/out_patient/list:\001*BO\n\014data.m" +
-      "edicalB\027MedicalRecordOutpatientZ&gitlab." +
-      "yzygs.com/physician/idl/go/datab\006proto3"
+      "utpatientResponse\".\202\323\344\223\002(\"#/v1/medical/r" +
+      "ecord/out_patient/info:\001*\022\273\001\n\036UpdateTMed" +
+      "icalRecordOutpatient\0223.data.medical.Upda" +
+      "teTMedicalRecordOutpatientRequest\0324.data" +
+      ".medical.UpdateTMedicalRecordOutpatientR" +
+      "esponse\".\202\323\344\223\002(\032#/v1/medical/record/out_" +
+      "patient/info:\001*\022\266\001\n\035QueryTMedicalRecordO" +
+      "utpatient\0222.data.medical.QueryTMedicalRe" +
+      "cordOutpatientRequest\0321.data.medical.Lis" +
+      "tMedicalRecordOutpatientResponse\".\202\323\344\223\002(" +
+      "\"#/v1/medical/record/out_patient/list:\001*" +
+      "BO\n\014data.medicalB\027MedicalRecordOutpatien" +
+      "tZ&gitlab.yzygs.com/physician/idl/go/dat" +
+      "ab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

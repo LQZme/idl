@@ -224,7 +224,7 @@ func RegisterMedicalRecordInspectServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/CreateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/CreateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -249,7 +249,7 @@ func RegisterMedicalRecordInspectServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/UpdateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/UpdateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -360,7 +360,7 @@ func RegisterMedicalRecordInspectServiceHandlerClient(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/CreateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/CreateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -382,7 +382,7 @@ func RegisterMedicalRecordInspectServiceHandlerClient(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/UpdateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordInspectService/UpdateTMedicalRecordInspect", runtime.WithHTTPPathPattern("/v1/medical/record/inspect/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -426,9 +426,9 @@ func RegisterMedicalRecordInspectServiceHandlerClient(ctx context.Context, mux *
 var (
 	pattern_MedicalRecordInspectService_GetTMedicalRecordInspect_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"v1", "medical", "record", "inspect", "id"}, ""))
 
-	pattern_MedicalRecordInspectService_CreateTMedicalRecordInspect_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "medical", "record", "inspect"}, ""))
+	pattern_MedicalRecordInspectService_CreateTMedicalRecordInspect_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4}, []string{"v1", "medical", "record", "inspect", "info"}, ""))
 
-	pattern_MedicalRecordInspectService_UpdateTMedicalRecordInspect_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "medical", "record", "inspect"}, ""))
+	pattern_MedicalRecordInspectService_UpdateTMedicalRecordInspect_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4}, []string{"v1", "medical", "record", "inspect", "info"}, ""))
 
 	pattern_MedicalRecordInspectService_QueryTMedicalRecordInspect_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4}, []string{"v1", "medical", "record", "inspect", "list"}, ""))
 )
