@@ -27529,27 +27529,27 @@ public final class MedicalRecordExamine {
       "(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010" +
       "pageSize\030\006 \001(\005\"V\n ListMedicalRecordExami" +
       "neResponse\0222\n\005items\030\001 \003(\0132#.data.medical" +
-      ".TMedicalRecordExamine2\273\005\n\033MedicalRecord" +
+      ".TMedicalRecordExamine2\305\005\n\033MedicalRecord" +
       "ExamineService\022\227\001\n\030GetTMedicalRecordExam" +
       "ine\022-.data.medical.GetTMedicalRecordExam" +
       "ineRequest\032#.data.medical.TMedicalRecord" +
       "Examine\"\'\202\323\344\223\002!\022\037/v1/medical/record/exam" +
-      "ine/{id}\022\251\001\n\033CreateTMedicalRecordExamine" +
+      "ine/{id}\022\256\001\n\033CreateTMedicalRecordExamine" +
       "\0220.data.medical.CreateTMedicalRecordExam" +
       "ineRequest\0321.data.medical.CreateTMedical" +
-      "RecordExamineResponse\"%\202\323\344\223\002\037\"\032/v1/medic" +
-      "al/record/examine:\001*\022\251\001\n\033UpdateTMedicalR" +
-      "ecordExamine\0220.data.medical.UpdateTMedic" +
-      "alRecordExamineRequest\0321.data.medical.Up" +
-      "dateTMedicalRecordExamineResponse\"%\202\323\344\223\002" +
-      "\037\032\032/v1/medical/record/examine:\001*\022\251\001\n\032Que" +
-      "ryTMedicalRecordExamine\022/.data.medical.Q" +
-      "ueryTMedicalRecordExamineRequest\032..data." +
-      "medical.ListMedicalRecordExamineResponse" +
-      "\"*\202\323\344\223\002$\"\037/v1/medical/record/examine/lis" +
-      "t:\001*BL\n\014data.medicalB\024MedicalRecordExami" +
-      "neZ&gitlab.yzygs.com/physician/idl/go/da" +
-      "tab\006proto3"
+      "RecordExamineResponse\"*\202\323\344\223\002$\"\037/v1/medic" +
+      "al/record/examine/info:\001*\022\256\001\n\033UpdateTMed" +
+      "icalRecordExamine\0220.data.medical.UpdateT" +
+      "MedicalRecordExamineRequest\0321.data.medic" +
+      "al.UpdateTMedicalRecordExamineResponse\"*" +
+      "\202\323\344\223\002$\032\037/v1/medical/record/examine/info:" +
+      "\001*\022\251\001\n\032QueryTMedicalRecordExamine\022/.data" +
+      ".medical.QueryTMedicalRecordExamineReque" +
+      "st\032..data.medical.ListMedicalRecordExami" +
+      "neResponse\"*\202\323\344\223\002$\"\037/v1/medical/record/e" +
+      "xamine/list:\001*BL\n\014data.medicalB\024MedicalR" +
+      "ecordExamineZ&gitlab.yzygs.com/physician" +
+      "/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

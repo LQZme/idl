@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/medical/record/user/health/event": {
+    "/v1/medical/record/user/health/event/info": {
       "post": {
         "summary": "添加卫生事件数据",
         "operationId": "MedicalRecordUserHealthEventService_CreateTMedicalRecordUserHealthEvent",

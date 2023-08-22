@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/medical/record/inspect": {
+    "/v1/medical/record/inspect/info": {
       "post": {
         "summary": "添加检查记录数据",
         "operationId": "MedicalRecordInspectService_CreateTMedicalRecordInspect",
