@@ -18,14 +18,14 @@ service MedicalRecordInspectService {
   //添加检查记录数据
   rpc CreateTMedicalRecordInspect(CreateTMedicalRecordInspectRequest) returns (CreateTMedicalRecordInspectResponse) {
     option (google.api.http) = {
-      post: "/v1/medical/record/inspect"
+      post: "/v1/medical/record/inspect/info"
       body: "*"
     };
   };
   //更新检查记录数据
   rpc UpdateTMedicalRecordInspect(UpdateTMedicalRecordInspectRequest) returns (UpdateTMedicalRecordInspectResponse) {
     option (google.api.http) = {
-      put: "/v1/medical/record/inspect"
+      put: "/v1/medical/record/inspect/info"
       body: "*"
     };
   };

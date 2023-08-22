@@ -18,14 +18,14 @@ service MedicalRecordOutpatientObserveService {
   //添加留观数据
   rpc CreateTMedicalRecordOutpatientObserve(CreateTMedicalRecordOutpatientObserveRequest) returns (CreateTMedicalRecordOutpatientObserveResponse) {
     option (google.api.http) = {
-      post: "/v1/medical/record/observe"
+      post: "/v1/medical/record/observe/info"
       body: "*"
     };
   };
   //更新留观数据
   rpc UpdateTMedicalRecordOutpatientObserve(UpdateTMedicalRecordOutpatientObserveRequest) returns (UpdateTMedicalRecordOutpatientObserveResponse) {
     option (google.api.http) = {
-      put: "/v1/medical/record/observe"
+      put: "/v1/medical/record/observe/info"
       body: "*"
     };
   };
