@@ -42,10 +42,8 @@ build-job:
         echo "Nothing to commit"
       fi
   only:
-    - branches
-  except:
     - master
-    - triggers
+    - branches
   allow_failure: false
   when: on_success
 
@@ -62,7 +60,4 @@ push_maven:
   when: on_success
   interruptible: true
   only:
-    - branches
     - tags
-  except:
-    - triggers
