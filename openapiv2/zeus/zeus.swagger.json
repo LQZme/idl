@@ -1,0 +1,479 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/zeus.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ZeusService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/zeus/consultation": {
+      "get": {
+        "summary": "获取问诊列表",
+        "operationId": "ZeusService_GetConsultationList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/zeusConsultationListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "diseaseName",
+            "description": "病/症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "diseaseCode",
+            "description": "病/症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "diseaseType",
+            "description": "病/症类型 B-病 Z-症",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ZeusService"
+        ]
+      }
+    },
+    "/v1/zeus/disease": {
+      "get": {
+        "summary": "获取疾病列表",
+        "operationId": "ZeusService_GetDiseaseList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/zeusDiseaseListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "ZeusService"
+        ]
+      }
+    },
+    "/v1/zeus/disease_info": {
+      "post": {
+        "summary": "获取证型结果",
+        "operationId": "ZeusService_GetDiseaseInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/zeusGetDiseaseInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/zeusGetDiseaseInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ZeusService"
+        ]
+      }
+    },
+    "/v1/zeus/treatment_plan": {
+      "post": {
+        "summary": "获取治疗方案",
+        "operationId": "ZeusService_GetTreatmentPlan",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/zeusGetTreatmentPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/zeusGetTreatmentPlanRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ZeusService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "zeusConsultationListResponse": {
+      "type": "object",
+      "properties": {
+        "diseaseName": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "diseaseCode": {
+          "type": "string",
+          "title": "病/症编码"
+        },
+        "diseaseType": {
+          "type": "string",
+          "title": "病/症类型 B-病 Z-症"
+        },
+        "diseaseOptionInfo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusDiseaseOptionInfo"
+          },
+          "title": "选项信息列表"
+        }
+      }
+    },
+    "zeusData": {
+      "type": "object",
+      "properties": {
+        "drugId": {
+          "type": "string",
+          "title": "药材id"
+        },
+        "name": {
+          "type": "string",
+          "title": "药材名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        }
+      }
+    },
+    "zeusDisease": {
+      "type": "object",
+      "properties": {
+        "diseaseName": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "diseaseCode": {
+          "type": "string",
+          "title": "病/症编码"
+        },
+        "diseaseType": {
+          "type": "string",
+          "title": "病/症类型 B-病 Z-症"
+        }
+      }
+    },
+    "zeusDiseaseInfo": {
+      "type": "object",
+      "properties": {
+        "diseaseName": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "resultScore": {
+          "type": "string",
+          "format": "int64",
+          "title": "分值"
+        },
+        "diseaseCode": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "syndromeCode": {
+          "type": "string",
+          "title": "证候编码"
+        },
+        "symptomsExplanation": {
+          "type": "string",
+          "title": "病症解释"
+        },
+        "etiologyAndPathogenesis": {
+          "type": "string",
+          "title": "病因病机"
+        },
+        "clinicalManifestation": {
+          "type": "string",
+          "title": "临床表现"
+        },
+        "therapeuticPrinciple": {
+          "type": "string",
+          "title": "治则"
+        },
+        "referenceFiles": {
+          "type": "string",
+          "title": "参考文献"
+        }
+      }
+    },
+    "zeusDiseaseListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusDisease"
+          },
+          "title": "疾病列表"
+        }
+      }
+    },
+    "zeusDiseaseOptionInfo": {
+      "type": "object",
+      "properties": {
+        "symptomClassification": {
+          "type": "string",
+          "format": "int64",
+          "title": "症状分类 1-主症 2-次症 3-兼症"
+        },
+        "question": {
+          "type": "string",
+          "title": "问题"
+        },
+        "questionCode": {
+          "type": "string",
+          "title": "问题编码"
+        },
+        "questionType": {
+          "type": "string",
+          "format": "int64",
+          "title": "问题类型 1-单选 2-多选"
+        },
+        "optionNameList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusOptionName"
+          },
+          "title": "选项名称列表"
+        }
+      }
+    },
+    "zeusGetDiseaseInfoRequest": {
+      "type": "object",
+      "properties": {
+        "diseaseName": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "diseaseCode": {
+          "type": "string",
+          "title": "病/症编码"
+        },
+        "optionCodeList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "编码列表"
+        }
+      }
+    },
+    "zeusGetDiseaseInfoResponse": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusDiseaseInfo"
+          }
+        }
+      }
+    },
+    "zeusGetTreatmentPlanRequest": {
+      "type": "object",
+      "properties": {
+        "diseaseName": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "diseaseCode": {
+          "type": "string",
+          "title": "病/症编码"
+        },
+        "syndromeCode": {
+          "type": "string",
+          "title": "证候编码"
+        }
+      }
+    },
+    "zeusGetTreatmentPlanResponse": {
+      "type": "object",
+      "properties": {
+        "granularPrescriptionInfo": {
+          "$ref": "#/definitions/zeusGranularPrescriptionInfo",
+          "title": "颗粒处方信息"
+        },
+        "teaSubstitute": {
+          "type": "string",
+          "title": "代茶饮"
+        },
+        "medicatedFood": {
+          "type": "string",
+          "title": "药膳"
+        },
+        "ointment": {
+          "type": "string",
+          "title": "膏方"
+        },
+        "electroacupuncture": {
+          "type": "string",
+          "title": "电针"
+        },
+        "cuppingAndScraping": {
+          "type": "string",
+          "title": "拔罐刮痧"
+        },
+        "moxibustion": {
+          "type": "string",
+          "title": "灸疗"
+        },
+        "acupointSticking": {
+          "type": "string",
+          "title": "穴位贴"
+        },
+        "energyChamber": {
+          "type": "string",
+          "title": "能量舱"
+        },
+        "manualMassage": {
+          "type": "string",
+          "title": "人工按摩"
+        },
+        "referenceFiles": {
+          "type": "string",
+          "title": "参考文献"
+        }
+      }
+    },
+    "zeusGranularPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "方剂id"
+        },
+        "name": {
+          "type": "string",
+          "title": "方剂名称"
+        },
+        "addOrSubtract": {
+          "type": "string",
+          "title": "随证加减"
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusData"
+          },
+          "title": "药材信息"
+        }
+      }
+    },
+    "zeusOptionName": {
+      "type": "object",
+      "properties": {
+        "optionName": {
+          "type": "string",
+          "title": "选项名称"
+        },
+        "optionCode": {
+          "type": "string",
+          "title": "选项编码"
+        }
+      }
+    }
+  }
+}

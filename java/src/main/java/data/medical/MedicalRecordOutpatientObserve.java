@@ -37782,30 +37782,30 @@ public final class MedicalRecordOutpatientObserve {
       "\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"j\n*Lis" +
       "tMedicalRecordOutpatientObserveResponse\022" +
       "<\n\005items\030\001 \003(\0132-.data.medical.TMedicalRe" +
-      "cordOutpatientObserve2\275\006\n%MedicalRecordO" +
+      "cordOutpatientObserve2\307\006\n%MedicalRecordO" +
       "utpatientObserveService\022\265\001\n\"GetTMedicalR" +
       "ecordOutpatientObserve\0227.data.medical.Ge" +
       "tTMedicalRecordOutpatientObserveRequest\032" +
       "-.data.medical.TMedicalRecordOutpatientO" +
       "bserve\"\'\202\323\344\223\002!\022\037/v1/medical/record/obser" +
-      "ve/{id}\022\307\001\n%CreateTMedicalRecordOutpatie" +
+      "ve/{id}\022\314\001\n%CreateTMedicalRecordOutpatie" +
       "ntObserve\022:.data.medical.CreateTMedicalR" +
       "ecordOutpatientObserveRequest\032;.data.med" +
       "ical.CreateTMedicalRecordOutpatientObser" +
-      "veResponse\"%\202\323\344\223\002\037\"\032/v1/medical/record/o" +
-      "bserve:\001*\022\307\001\n%UpdateTMedicalRecordOutpat" +
-      "ientObserve\022:.data.medical.UpdateTMedica" +
-      "lRecordOutpatientObserveRequest\032;.data.m" +
-      "edical.UpdateTMedicalRecordOutpatientObs" +
-      "erveResponse\"%\202\323\344\223\002\037\032\032/v1/medical/record" +
-      "/observe:\001*\022\307\001\n$QueryTMedicalRecordOutpa" +
-      "tientObserve\0229.data.medical.QueryTMedica" +
-      "lRecordOutpatientObserveRequest\0328.data.m" +
-      "edical.ListMedicalRecordOutpatientObserv" +
-      "eResponse\"*\202\323\344\223\002$\"\037/v1/medical/record/ob" +
-      "serve/list:\001*BV\n\014data.medicalB\036MedicalRe" +
-      "cordOutpatientObserveZ&gitlab.yzygs.com/" +
-      "physician/idl/go/datab\006proto3"
+      "veResponse\"*\202\323\344\223\002$\"\037/v1/medical/record/o" +
+      "bserve/info:\001*\022\314\001\n%UpdateTMedicalRecordO" +
+      "utpatientObserve\022:.data.medical.UpdateTM" +
+      "edicalRecordOutpatientObserveRequest\032;.d" +
+      "ata.medical.UpdateTMedicalRecordOutpatie" +
+      "ntObserveResponse\"*\202\323\344\223\002$\032\037/v1/medical/r" +
+      "ecord/observe/info:\001*\022\307\001\n$QueryTMedicalR" +
+      "ecordOutpatientObserve\0229.data.medical.Qu" +
+      "eryTMedicalRecordOutpatientObserveReques" +
+      "t\0328.data.medical.ListMedicalRecordOutpat" +
+      "ientObserveResponse\"*\202\323\344\223\002$\"\037/v1/medical" +
+      "/record/observe/list:\001*BV\n\014data.medicalB" +
+      "\036MedicalRecordOutpatientObserveZ&gitlab." +
+      "yzygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

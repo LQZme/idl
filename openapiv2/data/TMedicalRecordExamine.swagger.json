@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/medical/record/examine": {
+    "/v1/medical/record/examine/info": {
       "post": {
         "summary": "添加检验记录数据",
         "operationId": "MedicalRecordExamineService_CreateTMedicalRecordExamine",
