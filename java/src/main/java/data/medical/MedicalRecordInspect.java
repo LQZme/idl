@@ -37781,26 +37781,27 @@ public final class MedicalRecordInspect {
       "\001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"V" +
       "\n ListMedicalRecordInspectResponse\0222\n\005it" +
       "ems\030\001 \003(\0132#.data.medical.TMedicalRecordI" +
-      "nspect2\273\005\n\033MedicalRecordInspectService\022\227" +
+      "nspect2\305\005\n\033MedicalRecordInspectService\022\227" +
       "\001\n\030GetTMedicalRecordInspect\022-.data.medic" +
       "al.GetTMedicalRecordInspectRequest\032#.dat" +
       "a.medical.TMedicalRecordInspect\"\'\202\323\344\223\002!\022" +
-      "\037/v1/medical/record/inspect/{id}\022\251\001\n\033Cre" +
+      "\037/v1/medical/record/inspect/{id}\022\256\001\n\033Cre" +
       "ateTMedicalRecordInspect\0220.data.medical." +
       "CreateTMedicalRecordInspectRequest\0321.dat" +
       "a.medical.CreateTMedicalRecordInspectRes" +
-      "ponse\"%\202\323\344\223\002\037\"\032/v1/medical/record/inspec" +
-      "t:\001*\022\251\001\n\033UpdateTMedicalRecordInspect\0220.d" +
-      "ata.medical.UpdateTMedicalRecordInspectR" +
-      "equest\0321.data.medical.UpdateTMedicalReco" +
-      "rdInspectResponse\"%\202\323\344\223\002\037\032\032/v1/medical/r" +
-      "ecord/inspect:\001*\022\251\001\n\032QueryTMedicalRecord" +
-      "Inspect\022/.data.medical.QueryTMedicalReco" +
-      "rdInspectRequest\032..data.medical.ListMedi" +
-      "calRecordInspectResponse\"*\202\323\344\223\002$\"\037/v1/me" +
-      "dical/record/inspect/list:\001*BL\n\014data.med" +
-      "icalB\024MedicalRecordInspectZ&gitlab.yzygs" +
-      ".com/physician/idl/go/datab\006proto3"
+      "ponse\"*\202\323\344\223\002$\"\037/v1/medical/record/inspec" +
+      "t/info:\001*\022\256\001\n\033UpdateTMedicalRecordInspec" +
+      "t\0220.data.medical.UpdateTMedicalRecordIns" +
+      "pectRequest\0321.data.medical.UpdateTMedica" +
+      "lRecordInspectResponse\"*\202\323\344\223\002$\032\037/v1/medi" +
+      "cal/record/inspect/info:\001*\022\251\001\n\032QueryTMed" +
+      "icalRecordInspect\022/.data.medical.QueryTM" +
+      "edicalRecordInspectRequest\032..data.medica" +
+      "l.ListMedicalRecordInspectResponse\"*\202\323\344\223" +
+      "\002$\"\037/v1/medical/record/inspect/list:\001*BL" +
+      "\n\014data.medicalB\024MedicalRecordInspectZ&gi" +
+      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

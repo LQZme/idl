@@ -3,6 +3,9 @@ package data.medical;
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
+ * <pre>
+ *电子病历-病历概要-医疗费用记录数据
+ * </pre>
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
@@ -184,10 +187,16 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-医疗费用记录数据
+   * </pre>
    */
   public static abstract class MedicalRecordUserMedicalExpenseServiceImplBase implements io.grpc.BindableService {
 
     /**
+     * <pre>
+     *通过主键id获取医疗费用记录数据
+     * </pre>
      */
     public void getTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> responseObserver) {
@@ -195,6 +204,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加医疗费用记录数据
+     * </pre>
      */
     public void createTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse> responseObserver) {
@@ -202,6 +214,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新医疗费用记录数据
+     * </pre>
      */
     public void updateTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse> responseObserver) {
@@ -209,6 +224,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询医疗费用记录数据
+     * </pre>
      */
     public void queryTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse> responseObserver) {
@@ -250,6 +268,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-医疗费用记录数据
+   * </pre>
    */
   public static final class MedicalRecordUserMedicalExpenseServiceStub extends io.grpc.stub.AbstractAsyncStub<MedicalRecordUserMedicalExpenseServiceStub> {
     private MedicalRecordUserMedicalExpenseServiceStub(
@@ -264,6 +285,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取医疗费用记录数据
+     * </pre>
      */
     public void getTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> responseObserver) {
@@ -272,6 +296,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加医疗费用记录数据
+     * </pre>
      */
     public void createTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse> responseObserver) {
@@ -280,6 +307,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新医疗费用记录数据
+     * </pre>
      */
     public void updateTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse> responseObserver) {
@@ -288,6 +318,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询医疗费用记录数据
+     * </pre>
      */
     public void queryTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse> responseObserver) {
@@ -297,6 +330,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-医疗费用记录数据
+   * </pre>
    */
   public static final class MedicalRecordUserMedicalExpenseServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<MedicalRecordUserMedicalExpenseServiceBlockingStub> {
     private MedicalRecordUserMedicalExpenseServiceBlockingStub(
@@ -311,6 +347,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取医疗费用记录数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense getTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -318,6 +357,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加医疗费用记录数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse createTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -325,6 +367,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新医疗费用记录数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse updateTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -332,6 +377,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询医疗费用记录数据
+     * </pre>
      */
     public data.medical.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse queryTMedicalRecordUserMedicalExpense(data.medical.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -340,6 +388,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
   }
 
   /**
+   * <pre>
+   *电子病历-病历概要-医疗费用记录数据
+   * </pre>
    */
   public static final class MedicalRecordUserMedicalExpenseServiceFutureStub extends io.grpc.stub.AbstractFutureStub<MedicalRecordUserMedicalExpenseServiceFutureStub> {
     private MedicalRecordUserMedicalExpenseServiceFutureStub(
@@ -354,6 +405,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *通过主键id获取医疗费用记录数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpense> getTMedicalRecordUserMedicalExpense(
         data.medical.MedicalRecordUserMedicalExpense.GetTMedicalRecordUserMedicalExpenseRequest request) {
@@ -362,6 +416,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *添加医疗费用记录数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseResponse> createTMedicalRecordUserMedicalExpense(
         data.medical.MedicalRecordUserMedicalExpense.CreateTMedicalRecordUserMedicalExpenseRequest request) {
@@ -370,6 +427,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *更新医疗费用记录数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseResponse> updateTMedicalRecordUserMedicalExpense(
         data.medical.MedicalRecordUserMedicalExpense.UpdateTMedicalRecordUserMedicalExpenseRequest request) {
@@ -378,6 +438,9 @@ public final class MedicalRecordUserMedicalExpenseServiceGrpc {
     }
 
     /**
+     * <pre>
+     *分页时间维度查询医疗费用记录数据
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse> queryTMedicalRecordUserMedicalExpense(
         data.medical.MedicalRecordUserMedicalExpense.QueryTMedicalRecordUserMedicalExpenseRequest request) {

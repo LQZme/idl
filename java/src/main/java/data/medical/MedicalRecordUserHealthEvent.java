@@ -18919,30 +18919,31 @@ public final class MedicalRecordUserHealthEvent {
       "pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"f\n(ListM" +
       "edicalRecordUserHealthEventResponse\022:\n\005i" +
       "tems\030\001 \003(\0132+.data.medical.TMedicalRecord" +
-      "UserHealthEvent2\313\006\n#MedicalRecordUserHea" +
+      "UserHealthEvent2\325\006\n#MedicalRecordUserHea" +
       "lthEventService\022\271\001\n GetTMedicalRecordUse" +
       "rHealthEvent\0225.data.medical.GetTMedicalR" +
       "ecordUserHealthEventRequest\032+.data.medic" +
       "al.TMedicalRecordUserHealthEvent\"1\202\323\344\223\002+" +
       "\022)/v1/medical/record/user/health/event/{" +
-      "id}\022\313\001\n#CreateTMedicalRecordUserHealthEv" +
+      "id}\022\320\001\n#CreateTMedicalRecordUserHealthEv" +
       "ent\0228.data.medical.CreateTMedicalRecordU" +
       "serHealthEventRequest\0329.data.medical.Cre" +
       "ateTMedicalRecordUserHealthEventResponse" +
-      "\"/\202\323\344\223\002)\"$/v1/medical/record/user/health" +
-      "/event:\001*\022\313\001\n#UpdateTMedicalRecordUserHe" +
-      "althEvent\0228.data.medical.UpdateTMedicalR" +
-      "ecordUserHealthEventRequest\0329.data.medic" +
-      "al.UpdateTMedicalRecordUserHealthEventRe" +
-      "sponse\"/\202\323\344\223\002)\032$/v1/medical/record/user/" +
-      "health/event:\001*\022\313\001\n\"QueryTMedicalRecordU" +
-      "serHealthEvent\0227.data.medical.QueryTMedi" +
-      "calRecordUserHealthEventRequest\0326.data.m" +
-      "edical.ListMedicalRecordUserHealthEventR" +
-      "esponse\"4\202\323\344\223\002.\")/v1/medical/record/user" +
-      "/health/event/list:\001*BT\n\014data.medicalB\034M" +
-      "edicalRecordUserHealthEventZ&gitlab.yzyg" +
-      "s.com/physician/idl/go/datab\006proto3"
+      "\"4\202\323\344\223\002.\")/v1/medical/record/user/health" +
+      "/event/info:\001*\022\320\001\n#UpdateTMedicalRecordU" +
+      "serHealthEvent\0228.data.medical.UpdateTMed" +
+      "icalRecordUserHealthEventRequest\0329.data." +
+      "medical.UpdateTMedicalRecordUserHealthEv" +
+      "entResponse\"4\202\323\344\223\002.\032)/v1/medical/record/" +
+      "user/health/event/info:\001*\022\313\001\n\"QueryTMedi" +
+      "calRecordUserHealthEvent\0227.data.medical." +
+      "QueryTMedicalRecordUserHealthEventReques" +
+      "t\0326.data.medical.ListMedicalRecordUserHe" +
+      "althEventResponse\"4\202\323\344\223\002.\")/v1/medical/r" +
+      "ecord/user/health/event/list:\001*BT\n\014data." +
+      "medicalB\034MedicalRecordUserHealthEventZ&g" +
+      "itlab.yzygs.com/physician/idl/go/datab\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -224,7 +224,7 @@ func RegisterMedicalRecordUserHealthEventServiceHandlerServer(ctx context.Contex
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/CreateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/CreateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -249,7 +249,7 @@ func RegisterMedicalRecordUserHealthEventServiceHandlerServer(ctx context.Contex
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/UpdateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/UpdateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -360,7 +360,7 @@ func RegisterMedicalRecordUserHealthEventServiceHandlerClient(ctx context.Contex
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/CreateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/CreateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -382,7 +382,7 @@ func RegisterMedicalRecordUserHealthEventServiceHandlerClient(ctx context.Contex
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/UpdateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserHealthEventService/UpdateTMedicalRecordUserHealthEvent", runtime.WithHTTPPathPattern("/v1/medical/record/user/health/event/info"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -426,9 +426,9 @@ func RegisterMedicalRecordUserHealthEventServiceHandlerClient(ctx context.Contex
 var (
 	pattern_MedicalRecordUserHealthEventService_GetTMedicalRecordUserHealthEvent_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5, 1, 0, 4, 1, 5, 6}, []string{"v1", "medical", "record", "user", "health", "event", "id"}, ""))
 
-	pattern_MedicalRecordUserHealthEventService_CreateTMedicalRecordUserHealthEvent_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "medical", "record", "user", "health", "event"}, ""))
+	pattern_MedicalRecordUserHealthEventService_CreateTMedicalRecordUserHealthEvent_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5, 2, 6}, []string{"v1", "medical", "record", "user", "health", "event", "info"}, ""))
 
-	pattern_MedicalRecordUserHealthEventService_UpdateTMedicalRecordUserHealthEvent_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "medical", "record", "user", "health", "event"}, ""))
+	pattern_MedicalRecordUserHealthEventService_UpdateTMedicalRecordUserHealthEvent_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5, 2, 6}, []string{"v1", "medical", "record", "user", "health", "event", "info"}, ""))
 
 	pattern_MedicalRecordUserHealthEventService_QueryTMedicalRecordUserHealthEvent_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5, 2, 6}, []string{"v1", "medical", "record", "user", "health", "event", "list"}, ""))
 )
