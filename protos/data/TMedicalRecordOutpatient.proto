@@ -355,6 +355,7 @@ message UpdateTMedicalRecordOutpatientResponse {
 }
 
 message QueryTMedicalRecordOutpatientRequest {
+
   //主键
   int64 id = 1;
   //患者id
