@@ -18,14 +18,14 @@ service MedicalRecordUserHealthEventService {
   //添加卫生事件数据
   rpc CreateTMedicalRecordUserHealthEvent(CreateTMedicalRecordUserHealthEventRequest) returns (CreateTMedicalRecordUserHealthEventResponse) {
     option (google.api.http) = {
-      post: "/v1/medical/record/user/health/event"
+      post: "/v1/medical/record/user/health/event/info"
       body: "*"
     };
   }
   //更新卫生事件数据
   rpc UpdateTMedicalRecordUserHealthEvent(UpdateTMedicalRecordUserHealthEventRequest) returns (UpdateTMedicalRecordUserHealthEventResponse) {
     option (google.api.http) = {
-      put: "/v1/medical/record/user/health/event"
+      put: "/v1/medical/record/user/health/event/info"
       body: "*"
     };
   }

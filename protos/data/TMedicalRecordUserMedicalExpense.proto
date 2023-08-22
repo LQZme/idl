@@ -13,20 +13,20 @@ service MedicalRecordUserMedicalExpenseService {
   //通过主键id获取医疗费用记录数据
   rpc GetTMedicalRecordUserMedicalExpense(GetTMedicalRecordUserMedicalExpenseRequest) returns (TMedicalRecordUserMedicalExpense) {
     option (google.api.http) = {
-      get: "/v1/medical/record/user/expense/{id}"
+      get: "/v1/medical/record/user/expense/info/{id}"
     };
   }
   //添加医疗费用记录数据
   rpc CreateTMedicalRecordUserMedicalExpense(CreateTMedicalRecordUserMedicalExpenseRequest) returns (CreateTMedicalRecordUserMedicalExpenseResponse) {
     option (google.api.http) = {
-      post: "/v1/medical/record/user/expense/{id}"
+      post: "/v1/medical/record/user/expense/info"
       body: "*"
     };
   }
   //更新医疗费用记录数据
   rpc UpdateTMedicalRecordUserMedicalExpense(UpdateTMedicalRecordUserMedicalExpenseRequest) returns (UpdateTMedicalRecordUserMedicalExpenseResponse) {
     option (google.api.http) = {
-      put: "/v1/medical/record/user/expense/{id}"
+      put: "/v1/medical/record/user/expense/info"
       body: "*"
     };
   }

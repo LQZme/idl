@@ -18,14 +18,14 @@ service MedicalRecordExamineService {
   //添加检验记录数据
   rpc CreateTMedicalRecordExamine(CreateTMedicalRecordExamineRequest) returns (CreateTMedicalRecordExamineResponse) {
     option (google.api.http) = {
-      post: "/v1/medical/record/examine"
+      post: "/v1/medical/record/examine/info"
       body: "*"
     };
   };
   //更新检验记录数据
   rpc UpdateTMedicalRecordExamine(UpdateTMedicalRecordExamineRequest) returns (UpdateTMedicalRecordExamineResponse) {
     option (google.api.http) = {
-      put: "/v1/medical/record/examine"
+      put: "/v1/medical/record/examine/info"
       body: "*"
     };
   };
