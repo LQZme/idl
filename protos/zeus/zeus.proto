@@ -25,15 +25,13 @@ service ZeusService {
   // 获取证型结果
   rpc GetDiseaseInfo(GetDiseaseInfoRequest) returns(GetDiseaseInfoResponse){
     option (google.api.http) = {
-      post: "/v1/zeus/disease_info"
-      body: "*"
+      get: "/v1/zeus/disease_info"
     };
   };
   // 获取治疗方案
   rpc GetTreatmentPlan(GetTreatmentPlanRequest) returns(GetTreatmentPlanResponse){
     option (google.api.http) = {
-      post: "/v1/zeus/treatment_plan"
-      body: "*"
+      get: "/v1/zeus/treatment_plan"
     };
   };
 }
@@ -52,7 +50,7 @@ message ConsultationListResponse {
   string disease_name = 1; // 病/症名称
   string disease_code = 2; // 病/症编码
   string disease_type = 3; // 病/症类型 B-病 Z-症
-  repeated DiseaseOptionInfo diseaseOptionInfo = 4; // 选项信息列表
+  repeated DiseaseOptionInfo disease_option_info = 4; // 选项信息列表
 }
 
 
@@ -100,8 +98,11 @@ message GetTreatmentPlanRequest {
   string syndrome_code = 4[(validate.rules).string.ignore_empty = true]; // 证候编码
 }
 
-
 message GetTreatmentPlanResponse {
+  repeated TreatmentPlan data = 1; // 治疗方案列表
+}
+
+message TreatmentPlan {
   GranularPrescriptionInfo granularPrescriptionInfo = 1; // 颗粒处方信息
   string tea_substitute = 2; // 代茶饮
   string medicated_food = 3; // 药膳
