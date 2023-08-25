@@ -27,10 +27,8 @@ type ZeusServiceClient interface {
 	GetDiseaseList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DiseaseListResponse, error)
 	// 获取问诊列表
 	GetConsultationList(ctx context.Context, in *Disease, opts ...grpc.CallOption) (*ConsultationListResponse, error)
-	// 获取证型结果
-	GetDiseaseInfo(ctx context.Context, in *GetDiseaseInfoRequest, opts ...grpc.CallOption) (*GetDiseaseInfoResponse, error)
-	// 获取治疗方案
-	GetTreatmentPlan(ctx context.Context, in *GetTreatmentPlanRequest, opts ...grpc.CallOption) (*GetTreatmentPlanResponse, error)
+	// 获取证型结果及治疗方案
+	GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 }
 
 type zeusServiceClient struct {
@@ -59,18 +57,9 @@ func (c *zeusServiceClient) GetConsultationList(ctx context.Context, in *Disease
 	return out, nil
 }
 
-func (c *zeusServiceClient) GetDiseaseInfo(ctx context.Context, in *GetDiseaseInfoRequest, opts ...grpc.CallOption) (*GetDiseaseInfoResponse, error) {
-	out := new(GetDiseaseInfoResponse)
-	err := c.cc.Invoke(ctx, "/zeus.ZeusService/GetDiseaseInfo", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *zeusServiceClient) GetTreatmentPlan(ctx context.Context, in *GetTreatmentPlanRequest, opts ...grpc.CallOption) (*GetTreatmentPlanResponse, error) {
-	out := new(GetTreatmentPlanResponse)
-	err := c.cc.Invoke(ctx, "/zeus.ZeusService/GetTreatmentPlan", in, out, opts...)
+func (c *zeusServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
+	out := new(GetDiseaseInfoAndTreatmentPlanResponse)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/GetDiseaseInfoAndTreatmentPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -85,10 +74,8 @@ type ZeusServiceServer interface {
 	GetDiseaseList(context.Context, *emptypb.Empty) (*DiseaseListResponse, error)
 	// 获取问诊列表
 	GetConsultationList(context.Context, *Disease) (*ConsultationListResponse, error)
-	// 获取证型结果
-	GetDiseaseInfo(context.Context, *GetDiseaseInfoRequest) (*GetDiseaseInfoResponse, error)
-	// 获取治疗方案
-	GetTreatmentPlan(context.Context, *GetTreatmentPlanRequest) (*GetTreatmentPlanResponse, error)
+	// 获取证型结果及治疗方案
+	GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 	mustEmbedUnimplementedZeusServiceServer()
 }
 
@@ -102,11 +89,8 @@ func (UnimplementedZeusServiceServer) GetDiseaseList(context.Context, *emptypb.E
 func (UnimplementedZeusServiceServer) GetConsultationList(context.Context, *Disease) (*ConsultationListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConsultationList not implemented")
 }
-func (UnimplementedZeusServiceServer) GetDiseaseInfo(context.Context, *GetDiseaseInfoRequest) (*GetDiseaseInfoResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfo not implemented")
-}
-func (UnimplementedZeusServiceServer) GetTreatmentPlan(context.Context, *GetTreatmentPlanRequest) (*GetTreatmentPlanResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetTreatmentPlan not implemented")
+func (UnimplementedZeusServiceServer) GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfoAndTreatmentPlan not implemented")
 }
 func (UnimplementedZeusServiceServer) mustEmbedUnimplementedZeusServiceServer() {}
 
@@ -157,38 +141,20 @@ func _ZeusService_GetConsultationList_Handler(srv interface{}, ctx context.Conte
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ZeusService_GetDiseaseInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetDiseaseInfoRequest)
+func _ZeusService_GetDiseaseInfoAndTreatmentPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetDiseaseInfoAndTreatmentPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ZeusServiceServer).GetDiseaseInfo(ctx, in)
+		return srv.(ZeusServiceServer).GetDiseaseInfoAndTreatmentPlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.ZeusService/GetDiseaseInfo",
+		FullMethod: "/zeus.ZeusService/GetDiseaseInfoAndTreatmentPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ZeusServiceServer).GetDiseaseInfo(ctx, req.(*GetDiseaseInfoRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ZeusService_GetTreatmentPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetTreatmentPlanRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ZeusServiceServer).GetTreatmentPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.ZeusService/GetTreatmentPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ZeusServiceServer).GetTreatmentPlan(ctx, req.(*GetTreatmentPlanRequest))
+		return srv.(ZeusServiceServer).GetDiseaseInfoAndTreatmentPlan(ctx, req.(*GetDiseaseInfoAndTreatmentPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -209,12 +175,8 @@ var ZeusService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _ZeusService_GetConsultationList_Handler,
 		},
 		{
-			MethodName: "GetDiseaseInfo",
-			Handler:    _ZeusService_GetDiseaseInfo_Handler,
-		},
-		{
-			MethodName: "GetTreatmentPlan",
-			Handler:    _ZeusService_GetTreatmentPlan_Handler,
+			MethodName: "GetDiseaseInfoAndTreatmentPlan",
+			Handler:    _ZeusService_GetDiseaseInfoAndTreatmentPlan_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

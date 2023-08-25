@@ -5530,8 +5530,8 @@ public final class ZeusOuterClass {
 
   }
 
-  public interface GetDiseaseInfoRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.GetDiseaseInfoRequest)
+  public interface GetDiseaseInfoAndTreatmentPlanRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.GetDiseaseInfoAndTreatmentPlanRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -5616,18 +5616,18 @@ public final class ZeusOuterClass {
         getOptionCodeListBytes(int index);
   }
   /**
-   * Protobuf type {@code zeus.GetDiseaseInfoRequest}
+   * Protobuf type {@code zeus.GetDiseaseInfoAndTreatmentPlanRequest}
    */
-  public static final class GetDiseaseInfoRequest extends
+  public static final class GetDiseaseInfoAndTreatmentPlanRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.GetDiseaseInfoRequest)
-      GetDiseaseInfoRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:zeus.GetDiseaseInfoAndTreatmentPlanRequest)
+      GetDiseaseInfoAndTreatmentPlanRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GetDiseaseInfoRequest.newBuilder() to construct.
-    private GetDiseaseInfoRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use GetDiseaseInfoAndTreatmentPlanRequest.newBuilder() to construct.
+    private GetDiseaseInfoAndTreatmentPlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GetDiseaseInfoRequest() {
+    private GetDiseaseInfoAndTreatmentPlanRequest() {
       diseaseName_ = "";
       diseaseCode_ = "";
       optionCodeList_ =
@@ -5638,20 +5638,20 @@ public final class ZeusOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GetDiseaseInfoRequest();
+      return new GetDiseaseInfoAndTreatmentPlanRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoRequest_descriptor;
+      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoRequest_fieldAccessorTable
+      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.Builder.class);
+              zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.Builder.class);
     }
 
     public static final int DISEASE_NAME_FIELD_NUMBER = 1;
@@ -5857,10 +5857,10 @@ public final class ZeusOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest)) {
+      if (!(obj instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest)) {
         return super.equals(obj);
       }
-      zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest other = (zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest) obj;
+      zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest other = (zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest) obj;
 
       if (!getDiseaseName()
           .equals(other.getDiseaseName())) return false;
@@ -5892,44 +5892,44 @@ public final class ZeusOuterClass {
       return hash;
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(byte[] data)
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(java.io.InputStream input)
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5937,26 +5937,26 @@ public final class ZeusOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseDelimitedFrom(java.io.InputStream input)
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseDelimitedFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5969,7 +5969,7 @@ public final class ZeusOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest prototype) {
+    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -5985,26 +5985,26 @@ public final class ZeusOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.GetDiseaseInfoRequest}
+     * Protobuf type {@code zeus.GetDiseaseInfoAndTreatmentPlanRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.GetDiseaseInfoRequest)
-        zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:zeus.GetDiseaseInfoAndTreatmentPlanRequest)
+        zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoRequest_descriptor;
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoRequest_fieldAccessorTable
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.Builder.class);
+                zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.Builder.class);
       }
 
-      // Construct using zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.newBuilder()
+      // Construct using zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.newBuilder()
       private Builder() {
 
       }
@@ -6028,17 +6028,17 @@ public final class ZeusOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoRequest_descriptor;
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_descriptor;
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest getDefaultInstanceForType() {
-        return zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.getDefaultInstance();
+      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest getDefaultInstanceForType() {
+        return zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest build() {
-        zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest result = buildPartial();
+      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest build() {
+        zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -6046,14 +6046,14 @@ public final class ZeusOuterClass {
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest buildPartial() {
-        zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest result = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest(this);
+      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest buildPartial() {
+        zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest result = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest result) {
+      private void buildPartial0(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.diseaseName_ = diseaseName_;
@@ -6101,16 +6101,16 @@ public final class ZeusOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest) {
-          return mergeFrom((zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest)other);
+        if (other instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest) {
+          return mergeFrom((zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest other) {
-        if (other == zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest other) {
+        if (other == zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.getDefaultInstance()) return this;
         if (!other.getDiseaseName().isEmpty()) {
           diseaseName_ = other.diseaseName_;
           bitField0_ |= 0x00000001;
@@ -6533,23 +6533,23 @@ public final class ZeusOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.GetDiseaseInfoRequest)
+      // @@protoc_insertion_point(builder_scope:zeus.GetDiseaseInfoAndTreatmentPlanRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.GetDiseaseInfoRequest)
-    private static final zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:zeus.GetDiseaseInfoAndTreatmentPlanRequest)
+    private static final zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest();
+      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest();
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest getDefaultInstance() {
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GetDiseaseInfoRequest>
-        PARSER = new com.google.protobuf.AbstractParser<GetDiseaseInfoRequest>() {
+    private static final com.google.protobuf.Parser<GetDiseaseInfoAndTreatmentPlanRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetDiseaseInfoAndTreatmentPlanRequest>() {
       @java.lang.Override
-      public GetDiseaseInfoRequest parsePartialFrom(
+      public GetDiseaseInfoAndTreatmentPlanRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -6568,63 +6568,63 @@ public final class ZeusOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<GetDiseaseInfoRequest> parser() {
+    public static com.google.protobuf.Parser<GetDiseaseInfoAndTreatmentPlanRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GetDiseaseInfoRequest> getParserForType() {
+    public com.google.protobuf.Parser<GetDiseaseInfoAndTreatmentPlanRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest getDefaultInstanceForType() {
+    public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface GetDiseaseInfoResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.GetDiseaseInfoResponse)
+  public interface GetDiseaseInfoAndTreatmentPlanResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.GetDiseaseInfoAndTreatmentPlanResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
-    java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfo> 
+    java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan> 
         getDataList();
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
-    zeus.zeus.ZeusOuterClass.DiseaseInfo getData(int index);
+    zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan getData(int index);
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
     int getDataCount();
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
-    java.util.List<? extends zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder> 
+    java.util.List<? extends zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder> 
         getDataOrBuilderList();
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
-    zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder getDataOrBuilder(
+    zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder getDataOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code zeus.GetDiseaseInfoResponse}
+   * Protobuf type {@code zeus.GetDiseaseInfoAndTreatmentPlanResponse}
    */
-  public static final class GetDiseaseInfoResponse extends
+  public static final class GetDiseaseInfoAndTreatmentPlanResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.GetDiseaseInfoResponse)
-      GetDiseaseInfoResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:zeus.GetDiseaseInfoAndTreatmentPlanResponse)
+      GetDiseaseInfoAndTreatmentPlanResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GetDiseaseInfoResponse.newBuilder() to construct.
-    private GetDiseaseInfoResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use GetDiseaseInfoAndTreatmentPlanResponse.newBuilder() to construct.
+    private GetDiseaseInfoAndTreatmentPlanResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GetDiseaseInfoResponse() {
+    private GetDiseaseInfoAndTreatmentPlanResponse() {
       data_ = java.util.Collections.emptyList();
     }
 
@@ -6632,59 +6632,59 @@ public final class ZeusOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GetDiseaseInfoResponse();
+      return new GetDiseaseInfoAndTreatmentPlanResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoResponse_descriptor;
+      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoResponse_fieldAccessorTable
+      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.Builder.class);
+              zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.Builder.class);
     }
 
     public static final int DATA_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfo> data_;
+    private java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan> data_;
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfo> getDataList() {
+    public java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan> getDataList() {
       return data_;
     }
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder> 
+    public java.util.List<? extends zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder> 
         getDataOrBuilderList() {
       return data_;
     }
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
     @java.lang.Override
     public int getDataCount() {
       return data_.size();
     }
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
     @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.DiseaseInfo getData(int index) {
+    public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan getData(int index) {
       return data_.get(index);
     }
     /**
-     * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+     * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
      */
     @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder getDataOrBuilder(
+    public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder getDataOrBuilder(
         int index) {
       return data_.get(index);
     }
@@ -6729,10 +6729,10 @@ public final class ZeusOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse)) {
+      if (!(obj instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse)) {
         return super.equals(obj);
       }
-      zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse other = (zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse) obj;
+      zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse other = (zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse) obj;
 
       if (!getDataList()
           .equals(other.getDataList())) return false;
@@ -6756,44 +6756,44 @@ public final class ZeusOuterClass {
       return hash;
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(byte[] data)
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(java.io.InputStream input)
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -6801,26 +6801,26 @@ public final class ZeusOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseDelimitedFrom(java.io.InputStream input)
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseDelimitedFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse parseFrom(
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -6833,7 +6833,7 @@ public final class ZeusOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse prototype) {
+    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -6849,26 +6849,26 @@ public final class ZeusOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.GetDiseaseInfoResponse}
+     * Protobuf type {@code zeus.GetDiseaseInfoAndTreatmentPlanResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.GetDiseaseInfoResponse)
-        zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:zeus.GetDiseaseInfoAndTreatmentPlanResponse)
+        zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoResponse_descriptor;
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoResponse_fieldAccessorTable
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.Builder.class);
+                zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.class, zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.Builder.class);
       }
 
-      // Construct using zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.newBuilder()
+      // Construct using zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.newBuilder()
       private Builder() {
 
       }
@@ -6895,17 +6895,17 @@ public final class ZeusOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoResponse_descriptor;
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_descriptor;
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse getDefaultInstanceForType() {
-        return zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.getDefaultInstance();
+      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse getDefaultInstanceForType() {
+        return zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse build() {
-        zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse result = buildPartial();
+      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse build() {
+        zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -6913,15 +6913,15 @@ public final class ZeusOuterClass {
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse buildPartial() {
-        zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse result = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse(this);
+      public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse buildPartial() {
+        zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse result = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse result) {
+      private void buildPartialRepeatedFields(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse result) {
         if (dataBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             data_ = java.util.Collections.unmodifiableList(data_);
@@ -6933,7 +6933,7 @@ public final class ZeusOuterClass {
         }
       }
 
-      private void buildPartial0(zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse result) {
+      private void buildPartial0(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -6971,16 +6971,16 @@ public final class ZeusOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse) {
-          return mergeFrom((zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse)other);
+        if (other instanceof zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse) {
+          return mergeFrom((zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse other) {
-        if (other == zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse other) {
+        if (other == zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.getDefaultInstance()) return this;
         if (dataBuilder_ == null) {
           if (!other.data_.isEmpty()) {
             if (data_.isEmpty()) {
@@ -7034,9 +7034,9 @@ public final class ZeusOuterClass {
                 done = true;
                 break;
               case 10: {
-                zeus.zeus.ZeusOuterClass.DiseaseInfo m =
+                zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan m =
                     input.readMessage(
-                        zeus.zeus.ZeusOuterClass.DiseaseInfo.parser(),
+                        zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.parser(),
                         extensionRegistry);
                 if (dataBuilder_ == null) {
                   ensureDataIsMutable();
@@ -7063,22 +7063,22 @@ public final class ZeusOuterClass {
       }
       private int bitField0_;
 
-      private java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfo> data_ =
+      private java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan> data_ =
         java.util.Collections.emptyList();
       private void ensureDataIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          data_ = new java.util.ArrayList<zeus.zeus.ZeusOuterClass.DiseaseInfo>(data_);
+          data_ = new java.util.ArrayList<zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan>(data_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.zeus.ZeusOuterClass.DiseaseInfo, zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder, zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder> dataBuilder_;
+          zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder> dataBuilder_;
 
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfo> getDataList() {
+      public java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan> getDataList() {
         if (dataBuilder_ == null) {
           return java.util.Collections.unmodifiableList(data_);
         } else {
@@ -7086,7 +7086,7 @@ public final class ZeusOuterClass {
         }
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public int getDataCount() {
         if (dataBuilder_ == null) {
@@ -7096,9 +7096,9 @@ public final class ZeusOuterClass {
         }
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public zeus.zeus.ZeusOuterClass.DiseaseInfo getData(int index) {
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan getData(int index) {
         if (dataBuilder_ == null) {
           return data_.get(index);
         } else {
@@ -7106,10 +7106,10 @@ public final class ZeusOuterClass {
         }
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder setData(
-          int index, zeus.zeus.ZeusOuterClass.DiseaseInfo value) {
+          int index, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan value) {
         if (dataBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7123,10 +7123,10 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder setData(
-          int index, zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder builderForValue) {
+          int index, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder builderForValue) {
         if (dataBuilder_ == null) {
           ensureDataIsMutable();
           data_.set(index, builderForValue.build());
@@ -7137,9 +7137,9 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public Builder addData(zeus.zeus.ZeusOuterClass.DiseaseInfo value) {
+      public Builder addData(zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan value) {
         if (dataBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7153,10 +7153,10 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder addData(
-          int index, zeus.zeus.ZeusOuterClass.DiseaseInfo value) {
+          int index, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan value) {
         if (dataBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7170,10 +7170,10 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder addData(
-          zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder builderForValue) {
+          zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder builderForValue) {
         if (dataBuilder_ == null) {
           ensureDataIsMutable();
           data_.add(builderForValue.build());
@@ -7184,10 +7184,10 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder addData(
-          int index, zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder builderForValue) {
+          int index, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder builderForValue) {
         if (dataBuilder_ == null) {
           ensureDataIsMutable();
           data_.add(index, builderForValue.build());
@@ -7198,10 +7198,10 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder addAllData(
-          java.lang.Iterable<? extends zeus.zeus.ZeusOuterClass.DiseaseInfo> values) {
+          java.lang.Iterable<? extends zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan> values) {
         if (dataBuilder_ == null) {
           ensureDataIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -7213,7 +7213,7 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder clearData() {
         if (dataBuilder_ == null) {
@@ -7226,7 +7226,7 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
       public Builder removeData(int index) {
         if (dataBuilder_ == null) {
@@ -7239,16 +7239,16 @@ public final class ZeusOuterClass {
         return this;
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder getDataBuilder(
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder getDataBuilder(
           int index) {
         return getDataFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder getDataOrBuilder(
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder getDataOrBuilder(
           int index) {
         if (dataBuilder_ == null) {
           return data_.get(index);  } else {
@@ -7256,9 +7256,9 @@ public final class ZeusOuterClass {
         }
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public java.util.List<? extends zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder> 
+      public java.util.List<? extends zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder> 
            getDataOrBuilderList() {
         if (dataBuilder_ != null) {
           return dataBuilder_.getMessageOrBuilderList();
@@ -7267,33 +7267,33 @@ public final class ZeusOuterClass {
         }
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder addDataBuilder() {
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder addDataBuilder() {
         return getDataFieldBuilder().addBuilder(
-            zeus.zeus.ZeusOuterClass.DiseaseInfo.getDefaultInstance());
+            zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.getDefaultInstance());
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder addDataBuilder(
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder addDataBuilder(
           int index) {
         return getDataFieldBuilder().addBuilder(
-            index, zeus.zeus.ZeusOuterClass.DiseaseInfo.getDefaultInstance());
+            index, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.getDefaultInstance());
       }
       /**
-       * <code>repeated .zeus.DiseaseInfo data = 1;</code>
+       * <code>repeated .zeus.DiseaseInfoAndTreatmentPlan data = 1;</code>
        */
-      public java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder> 
+      public java.util.List<zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder> 
            getDataBuilderList() {
         return getDataFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.zeus.ZeusOuterClass.DiseaseInfo, zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder, zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder> 
+          zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder> 
           getDataFieldBuilder() {
         if (dataBuilder_ == null) {
           dataBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              zeus.zeus.ZeusOuterClass.DiseaseInfo, zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder, zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder>(
+              zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder>(
                   data_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -7315,23 +7315,23 @@ public final class ZeusOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.GetDiseaseInfoResponse)
+      // @@protoc_insertion_point(builder_scope:zeus.GetDiseaseInfoAndTreatmentPlanResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.GetDiseaseInfoResponse)
-    private static final zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:zeus.GetDiseaseInfoAndTreatmentPlanResponse)
+    private static final zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse();
+      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse();
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse getDefaultInstance() {
+    public static zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GetDiseaseInfoResponse>
-        PARSER = new com.google.protobuf.AbstractParser<GetDiseaseInfoResponse>() {
+    private static final com.google.protobuf.Parser<GetDiseaseInfoAndTreatmentPlanResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetDiseaseInfoAndTreatmentPlanResponse>() {
       @java.lang.Override
-      public GetDiseaseInfoResponse parsePartialFrom(
+      public GetDiseaseInfoAndTreatmentPlanResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -7350,24 +7350,24 @@ public final class ZeusOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<GetDiseaseInfoResponse> parser() {
+    public static com.google.protobuf.Parser<GetDiseaseInfoAndTreatmentPlanResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GetDiseaseInfoResponse> getParserForType() {
+    public com.google.protobuf.Parser<GetDiseaseInfoAndTreatmentPlanResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse getDefaultInstanceForType() {
+    public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface DiseaseInfoOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.DiseaseInfo)
+  public interface DiseaseInfoAndTreatmentPlanOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.DiseaseInfoAndTreatmentPlan)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -7559,20 +7559,64 @@ public final class ZeusOuterClass {
      */
     com.google.protobuf.ByteString
         getReferenceFilesBytes();
+
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> 
+        getTreatmentPlansList();
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    zeus.zeus.ZeusOuterClass.TreatmentPlan getTreatmentPlans(int index);
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    int getTreatmentPlansCount();
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    java.util.List<? extends zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> 
+        getTreatmentPlansOrBuilderList();
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder getTreatmentPlansOrBuilder(
+        int index);
   }
   /**
-   * Protobuf type {@code zeus.DiseaseInfo}
+   * Protobuf type {@code zeus.DiseaseInfoAndTreatmentPlan}
    */
-  public static final class DiseaseInfo extends
+  public static final class DiseaseInfoAndTreatmentPlan extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.DiseaseInfo)
-      DiseaseInfoOrBuilder {
+      // @@protoc_insertion_point(message_implements:zeus.DiseaseInfoAndTreatmentPlan)
+      DiseaseInfoAndTreatmentPlanOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use DiseaseInfo.newBuilder() to construct.
-    private DiseaseInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use DiseaseInfoAndTreatmentPlan.newBuilder() to construct.
+    private DiseaseInfoAndTreatmentPlan(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private DiseaseInfo() {
+    private DiseaseInfoAndTreatmentPlan() {
       diseaseName_ = "";
       syndrome_ = "";
       diseaseCode_ = "";
@@ -7582,26 +7626,27 @@ public final class ZeusOuterClass {
       clinicalManifestation_ = "";
       therapeuticPrinciple_ = "";
       referenceFiles_ = "";
+      treatmentPlans_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new DiseaseInfo();
+      return new DiseaseInfoAndTreatmentPlan();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfo_descriptor;
+      return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfoAndTreatmentPlan_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfo_fieldAccessorTable
+      return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfoAndTreatmentPlan_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              zeus.zeus.ZeusOuterClass.DiseaseInfo.class, zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder.class);
+              zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.class, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder.class);
     }
 
     public static final int DISEASE_NAME_FIELD_NUMBER = 1;
@@ -8042,6 +8087,67 @@ public final class ZeusOuterClass {
       }
     }
 
+    public static final int TREATMENT_PLANS_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> treatmentPlans_;
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> getTreatmentPlansList() {
+      return treatmentPlans_;
+    }
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> 
+        getTreatmentPlansOrBuilderList() {
+      return treatmentPlans_;
+    }
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    @java.lang.Override
+    public int getTreatmentPlansCount() {
+      return treatmentPlans_.size();
+    }
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    @java.lang.Override
+    public zeus.zeus.ZeusOuterClass.TreatmentPlan getTreatmentPlans(int index) {
+      return treatmentPlans_.get(index);
+    }
+    /**
+     * <pre>
+     * 治疗方案列表
+     * </pre>
+     *
+     * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
+     */
+    @java.lang.Override
+    public zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder getTreatmentPlansOrBuilder(
+        int index) {
+      return treatmentPlans_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -8086,6 +8192,9 @@ public final class ZeusOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(referenceFiles_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, referenceFiles_);
       }
+      for (int i = 0; i < treatmentPlans_.size(); i++) {
+        output.writeMessage(11, treatmentPlans_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -8126,6 +8235,10 @@ public final class ZeusOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(referenceFiles_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, referenceFiles_);
       }
+      for (int i = 0; i < treatmentPlans_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, treatmentPlans_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -8136,10 +8249,10 @@ public final class ZeusOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof zeus.zeus.ZeusOuterClass.DiseaseInfo)) {
+      if (!(obj instanceof zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan)) {
         return super.equals(obj);
       }
-      zeus.zeus.ZeusOuterClass.DiseaseInfo other = (zeus.zeus.ZeusOuterClass.DiseaseInfo) obj;
+      zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan other = (zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan) obj;
 
       if (!getDiseaseName()
           .equals(other.getDiseaseName())) return false;
@@ -8161,6 +8274,8 @@ public final class ZeusOuterClass {
           .equals(other.getTherapeuticPrinciple())) return false;
       if (!getReferenceFiles()
           .equals(other.getReferenceFiles())) return false;
+      if (!getTreatmentPlansList()
+          .equals(other.getTreatmentPlansList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8193,49 +8308,53 @@ public final class ZeusOuterClass {
       hash = (53 * hash) + getTherapeuticPrinciple().hashCode();
       hash = (37 * hash) + REFERENCE_FILES_FIELD_NUMBER;
       hash = (53 * hash) + getReferenceFiles().hashCode();
+      if (getTreatmentPlansCount() > 0) {
+        hash = (37 * hash) + TREATMENT_PLANS_FIELD_NUMBER;
+        hash = (53 * hash) + getTreatmentPlansList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(byte[] data)
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(java.io.InputStream input)
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8243,26 +8362,26 @@ public final class ZeusOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseDelimitedFrom(java.io.InputStream input)
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseDelimitedFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo parseFrom(
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8275,7 +8394,7 @@ public final class ZeusOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.DiseaseInfo prototype) {
+    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -8291,26 +8410,26 @@ public final class ZeusOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.DiseaseInfo}
+     * Protobuf type {@code zeus.DiseaseInfoAndTreatmentPlan}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.DiseaseInfo)
-        zeus.zeus.ZeusOuterClass.DiseaseInfoOrBuilder {
+        // @@protoc_insertion_point(builder_implements:zeus.DiseaseInfoAndTreatmentPlan)
+        zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlanOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfo_descriptor;
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfoAndTreatmentPlan_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfo_fieldAccessorTable
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfoAndTreatmentPlan_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                zeus.zeus.ZeusOuterClass.DiseaseInfo.class, zeus.zeus.ZeusOuterClass.DiseaseInfo.Builder.class);
+                zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.class, zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.Builder.class);
       }
 
-      // Construct using zeus.zeus.ZeusOuterClass.DiseaseInfo.newBuilder()
+      // Construct using zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.newBuilder()
       private Builder() {
 
       }
@@ -8334,23 +8453,30 @@ public final class ZeusOuterClass {
         clinicalManifestation_ = "";
         therapeuticPrinciple_ = "";
         referenceFiles_ = "";
+        if (treatmentPlansBuilder_ == null) {
+          treatmentPlans_ = java.util.Collections.emptyList();
+        } else {
+          treatmentPlans_ = null;
+          treatmentPlansBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000400);
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfo_descriptor;
+        return zeus.zeus.ZeusOuterClass.internal_static_zeus_DiseaseInfoAndTreatmentPlan_descriptor;
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.DiseaseInfo getDefaultInstanceForType() {
-        return zeus.zeus.ZeusOuterClass.DiseaseInfo.getDefaultInstance();
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan getDefaultInstanceForType() {
+        return zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.getDefaultInstance();
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.DiseaseInfo build() {
-        zeus.zeus.ZeusOuterClass.DiseaseInfo result = buildPartial();
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan build() {
+        zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -8358,14 +8484,27 @@ public final class ZeusOuterClass {
       }
 
       @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.DiseaseInfo buildPartial() {
-        zeus.zeus.ZeusOuterClass.DiseaseInfo result = new zeus.zeus.ZeusOuterClass.DiseaseInfo(this);
+      public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan buildPartial() {
+        zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan result = new zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(zeus.zeus.ZeusOuterClass.DiseaseInfo result) {
+      private void buildPartialRepeatedFields(zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan result) {
+        if (treatmentPlansBuilder_ == null) {
+          if (((bitField0_ & 0x00000400) != 0)) {
+            treatmentPlans_ = java.util.Collections.unmodifiableList(treatmentPlans_);
+            bitField0_ = (bitField0_ & ~0x00000400);
+          }
+          result.treatmentPlans_ = treatmentPlans_;
+        } else {
+          result.treatmentPlans_ = treatmentPlansBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.diseaseName_ = diseaseName_;
@@ -8433,16 +8572,16 @@ public final class ZeusOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.zeus.ZeusOuterClass.DiseaseInfo) {
-          return mergeFrom((zeus.zeus.ZeusOuterClass.DiseaseInfo)other);
+        if (other instanceof zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan) {
+          return mergeFrom((zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.DiseaseInfo other) {
-        if (other == zeus.zeus.ZeusOuterClass.DiseaseInfo.getDefaultInstance()) return this;
+      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan other) {
+        if (other == zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan.getDefaultInstance()) return this;
         if (!other.getDiseaseName().isEmpty()) {
           diseaseName_ = other.diseaseName_;
           bitField0_ |= 0x00000001;
@@ -8490,6 +8629,32 @@ public final class ZeusOuterClass {
           referenceFiles_ = other.referenceFiles_;
           bitField0_ |= 0x00000200;
           onChanged();
+        }
+        if (treatmentPlansBuilder_ == null) {
+          if (!other.treatmentPlans_.isEmpty()) {
+            if (treatmentPlans_.isEmpty()) {
+              treatmentPlans_ = other.treatmentPlans_;
+              bitField0_ = (bitField0_ & ~0x00000400);
+            } else {
+              ensureTreatmentPlansIsMutable();
+              treatmentPlans_.addAll(other.treatmentPlans_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.treatmentPlans_.isEmpty()) {
+            if (treatmentPlansBuilder_.isEmpty()) {
+              treatmentPlansBuilder_.dispose();
+              treatmentPlansBuilder_ = null;
+              treatmentPlans_ = other.treatmentPlans_;
+              bitField0_ = (bitField0_ & ~0x00000400);
+              treatmentPlansBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getTreatmentPlansFieldBuilder() : null;
+            } else {
+              treatmentPlansBuilder_.addAllMessages(other.treatmentPlans_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -8567,6 +8732,19 @@ public final class ZeusOuterClass {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                zeus.zeus.ZeusOuterClass.TreatmentPlan m =
+                    input.readMessage(
+                        zeus.zeus.ZeusOuterClass.TreatmentPlan.parser(),
+                        extensionRegistry);
+                if (treatmentPlansBuilder_ == null) {
+                  ensureTreatmentPlansIsMutable();
+                  treatmentPlans_.add(m);
+                } else {
+                  treatmentPlansBuilder_.addMessage(m);
+                }
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9455,1753 +9633,31 @@ public final class ZeusOuterClass {
         onChanged();
         return this;
       }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
 
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:zeus.DiseaseInfo)
-    }
-
-    // @@protoc_insertion_point(class_scope:zeus.DiseaseInfo)
-    private static final zeus.zeus.ZeusOuterClass.DiseaseInfo DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.DiseaseInfo();
-    }
-
-    public static zeus.zeus.ZeusOuterClass.DiseaseInfo getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<DiseaseInfo>
-        PARSER = new com.google.protobuf.AbstractParser<DiseaseInfo>() {
-      @java.lang.Override
-      public DiseaseInfo parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<DiseaseInfo> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<DiseaseInfo> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.DiseaseInfo getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface GetTreatmentPlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.GetTreatmentPlanRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 病/症名称
-     * </pre>
-     *
-     * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-     * @return The diseaseName.
-     */
-    java.lang.String getDiseaseName();
-    /**
-     * <pre>
-     * 病/症名称
-     * </pre>
-     *
-     * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-     * @return The bytes for diseaseName.
-     */
-    com.google.protobuf.ByteString
-        getDiseaseNameBytes();
-
-    /**
-     * <pre>
-     * 证候
-     * </pre>
-     *
-     * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-     * @return The syndrome.
-     */
-    java.lang.String getSyndrome();
-    /**
-     * <pre>
-     * 证候
-     * </pre>
-     *
-     * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-     * @return The bytes for syndrome.
-     */
-    com.google.protobuf.ByteString
-        getSyndromeBytes();
-
-    /**
-     * <pre>
-     * 病/症编码
-     * </pre>
-     *
-     * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-     * @return The diseaseCode.
-     */
-    java.lang.String getDiseaseCode();
-    /**
-     * <pre>
-     * 病/症编码
-     * </pre>
-     *
-     * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-     * @return The bytes for diseaseCode.
-     */
-    com.google.protobuf.ByteString
-        getDiseaseCodeBytes();
-
-    /**
-     * <pre>
-     * 证候编码
-     * </pre>
-     *
-     * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-     * @return The syndromeCode.
-     */
-    java.lang.String getSyndromeCode();
-    /**
-     * <pre>
-     * 证候编码
-     * </pre>
-     *
-     * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-     * @return The bytes for syndromeCode.
-     */
-    com.google.protobuf.ByteString
-        getSyndromeCodeBytes();
-  }
-  /**
-   * Protobuf type {@code zeus.GetTreatmentPlanRequest}
-   */
-  public static final class GetTreatmentPlanRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.GetTreatmentPlanRequest)
-      GetTreatmentPlanRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use GetTreatmentPlanRequest.newBuilder() to construct.
-    private GetTreatmentPlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private GetTreatmentPlanRequest() {
-      diseaseName_ = "";
-      syndrome_ = "";
-      diseaseCode_ = "";
-      syndromeCode_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new GetTreatmentPlanRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.class, zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.Builder.class);
-    }
-
-    public static final int DISEASE_NAME_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object diseaseName_ = "";
-    /**
-     * <pre>
-     * 病/症名称
-     * </pre>
-     *
-     * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-     * @return The diseaseName.
-     */
-    @java.lang.Override
-    public java.lang.String getDiseaseName() {
-      java.lang.Object ref = diseaseName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        diseaseName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 病/症名称
-     * </pre>
-     *
-     * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-     * @return The bytes for diseaseName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDiseaseNameBytes() {
-      java.lang.Object ref = diseaseName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        diseaseName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int SYNDROME_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object syndrome_ = "";
-    /**
-     * <pre>
-     * 证候
-     * </pre>
-     *
-     * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-     * @return The syndrome.
-     */
-    @java.lang.Override
-    public java.lang.String getSyndrome() {
-      java.lang.Object ref = syndrome_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        syndrome_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 证候
-     * </pre>
-     *
-     * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-     * @return The bytes for syndrome.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSyndromeBytes() {
-      java.lang.Object ref = syndrome_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        syndrome_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int DISEASE_CODE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object diseaseCode_ = "";
-    /**
-     * <pre>
-     * 病/症编码
-     * </pre>
-     *
-     * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-     * @return The diseaseCode.
-     */
-    @java.lang.Override
-    public java.lang.String getDiseaseCode() {
-      java.lang.Object ref = diseaseCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        diseaseCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 病/症编码
-     * </pre>
-     *
-     * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-     * @return The bytes for diseaseCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDiseaseCodeBytes() {
-      java.lang.Object ref = diseaseCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        diseaseCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int SYNDROME_CODE_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object syndromeCode_ = "";
-    /**
-     * <pre>
-     * 证候编码
-     * </pre>
-     *
-     * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-     * @return The syndromeCode.
-     */
-    @java.lang.Override
-    public java.lang.String getSyndromeCode() {
-      java.lang.Object ref = syndromeCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        syndromeCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 证候编码
-     * </pre>
-     *
-     * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-     * @return The bytes for syndromeCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSyndromeCodeBytes() {
-      java.lang.Object ref = syndromeCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        syndromeCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, diseaseName_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, syndrome_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, diseaseCode_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, syndromeCode_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, diseaseName_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, syndrome_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, diseaseCode_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, syndromeCode_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest)) {
-        return super.equals(obj);
-      }
-      zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest other = (zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest) obj;
-
-      if (!getDiseaseName()
-          .equals(other.getDiseaseName())) return false;
-      if (!getSyndrome()
-          .equals(other.getSyndrome())) return false;
-      if (!getDiseaseCode()
-          .equals(other.getDiseaseCode())) return false;
-      if (!getSyndromeCode()
-          .equals(other.getSyndromeCode())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + DISEASE_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getDiseaseName().hashCode();
-      hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
-      hash = (53 * hash) + getSyndrome().hashCode();
-      hash = (37 * hash) + DISEASE_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getDiseaseCode().hashCode();
-      hash = (37 * hash) + SYNDROME_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getSyndromeCode().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code zeus.GetTreatmentPlanRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.GetTreatmentPlanRequest)
-        zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.class, zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.Builder.class);
-      }
-
-      // Construct using zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        diseaseName_ = "";
-        syndrome_ = "";
-        diseaseCode_ = "";
-        syndromeCode_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest getDefaultInstanceForType() {
-        return zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest build() {
-        zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest buildPartial() {
-        zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest result = new zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.diseaseName_ = diseaseName_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.syndrome_ = syndrome_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.diseaseCode_ = diseaseCode_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.syndromeCode_ = syndromeCode_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest) {
-          return mergeFrom((zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest other) {
-        if (other == zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.getDefaultInstance()) return this;
-        if (!other.getDiseaseName().isEmpty()) {
-          diseaseName_ = other.diseaseName_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getSyndrome().isEmpty()) {
-          syndrome_ = other.syndrome_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        if (!other.getDiseaseCode().isEmpty()) {
-          diseaseCode_ = other.diseaseCode_;
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        if (!other.getSyndromeCode().isEmpty()) {
-          syndromeCode_ = other.syndromeCode_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                diseaseName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              case 18: {
-                syndrome_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                diseaseCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
-              case 34: {
-                syndromeCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.lang.Object diseaseName_ = "";
-      /**
-       * <pre>
-       * 病/症名称
-       * </pre>
-       *
-       * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-       * @return The diseaseName.
-       */
-      public java.lang.String getDiseaseName() {
-        java.lang.Object ref = diseaseName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          diseaseName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 病/症名称
-       * </pre>
-       *
-       * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-       * @return The bytes for diseaseName.
-       */
-      public com.google.protobuf.ByteString
-          getDiseaseNameBytes() {
-        java.lang.Object ref = diseaseName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          diseaseName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 病/症名称
-       * </pre>
-       *
-       * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-       * @param value The diseaseName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDiseaseName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        diseaseName_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 病/症名称
-       * </pre>
-       *
-       * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDiseaseName() {
-        diseaseName_ = getDefaultInstance().getDiseaseName();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 病/症名称
-       * </pre>
-       *
-       * <code>string disease_name = 1 [(.validate.rules) = { ... }</code>
-       * @param value The bytes for diseaseName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDiseaseNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        diseaseName_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object syndrome_ = "";
-      /**
-       * <pre>
-       * 证候
-       * </pre>
-       *
-       * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-       * @return The syndrome.
-       */
-      public java.lang.String getSyndrome() {
-        java.lang.Object ref = syndrome_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          syndrome_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 证候
-       * </pre>
-       *
-       * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-       * @return The bytes for syndrome.
-       */
-      public com.google.protobuf.ByteString
-          getSyndromeBytes() {
-        java.lang.Object ref = syndrome_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          syndrome_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 证候
-       * </pre>
-       *
-       * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-       * @param value The syndrome to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSyndrome(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        syndrome_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 证候
-       * </pre>
-       *
-       * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSyndrome() {
-        syndrome_ = getDefaultInstance().getSyndrome();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 证候
-       * </pre>
-       *
-       * <code>string syndrome = 2 [(.validate.rules) = { ... }</code>
-       * @param value The bytes for syndrome to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSyndromeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        syndrome_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object diseaseCode_ = "";
-      /**
-       * <pre>
-       * 病/症编码
-       * </pre>
-       *
-       * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-       * @return The diseaseCode.
-       */
-      public java.lang.String getDiseaseCode() {
-        java.lang.Object ref = diseaseCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          diseaseCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 病/症编码
-       * </pre>
-       *
-       * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-       * @return The bytes for diseaseCode.
-       */
-      public com.google.protobuf.ByteString
-          getDiseaseCodeBytes() {
-        java.lang.Object ref = diseaseCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          diseaseCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 病/症编码
-       * </pre>
-       *
-       * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-       * @param value The diseaseCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDiseaseCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        diseaseCode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 病/症编码
-       * </pre>
-       *
-       * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDiseaseCode() {
-        diseaseCode_ = getDefaultInstance().getDiseaseCode();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 病/症编码
-       * </pre>
-       *
-       * <code>string disease_code = 3 [(.validate.rules) = { ... }</code>
-       * @param value The bytes for diseaseCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDiseaseCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        diseaseCode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object syndromeCode_ = "";
-      /**
-       * <pre>
-       * 证候编码
-       * </pre>
-       *
-       * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-       * @return The syndromeCode.
-       */
-      public java.lang.String getSyndromeCode() {
-        java.lang.Object ref = syndromeCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          syndromeCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 证候编码
-       * </pre>
-       *
-       * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-       * @return The bytes for syndromeCode.
-       */
-      public com.google.protobuf.ByteString
-          getSyndromeCodeBytes() {
-        java.lang.Object ref = syndromeCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          syndromeCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 证候编码
-       * </pre>
-       *
-       * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-       * @param value The syndromeCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSyndromeCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        syndromeCode_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 证候编码
-       * </pre>
-       *
-       * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSyndromeCode() {
-        syndromeCode_ = getDefaultInstance().getSyndromeCode();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 证候编码
-       * </pre>
-       *
-       * <code>string syndrome_code = 4 [(.validate.rules) = { ... }</code>
-       * @param value The bytes for syndromeCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSyndromeCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        syndromeCode_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:zeus.GetTreatmentPlanRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:zeus.GetTreatmentPlanRequest)
-    private static final zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest();
-    }
-
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<GetTreatmentPlanRequest>
-        PARSER = new com.google.protobuf.AbstractParser<GetTreatmentPlanRequest>() {
-      @java.lang.Override
-      public GetTreatmentPlanRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<GetTreatmentPlanRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<GetTreatmentPlanRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface GetTreatmentPlanResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.GetTreatmentPlanResponse)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> 
-        getDataList();
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    zeus.zeus.ZeusOuterClass.TreatmentPlan getData(int index);
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    int getDataCount();
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    java.util.List<? extends zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> 
-        getDataOrBuilderList();
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder getDataOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code zeus.GetTreatmentPlanResponse}
-   */
-  public static final class GetTreatmentPlanResponse extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.GetTreatmentPlanResponse)
-      GetTreatmentPlanResponseOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use GetTreatmentPlanResponse.newBuilder() to construct.
-    private GetTreatmentPlanResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private GetTreatmentPlanResponse() {
-      data_ = java.util.Collections.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new GetTreatmentPlanResponse();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanResponse_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanResponse_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.class, zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.Builder.class);
-    }
-
-    public static final int DATA_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> data_;
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> getDataList() {
-      return data_;
-    }
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> 
-        getDataOrBuilderList() {
-      return data_;
-    }
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    @java.lang.Override
-    public int getDataCount() {
-      return data_.size();
-    }
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.TreatmentPlan getData(int index) {
-      return data_.get(index);
-    }
-    /**
-     * <pre>
-     * 治疗方案列表
-     * </pre>
-     *
-     * <code>repeated .zeus.TreatmentPlan data = 1;</code>
-     */
-    @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder getDataOrBuilder(
-        int index) {
-      return data_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      for (int i = 0; i < data_.size(); i++) {
-        output.writeMessage(1, data_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      for (int i = 0; i < data_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, data_.get(i));
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse)) {
-        return super.equals(obj);
-      }
-      zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse other = (zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse) obj;
-
-      if (!getDataList()
-          .equals(other.getDataList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (getDataCount() > 0) {
-        hash = (37 * hash) + DATA_FIELD_NUMBER;
-        hash = (53 * hash) + getDataList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code zeus.GetTreatmentPlanResponse}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.GetTreatmentPlanResponse)
-        zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponseOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanResponse_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanResponse_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.class, zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.Builder.class);
-      }
-
-      // Construct using zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        if (dataBuilder_ == null) {
-          data_ = java.util.Collections.emptyList();
-        } else {
-          data_ = null;
-          dataBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return zeus.zeus.ZeusOuterClass.internal_static_zeus_GetTreatmentPlanResponse_descriptor;
-      }
-
-      @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse getDefaultInstanceForType() {
-        return zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse build() {
-        zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse buildPartial() {
-        zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse result = new zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse result) {
-        if (dataBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            data_ = java.util.Collections.unmodifiableList(data_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.data_ = data_;
-        } else {
-          result.data_ = dataBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse result) {
-        int from_bitField0_ = bitField0_;
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse) {
-          return mergeFrom((zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse other) {
-        if (other == zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.getDefaultInstance()) return this;
-        if (dataBuilder_ == null) {
-          if (!other.data_.isEmpty()) {
-            if (data_.isEmpty()) {
-              data_ = other.data_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureDataIsMutable();
-              data_.addAll(other.data_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.data_.isEmpty()) {
-            if (dataBuilder_.isEmpty()) {
-              dataBuilder_.dispose();
-              dataBuilder_ = null;
-              data_ = other.data_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              dataBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getDataFieldBuilder() : null;
-            } else {
-              dataBuilder_.addAllMessages(other.data_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                zeus.zeus.ZeusOuterClass.TreatmentPlan m =
-                    input.readMessage(
-                        zeus.zeus.ZeusOuterClass.TreatmentPlan.parser(),
-                        extensionRegistry);
-                if (dataBuilder_ == null) {
-                  ensureDataIsMutable();
-                  data_.add(m);
-                } else {
-                  dataBuilder_.addMessage(m);
-                }
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> data_ =
+      private java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> treatmentPlans_ =
         java.util.Collections.emptyList();
-      private void ensureDataIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          data_ = new java.util.ArrayList<zeus.zeus.ZeusOuterClass.TreatmentPlan>(data_);
-          bitField0_ |= 0x00000001;
+      private void ensureTreatmentPlansIsMutable() {
+        if (!((bitField0_ & 0x00000400) != 0)) {
+          treatmentPlans_ = new java.util.ArrayList<zeus.zeus.ZeusOuterClass.TreatmentPlan>(treatmentPlans_);
+          bitField0_ |= 0x00000400;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.zeus.ZeusOuterClass.TreatmentPlan, zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder, zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> dataBuilder_;
+          zeus.zeus.ZeusOuterClass.TreatmentPlan, zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder, zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> treatmentPlansBuilder_;
 
       /**
        * <pre>
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> getDataList() {
-        if (dataBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(data_);
+      public java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan> getTreatmentPlansList() {
+        if (treatmentPlansBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(treatmentPlans_);
         } else {
-          return dataBuilder_.getMessageList();
+          return treatmentPlansBuilder_.getMessageList();
         }
       }
       /**
@@ -11209,13 +9665,13 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public int getDataCount() {
-        if (dataBuilder_ == null) {
-          return data_.size();
+      public int getTreatmentPlansCount() {
+        if (treatmentPlansBuilder_ == null) {
+          return treatmentPlans_.size();
         } else {
-          return dataBuilder_.getCount();
+          return treatmentPlansBuilder_.getCount();
         }
       }
       /**
@@ -11223,13 +9679,13 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public zeus.zeus.ZeusOuterClass.TreatmentPlan getData(int index) {
-        if (dataBuilder_ == null) {
-          return data_.get(index);
+      public zeus.zeus.ZeusOuterClass.TreatmentPlan getTreatmentPlans(int index) {
+        if (treatmentPlansBuilder_ == null) {
+          return treatmentPlans_.get(index);
         } else {
-          return dataBuilder_.getMessage(index);
+          return treatmentPlansBuilder_.getMessage(index);
         }
       }
       /**
@@ -11237,19 +9693,19 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder setData(
+      public Builder setTreatmentPlans(
           int index, zeus.zeus.ZeusOuterClass.TreatmentPlan value) {
-        if (dataBuilder_ == null) {
+        if (treatmentPlansBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureDataIsMutable();
-          data_.set(index, value);
+          ensureTreatmentPlansIsMutable();
+          treatmentPlans_.set(index, value);
           onChanged();
         } else {
-          dataBuilder_.setMessage(index, value);
+          treatmentPlansBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -11258,16 +9714,16 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder setData(
+      public Builder setTreatmentPlans(
           int index, zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder builderForValue) {
-        if (dataBuilder_ == null) {
-          ensureDataIsMutable();
-          data_.set(index, builderForValue.build());
+        if (treatmentPlansBuilder_ == null) {
+          ensureTreatmentPlansIsMutable();
+          treatmentPlans_.set(index, builderForValue.build());
           onChanged();
         } else {
-          dataBuilder_.setMessage(index, builderForValue.build());
+          treatmentPlansBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -11276,18 +9732,18 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder addData(zeus.zeus.ZeusOuterClass.TreatmentPlan value) {
-        if (dataBuilder_ == null) {
+      public Builder addTreatmentPlans(zeus.zeus.ZeusOuterClass.TreatmentPlan value) {
+        if (treatmentPlansBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureDataIsMutable();
-          data_.add(value);
+          ensureTreatmentPlansIsMutable();
+          treatmentPlans_.add(value);
           onChanged();
         } else {
-          dataBuilder_.addMessage(value);
+          treatmentPlansBuilder_.addMessage(value);
         }
         return this;
       }
@@ -11296,19 +9752,19 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder addData(
+      public Builder addTreatmentPlans(
           int index, zeus.zeus.ZeusOuterClass.TreatmentPlan value) {
-        if (dataBuilder_ == null) {
+        if (treatmentPlansBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureDataIsMutable();
-          data_.add(index, value);
+          ensureTreatmentPlansIsMutable();
+          treatmentPlans_.add(index, value);
           onChanged();
         } else {
-          dataBuilder_.addMessage(index, value);
+          treatmentPlansBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -11317,16 +9773,16 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder addData(
+      public Builder addTreatmentPlans(
           zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder builderForValue) {
-        if (dataBuilder_ == null) {
-          ensureDataIsMutable();
-          data_.add(builderForValue.build());
+        if (treatmentPlansBuilder_ == null) {
+          ensureTreatmentPlansIsMutable();
+          treatmentPlans_.add(builderForValue.build());
           onChanged();
         } else {
-          dataBuilder_.addMessage(builderForValue.build());
+          treatmentPlansBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -11335,16 +9791,16 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder addData(
+      public Builder addTreatmentPlans(
           int index, zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder builderForValue) {
-        if (dataBuilder_ == null) {
-          ensureDataIsMutable();
-          data_.add(index, builderForValue.build());
+        if (treatmentPlansBuilder_ == null) {
+          ensureTreatmentPlansIsMutable();
+          treatmentPlans_.add(index, builderForValue.build());
           onChanged();
         } else {
-          dataBuilder_.addMessage(index, builderForValue.build());
+          treatmentPlansBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -11353,17 +9809,17 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder addAllData(
+      public Builder addAllTreatmentPlans(
           java.lang.Iterable<? extends zeus.zeus.ZeusOuterClass.TreatmentPlan> values) {
-        if (dataBuilder_ == null) {
-          ensureDataIsMutable();
+        if (treatmentPlansBuilder_ == null) {
+          ensureTreatmentPlansIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, data_);
+              values, treatmentPlans_);
           onChanged();
         } else {
-          dataBuilder_.addAllMessages(values);
+          treatmentPlansBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -11372,15 +9828,15 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder clearData() {
-        if (dataBuilder_ == null) {
-          data_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+      public Builder clearTreatmentPlans() {
+        if (treatmentPlansBuilder_ == null) {
+          treatmentPlans_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000400);
           onChanged();
         } else {
-          dataBuilder_.clear();
+          treatmentPlansBuilder_.clear();
         }
         return this;
       }
@@ -11389,15 +9845,15 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public Builder removeData(int index) {
-        if (dataBuilder_ == null) {
-          ensureDataIsMutable();
-          data_.remove(index);
+      public Builder removeTreatmentPlans(int index) {
+        if (treatmentPlansBuilder_ == null) {
+          ensureTreatmentPlansIsMutable();
+          treatmentPlans_.remove(index);
           onChanged();
         } else {
-          dataBuilder_.remove(index);
+          treatmentPlansBuilder_.remove(index);
         }
         return this;
       }
@@ -11406,24 +9862,24 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder getDataBuilder(
+      public zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder getTreatmentPlansBuilder(
           int index) {
-        return getDataFieldBuilder().getBuilder(index);
+        return getTreatmentPlansFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder getDataOrBuilder(
+      public zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder getTreatmentPlansOrBuilder(
           int index) {
-        if (dataBuilder_ == null) {
-          return data_.get(index);  } else {
-          return dataBuilder_.getMessageOrBuilder(index);
+        if (treatmentPlansBuilder_ == null) {
+          return treatmentPlans_.get(index);  } else {
+          return treatmentPlansBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -11431,14 +9887,14 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
       public java.util.List<? extends zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> 
-           getDataOrBuilderList() {
-        if (dataBuilder_ != null) {
-          return dataBuilder_.getMessageOrBuilderList();
+           getTreatmentPlansOrBuilderList() {
+        if (treatmentPlansBuilder_ != null) {
+          return treatmentPlansBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(data_);
+          return java.util.Collections.unmodifiableList(treatmentPlans_);
         }
       }
       /**
@@ -11446,10 +9902,10 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder addDataBuilder() {
-        return getDataFieldBuilder().addBuilder(
+      public zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder addTreatmentPlansBuilder() {
+        return getTreatmentPlansFieldBuilder().addBuilder(
             zeus.zeus.ZeusOuterClass.TreatmentPlan.getDefaultInstance());
       }
       /**
@@ -11457,11 +9913,11 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
-      public zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder addDataBuilder(
+      public zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder addTreatmentPlansBuilder(
           int index) {
-        return getDataFieldBuilder().addBuilder(
+        return getTreatmentPlansFieldBuilder().addBuilder(
             index, zeus.zeus.ZeusOuterClass.TreatmentPlan.getDefaultInstance());
       }
       /**
@@ -11469,25 +9925,25 @@ public final class ZeusOuterClass {
        * 治疗方案列表
        * </pre>
        *
-       * <code>repeated .zeus.TreatmentPlan data = 1;</code>
+       * <code>repeated .zeus.TreatmentPlan treatment_plans = 11;</code>
        */
       public java.util.List<zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder> 
-           getDataBuilderList() {
-        return getDataFieldBuilder().getBuilderList();
+           getTreatmentPlansBuilderList() {
+        return getTreatmentPlansFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           zeus.zeus.ZeusOuterClass.TreatmentPlan, zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder, zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder> 
-          getDataFieldBuilder() {
-        if (dataBuilder_ == null) {
-          dataBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getTreatmentPlansFieldBuilder() {
+        if (treatmentPlansBuilder_ == null) {
+          treatmentPlansBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus.zeus.ZeusOuterClass.TreatmentPlan, zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder, zeus.zeus.ZeusOuterClass.TreatmentPlanOrBuilder>(
-                  data_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  treatmentPlans_,
+                  ((bitField0_ & 0x00000400) != 0),
                   getParentForChildren(),
                   isClean());
-          data_ = null;
+          treatmentPlans_ = null;
         }
-        return dataBuilder_;
+        return treatmentPlansBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -11502,23 +9958,23 @@ public final class ZeusOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.GetTreatmentPlanResponse)
+      // @@protoc_insertion_point(builder_scope:zeus.DiseaseInfoAndTreatmentPlan)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.GetTreatmentPlanResponse)
-    private static final zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:zeus.DiseaseInfoAndTreatmentPlan)
+    private static final zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse();
+      DEFAULT_INSTANCE = new zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan();
     }
 
-    public static zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse getDefaultInstance() {
+    public static zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GetTreatmentPlanResponse>
-        PARSER = new com.google.protobuf.AbstractParser<GetTreatmentPlanResponse>() {
+    private static final com.google.protobuf.Parser<DiseaseInfoAndTreatmentPlan>
+        PARSER = new com.google.protobuf.AbstractParser<DiseaseInfoAndTreatmentPlan>() {
       @java.lang.Override
-      public GetTreatmentPlanResponse parsePartialFrom(
+      public DiseaseInfoAndTreatmentPlan parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -11537,17 +9993,17 @@ public final class ZeusOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<GetTreatmentPlanResponse> parser() {
+    public static com.google.protobuf.Parser<DiseaseInfoAndTreatmentPlan> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GetTreatmentPlanResponse> getParserForType() {
+    public com.google.protobuf.Parser<DiseaseInfoAndTreatmentPlan> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse getDefaultInstanceForType() {
+    public zeus.zeus.ZeusOuterClass.DiseaseInfoAndTreatmentPlan getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -11562,7 +10018,7 @@ public final class ZeusOuterClass {
      * 颗粒处方信息
      * </pre>
      *
-     * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+     * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
      * @return Whether the granularPrescriptionInfo field is set.
      */
     boolean hasGranularPrescriptionInfo();
@@ -11571,7 +10027,7 @@ public final class ZeusOuterClass {
      * 颗粒处方信息
      * </pre>
      *
-     * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+     * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
      * @return The granularPrescriptionInfo.
      */
     zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo getGranularPrescriptionInfo();
@@ -11580,7 +10036,7 @@ public final class ZeusOuterClass {
      * 颗粒处方信息
      * </pre>
      *
-     * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+     * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
      */
     zeus.zeus.ZeusOuterClass.GranularPrescriptionInfoOrBuilder getGranularPrescriptionInfoOrBuilder();
 
@@ -11829,14 +10285,14 @@ public final class ZeusOuterClass {
               zeus.zeus.ZeusOuterClass.TreatmentPlan.class, zeus.zeus.ZeusOuterClass.TreatmentPlan.Builder.class);
     }
 
-    public static final int GRANULARPRESCRIPTIONINFO_FIELD_NUMBER = 1;
+    public static final int GRANULAR_PRESCRIPTION_INFO_FIELD_NUMBER = 1;
     private zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo granularPrescriptionInfo_;
     /**
      * <pre>
      * 颗粒处方信息
      * </pre>
      *
-     * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+     * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
      * @return Whether the granularPrescriptionInfo field is set.
      */
     @java.lang.Override
@@ -11848,7 +10304,7 @@ public final class ZeusOuterClass {
      * 颗粒处方信息
      * </pre>
      *
-     * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+     * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
      * @return The granularPrescriptionInfo.
      */
     @java.lang.Override
@@ -11860,7 +10316,7 @@ public final class ZeusOuterClass {
      * 颗粒处方信息
      * </pre>
      *
-     * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+     * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
      */
     @java.lang.Override
     public zeus.zeus.ZeusOuterClass.GranularPrescriptionInfoOrBuilder getGranularPrescriptionInfoOrBuilder() {
@@ -12479,7 +10935,7 @@ public final class ZeusOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       if (hasGranularPrescriptionInfo()) {
-        hash = (37 * hash) + GRANULARPRESCRIPTIONINFO_FIELD_NUMBER;
+        hash = (37 * hash) + GRANULAR_PRESCRIPTION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getGranularPrescriptionInfo().hashCode();
       }
       hash = (37 * hash) + TEA_SUBSTITUTE_FIELD_NUMBER;
@@ -12923,7 +11379,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        * @return Whether the granularPrescriptionInfo field is set.
        */
       public boolean hasGranularPrescriptionInfo() {
@@ -12934,7 +11390,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        * @return The granularPrescriptionInfo.
        */
       public zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo getGranularPrescriptionInfo() {
@@ -12949,7 +11405,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        */
       public Builder setGranularPrescriptionInfo(zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo value) {
         if (granularPrescriptionInfoBuilder_ == null) {
@@ -12969,7 +11425,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        */
       public Builder setGranularPrescriptionInfo(
           zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo.Builder builderForValue) {
@@ -12987,7 +11443,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        */
       public Builder mergeGranularPrescriptionInfo(zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo value) {
         if (granularPrescriptionInfoBuilder_ == null) {
@@ -13010,7 +11466,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        */
       public Builder clearGranularPrescriptionInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -13027,7 +11483,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        */
       public zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo.Builder getGranularPrescriptionInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -13039,7 +11495,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        */
       public zeus.zeus.ZeusOuterClass.GranularPrescriptionInfoOrBuilder getGranularPrescriptionInfoOrBuilder() {
         if (granularPrescriptionInfoBuilder_ != null) {
@@ -13054,7 +11510,7 @@ public final class ZeusOuterClass {
        * 颗粒处方信息
        * </pre>
        *
-       * <code>.zeus.GranularPrescriptionInfo granularPrescriptionInfo = 1;</code>
+       * <code>.zeus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo, zeus.zeus.ZeusOuterClass.GranularPrescriptionInfo.Builder, zeus.zeus.ZeusOuterClass.GranularPrescriptionInfoOrBuilder> 
@@ -16574,30 +15030,20 @@ public final class ZeusOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_DiseaseOptionInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_GetDiseaseInfoRequest_descriptor;
+    internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_GetDiseaseInfoRequest_fieldAccessorTable;
+      internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_GetDiseaseInfoResponse_descriptor;
+    internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_GetDiseaseInfoResponse_fieldAccessorTable;
+      internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_DiseaseInfo_descriptor;
+    internal_static_zeus_DiseaseInfoAndTreatmentPlan_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_DiseaseInfo_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_GetTreatmentPlanRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_GetTreatmentPlanRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_GetTreatmentPlanResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_GetTreatmentPlanResponse_fieldAccessorTable;
+      internal_static_zeus_DiseaseInfoAndTreatmentPlan_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_TreatmentPlan_descriptor;
   private static final 
@@ -16637,50 +15083,46 @@ public final class ZeusOuterClass {
       "easeOptionInfo\022\036\n\026symptom_classification" +
       "\030\001 \001(\003\022\020\n\010question\030\002 \001(\t\022\025\n\rquestion_cod" +
       "e\030\003 \001(\t\022\025\n\rquestion_type\030\004 \001(\003\022*\n\020option" +
-      "_name_list\030\005 \003(\0132\020.zeus.OptionName\"{\n\025Ge" +
-      "tDiseaseInfoRequest\022\036\n\014disease_name\030\001 \001(" +
-      "\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003" +
-      "\320\001\001\022\"\n\020option_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\"" +
-      "9\n\026GetDiseaseInfoResponse\022\037\n\004data\030\001 \003(\0132" +
-      "\021.zeus.DiseaseInfo\"\221\002\n\013DiseaseInfo\022\024\n\014di" +
-      "sease_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014re" +
-      "sult_score\030\003 \001(\003\022\024\n\014disease_code\030\004 \001(\t\022\025" +
-      "\n\rsyndrome_code\030\005 \001(\t\022\034\n\024symptoms_explan" +
-      "ation\030\006 \001(\t\022!\n\031etiology_and_pathogenesis" +
-      "\030\007 \001(\t\022\036\n\026clinical_manifestation\030\010 \001(\t\022\035" +
-      "\n\025therapeutic_principle\030\t \001(\t\022\027\n\017referen" +
-      "ce_files\030\n \001(\t\"\226\001\n\027GetTreatmentPlanReque" +
-      "st\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\032\n\010sy" +
-      "ndrome\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\003" +
-      " \001(\tB\010\372B\005r\003\320\001\001\022\037\n\rsyndrome_code\030\004 \001(\tB\010\372" +
-      "B\005r\003\320\001\001\"=\n\030GetTreatmentPlanResponse\022!\n\004d" +
-      "ata\030\001 \003(\0132\023.zeus.TreatmentPlan\"\306\002\n\rTreat" +
-      "mentPlan\022@\n\030granularPrescriptionInfo\030\001 \001" +
-      "(\0132\036.zeus.GranularPrescriptionInfo\022\026\n\016te" +
-      "a_substitute\030\002 \001(\t\022\026\n\016medicated_food\030\003 \001" +
-      "(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n\022electroacupunctu" +
-      "re\030\005 \001(\t\022\034\n\024cupping_and_scraping\030\006 \001(\t\022\023" +
-      "\n\013moxibustion\030\007 \001(\t\022\031\n\021acupoint_sticking" +
-      "\030\010 \001(\t\022\026\n\016energy_chamber\030\t \001(\t\022\026\n\016manual" +
-      "_massage\030\n \001(\t\022\027\n\017reference_files\030\013 \001(\t\"" +
-      "E\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014" +
-      "\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\003\"g\n\030Granul" +
-      "arPrescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002" +
-      " \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t\022\030\n\004data\030\004 " +
-      "\003(\0132\n.zeus.Data2\261\003\n\013ZeusService\022]\n\016GetDi" +
-      "seaseList\022\026.google.protobuf.Empty\032\031.zeus" +
-      ".DiseaseListResponse\"\030\202\323\344\223\002\022\022\020/v1/zeus/d" +
-      "isease\022c\n\023GetConsultationList\022\r.zeus.Dis" +
-      "ease\032\036.zeus.ConsultationListResponse\"\035\202\323" +
-      "\344\223\002\027\022\025/v1/zeus/consultation\022j\n\016GetDiseas" +
-      "eInfo\022\033.zeus.GetDiseaseInfoRequest\032\034.zeu" +
-      "s.GetDiseaseInfoResponse\"\035\202\323\344\223\002\027\022\025/v1/ze" +
-      "us/disease_info\022r\n\020GetTreatmentPlan\022\035.ze" +
-      "us.GetTreatmentPlanRequest\032\036.zeus.GetTre" +
-      "atmentPlanResponse\"\037\202\323\344\223\002\031\022\027/v1/zeus/tre" +
-      "atment_planBC\n\tzeus.zeusB\016ZeusOuterClass" +
-      "Z&gitlab.yzygs.com/physician/idl/go/zeus" +
-      "b\006proto3"
+      "_name_list\030\005 \003(\0132\020.zeus.OptionName\"\213\001\n%G" +
+      "etDiseaseInfoAndTreatmentPlanRequest\022\036\n\014" +
+      "disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_" +
+      "code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option_code_list" +
+      "\030\003 \003(\tB\010\372B\005\222\001\002(\001\"Y\n&GetDiseaseInfoAndTre" +
+      "atmentPlanResponse\022/\n\004data\030\001 \003(\0132!.zeus." +
+      "DiseaseInfoAndTreatmentPlan\"\317\002\n\033DiseaseI" +
+      "nfoAndTreatmentPlan\022\024\n\014disease_name\030\001 \001(" +
+      "\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_score\030\003 \001(" +
+      "\003\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndrome_code" +
+      "\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006 \001(\t\022!\n\031" +
+      "etiology_and_pathogenesis\030\007 \001(\t\022\036\n\026clini" +
+      "cal_manifestation\030\010 \001(\t\022\035\n\025therapeutic_p" +
+      "rinciple\030\t \001(\t\022\027\n\017reference_files\030\n \001(\t\022" +
+      ",\n\017treatment_plans\030\013 \003(\0132\023.zeus.Treatmen" +
+      "tPlan\"\310\002\n\rTreatmentPlan\022B\n\032granular_pres" +
+      "cription_info\030\001 \001(\0132\036.zeus.GranularPresc" +
+      "riptionInfo\022\026\n\016tea_substitute\030\002 \001(\t\022\026\n\016m" +
+      "edicated_food\030\003 \001(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n" +
+      "\022electroacupuncture\030\005 \001(\t\022\034\n\024cupping_and" +
+      "_scraping\030\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t\022\031\n\021" +
+      "acupoint_sticking\030\010 \001(\t\022\026\n\016energy_chambe" +
+      "r\030\t \001(\t\022\026\n\016manual_massage\030\n \001(\t\022\027\n\017refer" +
+      "ence_files\030\013 \001(\t\"E\n\004Data\022\017\n\007drug_id\030\001 \001(" +
+      "\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantit" +
+      "y\030\004 \001(\003\"g\n\030GranularPrescriptionInfo\022\n\n\002i" +
+      "d\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_subtract" +
+      "\030\003 \001(\t\022\030\n\004data\030\004 \003(\0132\n.zeus.Data2\374\002\n\013Zeu" +
+      "sService\022]\n\016GetDiseaseList\022\026.google.prot" +
+      "obuf.Empty\032\031.zeus.DiseaseListResponse\"\030\202" +
+      "\323\344\223\002\022\022\020/v1/zeus/disease\022c\n\023GetConsultati" +
+      "onList\022\r.zeus.Disease\032\036.zeus.Consultatio" +
+      "nListResponse\"\035\202\323\344\223\002\027\022\025/v1/zeus/consulta" +
+      "tion\022\250\001\n\036GetDiseaseInfoAndTreatmentPlan\022" +
+      "+.zeus.GetDiseaseInfoAndTreatmentPlanReq" +
+      "uest\032,.zeus.GetDiseaseInfoAndTreatmentPl" +
+      "anResponse\"+\202\323\344\223\002%\022#/v1/zeus/disease_and" +
+      "_treatment_planBC\n\tzeus.zeusB\016ZeusOuterC" +
+      "lassZ&gitlab.yzygs.com/physician/idl/go/" +
+      "zeusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16719,50 +15161,38 @@ public final class ZeusOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_DiseaseOptionInfo_descriptor,
         new java.lang.String[] { "SymptomClassification", "Question", "QuestionCode", "QuestionType", "OptionNameList", });
-    internal_static_zeus_GetDiseaseInfoRequest_descriptor =
+    internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_zeus_GetDiseaseInfoRequest_fieldAccessorTable = new
+    internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_GetDiseaseInfoRequest_descriptor,
+        internal_static_zeus_GetDiseaseInfoAndTreatmentPlanRequest_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "OptionCodeList", });
-    internal_static_zeus_GetDiseaseInfoResponse_descriptor =
+    internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_zeus_GetDiseaseInfoResponse_fieldAccessorTable = new
+    internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_GetDiseaseInfoResponse_descriptor,
+        internal_static_zeus_GetDiseaseInfoAndTreatmentPlanResponse_descriptor,
         new java.lang.String[] { "Data", });
-    internal_static_zeus_DiseaseInfo_descriptor =
+    internal_static_zeus_DiseaseInfoAndTreatmentPlan_descriptor =
       getDescriptor().getMessageTypes().get(7);
-    internal_static_zeus_DiseaseInfo_fieldAccessorTable = new
+    internal_static_zeus_DiseaseInfoAndTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_DiseaseInfo_descriptor,
-        new java.lang.String[] { "DiseaseName", "Syndrome", "ResultScore", "DiseaseCode", "SyndromeCode", "SymptomsExplanation", "EtiologyAndPathogenesis", "ClinicalManifestation", "TherapeuticPrinciple", "ReferenceFiles", });
-    internal_static_zeus_GetTreatmentPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
-    internal_static_zeus_GetTreatmentPlanRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_GetTreatmentPlanRequest_descriptor,
-        new java.lang.String[] { "DiseaseName", "Syndrome", "DiseaseCode", "SyndromeCode", });
-    internal_static_zeus_GetTreatmentPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(9);
-    internal_static_zeus_GetTreatmentPlanResponse_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_GetTreatmentPlanResponse_descriptor,
-        new java.lang.String[] { "Data", });
+        internal_static_zeus_DiseaseInfoAndTreatmentPlan_descriptor,
+        new java.lang.String[] { "DiseaseName", "Syndrome", "ResultScore", "DiseaseCode", "SyndromeCode", "SymptomsExplanation", "EtiologyAndPathogenesis", "ClinicalManifestation", "TherapeuticPrinciple", "ReferenceFiles", "TreatmentPlans", });
     internal_static_zeus_TreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_zeus_TreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_TreatmentPlan_descriptor,
         new java.lang.String[] { "GranularPrescriptionInfo", "TeaSubstitute", "MedicatedFood", "Ointment", "Electroacupuncture", "CuppingAndScraping", "Moxibustion", "AcupointSticking", "EnergyChamber", "ManualMassage", "ReferenceFiles", });
     internal_static_zeus_Data_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_zeus_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_Data_descriptor,
         new java.lang.String[] { "DrugId", "Name", "Unit", "Quantity", });
     internal_static_zeus_GranularPrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_zeus_GranularPrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_GranularPrescriptionInfo_descriptor,

@@ -1903,6 +1903,56 @@
 				]
 			}
 		},
+		"/v1/zeus/disease_and_treatment_plan": {
+			"get": {
+				"operationId": "ZeusService_GetDiseaseInfoAndTreatmentPlan",
+				"parameters": [
+					{
+						"description": "病/症名称",
+						"in": "query",
+						"name": "diseaseName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "病/症编码",
+						"in": "query",
+						"name": "diseaseCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "编码列表",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "optionCodeList",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/zeusGetDiseaseInfoAndTreatmentPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取证型结果及治疗方案",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
 		"/v1/zeus/disease_info": {
 			"get": {
 				"operationId": "ZeusService_GetDiseaseInfo",
@@ -10562,6 +10612,60 @@
 			},
 			"type": "object"
 		},
+		"zeusDiseaseInfoAndTreatmentPlan": {
+			"properties": {
+				"clinicalManifestation": {
+					"title": "临床表现",
+					"type": "string"
+				},
+				"diseaseCode": {
+					"title": "病症编码",
+					"type": "string"
+				},
+				"diseaseName": {
+					"title": "病/症名称",
+					"type": "string"
+				},
+				"etiologyAndPathogenesis": {
+					"title": "病因病机",
+					"type": "string"
+				},
+				"referenceFiles": {
+					"title": "参考文献",
+					"type": "string"
+				},
+				"resultScore": {
+					"format": "int64",
+					"title": "分值",
+					"type": "string"
+				},
+				"symptomsExplanation": {
+					"title": "病症解释",
+					"type": "string"
+				},
+				"syndrome": {
+					"title": "证候",
+					"type": "string"
+				},
+				"syndromeCode": {
+					"title": "证候编码",
+					"type": "string"
+				},
+				"therapeuticPrinciple": {
+					"title": "治则",
+					"type": "string"
+				},
+				"treatmentPlans": {
+					"items": {
+						"$ref": "#/definitions/zeusTreatmentPlan",
+						"type": "object"
+					},
+					"title": "治疗方案列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"zeusDiseaseListResponse": {
 			"properties": {
 				"items": {
@@ -10602,6 +10706,18 @@
 					"format": "int64",
 					"title": "症状分类 1-主症 2-次症 3-兼症",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"zeusGetDiseaseInfoAndTreatmentPlanResponse": {
+			"properties": {
+				"data": {
+					"items": {
+						"$ref": "#/definitions/zeusDiseaseInfoAndTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
