@@ -19,18 +19,15 @@
 	"paths": {
 		"/v1/example/bar": {
 			"get": {
-				"summary": "获取 bar",
 				"operationId": "BarService_GetBar",
-				"tags": [
-					"BarService"
-				],
 				"parameters": [
 					{
-						"name": "id",
-						"in": "query",
 						"description": "可以在message的field编写注释，会生成进文档，其中的validate可以定义grpc gateway的校验规则",
-						"type": "string",
-						"format": "int64"
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -46,19 +43,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"post": {
-				"summary": "设置 bar",
-				"operationId": "BarService_SetBar",
+				},
+				"summary": "获取 bar",
 				"tags": [
 					"BarService"
-				],
+				]
+			},
+			"post": {
+				"operationId": "BarService_SetBar",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/barBar"
+						}
 					}
 				],
 				"responses": {
@@ -75,23 +75,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "设置 bar",
+				"tags": [
+					"BarService"
+				]
 			}
 		},
 		"/v1/example/foo": {
 			"get": {
-				"summary": "获取 Foo",
 				"operationId": "FooService_GetFoo",
-				"tags": [
-					"FooService"
-				],
 				"parameters": [
 					{
-						"name": "id",
-						"in": "query",
 						"description": "@cTags: binding:\"required\"\n\nFoo id",
-						"type": "string",
-						"format": "int64"
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -107,19 +108,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"post": {
-				"summary": "设置 Foo",
-				"operationId": "FooService_SetFoo",
+				},
+				"summary": "获取 Foo",
 				"tags": [
 					"FooService"
-				],
+				]
+			},
+			"post": {
+				"operationId": "FooService_SetFoo",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/fooFoo"
+						}
 					}
 				],
 				"responses": {
@@ -136,21 +140,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "设置 Foo",
+				"tags": [
+					"FooService"
+				]
 			}
 		},
 		"/v1/medical/institution/info": {
 			"post": {
-				"summary": "添加医疗机构信息数据",
 				"operationId": "MedicalInstitutionInfoService_CreateTMedicalInstitutionInfo",
-				"tags": [
-					"MedicalInstitutionInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalInstitutionInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -166,19 +173,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新医疗机构信息数据",
-				"operationId": "MedicalInstitutionInfoService_UpdateTMedicalInstitutionInfo",
+				},
+				"summary": "添加医疗机构信息数据",
 				"tags": [
 					"MedicalInstitutionInfoService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalInstitutionInfoService_UpdateTMedicalInstitutionInfo",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalInstitutionInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -194,23 +204,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新医疗机构信息数据",
+				"tags": [
+					"MedicalInstitutionInfoService"
+				]
 			}
 		},
 		"/v1/medical/institution/info/{id}": {
 			"get": {
-				"summary": "通过主键id获取医疗机构信息数据",
 				"operationId": "MedicalInstitutionInfoService_GetTMedicalInstitutionInfo",
-				"tags": [
-					"MedicalInstitutionInfoService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -226,21 +236,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取医疗机构信息数据",
+				"tags": [
+					"MedicalInstitutionInfoService"
+				]
 			}
 		},
 		"/v1/medical/institution/list": {
 			"post": {
-				"summary": "分页时间维度查询医疗机构信息数据",
 				"operationId": "MedicalInstitutionInfoService_QueryTMedicalInstitutionInfo",
-				"tags": [
-					"MedicalInstitutionInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalInstitutionInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -256,21 +269,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询医疗机构信息数据",
+				"tags": [
+					"MedicalInstitutionInfoService"
+				]
 			}
 		},
 		"/v1/medical/record/examine/info": {
 			"post": {
-				"summary": "添加检验记录数据",
 				"operationId": "MedicalRecordExamineService_CreateTMedicalRecordExamine",
-				"tags": [
-					"MedicalRecordExamineService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordExamineRequest"
+						}
 					}
 				],
 				"responses": {
@@ -286,19 +302,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新检验记录数据",
-				"operationId": "MedicalRecordExamineService_UpdateTMedicalRecordExamine",
+				},
+				"summary": "添加检验记录数据",
 				"tags": [
 					"MedicalRecordExamineService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordExamineService_UpdateTMedicalRecordExamine",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordExamineRequest"
+						}
 					}
 				],
 				"responses": {
@@ -314,21 +333,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新检验记录数据",
+				"tags": [
+					"MedicalRecordExamineService"
+				]
 			}
 		},
 		"/v1/medical/record/examine/list": {
 			"post": {
-				"summary": "分页时间维度查询检验记录数据",
 				"operationId": "MedicalRecordExamineService_QueryTMedicalRecordExamine",
-				"tags": [
-					"MedicalRecordExamineService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordExamineRequest"
+						}
 					}
 				],
 				"responses": {
@@ -344,23 +366,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询检验记录数据",
+				"tags": [
+					"MedicalRecordExamineService"
+				]
 			}
 		},
 		"/v1/medical/record/examine/{id}": {
 			"get": {
-				"summary": "通过主键id检验记录数据",
 				"operationId": "MedicalRecordExamineService_GetTMedicalRecordExamine",
-				"tags": [
-					"MedicalRecordExamineService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -376,21 +398,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id检验记录数据",
+				"tags": [
+					"MedicalRecordExamineService"
+				]
 			}
 		},
 		"/v1/medical/record/inspect/info": {
 			"post": {
-				"summary": "添加检查记录数据",
 				"operationId": "MedicalRecordInspectService_CreateTMedicalRecordInspect",
-				"tags": [
-					"MedicalRecordInspectService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordInspectRequest"
+						}
 					}
 				],
 				"responses": {
@@ -406,19 +431,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新检查记录数据",
-				"operationId": "MedicalRecordInspectService_UpdateTMedicalRecordInspect",
+				},
+				"summary": "添加检查记录数据",
 				"tags": [
 					"MedicalRecordInspectService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordInspectService_UpdateTMedicalRecordInspect",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordInspectRequest"
+						}
 					}
 				],
 				"responses": {
@@ -434,21 +462,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新检查记录数据",
+				"tags": [
+					"MedicalRecordInspectService"
+				]
 			}
 		},
 		"/v1/medical/record/inspect/list": {
 			"post": {
-				"summary": "分页时间维度查询检查记录数据",
 				"operationId": "MedicalRecordInspectService_QueryTMedicalRecordInspect",
-				"tags": [
-					"MedicalRecordInspectService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordInspectRequest"
+						}
 					}
 				],
 				"responses": {
@@ -464,23 +495,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询检查记录数据",
+				"tags": [
+					"MedicalRecordInspectService"
+				]
 			}
 		},
 		"/v1/medical/record/inspect/{id}": {
 			"get": {
-				"summary": "通过主键id检查记录数据",
 				"operationId": "MedicalRecordInspectService_GetTMedicalRecordInspect",
-				"tags": [
-					"MedicalRecordInspectService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -496,21 +527,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id检查记录数据",
+				"tags": [
+					"MedicalRecordInspectService"
+				]
 			}
 		},
 		"/v1/medical/record/observe/info": {
 			"post": {
-				"summary": "添加留观数据",
 				"operationId": "MedicalRecordOutpatientObserveService_CreateTMedicalRecordOutpatientObserve",
-				"tags": [
-					"MedicalRecordOutpatientObserveService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientObserveRequest"
+						}
 					}
 				],
 				"responses": {
@@ -526,19 +560,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新留观数据",
-				"operationId": "MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve",
+				},
+				"summary": "添加留观数据",
 				"tags": [
 					"MedicalRecordOutpatientObserveService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordOutpatientObserveService_UpdateTMedicalRecordOutpatientObserve",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientObserveRequest"
+						}
 					}
 				],
 				"responses": {
@@ -554,21 +591,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新留观数据",
+				"tags": [
+					"MedicalRecordOutpatientObserveService"
+				]
 			}
 		},
 		"/v1/medical/record/observe/list": {
 			"post": {
-				"summary": "分页时间维度查询留观数据",
 				"operationId": "MedicalRecordOutpatientObserveService_QueryTMedicalRecordOutpatientObserve",
-				"tags": [
-					"MedicalRecordOutpatientObserveService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordOutpatientObserveRequest"
+						}
 					}
 				],
 				"responses": {
@@ -584,23 +624,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询留观数据",
+				"tags": [
+					"MedicalRecordOutpatientObserveService"
+				]
 			}
 		},
 		"/v1/medical/record/observe/{id}": {
 			"get": {
-				"summary": "通过主键id获取留观数据",
 				"operationId": "MedicalRecordOutpatientObserveService_GetTMedicalRecordOutpatientObserve",
-				"tags": [
-					"MedicalRecordOutpatientObserveService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -616,21 +656,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取留观数据",
+				"tags": [
+					"MedicalRecordOutpatientObserveService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/chinese/info": {
 			"post": {
-				"summary": "添加中处方数据",
 				"operationId": "MedicalRecordOutpatientChinesePrescriptionService_CreateTMedicalRecordOutpatientChinesePrescription",
-				"tags": [
-					"MedicalRecordOutpatientChinesePrescriptionService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest"
+						}
 					}
 				],
 				"responses": {
@@ -646,19 +689,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新中处方数据",
-				"operationId": "MedicalRecordOutpatientChinesePrescriptionService_UpdateTMedicalRecordOutpatientChinesePrescription",
+				},
+				"summary": "添加中处方数据",
 				"tags": [
 					"MedicalRecordOutpatientChinesePrescriptionService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordOutpatientChinesePrescriptionService_UpdateTMedicalRecordOutpatientChinesePrescription",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionRequest"
+						}
 					}
 				],
 				"responses": {
@@ -674,21 +720,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新中处方数据",
+				"tags": [
+					"MedicalRecordOutpatientChinesePrescriptionService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/chinese/list": {
 			"post": {
-				"summary": "分页时间维度查询中处方数据",
 				"operationId": "MedicalRecordOutpatientChinesePrescriptionService_QueryTMedicalRecordOutpatientChinesePrescription",
-				"tags": [
-					"MedicalRecordOutpatientChinesePrescriptionService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordOutpatientChinesePrescriptionRequest"
+						}
 					}
 				],
 				"responses": {
@@ -704,24 +753,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询中处方数据",
+				"tags": [
+					"MedicalRecordOutpatientChinesePrescriptionService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/chinese/{id}": {
 			"get": {
-				"summary": "通过主键id获取中处方数据",
 				"operationId": "MedicalRecordOutpatientChinesePrescriptionService_GetTMedicalRecordOutpatientChinesePrescription",
-				"tags": [
-					"MedicalRecordOutpatientChinesePrescriptionService"
-				],
 				"parameters": [
 					{
-						"name": "id",
-						"in": "path",
 						"description": "主键id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -737,21 +786,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取中处方数据",
+				"tags": [
+					"MedicalRecordOutpatientChinesePrescriptionService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/info": {
 			"post": {
-				"summary": "添加病历数据",
 				"operationId": "MedicalRecordOutpatientService_CreateTMedicalRecordOutpatient",
-				"tags": [
-					"MedicalRecordOutpatientService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientRequest"
+						}
 					}
 				],
 				"responses": {
@@ -767,19 +819,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新病历数据",
-				"operationId": "MedicalRecordOutpatientService_UpdateTMedicalRecordOutpatient",
+				},
+				"summary": "添加病历数据",
 				"tags": [
 					"MedicalRecordOutpatientService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordOutpatientService_UpdateTMedicalRecordOutpatient",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientRequest"
+						}
 					}
 				],
 				"responses": {
@@ -795,21 +850,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新病历数据",
+				"tags": [
+					"MedicalRecordOutpatientService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/list": {
 			"post": {
-				"summary": "分页时间维度查询病历数据",
 				"operationId": "MedicalRecordOutpatientService_QueryTMedicalRecordOutpatient",
-				"tags": [
-					"MedicalRecordOutpatientService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordOutpatientRequest"
+						}
 					}
 				],
 				"responses": {
@@ -825,21 +883,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询病历数据",
+				"tags": [
+					"MedicalRecordOutpatientService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/western/info": {
 			"post": {
-				"summary": "添加西药处方数据",
 				"operationId": "MedicalRecordOutpatientWesternPrescriptionService_CreateTMedicalRecordOutpatientWesternPrescription",
-				"tags": [
-					"MedicalRecordOutpatientWesternPrescriptionService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientWesternPrescriptionRequest"
+						}
 					}
 				],
 				"responses": {
@@ -855,19 +916,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新西药处方数据",
-				"operationId": "MedicalRecordOutpatientWesternPrescriptionService_UpdateTMedicalRecordOutpatientWesternPrescription",
+				},
+				"summary": "添加西药处方数据",
 				"tags": [
 					"MedicalRecordOutpatientWesternPrescriptionService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordOutpatientWesternPrescriptionService_UpdateTMedicalRecordOutpatientWesternPrescription",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientWesternPrescriptionRequest"
+						}
 					}
 				],
 				"responses": {
@@ -883,21 +947,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新西药处方数据",
+				"tags": [
+					"MedicalRecordOutpatientWesternPrescriptionService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/western/list": {
 			"post": {
-				"summary": "分页时间维度查询西药处方数据",
 				"operationId": "MedicalRecordOutpatientWesternPrescriptionService_QueryTMedicalRecordOutpatientWesternPrescription",
-				"tags": [
-					"MedicalRecordOutpatientWesternPrescriptionService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordOutpatientWesternPrescriptionRequest"
+						}
 					}
 				],
 				"responses": {
@@ -913,24 +980,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询西药处方数据",
+				"tags": [
+					"MedicalRecordOutpatientWesternPrescriptionService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/western/{id}": {
 			"get": {
-				"summary": "通过主键id获取西药处方数据",
 				"operationId": "MedicalRecordOutpatientWesternPrescriptionService_GetTMedicalRecordOutpatientWesternPrescription",
-				"tags": [
-					"MedicalRecordOutpatientWesternPrescriptionService"
-				],
 				"parameters": [
 					{
-						"name": "id",
-						"in": "path",
 						"description": "主键id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -946,23 +1013,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取西药处方数据",
+				"tags": [
+					"MedicalRecordOutpatientWesternPrescriptionService"
+				]
 			}
 		},
 		"/v1/medical/record/out_patient/{id}": {
 			"get": {
-				"summary": "通过主键id获取病历数据",
 				"operationId": "MedicalRecordOutpatientService_GetTMedicalRecordOutpatient",
-				"tags": [
-					"MedicalRecordOutpatientService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -978,21 +1045,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取病历数据",
+				"tags": [
+					"MedicalRecordOutpatientService"
+				]
 			}
 		},
 		"/v1/medical/record/user/expense/info": {
 			"post": {
-				"summary": "添加医疗费用记录数据",
 				"operationId": "MedicalRecordUserMedicalExpenseService_CreateTMedicalRecordUserMedicalExpense",
-				"tags": [
-					"MedicalRecordUserMedicalExpenseService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordUserMedicalExpenseRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1008,19 +1078,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新医疗费用记录数据",
-				"operationId": "MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense",
+				},
+				"summary": "添加医疗费用记录数据",
 				"tags": [
 					"MedicalRecordUserMedicalExpenseService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordUserMedicalExpenseService_UpdateTMedicalRecordUserMedicalExpense",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordUserMedicalExpenseRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1036,23 +1109,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新医疗费用记录数据",
+				"tags": [
+					"MedicalRecordUserMedicalExpenseService"
+				]
 			}
 		},
 		"/v1/medical/record/user/expense/info/{id}": {
 			"get": {
-				"summary": "通过主键id获取医疗费用记录数据",
 				"operationId": "MedicalRecordUserMedicalExpenseService_GetTMedicalRecordUserMedicalExpense",
-				"tags": [
-					"MedicalRecordUserMedicalExpenseService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -1068,21 +1141,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取医疗费用记录数据",
+				"tags": [
+					"MedicalRecordUserMedicalExpenseService"
+				]
 			}
 		},
 		"/v1/medical/record/user/expense/list": {
 			"post": {
-				"summary": "分页时间维度查询医疗费用记录数据",
 				"operationId": "MedicalRecordUserMedicalExpenseService_QueryTMedicalRecordUserMedicalExpense",
-				"tags": [
-					"MedicalRecordUserMedicalExpenseService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordUserMedicalExpenseRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1098,21 +1174,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询医疗费用记录数据",
+				"tags": [
+					"MedicalRecordUserMedicalExpenseService"
+				]
 			}
 		},
 		"/v1/medical/record/user/health/event/info": {
 			"post": {
-				"summary": "添加卫生事件数据",
 				"operationId": "MedicalRecordUserHealthEventService_CreateTMedicalRecordUserHealthEvent",
-				"tags": [
-					"MedicalRecordUserHealthEventService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordUserHealthEventRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1128,19 +1207,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新卫生事件数据",
-				"operationId": "MedicalRecordUserHealthEventService_UpdateTMedicalRecordUserHealthEvent",
+				},
+				"summary": "添加卫生事件数据",
 				"tags": [
 					"MedicalRecordUserHealthEventService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordUserHealthEventService_UpdateTMedicalRecordUserHealthEvent",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordUserHealthEventRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1156,21 +1238,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新卫生事件数据",
+				"tags": [
+					"MedicalRecordUserHealthEventService"
+				]
 			}
 		},
 		"/v1/medical/record/user/health/event/list": {
 			"post": {
-				"summary": "分页时间维度查询卫生事件数据",
 				"operationId": "MedicalRecordUserHealthEventService_QueryTMedicalRecordUserHealthEvent",
-				"tags": [
-					"MedicalRecordUserHealthEventService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordUserHealthEventRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1186,23 +1271,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询卫生事件数据",
+				"tags": [
+					"MedicalRecordUserHealthEventService"
+				]
 			}
 		},
 		"/v1/medical/record/user/health/event/{id}": {
 			"get": {
-				"summary": "通过主键id获取卫生事件数据",
 				"operationId": "MedicalRecordUserHealthEventService_GetTMedicalRecordUserHealthEvent",
-				"tags": [
-					"MedicalRecordUserHealthEventService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -1218,21 +1303,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取卫生事件数据",
+				"tags": [
+					"MedicalRecordUserHealthEventService"
+				]
 			}
 		},
 		"/v1/medical/record/user/health/info": {
 			"post": {
-				"summary": "添加患者基本健康信息数据",
 				"operationId": "MedicalRecordUserHealthInfoService_CreateTMedicalRecordUserHealthInfo",
-				"tags": [
-					"MedicalRecordUserHealthInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordUserHealthInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1248,19 +1336,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新患者基本健康信息数据",
-				"operationId": "MedicalRecordUserHealthInfoService_UpdateTMedicalRecordUserHealthInfo",
+				},
+				"summary": "添加患者基本健康信息数据",
 				"tags": [
 					"MedicalRecordUserHealthInfoService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordUserHealthInfoService_UpdateTMedicalRecordUserHealthInfo",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordUserHealthInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1276,23 +1367,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新患者基本健康信息数据",
+				"tags": [
+					"MedicalRecordUserHealthInfoService"
+				]
 			}
 		},
 		"/v1/medical/record/user/health/info/{id}": {
 			"get": {
-				"summary": "通过主键id获取患者基本健康信息数据",
 				"operationId": "MedicalRecordUserHealthInfoService_GetTMedicalRecordUserHealthInfo",
-				"tags": [
-					"MedicalRecordUserHealthInfoService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -1308,21 +1399,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取患者基本健康信息数据",
+				"tags": [
+					"MedicalRecordUserHealthInfoService"
+				]
 			}
 		},
 		"/v1/medical/record/user/health/list": {
 			"post": {
-				"summary": "分页时间维度查询患者基本健康信息数据",
 				"operationId": "MedicalRecordUserHealthInfoService_QueryTMedicalRecordUserHealthInfo",
-				"tags": [
-					"MedicalRecordUserHealthInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordUserHealthInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1338,21 +1432,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询患者基本健康信息数据",
+				"tags": [
+					"MedicalRecordUserHealthInfoService"
+				]
 			}
 		},
 		"/v1/medical/record/user/info": {
 			"post": {
-				"summary": "添加患者基本信息数据",
 				"operationId": "MedicalRecordUserInfoService_CreateTMedicalRecordUserInfo",
-				"tags": [
-					"MedicalRecordUserInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1368,19 +1465,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新患者基本信息数据",
-				"operationId": "MedicalRecordUserInfoService_UpdateTMedicalRecordUserInfo",
+				},
+				"summary": "添加患者基本信息数据",
 				"tags": [
 					"MedicalRecordUserInfoService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "MedicalRecordUserInfoService_UpdateTMedicalRecordUserInfo",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordUserInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1396,29 +1496,30 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新患者基本信息数据",
+				"tags": [
+					"MedicalRecordUserInfoService"
+				]
 			}
 		},
 		"/v1/medical/record/user/info/{id}": {
 			"get": {
-				"summary": "通过主键id获取患者基本信息数据",
 				"operationId": "MedicalRecordUserInfoService_GetTMedicalRecordUserInfo",
-				"tags": [
-					"MedicalRecordUserInfoService"
-				],
 				"parameters": [
 					{
-						"name": "id",
-						"in": "path",
 						"description": "主键id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					},
 					{
-						"name": "userMap",
-						"in": "query",
 						"description": "测试map 后期删除\n\nThis is a request variable of the map type. The query format is \"map_name[key]=value\", e.g. If the map name is Age, the key type is string, and the value type is integer, the query parameter is expressed as Age[\"bob\"]=18",
+						"in": "query",
+						"name": "userMap",
+						"required": false,
 						"type": "string"
 					}
 				],
@@ -1435,21 +1536,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取患者基本信息数据",
+				"tags": [
+					"MedicalRecordUserInfoService"
+				]
 			}
 		},
 		"/v1/medical/record/user/list": {
 			"post": {
-				"summary": "分页时间维度查询患者基本信息数据列表",
 				"operationId": "MedicalRecordUserInfoService_QueryTMedicalRecordUserInfo",
-				"tags": [
-					"MedicalRecordUserInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordUserInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1465,21 +1569,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页时间维度查询患者基本信息数据列表",
+				"tags": [
+					"MedicalRecordUserInfoService"
+				]
 			}
 		},
 		"/v1/resident/health/info": {
 			"post": {
-				"summary": "添加居民健康档案个人基本信息",
 				"operationId": "ResidentHealthRecordsUserInfoService_CreateTResidentHealthRecordsUserInfo",
-				"tags": [
-					"ResidentHealthRecordsUserInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTResidentHealthRecordsUserInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1495,19 +1602,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新居民健康档案个人基本信息",
-				"operationId": "ResidentHealthRecordsUserInfoService_UpdateTResidentHealthRecordsUserInfo",
+				},
+				"summary": "添加居民健康档案个人基本信息",
 				"tags": [
 					"ResidentHealthRecordsUserInfoService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "ResidentHealthRecordsUserInfoService_UpdateTResidentHealthRecordsUserInfo",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTResidentHealthRecordsUserInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1523,23 +1633,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新居民健康档案个人基本信息",
+				"tags": [
+					"ResidentHealthRecordsUserInfoService"
+				]
 			}
 		},
 		"/v1/resident/health/info/{id}": {
 			"get": {
-				"summary": "通过主键id获取居民健康档案个人基本信息",
 				"operationId": "ResidentHealthRecordsUserInfoService_GetTResidentHealthRecordsUserInfo",
-				"tags": [
-					"ResidentHealthRecordsUserInfoService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -1555,21 +1665,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取居民健康档案个人基本信息",
+				"tags": [
+					"ResidentHealthRecordsUserInfoService"
+				]
 			}
 		},
 		"/v1/resident/health/inspect/info": {
 			"post": {
-				"summary": "添加居民健康档案健康体检信息",
 				"operationId": "ResidentHealthRecordsUserInspectService_CreateTResidentHealthRecordsUserInspect",
-				"tags": [
-					"ResidentHealthRecordsUserInspectService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTResidentHealthRecordsUserInspectRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1585,19 +1698,22 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
-			},
-			"put": {
-				"summary": "更新居民健康档案健康体检信息",
-				"operationId": "ResidentHealthRecordsUserInspectService_UpdateTResidentHealthRecordsUserInspect",
+				},
+				"summary": "添加居民健康档案健康体检信息",
 				"tags": [
 					"ResidentHealthRecordsUserInspectService"
-				],
+				]
+			},
+			"put": {
+				"operationId": "ResidentHealthRecordsUserInspectService_UpdateTResidentHealthRecordsUserInspect",
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTResidentHealthRecordsUserInspectRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1613,23 +1729,23 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "更新居民健康档案健康体检信息",
+				"tags": [
+					"ResidentHealthRecordsUserInspectService"
+				]
 			}
 		},
 		"/v1/resident/health/inspect/info/{id}": {
 			"get": {
-				"summary": "通过主键id获取居民健康档案健康体检信息",
 				"operationId": "ResidentHealthRecordsUserInspectService_GetTResidentHealthRecordsUserInspect",
-				"tags": [
-					"ResidentHealthRecordsUserInspectService"
-				],
 				"parameters": [
 					{
-						"name": "id",
+						"format": "int64",
 						"in": "path",
+						"name": "id",
 						"required": true,
-						"type": "string",
-						"format": "int64"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -1645,21 +1761,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "通过主键id获取居民健康档案健康体检信息",
+				"tags": [
+					"ResidentHealthRecordsUserInspectService"
+				]
 			}
 		},
 		"/v1/resident/health/inspect/list": {
 			"post": {
-				"summary": "分页居民健康档案健康体检信息",
 				"operationId": "ResidentHealthRecordsUserInspectService_QueryTResidentHealthRecordsUserInspect",
-				"tags": [
-					"ResidentHealthRecordsUserInspectService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTResidentHealthRecordsUserInspectRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1675,21 +1794,24 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页居民健康档案健康体检信息",
+				"tags": [
+					"ResidentHealthRecordsUserInspectService"
+				]
 			}
 		},
 		"/v1/resident/health/list": {
 			"post": {
-				"summary": "分页居民健康档案个人基本信息",
 				"operationId": "ResidentHealthRecordsUserInfoService_QueryTResidentHealthRecordsUserInfo",
-				"tags": [
-					"ResidentHealthRecordsUserInfoService"
-				],
 				"parameters": [
 					{
-						"name": "body",
 						"in": "body",
-						"required": true
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTResidentHealthRecordsUserInfoRequest"
+						}
 					}
 				],
 				"responses": {
@@ -1705,33 +1827,36 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "分页居民健康档案个人基本信息",
+				"tags": [
+					"ResidentHealthRecordsUserInfoService"
+				]
 			}
 		},
 		"/v1/zeus/consultation": {
 			"get": {
-				"summary": "获取问诊列表",
 				"operationId": "ZeusService_GetConsultationList",
-				"tags": [
-					"ZeusService"
-				],
 				"parameters": [
 					{
-						"name": "diseaseName",
-						"in": "query",
 						"description": "病/症名称",
+						"in": "query",
+						"name": "diseaseName",
+						"required": false,
 						"type": "string"
 					},
 					{
-						"name": "diseaseCode",
-						"in": "query",
 						"description": "病/症编码",
+						"in": "query",
+						"name": "diseaseCode",
+						"required": false,
 						"type": "string"
 					},
 					{
-						"name": "diseaseType",
-						"in": "query",
 						"description": "病/症类型 B-病 Z-症",
+						"in": "query",
+						"name": "diseaseType",
+						"required": false,
 						"type": "string"
 					}
 				],
@@ -1748,16 +1873,16 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "获取问诊列表",
+				"tags": [
+					"ZeusService"
+				]
 			}
 		},
 		"/v1/zeus/disease": {
 			"get": {
-				"summary": "获取疾病列表",
 				"operationId": "ZeusService_GetDiseaseList",
-				"tags": [
-					"ZeusService"
-				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -1771,33 +1896,40 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "获取疾病列表",
+				"tags": [
+					"ZeusService"
+				]
 			}
 		},
 		"/v1/zeus/disease_info": {
 			"get": {
-				"summary": "获取证型结果",
 				"operationId": "ZeusService_GetDiseaseInfo",
-				"tags": [
-					"ZeusService"
-				],
 				"parameters": [
 					{
-						"name": "diseaseName",
-						"in": "query",
 						"description": "病/症名称",
+						"in": "query",
+						"name": "diseaseName",
+						"required": false,
 						"type": "string"
 					},
 					{
-						"name": "diseaseCode",
-						"in": "query",
 						"description": "病/症编码",
+						"in": "query",
+						"name": "diseaseCode",
+						"required": false,
 						"type": "string"
 					},
 					{
-						"name": "optionCodeList",
-						"in": "query",
+						"collectionFormat": "multi",
 						"description": "编码列表",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "optionCodeList",
+						"required": false,
 						"type": "array"
 					}
 				],
@@ -1814,39 +1946,43 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "获取证型结果",
+				"tags": [
+					"ZeusService"
+				]
 			}
 		},
 		"/v1/zeus/treatment_plan": {
 			"get": {
-				"summary": "获取治疗方案",
 				"operationId": "ZeusService_GetTreatmentPlan",
-				"tags": [
-					"ZeusService"
-				],
 				"parameters": [
 					{
-						"name": "diseaseName",
-						"in": "query",
 						"description": "病/症名称",
+						"in": "query",
+						"name": "diseaseName",
+						"required": false,
 						"type": "string"
 					},
 					{
-						"name": "syndrome",
-						"in": "query",
 						"description": "证候",
+						"in": "query",
+						"name": "syndrome",
+						"required": false,
 						"type": "string"
 					},
 					{
-						"name": "diseaseCode",
-						"in": "query",
 						"description": "病/症编码",
+						"in": "query",
+						"name": "diseaseCode",
+						"required": false,
 						"type": "string"
 					},
 					{
-						"name": "syndromeCode",
-						"in": "query",
 						"description": "证候编码",
+						"in": "query",
+						"name": "syndromeCode",
+						"required": false,
 						"type": "string"
 					}
 				],
@@ -1863,7 +1999,11 @@
 							"$ref": "#/definitions/rpcStatus"
 						}
 					}
-				}
+				},
+				"summary": "获取治疗方案",
+				"tags": [
+					"ZeusService"
+				]
 			}
 		}
 	},
