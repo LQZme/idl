@@ -997,6 +997,12 @@ func (m *QueryTMedicalRecordOutpatientRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
+	// no validation rules for MedicalOrganizationCode
+
+	// no validation rules for MedicalDepartmentId
+
+	// no validation rules for ReceptionStatus
+
 	if len(errors) > 0 {
 		return QueryTMedicalRecordOutpatientRequestMultiError(errors)
 	}

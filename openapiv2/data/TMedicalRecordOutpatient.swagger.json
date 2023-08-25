@@ -381,7 +381,8 @@
           "title": "主键"
         },
         "userId": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "患者id"
         },
         "startTime": {
@@ -401,6 +402,19 @@
           "type": "integer",
           "format": "int32",
           "title": "条数"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码"
+        },
+        "medicalDepartmentId": {
+          "type": "string",
+          "title": "科室编号代码"
+        },
+        "receptionStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束"
         }
       }
     },
@@ -682,7 +696,7 @@
         "receptionStatus": {
           "type": "integer",
           "format": "int32",
-          "title": "接诊状态 (需要业务方提供同步)"
+          "title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束"
         },
         "appeal": {
           "type": "string",
