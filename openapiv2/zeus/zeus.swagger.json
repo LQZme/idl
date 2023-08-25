@@ -85,15 +85,15 @@
         ]
       }
     },
-    "/v1/zeus/disease_info": {
+    "/v1/zeus/disease_and_treatment_plan": {
       "get": {
-        "summary": "获取证型结果",
-        "operationId": "ZeusService_GetDiseaseInfo",
+        "summary": "获取证型结果及治疗方案",
+        "operationId": "ZeusService_GetDiseaseInfoAndTreatmentPlan",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/zeusGetDiseaseInfoResponse"
+              "$ref": "#/definitions/zeusGetDiseaseInfoAndTreatmentPlanResponse"
             }
           },
           "default": {
@@ -128,59 +128,6 @@
               "type": "string"
             },
             "collectionFormat": "multi"
-          }
-        ],
-        "tags": [
-          "ZeusService"
-        ]
-      }
-    },
-    "/v1/zeus/treatment_plan": {
-      "get": {
-        "summary": "获取治疗方案",
-        "operationId": "ZeusService_GetTreatmentPlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/zeusGetTreatmentPlanResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "diseaseName",
-            "description": "病/症名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "syndrome",
-            "description": "证候",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "diseaseCode",
-            "description": "病/症编码",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "syndromeCode",
-            "description": "证候编码",
-            "in": "query",
-            "required": false,
-            "type": "string"
           }
         ],
         "tags": [
@@ -282,7 +229,7 @@
         }
       }
     },
-    "zeusDiseaseInfo": {
+    "zeusDiseaseInfoAndTreatmentPlan": {
       "type": "object",
       "properties": {
         "diseaseName": {
@@ -325,6 +272,14 @@
         "referenceFiles": {
           "type": "string",
           "title": "参考文献"
+        },
+        "treatmentPlans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/zeusTreatmentPlan"
+          },
+          "title": "治疗方案列表"
         }
       }
     },
@@ -372,28 +327,15 @@
         }
       }
     },
-    "zeusGetDiseaseInfoResponse": {
+    "zeusGetDiseaseInfoAndTreatmentPlanResponse": {
       "type": "object",
       "properties": {
         "data": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/zeusDiseaseInfo"
+            "$ref": "#/definitions/zeusDiseaseInfoAndTreatmentPlan"
           }
-        }
-      }
-    },
-    "zeusGetTreatmentPlanResponse": {
-      "type": "object",
-      "properties": {
-        "data": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/zeusTreatmentPlan"
-          },
-          "title": "治疗方案列表"
         }
       }
     },

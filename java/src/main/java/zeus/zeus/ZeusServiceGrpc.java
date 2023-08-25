@@ -77,66 +77,35 @@ public final class ZeusServiceGrpc {
     return getGetConsultationListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest,
-      zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse> getGetDiseaseInfoMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
+      zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetDiseaseInfo",
-      requestType = zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.class,
-      responseType = zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "GetDiseaseInfoAndTreatmentPlan",
+      requestType = zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.class,
+      responseType = zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest,
-      zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse> getGetDiseaseInfoMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest, zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse> getGetDiseaseInfoMethod;
-    if ((getGetDiseaseInfoMethod = ZeusServiceGrpc.getGetDiseaseInfoMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
+      zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod() {
+    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest, zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod;
+    if ((getGetDiseaseInfoAndTreatmentPlanMethod = ZeusServiceGrpc.getGetDiseaseInfoAndTreatmentPlanMethod) == null) {
       synchronized (ZeusServiceGrpc.class) {
-        if ((getGetDiseaseInfoMethod = ZeusServiceGrpc.getGetDiseaseInfoMethod) == null) {
-          ZeusServiceGrpc.getGetDiseaseInfoMethod = getGetDiseaseInfoMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest, zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse>newBuilder()
+        if ((getGetDiseaseInfoAndTreatmentPlanMethod = ZeusServiceGrpc.getGetDiseaseInfoAndTreatmentPlanMethod) == null) {
+          ZeusServiceGrpc.getGetDiseaseInfoAndTreatmentPlanMethod = getGetDiseaseInfoAndTreatmentPlanMethod =
+              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest, zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDiseaseInfo"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDiseaseInfoAndTreatmentPlan"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest.getDefaultInstance()))
+                  zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("GetDiseaseInfo"))
+                  zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("GetDiseaseInfoAndTreatmentPlan"))
               .build();
         }
       }
     }
-    return getGetDiseaseInfoMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest,
-      zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse> getGetTreatmentPlanMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetTreatmentPlan",
-      requestType = zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.class,
-      responseType = zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest,
-      zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse> getGetTreatmentPlanMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest, zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse> getGetTreatmentPlanMethod;
-    if ((getGetTreatmentPlanMethod = ZeusServiceGrpc.getGetTreatmentPlanMethod) == null) {
-      synchronized (ZeusServiceGrpc.class) {
-        if ((getGetTreatmentPlanMethod = ZeusServiceGrpc.getGetTreatmentPlanMethod) == null) {
-          ZeusServiceGrpc.getGetTreatmentPlanMethod = getGetTreatmentPlanMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest, zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTreatmentPlan"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("GetTreatmentPlan"))
-              .build();
-        }
-      }
-    }
-    return getGetTreatmentPlanMethod;
+    return getGetDiseaseInfoAndTreatmentPlanMethod;
   }
 
   /**
@@ -209,22 +178,12 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 获取证型结果
+     * 获取证型结果及治疗方案
      * </pre>
      */
-    public void getDiseaseInfo(zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseInfoMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取治疗方案
-     * </pre>
-     */
-    public void getTreatmentPlan(zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTreatmentPlanMethod(), responseObserver);
+    public void getDiseaseInfoAndTreatmentPlan(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseInfoAndTreatmentPlanMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -244,19 +203,12 @@ public final class ZeusServiceGrpc {
                 zeus.zeus.ZeusOuterClass.ConsultationListResponse>(
                   this, METHODID_GET_CONSULTATION_LIST)))
           .addMethod(
-            getGetDiseaseInfoMethod(),
+            getGetDiseaseInfoAndTreatmentPlanMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest,
-                zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse>(
-                  this, METHODID_GET_DISEASE_INFO)))
-          .addMethod(
-            getGetTreatmentPlanMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest,
-                zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse>(
-                  this, METHODID_GET_TREATMENT_PLAN)))
+                zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
+                zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
+                  this, METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN)))
           .build();
     }
   }
@@ -299,24 +251,13 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 获取证型结果
+     * 获取证型结果及治疗方案
      * </pre>
      */
-    public void getDiseaseInfo(zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse> responseObserver) {
+    public void getDiseaseInfoAndTreatmentPlan(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetDiseaseInfoMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取治疗方案
-     * </pre>
-     */
-    public void getTreatmentPlan(zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetTreatmentPlanMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -356,22 +297,12 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 获取证型结果
+     * 获取证型结果及治疗方案
      * </pre>
      */
-    public zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse getDiseaseInfo(zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest request) {
+    public zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse getDiseaseInfoAndTreatmentPlan(zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetDiseaseInfoMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 获取治疗方案
-     * </pre>
-     */
-    public zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse getTreatmentPlan(zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetTreatmentPlanMethod(), getCallOptions(), request);
+          getChannel(), getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions(), request);
     }
   }
 
@@ -413,31 +344,19 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 获取证型结果
+     * 获取证型结果及治疗方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse> getDiseaseInfo(
-        zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getDiseaseInfoAndTreatmentPlan(
+        zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetDiseaseInfoMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     * 获取治疗方案
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse> getTreatmentPlan(
-        zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetTreatmentPlanMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions()), request);
     }
   }
 
   private static final int METHODID_GET_DISEASE_LIST = 0;
   private static final int METHODID_GET_CONSULTATION_LIST = 1;
-  private static final int METHODID_GET_DISEASE_INFO = 2;
-  private static final int METHODID_GET_TREATMENT_PLAN = 3;
+  private static final int METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -464,13 +383,9 @@ public final class ZeusServiceGrpc {
           serviceImpl.getConsultationList((zeus.zeus.ZeusOuterClass.Disease) request,
               (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.ConsultationListResponse>) responseObserver);
           break;
-        case METHODID_GET_DISEASE_INFO:
-          serviceImpl.getDiseaseInfo((zeus.zeus.ZeusOuterClass.GetDiseaseInfoRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetDiseaseInfoResponse>) responseObserver);
-          break;
-        case METHODID_GET_TREATMENT_PLAN:
-          serviceImpl.getTreatmentPlan((zeus.zeus.ZeusOuterClass.GetTreatmentPlanRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetTreatmentPlanResponse>) responseObserver);
+        case METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN:
+          serviceImpl.getDiseaseInfoAndTreatmentPlan((zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -535,8 +450,7 @@ public final class ZeusServiceGrpc {
               .setSchemaDescriptor(new ZeusServiceFileDescriptorSupplier())
               .addMethod(getGetDiseaseListMethod())
               .addMethod(getGetConsultationListMethod())
-              .addMethod(getGetDiseaseInfoMethod())
-              .addMethod(getGetTreatmentPlanMethod())
+              .addMethod(getGetDiseaseInfoAndTreatmentPlanMethod())
               .build();
         }
       }

@@ -338,7 +338,7 @@ func (x *DiseaseOptionInfo) GetOptionNameList() []*OptionName {
 	return nil
 }
 
-type GetDiseaseInfoRequest struct {
+type GetDiseaseInfoAndTreatmentPlanRequest struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
@@ -348,8 +348,8 @@ type GetDiseaseInfoRequest struct {
 	OptionCodeList []string `protobuf:"bytes,3,rep,name=option_code_list,json=optionCodeList,proto3" json:"option_code_list,omitempty"` // 编码列表
 }
 
-func (x *GetDiseaseInfoRequest) Reset() {
-	*x = GetDiseaseInfoRequest{}
+func (x *GetDiseaseInfoAndTreatmentPlanRequest) Reset() {
+	*x = GetDiseaseInfoAndTreatmentPlanRequest{}
 	if protoimpl.UnsafeEnabled {
 		mi := &file_zeus_zeus_proto_msgTypes[5]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -357,13 +357,13 @@ func (x *GetDiseaseInfoRequest) Reset() {
 	}
 }
 
-func (x *GetDiseaseInfoRequest) String() string {
+func (x *GetDiseaseInfoAndTreatmentPlanRequest) String() string {
 	return protoimpl.X.MessageStringOf(x)
 }
 
-func (*GetDiseaseInfoRequest) ProtoMessage() {}
+func (*GetDiseaseInfoAndTreatmentPlanRequest) ProtoMessage() {}
 
-func (x *GetDiseaseInfoRequest) ProtoReflect() protoreflect.Message {
+func (x *GetDiseaseInfoAndTreatmentPlanRequest) ProtoReflect() protoreflect.Message {
 	mi := &file_zeus_zeus_proto_msgTypes[5]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -375,42 +375,42 @@ func (x *GetDiseaseInfoRequest) ProtoReflect() protoreflect.Message {
 	return mi.MessageOf(x)
 }
 
-// Deprecated: Use GetDiseaseInfoRequest.ProtoReflect.Descriptor instead.
-func (*GetDiseaseInfoRequest) Descriptor() ([]byte, []int) {
+// Deprecated: Use GetDiseaseInfoAndTreatmentPlanRequest.ProtoReflect.Descriptor instead.
+func (*GetDiseaseInfoAndTreatmentPlanRequest) Descriptor() ([]byte, []int) {
 	return file_zeus_zeus_proto_rawDescGZIP(), []int{5}
 }
 
-func (x *GetDiseaseInfoRequest) GetDiseaseName() string {
+func (x *GetDiseaseInfoAndTreatmentPlanRequest) GetDiseaseName() string {
 	if x != nil {
 		return x.DiseaseName
 	}
 	return ""
 }
 
-func (x *GetDiseaseInfoRequest) GetDiseaseCode() string {
+func (x *GetDiseaseInfoAndTreatmentPlanRequest) GetDiseaseCode() string {
 	if x != nil {
 		return x.DiseaseCode
 	}
 	return ""
 }
 
-func (x *GetDiseaseInfoRequest) GetOptionCodeList() []string {
+func (x *GetDiseaseInfoAndTreatmentPlanRequest) GetOptionCodeList() []string {
 	if x != nil {
 		return x.OptionCodeList
 	}
 	return nil
 }
 
-type GetDiseaseInfoResponse struct {
+type GetDiseaseInfoAndTreatmentPlanResponse struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Data []*DiseaseInfo `protobuf:"bytes,1,rep,name=data,proto3" json:"data,omitempty"`
+	Data []*DiseaseInfoAndTreatmentPlan `protobuf:"bytes,1,rep,name=data,proto3" json:"data,omitempty"`
 }
 
-func (x *GetDiseaseInfoResponse) Reset() {
-	*x = GetDiseaseInfoResponse{}
+func (x *GetDiseaseInfoAndTreatmentPlanResponse) Reset() {
+	*x = GetDiseaseInfoAndTreatmentPlanResponse{}
 	if protoimpl.UnsafeEnabled {
 		mi := &file_zeus_zeus_proto_msgTypes[6]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -418,13 +418,13 @@ func (x *GetDiseaseInfoResponse) Reset() {
 	}
 }
 
-func (x *GetDiseaseInfoResponse) String() string {
+func (x *GetDiseaseInfoAndTreatmentPlanResponse) String() string {
 	return protoimpl.X.MessageStringOf(x)
 }
 
-func (*GetDiseaseInfoResponse) ProtoMessage() {}
+func (*GetDiseaseInfoAndTreatmentPlanResponse) ProtoMessage() {}
 
-func (x *GetDiseaseInfoResponse) ProtoReflect() protoreflect.Message {
+func (x *GetDiseaseInfoAndTreatmentPlanResponse) ProtoReflect() protoreflect.Message {
 	mi := &file_zeus_zeus_proto_msgTypes[6]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -436,37 +436,38 @@ func (x *GetDiseaseInfoResponse) ProtoReflect() protoreflect.Message {
 	return mi.MessageOf(x)
 }
 
-// Deprecated: Use GetDiseaseInfoResponse.ProtoReflect.Descriptor instead.
-func (*GetDiseaseInfoResponse) Descriptor() ([]byte, []int) {
+// Deprecated: Use GetDiseaseInfoAndTreatmentPlanResponse.ProtoReflect.Descriptor instead.
+func (*GetDiseaseInfoAndTreatmentPlanResponse) Descriptor() ([]byte, []int) {
 	return file_zeus_zeus_proto_rawDescGZIP(), []int{6}
 }
 
-func (x *GetDiseaseInfoResponse) GetData() []*DiseaseInfo {
+func (x *GetDiseaseInfoAndTreatmentPlanResponse) GetData() []*DiseaseInfoAndTreatmentPlan {
 	if x != nil {
 		return x.Data
 	}
 	return nil
 }
 
-type DiseaseInfo struct {
+type DiseaseInfoAndTreatmentPlan struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	DiseaseName             string `protobuf:"bytes,1,opt,name=disease_name,json=diseaseName,proto3" json:"disease_name,omitempty"`                                       // 病/症名称
-	Syndrome                string `protobuf:"bytes,2,opt,name=syndrome,proto3" json:"syndrome,omitempty"`                                                                // 证候
-	ResultScore             int64  `protobuf:"varint,3,opt,name=result_score,json=resultScore,proto3" json:"result_score,omitempty"`                                      // 分值
-	DiseaseCode             string `protobuf:"bytes,4,opt,name=disease_code,json=diseaseCode,proto3" json:"disease_code,omitempty"`                                       // 病症编码
-	SyndromeCode            string `protobuf:"bytes,5,opt,name=syndrome_code,json=syndromeCode,proto3" json:"syndrome_code,omitempty"`                                    // 证候编码
-	SymptomsExplanation     string `protobuf:"bytes,6,opt,name=symptoms_explanation,json=symptomsExplanation,proto3" json:"symptoms_explanation,omitempty"`               // 病症解释
-	EtiologyAndPathogenesis string `protobuf:"bytes,7,opt,name=etiology_and_pathogenesis,json=etiologyAndPathogenesis,proto3" json:"etiology_and_pathogenesis,omitempty"` // 病因病机
-	ClinicalManifestation   string `protobuf:"bytes,8,opt,name=clinical_manifestation,json=clinicalManifestation,proto3" json:"clinical_manifestation,omitempty"`         // 临床表现
-	TherapeuticPrinciple    string `protobuf:"bytes,9,opt,name=therapeutic_principle,json=therapeuticPrinciple,proto3" json:"therapeutic_principle,omitempty"`            // 治则
-	ReferenceFiles          string `protobuf:"bytes,10,opt,name=reference_files,json=referenceFiles,proto3" json:"reference_files,omitempty"`                             // 参考文献
+	DiseaseName             string           `protobuf:"bytes,1,opt,name=disease_name,json=diseaseName,proto3" json:"disease_name,omitempty"`                                       // 病/症名称
+	Syndrome                string           `protobuf:"bytes,2,opt,name=syndrome,proto3" json:"syndrome,omitempty"`                                                                // 证候
+	ResultScore             int64            `protobuf:"varint,3,opt,name=result_score,json=resultScore,proto3" json:"result_score,omitempty"`                                      // 分值
+	DiseaseCode             string           `protobuf:"bytes,4,opt,name=disease_code,json=diseaseCode,proto3" json:"disease_code,omitempty"`                                       // 病症编码
+	SyndromeCode            string           `protobuf:"bytes,5,opt,name=syndrome_code,json=syndromeCode,proto3" json:"syndrome_code,omitempty"`                                    // 证候编码
+	SymptomsExplanation     string           `protobuf:"bytes,6,opt,name=symptoms_explanation,json=symptomsExplanation,proto3" json:"symptoms_explanation,omitempty"`               // 病症解释
+	EtiologyAndPathogenesis string           `protobuf:"bytes,7,opt,name=etiology_and_pathogenesis,json=etiologyAndPathogenesis,proto3" json:"etiology_and_pathogenesis,omitempty"` // 病因病机
+	ClinicalManifestation   string           `protobuf:"bytes,8,opt,name=clinical_manifestation,json=clinicalManifestation,proto3" json:"clinical_manifestation,omitempty"`         // 临床表现
+	TherapeuticPrinciple    string           `protobuf:"bytes,9,opt,name=therapeutic_principle,json=therapeuticPrinciple,proto3" json:"therapeutic_principle,omitempty"`            // 治则
+	ReferenceFiles          string           `protobuf:"bytes,10,opt,name=reference_files,json=referenceFiles,proto3" json:"reference_files,omitempty"`                             // 参考文献
+	TreatmentPlans          []*TreatmentPlan `protobuf:"bytes,11,rep,name=treatment_plans,json=treatmentPlans,proto3" json:"treatment_plans,omitempty"`                             // 治疗方案列表
 }
 
-func (x *DiseaseInfo) Reset() {
-	*x = DiseaseInfo{}
+func (x *DiseaseInfoAndTreatmentPlan) Reset() {
+	*x = DiseaseInfoAndTreatmentPlan{}
 	if protoimpl.UnsafeEnabled {
 		mi := &file_zeus_zeus_proto_msgTypes[7]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -474,13 +475,13 @@ func (x *DiseaseInfo) Reset() {
 	}
 }
 
-func (x *DiseaseInfo) String() string {
+func (x *DiseaseInfoAndTreatmentPlan) String() string {
 	return protoimpl.X.MessageStringOf(x)
 }
 
-func (*DiseaseInfo) ProtoMessage() {}
+func (*DiseaseInfoAndTreatmentPlan) ProtoMessage() {}
 
-func (x *DiseaseInfo) ProtoReflect() protoreflect.Message {
+func (x *DiseaseInfoAndTreatmentPlan) ProtoReflect() protoreflect.Message {
 	mi := &file_zeus_zeus_proto_msgTypes[7]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -492,195 +493,84 @@ func (x *DiseaseInfo) ProtoReflect() protoreflect.Message {
 	return mi.MessageOf(x)
 }
 
-// Deprecated: Use DiseaseInfo.ProtoReflect.Descriptor instead.
-func (*DiseaseInfo) Descriptor() ([]byte, []int) {
+// Deprecated: Use DiseaseInfoAndTreatmentPlan.ProtoReflect.Descriptor instead.
+func (*DiseaseInfoAndTreatmentPlan) Descriptor() ([]byte, []int) {
 	return file_zeus_zeus_proto_rawDescGZIP(), []int{7}
 }
 
-func (x *DiseaseInfo) GetDiseaseName() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetDiseaseName() string {
 	if x != nil {
 		return x.DiseaseName
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetSyndrome() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetSyndrome() string {
 	if x != nil {
 		return x.Syndrome
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetResultScore() int64 {
+func (x *DiseaseInfoAndTreatmentPlan) GetResultScore() int64 {
 	if x != nil {
 		return x.ResultScore
 	}
 	return 0
 }
 
-func (x *DiseaseInfo) GetDiseaseCode() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetDiseaseCode() string {
 	if x != nil {
 		return x.DiseaseCode
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetSyndromeCode() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetSyndromeCode() string {
 	if x != nil {
 		return x.SyndromeCode
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetSymptomsExplanation() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetSymptomsExplanation() string {
 	if x != nil {
 		return x.SymptomsExplanation
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetEtiologyAndPathogenesis() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetEtiologyAndPathogenesis() string {
 	if x != nil {
 		return x.EtiologyAndPathogenesis
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetClinicalManifestation() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetClinicalManifestation() string {
 	if x != nil {
 		return x.ClinicalManifestation
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetTherapeuticPrinciple() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetTherapeuticPrinciple() string {
 	if x != nil {
 		return x.TherapeuticPrinciple
 	}
 	return ""
 }
 
-func (x *DiseaseInfo) GetReferenceFiles() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetReferenceFiles() string {
 	if x != nil {
 		return x.ReferenceFiles
 	}
 	return ""
 }
 
-type GetTreatmentPlanRequest struct {
-	state         protoimpl.MessageState
-	sizeCache     protoimpl.SizeCache
-	unknownFields protoimpl.UnknownFields
-
-	DiseaseName  string `protobuf:"bytes,1,opt,name=disease_name,json=diseaseName,proto3" json:"disease_name,omitempty"`    // 病/症名称
-	Syndrome     string `protobuf:"bytes,2,opt,name=syndrome,proto3" json:"syndrome,omitempty"`                             // 证候
-	DiseaseCode  string `protobuf:"bytes,3,opt,name=disease_code,json=diseaseCode,proto3" json:"disease_code,omitempty"`    // 病/症编码
-	SyndromeCode string `protobuf:"bytes,4,opt,name=syndrome_code,json=syndromeCode,proto3" json:"syndrome_code,omitempty"` // 证候编码
-}
-
-func (x *GetTreatmentPlanRequest) Reset() {
-	*x = GetTreatmentPlanRequest{}
-	if protoimpl.UnsafeEnabled {
-		mi := &file_zeus_zeus_proto_msgTypes[8]
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		ms.StoreMessageInfo(mi)
-	}
-}
-
-func (x *GetTreatmentPlanRequest) String() string {
-	return protoimpl.X.MessageStringOf(x)
-}
-
-func (*GetTreatmentPlanRequest) ProtoMessage() {}
-
-func (x *GetTreatmentPlanRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_zeus_zeus_proto_msgTypes[8]
-	if protoimpl.UnsafeEnabled && x != nil {
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		if ms.LoadMessageInfo() == nil {
-			ms.StoreMessageInfo(mi)
-		}
-		return ms
-	}
-	return mi.MessageOf(x)
-}
-
-// Deprecated: Use GetTreatmentPlanRequest.ProtoReflect.Descriptor instead.
-func (*GetTreatmentPlanRequest) Descriptor() ([]byte, []int) {
-	return file_zeus_zeus_proto_rawDescGZIP(), []int{8}
-}
-
-func (x *GetTreatmentPlanRequest) GetDiseaseName() string {
+func (x *DiseaseInfoAndTreatmentPlan) GetTreatmentPlans() []*TreatmentPlan {
 	if x != nil {
-		return x.DiseaseName
-	}
-	return ""
-}
-
-func (x *GetTreatmentPlanRequest) GetSyndrome() string {
-	if x != nil {
-		return x.Syndrome
-	}
-	return ""
-}
-
-func (x *GetTreatmentPlanRequest) GetDiseaseCode() string {
-	if x != nil {
-		return x.DiseaseCode
-	}
-	return ""
-}
-
-func (x *GetTreatmentPlanRequest) GetSyndromeCode() string {
-	if x != nil {
-		return x.SyndromeCode
-	}
-	return ""
-}
-
-type GetTreatmentPlanResponse struct {
-	state         protoimpl.MessageState
-	sizeCache     protoimpl.SizeCache
-	unknownFields protoimpl.UnknownFields
-
-	Data []*TreatmentPlan `protobuf:"bytes,1,rep,name=data,proto3" json:"data,omitempty"` // 治疗方案列表
-}
-
-func (x *GetTreatmentPlanResponse) Reset() {
-	*x = GetTreatmentPlanResponse{}
-	if protoimpl.UnsafeEnabled {
-		mi := &file_zeus_zeus_proto_msgTypes[9]
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		ms.StoreMessageInfo(mi)
-	}
-}
-
-func (x *GetTreatmentPlanResponse) String() string {
-	return protoimpl.X.MessageStringOf(x)
-}
-
-func (*GetTreatmentPlanResponse) ProtoMessage() {}
-
-func (x *GetTreatmentPlanResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_zeus_zeus_proto_msgTypes[9]
-	if protoimpl.UnsafeEnabled && x != nil {
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		if ms.LoadMessageInfo() == nil {
-			ms.StoreMessageInfo(mi)
-		}
-		return ms
-	}
-	return mi.MessageOf(x)
-}
-
-// Deprecated: Use GetTreatmentPlanResponse.ProtoReflect.Descriptor instead.
-func (*GetTreatmentPlanResponse) Descriptor() ([]byte, []int) {
-	return file_zeus_zeus_proto_rawDescGZIP(), []int{9}
-}
-
-func (x *GetTreatmentPlanResponse) GetData() []*TreatmentPlan {
-	if x != nil {
-		return x.Data
+		return x.TreatmentPlans
 	}
 	return nil
 }
@@ -690,23 +580,23 @@ type TreatmentPlan struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	GranularPrescriptionInfo *GranularPrescriptionInfo `protobuf:"bytes,1,opt,name=granularPrescriptionInfo,proto3" json:"granularPrescriptionInfo,omitempty"`                 // 颗粒处方信息
-	TeaSubstitute            string                    `protobuf:"bytes,2,opt,name=tea_substitute,json=teaSubstitute,proto3" json:"tea_substitute,omitempty"`                  // 代茶饮
-	MedicatedFood            string                    `protobuf:"bytes,3,opt,name=medicated_food,json=medicatedFood,proto3" json:"medicated_food,omitempty"`                  // 药膳
-	Ointment                 string                    `protobuf:"bytes,4,opt,name=ointment,proto3" json:"ointment,omitempty"`                                                 // 膏方
-	Electroacupuncture       string                    `protobuf:"bytes,5,opt,name=electroacupuncture,proto3" json:"electroacupuncture,omitempty"`                             // 电针
-	CuppingAndScraping       string                    `protobuf:"bytes,6,opt,name=cupping_and_scraping,json=cuppingAndScraping,proto3" json:"cupping_and_scraping,omitempty"` // 拔罐刮痧
-	Moxibustion              string                    `protobuf:"bytes,7,opt,name=moxibustion,proto3" json:"moxibustion,omitempty"`                                           // 灸疗
-	AcupointSticking         string                    `protobuf:"bytes,8,opt,name=acupoint_sticking,json=acupointSticking,proto3" json:"acupoint_sticking,omitempty"`         // 穴位贴
-	EnergyChamber            string                    `protobuf:"bytes,9,opt,name=energy_chamber,json=energyChamber,proto3" json:"energy_chamber,omitempty"`                  // 能量舱
-	ManualMassage            string                    `protobuf:"bytes,10,opt,name=manual_massage,json=manualMassage,proto3" json:"manual_massage,omitempty"`                 // 人工按摩
-	ReferenceFiles           string                    `protobuf:"bytes,11,opt,name=reference_files,json=referenceFiles,proto3" json:"reference_files,omitempty"`              // 参考文献
+	GranularPrescriptionInfo *GranularPrescriptionInfo `protobuf:"bytes,1,opt,name=granular_prescription_info,json=granularPrescriptionInfo,proto3" json:"granular_prescription_info,omitempty"` // 颗粒处方信息
+	TeaSubstitute            string                    `protobuf:"bytes,2,opt,name=tea_substitute,json=teaSubstitute,proto3" json:"tea_substitute,omitempty"`                                    // 代茶饮
+	MedicatedFood            string                    `protobuf:"bytes,3,opt,name=medicated_food,json=medicatedFood,proto3" json:"medicated_food,omitempty"`                                    // 药膳
+	Ointment                 string                    `protobuf:"bytes,4,opt,name=ointment,proto3" json:"ointment,omitempty"`                                                                   // 膏方
+	Electroacupuncture       string                    `protobuf:"bytes,5,opt,name=electroacupuncture,proto3" json:"electroacupuncture,omitempty"`                                               // 电针
+	CuppingAndScraping       string                    `protobuf:"bytes,6,opt,name=cupping_and_scraping,json=cuppingAndScraping,proto3" json:"cupping_and_scraping,omitempty"`                   // 拔罐刮痧
+	Moxibustion              string                    `protobuf:"bytes,7,opt,name=moxibustion,proto3" json:"moxibustion,omitempty"`                                                             // 灸疗
+	AcupointSticking         string                    `protobuf:"bytes,8,opt,name=acupoint_sticking,json=acupointSticking,proto3" json:"acupoint_sticking,omitempty"`                           // 穴位贴
+	EnergyChamber            string                    `protobuf:"bytes,9,opt,name=energy_chamber,json=energyChamber,proto3" json:"energy_chamber,omitempty"`                                    // 能量舱
+	ManualMassage            string                    `protobuf:"bytes,10,opt,name=manual_massage,json=manualMassage,proto3" json:"manual_massage,omitempty"`                                   // 人工按摩
+	ReferenceFiles           string                    `protobuf:"bytes,11,opt,name=reference_files,json=referenceFiles,proto3" json:"reference_files,omitempty"`                                // 参考文献
 }
 
 func (x *TreatmentPlan) Reset() {
 	*x = TreatmentPlan{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_zeus_zeus_proto_msgTypes[10]
+		mi := &file_zeus_zeus_proto_msgTypes[8]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -719,7 +609,7 @@ func (x *TreatmentPlan) String() string {
 func (*TreatmentPlan) ProtoMessage() {}
 
 func (x *TreatmentPlan) ProtoReflect() protoreflect.Message {
-	mi := &file_zeus_zeus_proto_msgTypes[10]
+	mi := &file_zeus_zeus_proto_msgTypes[8]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -732,7 +622,7 @@ func (x *TreatmentPlan) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TreatmentPlan.ProtoReflect.Descriptor instead.
 func (*TreatmentPlan) Descriptor() ([]byte, []int) {
-	return file_zeus_zeus_proto_rawDescGZIP(), []int{10}
+	return file_zeus_zeus_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *TreatmentPlan) GetGranularPrescriptionInfo() *GranularPrescriptionInfo {
@@ -826,7 +716,7 @@ type Data struct {
 func (x *Data) Reset() {
 	*x = Data{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_zeus_zeus_proto_msgTypes[11]
+		mi := &file_zeus_zeus_proto_msgTypes[9]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -839,7 +729,7 @@ func (x *Data) String() string {
 func (*Data) ProtoMessage() {}
 
 func (x *Data) ProtoReflect() protoreflect.Message {
-	mi := &file_zeus_zeus_proto_msgTypes[11]
+	mi := &file_zeus_zeus_proto_msgTypes[9]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -852,7 +742,7 @@ func (x *Data) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Data.ProtoReflect.Descriptor instead.
 func (*Data) Descriptor() ([]byte, []int) {
-	return file_zeus_zeus_proto_rawDescGZIP(), []int{11}
+	return file_zeus_zeus_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *Data) GetDrugId() string {
@@ -897,7 +787,7 @@ type GranularPrescriptionInfo struct {
 func (x *GranularPrescriptionInfo) Reset() {
 	*x = GranularPrescriptionInfo{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_zeus_zeus_proto_msgTypes[12]
+		mi := &file_zeus_zeus_proto_msgTypes[10]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -910,7 +800,7 @@ func (x *GranularPrescriptionInfo) String() string {
 func (*GranularPrescriptionInfo) ProtoMessage() {}
 
 func (x *GranularPrescriptionInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_zeus_zeus_proto_msgTypes[12]
+	mi := &file_zeus_zeus_proto_msgTypes[10]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -923,7 +813,7 @@ func (x *GranularPrescriptionInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GranularPrescriptionInfo.ProtoReflect.Descriptor instead.
 func (*GranularPrescriptionInfo) Descriptor() ([]byte, []int) {
-	return file_zeus_zeus_proto_rawDescGZIP(), []int{12}
+	return file_zeus_zeus_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *GranularPrescriptionInfo) GetId() string {
@@ -1009,8 +899,9 @@ var file_zeus_zeus_proto_rawDesc = []byte{
 	0x6f, 0x70, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x5f, 0x6c, 0x69, 0x73, 0x74,
 	0x18, 0x05, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x10, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x4f, 0x70,
 	0x74, 0x69, 0x6f, 0x6e, 0x4e, 0x61, 0x6d, 0x65, 0x52, 0x0e, 0x6f, 0x70, 0x74, 0x69, 0x6f, 0x6e,
-	0x4e, 0x61, 0x6d, 0x65, 0x4c, 0x69, 0x73, 0x74, 0x22, 0xa5, 0x01, 0x0a, 0x15, 0x47, 0x65, 0x74,
-	0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x52, 0x65, 0x71, 0x75, 0x65,
+	0x4e, 0x61, 0x6d, 0x65, 0x4c, 0x69, 0x73, 0x74, 0x22, 0xb5, 0x01, 0x0a, 0x25, 0x47, 0x65, 0x74,
+	0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x41, 0x6e, 0x64, 0x54, 0x72,
+	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65,
 	0x73, 0x74, 0x12, 0x2b, 0x0a, 0x0c, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x6e, 0x61,
 	0x6d, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x42, 0x08, 0xfa, 0x42, 0x05, 0x72, 0x03, 0xd0,
 	0x01, 0x01, 0x52, 0x0b, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12,
@@ -1020,12 +911,15 @@ var file_zeus_zeus_proto_rawDesc = []byte{
 	0x6f, 0x70, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x5f, 0x6c, 0x69, 0x73, 0x74,
 	0x18, 0x03, 0x20, 0x03, 0x28, 0x09, 0x42, 0x08, 0xfa, 0x42, 0x05, 0x92, 0x01, 0x02, 0x28, 0x01,
 	0x52, 0x0e, 0x6f, 0x70, 0x74, 0x69, 0x6f, 0x6e, 0x43, 0x6f, 0x64, 0x65, 0x4c, 0x69, 0x73, 0x74,
-	0x22, 0x3f, 0x0a, 0x16, 0x47, 0x65, 0x74, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e,
-	0x66, 0x6f, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x25, 0x0a, 0x04, 0x64, 0x61,
-	0x74, 0x61, 0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x11, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e,
-	0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x52, 0x04, 0x64, 0x61, 0x74,
-	0x61, 0x22, 0xbb, 0x03, 0x0a, 0x0b, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66,
-	0x6f, 0x12, 0x21, 0x0a, 0x0c, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x6e, 0x61, 0x6d,
+	0x22, 0x5f, 0x0a, 0x26, 0x47, 0x65, 0x74, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e,
+	0x66, 0x6f, 0x41, 0x6e, 0x64, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c,
+	0x61, 0x6e, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x35, 0x0a, 0x04, 0x64, 0x61,
+	0x74, 0x61, 0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e,
+	0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x41, 0x6e, 0x64, 0x54, 0x72,
+	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x04, 0x64, 0x61, 0x74,
+	0x61, 0x22, 0x89, 0x04, 0x0a, 0x1b, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66,
+	0x6f, 0x41, 0x6e, 0x64, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61,
+	0x6e, 0x12, 0x21, 0x0a, 0x0c, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x6e, 0x61, 0x6d,
 	0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0b, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65,
 	0x4e, 0x61, 0x6d, 0x65, 0x12, 0x1a, 0x0a, 0x08, 0x73, 0x79, 0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65,
 	0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x73, 0x79, 0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65,
@@ -1051,27 +945,14 @@ var file_zeus_zeus_proto_rawDesc = []byte{
 	0x52, 0x14, 0x74, 0x68, 0x65, 0x72, 0x61, 0x70, 0x65, 0x75, 0x74, 0x69, 0x63, 0x50, 0x72, 0x69,
 	0x6e, 0x63, 0x69, 0x70, 0x6c, 0x65, 0x12, 0x27, 0x0a, 0x0f, 0x72, 0x65, 0x66, 0x65, 0x72, 0x65,
 	0x6e, 0x63, 0x65, 0x5f, 0x66, 0x69, 0x6c, 0x65, 0x73, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x09, 0x52,
-	0x0e, 0x72, 0x65, 0x66, 0x65, 0x72, 0x65, 0x6e, 0x63, 0x65, 0x46, 0x69, 0x6c, 0x65, 0x73, 0x22,
-	0xc8, 0x01, 0x0a, 0x17, 0x47, 0x65, 0x74, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74,
-	0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x2b, 0x0a, 0x0c, 0x64,
-	0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28,
-	0x09, 0x42, 0x08, 0xfa, 0x42, 0x05, 0x72, 0x03, 0xd0, 0x01, 0x01, 0x52, 0x0b, 0x64, 0x69, 0x73,
-	0x65, 0x61, 0x73, 0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x24, 0x0a, 0x08, 0x73, 0x79, 0x6e, 0x64,
-	0x72, 0x6f, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x42, 0x08, 0xfa, 0x42, 0x05, 0x72,
-	0x03, 0xd0, 0x01, 0x01, 0x52, 0x08, 0x73, 0x79, 0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65, 0x12, 0x2b,
-	0x0a, 0x0c, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x03,
-	0x20, 0x01, 0x28, 0x09, 0x42, 0x08, 0xfa, 0x42, 0x05, 0x72, 0x03, 0xd0, 0x01, 0x01, 0x52, 0x0b,
-	0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x2d, 0x0a, 0x0d, 0x73,
-	0x79, 0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x04, 0x20, 0x01,
-	0x28, 0x09, 0x42, 0x08, 0xfa, 0x42, 0x05, 0x72, 0x03, 0xd0, 0x01, 0x01, 0x52, 0x0c, 0x73, 0x79,
-	0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x22, 0x43, 0x0a, 0x18, 0x47, 0x65,
-	0x74, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65,
-	0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x27, 0x0a, 0x04, 0x64, 0x61, 0x74, 0x61, 0x18, 0x01,
-	0x20, 0x03, 0x28, 0x0b, 0x32, 0x13, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x54, 0x72, 0x65, 0x61,
-	0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x04, 0x64, 0x61, 0x74, 0x61, 0x22,
-	0xfd, 0x03, 0x0a, 0x0d, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61,
-	0x6e, 0x12, 0x5a, 0x0a, 0x18, 0x67, 0x72, 0x61, 0x6e, 0x75, 0x6c, 0x61, 0x72, 0x50, 0x72, 0x65,
-	0x73, 0x63, 0x72, 0x69, 0x70, 0x74, 0x69, 0x6f, 0x6e, 0x49, 0x6e, 0x66, 0x6f, 0x18, 0x01, 0x20,
+	0x0e, 0x72, 0x65, 0x66, 0x65, 0x72, 0x65, 0x6e, 0x63, 0x65, 0x46, 0x69, 0x6c, 0x65, 0x73, 0x12,
+	0x3c, 0x0a, 0x0f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61,
+	0x6e, 0x73, 0x18, 0x0b, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x13, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e,
+	0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x0e, 0x74,
+	0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x73, 0x22, 0xff, 0x03,
+	0x0a, 0x0d, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x12,
+	0x5c, 0x0a, 0x1a, 0x67, 0x72, 0x61, 0x6e, 0x75, 0x6c, 0x61, 0x72, 0x5f, 0x70, 0x72, 0x65, 0x73,
+	0x63, 0x72, 0x69, 0x70, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x69, 0x6e, 0x66, 0x6f, 0x18, 0x01, 0x20,
 	0x01, 0x28, 0x0b, 0x32, 0x1e, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x47, 0x72, 0x61, 0x6e, 0x75,
 	0x6c, 0x61, 0x72, 0x50, 0x72, 0x65, 0x73, 0x63, 0x72, 0x69, 0x70, 0x74, 0x69, 0x6f, 0x6e, 0x49,
 	0x6e, 0x66, 0x6f, 0x52, 0x18, 0x67, 0x72, 0x61, 0x6e, 0x75, 0x6c, 0x61, 0x72, 0x50, 0x72, 0x65,
@@ -1115,7 +996,7 @@ var file_zeus_zeus_proto_rawDesc = []byte{
 	0x73, 0x75, 0x62, 0x74, 0x72, 0x61, 0x63, 0x74, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0d,
 	0x61, 0x64, 0x64, 0x4f, 0x72, 0x53, 0x75, 0x62, 0x74, 0x72, 0x61, 0x63, 0x74, 0x12, 0x1e, 0x0a,
 	0x04, 0x64, 0x61, 0x74, 0x61, 0x18, 0x04, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x0a, 0x2e, 0x7a, 0x65,
-	0x75, 0x73, 0x2e, 0x44, 0x61, 0x74, 0x61, 0x52, 0x04, 0x64, 0x61, 0x74, 0x61, 0x32, 0xb1, 0x03,
+	0x75, 0x73, 0x2e, 0x44, 0x61, 0x74, 0x61, 0x52, 0x04, 0x64, 0x61, 0x74, 0x61, 0x32, 0xfc, 0x02,
 	0x0a, 0x0b, 0x5a, 0x65, 0x75, 0x73, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x5d, 0x0a,
 	0x0e, 0x47, 0x65, 0x74, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x4c, 0x69, 0x73, 0x74, 0x12,
 	0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75,
@@ -1129,25 +1010,22 @@ var file_zeus_zeus_proto_rawDesc = []byte{
 	0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4c, 0x69, 0x73, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e,
 	0x73, 0x65, 0x22, 0x1d, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x17, 0x12, 0x15, 0x2f, 0x76, 0x31, 0x2f,
 	0x7a, 0x65, 0x75, 0x73, 0x2f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f,
-	0x6e, 0x12, 0x6a, 0x0a, 0x0e, 0x47, 0x65, 0x74, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49,
-	0x6e, 0x66, 0x6f, 0x12, 0x1b, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x47, 0x65, 0x74, 0x44, 0x69,
-	0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
-	0x1a, 0x1c, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x47, 0x65, 0x74, 0x44, 0x69, 0x73, 0x65, 0x61,
-	0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x1d,
-	0x82, 0xd3, 0xe4, 0x93, 0x02, 0x17, 0x12, 0x15, 0x2f, 0x76, 0x31, 0x2f, 0x7a, 0x65, 0x75, 0x73,
-	0x2f, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x69, 0x6e, 0x66, 0x6f, 0x12, 0x72, 0x0a,
-	0x10, 0x47, 0x65, 0x74, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61,
-	0x6e, 0x12, 0x1d, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x47, 0x65, 0x74, 0x54, 0x72, 0x65, 0x61,
-	0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
-	0x1a, 0x1e, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x47, 0x65, 0x74, 0x54, 0x72, 0x65, 0x61, 0x74,
-	0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65,
-	0x22, 0x1f, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x19, 0x12, 0x17, 0x2f, 0x76, 0x31, 0x2f, 0x7a, 0x65,
-	0x75, 0x73, 0x2f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61,
-	0x6e, 0x42, 0x43, 0x0a, 0x09, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x42, 0x0e,
-	0x5a, 0x65, 0x75, 0x73, 0x4f, 0x75, 0x74, 0x65, 0x72, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x26,
-	0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d,
-	0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67,
-	0x6f, 0x2f, 0x7a, 0x65, 0x75, 0x73, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x6e, 0x12, 0xa8, 0x01, 0x0a, 0x1e, 0x47, 0x65, 0x74, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65,
+	0x49, 0x6e, 0x66, 0x6f, 0x41, 0x6e, 0x64, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74,
+	0x50, 0x6c, 0x61, 0x6e, 0x12, 0x2b, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x47, 0x65, 0x74, 0x44,
+	0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x41, 0x6e, 0x64, 0x54, 0x72, 0x65,
+	0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73,
+	0x74, 0x1a, 0x2c, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x47, 0x65, 0x74, 0x44, 0x69, 0x73, 0x65,
+	0x61, 0x73, 0x65, 0x49, 0x6e, 0x66, 0x6f, 0x41, 0x6e, 0x64, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d,
+	0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22,
+	0x2b, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x25, 0x12, 0x23, 0x2f, 0x76, 0x31, 0x2f, 0x7a, 0x65, 0x75,
+	0x73, 0x2f, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x61, 0x6e, 0x64, 0x5f, 0x74, 0x72,
+	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x42, 0x43, 0x0a, 0x09,
+	0x7a, 0x65, 0x75, 0x73, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x42, 0x0e, 0x5a, 0x65, 0x75, 0x73, 0x4f,
+	0x75, 0x74, 0x65, 0x72, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x26, 0x67, 0x69, 0x74, 0x6c, 0x61,
+	0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73,
+	0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x7a, 0x65, 0x75,
+	0x73, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -1162,41 +1040,37 @@ func file_zeus_zeus_proto_rawDescGZIP() []byte {
 	return file_zeus_zeus_proto_rawDescData
 }
 
-var file_zeus_zeus_proto_msgTypes = make([]protoimpl.MessageInfo, 13)
+var file_zeus_zeus_proto_msgTypes = make([]protoimpl.MessageInfo, 11)
 var file_zeus_zeus_proto_goTypes = []interface{}{
-	(*DiseaseListResponse)(nil),      // 0: zeus.DiseaseListResponse
-	(*Disease)(nil),                  // 1: zeus.Disease
-	(*ConsultationListResponse)(nil), // 2: zeus.ConsultationListResponse
-	(*OptionName)(nil),               // 3: zeus.OptionName
-	(*DiseaseOptionInfo)(nil),        // 4: zeus.DiseaseOptionInfo
-	(*GetDiseaseInfoRequest)(nil),    // 5: zeus.GetDiseaseInfoRequest
-	(*GetDiseaseInfoResponse)(nil),   // 6: zeus.GetDiseaseInfoResponse
-	(*DiseaseInfo)(nil),              // 7: zeus.DiseaseInfo
-	(*GetTreatmentPlanRequest)(nil),  // 8: zeus.GetTreatmentPlanRequest
-	(*GetTreatmentPlanResponse)(nil), // 9: zeus.GetTreatmentPlanResponse
-	(*TreatmentPlan)(nil),            // 10: zeus.TreatmentPlan
-	(*Data)(nil),                     // 11: zeus.Data
-	(*GranularPrescriptionInfo)(nil), // 12: zeus.GranularPrescriptionInfo
-	(*emptypb.Empty)(nil),            // 13: google.protobuf.Empty
+	(*DiseaseListResponse)(nil),                    // 0: zeus.DiseaseListResponse
+	(*Disease)(nil),                                // 1: zeus.Disease
+	(*ConsultationListResponse)(nil),               // 2: zeus.ConsultationListResponse
+	(*OptionName)(nil),                             // 3: zeus.OptionName
+	(*DiseaseOptionInfo)(nil),                      // 4: zeus.DiseaseOptionInfo
+	(*GetDiseaseInfoAndTreatmentPlanRequest)(nil),  // 5: zeus.GetDiseaseInfoAndTreatmentPlanRequest
+	(*GetDiseaseInfoAndTreatmentPlanResponse)(nil), // 6: zeus.GetDiseaseInfoAndTreatmentPlanResponse
+	(*DiseaseInfoAndTreatmentPlan)(nil),            // 7: zeus.DiseaseInfoAndTreatmentPlan
+	(*TreatmentPlan)(nil),                          // 8: zeus.TreatmentPlan
+	(*Data)(nil),                                   // 9: zeus.Data
+	(*GranularPrescriptionInfo)(nil),               // 10: zeus.GranularPrescriptionInfo
+	(*emptypb.Empty)(nil),                          // 11: google.protobuf.Empty
 }
 var file_zeus_zeus_proto_depIdxs = []int32{
 	1,  // 0: zeus.DiseaseListResponse.items:type_name -> zeus.Disease
 	4,  // 1: zeus.ConsultationListResponse.disease_option_info:type_name -> zeus.DiseaseOptionInfo
 	3,  // 2: zeus.DiseaseOptionInfo.option_name_list:type_name -> zeus.OptionName
-	7,  // 3: zeus.GetDiseaseInfoResponse.data:type_name -> zeus.DiseaseInfo
-	10, // 4: zeus.GetTreatmentPlanResponse.data:type_name -> zeus.TreatmentPlan
-	12, // 5: zeus.TreatmentPlan.granularPrescriptionInfo:type_name -> zeus.GranularPrescriptionInfo
-	11, // 6: zeus.GranularPrescriptionInfo.data:type_name -> zeus.Data
-	13, // 7: zeus.ZeusService.GetDiseaseList:input_type -> google.protobuf.Empty
+	7,  // 3: zeus.GetDiseaseInfoAndTreatmentPlanResponse.data:type_name -> zeus.DiseaseInfoAndTreatmentPlan
+	8,  // 4: zeus.DiseaseInfoAndTreatmentPlan.treatment_plans:type_name -> zeus.TreatmentPlan
+	10, // 5: zeus.TreatmentPlan.granular_prescription_info:type_name -> zeus.GranularPrescriptionInfo
+	9,  // 6: zeus.GranularPrescriptionInfo.data:type_name -> zeus.Data
+	11, // 7: zeus.ZeusService.GetDiseaseList:input_type -> google.protobuf.Empty
 	1,  // 8: zeus.ZeusService.GetConsultationList:input_type -> zeus.Disease
-	5,  // 9: zeus.ZeusService.GetDiseaseInfo:input_type -> zeus.GetDiseaseInfoRequest
-	8,  // 10: zeus.ZeusService.GetTreatmentPlan:input_type -> zeus.GetTreatmentPlanRequest
-	0,  // 11: zeus.ZeusService.GetDiseaseList:output_type -> zeus.DiseaseListResponse
-	2,  // 12: zeus.ZeusService.GetConsultationList:output_type -> zeus.ConsultationListResponse
-	6,  // 13: zeus.ZeusService.GetDiseaseInfo:output_type -> zeus.GetDiseaseInfoResponse
-	9,  // 14: zeus.ZeusService.GetTreatmentPlan:output_type -> zeus.GetTreatmentPlanResponse
-	11, // [11:15] is the sub-list for method output_type
-	7,  // [7:11] is the sub-list for method input_type
+	5,  // 9: zeus.ZeusService.GetDiseaseInfoAndTreatmentPlan:input_type -> zeus.GetDiseaseInfoAndTreatmentPlanRequest
+	0,  // 10: zeus.ZeusService.GetDiseaseList:output_type -> zeus.DiseaseListResponse
+	2,  // 11: zeus.ZeusService.GetConsultationList:output_type -> zeus.ConsultationListResponse
+	6,  // 12: zeus.ZeusService.GetDiseaseInfoAndTreatmentPlan:output_type -> zeus.GetDiseaseInfoAndTreatmentPlanResponse
+	10, // [10:13] is the sub-list for method output_type
+	7,  // [7:10] is the sub-list for method input_type
 	7,  // [7:7] is the sub-list for extension type_name
 	7,  // [7:7] is the sub-list for extension extendee
 	0,  // [0:7] is the sub-list for field type_name
@@ -1269,7 +1143,7 @@ func file_zeus_zeus_proto_init() {
 			}
 		}
 		file_zeus_zeus_proto_msgTypes[5].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*GetDiseaseInfoRequest); i {
+			switch v := v.(*GetDiseaseInfoAndTreatmentPlanRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1281,7 +1155,7 @@ func file_zeus_zeus_proto_init() {
 			}
 		}
 		file_zeus_zeus_proto_msgTypes[6].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*GetDiseaseInfoResponse); i {
+			switch v := v.(*GetDiseaseInfoAndTreatmentPlanResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1293,7 +1167,7 @@ func file_zeus_zeus_proto_init() {
 			}
 		}
 		file_zeus_zeus_proto_msgTypes[7].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*DiseaseInfo); i {
+			switch v := v.(*DiseaseInfoAndTreatmentPlan); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1305,30 +1179,6 @@ func file_zeus_zeus_proto_init() {
 			}
 		}
 		file_zeus_zeus_proto_msgTypes[8].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*GetTreatmentPlanRequest); i {
-			case 0:
-				return &v.state
-			case 1:
-				return &v.sizeCache
-			case 2:
-				return &v.unknownFields
-			default:
-				return nil
-			}
-		}
-		file_zeus_zeus_proto_msgTypes[9].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*GetTreatmentPlanResponse); i {
-			case 0:
-				return &v.state
-			case 1:
-				return &v.sizeCache
-			case 2:
-				return &v.unknownFields
-			default:
-				return nil
-			}
-		}
-		file_zeus_zeus_proto_msgTypes[10].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*TreatmentPlan); i {
 			case 0:
 				return &v.state
@@ -1340,7 +1190,7 @@ func file_zeus_zeus_proto_init() {
 				return nil
 			}
 		}
-		file_zeus_zeus_proto_msgTypes[11].Exporter = func(v interface{}, i int) interface{} {
+		file_zeus_zeus_proto_msgTypes[9].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*Data); i {
 			case 0:
 				return &v.state
@@ -1352,7 +1202,7 @@ func file_zeus_zeus_proto_init() {
 				return nil
 			}
 		}
-		file_zeus_zeus_proto_msgTypes[12].Exporter = func(v interface{}, i int) interface{} {
+		file_zeus_zeus_proto_msgTypes[10].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*GranularPrescriptionInfo); i {
 			case 0:
 				return &v.state
@@ -1371,7 +1221,7 @@ func file_zeus_zeus_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_zeus_zeus_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   13,
+			NumMessages:   11,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
