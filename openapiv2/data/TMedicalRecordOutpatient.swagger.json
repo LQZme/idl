@@ -138,6 +138,13 @@
             "required": true,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "userId",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
