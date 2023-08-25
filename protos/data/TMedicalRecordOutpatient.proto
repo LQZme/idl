@@ -141,6 +141,7 @@ message TMedicalRecordOutpatient {
 
 message GetTMedicalRecordOutpatientRequest {
   int64 id = 1;
+  int32 userId = 2;
 }
 
 message CreateTMedicalRecordOutpatientRequest {

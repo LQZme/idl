@@ -42,8 +42,9 @@ build-job:
         echo "Nothing to commit"
       fi
   only:
-    - master
     - branches
+  except:
+    - master
   allow_failure: false
   when: on_success
 
@@ -57,7 +58,7 @@ push_maven:
     - mvn clean package -s settings.xml -DskipTests
     - mvn deploy -s settings.xml -DskipTests
   allow_failure: false
-  when: on_success
+  when: manual
   interruptible: true
   only:
     - tags
