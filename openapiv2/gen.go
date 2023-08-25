@@ -27,7 +27,7 @@ func main() {
 		Schemes:     []string{"http"},
 		Consumes:    []string{"application/json"},
 		Produces:    []string{"application/json"},
-		Paths:       make(map[string]map[string]*PathItem),
+		Paths:       make(map[string]map[string]any),
 		Definitions: make(map[string]any),
 	}
 	// 遍历目录
@@ -79,15 +79,15 @@ func main() {
 }
 
 type Document struct {
-	Swagger     string                          `json:"swagger,omitempty"`
-	Info        *DocumentInfo                   `json:"info,omitempty"`
-	Host        string                          `json:"host,omitempty"`
-	BasePath    string                          `json:"basePath,omitempty"`
-	Schemes     []string                        `json:"schemes,omitempty"`
-	Consumes    []string                        `json:"consumes,omitempty"`
-	Produces    []string                        `json:"produces,omitempty"`
-	Paths       map[string]map[string]*PathItem `json:"paths,omitempty"`
-	Definitions map[string]any                  `json:"definitions,omitempty"`
+	Swagger     string                    `json:"swagger,omitempty"`
+	Info        *DocumentInfo             `json:"info,omitempty"`
+	Host        string                    `json:"host,omitempty"`
+	BasePath    string                    `json:"basePath,omitempty"`
+	Schemes     []string                  `json:"schemes,omitempty"`
+	Consumes    []string                  `json:"consumes,omitempty"`
+	Produces    []string                  `json:"produces,omitempty"`
+	Paths       map[string]map[string]any `json:"paths,omitempty"`
+	Definitions map[string]any            `json:"definitions,omitempty"`
 }
 type DocumentInfo struct {
 	Version string `json:"version,omitempty"`
@@ -95,21 +95,4 @@ type DocumentInfo struct {
 	License struct {
 		Name string `json:"name,omitempty"`
 	} `json:"license,omitempty"`
-}
-
-type PathItem struct {
-	Summary     string                `json:"summary,omitempty"`
-	OperationID string                `json:"operationId,omitempty"`
-	Tags        []string              `json:"tags,omitempty"`
-	Parameters  []*PathItemParameters `json:"parameters,omitempty"`
-	Responses   any                   `json:"responses,omitempty"`
-}
-
-type PathItemParameters struct {
-	Name        string `json:"name,omitempty"`
-	In          string `json:"in,omitempty"`
-	Description string `json:"description,omitempty"`
-	Required    bool   `json:"required,omitempty"`
-	Type        string `json:"type,omitempty"`
-	Format      string `json:"format,omitempty"`
 }
