@@ -135,5 +135,5 @@ message ListMedicalRecordUserMedicalExpenseResponse {
   //list
  repeated TMedicalRecordUserMedicalExpense items = 1;
 
- int32 count = 2;
+ int64 count = 2;
 }

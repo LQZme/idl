@@ -313,5 +313,5 @@ message ListMedicalRecordOutpatientChinesePrescriptionResponse {
   //list
   repeated TMedicalRecordOutpatientChinesePrescription items = 1;
 
-  int32 count = 2;
+  int64 count = 2;
 }

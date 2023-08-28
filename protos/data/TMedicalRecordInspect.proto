@@ -464,5 +464,5 @@ message ListMedicalRecordInspectResponse {
   //list
  repeated TMedicalRecordInspect items = 1 ;
 
- int32 count = 2;
+ int64 count = 2;
 }
