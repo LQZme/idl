@@ -344,5 +344,7 @@ message QueryTMedicalRecordExamineRequest {
 
 message ListMedicalRecordExamineResponse {
   //list
- repeated TMedicalRecordExamine items =1 ;
+ repeated TMedicalRecordExamine items = 1 ;
+
+ int32 count = 2;
 }

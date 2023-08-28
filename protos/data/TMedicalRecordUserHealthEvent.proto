@@ -236,5 +236,7 @@ message QueryTMedicalRecordUserHealthEventRequest {
 
 message ListMedicalRecordUserHealthEventResponse {
   //list
- repeated TMedicalRecordUserHealthEvent items =1 ;
+ repeated TMedicalRecordUserHealthEvent items = 1 ;
+
+ int32 count = 2;
 }

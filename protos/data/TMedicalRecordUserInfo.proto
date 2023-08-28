@@ -277,4 +277,5 @@ message QueryTMedicalRecordUserInfoRequest {
 message ListMedicalRecordUserInfoResponse {
   //list
   repeated TMedicalRecordUserInfo items = 1;
+  int32 count = 2;
 }

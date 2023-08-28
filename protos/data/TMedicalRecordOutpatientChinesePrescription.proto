@@ -312,4 +312,6 @@ message QueryTMedicalRecordOutpatientChinesePrescriptionRequest {
 message ListMedicalRecordOutpatientChinesePrescriptionResponse {
   //list
   repeated TMedicalRecordOutpatientChinesePrescription items = 1;
+
+  int32 count = 2;
 }

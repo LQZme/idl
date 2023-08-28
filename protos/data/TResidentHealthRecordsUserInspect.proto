@@ -1104,4 +1104,6 @@ message QueryTResidentHealthRecordsUserInspectRequest {
 message ListResidentHealthRecordsUserInspectResponse {
   //list
  repeated TResidentHealthRecordsUserInspect items =1 ;
+
+ int32 count = 2;
 }

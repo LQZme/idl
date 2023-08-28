@@ -159,5 +159,7 @@ message QueryTMedicalInstitutionInfoRequest {
 
 message ListMedicalInstitutionInfoResponse {
   //list
- repeated TMedicalInstitutionInfo items =1 ;
+ repeated TMedicalInstitutionInfo items = 1 ;
+
+ int32 count = 2;
 }

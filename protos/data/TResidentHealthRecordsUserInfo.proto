@@ -341,4 +341,6 @@ message QueryTResidentHealthRecordsUserInfoRequest {
 message ListResidentHealthRecordsUserInfoResponse {
   //list
  repeated TResidentHealthRecordsUserInfo items =1 ;
+
+ int32 count = 2;
 }
