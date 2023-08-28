@@ -31026,6 +31026,12 @@ public final class MedicalRecordOutpatient {
      */
     data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatientOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <code>int32 count = 2;</code>
+     * @return The count.
+     */
+    int getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListMedicalRecordOutpatientResponse}
@@ -31124,6 +31130,17 @@ public final class MedicalRecordOutpatient {
       return items_.get(index);
     }
 
+    public static final int COUNT_FIELD_NUMBER = 2;
+    private int count_ = 0;
+    /**
+     * <code>int32 count = 2;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public int getCount() {
+      return count_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -31141,6 +31158,9 @@ public final class MedicalRecordOutpatient {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (count_ != 0) {
+        output.writeInt32(2, count_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -31153,6 +31173,10 @@ public final class MedicalRecordOutpatient {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (count_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -31171,6 +31195,8 @@ public final class MedicalRecordOutpatient {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -31186,6 +31212,8 @@ public final class MedicalRecordOutpatient {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -31324,6 +31352,7 @@ public final class MedicalRecordOutpatient {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        count_ = 0;
         return this;
       }
 
@@ -31370,6 +31399,9 @@ public final class MedicalRecordOutpatient {
 
       private void buildPartial0(data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.count_ = count_;
+        }
       }
 
       @java.lang.Override
@@ -31442,6 +31474,9 @@ public final class MedicalRecordOutpatient {
             }
           }
         }
+        if (other.getCount() != 0) {
+          setCount(other.getCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -31481,6 +31516,11 @@ public final class MedicalRecordOutpatient {
                 }
                 break;
               } // case 10
+              case 16: {
+                count_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -31809,6 +31849,38 @@ public final class MedicalRecordOutpatient {
         }
         return itemsBuilder_;
       }
+
+      private int count_ ;
+      /**
+       * <code>int32 count = 2;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public int getCount() {
+        return count_;
+      }
+      /**
+       * <code>int32 count = 2;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(int value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -32037,31 +32109,31 @@ public final class MedicalRecordOutpatient {
       "icalDepartmentId\030\010 \001(\t\022\027\n\017receptionStatu" +
       "s\030\t \001(\005\022\020\n\010userName\030\n \001(\t\022\r\n\005phone\030\013 \001(\t" +
       "\022\032\n\022diagnosisStartTime\030\014 \001(\t\022\030\n\020diagnosi" +
-      "sEndTime\030\r \001(\t\"\\\n#ListMedicalRecordOutpa" +
+      "sEndTime\030\r \001(\t\"k\n#ListMedicalRecordOutpa" +
       "tientResponse\0225\n\005items\030\001 \003(\0132&.data.medi" +
-      "cal.TMedicalRecordOutpatient2\374\005\n\036Medical" +
-      "RecordOutpatientService\022\244\001\n\033GetTMedicalR" +
-      "ecordOutpatient\0220.data.medical.GetTMedic" +
-      "alRecordOutpatientRequest\032&.data.medical" +
-      ".TMedicalRecordOutpatient\"+\202\323\344\223\002%\022#/v1/m" +
-      "edical/record/out_patient/{id}\022\273\001\n\036Creat" +
-      "eTMedicalRecordOutpatient\0223.data.medical" +
-      ".CreateTMedicalRecordOutpatientRequest\0324" +
-      ".data.medical.CreateTMedicalRecordOutpat" +
-      "ientResponse\".\202\323\344\223\002(\"#/v1/medical/record" +
-      "/out_patient/info:\001*\022\273\001\n\036UpdateTMedicalR" +
-      "ecordOutpatient\0223.data.medical.UpdateTMe" +
-      "dicalRecordOutpatientRequest\0324.data.medi" +
-      "cal.UpdateTMedicalRecordOutpatientRespon" +
-      "se\".\202\323\344\223\002(\032#/v1/medical/record/out_patie" +
-      "nt/info:\001*\022\266\001\n\035QueryTMedicalRecordOutpat" +
-      "ient\0222.data.medical.QueryTMedicalRecordO" +
-      "utpatientRequest\0321.data.medical.ListMedi" +
+      "cal.TMedicalRecordOutpatient\022\r\n\005count\030\002 " +
+      "\001(\0052\374\005\n\036MedicalRecordOutpatientService\022\244" +
+      "\001\n\033GetTMedicalRecordOutpatient\0220.data.me" +
+      "dical.GetTMedicalRecordOutpatientRequest" +
+      "\032&.data.medical.TMedicalRecordOutpatient" +
+      "\"+\202\323\344\223\002%\022#/v1/medical/record/out_patient" +
+      "/{id}\022\273\001\n\036CreateTMedicalRecordOutpatient" +
+      "\0223.data.medical.CreateTMedicalRecordOutp" +
+      "atientRequest\0324.data.medical.CreateTMedi" +
       "calRecordOutpatientResponse\".\202\323\344\223\002(\"#/v1" +
-      "/medical/record/out_patient/list:\001*BO\n\014d" +
-      "ata.medicalB\027MedicalRecordOutpatientZ&gi" +
-      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
-      "oto3"
+      "/medical/record/out_patient/info:\001*\022\273\001\n\036" +
+      "UpdateTMedicalRecordOutpatient\0223.data.me" +
+      "dical.UpdateTMedicalRecordOutpatientRequ" +
+      "est\0324.data.medical.UpdateTMedicalRecordO" +
+      "utpatientResponse\".\202\323\344\223\002(\032#/v1/medical/r" +
+      "ecord/out_patient/info:\001*\022\266\001\n\035QueryTMedi" +
+      "calRecordOutpatient\0222.data.medical.Query" +
+      "TMedicalRecordOutpatientRequest\0321.data.m" +
+      "edical.ListMedicalRecordOutpatientRespon" +
+      "se\".\202\323\344\223\002(\"#/v1/medical/record/out_patie" +
+      "nt/list:\001*BO\n\014data.medicalB\027MedicalRecor" +
+      "dOutpatientZ&gitlab.yzygs.com/physician/" +
+      "idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -32115,7 +32187,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_ListMedicalRecordOutpatientResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordOutpatientResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Count", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

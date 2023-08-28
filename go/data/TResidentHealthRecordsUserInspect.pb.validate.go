@@ -1893,6 +1893,8 @@ func (m *ListResidentHealthRecordsUserInspectResponse) validate(all bool) error 
 
 	}
 
+	// no validation rules for Count
+
 	if len(errors) > 0 {
 		return ListResidentHealthRecordsUserInspectResponseMultiError(errors)
 	}

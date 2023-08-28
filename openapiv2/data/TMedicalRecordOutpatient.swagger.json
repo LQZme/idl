@@ -380,6 +380,10 @@
             "$ref": "#/definitions/medicalTMedicalRecordOutpatient"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },

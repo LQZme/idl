@@ -272,6 +272,10 @@
             "$ref": "#/definitions/medicalTMedicalRecordUserHealthEvent"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },

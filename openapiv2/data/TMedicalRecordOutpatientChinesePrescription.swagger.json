@@ -325,6 +325,10 @@
             "$ref": "#/definitions/medicalTMedicalRecordOutpatientChinesePrescription"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
