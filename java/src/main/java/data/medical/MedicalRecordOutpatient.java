@@ -120,7 +120,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -129,7 +129,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getSex();
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -270,7 +270,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *接诊状态 (需要业务方提供同步)
+     *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
      * </pre>
      *
      * <code>int32 receptionStatus = 16;</code>
@@ -937,6 +937,26 @@ public final class MedicalRecordOutpatient {
      */
     com.google.protobuf.ByteString
         getAuxiliaryInspectionResultBytes();
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordOutpatient}
@@ -994,6 +1014,7 @@ public final class MedicalRecordOutpatient {
       physicalExamination_ = "";
       observations_ = "";
       auxiliaryInspectionResult_ = "";
+      phone_ = "";
     }
 
     @java.lang.Override
@@ -1239,7 +1260,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object sex_ = "";
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -1260,7 +1281,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -1565,7 +1586,7 @@ public final class MedicalRecordOutpatient {
     private int receptionStatus_ = 0;
     /**
      * <pre>
-     *接诊状态 (需要业务方提供同步)
+     *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
      * </pre>
      *
      * <code>int32 receptionStatus = 16;</code>
@@ -3127,6 +3148,53 @@ public final class MedicalRecordOutpatient {
       }
     }
 
+    public static final int PHONE_FIELD_NUMBER = 50;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3287,6 +3355,9 @@ public final class MedicalRecordOutpatient {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionResult_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 49, auxiliaryInspectionResult_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 50, phone_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3450,6 +3521,9 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionResult_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(49, auxiliaryInspectionResult_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50, phone_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3563,6 +3637,8 @@ public final class MedicalRecordOutpatient {
           .equals(other.getObservations())) return false;
       if (!getAuxiliaryInspectionResult()
           .equals(other.getAuxiliaryInspectionResult())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3673,6 +3749,8 @@ public final class MedicalRecordOutpatient {
       hash = (53 * hash) + getObservations().hashCode();
       hash = (37 * hash) + AUXILIARYINSPECTIONRESULT_FIELD_NUMBER;
       hash = (53 * hash) + getAuxiliaryInspectionResult().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3854,6 +3932,7 @@ public final class MedicalRecordOutpatient {
         physicalExamination_ = "";
         observations_ = "";
         auxiliaryInspectionResult_ = "";
+        phone_ = "";
         return this;
       }
 
@@ -4038,6 +4117,9 @@ public final class MedicalRecordOutpatient {
         }
         if (((from_bitField1_ & 0x00010000) != 0)) {
           result.auxiliaryInspectionResult_ = auxiliaryInspectionResult_;
+        }
+        if (((from_bitField1_ & 0x00020000) != 0)) {
+          result.phone_ = phone_;
         }
       }
 
@@ -4318,6 +4400,11 @@ public final class MedicalRecordOutpatient {
           bitField1_ |= 0x00010000;
           onChanged();
         }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField1_ |= 0x00020000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4589,6 +4676,11 @@ public final class MedicalRecordOutpatient {
                 bitField1_ |= 0x00010000;
                 break;
               } // case 394
+              case 402: {
+                phone_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00020000;
+                break;
+              } // case 402
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5066,7 +5158,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object sex_ = "";
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -5086,7 +5178,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -5107,7 +5199,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -5124,7 +5216,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -5138,7 +5230,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -5750,7 +5842,7 @@ public final class MedicalRecordOutpatient {
       private int receptionStatus_ ;
       /**
        * <pre>
-       *接诊状态 (需要业务方提供同步)
+       *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
        * </pre>
        *
        * <code>int32 receptionStatus = 16;</code>
@@ -5762,7 +5854,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *接诊状态 (需要业务方提供同步)
+       *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
        * </pre>
        *
        * <code>int32 receptionStatus = 16;</code>
@@ -5778,7 +5870,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *接诊状态 (需要业务方提供同步)
+       *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
        * </pre>
        *
        * <code>int32 receptionStatus = 16;</code>
@@ -8826,6 +8918,98 @@ public final class MedicalRecordOutpatient {
         onChanged();
         return this;
       }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField1_ = (bitField1_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -9535,7 +9719,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 6;</code>
@@ -9544,7 +9728,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getSex();
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 6;</code>
@@ -9685,7 +9869,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *接诊状态 (需要业务方提供同步)
+     *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
      * </pre>
      *
      * <code>int32 receptionStatus = 15;</code>
@@ -10352,6 +10536,26 @@ public final class MedicalRecordOutpatient {
      */
     com.google.protobuf.ByteString
         getAuxiliaryInspectionResultBytes();
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 49;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 49;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordOutpatientRequest}
@@ -10409,6 +10613,7 @@ public final class MedicalRecordOutpatient {
       physicalExamination_ = "";
       observations_ = "";
       auxiliaryInspectionResult_ = "";
+      phone_ = "";
     }
 
     @java.lang.Override
@@ -10639,7 +10844,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object sex_ = "";
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 6;</code>
@@ -10660,7 +10865,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 6;</code>
@@ -10965,7 +11170,7 @@ public final class MedicalRecordOutpatient {
     private int receptionStatus_ = 0;
     /**
      * <pre>
-     *接诊状态 (需要业务方提供同步)
+     *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
      * </pre>
      *
      * <code>int32 receptionStatus = 15;</code>
@@ -12527,6 +12732,53 @@ public final class MedicalRecordOutpatient {
       }
     }
 
+    public static final int PHONE_FIELD_NUMBER = 49;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 49;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 49;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12684,6 +12936,9 @@ public final class MedicalRecordOutpatient {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionResult_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 48, auxiliaryInspectionResult_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 49, phone_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12843,6 +13098,9 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionResult_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(48, auxiliaryInspectionResult_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(49, phone_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12954,6 +13212,8 @@ public final class MedicalRecordOutpatient {
           .equals(other.getObservations())) return false;
       if (!getAuxiliaryInspectionResult()
           .equals(other.getAuxiliaryInspectionResult())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13061,6 +13321,8 @@ public final class MedicalRecordOutpatient {
       hash = (53 * hash) + getObservations().hashCode();
       hash = (37 * hash) + AUXILIARYINSPECTIONRESULT_FIELD_NUMBER;
       hash = (53 * hash) + getAuxiliaryInspectionResult().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13241,6 +13503,7 @@ public final class MedicalRecordOutpatient {
         physicalExamination_ = "";
         observations_ = "";
         auxiliaryInspectionResult_ = "";
+        phone_ = "";
         return this;
       }
 
@@ -13422,6 +13685,9 @@ public final class MedicalRecordOutpatient {
         }
         if (((from_bitField1_ & 0x00008000) != 0)) {
           result.auxiliaryInspectionResult_ = auxiliaryInspectionResult_;
+        }
+        if (((from_bitField1_ & 0x00010000) != 0)) {
+          result.phone_ = phone_;
         }
       }
 
@@ -13699,6 +13965,11 @@ public final class MedicalRecordOutpatient {
           bitField1_ |= 0x00008000;
           onChanged();
         }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField1_ |= 0x00010000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13965,6 +14236,11 @@ public final class MedicalRecordOutpatient {
                 bitField1_ |= 0x00008000;
                 break;
               } // case 386
+              case 394: {
+                phone_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00010000;
+                break;
+              } // case 394
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14398,7 +14674,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object sex_ = "";
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 6;</code>
@@ -14418,7 +14694,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 6;</code>
@@ -14439,7 +14715,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 6;</code>
@@ -14456,7 +14732,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 6;</code>
@@ -14470,7 +14746,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 6;</code>
@@ -15082,7 +15358,7 @@ public final class MedicalRecordOutpatient {
       private int receptionStatus_ ;
       /**
        * <pre>
-       *接诊状态 (需要业务方提供同步)
+       *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
        * </pre>
        *
        * <code>int32 receptionStatus = 15;</code>
@@ -15094,7 +15370,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *接诊状态 (需要业务方提供同步)
+       *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
        * </pre>
        *
        * <code>int32 receptionStatus = 15;</code>
@@ -15110,7 +15386,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *接诊状态 (需要业务方提供同步)
+       *接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
        * </pre>
        *
        * <code>int32 receptionStatus = 15;</code>
@@ -18158,6 +18434,98 @@ public final class MedicalRecordOutpatient {
         onChanged();
         return this;
       }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 49;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 49;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 49;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 49;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField1_ = (bitField1_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 49;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -18824,7 +19192,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -18833,7 +19201,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getSex();
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -19641,6 +20009,26 @@ public final class MedicalRecordOutpatient {
      */
     com.google.protobuf.ByteString
         getAuxiliaryInspectionResultBytes();
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTMedicalRecordOutpatientRequest}
@@ -19698,6 +20086,7 @@ public final class MedicalRecordOutpatient {
       physicalExamination_ = "";
       observations_ = "";
       auxiliaryInspectionResult_ = "";
+      phone_ = "";
     }
 
     @java.lang.Override
@@ -19943,7 +20332,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object sex_ = "";
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -19964,7 +20353,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *性别代码 GB/T2261.1
+     *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
      * </pre>
      *
      * <code>string sex = 7;</code>
@@ -21831,6 +22220,53 @@ public final class MedicalRecordOutpatient {
       }
     }
 
+    public static final int PHONE_FIELD_NUMBER = 50;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 50;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -21991,6 +22427,9 @@ public final class MedicalRecordOutpatient {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionResult_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 49, auxiliaryInspectionResult_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 50, phone_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -22154,6 +22593,9 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionResult_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(49, auxiliaryInspectionResult_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50, phone_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -22267,6 +22709,8 @@ public final class MedicalRecordOutpatient {
           .equals(other.getObservations())) return false;
       if (!getAuxiliaryInspectionResult()
           .equals(other.getAuxiliaryInspectionResult())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -22377,6 +22821,8 @@ public final class MedicalRecordOutpatient {
       hash = (53 * hash) + getObservations().hashCode();
       hash = (37 * hash) + AUXILIARYINSPECTIONRESULT_FIELD_NUMBER;
       hash = (53 * hash) + getAuxiliaryInspectionResult().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22558,6 +23004,7 @@ public final class MedicalRecordOutpatient {
         physicalExamination_ = "";
         observations_ = "";
         auxiliaryInspectionResult_ = "";
+        phone_ = "";
         return this;
       }
 
@@ -22742,6 +23189,9 @@ public final class MedicalRecordOutpatient {
         }
         if (((from_bitField1_ & 0x00010000) != 0)) {
           result.auxiliaryInspectionResult_ = auxiliaryInspectionResult_;
+        }
+        if (((from_bitField1_ & 0x00020000) != 0)) {
+          result.phone_ = phone_;
         }
       }
 
@@ -23022,6 +23472,11 @@ public final class MedicalRecordOutpatient {
           bitField1_ |= 0x00010000;
           onChanged();
         }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField1_ |= 0x00020000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -23293,6 +23748,11 @@ public final class MedicalRecordOutpatient {
                 bitField1_ |= 0x00010000;
                 break;
               } // case 394
+              case 402: {
+                phone_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00020000;
+                break;
+              } // case 402
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -23770,7 +24230,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object sex_ = "";
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -23790,7 +24250,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -23811,7 +24271,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -23828,7 +24288,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -23842,7 +24302,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *性别代码 GB/T2261.1
+       *性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
        * </pre>
        *
        * <code>string sex = 7;</code>
@@ -27530,6 +27990,98 @@ public final class MedicalRecordOutpatient {
         onChanged();
         return this;
       }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField1_ = (bitField1_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 50;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -28223,6 +28775,86 @@ public final class MedicalRecordOutpatient {
      * @return The receptionStatus.
      */
     int getReceptionStatus();
+
+    /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
+     * <code>string userName = 10;</code>
+     * @return The userName.
+     */
+    java.lang.String getUserName();
+    /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
+     * <code>string userName = 10;</code>
+     * @return The bytes for userName.
+     */
+    com.google.protobuf.ByteString
+        getUserNameBytes();
+
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 11;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 11;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisStartTime = 12;</code>
+     * @return The diagnosisStartTime.
+     */
+    java.lang.String getDiagnosisStartTime();
+    /**
+     * <pre>
+     *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisStartTime = 12;</code>
+     * @return The bytes for diagnosisStartTime.
+     */
+    com.google.protobuf.ByteString
+        getDiagnosisStartTimeBytes();
+
+    /**
+     * <pre>
+     *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisEndTime = 13;</code>
+     * @return The diagnosisEndTime.
+     */
+    java.lang.String getDiagnosisEndTime();
+    /**
+     * <pre>
+     *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisEndTime = 13;</code>
+     * @return The bytes for diagnosisEndTime.
+     */
+    com.google.protobuf.ByteString
+        getDiagnosisEndTimeBytes();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordOutpatientRequest}
@@ -28241,6 +28873,10 @@ public final class MedicalRecordOutpatient {
       endTime_ = "";
       medicalOrganizationCode_ = "";
       medicalDepartmentId_ = "";
+      userName_ = "";
+      phone_ = "";
+      diagnosisStartTime_ = "";
+      diagnosisEndTime_ = "";
     }
 
     @java.lang.Override
@@ -28526,6 +29162,194 @@ public final class MedicalRecordOutpatient {
       return receptionStatus_;
     }
 
+    public static final int USERNAME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userName_ = "";
+    /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
+     * <code>string userName = 10;</code>
+     * @return The userName.
+     */
+    @java.lang.Override
+    public java.lang.String getUserName() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者名称
+     * </pre>
+     *
+     * <code>string userName = 10;</code>
+     * @return The bytes for userName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserNameBytes() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 11;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 11;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIAGNOSISSTARTTIME_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diagnosisStartTime_ = "";
+    /**
+     * <pre>
+     *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisStartTime = 12;</code>
+     * @return The diagnosisStartTime.
+     */
+    @java.lang.Override
+    public java.lang.String getDiagnosisStartTime() {
+      java.lang.Object ref = diagnosisStartTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diagnosisStartTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisStartTime = 12;</code>
+     * @return The bytes for diagnosisStartTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiagnosisStartTimeBytes() {
+      java.lang.Object ref = diagnosisStartTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diagnosisStartTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIAGNOSISENDTIME_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diagnosisEndTime_ = "";
+    /**
+     * <pre>
+     *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisEndTime = 13;</code>
+     * @return The diagnosisEndTime.
+     */
+    @java.lang.Override
+    public java.lang.String getDiagnosisEndTime() {
+      java.lang.Object ref = diagnosisEndTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diagnosisEndTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+     * </pre>
+     *
+     * <code>string diagnosisEndTime = 13;</code>
+     * @return The bytes for diagnosisEndTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiagnosisEndTimeBytes() {
+      java.lang.Object ref = diagnosisEndTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diagnosisEndTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -28566,6 +29390,18 @@ public final class MedicalRecordOutpatient {
       }
       if (receptionStatus_ != 0) {
         output.writeInt32(9, receptionStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, userName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosisStartTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, diagnosisStartTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosisEndTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, diagnosisEndTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -28608,6 +29444,18 @@ public final class MedicalRecordOutpatient {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(9, receptionStatus_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, userName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosisStartTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, diagnosisStartTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diagnosisEndTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, diagnosisEndTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -28641,6 +29489,14 @@ public final class MedicalRecordOutpatient {
           .equals(other.getMedicalDepartmentId())) return false;
       if (getReceptionStatus()
           != other.getReceptionStatus()) return false;
+      if (!getUserName()
+          .equals(other.getUserName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getDiagnosisStartTime()
+          .equals(other.getDiagnosisStartTime())) return false;
+      if (!getDiagnosisEndTime()
+          .equals(other.getDiagnosisEndTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -28671,6 +29527,14 @@ public final class MedicalRecordOutpatient {
       hash = (53 * hash) + getMedicalDepartmentId().hashCode();
       hash = (37 * hash) + RECEPTIONSTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getReceptionStatus();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUserName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + DIAGNOSISSTARTTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getDiagnosisStartTime().hashCode();
+      hash = (37 * hash) + DIAGNOSISENDTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getDiagnosisEndTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -28811,6 +29675,10 @@ public final class MedicalRecordOutpatient {
         medicalOrganizationCode_ = "";
         medicalDepartmentId_ = "";
         receptionStatus_ = 0;
+        userName_ = "";
+        phone_ = "";
+        diagnosisStartTime_ = "";
+        diagnosisEndTime_ = "";
         return this;
       }
 
@@ -28870,6 +29738,18 @@ public final class MedicalRecordOutpatient {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.receptionStatus_ = receptionStatus_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.userName_ = userName_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.diagnosisStartTime_ = diagnosisStartTime_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.diagnosisEndTime_ = diagnosisEndTime_;
         }
       }
 
@@ -28952,6 +29832,26 @@ public final class MedicalRecordOutpatient {
         if (other.getReceptionStatus() != 0) {
           setReceptionStatus(other.getReceptionStatus());
         }
+        if (!other.getUserName().isEmpty()) {
+          userName_ = other.userName_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getDiagnosisStartTime().isEmpty()) {
+          diagnosisStartTime_ = other.diagnosisStartTime_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getDiagnosisEndTime().isEmpty()) {
+          diagnosisEndTime_ = other.diagnosisEndTime_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -29023,6 +29923,26 @@ public final class MedicalRecordOutpatient {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
+              case 82: {
+                userName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 98: {
+                diagnosisStartTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 106: {
+                diagnosisEndTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -29624,6 +30544,374 @@ public final class MedicalRecordOutpatient {
       public Builder clearReceptionStatus() {
         bitField0_ = (bitField0_ & ~0x00000100);
         receptionStatus_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userName_ = "";
+      /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
+       * <code>string userName = 10;</code>
+       * @return The userName.
+       */
+      public java.lang.String getUserName() {
+        java.lang.Object ref = userName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
+       * <code>string userName = 10;</code>
+       * @return The bytes for userName.
+       */
+      public com.google.protobuf.ByteString
+          getUserNameBytes() {
+        java.lang.Object ref = userName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
+       * <code>string userName = 10;</code>
+       * @param value The userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
+       * <code>string userName = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserName() {
+        userName_ = getDefaultInstance().getUserName();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者名称
+       * </pre>
+       *
+       * <code>string userName = 10;</code>
+       * @param value The bytes for userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 11;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 11;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 11;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 11;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diagnosisStartTime_ = "";
+      /**
+       * <pre>
+       *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisStartTime = 12;</code>
+       * @return The diagnosisStartTime.
+       */
+      public java.lang.String getDiagnosisStartTime() {
+        java.lang.Object ref = diagnosisStartTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diagnosisStartTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisStartTime = 12;</code>
+       * @return The bytes for diagnosisStartTime.
+       */
+      public com.google.protobuf.ByteString
+          getDiagnosisStartTimeBytes() {
+        java.lang.Object ref = diagnosisStartTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diagnosisStartTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisStartTime = 12;</code>
+       * @param value The diagnosisStartTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosisStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diagnosisStartTime_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisStartTime = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiagnosisStartTime() {
+        diagnosisStartTime_ = getDefaultInstance().getDiagnosisStartTime();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisStartTime = 12;</code>
+       * @param value The bytes for diagnosisStartTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosisStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diagnosisStartTime_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diagnosisEndTime_ = "";
+      /**
+       * <pre>
+       *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisEndTime = 13;</code>
+       * @return The diagnosisEndTime.
+       */
+      public java.lang.String getDiagnosisEndTime() {
+        java.lang.Object ref = diagnosisEndTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diagnosisEndTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisEndTime = 13;</code>
+       * @return The bytes for diagnosisEndTime.
+       */
+      public com.google.protobuf.ByteString
+          getDiagnosisEndTimeBytes() {
+        java.lang.Object ref = diagnosisEndTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diagnosisEndTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisEndTime = 13;</code>
+       * @param value The diagnosisEndTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosisEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diagnosisEndTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisEndTime = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiagnosisEndTime() {
+        diagnosisEndTime_ = getDefaultInstance().getDiagnosisEndTime();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+       * </pre>
+       *
+       * <code>string diagnosisEndTime = 13;</code>
+       * @param value The bytes for diagnosisEndTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiagnosisEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diagnosisEndTime_ = value;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -30636,7 +31924,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String[] descriptorData = {
       "\n#data/TMedicalRecordOutpatient.proto\022\014d" +
       "ata.medical\032\034google/api/annotations.prot" +
-      "o\"\253\n\n\030TMedicalRecordOutpatient\022\n\n\002id\030\001 \001" +
+      "o\"\272\n\n\030TMedicalRecordOutpatient\022\n\n\002id\030\001 \001" +
       "(\003\022\030\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medicalD" +
       "epartmentName\030\003 \001(\t\022\033\n\023medicalDepartment" +
       "Id\030\004 \001(\t\022\020\n\010userName\030\005 \001(\t\022\016\n\006userId\030\006 \001" +
@@ -30669,107 +31957,111 @@ public final class MedicalRecordOutpatient {
       "medicalHistory\030- \001(\t\022\023\n\013pastHistory\030. \001(" +
       "\t\022\033\n\023physicalExamination\030/ \001(\t\022\024\n\014observ" +
       "ations\0300 \001(\t\022!\n\031auxiliaryInspectionResul" +
-      "t\0301 \001(\t\"@\n\"GetTMedicalRecordOutpatientRe" +
-      "quest\022\n\n\002id\030\001 \001(\003\022\016\n\006userId\030\002 \001(\005\"\254\n\n%Cr" +
-      "eateTMedicalRecordOutpatientRequest\022\030\n\020o" +
-      "utpatientNumber\030\001 \001(\t\022\035\n\025medicalDepartme" +
-      "ntName\030\002 \001(\t\022\033\n\023medicalDepartmentId\030\003 \001(" +
-      "\t\022\020\n\010userName\030\004 \001(\t\022\016\n\006userId\030\005 \001(\005\022\013\n\003s" +
-      "ex\030\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022\017\n\007ageYear\030\010 " +
-      "\001(\t\022\020\n\010ageMonth\030\t \001(\t\022\022\n\nisAllergic\030\n \001(" +
-      "\005\022\025\n\rdiagnosisDate\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(" +
-      "\005\022\033\n\023receptionDoctorName\030\r \001(\t\022\031\n\021recept" +
-      "ionDoctorId\030\016 \001(\005\022\027\n\017receptionStatus\030\017 \001" +
-      "(\005\022\016\n\006appeal\030\020 \001(\t\022\037\n\027medicalOrganizatio" +
-      "nCode\030\021 \001(\t\022 \n\030auxiliaryInspectionItems\030" +
-      "\022 \001(\t\022 \n\030firstWesternMedicineCode\030\023 \001(\t\022" +
-      " \n\030firstWesternMedicineName\030\024 \001(\t\022\033\n\023fir" +
-      "stTmcDiseaseCode\030\025 \001(\t\022\033\n\023firstTmcDiseas" +
-      "eName\030\026 \001(\t\022\034\n\024firstTmcSymptomsCode\030\027 \001(" +
-      "\t\022\034\n\024firstTmcSymptomsName\030\030 \001(\t\022\020\n\010evide" +
-      "nce\030\031 \001(\t\022\016\n\006method\030\032 \001(\t\022\031\n\021projectAdvi" +
-      "ceCode\030\033 \001(\t\022\034\n\024projectAdviceContent\030\034 \001" +
-      "(\t\022\033\n\023projectAdviceRemark\030\035 \001(\t\022\034\n\024advic" +
-      "eDepartmentName\030\036 \001(\t\022 \n\030adviceDepartmen" +
-      "tUserName\030\037 \001(\t\022\034\n\024adviceDepartmentDate\030" +
-      "  \001(\t\022\'\n\037adviceDepartmentExamineUserName" +
-      "\030! \001(\t\022#\n\033adviceDepartmentExamineDate\030\" " +
-      "\001(\t\022\035\n\025executeDepartmentName\030# \001(\t\022(\n ex" +
-      "ecuteDepartmentExamineUserName\030$ \001(\t\022$\n\034" +
-      "executeDepartmentExamineDate\030% \001(\t\022\024\n\014ad" +
-      "viceStatus\030& \001(\t\022\035\n\025cancelAdviceSignatur" +
-      "e\030\' \001(\t\022\030\n\020cancelAdviceDate\030( \001(\t\022\030\n\020ele" +
-      "ctronicNumber\030) \001(\t\022\027\n\017responsibleName\030*" +
-      " \001(\t\022\027\n\017allergicContent\030+ \001(\t\022\026\n\016medical" +
-      "History\030, \001(\t\022\023\n\013pastHistory\030- \001(\t\022\033\n\023ph" +
-      "ysicalExamination\030. \001(\t\022\024\n\014observations\030" +
-      "/ \001(\t\022!\n\031auxiliaryInspectionResult\0300 \001(\t" +
-      "\"8\n&CreateTMedicalRecordOutpatientRespon" +
-      "se\022\016\n\006result\030\001 \001(\005\"\270\n\n%UpdateTMedicalRec" +
-      "ordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020outp" +
-      "atientNumber\030\002 \001(\t\022\035\n\025medicalDepartmentN" +
-      "ame\030\003 \001(\t\022\033\n\023medicalDepartmentId\030\004 \001(\t\022\020" +
-      "\n\010userName\030\005 \001(\t\022\016\n\006userId\030\006 \001(\005\022\013\n\003sex\030" +
-      "\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t" +
-      "\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025" +
-      "\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\033" +
-      "\n\023receptionDoctorName\030\016 \001(\t\022\031\n\021reception" +
-      "DoctorId\030\017 \001(\005\022\027\n\017receptionStatus\030\020 \001(\005\022" +
-      "\016\n\006appeal\030\021 \001(\t\022\037\n\027medicalOrganizationCo" +
-      "de\030\022 \001(\t\022 \n\030auxiliaryInspectionItems\030\023 \001" +
-      "(\t\022 \n\030firstWesternMedicineCode\030\024 \001(\t\022 \n\030" +
-      "firstWesternMedicineName\030\025 \001(\t\022\033\n\023firstT" +
-      "mcDiseaseCode\030\026 \001(\t\022\033\n\023firstTmcDiseaseNa" +
-      "me\030\027 \001(\t\022\034\n\024firstTmcSymptomsCode\030\030 \001(\t\022\034" +
-      "\n\024firstTmcSymptomsName\030\031 \001(\t\022\020\n\010evidence" +
-      "\030\032 \001(\t\022\016\n\006method\030\033 \001(\t\022\031\n\021projectAdviceC" +
-      "ode\030\034 \001(\t\022\034\n\024projectAdviceContent\030\035 \001(\t\022" +
-      "\033\n\023projectAdviceRemark\030\036 \001(\t\022\034\n\024adviceDe" +
-      "partmentName\030\037 \001(\t\022 \n\030adviceDepartmentUs" +
-      "erName\030  \001(\t\022\034\n\024adviceDepartmentDate\030! \001" +
-      "(\t\022\'\n\037adviceDepartmentExamineUserName\030\" " +
-      "\001(\t\022#\n\033adviceDepartmentExamineDate\030# \001(\t" +
-      "\022\035\n\025executeDepartmentName\030$ \001(\t\022(\n execu" +
-      "teDepartmentExamineUserName\030% \001(\t\022$\n\034exe" +
-      "cuteDepartmentExamineDate\030& \001(\t\022\024\n\014advic" +
-      "eStatus\030\' \001(\t\022\035\n\025cancelAdviceSignature\030(" +
-      " \001(\t\022\030\n\020cancelAdviceDate\030) \001(\t\022\030\n\020electr" +
-      "onicNumber\030* \001(\t\022\027\n\017responsibleName\030+ \001(" +
-      "\t\022\027\n\017allergicContent\030, \001(\t\022\026\n\016medicalHis" +
-      "tory\030- \001(\t\022\023\n\013pastHistory\030. \001(\t\022\033\n\023physi" +
-      "calExamination\030/ \001(\t\022\024\n\014observations\0300 \001" +
-      "(\t\022!\n\031auxiliaryInspectionResult\0301 \001(\t\"8\n" +
-      "&UpdateTMedicalRecordOutpatientResponse\022" +
-      "\016\n\006result\030\001 \001(\005\"\340\001\n$QueryTMedicalRecordO" +
-      "utpatientRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006userId\030\002" +
-      " \001(\005\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t" +
-      "\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\037\n\027m" +
-      "edicalOrganizationCode\030\007 \001(\t\022\033\n\023medicalD" +
-      "epartmentId\030\010 \001(\t\022\027\n\017receptionStatus\030\t \001" +
-      "(\005\"\\\n#ListMedicalRecordOutpatientRespons" +
-      "e\0225\n\005items\030\001 \003(\0132&.data.medical.TMedical" +
-      "RecordOutpatient2\374\005\n\036MedicalRecordOutpat" +
-      "ientService\022\244\001\n\033GetTMedicalRecordOutpati" +
-      "ent\0220.data.medical.GetTMedicalRecordOutp" +
-      "atientRequest\032&.data.medical.TMedicalRec" +
-      "ordOutpatient\"+\202\323\344\223\002%\022#/v1/medical/recor" +
-      "d/out_patient/{id}\022\273\001\n\036CreateTMedicalRec" +
-      "ordOutpatient\0223.data.medical.CreateTMedi" +
-      "calRecordOutpatientRequest\0324.data.medica" +
-      "l.CreateTMedicalRecordOutpatientResponse" +
-      "\".\202\323\344\223\002(\"#/v1/medical/record/out_patient" +
-      "/info:\001*\022\273\001\n\036UpdateTMedicalRecordOutpati" +
-      "ent\0223.data.medical.UpdateTMedicalRecordO" +
-      "utpatientRequest\0324.data.medical.UpdateTM" +
-      "edicalRecordOutpatientResponse\".\202\323\344\223\002(\032#" +
-      "/v1/medical/record/out_patient/info:\001*\022\266" +
-      "\001\n\035QueryTMedicalRecordOutpatient\0222.data." +
-      "medical.QueryTMedicalRecordOutpatientReq" +
-      "uest\0321.data.medical.ListMedicalRecordOut" +
-      "patientResponse\".\202\323\344\223\002(\"#/v1/medical/rec" +
-      "ord/out_patient/list:\001*BO\n\014data.medicalB" +
-      "\027MedicalRecordOutpatientZ&gitlab.yzygs.c" +
-      "om/physician/idl/go/datab\006proto3"
+      "t\0301 \001(\t\022\r\n\005phone\0302 \001(\t\"@\n\"GetTMedicalRec" +
+      "ordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006user" +
+      "Id\030\002 \001(\005\"\273\n\n%CreateTMedicalRecordOutpati" +
+      "entRequest\022\030\n\020outpatientNumber\030\001 \001(\t\022\035\n\025" +
+      "medicalDepartmentName\030\002 \001(\t\022\033\n\023medicalDe" +
+      "partmentId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t\022\016\n\006us" +
+      "erId\030\005 \001(\005\022\013\n\003sex\030\006 \001(\t\022\020\n\010birthday\030\007 \001(" +
+      "\t\022\017\n\007ageYear\030\010 \001(\t\022\020\n\010ageMonth\030\t \001(\t\022\022\n\n" +
+      "isAllergic\030\n \001(\005\022\025\n\rdiagnosisDate\030\013 \001(\t\022" +
+      "\017\n\007isFirst\030\014 \001(\005\022\033\n\023receptionDoctorName\030" +
+      "\r \001(\t\022\031\n\021receptionDoctorId\030\016 \001(\005\022\027\n\017rece" +
+      "ptionStatus\030\017 \001(\005\022\016\n\006appeal\030\020 \001(\t\022\037\n\027med" +
+      "icalOrganizationCode\030\021 \001(\t\022 \n\030auxiliaryI" +
+      "nspectionItems\030\022 \001(\t\022 \n\030firstWesternMedi" +
+      "cineCode\030\023 \001(\t\022 \n\030firstWesternMedicineNa" +
+      "me\030\024 \001(\t\022\033\n\023firstTmcDiseaseCode\030\025 \001(\t\022\033\n" +
+      "\023firstTmcDiseaseName\030\026 \001(\t\022\034\n\024firstTmcSy" +
+      "mptomsCode\030\027 \001(\t\022\034\n\024firstTmcSymptomsName" +
+      "\030\030 \001(\t\022\020\n\010evidence\030\031 \001(\t\022\016\n\006method\030\032 \001(\t" +
+      "\022\031\n\021projectAdviceCode\030\033 \001(\t\022\034\n\024projectAd" +
+      "viceContent\030\034 \001(\t\022\033\n\023projectAdviceRemark" +
+      "\030\035 \001(\t\022\034\n\024adviceDepartmentName\030\036 \001(\t\022 \n\030" +
+      "adviceDepartmentUserName\030\037 \001(\t\022\034\n\024advice" +
+      "DepartmentDate\030  \001(\t\022\'\n\037adviceDepartment" +
+      "ExamineUserName\030! \001(\t\022#\n\033adviceDepartmen" +
+      "tExamineDate\030\" \001(\t\022\035\n\025executeDepartmentN" +
+      "ame\030# \001(\t\022(\n executeDepartmentExamineUse" +
+      "rName\030$ \001(\t\022$\n\034executeDepartmentExamineD" +
+      "ate\030% \001(\t\022\024\n\014adviceStatus\030& \001(\t\022\035\n\025cance" +
+      "lAdviceSignature\030\' \001(\t\022\030\n\020cancelAdviceDa" +
+      "te\030( \001(\t\022\030\n\020electronicNumber\030) \001(\t\022\027\n\017re" +
+      "sponsibleName\030* \001(\t\022\027\n\017allergicContent\030+" +
+      " \001(\t\022\026\n\016medicalHistory\030, \001(\t\022\023\n\013pastHist" +
+      "ory\030- \001(\t\022\033\n\023physicalExamination\030. \001(\t\022\024" +
+      "\n\014observations\030/ \001(\t\022!\n\031auxiliaryInspect" +
+      "ionResult\0300 \001(\t\022\r\n\005phone\0301 \001(\t\"8\n&Create" +
+      "TMedicalRecordOutpatientResponse\022\016\n\006resu" +
+      "lt\030\001 \001(\005\"\307\n\n%UpdateTMedicalRecordOutpati" +
+      "entRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatientNumb" +
+      "er\030\002 \001(\t\022\035\n\025medicalDepartmentName\030\003 \001(\t\022" +
+      "\033\n\023medicalDepartmentId\030\004 \001(\t\022\020\n\010userName" +
+      "\030\005 \001(\t\022\016\n\006userId\030\006 \001(\005\022\013\n\003sex\030\007 \001(\t\022\020\n\010b" +
+      "irthday\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMon" +
+      "th\030\n \001(\t\022\022\n\nisAllergic\030\013 \001(\005\022\025\n\rdiagnosi" +
+      "sDate\030\014 \001(\t\022\017\n\007isFirst\030\r \001(\005\022\033\n\023receptio" +
+      "nDoctorName\030\016 \001(\t\022\031\n\021receptionDoctorId\030\017" +
+      " \001(\005\022\027\n\017receptionStatus\030\020 \001(\005\022\016\n\006appeal\030" +
+      "\021 \001(\t\022\037\n\027medicalOrganizationCode\030\022 \001(\t\022 " +
+      "\n\030auxiliaryInspectionItems\030\023 \001(\t\022 \n\030firs" +
+      "tWesternMedicineCode\030\024 \001(\t\022 \n\030firstWeste" +
+      "rnMedicineName\030\025 \001(\t\022\033\n\023firstTmcDiseaseC" +
+      "ode\030\026 \001(\t\022\033\n\023firstTmcDiseaseName\030\027 \001(\t\022\034" +
+      "\n\024firstTmcSymptomsCode\030\030 \001(\t\022\034\n\024firstTmc" +
+      "SymptomsName\030\031 \001(\t\022\020\n\010evidence\030\032 \001(\t\022\016\n\006" +
+      "method\030\033 \001(\t\022\031\n\021projectAdviceCode\030\034 \001(\t\022" +
+      "\034\n\024projectAdviceContent\030\035 \001(\t\022\033\n\023project" +
+      "AdviceRemark\030\036 \001(\t\022\034\n\024adviceDepartmentNa" +
+      "me\030\037 \001(\t\022 \n\030adviceDepartmentUserName\030  \001" +
+      "(\t\022\034\n\024adviceDepartmentDate\030! \001(\t\022\'\n\037advi" +
+      "ceDepartmentExamineUserName\030\" \001(\t\022#\n\033adv" +
+      "iceDepartmentExamineDate\030# \001(\t\022\035\n\025execut" +
+      "eDepartmentName\030$ \001(\t\022(\n executeDepartme" +
+      "ntExamineUserName\030% \001(\t\022$\n\034executeDepart" +
+      "mentExamineDate\030& \001(\t\022\024\n\014adviceStatus\030\' " +
+      "\001(\t\022\035\n\025cancelAdviceSignature\030( \001(\t\022\030\n\020ca" +
+      "ncelAdviceDate\030) \001(\t\022\030\n\020electronicNumber" +
+      "\030* \001(\t\022\027\n\017responsibleName\030+ \001(\t\022\027\n\017aller" +
+      "gicContent\030, \001(\t\022\026\n\016medicalHistory\030- \001(\t" +
+      "\022\023\n\013pastHistory\030. \001(\t\022\033\n\023physicalExamina" +
+      "tion\030/ \001(\t\022\024\n\014observations\0300 \001(\t\022!\n\031auxi" +
+      "liaryInspectionResult\0301 \001(\t\022\r\n\005phone\0302 \001" +
+      "(\t\"8\n&UpdateTMedicalRecordOutpatientResp" +
+      "onse\022\016\n\006result\030\001 \001(\005\"\267\002\n$QueryTMedicalRe" +
+      "cordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006use" +
+      "rId\030\002 \001(\005\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030" +
+      "\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005" +
+      "\022\037\n\027medicalOrganizationCode\030\007 \001(\t\022\033\n\023med" +
+      "icalDepartmentId\030\010 \001(\t\022\027\n\017receptionStatu" +
+      "s\030\t \001(\005\022\020\n\010userName\030\n \001(\t\022\r\n\005phone\030\013 \001(\t" +
+      "\022\032\n\022diagnosisStartTime\030\014 \001(\t\022\030\n\020diagnosi" +
+      "sEndTime\030\r \001(\t\"\\\n#ListMedicalRecordOutpa" +
+      "tientResponse\0225\n\005items\030\001 \003(\0132&.data.medi" +
+      "cal.TMedicalRecordOutpatient2\374\005\n\036Medical" +
+      "RecordOutpatientService\022\244\001\n\033GetTMedicalR" +
+      "ecordOutpatient\0220.data.medical.GetTMedic" +
+      "alRecordOutpatientRequest\032&.data.medical" +
+      ".TMedicalRecordOutpatient\"+\202\323\344\223\002%\022#/v1/m" +
+      "edical/record/out_patient/{id}\022\273\001\n\036Creat" +
+      "eTMedicalRecordOutpatient\0223.data.medical" +
+      ".CreateTMedicalRecordOutpatientRequest\0324" +
+      ".data.medical.CreateTMedicalRecordOutpat" +
+      "ientResponse\".\202\323\344\223\002(\"#/v1/medical/record" +
+      "/out_patient/info:\001*\022\273\001\n\036UpdateTMedicalR" +
+      "ecordOutpatient\0223.data.medical.UpdateTMe" +
+      "dicalRecordOutpatientRequest\0324.data.medi" +
+      "cal.UpdateTMedicalRecordOutpatientRespon" +
+      "se\".\202\323\344\223\002(\032#/v1/medical/record/out_patie" +
+      "nt/info:\001*\022\266\001\n\035QueryTMedicalRecordOutpat" +
+      "ient\0222.data.medical.QueryTMedicalRecordO" +
+      "utpatientRequest\0321.data.medical.ListMedi" +
+      "calRecordOutpatientResponse\".\202\323\344\223\002(\"#/v1" +
+      "/medical/record/out_patient/list:\001*BO\n\014d" +
+      "ata.medicalB\027MedicalRecordOutpatientZ&gi" +
+      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30781,7 +32073,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_TMedicalRecordOutpatient_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordOutpatient_descriptor,
-        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", });
+        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", });
     internal_static_data_medical_GetTMedicalRecordOutpatientRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTMedicalRecordOutpatientRequest_fieldAccessorTable = new
@@ -30793,7 +32085,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_CreateTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientRequest_descriptor,
-        new java.lang.String[] { "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", });
+        new java.lang.String[] { "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", });
     internal_static_data_medical_CreateTMedicalRecordOutpatientResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_CreateTMedicalRecordOutpatientResponse_fieldAccessorTable = new
@@ -30805,7 +32097,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_UpdateTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientRequest_descriptor,
-        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", });
+        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "UserName", "UserId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientResponse_fieldAccessorTable = new
@@ -30817,7 +32109,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_QueryTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordOutpatientRequest_descriptor,
-        new java.lang.String[] { "Id", "UserId", "StartTime", "EndTime", "PageNum", "PageSize", "MedicalOrganizationCode", "MedicalDepartmentId", "ReceptionStatus", });
+        new java.lang.String[] { "Id", "UserId", "StartTime", "EndTime", "PageNum", "PageSize", "MedicalOrganizationCode", "MedicalDepartmentId", "ReceptionStatus", "UserName", "Phone", "DiagnosisStartTime", "DiagnosisEndTime", });
     internal_static_data_medical_ListMedicalRecordOutpatientResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_ListMedicalRecordOutpatientResponse_fieldAccessorTable = new
