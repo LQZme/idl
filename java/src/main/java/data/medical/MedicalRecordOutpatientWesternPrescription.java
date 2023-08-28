@@ -19093,10 +19093,10 @@ public final class MedicalRecordOutpatientWesternPrescription {
         int index);
 
     /**
-     * <code>int32 count = 2;</code>
+     * <code>int64 count = 2;</code>
      * @return The count.
      */
-    int getCount();
+    long getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListMedicalRecordOutpatientWesternPrescriptionResponse}
@@ -19196,13 +19196,13 @@ public final class MedicalRecordOutpatientWesternPrescription {
     }
 
     public static final int COUNT_FIELD_NUMBER = 2;
-    private int count_ = 0;
+    private long count_ = 0L;
     /**
-     * <code>int32 count = 2;</code>
+     * <code>int64 count = 2;</code>
      * @return The count.
      */
     @java.lang.Override
-    public int getCount() {
+    public long getCount() {
       return count_;
     }
 
@@ -19223,8 +19223,8 @@ public final class MedicalRecordOutpatientWesternPrescription {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
-      if (count_ != 0) {
-        output.writeInt32(2, count_);
+      if (count_ != 0L) {
+        output.writeInt64(2, count_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -19239,9 +19239,9 @@ public final class MedicalRecordOutpatientWesternPrescription {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
       }
-      if (count_ != 0) {
+      if (count_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, count_);
+          .computeInt64Size(2, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -19278,7 +19278,8 @@ public final class MedicalRecordOutpatientWesternPrescription {
         hash = (53 * hash) + getItemsList().hashCode();
       }
       hash = (37 * hash) + COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getCount();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCount());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -19417,7 +19418,7 @@ public final class MedicalRecordOutpatientWesternPrescription {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        count_ = 0;
+        count_ = 0L;
         return this;
       }
 
@@ -19539,7 +19540,7 @@ public final class MedicalRecordOutpatientWesternPrescription {
             }
           }
         }
-        if (other.getCount() != 0) {
+        if (other.getCount() != 0L) {
           setCount(other.getCount());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -19582,7 +19583,7 @@ public final class MedicalRecordOutpatientWesternPrescription {
                 break;
               } // case 10
               case 16: {
-                count_ = input.readInt32();
+                count_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -19915,21 +19916,21 @@ public final class MedicalRecordOutpatientWesternPrescription {
         return itemsBuilder_;
       }
 
-      private int count_ ;
+      private long count_ ;
       /**
-       * <code>int32 count = 2;</code>
+       * <code>int64 count = 2;</code>
        * @return The count.
        */
       @java.lang.Override
-      public int getCount() {
+      public long getCount() {
         return count_;
       }
       /**
-       * <code>int32 count = 2;</code>
+       * <code>int64 count = 2;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
-      public Builder setCount(int value) {
+      public Builder setCount(long value) {
 
         count_ = value;
         bitField0_ |= 0x00000002;
@@ -19937,12 +19938,12 @@ public final class MedicalRecordOutpatientWesternPrescription {
         return this;
       }
       /**
-       * <code>int32 count = 2;</code>
+       * <code>int64 count = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        count_ = 0;
+        count_ = 0L;
         onChanged();
         return this;
       }
@@ -20137,7 +20138,7 @@ public final class MedicalRecordOutpatientWesternPrescription {
       "dicalRecordOutpatientWesternPrescription" +
       "Response\022H\n\005items\030\001 \003(\01329.data.medical.T" +
       "MedicalRecordOutpatientWesternPrescripti" +
-      "on\022\r\n\005count\030\002 \001(\0052\223\010\n1MedicalRecordOutpa" +
+      "on\022\r\n\005count\030\002 \001(\0032\223\010\n1MedicalRecordOutpa" +
       "tientWesternPrescriptionService\022\345\001\n.GetT" +
       "MedicalRecordOutpatientWesternPrescripti" +
       "on\022C.data.medical.GetTMedicalRecordOutpa" +
