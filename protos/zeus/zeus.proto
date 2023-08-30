@@ -259,25 +259,6 @@ message PrescriptionResponse {
   repeated DrugInfo drugs = 9; // 处方药材信息
 }
 
-// 处方表
-message Prescription {
-  int64 id = 1;
-  int64 visit_id = 2; // 就诊id
-  string name = 3; // 处方名称
-  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
-  int64 dosage_total = 5; // 总剂数
-  int64 daily_dosage = 6; // 每日剂数
-  int64 daily_frequency = 7; // 分几次服用
-  string desc = 8; // 处方说明
-}
-
-// 处方药材关联表
-message PrescriptionDrug {
-  int64 id = 1;
-  int64 prescription_id = 2; // 处方id
-  int64 drug_info_id = 3; // 处方药材信息id
-}
-
 // 处方药材信息表
 message DrugInfo {
   int64 id = 1;
@@ -285,15 +266,6 @@ message DrugInfo {
   string drug_name = 3; // 药材名称(his)
   string unit = 4; // 单位
   int64 quantity = 5; // 数量
-}
-
-// 鹰眼草药表
-message Herb {
-  int64 id = 5;
-  string center_drug_id = 1; // 中台药材id
-  string center_drug_name = 2; // 中台药材名称
-  string his_drug_id = 3; // his药材id
-  string his_drug_name = 4; // his药材名称
 }
 
 message GetPrescriptionRequest {
