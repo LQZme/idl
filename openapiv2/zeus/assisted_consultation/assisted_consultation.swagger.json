@@ -1,12 +1,12 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "zeus/zeus.proto",
+    "title": "zeus/assisted_consultation/assisted_consultation.proto",
     "version": "version not set"
   },
   "tags": [
     {
-      "name": "ZeusService"
+      "name": "AssistedConsultationService"
     }
   ],
   "consumes": [
@@ -19,12 +19,12 @@
     "/v1/zeus/consultation": {
       "get": {
         "summary": "获取问诊列表",
-        "operationId": "ZeusService_GetConsultationList",
+        "operationId": "AssistedConsultationService_GetConsultationList",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/zeusConsultationListResponse"
+              "$ref": "#/definitions/assisted_consultationConsultationListResponse"
             }
           },
           "default": {
@@ -58,19 +58,19 @@
           }
         ],
         "tags": [
-          "ZeusService"
+          "AssistedConsultationService"
         ]
       }
     },
     "/v1/zeus/disease": {
       "get": {
         "summary": "获取疾病列表",
-        "operationId": "ZeusService_GetDiseaseList",
+        "operationId": "AssistedConsultationService_GetDiseaseList",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/zeusDiseaseListResponse"
+              "$ref": "#/definitions/assisted_consultationDiseaseListResponse"
             }
           },
           "default": {
@@ -81,19 +81,19 @@
           }
         },
         "tags": [
-          "ZeusService"
+          "AssistedConsultationService"
         ]
       }
     },
     "/v1/zeus/disease_and_treatment_plan": {
       "get": {
         "summary": "获取证型结果及治疗方案",
-        "operationId": "ZeusService_GetDiseaseInfoAndTreatmentPlan",
+        "operationId": "AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/zeusGetDiseaseInfoAndTreatmentPlanResponse"
+              "$ref": "#/definitions/assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse"
             }
           },
           "default": {
@@ -131,41 +131,13 @@
           }
         ],
         "tags": [
-          "ZeusService"
+          "AssistedConsultationService"
         ]
       }
     }
   },
   "definitions": {
-    "protobufAny": {
-      "type": "object",
-      "properties": {
-        "@type": {
-          "type": "string"
-        }
-      },
-      "additionalProperties": {}
-    },
-    "rpcStatus": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "integer",
-          "format": "int32"
-        },
-        "message": {
-          "type": "string"
-        },
-        "details": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/protobufAny"
-          }
-        }
-      }
-    },
-    "zeusConsultationListResponse": {
+    "assisted_consultationConsultationListResponse": {
       "type": "object",
       "properties": {
         "diseaseName": {
@@ -184,13 +156,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/zeusDiseaseOptionInfo"
+            "$ref": "#/definitions/assisted_consultationDiseaseOptionInfo"
           },
           "title": "选项信息列表"
         }
       }
     },
-    "zeusData": {
+    "assisted_consultationData": {
       "type": "object",
       "properties": {
         "drugId": {
@@ -212,7 +184,7 @@
         }
       }
     },
-    "zeusDisease": {
+    "assisted_consultationDisease": {
       "type": "object",
       "properties": {
         "diseaseName": {
@@ -229,7 +201,7 @@
         }
       }
     },
-    "zeusDiseaseInfoAndTreatmentPlan": {
+    "assisted_consultationDiseaseInfoAndTreatmentPlan": {
       "type": "object",
       "properties": {
         "diseaseName": {
@@ -277,26 +249,26 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/zeusTreatmentPlan"
+            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
           },
           "title": "治疗方案列表"
         }
       }
     },
-    "zeusDiseaseListResponse": {
+    "assisted_consultationDiseaseListResponse": {
       "type": "object",
       "properties": {
         "items": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/zeusDisease"
+            "$ref": "#/definitions/assisted_consultationDisease"
           },
           "title": "疾病列表"
         }
       }
     },
-    "zeusDiseaseOptionInfo": {
+    "assisted_consultationDiseaseOptionInfo": {
       "type": "object",
       "properties": {
         "symptomClassification": {
@@ -321,25 +293,25 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/zeusOptionName"
+            "$ref": "#/definitions/assisted_consultationOptionName"
           },
           "title": "选项名称列表"
         }
       }
     },
-    "zeusGetDiseaseInfoAndTreatmentPlanResponse": {
+    "assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
       "type": "object",
       "properties": {
         "data": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/zeusDiseaseInfoAndTreatmentPlan"
+            "$ref": "#/definitions/assisted_consultationDiseaseInfoAndTreatmentPlan"
           }
         }
       }
     },
-    "zeusGranularPrescriptionInfo": {
+    "assisted_consultationGranularPrescriptionInfo": {
       "type": "object",
       "properties": {
         "id": {
@@ -358,13 +330,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/zeusData"
+            "$ref": "#/definitions/assisted_consultationData"
           },
           "title": "药材信息"
         }
       }
     },
-    "zeusOptionName": {
+    "assisted_consultationOptionName": {
       "type": "object",
       "properties": {
         "optionName": {
@@ -377,11 +349,11 @@
         }
       }
     },
-    "zeusTreatmentPlan": {
+    "assisted_consultationTreatmentPlan": {
       "type": "object",
       "properties": {
         "granularPrescriptionInfo": {
-          "$ref": "#/definitions/zeusGranularPrescriptionInfo",
+          "$ref": "#/definitions/assisted_consultationGranularPrescriptionInfo",
           "title": "颗粒处方信息"
         },
         "teaSubstitute": {
@@ -423,6 +395,34 @@
         "referenceFiles": {
           "type": "string",
           "title": "参考文献"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
         }
       }
     }

@@ -1,0 +1,126 @@
+syntax = "proto3";
+
+package zeus.prescription;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/prescription";
+option java_package = "zeus.prescription";
+option java_outer_classname = "PrescriptionOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service PrescriptionService {
+  // 新建处方
+  rpc CreatePrescription(CreatePrescriptionRequest) returns(PrescriptionResponse) {
+    option (google.api.http) = {
+      post: "/v1/zeus/prescription"
+      body: "*"
+    };
+  };
+  // 更新处方
+  rpc UpdatePrescription(PrescriptionResponse) returns(PrescriptionResponse) {
+    option (google.api.http) = {
+      put: "/v1/zeus/prescription/{id}"
+    };
+  };
+  // 获取病历下的处方列表
+  rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/prescription/{medical_record_id}"
+    };
+  };
+  // 删除处方
+  rpc DeletePrescription(DeletePrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/zeus/prescription/{id}"
+    };
+  };
+  // 删除某个处方的某药材
+  rpc DeletePrescriptionDrug(DeletePrescriptionDrugRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/zeus/prescription/drug/{id}"
+    };
+  };
+}
+
+message CreatePrescriptionRequest {
+  int64 medical_record_id = 1; // 病历id
+  string prescription_name = 2; // 处方名称
+  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 5; // 总剂数
+  int64 daily_dosage = 6; // 每日剂数
+  int64 daily_frequency = 7; // 分几次服用
+  string desc = 8; // 处方说明
+  repeated CenterDrugInfo drugs = 9; // 数据中台药材信息列表
+}
+
+// 数据中台药材信息
+message CenterDrugInfo {
+  string drug_id = 1; // 药材id
+  string drug_name = 2; // 药材名称
+  string unit = 5; // 单位
+  int64 quantity = 6; // 数量
+}
+
+// 处理后的处方(展示用)
+message PrescriptionResponse {
+  int64 id = 1;
+  int64 medical_record_id = 2; // 病历id
+  string name = 3; // 处方名称
+  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 5; // 总剂数
+  int64 daily_dosage = 6; // 每日剂数
+  int64 daily_frequency = 7; // 分几次服用
+  string desc = 8; // 处方说明
+  repeated DrugInfo drugs = 9; // 处方药材信息列表（对照之后）
+}
+
+// 处方药材信息表（关联表）
+message DrugInfo {
+  int64 id = 1;
+  int64 prescription_id = 8; // 处方id
+  string his_drug_id = 2; // 药材id(his)
+  string his_drug_name = 3; // 药材名称(his)
+  string center_drug_id = 6; // 药材id(数据中台)
+  string center_drug_name = 7; // 药材名称(数据中台)
+  string unit = 4; // 单位
+  int64 quantity = 5; // 数量
+}
+
+message GetPrescriptionRequest {
+  int64 medical_record_id = 1; // 病历id
+}
+
+message GetPrescriptionResponse {
+  int64 medical_record_id = 1; // 病历id
+  repeated PrescriptionResponse items = 2; // 处方列表
+}
+
+message DeletePrescriptionRequest {
+  int64 id = 1; // 处方id
+}
+
+message DeletePrescriptionDrugRequest {
+  int64 id = 1; // 处方药材id
+}
+
+// 鹰眼草药表
+message Herb {
+  int64 id = 5;
+  string center_drug_id = 1; // 数据中台药材id
+  string center_drug_name = 2; // 数据中台药材名称
+  string his_drug_id = 3; // his药材id
+  string his_drug_name = 4; // his药材名称
+}
+
+// 处方表
+message Prescription {
+  int64 id = 1;
+  int64 medical_record_id = 2; // 病历id
+  string name = 3; // 处方名称
+  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 5; // 总剂数
+  int64 daily_dosage = 6; // 每日剂数
+  int64 daily_frequency = 7; // 分几次服用
+  string desc = 8; // 处方说明
+}

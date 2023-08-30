@@ -1,15 +1,15 @@
 syntax = "proto3";
 
-package zeus;
+package zeus.assisted_consultation;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/zeus";
-option java_package = "zeus.zeus";
-option java_outer_classname = "ZeusOuterClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/assisted_consultation";
+option java_package = "zeus.assisted_consultation";
+option java_outer_classname = "AssistedConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "validate/validate.proto";
 
-service ZeusService {
+service AssistedConsultationService {
   // 获取疾病列表
   rpc GetDiseaseList(google.protobuf.Empty) returns(DiseaseListResponse){
     option (google.api.http) = {
