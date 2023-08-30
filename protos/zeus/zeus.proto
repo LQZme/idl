@@ -247,7 +247,7 @@ message CenterDrugInfo {
   int64 quantity = 6; // 数量
 }
 
-// 处方(grpc返回)
+// 处方
 message PrescriptionResponse {
   string prescription_id = 2; // 处方id
   string name = 3; // 处方名称
