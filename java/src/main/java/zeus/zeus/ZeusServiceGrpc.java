@@ -108,190 +108,190 @@ public final class ZeusServiceGrpc {
     return getGetDiseaseInfoAndTreatmentPlanMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateVisitRequest,
-      zeus.zeus.ZeusOuterClass.Visit> getCreateVisitMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest,
+      zeus.zeus.ZeusOuterClass.MedicalRecord> getCreateMedicalRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "CreateVisit",
-      requestType = zeus.zeus.ZeusOuterClass.CreateVisitRequest.class,
-      responseType = zeus.zeus.ZeusOuterClass.Visit.class,
+      fullMethodName = SERVICE_NAME + '/' + "CreateMedicalRecord",
+      requestType = zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest.class,
+      responseType = zeus.zeus.ZeusOuterClass.MedicalRecord.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateVisitRequest,
-      zeus.zeus.ZeusOuterClass.Visit> getCreateVisitMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateVisitRequest, zeus.zeus.ZeusOuterClass.Visit> getCreateVisitMethod;
-    if ((getCreateVisitMethod = ZeusServiceGrpc.getCreateVisitMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest,
+      zeus.zeus.ZeusOuterClass.MedicalRecord> getCreateMedicalRecordMethod() {
+    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest, zeus.zeus.ZeusOuterClass.MedicalRecord> getCreateMedicalRecordMethod;
+    if ((getCreateMedicalRecordMethod = ZeusServiceGrpc.getCreateMedicalRecordMethod) == null) {
       synchronized (ZeusServiceGrpc.class) {
-        if ((getCreateVisitMethod = ZeusServiceGrpc.getCreateVisitMethod) == null) {
-          ZeusServiceGrpc.getCreateVisitMethod = getCreateVisitMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.CreateVisitRequest, zeus.zeus.ZeusOuterClass.Visit>newBuilder()
+        if ((getCreateMedicalRecordMethod = ZeusServiceGrpc.getCreateMedicalRecordMethod) == null) {
+          ZeusServiceGrpc.getCreateMedicalRecordMethod = getCreateMedicalRecordMethod =
+              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest, zeus.zeus.ZeusOuterClass.MedicalRecord>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateVisit"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateMedicalRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.CreateVisitRequest.getDefaultInstance()))
+                  zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.Visit.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("CreateVisit"))
+                  zeus.zeus.ZeusOuterClass.MedicalRecord.getDefaultInstance()))
+              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("CreateMedicalRecord"))
               .build();
         }
       }
     }
-    return getCreateVisitMethod;
+    return getCreateMedicalRecordMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetVisitListRequest,
-      zeus.zeus.ZeusOuterClass.GetVisitListResponse> getGetVisitListMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest,
+      zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse> getGetMedicalRecordListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetVisitList",
-      requestType = zeus.zeus.ZeusOuterClass.GetVisitListRequest.class,
-      responseType = zeus.zeus.ZeusOuterClass.GetVisitListResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "GetMedicalRecordList",
+      requestType = zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest.class,
+      responseType = zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetVisitListRequest,
-      zeus.zeus.ZeusOuterClass.GetVisitListResponse> getGetVisitListMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetVisitListRequest, zeus.zeus.ZeusOuterClass.GetVisitListResponse> getGetVisitListMethod;
-    if ((getGetVisitListMethod = ZeusServiceGrpc.getGetVisitListMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest,
+      zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse> getGetMedicalRecordListMethod() {
+    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest, zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse> getGetMedicalRecordListMethod;
+    if ((getGetMedicalRecordListMethod = ZeusServiceGrpc.getGetMedicalRecordListMethod) == null) {
       synchronized (ZeusServiceGrpc.class) {
-        if ((getGetVisitListMethod = ZeusServiceGrpc.getGetVisitListMethod) == null) {
-          ZeusServiceGrpc.getGetVisitListMethod = getGetVisitListMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.GetVisitListRequest, zeus.zeus.ZeusOuterClass.GetVisitListResponse>newBuilder()
+        if ((getGetMedicalRecordListMethod = ZeusServiceGrpc.getGetMedicalRecordListMethod) == null) {
+          ZeusServiceGrpc.getGetMedicalRecordListMethod = getGetMedicalRecordListMethod =
+              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest, zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetVisitList"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetMedicalRecordList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.GetVisitListRequest.getDefaultInstance()))
+                  zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.GetVisitListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("GetVisitList"))
+                  zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("GetMedicalRecordList"))
               .build();
         }
       }
     }
-    return getGetVisitListMethod;
+    return getGetMedicalRecordListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest,
-      com.google.protobuf.Empty> getReceiveOrEndVisitMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.MedicalRecord,
+      zeus.zeus.ZeusOuterClass.MedicalRecord> getUpdateMedicalRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "ReceiveOrEndVisit",
-      requestType = zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest.class,
+      fullMethodName = SERVICE_NAME + '/' + "UpdateMedicalRecord",
+      requestType = zeus.zeus.ZeusOuterClass.MedicalRecord.class,
+      responseType = zeus.zeus.ZeusOuterClass.MedicalRecord.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.MedicalRecord,
+      zeus.zeus.ZeusOuterClass.MedicalRecord> getUpdateMedicalRecordMethod() {
+    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.MedicalRecord, zeus.zeus.ZeusOuterClass.MedicalRecord> getUpdateMedicalRecordMethod;
+    if ((getUpdateMedicalRecordMethod = ZeusServiceGrpc.getUpdateMedicalRecordMethod) == null) {
+      synchronized (ZeusServiceGrpc.class) {
+        if ((getUpdateMedicalRecordMethod = ZeusServiceGrpc.getUpdateMedicalRecordMethod) == null) {
+          ZeusServiceGrpc.getUpdateMedicalRecordMethod = getUpdateMedicalRecordMethod =
+              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.MedicalRecord, zeus.zeus.ZeusOuterClass.MedicalRecord>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateMedicalRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.zeus.ZeusOuterClass.MedicalRecord.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.zeus.ZeusOuterClass.MedicalRecord.getDefaultInstance()))
+              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("UpdateMedicalRecord"))
+              .build();
+        }
+      }
+    }
+    return getUpdateMedicalRecordMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest,
+      com.google.protobuf.Empty> getDeleteMedicalRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DeleteMedicalRecord",
+      requestType = zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest,
-      com.google.protobuf.Empty> getReceiveOrEndVisitMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest, com.google.protobuf.Empty> getReceiveOrEndVisitMethod;
-    if ((getReceiveOrEndVisitMethod = ZeusServiceGrpc.getReceiveOrEndVisitMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest,
+      com.google.protobuf.Empty> getDeleteMedicalRecordMethod() {
+    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest, com.google.protobuf.Empty> getDeleteMedicalRecordMethod;
+    if ((getDeleteMedicalRecordMethod = ZeusServiceGrpc.getDeleteMedicalRecordMethod) == null) {
       synchronized (ZeusServiceGrpc.class) {
-        if ((getReceiveOrEndVisitMethod = ZeusServiceGrpc.getReceiveOrEndVisitMethod) == null) {
-          ZeusServiceGrpc.getReceiveOrEndVisitMethod = getReceiveOrEndVisitMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest, com.google.protobuf.Empty>newBuilder()
+        if ((getDeleteMedicalRecordMethod = ZeusServiceGrpc.getDeleteMedicalRecordMethod) == null) {
+          ZeusServiceGrpc.getDeleteMedicalRecordMethod = getDeleteMedicalRecordMethod =
+              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ReceiveOrEndVisit"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeleteMedicalRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest.getDefaultInstance()))
+                  zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("ReceiveOrEndVisit"))
+              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("DeleteMedicalRecord"))
               .build();
         }
       }
     }
-    return getReceiveOrEndVisitMethod;
+    return getDeleteMedicalRecordMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.Visit,
-      zeus.zeus.ZeusOuterClass.Visit> getUpdateVisitMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest,
+      zeus.zeus.ZeusOuterClass.PrescriptionResponse> getCreatePrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "UpdateVisit",
-      requestType = zeus.zeus.ZeusOuterClass.Visit.class,
-      responseType = zeus.zeus.ZeusOuterClass.Visit.class,
+      fullMethodName = SERVICE_NAME + '/' + "CreatePrescription",
+      requestType = zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest.class,
+      responseType = zeus.zeus.ZeusOuterClass.PrescriptionResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.Visit,
-      zeus.zeus.ZeusOuterClass.Visit> getUpdateVisitMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.Visit, zeus.zeus.ZeusOuterClass.Visit> getUpdateVisitMethod;
-    if ((getUpdateVisitMethod = ZeusServiceGrpc.getUpdateVisitMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest,
+      zeus.zeus.ZeusOuterClass.PrescriptionResponse> getCreatePrescriptionMethod() {
+    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest, zeus.zeus.ZeusOuterClass.PrescriptionResponse> getCreatePrescriptionMethod;
+    if ((getCreatePrescriptionMethod = ZeusServiceGrpc.getCreatePrescriptionMethod) == null) {
       synchronized (ZeusServiceGrpc.class) {
-        if ((getUpdateVisitMethod = ZeusServiceGrpc.getUpdateVisitMethod) == null) {
-          ZeusServiceGrpc.getUpdateVisitMethod = getUpdateVisitMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.Visit, zeus.zeus.ZeusOuterClass.Visit>newBuilder()
+        if ((getCreatePrescriptionMethod = ZeusServiceGrpc.getCreatePrescriptionMethod) == null) {
+          ZeusServiceGrpc.getCreatePrescriptionMethod = getCreatePrescriptionMethod =
+              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest, zeus.zeus.ZeusOuterClass.PrescriptionResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateVisit"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreatePrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.Visit.getDefaultInstance()))
+                  zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.Visit.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("UpdateVisit"))
+                  zeus.zeus.ZeusOuterClass.PrescriptionResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("CreatePrescription"))
               .build();
         }
       }
     }
-    return getUpdateVisitMethod;
+    return getCreatePrescriptionMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.DeleteVisitRequest,
-      com.google.protobuf.Empty> getDeleteVisitMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.PrescriptionResponse,
+      zeus.zeus.ZeusOuterClass.PrescriptionResponse> getUpdatePrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "DeleteVisit",
-      requestType = zeus.zeus.ZeusOuterClass.DeleteVisitRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      fullMethodName = SERVICE_NAME + '/' + "UpdatePrescription",
+      requestType = zeus.zeus.ZeusOuterClass.PrescriptionResponse.class,
+      responseType = zeus.zeus.ZeusOuterClass.PrescriptionResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.DeleteVisitRequest,
-      com.google.protobuf.Empty> getDeleteVisitMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.DeleteVisitRequest, com.google.protobuf.Empty> getDeleteVisitMethod;
-    if ((getDeleteVisitMethod = ZeusServiceGrpc.getDeleteVisitMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.PrescriptionResponse,
+      zeus.zeus.ZeusOuterClass.PrescriptionResponse> getUpdatePrescriptionMethod() {
+    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.PrescriptionResponse, zeus.zeus.ZeusOuterClass.PrescriptionResponse> getUpdatePrescriptionMethod;
+    if ((getUpdatePrescriptionMethod = ZeusServiceGrpc.getUpdatePrescriptionMethod) == null) {
       synchronized (ZeusServiceGrpc.class) {
-        if ((getDeleteVisitMethod = ZeusServiceGrpc.getDeleteVisitMethod) == null) {
-          ZeusServiceGrpc.getDeleteVisitMethod = getDeleteVisitMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.DeleteVisitRequest, com.google.protobuf.Empty>newBuilder()
+        if ((getUpdatePrescriptionMethod = ZeusServiceGrpc.getUpdatePrescriptionMethod) == null) {
+          ZeusServiceGrpc.getUpdatePrescriptionMethod = getUpdatePrescriptionMethod =
+              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.PrescriptionResponse, zeus.zeus.ZeusOuterClass.PrescriptionResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeleteVisit"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdatePrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.DeleteVisitRequest.getDefaultInstance()))
+                  zeus.zeus.ZeusOuterClass.PrescriptionResponse.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("DeleteVisit"))
+                  zeus.zeus.ZeusOuterClass.PrescriptionResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("UpdatePrescription"))
               .build();
         }
       }
     }
-    return getDeleteVisitMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest,
-      com.google.protobuf.Empty> getCreateUpdatePrescriptionMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePrescription",
-      requestType = zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest,
-      com.google.protobuf.Empty> getCreateUpdatePrescriptionMethod() {
-    io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest, com.google.protobuf.Empty> getCreateUpdatePrescriptionMethod;
-    if ((getCreateUpdatePrescriptionMethod = ZeusServiceGrpc.getCreateUpdatePrescriptionMethod) == null) {
-      synchronized (ZeusServiceGrpc.class) {
-        if ((getCreateUpdatePrescriptionMethod = ZeusServiceGrpc.getCreateUpdatePrescriptionMethod) == null) {
-          ZeusServiceGrpc.getCreateUpdatePrescriptionMethod = getCreateUpdatePrescriptionMethod =
-              io.grpc.MethodDescriptor.<zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePrescription"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ZeusServiceMethodDescriptorSupplier("CreateUpdatePrescription"))
-              .build();
-        }
-      }
-    }
-    return getCreateUpdatePrescriptionMethod;
+    return getUpdatePrescriptionMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<zeus.zeus.ZeusOuterClass.GetPrescriptionRequest,
@@ -467,67 +467,67 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 新建就诊
+     * 新建病历
      * </pre>
      */
-    public void createVisit(zeus.zeus.ZeusOuterClass.CreateVisitRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.Visit> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateVisitMethod(), responseObserver);
+    public void createMedicalRecord(zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.MedicalRecord> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMedicalRecordMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 就诊列表
+     * 病历列表
      * </pre>
      */
-    public void getVisitList(zeus.zeus.ZeusOuterClass.GetVisitListRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetVisitListResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetVisitListMethod(), responseObserver);
+    public void getMedicalRecordList(zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMedicalRecordListMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 接诊或结束就诊
+     * 更新病历
      * </pre>
      */
-    public void receiveOrEndVisit(zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest request,
+    public void updateMedicalRecord(zeus.zeus.ZeusOuterClass.MedicalRecord request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.MedicalRecord> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMedicalRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 删除病历
+     * </pre>
+     */
+    public void deleteMedicalRecord(zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getReceiveOrEndVisitMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMedicalRecordMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 更新就诊信息
+     * 新建处方
      * </pre>
      */
-    public void updateVisit(zeus.zeus.ZeusOuterClass.Visit request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.Visit> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateVisitMethod(), responseObserver);
+    public void createPrescription(zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.PrescriptionResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreatePrescriptionMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 删除就诊
+     * 更新处方
      * </pre>
      */
-    public void deleteVisit(zeus.zeus.ZeusOuterClass.DeleteVisitRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteVisitMethod(), responseObserver);
+    public void updatePrescription(zeus.zeus.ZeusOuterClass.PrescriptionResponse request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.PrescriptionResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdatePrescriptionMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 新建/更新处方
-     * </pre>
-     */
-    public void createUpdatePrescription(zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePrescriptionMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取处方
+     * 获取病历下的处方列表
      * </pre>
      */
     public void getPrescription(zeus.zeus.ZeusOuterClass.GetPrescriptionRequest request,
@@ -579,47 +579,47 @@ public final class ZeusServiceGrpc {
                 zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
                   this, METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN)))
           .addMethod(
-            getCreateVisitMethod(),
+            getCreateMedicalRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.CreateVisitRequest,
-                zeus.zeus.ZeusOuterClass.Visit>(
-                  this, METHODID_CREATE_VISIT)))
+                zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest,
+                zeus.zeus.ZeusOuterClass.MedicalRecord>(
+                  this, METHODID_CREATE_MEDICAL_RECORD)))
           .addMethod(
-            getGetVisitListMethod(),
+            getGetMedicalRecordListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.GetVisitListRequest,
-                zeus.zeus.ZeusOuterClass.GetVisitListResponse>(
-                  this, METHODID_GET_VISIT_LIST)))
+                zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest,
+                zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse>(
+                  this, METHODID_GET_MEDICAL_RECORD_LIST)))
           .addMethod(
-            getReceiveOrEndVisitMethod(),
+            getUpdateMedicalRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest,
+                zeus.zeus.ZeusOuterClass.MedicalRecord,
+                zeus.zeus.ZeusOuterClass.MedicalRecord>(
+                  this, METHODID_UPDATE_MEDICAL_RECORD)))
+          .addMethod(
+            getDeleteMedicalRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest,
                 com.google.protobuf.Empty>(
-                  this, METHODID_RECEIVE_OR_END_VISIT)))
+                  this, METHODID_DELETE_MEDICAL_RECORD)))
           .addMethod(
-            getUpdateVisitMethod(),
+            getCreatePrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.Visit,
-                zeus.zeus.ZeusOuterClass.Visit>(
-                  this, METHODID_UPDATE_VISIT)))
+                zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest,
+                zeus.zeus.ZeusOuterClass.PrescriptionResponse>(
+                  this, METHODID_CREATE_PRESCRIPTION)))
           .addMethod(
-            getDeleteVisitMethod(),
+            getUpdatePrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.DeleteVisitRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_DELETE_VISIT)))
-          .addMethod(
-            getCreateUpdatePrescriptionMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_CREATE_UPDATE_PRESCRIPTION)))
+                zeus.zeus.ZeusOuterClass.PrescriptionResponse,
+                zeus.zeus.ZeusOuterClass.PrescriptionResponse>(
+                  this, METHODID_UPDATE_PRESCRIPTION)))
           .addMethod(
             getGetPrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -694,73 +694,73 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 新建就诊
+     * 新建病历
      * </pre>
      */
-    public void createVisit(zeus.zeus.ZeusOuterClass.CreateVisitRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.Visit> responseObserver) {
+    public void createMedicalRecord(zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreateVisitMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getCreateMedicalRecordMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
      * <pre>
-     * 就诊列表
+     * 病历列表
      * </pre>
      */
-    public void getVisitList(zeus.zeus.ZeusOuterClass.GetVisitListRequest request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetVisitListResponse> responseObserver) {
+    public void getMedicalRecordList(zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetVisitListMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetMedicalRecordListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
      * <pre>
-     * 接诊或结束就诊
+     * 更新病历
      * </pre>
      */
-    public void receiveOrEndVisit(zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest request,
+    public void updateMedicalRecord(zeus.zeus.ZeusOuterClass.MedicalRecord request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.MedicalRecord> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateMedicalRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 删除病历
+     * </pre>
+     */
+    public void deleteMedicalRecord(zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getReceiveOrEndVisitMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getDeleteMedicalRecordMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
      * <pre>
-     * 更新就诊信息
+     * 新建处方
      * </pre>
      */
-    public void updateVisit(zeus.zeus.ZeusOuterClass.Visit request,
-        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.Visit> responseObserver) {
+    public void createPrescription(zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.PrescriptionResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getUpdateVisitMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getCreatePrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
      * <pre>
-     * 删除就诊
+     * 更新处方
      * </pre>
      */
-    public void deleteVisit(zeus.zeus.ZeusOuterClass.DeleteVisitRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void updatePrescription(zeus.zeus.ZeusOuterClass.PrescriptionResponse request,
+        io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.PrescriptionResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDeleteVisitMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getUpdatePrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
      * <pre>
-     * 新建/更新处方
-     * </pre>
-     */
-    public void createUpdatePrescription(zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreateUpdatePrescriptionMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取处方
+     * 获取病历下的处方列表
      * </pre>
      */
     public void getPrescription(zeus.zeus.ZeusOuterClass.GetPrescriptionRequest request,
@@ -838,67 +838,67 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 新建就诊
+     * 新建病历
      * </pre>
      */
-    public zeus.zeus.ZeusOuterClass.Visit createVisit(zeus.zeus.ZeusOuterClass.CreateVisitRequest request) {
+    public zeus.zeus.ZeusOuterClass.MedicalRecord createMedicalRecord(zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreateVisitMethod(), getCallOptions(), request);
+          getChannel(), getCreateMedicalRecordMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 就诊列表
+     * 病历列表
      * </pre>
      */
-    public zeus.zeus.ZeusOuterClass.GetVisitListResponse getVisitList(zeus.zeus.ZeusOuterClass.GetVisitListRequest request) {
+    public zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse getMedicalRecordList(zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetVisitListMethod(), getCallOptions(), request);
+          getChannel(), getGetMedicalRecordListMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 接诊或结束就诊
+     * 更新病历
      * </pre>
      */
-    public com.google.protobuf.Empty receiveOrEndVisit(zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest request) {
+    public zeus.zeus.ZeusOuterClass.MedicalRecord updateMedicalRecord(zeus.zeus.ZeusOuterClass.MedicalRecord request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getReceiveOrEndVisitMethod(), getCallOptions(), request);
+          getChannel(), getUpdateMedicalRecordMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 更新就诊信息
+     * 删除病历
      * </pre>
      */
-    public zeus.zeus.ZeusOuterClass.Visit updateVisit(zeus.zeus.ZeusOuterClass.Visit request) {
+    public com.google.protobuf.Empty deleteMedicalRecord(zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getUpdateVisitMethod(), getCallOptions(), request);
+          getChannel(), getDeleteMedicalRecordMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 删除就诊
+     * 新建处方
      * </pre>
      */
-    public com.google.protobuf.Empty deleteVisit(zeus.zeus.ZeusOuterClass.DeleteVisitRequest request) {
+    public zeus.zeus.ZeusOuterClass.PrescriptionResponse createPrescription(zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDeleteVisitMethod(), getCallOptions(), request);
+          getChannel(), getCreatePrescriptionMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 新建/更新处方
+     * 更新处方
      * </pre>
      */
-    public com.google.protobuf.Empty createUpdatePrescription(zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest request) {
+    public zeus.zeus.ZeusOuterClass.PrescriptionResponse updatePrescription(zeus.zeus.ZeusOuterClass.PrescriptionResponse request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreateUpdatePrescriptionMethod(), getCallOptions(), request);
+          getChannel(), getUpdatePrescriptionMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 获取处方
+     * 获取病历下的处方列表
      * </pre>
      */
     public zeus.zeus.ZeusOuterClass.GetPrescriptionResponse getPrescription(zeus.zeus.ZeusOuterClass.GetPrescriptionRequest request) {
@@ -976,73 +976,73 @@ public final class ZeusServiceGrpc {
 
     /**
      * <pre>
-     * 新建就诊
+     * 新建病历
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.Visit> createVisit(
-        zeus.zeus.ZeusOuterClass.CreateVisitRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.MedicalRecord> createMedicalRecord(
+        zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreateVisitMethod(), getCallOptions()), request);
+          getChannel().newCall(getCreateMedicalRecordMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 就诊列表
+     * 病历列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.GetVisitListResponse> getVisitList(
-        zeus.zeus.ZeusOuterClass.GetVisitListRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse> getMedicalRecordList(
+        zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetVisitListMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetMedicalRecordListMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 接诊或结束就诊
+     * 更新病历
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> receiveOrEndVisit(
-        zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.MedicalRecord> updateMedicalRecord(
+        zeus.zeus.ZeusOuterClass.MedicalRecord request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getReceiveOrEndVisitMethod(), getCallOptions()), request);
+          getChannel().newCall(getUpdateMedicalRecordMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 更新就诊信息
+     * 删除病历
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.Visit> updateVisit(
-        zeus.zeus.ZeusOuterClass.Visit request) {
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> deleteMedicalRecord(
+        zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getUpdateVisitMethod(), getCallOptions()), request);
+          getChannel().newCall(getDeleteMedicalRecordMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 删除就诊
+     * 新建处方
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> deleteVisit(
-        zeus.zeus.ZeusOuterClass.DeleteVisitRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.PrescriptionResponse> createPrescription(
+        zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDeleteVisitMethod(), getCallOptions()), request);
+          getChannel().newCall(getCreatePrescriptionMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 新建/更新处方
+     * 更新处方
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdatePrescription(
-        zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.PrescriptionResponse> updatePrescription(
+        zeus.zeus.ZeusOuterClass.PrescriptionResponse request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreateUpdatePrescriptionMethod(), getCallOptions()), request);
+          getChannel().newCall(getUpdatePrescriptionMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 获取处方
+     * 获取病历下的处方列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<zeus.zeus.ZeusOuterClass.GetPrescriptionResponse> getPrescription(
@@ -1077,12 +1077,12 @@ public final class ZeusServiceGrpc {
   private static final int METHODID_GET_DISEASE_LIST = 0;
   private static final int METHODID_GET_CONSULTATION_LIST = 1;
   private static final int METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN = 2;
-  private static final int METHODID_CREATE_VISIT = 3;
-  private static final int METHODID_GET_VISIT_LIST = 4;
-  private static final int METHODID_RECEIVE_OR_END_VISIT = 5;
-  private static final int METHODID_UPDATE_VISIT = 6;
-  private static final int METHODID_DELETE_VISIT = 7;
-  private static final int METHODID_CREATE_UPDATE_PRESCRIPTION = 8;
+  private static final int METHODID_CREATE_MEDICAL_RECORD = 3;
+  private static final int METHODID_GET_MEDICAL_RECORD_LIST = 4;
+  private static final int METHODID_UPDATE_MEDICAL_RECORD = 5;
+  private static final int METHODID_DELETE_MEDICAL_RECORD = 6;
+  private static final int METHODID_CREATE_PRESCRIPTION = 7;
+  private static final int METHODID_UPDATE_PRESCRIPTION = 8;
   private static final int METHODID_GET_PRESCRIPTION = 9;
   private static final int METHODID_DELETE_PRESCRIPTION = 10;
   private static final int METHODID_DELETE_PRESCRIPTION_DRUG = 11;
@@ -1116,29 +1116,29 @@ public final class ZeusServiceGrpc {
           serviceImpl.getDiseaseInfoAndTreatmentPlan((zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanRequest) request,
               (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
           break;
-        case METHODID_CREATE_VISIT:
-          serviceImpl.createVisit((zeus.zeus.ZeusOuterClass.CreateVisitRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.Visit>) responseObserver);
+        case METHODID_CREATE_MEDICAL_RECORD:
+          serviceImpl.createMedicalRecord((zeus.zeus.ZeusOuterClass.CreateMedicalRecordRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.MedicalRecord>) responseObserver);
           break;
-        case METHODID_GET_VISIT_LIST:
-          serviceImpl.getVisitList((zeus.zeus.ZeusOuterClass.GetVisitListRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetVisitListResponse>) responseObserver);
+        case METHODID_GET_MEDICAL_RECORD_LIST:
+          serviceImpl.getMedicalRecordList((zeus.zeus.ZeusOuterClass.GetMedicalRecordListRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.GetMedicalRecordListResponse>) responseObserver);
           break;
-        case METHODID_RECEIVE_OR_END_VISIT:
-          serviceImpl.receiveOrEndVisit((zeus.zeus.ZeusOuterClass.ReceiveOrEndVisitRequest) request,
+        case METHODID_UPDATE_MEDICAL_RECORD:
+          serviceImpl.updateMedicalRecord((zeus.zeus.ZeusOuterClass.MedicalRecord) request,
+              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.MedicalRecord>) responseObserver);
+          break;
+        case METHODID_DELETE_MEDICAL_RECORD:
+          serviceImpl.deleteMedicalRecord((zeus.zeus.ZeusOuterClass.DeleteMedicalRecordRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
-        case METHODID_UPDATE_VISIT:
-          serviceImpl.updateVisit((zeus.zeus.ZeusOuterClass.Visit) request,
-              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.Visit>) responseObserver);
+        case METHODID_CREATE_PRESCRIPTION:
+          serviceImpl.createPrescription((zeus.zeus.ZeusOuterClass.CreatePrescriptionRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.PrescriptionResponse>) responseObserver);
           break;
-        case METHODID_DELETE_VISIT:
-          serviceImpl.deleteVisit((zeus.zeus.ZeusOuterClass.DeleteVisitRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
-        case METHODID_CREATE_UPDATE_PRESCRIPTION:
-          serviceImpl.createUpdatePrescription((zeus.zeus.ZeusOuterClass.CreateUpdatePrescriptionRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+        case METHODID_UPDATE_PRESCRIPTION:
+          serviceImpl.updatePrescription((zeus.zeus.ZeusOuterClass.PrescriptionResponse) request,
+              (io.grpc.stub.StreamObserver<zeus.zeus.ZeusOuterClass.PrescriptionResponse>) responseObserver);
           break;
         case METHODID_GET_PRESCRIPTION:
           serviceImpl.getPrescription((zeus.zeus.ZeusOuterClass.GetPrescriptionRequest) request,
@@ -1216,12 +1216,12 @@ public final class ZeusServiceGrpc {
               .addMethod(getGetDiseaseListMethod())
               .addMethod(getGetConsultationListMethod())
               .addMethod(getGetDiseaseInfoAndTreatmentPlanMethod())
-              .addMethod(getCreateVisitMethod())
-              .addMethod(getGetVisitListMethod())
-              .addMethod(getReceiveOrEndVisitMethod())
-              .addMethod(getUpdateVisitMethod())
-              .addMethod(getDeleteVisitMethod())
-              .addMethod(getCreateUpdatePrescriptionMethod())
+              .addMethod(getCreateMedicalRecordMethod())
+              .addMethod(getGetMedicalRecordListMethod())
+              .addMethod(getUpdateMedicalRecordMethod())
+              .addMethod(getDeleteMedicalRecordMethod())
+              .addMethod(getCreatePrescriptionMethod())
+              .addMethod(getUpdatePrescriptionMethod())
               .addMethod(getGetPrescriptionMethod())
               .addMethod(getDeletePrescriptionMethod())
               .addMethod(getDeletePrescriptionDrugMethod())
