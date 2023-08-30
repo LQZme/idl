@@ -28,6 +28,64 @@ service ZeusService {
       get: "/v1/zeus/disease_and_treatment_plan"
     };
   };
+  // 新建就诊
+  rpc CreateVisit(CreateVisitRequest) returns (Visit) {
+    option (google.api.http) = {
+      post: "/v1/zeus/visit/create"
+      body: "*"
+    };
+  };
+  // 就诊列表
+  rpc GetVisitList(GetVisitListRequest) returns(GetVisitListResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/visit/list"
+    };
+  };
+  // 接诊或结束就诊
+  rpc ReceiveOrEndVisit(ReceiveOrEndVisitRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/zeus/visit/receive_or_end"
+      body: "*"
+    };
+  };
+  // 更新就诊信息
+  rpc UpdateVisit(Visit) returns(Visit) {
+    option (google.api.http) = {
+      put: "/v1/zeus/visit/update"
+      body: "*"
+    };
+  };
+  // 删除就诊
+  rpc DeleteVisit(DeleteVisitRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/zeus/visit/del"
+    };
+  }
+  // 新建/更新处方
+  rpc CreateUpdatePrescription(CreateUpdatePrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/zeus/prescription/create_update"
+      body: "*"
+    };
+  };
+  // 获取处方
+  rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/prescription/get"
+    };
+  };
+  // 删除处方
+  rpc DeletePrescription(DeletePrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/zeus/prescription/del"
+    };
+  };
+  // 删除某个处方的某药材
+  rpc DeletePrescriptionDrug(DeletePrescriptionDrugRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/zeus/prescription/drug/del"
+    };
+  };
 }
 
 message DiseaseListResponse {
@@ -112,4 +170,145 @@ message GranularPrescriptionInfo {
   string name = 2; // 方剂名称
   string add_or_subtract = 3; // 随证加减
   repeated Data data = 4; // 药材信息
+}
+
+message CreateVisitRequest {
+  string name = 1; // 名字
+  int64 gender = 2; // 性别, 1男 2女
+  string birthday = 3; // 生日
+  string phone = 4; // 手机号
+  string doctor = 5; // 医生
+}
+
+message GetVisitListRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+  string name = 3; // 名字
+  string phone = 4; // 手机号
+  string visit_time = 5; // 就诊时间
+}
+
+message GetVisitListResponse {
+  int64 total = 1; // 总数
+  repeated Visit items = 2; // 问诊列表
+}
+
+message ReceiveOrEndVisitRequest {
+  int64 id = 1;
+  int64 receive_or_end = 2; // 接诊or结束接诊，1接诊 2结束接诊
+}
+
+message DeleteVisitRequest {
+  int64 id = 1; // 就诊表Id
+}
+
+// 就诊
+message Visit {
+  int64 id = 21; // 主键
+  string name = 1; // 名字
+  int64 gender = 2; // 性别, 1男 2女
+  string birthday = 3; // 生日
+  string phone = 4; // 手机号
+  string doctor = 5; // 医生
+  string chief_complaint = 6; // 主诉
+  string current_medical_history = 7; // 现病史
+  string past_history = 8; // 既往史
+  string pulse_condition = 9; // 脉象
+  string tongue_image = 10; // 舌象
+  int64 blood_pressure = 11; // 血压（mmHg）
+  int64 blood_oxygen = 12; // 血氧（%）
+  int64 heart_rate = 13; // 心率(次/分)
+  string physical_examination = 14; // 体格检查
+  string western_medicine_diagnosis = 15; // 西医诊断
+  string chinese_medicine_diagnosis = 16; // 中医诊断
+  string syndrome_type = 17; // 证型
+  string therapeutic_method = 18; // 治法
+  string visit_time = 19; // 就诊时间
+  int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
+}
+
+message CreateUpdatePrescriptionRequest {
+  int64 visit_id = 1; // 就诊表id
+  string prescription_name = 2; // 处方名称
+  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 5; // 总剂数
+  int64 daily_dosage = 6; // 每日剂数
+  int64 daily_frequency = 7; // 分几次服用
+  string desc = 8; // 处方说明
+  repeated CenterDrugInfo drugs = 9; // 药材
+}
+
+// 中台药材信息
+message CenterDrugInfo {
+  string drug_id = 1; // 药材id
+  string drug_name = 2; // 药材名称
+  string unit = 5; // 单位
+  int64 quantity = 6; // 数量
+}
+
+// 处方(grpc返回)
+message PrescriptionResponse {
+  string prescription_id = 2; // 处方id
+  string name = 3; // 处方名称
+  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 5; // 总剂数
+  int64 daily_dosage = 6; // 每日剂数
+  int64 daily_frequency = 7; // 分几次服用
+  string desc = 8; // 处方说明
+  repeated DrugInfo drugs = 9; // 处方药材信息
+}
+
+// 处方表
+message Prescription {
+  int64 id = 1;
+  int64 visit_id = 2; // 就诊id
+  string name = 3; // 处方名称
+  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 5; // 总剂数
+  int64 daily_dosage = 6; // 每日剂数
+  int64 daily_frequency = 7; // 分几次服用
+  string desc = 8; // 处方说明
+}
+
+// 处方药材关联表
+message PrescriptionDrug {
+  int64 id = 1;
+  int64 prescription_id = 2; // 处方id
+  int64 drug_info_id = 3; // 处方药材信息id
+}
+
+// 处方药材信息表
+message DrugInfo {
+  int64 id = 1;
+  string drug_id = 2; // 药材id(his)
+  string drug_name = 3; // 药材名称(his)
+  string unit = 4; // 单位
+  int64 quantity = 5; // 数量
+}
+
+// 鹰眼草药表
+message Herb {
+  int64 id = 5;
+  string center_drug_id = 1; // 中台药材id
+  string center_drug_name = 2; // 中台药材名称
+  string his_drug_id = 3; // his药材id
+  string his_drug_name = 4; // his药材名称
+}
+
+message GetPrescriptionRequest {
+  int64 visit_id = 1; // 就诊id
+}
+
+message GetPrescriptionResponse {
+  int64 visit_id = 1; // 就诊id
+  repeated PrescriptionResponse items = 2; // 处方列表
+}
+
+message DeletePrescriptionRequest {
+  int64 prescription_id = 1; // 处方id
+}
+
+message DeletePrescriptionDrugRequest {
+  int64 prescription_id = 1; // 处方id
+  int64 drug_info_id = 2; // 处方药材信息id
 }
