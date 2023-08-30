@@ -29,6 +29,24 @@ type ZeusServiceClient interface {
 	GetConsultationList(ctx context.Context, in *Disease, opts ...grpc.CallOption) (*ConsultationListResponse, error)
 	// 获取证型结果及治疗方案
 	GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
+	// 新建就诊
+	CreateVisit(ctx context.Context, in *CreateVisitRequest, opts ...grpc.CallOption) (*Visit, error)
+	// 就诊列表
+	GetVisitList(ctx context.Context, in *GetVisitListRequest, opts ...grpc.CallOption) (*GetVisitListResponse, error)
+	// 接诊或结束就诊
+	ReceiveOrEndVisit(ctx context.Context, in *ReceiveOrEndVisitRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新就诊信息
+	UpdateVisit(ctx context.Context, in *Visit, opts ...grpc.CallOption) (*Visit, error)
+	// 删除就诊
+	DeleteVisit(ctx context.Context, in *DeleteVisitRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 新建/更新处方
+	CreateUpdatePrescription(ctx context.Context, in *CreateUpdatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取处方
+	GetPrescription(ctx context.Context, in *GetPrescriptionRequest, opts ...grpc.CallOption) (*GetPrescriptionResponse, error)
+	// 删除处方
+	DeletePrescription(ctx context.Context, in *DeletePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 删除某个处方的某药材
+	DeletePrescriptionDrug(ctx context.Context, in *DeletePrescriptionDrugRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type zeusServiceClient struct {
@@ -66,6 +84,87 @@ func (c *zeusServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx context.Context, 
 	return out, nil
 }
 
+func (c *zeusServiceClient) CreateVisit(ctx context.Context, in *CreateVisitRequest, opts ...grpc.CallOption) (*Visit, error) {
+	out := new(Visit)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/CreateVisit", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) GetVisitList(ctx context.Context, in *GetVisitListRequest, opts ...grpc.CallOption) (*GetVisitListResponse, error) {
+	out := new(GetVisitListResponse)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/GetVisitList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) ReceiveOrEndVisit(ctx context.Context, in *ReceiveOrEndVisitRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/ReceiveOrEndVisit", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) UpdateVisit(ctx context.Context, in *Visit, opts ...grpc.CallOption) (*Visit, error) {
+	out := new(Visit)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/UpdateVisit", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) DeleteVisit(ctx context.Context, in *DeleteVisitRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/DeleteVisit", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) CreateUpdatePrescription(ctx context.Context, in *CreateUpdatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/CreateUpdatePrescription", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) GetPrescription(ctx context.Context, in *GetPrescriptionRequest, opts ...grpc.CallOption) (*GetPrescriptionResponse, error) {
+	out := new(GetPrescriptionResponse)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/GetPrescription", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) DeletePrescription(ctx context.Context, in *DeletePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/DeletePrescription", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *zeusServiceClient) DeletePrescriptionDrug(ctx context.Context, in *DeletePrescriptionDrugRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.ZeusService/DeletePrescriptionDrug", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ZeusServiceServer is the server API for ZeusService service.
 // All implementations must embed UnimplementedZeusServiceServer
 // for forward compatibility
@@ -76,6 +175,24 @@ type ZeusServiceServer interface {
 	GetConsultationList(context.Context, *Disease) (*ConsultationListResponse, error)
 	// 获取证型结果及治疗方案
 	GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
+	// 新建就诊
+	CreateVisit(context.Context, *CreateVisitRequest) (*Visit, error)
+	// 就诊列表
+	GetVisitList(context.Context, *GetVisitListRequest) (*GetVisitListResponse, error)
+	// 接诊或结束就诊
+	ReceiveOrEndVisit(context.Context, *ReceiveOrEndVisitRequest) (*emptypb.Empty, error)
+	// 更新就诊信息
+	UpdateVisit(context.Context, *Visit) (*Visit, error)
+	// 删除就诊
+	DeleteVisit(context.Context, *DeleteVisitRequest) (*emptypb.Empty, error)
+	// 新建/更新处方
+	CreateUpdatePrescription(context.Context, *CreateUpdatePrescriptionRequest) (*emptypb.Empty, error)
+	// 获取处方
+	GetPrescription(context.Context, *GetPrescriptionRequest) (*GetPrescriptionResponse, error)
+	// 删除处方
+	DeletePrescription(context.Context, *DeletePrescriptionRequest) (*emptypb.Empty, error)
+	// 删除某个处方的某药材
+	DeletePrescriptionDrug(context.Context, *DeletePrescriptionDrugRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedZeusServiceServer()
 }
 
@@ -91,6 +208,33 @@ func (UnimplementedZeusServiceServer) GetConsultationList(context.Context, *Dise
 }
 func (UnimplementedZeusServiceServer) GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfoAndTreatmentPlan not implemented")
+}
+func (UnimplementedZeusServiceServer) CreateVisit(context.Context, *CreateVisitRequest) (*Visit, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateVisit not implemented")
+}
+func (UnimplementedZeusServiceServer) GetVisitList(context.Context, *GetVisitListRequest) (*GetVisitListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetVisitList not implemented")
+}
+func (UnimplementedZeusServiceServer) ReceiveOrEndVisit(context.Context, *ReceiveOrEndVisitRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ReceiveOrEndVisit not implemented")
+}
+func (UnimplementedZeusServiceServer) UpdateVisit(context.Context, *Visit) (*Visit, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateVisit not implemented")
+}
+func (UnimplementedZeusServiceServer) DeleteVisit(context.Context, *DeleteVisitRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DeleteVisit not implemented")
+}
+func (UnimplementedZeusServiceServer) CreateUpdatePrescription(context.Context, *CreateUpdatePrescriptionRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePrescription not implemented")
+}
+func (UnimplementedZeusServiceServer) GetPrescription(context.Context, *GetPrescriptionRequest) (*GetPrescriptionResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetPrescription not implemented")
+}
+func (UnimplementedZeusServiceServer) DeletePrescription(context.Context, *DeletePrescriptionRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DeletePrescription not implemented")
+}
+func (UnimplementedZeusServiceServer) DeletePrescriptionDrug(context.Context, *DeletePrescriptionDrugRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DeletePrescriptionDrug not implemented")
 }
 func (UnimplementedZeusServiceServer) mustEmbedUnimplementedZeusServiceServer() {}
 
@@ -159,6 +303,168 @@ func _ZeusService_GetDiseaseInfoAndTreatmentPlan_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ZeusService_CreateVisit_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateVisitRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).CreateVisit(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/CreateVisit",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).CreateVisit(ctx, req.(*CreateVisitRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_GetVisitList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetVisitListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).GetVisitList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/GetVisitList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).GetVisitList(ctx, req.(*GetVisitListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_ReceiveOrEndVisit_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ReceiveOrEndVisitRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).ReceiveOrEndVisit(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/ReceiveOrEndVisit",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).ReceiveOrEndVisit(ctx, req.(*ReceiveOrEndVisitRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_UpdateVisit_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(Visit)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).UpdateVisit(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/UpdateVisit",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).UpdateVisit(ctx, req.(*Visit))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_DeleteVisit_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeleteVisitRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).DeleteVisit(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/DeleteVisit",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).DeleteVisit(ctx, req.(*DeleteVisitRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_CreateUpdatePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateUpdatePrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).CreateUpdatePrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/CreateUpdatePrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).CreateUpdatePrescription(ctx, req.(*CreateUpdatePrescriptionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_GetPrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetPrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).GetPrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/GetPrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).GetPrescription(ctx, req.(*GetPrescriptionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_DeletePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeletePrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).DeletePrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/DeletePrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).DeletePrescription(ctx, req.(*DeletePrescriptionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ZeusService_DeletePrescriptionDrug_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeletePrescriptionDrugRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ZeusServiceServer).DeletePrescriptionDrug(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.ZeusService/DeletePrescriptionDrug",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ZeusServiceServer).DeletePrescriptionDrug(ctx, req.(*DeletePrescriptionDrugRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ZeusService_ServiceDesc is the grpc.ServiceDesc for ZeusService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -177,6 +483,42 @@ var ZeusService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetDiseaseInfoAndTreatmentPlan",
 			Handler:    _ZeusService_GetDiseaseInfoAndTreatmentPlan_Handler,
+		},
+		{
+			MethodName: "CreateVisit",
+			Handler:    _ZeusService_CreateVisit_Handler,
+		},
+		{
+			MethodName: "GetVisitList",
+			Handler:    _ZeusService_GetVisitList_Handler,
+		},
+		{
+			MethodName: "ReceiveOrEndVisit",
+			Handler:    _ZeusService_ReceiveOrEndVisit_Handler,
+		},
+		{
+			MethodName: "UpdateVisit",
+			Handler:    _ZeusService_UpdateVisit_Handler,
+		},
+		{
+			MethodName: "DeleteVisit",
+			Handler:    _ZeusService_DeleteVisit_Handler,
+		},
+		{
+			MethodName: "CreateUpdatePrescription",
+			Handler:    _ZeusService_CreateUpdatePrescription_Handler,
+		},
+		{
+			MethodName: "GetPrescription",
+			Handler:    _ZeusService_GetPrescription_Handler,
+		},
+		{
+			MethodName: "DeletePrescription",
+			Handler:    _ZeusService_DeletePrescription_Handler,
+		},
+		{
+			MethodName: "DeletePrescriptionDrug",
+			Handler:    _ZeusService_DeletePrescriptionDrug_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
