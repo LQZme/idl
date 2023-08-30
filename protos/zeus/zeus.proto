@@ -82,7 +82,7 @@ service ZeusService {
   // 删除某个处方的某药材
   rpc DeletePrescriptionDrug(DeletePrescriptionDrugRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/zeus/prescription/{id}/drug/{id}"
+      delete: "/v1/zeus/drug/{id}"
     };
   };
   
