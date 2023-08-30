@@ -1102,6 +1102,8 @@ func (m *ListMedicalRecordExamineResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for Count
+
 	if len(errors) > 0 {
 		return ListMedicalRecordExamineResponseMultiError(errors)
 	}

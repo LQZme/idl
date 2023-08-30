@@ -462,5 +462,7 @@ message QueryTMedicalRecordInspectRequest {
 
 message ListMedicalRecordInspectResponse {
   //list
- repeated TMedicalRecordInspect items =1 ;
+ repeated TMedicalRecordInspect items = 1 ;
+
+ int64 count = 2;
 }

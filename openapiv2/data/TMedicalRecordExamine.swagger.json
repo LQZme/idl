@@ -349,6 +349,10 @@
             "$ref": "#/definitions/medicalTMedicalRecordExamine"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

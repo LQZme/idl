@@ -1152,6 +1152,8 @@ func (m *ListMedicalRecordOutpatientChinesePrescriptionResponse) validate(all bo
 
 	}
 
+	// no validation rules for Count
+
 	if len(errors) > 0 {
 		return ListMedicalRecordOutpatientChinesePrescriptionResponseMultiError(errors)
 	}

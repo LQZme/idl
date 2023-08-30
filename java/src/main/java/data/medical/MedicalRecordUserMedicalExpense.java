@@ -7767,6 +7767,12 @@ public final class MedicalRecordUserMedicalExpense {
      */
     data.medical.MedicalRecordUserMedicalExpense.TMedicalRecordUserMedicalExpenseOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    long getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListMedicalRecordUserMedicalExpenseResponse}
@@ -7865,6 +7871,17 @@ public final class MedicalRecordUserMedicalExpense {
       return items_.get(index);
     }
 
+    public static final int COUNT_FIELD_NUMBER = 2;
+    private long count_ = 0L;
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public long getCount() {
+      return count_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7882,6 +7899,9 @@ public final class MedicalRecordUserMedicalExpense {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (count_ != 0L) {
+        output.writeInt64(2, count_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7894,6 +7914,10 @@ public final class MedicalRecordUserMedicalExpense {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (count_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7912,6 +7936,8 @@ public final class MedicalRecordUserMedicalExpense {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7927,6 +7953,9 @@ public final class MedicalRecordUserMedicalExpense {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCount());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -8065,6 +8094,7 @@ public final class MedicalRecordUserMedicalExpense {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        count_ = 0L;
         return this;
       }
 
@@ -8111,6 +8141,9 @@ public final class MedicalRecordUserMedicalExpense {
 
       private void buildPartial0(data.medical.MedicalRecordUserMedicalExpense.ListMedicalRecordUserMedicalExpenseResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.count_ = count_;
+        }
       }
 
       @java.lang.Override
@@ -8183,6 +8216,9 @@ public final class MedicalRecordUserMedicalExpense {
             }
           }
         }
+        if (other.getCount() != 0L) {
+          setCount(other.getCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -8222,6 +8258,11 @@ public final class MedicalRecordUserMedicalExpense {
                 }
                 break;
               } // case 10
+              case 16: {
+                count_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8550,6 +8591,38 @@ public final class MedicalRecordUserMedicalExpense {
         }
         return itemsBuilder_;
       }
+
+      private long count_ ;
+      /**
+       * <code>int64 count = 2;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public long getCount() {
+        return count_;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(long value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -8693,34 +8766,35 @@ public final class MedicalRecordUserMedicalExpense {
       "\224\001\n,QueryTMedicalRecordUserMedicalExpens" +
       "eRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022" +
       "\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007p" +
-      "ageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"l\n+ListMe" +
+      "ageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"{\n+ListMe" +
       "dicalRecordUserMedicalExpenseResponse\022=\n" +
       "\005items\030\001 \003(\0132..data.medical.TMedicalReco" +
-      "rdUserMedicalExpense2\355\006\n&MedicalRecordUs" +
-      "erMedicalExpenseService\022\302\001\n#GetTMedicalR" +
-      "ecordUserMedicalExpense\0228.data.medical.G" +
-      "etTMedicalRecordUserMedicalExpenseReques" +
-      "t\032..data.medical.TMedicalRecordUserMedic" +
-      "alExpense\"1\202\323\344\223\002+\022)/v1/medical/record/us" +
-      "er/expense/info/{id}\022\324\001\n&CreateTMedicalR" +
-      "ecordUserMedicalExpense\022;.data.medical.C" +
-      "reateTMedicalRecordUserMedicalExpenseReq" +
-      "uest\032<.data.medical.CreateTMedicalRecord" +
-      "UserMedicalExpenseResponse\"/\202\323\344\223\002)\"$/v1/" +
-      "medical/record/user/expense/info:\001*\022\324\001\n&" +
-      "UpdateTMedicalRecordUserMedicalExpense\022;" +
-      ".data.medical.UpdateTMedicalRecordUserMe" +
-      "dicalExpenseRequest\032<.data.medical.Updat" +
+      "rdUserMedicalExpense\022\r\n\005count\030\002 \001(\0032\355\006\n&" +
+      "MedicalRecordUserMedicalExpenseService\022\302" +
+      "\001\n#GetTMedicalRecordUserMedicalExpense\0228" +
+      ".data.medical.GetTMedicalRecordUserMedic" +
+      "alExpenseRequest\032..data.medical.TMedical" +
+      "RecordUserMedicalExpense\"1\202\323\344\223\002+\022)/v1/me" +
+      "dical/record/user/expense/info/{id}\022\324\001\n&" +
+      "CreateTMedicalRecordUserMedicalExpense\022;" +
+      ".data.medical.CreateTMedicalRecordUserMe" +
+      "dicalExpenseRequest\032<.data.medical.Creat" +
       "eTMedicalRecordUserMedicalExpenseRespons" +
-      "e\"/\202\323\344\223\002)\032$/v1/medical/record/user/expen" +
-      "se/info:\001*\022\317\001\n%QueryTMedicalRecordUserMe" +
-      "dicalExpense\022:.data.medical.QueryTMedica" +
-      "lRecordUserMedicalExpenseRequest\0329.data." +
-      "medical.ListMedicalRecordUserMedicalExpe" +
-      "nseResponse\"/\202\323\344\223\002)\"$/v1/medical/record/" +
-      "user/expense/list:\001*BW\n\014data.medicalB\037Me" +
-      "dicalRecordUserMedicalExpenseZ&gitlab.yz" +
-      "ygs.com/physician/idl/go/datab\006proto3"
+      "e\"/\202\323\344\223\002)\"$/v1/medical/record/user/expen" +
+      "se/info:\001*\022\324\001\n&UpdateTMedicalRecordUserM" +
+      "edicalExpense\022;.data.medical.UpdateTMedi" +
+      "calRecordUserMedicalExpenseRequest\032<.dat" +
+      "a.medical.UpdateTMedicalRecordUserMedica" +
+      "lExpenseResponse\"/\202\323\344\223\002)\032$/v1/medical/re" +
+      "cord/user/expense/info:\001*\022\317\001\n%QueryTMedi" +
+      "calRecordUserMedicalExpense\022:.data.medic" +
+      "al.QueryTMedicalRecordUserMedicalExpense" +
+      "Request\0329.data.medical.ListMedicalRecord" +
+      "UserMedicalExpenseResponse\"/\202\323\344\223\002)\"$/v1/" +
+      "medical/record/user/expense/list:\001*BW\n\014d" +
+      "ata.medicalB\037MedicalRecordUserMedicalExp" +
+      "enseZ&gitlab.yzygs.com/physician/idl/go/" +
+      "datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8774,7 +8848,7 @@ public final class MedicalRecordUserMedicalExpense {
     internal_static_data_medical_ListMedicalRecordUserMedicalExpenseResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserMedicalExpenseResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Count", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

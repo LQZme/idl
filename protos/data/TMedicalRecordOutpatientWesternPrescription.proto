@@ -263,4 +263,6 @@ message QueryTMedicalRecordOutpatientWesternPrescriptionRequest {
 message ListMedicalRecordOutpatientWesternPrescriptionResponse {
   //list
   repeated TMedicalRecordOutpatientWesternPrescription items = 1;
+
+  int64 count = 2;
 }

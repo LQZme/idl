@@ -36750,6 +36750,12 @@ public final class MedicalRecordInspect {
      */
     data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    long getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListMedicalRecordInspectResponse}
@@ -36848,6 +36854,17 @@ public final class MedicalRecordInspect {
       return items_.get(index);
     }
 
+    public static final int COUNT_FIELD_NUMBER = 2;
+    private long count_ = 0L;
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public long getCount() {
+      return count_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -36865,6 +36882,9 @@ public final class MedicalRecordInspect {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (count_ != 0L) {
+        output.writeInt64(2, count_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -36877,6 +36897,10 @@ public final class MedicalRecordInspect {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (count_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -36895,6 +36919,8 @@ public final class MedicalRecordInspect {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -36910,6 +36936,9 @@ public final class MedicalRecordInspect {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCount());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -37048,6 +37077,7 @@ public final class MedicalRecordInspect {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        count_ = 0L;
         return this;
       }
 
@@ -37094,6 +37124,9 @@ public final class MedicalRecordInspect {
 
       private void buildPartial0(data.medical.MedicalRecordInspect.ListMedicalRecordInspectResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.count_ = count_;
+        }
       }
 
       @java.lang.Override
@@ -37166,6 +37199,9 @@ public final class MedicalRecordInspect {
             }
           }
         }
+        if (other.getCount() != 0L) {
+          setCount(other.getCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -37205,6 +37241,11 @@ public final class MedicalRecordInspect {
                 }
                 break;
               } // case 10
+              case 16: {
+                count_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -37533,6 +37574,38 @@ public final class MedicalRecordInspect {
         }
         return itemsBuilder_;
       }
+
+      private long count_ ;
+      /**
+       * <code>int64 count = 2;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public long getCount() {
+        return count_;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(long value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -37778,30 +37851,30 @@ public final class MedicalRecordInspect {
       "se\022\016\n\006result\030\001 \001(\005\"\211\001\n!QueryTMedicalReco" +
       "rdInspectRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientI" +
       "d\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 " +
-      "\001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"V" +
+      "\001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"e" +
       "\n ListMedicalRecordInspectResponse\0222\n\005it" +
       "ems\030\001 \003(\0132#.data.medical.TMedicalRecordI" +
-      "nspect2\305\005\n\033MedicalRecordInspectService\022\227" +
-      "\001\n\030GetTMedicalRecordInspect\022-.data.medic" +
-      "al.GetTMedicalRecordInspectRequest\032#.dat" +
-      "a.medical.TMedicalRecordInspect\"\'\202\323\344\223\002!\022" +
-      "\037/v1/medical/record/inspect/{id}\022\256\001\n\033Cre" +
-      "ateTMedicalRecordInspect\0220.data.medical." +
-      "CreateTMedicalRecordInspectRequest\0321.dat" +
-      "a.medical.CreateTMedicalRecordInspectRes" +
-      "ponse\"*\202\323\344\223\002$\"\037/v1/medical/record/inspec" +
-      "t/info:\001*\022\256\001\n\033UpdateTMedicalRecordInspec" +
-      "t\0220.data.medical.UpdateTMedicalRecordIns" +
-      "pectRequest\0321.data.medical.UpdateTMedica" +
-      "lRecordInspectResponse\"*\202\323\344\223\002$\032\037/v1/medi" +
-      "cal/record/inspect/info:\001*\022\251\001\n\032QueryTMed" +
-      "icalRecordInspect\022/.data.medical.QueryTM" +
-      "edicalRecordInspectRequest\032..data.medica" +
-      "l.ListMedicalRecordInspectResponse\"*\202\323\344\223" +
-      "\002$\"\037/v1/medical/record/inspect/list:\001*BL" +
-      "\n\014data.medicalB\024MedicalRecordInspectZ&gi" +
-      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
-      "oto3"
+      "nspect\022\r\n\005count\030\002 \001(\0032\305\005\n\033MedicalRecordI" +
+      "nspectService\022\227\001\n\030GetTMedicalRecordInspe" +
+      "ct\022-.data.medical.GetTMedicalRecordInspe" +
+      "ctRequest\032#.data.medical.TMedicalRecordI" +
+      "nspect\"\'\202\323\344\223\002!\022\037/v1/medical/record/inspe" +
+      "ct/{id}\022\256\001\n\033CreateTMedicalRecordInspect\022" +
+      "0.data.medical.CreateTMedicalRecordInspe" +
+      "ctRequest\0321.data.medical.CreateTMedicalR" +
+      "ecordInspectResponse\"*\202\323\344\223\002$\"\037/v1/medica" +
+      "l/record/inspect/info:\001*\022\256\001\n\033UpdateTMedi" +
+      "calRecordInspect\0220.data.medical.UpdateTM" +
+      "edicalRecordInspectRequest\0321.data.medica" +
+      "l.UpdateTMedicalRecordInspectResponse\"*\202" +
+      "\323\344\223\002$\032\037/v1/medical/record/inspect/info:\001" +
+      "*\022\251\001\n\032QueryTMedicalRecordInspect\022/.data." +
+      "medical.QueryTMedicalRecordInspectReques" +
+      "t\032..data.medical.ListMedicalRecordInspec" +
+      "tResponse\"*\202\323\344\223\002$\"\037/v1/medical/record/in" +
+      "spect/list:\001*BL\n\014data.medicalB\024MedicalRe" +
+      "cordInspectZ&gitlab.yzygs.com/physician/" +
+      "idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -37855,7 +37928,7 @@ public final class MedicalRecordInspect {
     internal_static_data_medical_ListMedicalRecordInspectResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordInspectResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Count", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -21916,6 +21916,12 @@ java.lang.String defaultValue) {
      */
     data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    long getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListMedicalRecordUserInfoResponse}
@@ -22014,6 +22020,17 @@ java.lang.String defaultValue) {
       return items_.get(index);
     }
 
+    public static final int COUNT_FIELD_NUMBER = 2;
+    private long count_ = 0L;
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public long getCount() {
+      return count_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -22031,6 +22048,9 @@ java.lang.String defaultValue) {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (count_ != 0L) {
+        output.writeInt64(2, count_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -22043,6 +22063,10 @@ java.lang.String defaultValue) {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (count_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -22061,6 +22085,8 @@ java.lang.String defaultValue) {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -22076,6 +22102,9 @@ java.lang.String defaultValue) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCount());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22214,6 +22243,7 @@ java.lang.String defaultValue) {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        count_ = 0L;
         return this;
       }
 
@@ -22260,6 +22290,9 @@ java.lang.String defaultValue) {
 
       private void buildPartial0(data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.count_ = count_;
+        }
       }
 
       @java.lang.Override
@@ -22332,6 +22365,9 @@ java.lang.String defaultValue) {
             }
           }
         }
+        if (other.getCount() != 0L) {
+          setCount(other.getCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -22371,6 +22407,11 @@ java.lang.String defaultValue) {
                 }
                 break;
               } // case 10
+              case 16: {
+                count_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -22699,6 +22740,38 @@ java.lang.String defaultValue) {
         }
         return itemsBuilder_;
       }
+
+      private long count_ ;
+      /**
+       * <code>int64 count = 2;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public long getCount() {
+        return count_;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(long value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -22892,31 +22965,32 @@ java.lang.String defaultValue) {
       "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
       "Id\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004" +
       " \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"" +
-      "X\n!ListMedicalRecordUserInfoResponse\0223\n\005" +
+      "g\n!ListMedicalRecordUserInfoResponse\0223\n\005" +
       "items\030\001 \003(\0132$.data.medical.TMedicalRecor" +
-      "dUserInfo2\256\006\n\034MedicalRecordUserInfoServi" +
-      "ce\022\234\001\n\031GetTMedicalRecordUserInfo\022..data." +
-      "medical.GetTMedicalRecordUserInfoRequest" +
-      "\032$.data.medical.TMedicalRecordUserInfo\")" +
-      "\202\323\344\223\002#\022!/v1/medical/record/user/info/{id" +
-      "}\022\256\001\n\034CreateTMedicalRecordUserInfo\0221.dat" +
-      "a.medical.CreateTMedicalRecordUserInfoRe" +
-      "quest\0322.data.medical.CreateTMedicalRecor" +
-      "dUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/r" +
-      "ecord/user/info:\001*\022\256\001\n\034UpdateTMedicalRec" +
-      "ordUserInfo\0221.data.medical.UpdateTMedica" +
-      "lRecordUserInfoRequest\0322.data.medical.Up" +
-      "dateTMedicalRecordUserInfoResponse\"\'\202\323\344\223" +
-      "\002!\032\034/v1/medical/record/user/info:\001*\022\251\001\n\033" +
-      "QueryTMedicalRecordUserInfo\0220.data.medic" +
-      "al.QueryTMedicalRecordUserInfoRequest\032/." +
-      "data.medical.ListMedicalRecordUserInfoRe" +
-      "sponse\"\'\202\323\344\223\002!\"\034/v1/medical/record/user/" +
-      "list:\001*\022a\n\013subUserInfo\022\030.data.medical.we" +
-      "iRequest\0322.data.medical.UpdateTMedicalRe" +
-      "cordUserInfoResponse\"\000(\0010\001BM\n\014data.medic" +
-      "alB\025MedicalRecordUserInfoZ&gitlab.yzygs." +
-      "com/physician/idl/go/datab\006proto3"
+      "dUserInfo\022\r\n\005count\030\002 \001(\0032\256\006\n\034MedicalReco" +
+      "rdUserInfoService\022\234\001\n\031GetTMedicalRecordU" +
+      "serInfo\022..data.medical.GetTMedicalRecord" +
+      "UserInfoRequest\032$.data.medical.TMedicalR" +
+      "ecordUserInfo\")\202\323\344\223\002#\022!/v1/medical/recor" +
+      "d/user/info/{id}\022\256\001\n\034CreateTMedicalRecor" +
+      "dUserInfo\0221.data.medical.CreateTMedicalR" +
+      "ecordUserInfoRequest\0322.data.medical.Crea" +
+      "teTMedicalRecordUserInfoResponse\"\'\202\323\344\223\002!" +
+      "\"\034/v1/medical/record/user/info:\001*\022\256\001\n\034Up" +
+      "dateTMedicalRecordUserInfo\0221.data.medica" +
+      "l.UpdateTMedicalRecordUserInfoRequest\0322." +
+      "data.medical.UpdateTMedicalRecordUserInf" +
+      "oResponse\"\'\202\323\344\223\002!\032\034/v1/medical/record/us" +
+      "er/info:\001*\022\251\001\n\033QueryTMedicalRecordUserIn" +
+      "fo\0220.data.medical.QueryTMedicalRecordUse" +
+      "rInfoRequest\032/.data.medical.ListMedicalR" +
+      "ecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medic" +
+      "al/record/user/list:\001*\022a\n\013subUserInfo\022\030." +
+      "data.medical.weiRequest\0322.data.medical.U" +
+      "pdateTMedicalRecordUserInfoResponse\"\000(\0010" +
+      "\001BM\n\014data.medicalB\025MedicalRecordUserInfo" +
+      "Z&gitlab.yzygs.com/physician/idl/go/data" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22988,7 +23062,7 @@ java.lang.String defaultValue) {
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Count", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

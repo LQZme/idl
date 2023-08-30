@@ -1104,6 +1104,8 @@ func (m *ListMedicalRecordOutpatientWesternPrescriptionResponse) validate(all bo
 
 	}
 
+	// no validation rules for Count
+
 	if len(errors) > 0 {
 		return ListMedicalRecordOutpatientWesternPrescriptionResponseMultiError(errors)
 	}

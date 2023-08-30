@@ -879,6 +879,10 @@
             "$ref": "#/definitions/medicalTResidentHealthRecordsUserInspect"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

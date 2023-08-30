@@ -134,4 +134,6 @@ message QueryTMedicalRecordUserMedicalExpenseRequest {
 message ListMedicalRecordUserMedicalExpenseResponse {
   //list
  repeated TMedicalRecordUserMedicalExpense items = 1;
+
+ int64 count = 2;
 }

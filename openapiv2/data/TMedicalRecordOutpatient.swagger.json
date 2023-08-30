@@ -180,7 +180,7 @@
         },
         "sex": {
           "type": "string",
-          "title": "性别代码 GB/T2261.1"
+          "title": "性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别"
         },
         "birthday": {
           "type": "string",
@@ -220,7 +220,7 @@
         "receptionStatus": {
           "type": "integer",
           "format": "int32",
-          "title": "接诊状态 (需要业务方提供同步)"
+          "title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束"
         },
         "appeal": {
           "type": "string",
@@ -353,6 +353,10 @@
         "auxiliaryInspectionResult": {
           "type": "string",
           "title": "辅助检查结果"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
         }
       }
     },
@@ -376,6 +380,10 @@
             "$ref": "#/definitions/medicalTMedicalRecordOutpatient"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
@@ -422,6 +430,22 @@
           "type": "integer",
           "format": "int32",
           "title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束"
+        },
+        "userName": {
+          "type": "string",
+          "title": "患者名称"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "diagnosisStartTime": {
+          "type": "string",
+          "title": "就诊日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "diagnosisEndTime": {
+          "type": "string",
+          "title": "就诊日期-结束时间 yyyy-MM-dd HH:mm:ss"
         }
       }
     },
@@ -456,214 +480,7 @@
         },
         "sex": {
           "type": "string",
-          "title": "性别代码 GB/T2261.1"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "出生日期 yyyy-mm-dd"
-        },
-        "ageYear": {
-          "type": "string",
-          "title": "年龄(岁)"
-        },
-        "ageMonth": {
-          "type": "string",
-          "title": "年龄(月)"
-        },
-        "isAllergic": {
-          "type": "integer",
-          "format": "int32",
-          "title": "过敏史标志"
-        },
-        "diagnosisDate": {
-          "type": "string",
-          "title": "就诊日期时间"
-        },
-        "isFirst": {
-          "type": "integer",
-          "format": "int32",
-          "title": "初诊标志代码 1 初诊 2 复诊"
-        },
-        "receptionDoctorName": {
-          "type": "string",
-          "title": "接诊医生名称"
-        },
-        "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
-          "title": "接诊医生id"
-        },
-        "receptionStatus": {
-          "type": "integer",
-          "format": "int32",
-          "title": "接诊状态 (需要业务方提供同步)"
-        },
-        "appeal": {
-          "type": "string",
-          "title": "主诉"
-        },
-        "medicalOrganizationCode": {
-          "type": "string",
-          "title": "医疗机构组织机构代码 WS218-2002"
-        },
-        "auxiliaryInspectionItems": {
-          "type": "string",
-          "title": "辅助检查项目"
-        },
-        "firstWesternMedicineCode": {
-          "type": "string",
-          "title": "初步诊断-西医诊断编码 ICD-10"
-        },
-        "firstWesternMedicineName": {
-          "type": "string",
-          "title": "初步诊断-西医诊断名称"
-        },
-        "firstTmcDiseaseCode": {
-          "type": "string",
-          "title": "初步诊断-中医病名代码 GB/T15657"
-        },
-        "firstTmcDiseaseName": {
-          "type": "string",
-          "title": "初步诊断-中医病名名称"
-        },
-        "firstTmcSymptomsCode": {
-          "type": "string",
-          "title": "初步诊断-中医症候代码 GB/T15657"
-        },
-        "firstTmcSymptomsName": {
-          "type": "string",
-          "title": "初步诊断-中医症候名称"
-        },
-        "evidence": {
-          "type": "string",
-          "title": "辨证依据"
-        },
-        "method": {
-          "type": "string",
-          "title": "治则治法 GBT/16751.3"
-        },
-        "projectAdviceCode": {
-          "type": "string",
-          "title": "医嘱项目类型代码CV06.00.229"
-        },
-        "projectAdviceContent": {
-          "type": "string",
-          "title": "医嘱项目内容"
-        },
-        "projectAdviceRemark": {
-          "type": "string",
-          "title": "医嘱备注信息"
-        },
-        "adviceDepartmentName": {
-          "type": "string",
-          "title": "医嘱开立科室"
-        },
-        "adviceDepartmentUserName": {
-          "type": "string",
-          "title": "医嘱开立者签名"
-        },
-        "adviceDepartmentDate": {
-          "type": "string",
-          "title": "医嘱开立日期时间"
-        },
-        "adviceDepartmentExamineUserName": {
-          "type": "string",
-          "title": "医嘱审核者签名"
-        },
-        "adviceDepartmentExamineDate": {
-          "type": "string",
-          "title": "医嘱审核日期时间"
-        },
-        "executeDepartmentName": {
-          "type": "string",
-          "title": "医嘱执行科室"
-        },
-        "executeDepartmentExamineUserName": {
-          "type": "string",
-          "title": "医嘱执行者签名"
-        },
-        "executeDepartmentExamineDate": {
-          "type": "string",
-          "title": "医嘱执行日期时间"
-        },
-        "adviceStatus": {
-          "type": "string",
-          "title": "医嘱执行状态"
-        },
-        "cancelAdviceSignature": {
-          "type": "string",
-          "title": "取消医嘱者签名"
-        },
-        "cancelAdviceDate": {
-          "type": "string",
-          "title": "医嘱取消日期时间"
-        },
-        "electronicNumber": {
-          "type": "string",
-          "title": "电子申请单编号"
-        },
-        "responsibleName": {
-          "type": "string",
-          "title": "医师签名"
-        },
-        "allergicContent": {
-          "type": "string",
-          "title": "过敏史"
-        },
-        "medicalHistory": {
-          "type": "string",
-          "title": "现病史"
-        },
-        "pastHistory": {
-          "type": "string",
-          "title": "既往史"
-        },
-        "physicalExamination": {
-          "type": "string",
-          "title": "体格检查"
-        },
-        "observations": {
-          "type": "string",
-          "title": "中医\"四诊\"观察结果"
-        },
-        "auxiliaryInspectionResult": {
-          "type": "string",
-          "title": "辅助检查结果"
-        }
-      }
-    },
-    "medicalUpdateTMedicalRecordOutpatientRequest": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "主键id"
-        },
-        "outpatientNumber": {
-          "type": "string",
-          "title": "门急诊号"
-        },
-        "medicalDepartmentName": {
-          "type": "string",
-          "title": "科室名称"
-        },
-        "medicalDepartmentId": {
-          "type": "string",
-          "title": "科室编号代码"
-        },
-        "userName": {
-          "type": "string",
-          "title": "患者名称"
-        },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
-          "title": "患者id"
-        },
-        "sex": {
-          "type": "string",
-          "title": "性别代码 GB/T2261.1"
+          "title": "性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别"
         },
         "birthday": {
           "type": "string",
@@ -836,6 +653,221 @@
         "auxiliaryInspectionResult": {
           "type": "string",
           "title": "辅助检查结果"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordOutpatientRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门急诊号"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "medicalDepartmentId": {
+          "type": "string",
+          "title": "科室编号代码"
+        },
+        "userName": {
+          "type": "string",
+          "title": "患者名称"
+        },
+        "userId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "患者id"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "出生日期 yyyy-mm-dd"
+        },
+        "ageYear": {
+          "type": "string",
+          "title": "年龄(岁)"
+        },
+        "ageMonth": {
+          "type": "string",
+          "title": "年龄(月)"
+        },
+        "isAllergic": {
+          "type": "integer",
+          "format": "int32",
+          "title": "过敏史标志"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "就诊日期时间"
+        },
+        "isFirst": {
+          "type": "integer",
+          "format": "int32",
+          "title": "初诊标志代码 1 初诊 2 复诊"
+        },
+        "receptionDoctorName": {
+          "type": "string",
+          "title": "接诊医生名称"
+        },
+        "receptionDoctorId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "接诊医生id"
+        },
+        "receptionStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束"
+        },
+        "appeal": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码 WS218-2002"
+        },
+        "auxiliaryInspectionItems": {
+          "type": "string",
+          "title": "辅助检查项目"
+        },
+        "firstWesternMedicineCode": {
+          "type": "string",
+          "title": "初步诊断-西医诊断编码 ICD-10"
+        },
+        "firstWesternMedicineName": {
+          "type": "string",
+          "title": "初步诊断-西医诊断名称"
+        },
+        "firstTmcDiseaseCode": {
+          "type": "string",
+          "title": "初步诊断-中医病名代码 GB/T15657"
+        },
+        "firstTmcDiseaseName": {
+          "type": "string",
+          "title": "初步诊断-中医病名名称"
+        },
+        "firstTmcSymptomsCode": {
+          "type": "string",
+          "title": "初步诊断-中医症候代码 GB/T15657"
+        },
+        "firstTmcSymptomsName": {
+          "type": "string",
+          "title": "初步诊断-中医症候名称"
+        },
+        "evidence": {
+          "type": "string",
+          "title": "辨证依据"
+        },
+        "method": {
+          "type": "string",
+          "title": "治则治法 GBT/16751.3"
+        },
+        "projectAdviceCode": {
+          "type": "string",
+          "title": "医嘱项目类型代码CV06.00.229"
+        },
+        "projectAdviceContent": {
+          "type": "string",
+          "title": "医嘱项目内容"
+        },
+        "projectAdviceRemark": {
+          "type": "string",
+          "title": "医嘱备注信息"
+        },
+        "adviceDepartmentName": {
+          "type": "string",
+          "title": "医嘱开立科室"
+        },
+        "adviceDepartmentUserName": {
+          "type": "string",
+          "title": "医嘱开立者签名"
+        },
+        "adviceDepartmentDate": {
+          "type": "string",
+          "title": "医嘱开立日期时间"
+        },
+        "adviceDepartmentExamineUserName": {
+          "type": "string",
+          "title": "医嘱审核者签名"
+        },
+        "adviceDepartmentExamineDate": {
+          "type": "string",
+          "title": "医嘱审核日期时间"
+        },
+        "executeDepartmentName": {
+          "type": "string",
+          "title": "医嘱执行科室"
+        },
+        "executeDepartmentExamineUserName": {
+          "type": "string",
+          "title": "医嘱执行者签名"
+        },
+        "executeDepartmentExamineDate": {
+          "type": "string",
+          "title": "医嘱执行日期时间"
+        },
+        "adviceStatus": {
+          "type": "string",
+          "title": "医嘱执行状态"
+        },
+        "cancelAdviceSignature": {
+          "type": "string",
+          "title": "取消医嘱者签名"
+        },
+        "cancelAdviceDate": {
+          "type": "string",
+          "title": "医嘱取消日期时间"
+        },
+        "electronicNumber": {
+          "type": "string",
+          "title": "电子申请单编号"
+        },
+        "responsibleName": {
+          "type": "string",
+          "title": "医师签名"
+        },
+        "allergicContent": {
+          "type": "string",
+          "title": "过敏史"
+        },
+        "medicalHistory": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "pastHistory": {
+          "type": "string",
+          "title": "既往史"
+        },
+        "physicalExamination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "observations": {
+          "type": "string",
+          "title": "中医\"四诊\"观察结果"
+        },
+        "auxiliaryInspectionResult": {
+          "type": "string",
+          "title": "辅助检查结果"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
         }
       }
     },

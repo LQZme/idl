@@ -420,6 +420,10 @@
             "$ref": "#/definitions/medicalTMedicalRecordOutpatientObserve"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

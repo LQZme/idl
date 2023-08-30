@@ -207,6 +207,10 @@
             "$ref": "#/definitions/medicalTMedicalRecordUserMedicalExpense"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

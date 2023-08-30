@@ -90470,6 +90470,12 @@ public final class ResidentHealthRecordsUserInspect {
      */
     data.medical.ResidentHealthRecordsUserInspect.TResidentHealthRecordsUserInspectOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    long getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListResidentHealthRecordsUserInspectResponse}
@@ -90568,6 +90574,17 @@ public final class ResidentHealthRecordsUserInspect {
       return items_.get(index);
     }
 
+    public static final int COUNT_FIELD_NUMBER = 2;
+    private long count_ = 0L;
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public long getCount() {
+      return count_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -90585,6 +90602,9 @@ public final class ResidentHealthRecordsUserInspect {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (count_ != 0L) {
+        output.writeInt64(2, count_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -90597,6 +90617,10 @@ public final class ResidentHealthRecordsUserInspect {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (count_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -90615,6 +90639,8 @@ public final class ResidentHealthRecordsUserInspect {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -90630,6 +90656,9 @@ public final class ResidentHealthRecordsUserInspect {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCount());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -90768,6 +90797,7 @@ public final class ResidentHealthRecordsUserInspect {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        count_ = 0L;
         return this;
       }
 
@@ -90814,6 +90844,9 @@ public final class ResidentHealthRecordsUserInspect {
 
       private void buildPartial0(data.medical.ResidentHealthRecordsUserInspect.ListResidentHealthRecordsUserInspectResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.count_ = count_;
+        }
       }
 
       @java.lang.Override
@@ -90886,6 +90919,9 @@ public final class ResidentHealthRecordsUserInspect {
             }
           }
         }
+        if (other.getCount() != 0L) {
+          setCount(other.getCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -90925,6 +90961,11 @@ public final class ResidentHealthRecordsUserInspect {
                 }
                 break;
               } // case 10
+              case 16: {
+                count_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -91252,6 +91293,38 @@ public final class ResidentHealthRecordsUserInspect {
           items_ = null;
         }
         return itemsBuilder_;
+      }
+
+      private long count_ ;
+      /**
+       * <code>int64 count = 2;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public long getCount() {
+        return count_;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(long value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0L;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -91746,34 +91819,34 @@ public final class ResidentHealthRecordsUserInspect {
       "\n-QueryTResidentHealthRecordsUserInspect" +
       "Request\022\n\n\002id\030\001 \001(\003\022\021\n\tstartTime\030\002 \001(\t\022\017" +
       "\n\007endTime\030\003 \001(\t\022\017\n\007pageNum\030\004 \001(\005\022\020\n\010page" +
-      "Size\030\005 \001(\005\"n\n,ListResidentHealthRecordsU" +
+      "Size\030\005 \001(\005\"}\n,ListResidentHealthRecordsU" +
       "serInspectResponse\022>\n\005items\030\001 \003(\0132/.data" +
       ".medical.TResidentHealthRecordsUserInspe" +
-      "ct2\352\006\n\'ResidentHealthRecordsUserInspectS" +
-      "ervice\022\301\001\n$GetTResidentHealthRecordsUser" +
-      "Inspect\0229.data.medical.GetTResidentHealt" +
-      "hRecordsUserInspectRequest\032/.data.medica" +
-      "l.TResidentHealthRecordsUserInspect\"-\202\323\344" +
-      "\223\002\'\022%/v1/resident/health/inspect/info/{i" +
-      "d}\022\323\001\n\'CreateTResidentHealthRecordsUserI" +
-      "nspect\022<.data.medical.CreateTResidentHea" +
-      "lthRecordsUserInspectRequest\032=.data.medi" +
-      "cal.CreateTResidentHealthRecordsUserInsp" +
-      "ectResponse\"+\202\323\344\223\002%\" /v1/resident/health" +
-      "/inspect/info:\001*\022\323\001\n\'UpdateTResidentHeal" +
-      "thRecordsUserInspect\022<.data.medical.Upda" +
-      "teTResidentHealthRecordsUserInspectReque" +
-      "st\032=.data.medical.UpdateTResidentHealthR" +
-      "ecordsUserInspectResponse\"+\202\323\344\223\002%\032 /v1/r" +
-      "esident/health/inspect/info:\001*\022\316\001\n&Query",
-      "TResidentHealthRecordsUserInspect\022;.data" +
-      ".medical.QueryTResidentHealthRecordsUser" +
-      "InspectRequest\032:.data.medical.ListReside" +
-      "ntHealthRecordsUserInspectResponse\"+\202\323\344\223" +
-      "\002%\" /v1/resident/health/inspect/list:\001*B" +
-      "X\n\014data.medicalB ResidentHealthRecordsUs" +
-      "erInspectZ&gitlab.yzygs.com/physician/id" +
-      "l/go/datab\006proto3"
+      "ct\022\r\n\005count\030\002 \001(\0032\352\006\n\'ResidentHealthReco" +
+      "rdsUserInspectService\022\301\001\n$GetTResidentHe" +
+      "althRecordsUserInspect\0229.data.medical.Ge" +
+      "tTResidentHealthRecordsUserInspectReques" +
+      "t\032/.data.medical.TResidentHealthRecordsU" +
+      "serInspect\"-\202\323\344\223\002\'\022%/v1/resident/health/" +
+      "inspect/info/{id}\022\323\001\n\'CreateTResidentHea" +
+      "lthRecordsUserInspect\022<.data.medical.Cre" +
+      "ateTResidentHealthRecordsUserInspectRequ" +
+      "est\032=.data.medical.CreateTResidentHealth" +
+      "RecordsUserInspectResponse\"+\202\323\344\223\002%\" /v1/" +
+      "resident/health/inspect/info:\001*\022\323\001\n\'Upda" +
+      "teTResidentHealthRecordsUserInspect\022<.da" +
+      "ta.medical.UpdateTResidentHealthRecordsU" +
+      "serInspectRequest\032=.data.medical.UpdateT" +
+      "ResidentHealthRecordsUserInspectResponse" +
+      "\"+\202\323\344\223\002%\032 /v1/resident/health/inspect/in",
+      "fo:\001*\022\316\001\n&QueryTResidentHealthRecordsUse" +
+      "rInspect\022;.data.medical.QueryTResidentHe" +
+      "althRecordsUserInspectRequest\032:.data.med" +
+      "ical.ListResidentHealthRecordsUserInspec" +
+      "tResponse\"+\202\323\344\223\002%\" /v1/resident/health/i" +
+      "nspect/list:\001*BX\n\014data.medicalB Resident" +
+      "HealthRecordsUserInspectZ&gitlab.yzygs.c" +
+      "om/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -91827,7 +91900,7 @@ public final class ResidentHealthRecordsUserInspect {
     internal_static_data_medical_ListResidentHealthRecordsUserInspectResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListResidentHealthRecordsUserInspectResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Count", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

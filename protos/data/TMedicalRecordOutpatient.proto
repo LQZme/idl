@@ -51,7 +51,7 @@ message TMedicalRecordOutpatient {
   string userName = 5;
   //患者id
   int32 userId = 6;
-  //性别代码 GB/T2261.1
+  //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
   string birthday = 8;
@@ -69,7 +69,7 @@ message TMedicalRecordOutpatient {
   string receptionDoctorName = 14;
   //接诊医生id
   int32 receptionDoctorId = 15;
-  //接诊状态 (需要业务方提供同步)
+  //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 16;
   //主诉
   string appeal = 17;
@@ -137,6 +137,8 @@ message TMedicalRecordOutpatient {
   string observations = 48;
   //辅助检查结果
   string auxiliaryInspectionResult = 49;
+  //手机号
+  string phone = 50;
 }
 
 message GetTMedicalRecordOutpatientRequest {
@@ -155,7 +157,7 @@ message CreateTMedicalRecordOutpatientRequest {
   string userName = 4;
   //患者id
   int32 userId = 5;
-  //性别代码 GB/T2261.1
+  //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 6;
   //出生日期
   string birthday = 7;
@@ -173,7 +175,7 @@ message CreateTMedicalRecordOutpatientRequest {
   string receptionDoctorName = 13;
   //接诊医生id
   int32 receptionDoctorId = 14;
-  //接诊状态 (需要业务方提供同步)
+  //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 15;
   //主诉
   string appeal = 16;
@@ -241,6 +243,8 @@ message CreateTMedicalRecordOutpatientRequest {
   string observations = 47;
   //辅助检查结果
   string auxiliaryInspectionResult = 48;
+  //手机号
+  string phone = 49;
 }
 
 message CreateTMedicalRecordOutpatientResponse {
@@ -262,7 +266,7 @@ message UpdateTMedicalRecordOutpatientRequest {
   string userName = 5;
   //患者id
   int32 userId = 6;
-  //性别代码 GB/T2261.1
+  //性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
   string birthday = 8;
@@ -348,6 +352,8 @@ message UpdateTMedicalRecordOutpatientRequest {
   string observations = 48;
   //辅助检查结果
   string auxiliaryInspectionResult = 49;
+  //手机号
+  string phone = 50;
 }
 
 message UpdateTMedicalRecordOutpatientResponse {
@@ -375,10 +381,20 @@ message QueryTMedicalRecordOutpatientRequest {
   string medicalDepartmentId = 8;
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 9;
+  //患者名称
+  string userName = 10;
+  //患者手机号
+  string phone = 11;
+  //就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string diagnosisStartTime = 12;
+  //就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string diagnosisEndTime = 13;
 
 }
 
 message ListMedicalRecordOutpatientResponse {
   //list
- repeated TMedicalRecordOutpatient items =1 ;
+ repeated TMedicalRecordOutpatient items = 1 ;
+
+ int64 count = 2;
 }

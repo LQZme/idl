@@ -451,4 +451,6 @@ message QueryTMedicalRecordOutpatientObserveRequest {
 message ListMedicalRecordOutpatientObserveResponse {
   //list
  repeated TMedicalRecordOutpatientObserve items = 1;
+
+ int64 count = 2;
 }

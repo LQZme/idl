@@ -346,6 +346,10 @@
             "$ref": "#/definitions/medicalTResidentHealthRecordsUserInfo"
           },
           "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

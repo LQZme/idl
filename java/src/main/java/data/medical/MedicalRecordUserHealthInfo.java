@@ -11889,6 +11889,12 @@ public final class MedicalRecordUserHealthInfo {
      */
     data.medical.MedicalRecordUserHealthInfo.TMedicalRecordUserHealthInfoOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    long getCount();
   }
   /**
    * Protobuf type {@code data.medical.ListMedicalRecordUserHealthInfoResponse}
@@ -11987,6 +11993,17 @@ public final class MedicalRecordUserHealthInfo {
       return items_.get(index);
     }
 
+    public static final int COUNT_FIELD_NUMBER = 2;
+    private long count_ = 0L;
+    /**
+     * <code>int64 count = 2;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public long getCount() {
+      return count_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12004,6 +12021,9 @@ public final class MedicalRecordUserHealthInfo {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (count_ != 0L) {
+        output.writeInt64(2, count_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12016,6 +12036,10 @@ public final class MedicalRecordUserHealthInfo {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (count_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, count_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12034,6 +12058,8 @@ public final class MedicalRecordUserHealthInfo {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12049,6 +12075,9 @@ public final class MedicalRecordUserHealthInfo {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCount());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12187,6 +12216,7 @@ public final class MedicalRecordUserHealthInfo {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        count_ = 0L;
         return this;
       }
 
@@ -12233,6 +12263,9 @@ public final class MedicalRecordUserHealthInfo {
 
       private void buildPartial0(data.medical.MedicalRecordUserHealthInfo.ListMedicalRecordUserHealthInfoResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.count_ = count_;
+        }
       }
 
       @java.lang.Override
@@ -12305,6 +12338,9 @@ public final class MedicalRecordUserHealthInfo {
             }
           }
         }
+        if (other.getCount() != 0L) {
+          setCount(other.getCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12344,6 +12380,11 @@ public final class MedicalRecordUserHealthInfo {
                 }
                 break;
               } // case 10
+              case 16: {
+                count_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12672,6 +12713,38 @@ public final class MedicalRecordUserHealthInfo {
         }
         return itemsBuilder_;
       }
+
+      private long count_ ;
+      /**
+       * <code>int64 count = 2;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public long getCount() {
+        return count_;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(long value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -12824,33 +12897,33 @@ public final class MedicalRecordUserHealthInfo {
       " \001(\005\"\220\001\n(QueryTMedicalRecordUserHealthIn" +
       "foRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t" +
       "\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007" +
-      "pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"d\n\'ListM" +
+      "pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"s\n\'ListM" +
       "edicalRecordUserHealthInfoResponse\0229\n\005it" +
       "ems\030\001 \003(\0132*.data.medical.TMedicalRecordU" +
-      "serHealthInfo2\265\006\n\"MedicalRecordUserHealt" +
-      "hInfoService\022\265\001\n\037GetTMedicalRecordUserHe" +
-      "althInfo\0224.data.medical.GetTMedicalRecor" +
-      "dUserHealthInfoRequest\032*.data.medical.TM" +
-      "edicalRecordUserHealthInfo\"0\202\323\344\223\002*\022(/v1/" +
-      "medical/record/user/health/info/{id}\022\307\001\n" +
-      "\"CreateTMedicalRecordUserHealthInfo\0227.da" +
-      "ta.medical.CreateTMedicalRecordUserHealt" +
-      "hInfoRequest\0328.data.medical.CreateTMedic" +
-      "alRecordUserHealthInfoResponse\".\202\323\344\223\002(\"#" +
-      "/v1/medical/record/user/health/info:\001*\022\307" +
-      "\001\n\"UpdateTMedicalRecordUserHealthInfo\0227." +
-      "data.medical.UpdateTMedicalRecordUserHea" +
-      "lthInfoRequest\0328.data.medical.UpdateTMed" +
-      "icalRecordUserHealthInfoResponse\".\202\323\344\223\002(" +
-      "\032#/v1/medical/record/user/health/info:\001*" +
-      "\022\302\001\n!QueryTMedicalRecordUserHealthInfo\0226" +
-      ".data.medical.QueryTMedicalRecordUserHea" +
-      "lthInfoRequest\0325.data.medical.ListMedica" +
-      "lRecordUserHealthInfoResponse\".\202\323\344\223\002(\"#/" +
-      "v1/medical/record/user/health/list:\001*BS\n" +
-      "\014data.medicalB\033MedicalRecordUserHealthIn" +
-      "foZ&gitlab.yzygs.com/physician/idl/go/da" +
-      "tab\006proto3"
+      "serHealthInfo\022\r\n\005count\030\002 \001(\0032\265\006\n\"Medical" +
+      "RecordUserHealthInfoService\022\265\001\n\037GetTMedi" +
+      "calRecordUserHealthInfo\0224.data.medical.G" +
+      "etTMedicalRecordUserHealthInfoRequest\032*." +
+      "data.medical.TMedicalRecordUserHealthInf" +
+      "o\"0\202\323\344\223\002*\022(/v1/medical/record/user/healt" +
+      "h/info/{id}\022\307\001\n\"CreateTMedicalRecordUser" +
+      "HealthInfo\0227.data.medical.CreateTMedical" +
+      "RecordUserHealthInfoRequest\0328.data.medic" +
+      "al.CreateTMedicalRecordUserHealthInfoRes" +
+      "ponse\".\202\323\344\223\002(\"#/v1/medical/record/user/h" +
+      "ealth/info:\001*\022\307\001\n\"UpdateTMedicalRecordUs" +
+      "erHealthInfo\0227.data.medical.UpdateTMedic" +
+      "alRecordUserHealthInfoRequest\0328.data.med" +
+      "ical.UpdateTMedicalRecordUserHealthInfoR" +
+      "esponse\".\202\323\344\223\002(\032#/v1/medical/record/user" +
+      "/health/info:\001*\022\302\001\n!QueryTMedicalRecordU" +
+      "serHealthInfo\0226.data.medical.QueryTMedic" +
+      "alRecordUserHealthInfoRequest\0325.data.med" +
+      "ical.ListMedicalRecordUserHealthInfoResp" +
+      "onse\".\202\323\344\223\002(\"#/v1/medical/record/user/he" +
+      "alth/list:\001*BS\n\014data.medicalB\033MedicalRec" +
+      "ordUserHealthInfoZ&gitlab.yzygs.com/phys" +
+      "ician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12904,7 +12977,7 @@ public final class MedicalRecordUserHealthInfo {
     internal_static_data_medical_ListMedicalRecordUserHealthInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserHealthInfoResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Count", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -167,4 +167,6 @@ message QueryTMedicalRecordUserHealthInfoRequest {
 message ListMedicalRecordUserHealthInfoResponse {
   //list
  repeated  TMedicalRecordUserHealthInfo items = 1;
+
+ int64 count = 2;
 }
