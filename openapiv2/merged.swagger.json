@@ -2439,6 +2439,40 @@
 				]
 			}
 		},
+		"/v1/zeus/prescription/drug/{id}": {
+			"delete": {
+				"operationId": "PrescriptionService_DeletePrescriptionDrug",
+				"parameters": [
+					{
+						"description": "处方药材id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除某个处方的某药材",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
 		"/v1/zeus/prescription/get": {
 			"get": {
 				"operationId": "ZeusService_GetPrescription",
@@ -2872,6 +2906,267 @@
 		}
 	},
 	"definitions": {
+		"assisted_consultationConsultationListResponse": {
+			"properties": {
+				"diseaseCode": {
+					"title": "病/症编码",
+					"type": "string"
+				},
+				"diseaseName": {
+					"title": "病/症名称",
+					"type": "string"
+				},
+				"diseaseOptionInfo": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationDiseaseOptionInfo",
+						"type": "object"
+					},
+					"title": "选项信息列表",
+					"type": "array"
+				},
+				"diseaseType": {
+					"title": "病/症类型 B-病 Z-症",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationData": {
+			"properties": {
+				"drugId": {
+					"title": "药材id",
+					"type": "string"
+				},
+				"name": {
+					"title": "药材名称",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationDisease": {
+			"properties": {
+				"diseaseCode": {
+					"title": "病/症编码",
+					"type": "string"
+				},
+				"diseaseName": {
+					"title": "病/症名称",
+					"type": "string"
+				},
+				"diseaseType": {
+					"title": "病/症类型 B-病 Z-症",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationDiseaseInfoAndTreatmentPlan": {
+			"properties": {
+				"clinicalManifestation": {
+					"title": "临床表现",
+					"type": "string"
+				},
+				"diseaseCode": {
+					"title": "病症编码",
+					"type": "string"
+				},
+				"diseaseName": {
+					"title": "病/症名称",
+					"type": "string"
+				},
+				"etiologyAndPathogenesis": {
+					"title": "病因病机",
+					"type": "string"
+				},
+				"referenceFiles": {
+					"title": "参考文献",
+					"type": "string"
+				},
+				"resultScore": {
+					"format": "int64",
+					"title": "分值",
+					"type": "string"
+				},
+				"symptomsExplanation": {
+					"title": "病症解释",
+					"type": "string"
+				},
+				"syndrome": {
+					"title": "证候",
+					"type": "string"
+				},
+				"syndromeCode": {
+					"title": "证候编码",
+					"type": "string"
+				},
+				"therapeuticPrinciple": {
+					"title": "治则",
+					"type": "string"
+				},
+				"treatmentPlans": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationTreatmentPlan",
+						"type": "object"
+					},
+					"title": "治疗方案列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationDiseaseListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationDisease",
+						"type": "object"
+					},
+					"title": "疾病列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationDiseaseOptionInfo": {
+			"properties": {
+				"optionNameList": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationOptionName",
+						"type": "object"
+					},
+					"title": "选项名称列表",
+					"type": "array"
+				},
+				"question": {
+					"title": "问题",
+					"type": "string"
+				},
+				"questionCode": {
+					"title": "问题编码",
+					"type": "string"
+				},
+				"questionType": {
+					"format": "int64",
+					"title": "问题类型 1-单选 2-多选",
+					"type": "string"
+				},
+				"symptomClassification": {
+					"format": "int64",
+					"title": "症状分类 1-主症 2-次症 3-兼症",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
+			"properties": {
+				"data": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationDiseaseInfoAndTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationGranularPrescriptionInfo": {
+			"properties": {
+				"addOrSubtract": {
+					"title": "随证加减",
+					"type": "string"
+				},
+				"data": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationData",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"id": {
+					"title": "方剂id",
+					"type": "string"
+				},
+				"name": {
+					"title": "方剂名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationOptionName": {
+			"properties": {
+				"optionCode": {
+					"title": "选项编码",
+					"type": "string"
+				},
+				"optionName": {
+					"title": "选项名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationTreatmentPlan": {
+			"properties": {
+				"acupointSticking": {
+					"title": "穴位贴",
+					"type": "string"
+				},
+				"cuppingAndScraping": {
+					"title": "拔罐刮痧",
+					"type": "string"
+				},
+				"electroacupuncture": {
+					"title": "电针",
+					"type": "string"
+				},
+				"energyChamber": {
+					"title": "能量舱",
+					"type": "string"
+				},
+				"granularPrescriptionInfo": {
+					"$ref": "#/definitions/assisted_consultationGranularPrescriptionInfo",
+					"title": "颗粒处方信息"
+				},
+				"manualMassage": {
+					"title": "人工按摩",
+					"type": "string"
+				},
+				"medicatedFood": {
+					"title": "药膳",
+					"type": "string"
+				},
+				"moxibustion": {
+					"title": "灸疗",
+					"type": "string"
+				},
+				"ointment": {
+					"title": "膏方",
+					"type": "string"
+				},
+				"referenceFiles": {
+					"title": "参考文献",
+					"type": "string"
+				},
+				"teaSubstitute": {
+					"title": "代茶饮",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"barBar": {
 			"properties": {
 				"email": {
@@ -11286,6 +11581,324 @@
 					"type": "integer"
 				}
 			},
+			"type": "object"
+		},
+		"medical_recordCreateMedicalRecordRequest": {
+			"properties": {
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"name": {
+					"title": "名字",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medical_recordGetMedicalRecordListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medical_recordMedicalRecord",
+						"type": "object"
+					},
+					"title": "病历列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medical_recordMedicalRecord": {
+			"properties": {
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"bloodOxygen": {
+					"format": "int64",
+					"title": "血氧（%）",
+					"type": "string"
+				},
+				"bloodPressure": {
+					"format": "int64",
+					"title": "血压（mmHg）",
+					"type": "string"
+				},
+				"chiefComplaint": {
+					"title": "主诉",
+					"type": "string"
+				},
+				"chineseMedicineDiagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"currentMedicalHistory": {
+					"title": "现病史",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"heartRate": {
+					"format": "int64",
+					"title": "心率(次/分)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键",
+					"type": "string"
+				},
+				"name": {
+					"title": "名字",
+					"type": "string"
+				},
+				"pastHistory": {
+					"title": "既往史",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"physicalExamination": {
+					"title": "体格检查",
+					"type": "string"
+				},
+				"pulseCondition": {
+					"title": "脉象",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态, 1待诊 2接诊中 3已完成",
+					"type": "string"
+				},
+				"syndromeType": {
+					"title": "证型",
+					"type": "string"
+				},
+				"therapeuticMethod": {
+					"title": "治法",
+					"type": "string"
+				},
+				"tongueImage": {
+					"title": "舌象",
+					"type": "string"
+				},
+				"visitTime": {
+					"title": "就诊时间",
+					"type": "string"
+				},
+				"westernMedicineDiagnosis": {
+					"title": "西医诊断",
+					"type": "string"
+				}
+			},
+			"title": "病历",
+			"type": "object"
+		},
+		"prescriptionCenterDrugInfo": {
+			"properties": {
+				"drugId": {
+					"title": "药材id",
+					"type": "string"
+				},
+				"drugName": {
+					"title": "药材名称",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"title": "数据中台药材信息",
+			"type": "object"
+		},
+		"prescriptionCreatePrescriptionRequest": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionCenterDrugInfo",
+						"type": "object"
+					},
+					"title": "数据中台药材信息列表",
+					"type": "array"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"prescriptionName": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionDrugInfo": {
+			"properties": {
+				"centerDrugId": {
+					"title": "药材id(数据中台)",
+					"type": "string"
+				},
+				"centerDrugName": {
+					"title": "药材名称(数据中台)",
+					"type": "string"
+				},
+				"hisDrugId": {
+					"title": "药材id(his)",
+					"type": "string"
+				},
+				"hisDrugName": {
+					"title": "药材名称(his)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"prescriptionId": {
+					"format": "int64",
+					"title": "处方id",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"title": "处方药材信息表（关联表）",
+			"type": "object"
+		},
+		"prescriptionGetPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/prescriptionPrescriptionResponse",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				},
+				"medicalRecordId": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionPrescriptionResponse": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "处方药材信息列表（对照之后）",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"title": "处理后的处方(展示用)",
 			"type": "object"
 		},
 		"protobufAny": {
