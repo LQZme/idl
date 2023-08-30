@@ -28,62 +28,55 @@ service ZeusService {
       get: "/v1/zeus/disease_and_treatment_plan"
     };
   };
-  // 新建就诊
-  rpc CreateVisit(CreateVisitRequest) returns (Visit) {
+  // 新建病历
+  rpc CreateMedicalRecord(CreateMedicalRecordRequest) returns (MedicalRecord) {
     option (google.api.http) = {
-      post: "/v1/zeus/visit/create"
+      post: "/v1/zeus/medical_record"
       body: "*"
     };
   };
-  // 就诊列表
-  rpc GetVisitList(GetVisitListRequest) returns(GetVisitListResponse) {
+  // 病历列表
+  rpc GetMedicalRecordList(GetMedicalRecordListRequest) returns(GetMedicalRecordListResponse) {
     option (google.api.http) = {
-      get: "/v1/zeus/visit/list"
+      get: "/v1/zeus/medical_record"
     };
   };
-  // 接诊或结束就诊
-  rpc ReceiveOrEndVisit(ReceiveOrEndVisitRequest) returns(google.protobuf.Empty) {
+  // 更新病历
+  rpc UpdateMedicalRecord(MedicalRecord) returns(MedicalRecord) {
     option (google.api.http) = {
-      put: "/v1/zeus/visit/receive_or_end"
+      put: "/v1/zeus/medical_record/{id}"
       body: "*"
     };
   };
-  // 更新就诊信息
-  rpc UpdateVisit(Visit) returns(Visit) {
+  // 删除病历
+  rpc DeleteMedicalRecord(DeleteMedicalRecordRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/zeus/visit/update"
-      body: "*"
-    };
-  };
-  // 删除就诊
-  rpc DeleteVisit(DeleteVisitRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/zeus/visit/del"
+      delete: "/v1/zeus/medical_record/{id}"
     };
   }
   // 新建/更新处方
   rpc CreateUpdatePrescription(CreateUpdatePrescriptionRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/zeus/prescription/create_update"
+      post: "/v1/zeus/prescription"
       body: "*"
     };
   };
-  // 获取处方
+  // 获取病历下的处方列表
   rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {
     option (google.api.http) = {
-      get: "/v1/zeus/prescription/get"
+      get: "/v1/zeus/prescription/{medical_record_id}"
     };
   };
   // 删除处方
   rpc DeletePrescription(DeletePrescriptionRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/zeus/prescription/del"
+      delete: "/v1/zeus/prescription/{id}"
     };
   };
   // 删除某个处方的某药材
   rpc DeletePrescriptionDrug(DeletePrescriptionDrugRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/zeus/prescription/drug/del"
+      delete: "/v1/zeus/prescription/{id}/drug/{id}"
     };
   };
   
@@ -173,7 +166,7 @@ message GranularPrescriptionInfo {
   repeated Data data = 4; // 药材信息
 }
 
-message CreateVisitRequest {
+message CreateMedicalRecordRequest {
   string name = 1; // 名字
   int64 gender = 2; // 性别, 1男 2女
   string birthday = 3; // 生日
@@ -181,30 +174,26 @@ message CreateVisitRequest {
   string doctor = 5; // 医生
 }
 
-message GetVisitListRequest {
+message GetMedicalRecordListRequest {
   int64 page = 1;
   int64 page_size = 2;
   string name = 3; // 名字
   string phone = 4; // 手机号
-  string visit_time = 5; // 就诊时间
+  string start_time = 5; // 开始时间
+  string end_time = 6; // 结束时间
 }
 
-message GetVisitListResponse {
+message GetMedicalRecordListResponse {
   int64 total = 1; // 总数
-  repeated Visit items = 2; // 问诊列表
+  repeated MedicalRecord items = 2; // 病历列表
 }
 
-message ReceiveOrEndVisitRequest {
-  int64 id = 1;
-  int64 receive_or_end = 2; // 接诊or结束接诊，1接诊 2结束接诊
+message DeleteMedicalRecordRequest {
+  int64 id = 1; // 病历Id
 }
 
-message DeleteVisitRequest {
-  int64 id = 1; // 就诊表Id
-}
-
-// 就诊
-message Visit {
+// 病历
+message MedicalRecord {
   int64 id = 21; // 主键
   string name = 1; // 名字
   int64 gender = 2; // 性别, 1男 2女
@@ -229,7 +218,7 @@ message Visit {
 }
 
 message CreateUpdatePrescriptionRequest {
-  int64 visit_id = 1; // 就诊表id
+  int64 medical_record_id = 1; // 病历id
   string prescription_name = 2; // 处方名称
   int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
   int64 dosage_total = 5; // 总剂数
@@ -239,7 +228,7 @@ message CreateUpdatePrescriptionRequest {
   repeated CenterDrugInfo drugs = 9; // 药材
 }
 
-// 中台药材信息
+// 数据中台药材信息
 message CenterDrugInfo {
   string drug_id = 1; // 药材id
   string drug_name = 2; // 药材名称
@@ -247,7 +236,7 @@ message CenterDrugInfo {
   int64 quantity = 6; // 数量
 }
 
-// 处方
+// 处方(展示、不入库)
 message PrescriptionResponse {
   string prescription_id = 2; // 处方id
   string name = 3; // 处方名称
@@ -262,18 +251,20 @@ message PrescriptionResponse {
 // 处方药材信息表
 message DrugInfo {
   int64 id = 1;
-  string drug_id = 2; // 药材id(his)
-  string drug_name = 3; // 药材名称(his)
+  string his_drug_id = 2; // 药材id(his)
+  string his_drug_name = 3; // 药材名称(his)
+  string center_drug_id = 6; // 药材id(数据中台)
+  string center_drug_name = 7; // 药材名称(数据中台)
   string unit = 4; // 单位
   int64 quantity = 5; // 数量
 }
 
 message GetPrescriptionRequest {
-  int64 visit_id = 1; // 就诊id
+  int64 medical_record_id = 1; // 病历id
 }
 
 message GetPrescriptionResponse {
-  int64 visit_id = 1; // 就诊id
+  int64 medical_record_id = 1; // 病历id
   repeated PrescriptionResponse items = 2; // 处方列表
 }
 
