@@ -2003,6 +2003,149 @@
 				]
 			}
 		},
+		"/v1/zeus/prescription/create_update": {
+			"post": {
+				"operationId": "ZeusService_CreateUpdatePrescription",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/zeusCreateUpdatePrescriptionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建/更新处方",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/prescription/del": {
+			"delete": {
+				"operationId": "ZeusService_DeletePrescription",
+				"parameters": [
+					{
+						"description": "处方id",
+						"format": "int64",
+						"in": "query",
+						"name": "prescriptionId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除处方",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/prescription/drug/del": {
+			"delete": {
+				"operationId": "ZeusService_DeletePrescriptionDrug",
+				"parameters": [
+					{
+						"description": "处方id",
+						"format": "int64",
+						"in": "query",
+						"name": "prescriptionId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "处方药材信息id",
+						"format": "int64",
+						"in": "query",
+						"name": "drugInfoId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除某个处方的某药材",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/prescription/get": {
+			"get": {
+				"operationId": "ZeusService_GetPrescription",
+				"parameters": [
+					{
+						"description": "就诊id",
+						"format": "int64",
+						"in": "query",
+						"name": "visitId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/zeusGetPrescriptionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取处方",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
 		"/v1/zeus/treatment_plan": {
 			"get": {
 				"operationId": "ZeusService_GetTreatmentPlan",
@@ -2051,6 +2194,200 @@
 					}
 				},
 				"summary": "获取治疗方案",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/visit/create": {
+			"post": {
+				"operationId": "ZeusService_CreateVisit",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/zeusCreateVisitRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/zeusVisit"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建就诊",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/visit/del": {
+			"delete": {
+				"operationId": "ZeusService_DeleteVisit",
+				"parameters": [
+					{
+						"description": "就诊表Id",
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除就诊",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/visit/list": {
+			"get": {
+				"operationId": "ZeusService_GetVisitList",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "名字",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊时间",
+						"in": "query",
+						"name": "visitTime",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/zeusGetVisitListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "就诊列表",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/visit/receive_or_end": {
+			"put": {
+				"operationId": "ZeusService_ReceiveOrEndVisit",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/zeusReceiveOrEndVisitRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "接诊或结束就诊",
+				"tags": [
+					"ZeusService"
+				]
+			}
+		},
+		"/v1/zeus/visit/update": {
+			"put": {
+				"operationId": "ZeusService_UpdateVisit",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/zeusVisit"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/zeusVisit"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新就诊信息",
 				"tags": [
 					"ZeusService"
 				]
@@ -10502,6 +10839,29 @@
 			},
 			"type": "object"
 		},
+		"zeusCenterDrugInfo": {
+			"properties": {
+				"drugId": {
+					"title": "药材id",
+					"type": "string"
+				},
+				"drugName": {
+					"title": "药材名称",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"title": "中台药材信息",
+			"type": "object"
+		},
 		"zeusConsultationListResponse": {
 			"properties": {
 				"diseaseCode": {
@@ -10522,6 +10882,78 @@
 				},
 				"diseaseType": {
 					"title": "病/症类型 B-病 Z-症",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"zeusCreateUpdatePrescriptionRequest": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/zeusCenterDrugInfo",
+						"type": "object"
+					},
+					"title": "药材",
+					"type": "array"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"prescriptionName": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"visitId": {
+					"format": "int64",
+					"title": "就诊表id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"zeusCreateVisitRequest": {
+			"properties": {
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"name": {
+					"title": "名字",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
 					"type": "string"
 				}
 			},
@@ -10710,6 +11142,33 @@
 			},
 			"type": "object"
 		},
+		"zeusDrugInfo": {
+			"properties": {
+				"drugId": {
+					"title": "药材id(his)",
+					"type": "string"
+				},
+				"drugName": {
+					"title": "药材名称(his)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"title": "处方药材信息表",
+			"type": "object"
+		},
 		"zeusGetDiseaseInfoAndTreatmentPlanResponse": {
 			"properties": {
 				"data": {
@@ -10734,6 +11193,24 @@
 			},
 			"type": "object"
 		},
+		"zeusGetPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/zeusPrescriptionResponse",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				},
+				"visitId": {
+					"format": "int64",
+					"title": "就诊id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"zeusGetTreatmentPlanResponse": {
 			"properties": {
 				"data": {
@@ -10743,6 +11220,24 @@
 					},
 					"title": "治疗方案列表",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"zeusGetVisitListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/zeusVisit",
+						"type": "object"
+					},
+					"title": "问诊列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -10780,6 +11275,66 @@
 				},
 				"optionName": {
 					"title": "选项名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"zeusPrescriptionResponse": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/zeusDrugInfo",
+						"type": "object"
+					},
+					"title": "处方药材信息",
+					"type": "array"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"prescriptionId": {
+					"title": "处方id",
+					"type": "string"
+				}
+			},
+			"title": "处方",
+			"type": "object"
+		},
+		"zeusReceiveOrEndVisitRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"receiveOrEnd": {
+					"format": "int64",
+					"title": "接诊or结束接诊，1接诊 2结束接诊",
 					"type": "string"
 				}
 			},
@@ -10832,6 +11387,102 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"zeusVisit": {
+			"properties": {
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"bloodOxygen": {
+					"format": "int64",
+					"title": "血氧（%）",
+					"type": "string"
+				},
+				"bloodPressure": {
+					"format": "int64",
+					"title": "血压（mmHg）",
+					"type": "string"
+				},
+				"chiefComplaint": {
+					"title": "主诉",
+					"type": "string"
+				},
+				"chineseMedicineDiagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"currentMedicalHistory": {
+					"title": "现病史",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"heartRate": {
+					"format": "int64",
+					"title": "心率(次/分)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键",
+					"type": "string"
+				},
+				"name": {
+					"title": "名字",
+					"type": "string"
+				},
+				"pastHistory": {
+					"title": "既往史",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"physicalExamination": {
+					"title": "体格检查",
+					"type": "string"
+				},
+				"pulseCondition": {
+					"title": "脉象",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态, 1待诊 2接诊中 3已完成",
+					"type": "string"
+				},
+				"syndromeType": {
+					"title": "证型",
+					"type": "string"
+				},
+				"therapeuticMethod": {
+					"title": "治法",
+					"type": "string"
+				},
+				"tongueImage": {
+					"title": "舌象",
+					"type": "string"
+				},
+				"visitTime": {
+					"title": "就诊时间",
+					"type": "string"
+				},
+				"westernMedicineDiagnosis": {
+					"title": "西医诊断",
+					"type": "string"
+				}
+			},
+			"title": "就诊",
 			"type": "object"
 		}
 	}
