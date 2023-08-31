@@ -103,6 +103,10 @@ message TMedicalRecordUserInfo {
   string outpatientNumber = 30;
   //住院号
   string inpatientNumber = 31;
+  //创建时间
+  string createTime = 32;
+  //更新时间
+  string updateTime = 33;
 }
 
 

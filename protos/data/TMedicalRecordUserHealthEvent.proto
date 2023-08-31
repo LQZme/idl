@@ -91,6 +91,10 @@ message TMedicalRecordUserHealthEvent {
  string diagnosisContent = 25;
   //其他医院处置
  string otherDisposals = 26;
+  //创建时间
+  string createTime = 27;
+  //更新时间
+  string updateTime = 28;
 }
 
 message GetTMedicalRecordUserHealthEventRequest {

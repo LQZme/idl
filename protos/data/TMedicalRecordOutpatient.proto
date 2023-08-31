@@ -139,6 +139,10 @@ message TMedicalRecordOutpatient {
   string auxiliaryInspectionResult = 49;
   //手机号
   string phone = 50;
+  //创建时间
+  string createTime = 51;
+  //更新时间
+  string updateTime = 52;
 }
 
 message GetTMedicalRecordOutpatientRequest {

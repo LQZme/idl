@@ -125,6 +125,10 @@ message TResidentHealthRecordsUserInfo {
   string toiletCode = 42;
   //1 单设 2室内 3室外
   string livestockCode = 43;
+  //创建时间
+  string createTime = 44;
+  //更新时间
+  string updateTime = 45;
 }
 
 
