@@ -11,18 +11,9 @@ import "validate/validate.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdatePrescription(CreateUpdatePrescriptionRequest) returns(PrescriptionResponse) {
-    option (google.api.http) = {
-      post: "/v1/zeus/prescription"
-      body: "*"
-    };
-  };
+  rpc CreateUpdatePrescription(CreateUpdatePrescriptionRequest) returns(PrescriptionResponse) {};
   // 获取病历下的处方列表
-  rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {
-    option (google.api.http) = {
-      get: "/v1/zeus/prescription/{medical_record_id}"
-    };
-  };
+  rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {};
   // 删除处方
   rpc DeletePrescription(DeletePrescriptionRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {

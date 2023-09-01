@@ -37,6 +37,21 @@ service MedicalRecordService {
       delete: "/v1/zeus/medical_record/{id}"
     };
   };
+  // 获取病历详情
+  rpc GetMedicalRecord(GetMedicalRecordRequest) returns(GetMedicalRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/medical_record/{id}"
+    };
+  }
+}
+
+message GetMedicalRecordRequest {
+  int64 id = 1;
+}
+
+message GetMedicalRecordResponse {
+  MedicalRecord medical_record = 1; // 病历基础信息
+  repeated prescription.PrescriptionResponse prescriptions = 2; // 处方列表
 }
 
 message CreateMedicalRecordRequest {
