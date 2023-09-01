@@ -9,6 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "validate/validate.proto";
 import "zeus/prescription/prescription.proto";
+import "google/protobuf/wrappers.proto";
 
 service MedicalRecordService {
   // 新建病历
@@ -63,10 +64,10 @@ message CreateMedicalRecordRequest {
 }
 
 message GetMedicalRecordListRequest {
-  int64 page = 1;
-  int64 page_size = 2;
+  google.protobuf.Int64Value page = 1;
+  google.protobuf.Int64Value page_size = 2;
   string filter = 4; // 名字/手机号
-  int64 status = 7; // 状态, 1待诊 2接诊中 3已完成
+  google.protobuf.Int64Value status = 7; // 状态, 1待诊 2接诊中 3已完成
   string start_time = 5; // 开始时间
   string end_time = 6; // 结束时间
 }
