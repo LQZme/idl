@@ -11734,65 +11734,66 @@ public final class MedicalRecordOuterClass {
       "to\022\023zeus.medical_record\032\033google/protobuf" +
       "/empty.proto\032\034google/api/annotations.pro" +
       "to\032\027validate/validate.proto\032$zeus/prescr" +
-      "iption/prescription.proto\"%\n\027GetMedicalR" +
-      "ecordRequest\022\n\n\002id\030\001 \001(\003\"\236\001\n\030GetMedicalR" +
-      "ecordResponse\022:\n\016medical_record\030\001 \001(\0132\"." +
-      "zeus.medical_record.MedicalRecord\022F\n\rpre" +
-      "scriptions\030\002 \003(\0132/.zeus.prescription.Pre" +
-      "scriptionBasicAndDrugInfo\"k\n\032CreateMedic" +
-      "alRecordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030" +
-      "\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016" +
-      "\n\006doctor\030\005 \001(\t\"\204\001\n\033GetMedicalRecordListR" +
-      "equest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022" +
-      "\016\n\006filter\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart" +
-      "_time\030\005 \001(\t\022\020\n\010end_time\030\006 \001(\t\"`\n\034GetMedi" +
-      "calRecordListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005" +
-      "items\030\002 \003(\0132\".zeus.medical_record.Medica" +
-      "lRecord\"(\n\032DeleteMedicalRecordRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"\350\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022" +
-      "\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthda" +
-      "y\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027" +
-      "\n\017chief_complaint\030\006 \001(\t\022\037\n\027current_medic" +
-      "al_history\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027" +
-      "\n\017pulse_condition\030\t \001(\t\022\024\n\014tongue_image\030" +
-      "\n \001(\t\022\026\n\016blood_pressure\030\013 \001(\003\022\024\n\014blood_o" +
-      "xygen\030\014 \001(\003\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physi" +
-      "cal_examination\030\016 \001(\t\022\"\n\032western_medicin" +
-      "e_diagnosis\030\017 \001(\t\022\"\n\032chinese_medicine_di" +
-      "agnosis\030\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022" +
-      "therapeutic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023" +
-      " \001(\t\022\016\n\006status\030\024 \001(\003\"\254\001\n\032UpdateMedicalRe" +
-      "cordRequest\022\n\n\002id\030\003 \001(\003\022:\n\016medical_recor" +
-      "d\030\001 \001(\0132\".zeus.medical_record.MedicalRec" +
-      "ord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.prescr" +
-      "iption.PrescriptionBasicAndDrugInfo\"\241\001\n\033" +
-      "UpdateMedicalRecordResponse\022:\n\016medical_r" +
-      "ecord\030\001 \001(\0132\".zeus.medical_record.Medica" +
-      "lRecord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.pr" +
-      "escription.PrescriptionBasicAndDrugInfo2" +
-      "\211\006\n\024MedicalRecordService\022\216\001\n\023CreateMedic" +
-      "alRecord\022/.zeus.medical_record.CreateMed" +
-      "icalRecordRequest\032\".zeus.medical_record." +
-      "MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1/zeus/medical_" +
-      "record:\001*\022\234\001\n\024GetMedicalRecordList\0220.zeu" +
-      "s.medical_record.GetMedicalRecordListReq" +
-      "uest\0321.zeus.medical_record.GetMedicalRec" +
-      "ordListResponse\"\037\202\323\344\223\002\031\022\027/v1/zeus/medica" +
-      "l_record\022\241\001\n\023UpdateMedicalRecord\022/.zeus." +
-      "medical_record.UpdateMedicalRecordReques" +
-      "t\0320.zeus.medical_record.UpdateMedicalRec" +
-      "ordResponse\"\'\202\323\344\223\002!\032\034/v1/zeus/medical_re" +
-      "cord/{id}:\001*\022\204\001\n\023DeleteMedicalRecord\022/.z" +
-      "eus.medical_record.DeleteMedicalRecordRe" +
-      "quest\032\026.google.protobuf.Empty\"$\202\323\344\223\002\036*\034/" +
-      "v1/zeus/medical_record/{id}\022\225\001\n\020GetMedic" +
-      "alRecord\022,.zeus.medical_record.GetMedica" +
-      "lRecordRequest\032-.zeus.medical_record.Get" +
-      "MedicalRecordResponse\"$\202\323\344\223\002\036\022\034/v1/zeus/" +
-      "medical_record/{id}Be\n\023zeus.medical_reco" +
-      "rdB\027MedicalRecordOuterClassZ5gitlab.yzyg" +
-      "s.com/physician/idl/go/zeus/medical_reco" +
-      "rdb\006proto3"
+      "iption/prescription.proto\032\036google/protob" +
+      "uf/wrappers.proto\"%\n\027GetMedicalRecordReq" +
+      "uest\022\n\n\002id\030\001 \001(\003\"\236\001\n\030GetMedicalRecordRes" +
+      "ponse\022:\n\016medical_record\030\001 \001(\0132\".zeus.med" +
+      "ical_record.MedicalRecord\022F\n\rprescriptio" +
+      "ns\030\002 \003(\0132/.zeus.prescription.Prescriptio" +
+      "nBasicAndDrugInfo\"k\n\032CreateMedicalRecord" +
+      "Request\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n" +
+      "\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor" +
+      "\030\005 \001(\t\"\204\001\n\033GetMedicalRecordListRequest\022\014" +
+      "\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\016\n\006filte" +
+      "r\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart_time\030\005 " +
+      "\001(\t\022\020\n\010end_time\030\006 \001(\t\"`\n\034GetMedicalRecor" +
+      "dListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005items\030\002 " +
+      "\003(\0132\".zeus.medical_record.MedicalRecord\"" +
+      "(\n\032DeleteMedicalRecordRequest\022\n\n\002id\030\001 \001(" +
+      "\003\"\350\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\014\n\004name\030" +
+      "\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022" +
+      "\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027\n\017chief_" +
+      "complaint\030\006 \001(\t\022\037\n\027current_medical_histo" +
+      "ry\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pulse_" +
+      "condition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t\022\026\n" +
+      "\016blood_pressure\030\013 \001(\003\022\024\n\014blood_oxygen\030\014 " +
+      "\001(\003\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_exam" +
+      "ination\030\016 \001(\t\022\"\n\032western_medicine_diagno" +
+      "sis\030\017 \001(\t\022\"\n\032chinese_medicine_diagnosis\030" +
+      "\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022therapeu" +
+      "tic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006" +
+      "status\030\024 \001(\003\"\254\001\n\032UpdateMedicalRecordRequ" +
+      "est\022\n\n\002id\030\003 \001(\003\022:\n\016medical_record\030\001 \001(\0132" +
+      "\".zeus.medical_record.MedicalRecord\022F\n\rp" +
+      "rescriptions\030\002 \003(\0132/.zeus.prescription.P" +
+      "rescriptionBasicAndDrugInfo\"\241\001\n\033UpdateMe" +
+      "dicalRecordResponse\022:\n\016medical_record\030\001 " +
+      "\001(\0132\".zeus.medical_record.MedicalRecord\022" +
+      "F\n\rprescriptions\030\002 \003(\0132/.zeus.prescripti" +
+      "on.PrescriptionBasicAndDrugInfo2\211\006\n\024Medi" +
+      "calRecordService\022\216\001\n\023CreateMedicalRecord" +
+      "\022/.zeus.medical_record.CreateMedicalReco" +
+      "rdRequest\032\".zeus.medical_record.MedicalR" +
+      "ecord\"\"\202\323\344\223\002\034\"\027/v1/zeus/medical_record:\001" +
+      "*\022\234\001\n\024GetMedicalRecordList\0220.zeus.medica" +
+      "l_record.GetMedicalRecordListRequest\0321.z" +
+      "eus.medical_record.GetMedicalRecordListR" +
+      "esponse\"\037\202\323\344\223\002\031\022\027/v1/zeus/medical_record" +
+      "\022\241\001\n\023UpdateMedicalRecord\022/.zeus.medical_" +
+      "record.UpdateMedicalRecordRequest\0320.zeus" +
+      ".medical_record.UpdateMedicalRecordRespo" +
+      "nse\"\'\202\323\344\223\002!\032\034/v1/zeus/medical_record/{id" +
+      "}:\001*\022\204\001\n\023DeleteMedicalRecord\022/.zeus.medi" +
+      "cal_record.DeleteMedicalRecordRequest\032\026." +
+      "google.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/zeus/" +
+      "medical_record/{id}\022\225\001\n\020GetMedicalRecord" +
+      "\022,.zeus.medical_record.GetMedicalRecordR" +
+      "equest\032-.zeus.medical_record.GetMedicalR" +
+      "ecordResponse\"$\202\323\344\223\002\036\022\034/v1/zeus/medical_" +
+      "record/{id}Be\n\023zeus.medical_recordB\027Medi" +
+      "calRecordOuterClassZ5gitlab.yzygs.com/ph" +
+      "ysician/idl/go/zeus/medical_recordb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11801,6 +11802,7 @@ public final class MedicalRecordOuterClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
           zeus.prescription.PrescriptionOuterClass.getDescriptor(),
+          com.google.protobuf.WrappersProto.getDescriptor(),
         });
     internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -11865,6 +11867,7 @@ public final class MedicalRecordOuterClass {
     com.google.api.AnnotationsProto.getDescriptor();
     io.envoyproxy.pgv.validate.Validate.getDescriptor();
     zeus.prescription.PrescriptionOuterClass.getDescriptor();
+    com.google.protobuf.WrappersProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
