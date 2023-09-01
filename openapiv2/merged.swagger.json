@@ -1979,16 +1979,17 @@
 						"type": "string"
 					},
 					{
-						"description": "名字",
+						"description": "名字/手机号",
 						"in": "query",
-						"name": "name",
+						"name": "filter",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "手机号",
+						"description": "状态, 1待诊 2接诊中 3已完成",
+						"format": "int64",
 						"in": "query",
-						"name": "phone",
+						"name": "status",
 						"required": false,
 						"type": "string"
 					},
@@ -2091,11 +2092,41 @@
 					"MedicalRecordService"
 				]
 			},
+			"get": {
+				"operationId": "MedicalRecordService_GetMedicalRecord",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取病历详情",
+				"tags": [
+					"MedicalRecordService"
+				]
+			},
 			"put": {
 				"operationId": "MedicalRecordService_UpdateMedicalRecord",
 				"parameters": [
 					{
-						"description": "主键",
+						"description": "病历id",
 						"format": "int64",
 						"in": "path",
 						"name": "id",
@@ -2108,93 +2139,19 @@
 						"required": true,
 						"schema": {
 							"properties": {
-								"birthday": {
-									"title": "生日",
-									"type": "string"
+								"medicalRecord": {
+									"$ref": "#/definitions/medical_recordMedicalRecord",
+									"title": "病历基础信息"
 								},
-								"bloodOxygen": {
-									"format": "int64",
-									"title": "血氧（%）",
-									"type": "string"
-								},
-								"bloodPressure": {
-									"format": "int64",
-									"title": "血压（mmHg）",
-									"type": "string"
-								},
-								"chiefComplaint": {
-									"title": "主诉",
-									"type": "string"
-								},
-								"chineseMedicineDiagnosis": {
-									"title": "中医诊断",
-									"type": "string"
-								},
-								"currentMedicalHistory": {
-									"title": "现病史",
-									"type": "string"
-								},
-								"doctor": {
-									"title": "医生",
-									"type": "string"
-								},
-								"gender": {
-									"format": "int64",
-									"title": "性别, 1男 2女",
-									"type": "string"
-								},
-								"heartRate": {
-									"format": "int64",
-									"title": "心率(次/分)",
-									"type": "string"
-								},
-								"name": {
-									"title": "名字",
-									"type": "string"
-								},
-								"pastHistory": {
-									"title": "既往史",
-									"type": "string"
-								},
-								"phone": {
-									"title": "手机号",
-									"type": "string"
-								},
-								"physicalExamination": {
-									"title": "体格检查",
-									"type": "string"
-								},
-								"pulseCondition": {
-									"title": "脉象",
-									"type": "string"
-								},
-								"status": {
-									"format": "int64",
-									"title": "状态, 1待诊 2接诊中 3已完成",
-									"type": "string"
-								},
-								"syndromeType": {
-									"title": "证型",
-									"type": "string"
-								},
-								"therapeuticMethod": {
-									"title": "治法",
-									"type": "string"
-								},
-								"tongueImage": {
-									"title": "舌象",
-									"type": "string"
-								},
-								"visitTime": {
-									"title": "就诊时间",
-									"type": "string"
-								},
-								"westernMedicineDiagnosis": {
-									"title": "西医诊断",
-									"type": "string"
+								"prescriptions": {
+									"items": {
+										"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+										"type": "object"
+									},
+									"title": "处方列表",
+									"type": "array"
 								}
 							},
-							"title": "病历",
 							"type": "object"
 						}
 					}
@@ -2203,7 +2160,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medical_recordMedicalRecord"
+							"$ref": "#/definitions/medical_recordUpdateMedicalRecordResponse"
 						}
 					},
 					"default": {
@@ -2221,14 +2178,14 @@
 		},
 		"/v1/zeus/prescription": {
 			"post": {
-				"operationId": "PrescriptionService_CreatePrescription",
+				"operationId": "PrescriptionService_CreateUpdatePrescription",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/prescriptionCreatePrescriptionRequest"
+							"$ref": "#/definitions/prescriptionCreateUpdatePrescriptionRequest"
 						}
 					}
 				],
@@ -2246,7 +2203,7 @@
 						}
 					}
 				},
-				"summary": "新建处方",
+				"summary": "新建或更新处方",
 				"tags": [
 					"PrescriptionService"
 				]
@@ -2315,90 +2272,6 @@
 					}
 				},
 				"summary": "删除处方",
-				"tags": [
-					"PrescriptionService"
-				]
-			},
-			"put": {
-				"operationId": "PrescriptionService_UpdatePrescription",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "病历id",
-						"format": "int64",
-						"in": "query",
-						"name": "medicalRecordId",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "处方名称",
-						"in": "query",
-						"name": "name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "加工类型, 1无 2代煎 3打粉",
-						"format": "int64",
-						"in": "query",
-						"name": "machiningType",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "总剂数",
-						"format": "int64",
-						"in": "query",
-						"name": "dosageTotal",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "每日剂数",
-						"format": "int64",
-						"in": "query",
-						"name": "dailyDosage",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "分几次服用",
-						"format": "int64",
-						"in": "query",
-						"name": "dailyFrequency",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "处方说明",
-						"in": "query",
-						"name": "desc",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/prescriptionPrescriptionResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新处方",
 				"tags": [
 					"PrescriptionService"
 				]
@@ -11254,6 +11127,23 @@
 			},
 			"type": "object"
 		},
+		"medical_recordGetMedicalRecordResponse": {
+			"properties": {
+				"medicalRecord": {
+					"$ref": "#/definitions/medical_recordMedicalRecord",
+					"title": "病历基础信息"
+				},
+				"prescriptions": {
+					"items": {
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medical_recordMedicalRecord": {
 			"properties": {
 				"birthday": {
@@ -11350,6 +11240,23 @@
 			"title": "病历",
 			"type": "object"
 		},
+		"medical_recordUpdateMedicalRecordResponse": {
+			"properties": {
+				"medicalRecord": {
+					"$ref": "#/definitions/medical_recordMedicalRecord",
+					"title": "病历基础信息"
+				},
+				"prescriptions": {
+					"items": {
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+						"type": "object"
+					},
+					"title": "处理后的处方列表(展示用)",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"prescriptionCenterDrugInfo": {
 			"properties": {
 				"drugId": {
@@ -11419,6 +11326,56 @@
 			},
 			"type": "object"
 		},
+		"prescriptionCreateUpdatePrescriptionRequest": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionCenterDrugInfo",
+						"type": "object"
+					},
+					"title": "数据中台药材信息列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"prescriptionName": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"prescriptionDrugInfo": {
 			"properties": {
 				"centerDrugId": {
@@ -11463,7 +11420,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionResponse",
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
 						"type": "object"
 					},
 					"title": "处方列表",
@@ -11472,6 +11429,56 @@
 				"medicalRecordId": {
 					"format": "int64",
 					"title": "病历id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionPrescriptionBasicAndDrugInfo": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"prescriptionName": {
+					"title": "处方名称",
 					"type": "string"
 				}
 			},

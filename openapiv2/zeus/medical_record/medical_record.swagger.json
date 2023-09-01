@@ -50,18 +50,19 @@
             "format": "int64"
           },
           {
-            "name": "name",
-            "description": "名字",
+            "name": "filter",
+            "description": "名字/手机号",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "phone",
-            "description": "手机号",
+            "name": "status",
+            "description": "状态, 1待诊 2接诊中 3已完成",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "string",
+            "format": "int64"
           },
           {
             "name": "startTime",
@@ -115,6 +116,36 @@
       }
     },
     "/v1/zeus/medical_record/{id}": {
+      "get": {
+        "summary": "获取病历详情",
+        "operationId": "MedicalRecordService_GetMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      },
       "delete": {
         "summary": "删除病历",
         "operationId": "MedicalRecordService_DeleteMedicalRecord",
@@ -154,7 +185,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medical_recordMedicalRecord"
+              "$ref": "#/definitions/medical_recordUpdateMedicalRecordResponse"
             }
           },
           "default": {
@@ -167,7 +198,7 @@
         "parameters": [
           {
             "name": "id",
-            "description": "主键",
+            "description": "病历id",
             "in": "path",
             "required": true,
             "type": "string",
@@ -180,93 +211,19 @@
             "schema": {
               "type": "object",
               "properties": {
-                "name": {
-                  "type": "string",
-                  "title": "名字"
+                "medicalRecord": {
+                  "$ref": "#/definitions/medical_recordMedicalRecord",
+                  "title": "病历基础信息"
                 },
-                "gender": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "性别, 1男 2女"
-                },
-                "birthday": {
-                  "type": "string",
-                  "title": "生日"
-                },
-                "phone": {
-                  "type": "string",
-                  "title": "手机号"
-                },
-                "doctor": {
-                  "type": "string",
-                  "title": "医生"
-                },
-                "chiefComplaint": {
-                  "type": "string",
-                  "title": "主诉"
-                },
-                "currentMedicalHistory": {
-                  "type": "string",
-                  "title": "现病史"
-                },
-                "pastHistory": {
-                  "type": "string",
-                  "title": "既往史"
-                },
-                "pulseCondition": {
-                  "type": "string",
-                  "title": "脉象"
-                },
-                "tongueImage": {
-                  "type": "string",
-                  "title": "舌象"
-                },
-                "bloodPressure": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "血压（mmHg）"
-                },
-                "bloodOxygen": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "血氧（%）"
-                },
-                "heartRate": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "心率(次/分)"
-                },
-                "physicalExamination": {
-                  "type": "string",
-                  "title": "体格检查"
-                },
-                "westernMedicineDiagnosis": {
-                  "type": "string",
-                  "title": "西医诊断"
-                },
-                "chineseMedicineDiagnosis": {
-                  "type": "string",
-                  "title": "中医诊断"
-                },
-                "syndromeType": {
-                  "type": "string",
-                  "title": "证型"
-                },
-                "therapeuticMethod": {
-                  "type": "string",
-                  "title": "治法"
-                },
-                "visitTime": {
-                  "type": "string",
-                  "title": "就诊时间"
-                },
-                "status": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "状态, 1待诊 2接诊中 3已完成"
+                "prescriptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+                  },
+                  "title": "处方列表"
                 }
-              },
-              "title": "病历"
+              }
             }
           }
         ],
@@ -318,6 +275,23 @@
             "$ref": "#/definitions/medical_recordMedicalRecord"
           },
           "title": "病历列表"
+        }
+      }
+    },
+    "medical_recordGetMedicalRecordResponse": {
+      "type": "object",
+      "properties": {
+        "medicalRecord": {
+          "$ref": "#/definitions/medical_recordMedicalRecord",
+          "title": "病历基础信息"
+        },
+        "prescriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+          },
+          "title": "处方列表"
         }
       }
     },
@@ -416,6 +390,113 @@
         }
       },
       "title": "病历"
+    },
+    "medical_recordUpdateMedicalRecordResponse": {
+      "type": "object",
+      "properties": {
+        "medicalRecord": {
+          "$ref": "#/definitions/medical_recordMedicalRecord",
+          "title": "病历基础信息"
+        },
+        "prescriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+          },
+          "title": "处理后的处方列表(展示用)"
+        }
+      }
+    },
+    "prescriptionDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescriptionId": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "hisDrugId": {
+          "type": "string",
+          "title": "药材id(his)"
+        },
+        "hisDrugName": {
+          "type": "string",
+          "title": "药材名称(his)"
+        },
+        "centerDrugId": {
+          "type": "string",
+          "title": "药材id(数据中台)"
+        },
+        "centerDrugName": {
+          "type": "string",
+          "title": "药材名称(数据中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        }
+      },
+      "title": "处方药材信息表（关联表）"
+    },
+    "prescriptionPrescriptionBasicAndDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medicalRecordId": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "prescriptionName": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "machiningType": {
+          "type": "string",
+          "format": "int64",
+          "title": "加工类型, 1无 2代煎 3打粉"
+        },
+        "dosageTotal": {
+          "type": "string",
+          "format": "int64",
+          "title": "总剂数"
+        },
+        "dailyDosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "dailyFrequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
+        "desc": {
+          "type": "string",
+          "title": "处方说明"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionDrugInfo"
+          },
+          "title": "药材信息列表"
+        }
+      }
     },
     "protobufAny": {
       "type": "object",

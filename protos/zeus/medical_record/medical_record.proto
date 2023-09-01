@@ -8,6 +8,7 @@ option java_outer_classname = "MedicalRecordOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "validate/validate.proto";
+import "zeus/prescription/prescription.proto";
 
 service MedicalRecordService {
   // 新建病历
@@ -24,7 +25,7 @@ service MedicalRecordService {
     };
   };
   // 更新病历
-  rpc UpdateMedicalRecord(MedicalRecord) returns(MedicalRecord) {
+  rpc UpdateMedicalRecord(UpdateMedicalRecordRequest) returns(UpdateMedicalRecordResponse) {
     option (google.api.http) = {
       put: "/v1/zeus/medical_record/{id}"
       body: "*"
@@ -36,6 +37,21 @@ service MedicalRecordService {
       delete: "/v1/zeus/medical_record/{id}"
     };
   };
+  // 获取病历详情
+  rpc GetMedicalRecord(GetMedicalRecordRequest) returns(GetMedicalRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/medical_record/{id}"
+    };
+  }
+}
+
+message GetMedicalRecordRequest {
+  int64 id = 1;
+}
+
+message GetMedicalRecordResponse {
+  MedicalRecord medical_record = 1; // 病历基础信息
+  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
 }
 
 message CreateMedicalRecordRequest {
@@ -49,8 +65,8 @@ message CreateMedicalRecordRequest {
 message GetMedicalRecordListRequest {
   int64 page = 1;
   int64 page_size = 2;
-  string name = 3; // 名字
-  string phone = 4; // 手机号
+  string filter = 4; // 名字/手机号
+  int64 status = 7; // 状态, 1待诊 2接诊中 3已完成
   string start_time = 5; // 开始时间
   string end_time = 6; // 结束时间
 }
@@ -87,4 +103,15 @@ message MedicalRecord {
   string therapeutic_method = 18; // 治法
   string visit_time = 19; // 就诊时间
   int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
+}
+
+message UpdateMedicalRecordRequest {
+  int64 id = 3; // 病历id
+  MedicalRecord medical_record = 1; // 病历基础信息
+  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+}
+
+message UpdateMedicalRecordResponse {
+  MedicalRecord medical_record = 1; // 病历基础信息
+  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处理后的处方列表(展示用)
 }
