@@ -51,7 +51,7 @@ message GetMedicalRecordRequest {
 
 message GetMedicalRecordResponse {
   MedicalRecord medical_record = 1; // 病历基础信息
-  repeated prescription.PrescriptionResponse prescriptions = 2; // 处方列表
+  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
 }
 
 message CreateMedicalRecordRequest {
@@ -108,10 +108,10 @@ message MedicalRecord {
 message UpdateMedicalRecordRequest {
   int64 id = 3; // 病历id
   MedicalRecord medical_record = 1; // 病历基础信息
-  repeated prescription.CreateUpdatePrescriptionRequest prescriptions = 2; // 处方列表
+  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
 }
 
 message UpdateMedicalRecordResponse {
   MedicalRecord medical_record = 1; // 病历基础信息
-  repeated prescription.PrescriptionResponse prescriptions = 2; // 处理后的处方列表(展示用)
+  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处理后的处方列表(展示用)
 }
