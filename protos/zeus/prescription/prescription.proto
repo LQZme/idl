@@ -10,17 +10,11 @@ import "google/api/annotations.proto";
 import "validate/validate.proto";
 
 service PrescriptionService {
-  // 新建处方
-  rpc CreatePrescription(CreatePrescriptionRequest) returns(PrescriptionResponse) {
+  // 新建或更新处方
+  rpc CreateUpdatePrescription(CreateUpdatePrescriptionRequest) returns(PrescriptionResponse) {
     option (google.api.http) = {
       post: "/v1/zeus/prescription"
       body: "*"
-    };
-  };
-  // 更新处方
-  rpc UpdatePrescription(PrescriptionResponse) returns(PrescriptionResponse) {
-    option (google.api.http) = {
-      put: "/v1/zeus/prescription/{id}"
     };
   };
   // 获取病历下的处方列表
@@ -35,15 +29,10 @@ service PrescriptionService {
       delete: "/v1/zeus/prescription/{id}"
     };
   };
-  // 删除某个处方的某药材
-  rpc DeletePrescriptionDrug(DeletePrescriptionDrugRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/zeus/prescription/drug/{id}"
-    };
-  };
 }
 
-message CreatePrescriptionRequest {
+message CreateUpdatePrescriptionRequest {
+  int64 id = 10;
   int64 medical_record_id = 1; // 病历id
   string prescription_name = 2; // 处方名称
   int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
@@ -98,10 +87,6 @@ message GetPrescriptionResponse {
 
 message DeletePrescriptionRequest {
   int64 id = 1; // 处方id
-}
-
-message DeletePrescriptionDrugRequest {
-  int64 id = 1; // 处方药材id
 }
 
 // 鹰眼草药表
