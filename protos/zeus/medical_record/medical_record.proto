@@ -8,7 +8,7 @@ option java_outer_classname = "MedicalRecordOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "validate/validate.proto";
-import "protos/zeus/prescription/prescription.proto";
+import "zeus/prescription/prescription.proto";
 
 service MedicalRecordService {
   // 新建病历
@@ -25,7 +25,7 @@ service MedicalRecordService {
     };
   };
   // 更新病历
-  rpc UpdateMedicalRecord(MedicalRecord) returns(MedicalRecord) {
+  rpc UpdateMedicalRecord(UpdateMedicalRecordRequest) returns(UpdateMedicalRecordResponse) {
     option (google.api.http) = {
       put: "/v1/zeus/medical_record/{id}"
       body: "*"
@@ -93,4 +93,9 @@ message MedicalRecord {
 message UpdateMedicalRecordRequest {
   MedicalRecord medical_record = 1; // 病历基础信息
   repeated prescription.CreateUpdatePrescriptionRequest prescriptions = 2; // 处方列表
+}
+
+message UpdateMedicalRecordResponse {
+  MedicalRecord medical_record = 1; // 病历基础信息
+  repeated prescription.PrescriptionResponse prescriptions = 2; // 处理后的处方列表(展示用)
 }
