@@ -91,6 +91,7 @@ message MedicalRecord {
 }
 
 message UpdateMedicalRecordRequest {
+  int64 id = 3; // 病历id
   MedicalRecord medical_record = 1; // 病历基础信息
   repeated prescription.CreateUpdatePrescriptionRequest prescriptions = 2; // 处方列表
 }
