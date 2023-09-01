@@ -2145,7 +2145,7 @@
 								},
 								"prescriptions": {
 									"items": {
-										"$ref": "#/definitions/prescriptionCreateUpdatePrescriptionRequest",
+										"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
 										"type": "object"
 									},
 									"title": "处方列表",
@@ -11135,7 +11135,7 @@
 				},
 				"prescriptions": {
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionResponse",
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
 						"type": "object"
 					},
 					"title": "处方列表",
@@ -11248,7 +11248,7 @@
 				},
 				"prescriptions": {
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionResponse",
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
 						"type": "object"
 					},
 					"title": "处理后的处方列表(展示用)",
@@ -11420,7 +11420,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionResponse",
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
 						"type": "object"
 					},
 					"title": "处方列表",
@@ -11429,6 +11429,56 @@
 				"medicalRecordId": {
 					"format": "int64",
 					"title": "病历id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionPrescriptionBasicAndDrugInfo": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"prescriptionName": {
+					"title": "处方名称",
 					"type": "string"
 				}
 			},

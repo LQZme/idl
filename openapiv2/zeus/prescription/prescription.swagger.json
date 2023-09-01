@@ -52,29 +52,6 @@
     }
   },
   "definitions": {
-    "prescriptionCenterDrugInfo": {
-      "type": "object",
-      "properties": {
-        "drugId": {
-          "type": "string",
-          "title": "药材id"
-        },
-        "drugName": {
-          "type": "string",
-          "title": "药材名称"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        }
-      },
-      "title": "数据中台药材信息"
-    },
     "prescriptionDrugInfo": {
       "type": "object",
       "properties": {
@@ -127,13 +104,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionPrescriptionResponse"
+            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
           },
           "title": "处方列表"
         }
       }
     },
-    "prescriptionPrescriptionResponse": {
+    "prescriptionPrescriptionBasicAndDrugInfo": {
       "type": "object",
       "properties": {
         "id": {
@@ -145,7 +122,7 @@
           "format": "int64",
           "title": "病历id"
         },
-        "name": {
+        "prescriptionName": {
           "type": "string",
           "title": "处方名称"
         },
@@ -179,10 +156,9 @@
             "type": "object",
             "$ref": "#/definitions/prescriptionDrugInfo"
           },
-          "title": "处方药材信息列表（对照之后）"
+          "title": "药材信息列表"
         }
-      },
-      "title": "处理后的处方(展示用)"
+      }
     },
     "protobufAny": {
       "type": "object",

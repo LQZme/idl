@@ -219,7 +219,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/prescriptionCreateUpdatePrescriptionRequest"
+                    "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
                   },
                   "title": "处方列表"
                 }
@@ -289,7 +289,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionPrescriptionResponse"
+            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
           },
           "title": "处方列表"
         }
@@ -402,82 +402,9 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionPrescriptionResponse"
+            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
           },
           "title": "处理后的处方列表(展示用)"
-        }
-      }
-    },
-    "prescriptionCenterDrugInfo": {
-      "type": "object",
-      "properties": {
-        "drugId": {
-          "type": "string",
-          "title": "药材id"
-        },
-        "drugName": {
-          "type": "string",
-          "title": "药材名称"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        }
-      },
-      "title": "数据中台药材信息"
-    },
-    "prescriptionCreateUpdatePrescriptionRequest": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medicalRecordId": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "prescriptionName": {
-          "type": "string",
-          "title": "处方名称"
-        },
-        "machiningType": {
-          "type": "string",
-          "format": "int64",
-          "title": "加工类型, 1无 2代煎 3打粉"
-        },
-        "dosageTotal": {
-          "type": "string",
-          "format": "int64",
-          "title": "总剂数"
-        },
-        "dailyDosage": {
-          "type": "string",
-          "format": "int64",
-          "title": "每日剂数"
-        },
-        "dailyFrequency": {
-          "type": "string",
-          "format": "int64",
-          "title": "分几次服用"
-        },
-        "desc": {
-          "type": "string",
-          "title": "处方说明"
-        },
-        "drugs": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/prescriptionCenterDrugInfo"
-          },
-          "title": "数据中台药材信息列表"
         }
       }
     },
@@ -521,7 +448,7 @@
       },
       "title": "处方药材信息表（关联表）"
     },
-    "prescriptionPrescriptionResponse": {
+    "prescriptionPrescriptionBasicAndDrugInfo": {
       "type": "object",
       "properties": {
         "id": {
@@ -533,7 +460,7 @@
           "format": "int64",
           "title": "病历id"
         },
-        "name": {
+        "prescriptionName": {
           "type": "string",
           "title": "处方名称"
         },
@@ -567,10 +494,9 @@
             "type": "object",
             "$ref": "#/definitions/prescriptionDrugInfo"
           },
-          "title": "处方药材信息列表（对照之后）"
+          "title": "药材信息列表"
         }
-      },
-      "title": "处理后的处方(展示用)"
+      }
     },
     "protobufAny": {
       "type": "object",

@@ -527,24 +527,24 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> 
+    java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> 
         getPrescriptionsList();
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index);
+    zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index);
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     int getPrescriptionsCount();
     /**
@@ -552,18 +552,18 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
         getPrescriptionsOrBuilderList();
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+    zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index);
   }
   /**
@@ -642,16 +642,16 @@ public final class MedicalRecordOuterClass {
 
     public static final int PRESCRIPTIONS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> prescriptions_;
+    private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_;
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getPrescriptionsList() {
+    public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
       return prescriptions_;
     }
     /**
@@ -659,10 +659,10 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
         getPrescriptionsOrBuilderList() {
       return prescriptions_;
     }
@@ -671,7 +671,7 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
     public int getPrescriptionsCount() {
@@ -682,10 +682,10 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index) {
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
       return prescriptions_.get(index);
     }
     /**
@@ -693,10 +693,10 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index) {
       return prescriptions_.get(index);
     }
@@ -1082,9 +1082,9 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 10
               case 18: {
-                zeus.prescription.PrescriptionOuterClass.PrescriptionResponse m =
+                zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo m =
                     input.readMessage(
-                        zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.parser(),
+                        zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.parser(),
                         extensionRegistry);
                 if (prescriptionsBuilder_ == null) {
                   ensurePrescriptionsIsMutable();
@@ -1266,26 +1266,26 @@ public final class MedicalRecordOuterClass {
         return medicalRecordBuilder_;
       }
 
-      private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> prescriptions_ =
+      private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_ =
         java.util.Collections.emptyList();
       private void ensurePrescriptionsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          prescriptions_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse>(prescriptions_);
+          prescriptions_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>(prescriptions_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> prescriptionsBuilder_;
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> prescriptionsBuilder_;
 
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getPrescriptionsList() {
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
         if (prescriptionsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(prescriptions_);
         } else {
@@ -1297,7 +1297,7 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public int getPrescriptionsCount() {
         if (prescriptionsBuilder_ == null) {
@@ -1311,9 +1311,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index) {
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);
         } else {
@@ -1325,10 +1325,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1346,10 +1346,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.set(index, builderForValue.build());
@@ -1364,9 +1364,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public Builder addPrescriptions(zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+      public Builder addPrescriptions(zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1384,10 +1384,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1405,10 +1405,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(builderForValue.build());
@@ -1423,10 +1423,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(index, builderForValue.build());
@@ -1441,10 +1441,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addAllPrescriptions(
-          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> values) {
+          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> values) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1460,7 +1460,7 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder clearPrescriptions() {
         if (prescriptionsBuilder_ == null) {
@@ -1477,7 +1477,7 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder removePrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
@@ -1494,9 +1494,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder getPrescriptionsBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder getPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().getBuilder(index);
       }
@@ -1505,9 +1505,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
           int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);  } else {
@@ -1519,9 +1519,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
            getPrescriptionsOrBuilderList() {
         if (prescriptionsBuilder_ != null) {
           return prescriptionsBuilder_.getMessageOrBuilderList();
@@ -1534,41 +1534,41 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder addPrescriptionsBuilder() {
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder() {
         return getPrescriptionsFieldBuilder().addBuilder(
-            zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.getDefaultInstance());
+            zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
       }
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder addPrescriptionsBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().addBuilder(
-            index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.getDefaultInstance());
+            index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
       }
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder> 
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder> 
            getPrescriptionsBuilderList() {
         return getPrescriptionsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
           getPrescriptionsFieldBuilder() {
         if (prescriptionsBuilder_ == null) {
           prescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder>(
+              zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder>(
                   prescriptions_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -9329,24 +9329,24 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    java.util.List<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest> 
+    java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> 
         getPrescriptionsList();
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest getPrescriptions(int index);
+    zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index);
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     int getPrescriptionsCount();
     /**
@@ -9354,18 +9354,18 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder> 
+    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
         getPrescriptionsOrBuilderList();
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder getPrescriptionsOrBuilder(
+    zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index);
   }
   /**
@@ -9459,16 +9459,16 @@ public final class MedicalRecordOuterClass {
 
     public static final int PRESCRIPTIONS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest> prescriptions_;
+    private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_;
     /**
      * <pre>
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest> getPrescriptionsList() {
+    public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
       return prescriptions_;
     }
     /**
@@ -9476,10 +9476,10 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder> 
+    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
         getPrescriptionsOrBuilderList() {
       return prescriptions_;
     }
@@ -9488,7 +9488,7 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
     public int getPrescriptionsCount() {
@@ -9499,10 +9499,10 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest getPrescriptions(int index) {
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
       return prescriptions_.get(index);
     }
     /**
@@ -9510,10 +9510,10 @@ public final class MedicalRecordOuterClass {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder getPrescriptionsOrBuilder(
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index) {
       return prescriptions_.get(index);
     }
@@ -9918,9 +9918,9 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 10
               case 18: {
-                zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest m =
+                zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo m =
                     input.readMessage(
-                        zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.parser(),
+                        zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.parser(),
                         extensionRegistry);
                 if (prescriptionsBuilder_ == null) {
                   ensurePrescriptionsIsMutable();
@@ -10151,26 +10151,26 @@ public final class MedicalRecordOuterClass {
         return medicalRecordBuilder_;
       }
 
-      private java.util.List<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest> prescriptions_ =
+      private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_ =
         java.util.Collections.emptyList();
       private void ensurePrescriptionsIsMutable() {
         if (!((bitField0_ & 0x00000004) != 0)) {
-          prescriptions_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest>(prescriptions_);
+          prescriptions_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>(prescriptions_);
           bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder> prescriptionsBuilder_;
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> prescriptionsBuilder_;
 
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest> getPrescriptionsList() {
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
         if (prescriptionsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(prescriptions_);
         } else {
@@ -10182,7 +10182,7 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public int getPrescriptionsCount() {
         if (prescriptionsBuilder_ == null) {
@@ -10196,9 +10196,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest getPrescriptions(int index) {
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);
         } else {
@@ -10210,10 +10210,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest value) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -10231,10 +10231,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder builderForValue) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.set(index, builderForValue.build());
@@ -10249,9 +10249,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public Builder addPrescriptions(zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest value) {
+      public Builder addPrescriptions(zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -10269,10 +10269,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest value) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -10290,10 +10290,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder builderForValue) {
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(builderForValue.build());
@@ -10308,10 +10308,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder builderForValue) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(index, builderForValue.build());
@@ -10326,10 +10326,10 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addAllPrescriptions(
-          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest> values) {
+          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> values) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -10345,7 +10345,7 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder clearPrescriptions() {
         if (prescriptionsBuilder_ == null) {
@@ -10362,7 +10362,7 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder removePrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
@@ -10379,9 +10379,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder getPrescriptionsBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder getPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().getBuilder(index);
       }
@@ -10390,9 +10390,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder getPrescriptionsOrBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
           int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);  } else {
@@ -10404,9 +10404,9 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder> 
+      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
            getPrescriptionsOrBuilderList() {
         if (prescriptionsBuilder_ != null) {
           return prescriptionsBuilder_.getMessageOrBuilderList();
@@ -10419,41 +10419,41 @@ public final class MedicalRecordOuterClass {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder addPrescriptionsBuilder() {
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder() {
         return getPrescriptionsFieldBuilder().addBuilder(
-            zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.getDefaultInstance());
+            zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
       }
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder addPrescriptionsBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().addBuilder(
-            index, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.getDefaultInstance());
+            index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
       }
       /**
        * <pre>
        * 处方列表
        * </pre>
        *
-       * <code>repeated .zeus.prescription.CreateUpdatePrescriptionRequest prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder> 
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder> 
            getPrescriptionsBuilderList() {
         return getPrescriptionsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder> 
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
           getPrescriptionsFieldBuilder() {
         if (prescriptionsBuilder_ == null) {
           prescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.Builder, zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequestOrBuilder>(
+              zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder>(
                   prescriptions_,
                   ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
@@ -10562,24 +10562,24 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> 
+    java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> 
         getPrescriptionsList();
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index);
+    zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index);
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     int getPrescriptionsCount();
     /**
@@ -10587,18 +10587,18 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
         getPrescriptionsOrBuilderList();
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
-    zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+    zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index);
   }
   /**
@@ -10677,16 +10677,16 @@ public final class MedicalRecordOuterClass {
 
     public static final int PRESCRIPTIONS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> prescriptions_;
+    private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_;
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getPrescriptionsList() {
+    public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
       return prescriptions_;
     }
     /**
@@ -10694,10 +10694,10 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
         getPrescriptionsOrBuilderList() {
       return prescriptions_;
     }
@@ -10706,7 +10706,7 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
     public int getPrescriptionsCount() {
@@ -10717,10 +10717,10 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index) {
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
       return prescriptions_.get(index);
     }
     /**
@@ -10728,10 +10728,10 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
      */
     @java.lang.Override
-    public zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index) {
       return prescriptions_.get(index);
     }
@@ -11117,9 +11117,9 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 10
               case 18: {
-                zeus.prescription.PrescriptionOuterClass.PrescriptionResponse m =
+                zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo m =
                     input.readMessage(
-                        zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.parser(),
+                        zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.parser(),
                         extensionRegistry);
                 if (prescriptionsBuilder_ == null) {
                   ensurePrescriptionsIsMutable();
@@ -11301,26 +11301,26 @@ public final class MedicalRecordOuterClass {
         return medicalRecordBuilder_;
       }
 
-      private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> prescriptions_ =
+      private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_ =
         java.util.Collections.emptyList();
       private void ensurePrescriptionsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          prescriptions_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse>(prescriptions_);
+          prescriptions_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>(prescriptions_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> prescriptionsBuilder_;
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> prescriptionsBuilder_;
 
       /**
        * <pre>
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getPrescriptionsList() {
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
         if (prescriptionsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(prescriptions_);
         } else {
@@ -11332,7 +11332,7 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public int getPrescriptionsCount() {
         if (prescriptionsBuilder_ == null) {
@@ -11346,9 +11346,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index) {
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);
         } else {
@@ -11360,10 +11360,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11381,10 +11381,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.set(index, builderForValue.build());
@@ -11399,9 +11399,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public Builder addPrescriptions(zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+      public Builder addPrescriptions(zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11419,10 +11419,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11440,10 +11440,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(builderForValue.build());
@@ -11458,10 +11458,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(index, builderForValue.build());
@@ -11476,10 +11476,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder addAllPrescriptions(
-          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> values) {
+          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> values) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -11495,7 +11495,7 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder clearPrescriptions() {
         if (prescriptionsBuilder_ == null) {
@@ -11512,7 +11512,7 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
       public Builder removePrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
@@ -11529,9 +11529,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder getPrescriptionsBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder getPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().getBuilder(index);
       }
@@ -11540,9 +11540,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
           int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);  } else {
@@ -11554,9 +11554,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
            getPrescriptionsOrBuilderList() {
         if (prescriptionsBuilder_ != null) {
           return prescriptionsBuilder_.getMessageOrBuilderList();
@@ -11569,41 +11569,41 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder addPrescriptionsBuilder() {
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder() {
         return getPrescriptionsFieldBuilder().addBuilder(
-            zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.getDefaultInstance());
+            zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
       }
       /**
        * <pre>
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder addPrescriptionsBuilder(
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().addBuilder(
-            index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.getDefaultInstance());
+            index, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
       }
       /**
        * <pre>
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       * <code>repeated .zeus.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
        */
-      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder> 
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder> 
            getPrescriptionsBuilderList() {
         return getPrescriptionsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+          zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
           getPrescriptionsFieldBuilder() {
         if (prescriptionsBuilder_ == null) {
           prescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder>(
+              zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder>(
                   prescriptions_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -11735,63 +11735,64 @@ public final class MedicalRecordOuterClass {
       "/empty.proto\032\034google/api/annotations.pro" +
       "to\032\027validate/validate.proto\032$zeus/prescr" +
       "iption/prescription.proto\"%\n\027GetMedicalR" +
-      "ecordRequest\022\n\n\002id\030\001 \001(\003\"\226\001\n\030GetMedicalR" +
+      "ecordRequest\022\n\n\002id\030\001 \001(\003\"\236\001\n\030GetMedicalR" +
       "ecordResponse\022:\n\016medical_record\030\001 \001(\0132\"." +
-      "zeus.medical_record.MedicalRecord\022>\n\rpre" +
-      "scriptions\030\002 \003(\0132\'.zeus.prescription.Pre" +
-      "scriptionResponse\"k\n\032CreateMedicalRecord" +
-      "Request\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n" +
-      "\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor" +
-      "\030\005 \001(\t\"\204\001\n\033GetMedicalRecordListRequest\022\014" +
-      "\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\016\n\006filte" +
-      "r\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart_time\030\005 " +
-      "\001(\t\022\020\n\010end_time\030\006 \001(\t\"`\n\034GetMedicalRecor" +
-      "dListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005items\030\002 " +
-      "\003(\0132\".zeus.medical_record.MedicalRecord\"" +
-      "(\n\032DeleteMedicalRecordRequest\022\n\n\002id\030\001 \001(" +
-      "\003\"\350\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\014\n\004name\030" +
-      "\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022" +
-      "\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027\n\017chief_" +
-      "complaint\030\006 \001(\t\022\037\n\027current_medical_histo" +
-      "ry\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pulse_" +
-      "condition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t\022\026\n" +
-      "\016blood_pressure\030\013 \001(\003\022\024\n\014blood_oxygen\030\014 " +
-      "\001(\003\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_exam" +
-      "ination\030\016 \001(\t\022\"\n\032western_medicine_diagno" +
-      "sis\030\017 \001(\t\022\"\n\032chinese_medicine_diagnosis\030" +
-      "\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022therapeu" +
-      "tic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006" +
-      "status\030\024 \001(\003\"\257\001\n\032UpdateMedicalRecordRequ" +
-      "est\022\n\n\002id\030\003 \001(\003\022:\n\016medical_record\030\001 \001(\0132" +
-      "\".zeus.medical_record.MedicalRecord\022I\n\rp" +
-      "rescriptions\030\002 \003(\01322.zeus.prescription.C" +
-      "reateUpdatePrescriptionRequest\"\231\001\n\033Updat" +
-      "eMedicalRecordResponse\022:\n\016medical_record" +
-      "\030\001 \001(\0132\".zeus.medical_record.MedicalReco" +
-      "rd\022>\n\rprescriptions\030\002 \003(\0132\'.zeus.prescri" +
-      "ption.PrescriptionResponse2\211\006\n\024MedicalRe" +
-      "cordService\022\216\001\n\023CreateMedicalRecord\022/.ze" +
-      "us.medical_record.CreateMedicalRecordReq" +
-      "uest\032\".zeus.medical_record.MedicalRecord" +
-      "\"\"\202\323\344\223\002\034\"\027/v1/zeus/medical_record:\001*\022\234\001\n" +
-      "\024GetMedicalRecordList\0220.zeus.medical_rec" +
-      "ord.GetMedicalRecordListRequest\0321.zeus.m" +
-      "edical_record.GetMedicalRecordListRespon" +
-      "se\"\037\202\323\344\223\002\031\022\027/v1/zeus/medical_record\022\241\001\n\023" +
-      "UpdateMedicalRecord\022/.zeus.medical_recor" +
-      "d.UpdateMedicalRecordRequest\0320.zeus.medi" +
-      "cal_record.UpdateMedicalRecordResponse\"\'" +
-      "\202\323\344\223\002!\032\034/v1/zeus/medical_record/{id}:\001*\022" +
-      "\204\001\n\023DeleteMedicalRecord\022/.zeus.medical_r" +
-      "ecord.DeleteMedicalRecordRequest\032\026.googl" +
-      "e.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/zeus/medic" +
-      "al_record/{id}\022\225\001\n\020GetMedicalRecord\022,.ze" +
-      "us.medical_record.GetMedicalRecordReques" +
-      "t\032-.zeus.medical_record.GetMedicalRecord" +
-      "Response\"$\202\323\344\223\002\036\022\034/v1/zeus/medical_recor" +
-      "d/{id}Be\n\023zeus.medical_recordB\027MedicalRe" +
-      "cordOuterClassZ5gitlab.yzygs.com/physici" +
-      "an/idl/go/zeus/medical_recordb\006proto3"
+      "zeus.medical_record.MedicalRecord\022F\n\rpre" +
+      "scriptions\030\002 \003(\0132/.zeus.prescription.Pre" +
+      "scriptionBasicAndDrugInfo\"k\n\032CreateMedic" +
+      "alRecordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030" +
+      "\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016" +
+      "\n\006doctor\030\005 \001(\t\"\204\001\n\033GetMedicalRecordListR" +
+      "equest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022" +
+      "\016\n\006filter\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart" +
+      "_time\030\005 \001(\t\022\020\n\010end_time\030\006 \001(\t\"`\n\034GetMedi" +
+      "calRecordListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005" +
+      "items\030\002 \003(\0132\".zeus.medical_record.Medica" +
+      "lRecord\"(\n\032DeleteMedicalRecordRequest\022\n\n" +
+      "\002id\030\001 \001(\003\"\350\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022" +
+      "\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthda" +
+      "y\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027" +
+      "\n\017chief_complaint\030\006 \001(\t\022\037\n\027current_medic" +
+      "al_history\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027" +
+      "\n\017pulse_condition\030\t \001(\t\022\024\n\014tongue_image\030" +
+      "\n \001(\t\022\026\n\016blood_pressure\030\013 \001(\003\022\024\n\014blood_o" +
+      "xygen\030\014 \001(\003\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physi" +
+      "cal_examination\030\016 \001(\t\022\"\n\032western_medicin" +
+      "e_diagnosis\030\017 \001(\t\022\"\n\032chinese_medicine_di" +
+      "agnosis\030\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022" +
+      "therapeutic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023" +
+      " \001(\t\022\016\n\006status\030\024 \001(\003\"\254\001\n\032UpdateMedicalRe" +
+      "cordRequest\022\n\n\002id\030\003 \001(\003\022:\n\016medical_recor" +
+      "d\030\001 \001(\0132\".zeus.medical_record.MedicalRec" +
+      "ord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.prescr" +
+      "iption.PrescriptionBasicAndDrugInfo\"\241\001\n\033" +
+      "UpdateMedicalRecordResponse\022:\n\016medical_r" +
+      "ecord\030\001 \001(\0132\".zeus.medical_record.Medica" +
+      "lRecord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.pr" +
+      "escription.PrescriptionBasicAndDrugInfo2" +
+      "\211\006\n\024MedicalRecordService\022\216\001\n\023CreateMedic" +
+      "alRecord\022/.zeus.medical_record.CreateMed" +
+      "icalRecordRequest\032\".zeus.medical_record." +
+      "MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1/zeus/medical_" +
+      "record:\001*\022\234\001\n\024GetMedicalRecordList\0220.zeu" +
+      "s.medical_record.GetMedicalRecordListReq" +
+      "uest\0321.zeus.medical_record.GetMedicalRec" +
+      "ordListResponse\"\037\202\323\344\223\002\031\022\027/v1/zeus/medica" +
+      "l_record\022\241\001\n\023UpdateMedicalRecord\022/.zeus." +
+      "medical_record.UpdateMedicalRecordReques" +
+      "t\0320.zeus.medical_record.UpdateMedicalRec" +
+      "ordResponse\"\'\202\323\344\223\002!\032\034/v1/zeus/medical_re" +
+      "cord/{id}:\001*\022\204\001\n\023DeleteMedicalRecord\022/.z" +
+      "eus.medical_record.DeleteMedicalRecordRe" +
+      "quest\032\026.google.protobuf.Empty\"$\202\323\344\223\002\036*\034/" +
+      "v1/zeus/medical_record/{id}\022\225\001\n\020GetMedic" +
+      "alRecord\022,.zeus.medical_record.GetMedica" +
+      "lRecordRequest\032-.zeus.medical_record.Get" +
+      "MedicalRecordResponse\"$\202\323\344\223\002\036\022\034/v1/zeus/" +
+      "medical_record/{id}Be\n\023zeus.medical_reco" +
+      "rdB\027MedicalRecordOuterClassZ5gitlab.yzyg" +
+      "s.com/physician/idl/go/zeus/medical_reco" +
+      "rdb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

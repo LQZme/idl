@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PrescriptionServiceClient interface {
 	// 新建或更新处方
-	CreateUpdatePrescription(ctx context.Context, in *CreateUpdatePrescriptionRequest, opts ...grpc.CallOption) (*PrescriptionResponse, error)
+	CreateUpdatePrescription(ctx context.Context, in *PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*PrescriptionBasicAndDrugInfo, error)
 	// 获取病历下的处方列表
 	GetPrescription(ctx context.Context, in *GetPrescriptionRequest, opts ...grpc.CallOption) (*GetPrescriptionResponse, error)
 	// 删除处方
@@ -39,8 +39,8 @@ func NewPrescriptionServiceClient(cc grpc.ClientConnInterface) PrescriptionServi
 	return &prescriptionServiceClient{cc}
 }
 
-func (c *prescriptionServiceClient) CreateUpdatePrescription(ctx context.Context, in *CreateUpdatePrescriptionRequest, opts ...grpc.CallOption) (*PrescriptionResponse, error) {
-	out := new(PrescriptionResponse)
+func (c *prescriptionServiceClient) CreateUpdatePrescription(ctx context.Context, in *PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*PrescriptionBasicAndDrugInfo, error) {
+	out := new(PrescriptionBasicAndDrugInfo)
 	err := c.cc.Invoke(ctx, "/zeus.prescription.PrescriptionService/CreateUpdatePrescription", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -71,7 +71,7 @@ func (c *prescriptionServiceClient) DeletePrescription(ctx context.Context, in *
 // for forward compatibility
 type PrescriptionServiceServer interface {
 	// 新建或更新处方
-	CreateUpdatePrescription(context.Context, *CreateUpdatePrescriptionRequest) (*PrescriptionResponse, error)
+	CreateUpdatePrescription(context.Context, *PrescriptionBasicAndDrugInfo) (*PrescriptionBasicAndDrugInfo, error)
 	// 获取病历下的处方列表
 	GetPrescription(context.Context, *GetPrescriptionRequest) (*GetPrescriptionResponse, error)
 	// 删除处方
@@ -83,7 +83,7 @@ type PrescriptionServiceServer interface {
 type UnimplementedPrescriptionServiceServer struct {
 }
 
-func (UnimplementedPrescriptionServiceServer) CreateUpdatePrescription(context.Context, *CreateUpdatePrescriptionRequest) (*PrescriptionResponse, error) {
+func (UnimplementedPrescriptionServiceServer) CreateUpdatePrescription(context.Context, *PrescriptionBasicAndDrugInfo) (*PrescriptionBasicAndDrugInfo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePrescription not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) GetPrescription(context.Context, *GetPrescriptionRequest) (*GetPrescriptionResponse, error) {
@@ -106,7 +106,7 @@ func RegisterPrescriptionServiceServer(s grpc.ServiceRegistrar, srv Prescription
 }
 
 func _PrescriptionService_CreateUpdatePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateUpdatePrescriptionRequest)
+	in := new(PrescriptionBasicAndDrugInfo)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -118,7 +118,7 @@ func _PrescriptionService_CreateUpdatePrescription_Handler(srv interface{}, ctx 
 		FullMethod: "/zeus.prescription.PrescriptionService/CreateUpdatePrescription",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PrescriptionServiceServer).CreateUpdatePrescription(ctx, req.(*CreateUpdatePrescriptionRequest))
+		return srv.(PrescriptionServiceServer).CreateUpdatePrescription(ctx, req.(*PrescriptionBasicAndDrugInfo))
 	}
 	return interceptor(ctx, in, info, handler)
 }

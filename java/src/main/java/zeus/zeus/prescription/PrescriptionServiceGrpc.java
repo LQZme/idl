@@ -15,29 +15,29 @@ public final class PrescriptionServiceGrpc {
   public static final String SERVICE_NAME = "zeus.prescription.PrescriptionService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest,
-      zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getCreateUpdatePrescriptionMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo,
+      zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getCreateUpdatePrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePrescription",
-      requestType = zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.class,
-      responseType = zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.class,
+      requestType = zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.class,
+      responseType = zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest,
-      zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getCreateUpdatePrescriptionMethod() {
-    io.grpc.MethodDescriptor<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getCreateUpdatePrescriptionMethod;
+  public static io.grpc.MethodDescriptor<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo,
+      zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getCreateUpdatePrescriptionMethod() {
+    io.grpc.MethodDescriptor<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getCreateUpdatePrescriptionMethod;
     if ((getCreateUpdatePrescriptionMethod = PrescriptionServiceGrpc.getCreateUpdatePrescriptionMethod) == null) {
       synchronized (PrescriptionServiceGrpc.class) {
         if ((getCreateUpdatePrescriptionMethod = PrescriptionServiceGrpc.getCreateUpdatePrescriptionMethod) == null) {
           PrescriptionServiceGrpc.getCreateUpdatePrescriptionMethod = getCreateUpdatePrescriptionMethod =
-              io.grpc.MethodDescriptor.<zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest.getDefaultInstance()))
+                  zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.getDefaultInstance()))
+                  zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance()))
               .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("CreateUpdatePrescription"))
               .build();
         }
@@ -161,8 +161,8 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public void createUpdatePrescription(zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest request,
-        io.grpc.stub.StreamObserver<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> responseObserver) {
+    public void createUpdatePrescription(zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request,
+        io.grpc.stub.StreamObserver<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePrescriptionMethod(), responseObserver);
     }
 
@@ -192,8 +192,8 @@ public final class PrescriptionServiceGrpc {
             getCreateUpdatePrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest,
-                zeus.prescription.PrescriptionOuterClass.PrescriptionResponse>(
+                zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo,
+                zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>(
                   this, METHODID_CREATE_UPDATE_PRESCRIPTION)))
           .addMethod(
             getGetPrescriptionMethod(),
@@ -232,8 +232,8 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public void createUpdatePrescription(zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest request,
-        io.grpc.stub.StreamObserver<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> responseObserver) {
+    public void createUpdatePrescription(zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request,
+        io.grpc.stub.StreamObserver<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdatePrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
@@ -280,7 +280,7 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse createUpdatePrescription(zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest request) {
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo createUpdatePrescription(zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdatePrescriptionMethod(), getCallOptions(), request);
     }
@@ -325,8 +325,8 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> createUpdatePrescription(
-        zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> createUpdatePrescription(
+        zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdatePrescriptionMethod(), getCallOptions()), request);
     }
@@ -376,8 +376,8 @@ public final class PrescriptionServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE_UPDATE_PRESCRIPTION:
-          serviceImpl.createUpdatePrescription((zeus.prescription.PrescriptionOuterClass.CreateUpdatePrescriptionRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse>) responseObserver);
+          serviceImpl.createUpdatePrescription((zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo) request,
+              (io.grpc.stub.StreamObserver<zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>) responseObserver);
           break;
         case METHODID_GET_PRESCRIPTION:
           serviceImpl.getPrescription((zeus.prescription.PrescriptionOuterClass.GetPrescriptionRequest) request,
