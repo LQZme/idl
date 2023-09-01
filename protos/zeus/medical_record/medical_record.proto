@@ -8,7 +8,7 @@ option java_outer_classname = "MedicalRecordOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "validate/validate.proto";
-import "prescription/prescription.proto";
+import "protos/zeus/prescription/prescription.proto";
 
 service MedicalRecordService {
   // 新建病历
@@ -92,5 +92,5 @@ message MedicalRecord {
 
 message UpdateMedicalRecordRequest {
   MedicalRecord medical_record = 1; // 病历基础信息
-  repeated prescription.CreateUpdatePrescriptionRequest prescriptions = 2; // 处方
+  repeated prescription.CreateUpdatePrescriptionRequest prescriptions = 2; // 处方列表
 }
