@@ -102,7 +102,7 @@ func local_request_MedicalRecordService_GetMedicalRecordList_0(ctx context.Conte
 }
 
 func request_MedicalRecordService_UpdateMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MedicalRecord
+	var protoReq UpdateMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -136,7 +136,7 @@ func request_MedicalRecordService_UpdateMedicalRecord_0(ctx context.Context, mar
 }
 
 func local_request_MedicalRecordService_UpdateMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MedicalRecord
+	var protoReq UpdateMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

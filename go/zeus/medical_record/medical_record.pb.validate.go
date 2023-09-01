@@ -173,9 +173,9 @@ func (m *GetMedicalRecordListRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
-	// no validation rules for Name
+	// no validation rules for Filter
 
-	// no validation rules for Phone
+	// no validation rules for Status
 
 	// no validation rules for StartTime
 
@@ -646,3 +646,336 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MedicalRecordValidationError{}
+
+// Validate checks the field values on UpdateMedicalRecordRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateMedicalRecordRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateMedicalRecordRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateMedicalRecordRequestMultiError, or nil if none found.
+func (m *UpdateMedicalRecordRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateMedicalRecordRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	if all {
+		switch v := interface{}(m.GetMedicalRecord()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UpdateMedicalRecordRequestValidationError{
+					field:  "MedicalRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UpdateMedicalRecordRequestValidationError{
+					field:  "MedicalRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetMedicalRecord()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UpdateMedicalRecordRequestValidationError{
+				field:  "MedicalRecord",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	for idx, item := range m.GetPrescriptions() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, UpdateMedicalRecordRequestValidationError{
+						field:  fmt.Sprintf("Prescriptions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, UpdateMedicalRecordRequestValidationError{
+						field:  fmt.Sprintf("Prescriptions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return UpdateMedicalRecordRequestValidationError{
+					field:  fmt.Sprintf("Prescriptions[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return UpdateMedicalRecordRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateMedicalRecordRequestMultiError is an error wrapping multiple
+// validation errors returned by UpdateMedicalRecordRequest.ValidateAll() if
+// the designated constraints aren't met.
+type UpdateMedicalRecordRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateMedicalRecordRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateMedicalRecordRequestMultiError) AllErrors() []error { return m }
+
+// UpdateMedicalRecordRequestValidationError is the validation error returned
+// by UpdateMedicalRecordRequest.Validate if the designated constraints aren't met.
+type UpdateMedicalRecordRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateMedicalRecordRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateMedicalRecordRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateMedicalRecordRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateMedicalRecordRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateMedicalRecordRequestValidationError) ErrorName() string {
+	return "UpdateMedicalRecordRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateMedicalRecordRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateMedicalRecordRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateMedicalRecordRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateMedicalRecordRequestValidationError{}
+
+// Validate checks the field values on UpdateMedicalRecordResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateMedicalRecordResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateMedicalRecordResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateMedicalRecordResponseMultiError, or nil if none found.
+func (m *UpdateMedicalRecordResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateMedicalRecordResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetMedicalRecord()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UpdateMedicalRecordResponseValidationError{
+					field:  "MedicalRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UpdateMedicalRecordResponseValidationError{
+					field:  "MedicalRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetMedicalRecord()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UpdateMedicalRecordResponseValidationError{
+				field:  "MedicalRecord",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	for idx, item := range m.GetPrescriptions() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, UpdateMedicalRecordResponseValidationError{
+						field:  fmt.Sprintf("Prescriptions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, UpdateMedicalRecordResponseValidationError{
+						field:  fmt.Sprintf("Prescriptions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return UpdateMedicalRecordResponseValidationError{
+					field:  fmt.Sprintf("Prescriptions[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return UpdateMedicalRecordResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateMedicalRecordResponseMultiError is an error wrapping multiple
+// validation errors returned by UpdateMedicalRecordResponse.ValidateAll() if
+// the designated constraints aren't met.
+type UpdateMedicalRecordResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateMedicalRecordResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateMedicalRecordResponseMultiError) AllErrors() []error { return m }
+
+// UpdateMedicalRecordResponseValidationError is the validation error returned
+// by UpdateMedicalRecordResponse.Validate if the designated constraints
+// aren't met.
+type UpdateMedicalRecordResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateMedicalRecordResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateMedicalRecordResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateMedicalRecordResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateMedicalRecordResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateMedicalRecordResponseValidationError) ErrorName() string {
+	return "UpdateMedicalRecordResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateMedicalRecordResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateMedicalRecordResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateMedicalRecordResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateMedicalRecordResponseValidationError{}
