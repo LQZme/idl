@@ -14,6 +14,1633 @@ public final class MedicalRecordOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface GetMedicalRecordRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.medical_record.GetMedicalRecordRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+  }
+  /**
+   * Protobuf type {@code zeus.medical_record.GetMedicalRecordRequest}
+   */
+  public static final class GetMedicalRecordRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.medical_record.GetMedicalRecordRequest)
+      GetMedicalRecordRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetMedicalRecordRequest.newBuilder() to construct.
+    private GetMedicalRecordRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetMedicalRecordRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetMedicalRecordRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest.class, zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest)) {
+        return super.equals(obj);
+      }
+      zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest other = (zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.medical_record.GetMedicalRecordRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.medical_record.GetMedicalRecordRequest)
+        zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest.class, zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest.Builder.class);
+      }
+
+      // Construct using zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest getDefaultInstanceForType() {
+        return zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest build() {
+        zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest buildPartial() {
+        zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest result = new zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest) {
+          return mergeFrom((zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest other) {
+        if (other == zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.medical_record.GetMedicalRecordRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.medical_record.GetMedicalRecordRequest)
+    private static final zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest();
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetMedicalRecordRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetMedicalRecordRequest>() {
+      @java.lang.Override
+      public GetMedicalRecordRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetMedicalRecordRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetMedicalRecordRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetMedicalRecordResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.medical_record.GetMedicalRecordResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 病历基础信息
+     * </pre>
+     *
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+     * @return Whether the medicalRecord field is set.
+     */
+    boolean hasMedicalRecord();
+    /**
+     * <pre>
+     * 病历基础信息
+     * </pre>
+     *
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+     * @return The medicalRecord.
+     */
+    zeus.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord();
+    /**
+     * <pre>
+     * 病历基础信息
+     * </pre>
+     *
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+     */
+    zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder();
+
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> 
+        getPrescriptionsList();
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index);
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    int getPrescriptionsCount();
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+        getPrescriptionsOrBuilderList();
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code zeus.medical_record.GetMedicalRecordResponse}
+   */
+  public static final class GetMedicalRecordResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.medical_record.GetMedicalRecordResponse)
+      GetMedicalRecordResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetMedicalRecordResponse.newBuilder() to construct.
+    private GetMedicalRecordResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetMedicalRecordResponse() {
+      prescriptions_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetMedicalRecordResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.class, zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.Builder.class);
+    }
+
+    public static final int MEDICAL_RECORD_FIELD_NUMBER = 1;
+    private zeus.medical_record.MedicalRecordOuterClass.MedicalRecord medicalRecord_;
+    /**
+     * <pre>
+     * 病历基础信息
+     * </pre>
+     *
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+     * @return Whether the medicalRecord field is set.
+     */
+    @java.lang.Override
+    public boolean hasMedicalRecord() {
+      return medicalRecord_ != null;
+    }
+    /**
+     * <pre>
+     * 病历基础信息
+     * </pre>
+     *
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+     * @return The medicalRecord.
+     */
+    @java.lang.Override
+    public zeus.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord() {
+      return medicalRecord_ == null ? zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+    }
+    /**
+     * <pre>
+     * 病历基础信息
+     * </pre>
+     *
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+     */
+    @java.lang.Override
+    public zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder() {
+      return medicalRecord_ == null ? zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+    }
+
+    public static final int PRESCRIPTIONS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> prescriptions_;
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getPrescriptionsList() {
+      return prescriptions_;
+    }
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+        getPrescriptionsOrBuilderList() {
+      return prescriptions_;
+    }
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    @java.lang.Override
+    public int getPrescriptionsCount() {
+      return prescriptions_.size();
+    }
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index) {
+      return prescriptions_.get(index);
+    }
+    /**
+     * <pre>
+     * 处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+     */
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+        int index) {
+      return prescriptions_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (medicalRecord_ != null) {
+        output.writeMessage(1, getMedicalRecord());
+      }
+      for (int i = 0; i < prescriptions_.size(); i++) {
+        output.writeMessage(2, prescriptions_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (medicalRecord_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getMedicalRecord());
+      }
+      for (int i = 0; i < prescriptions_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, prescriptions_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse)) {
+        return super.equals(obj);
+      }
+      zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse other = (zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse) obj;
+
+      if (hasMedicalRecord() != other.hasMedicalRecord()) return false;
+      if (hasMedicalRecord()) {
+        if (!getMedicalRecord()
+            .equals(other.getMedicalRecord())) return false;
+      }
+      if (!getPrescriptionsList()
+          .equals(other.getPrescriptionsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasMedicalRecord()) {
+        hash = (37 * hash) + MEDICAL_RECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getMedicalRecord().hashCode();
+      }
+      if (getPrescriptionsCount() > 0) {
+        hash = (37 * hash) + PRESCRIPTIONS_FIELD_NUMBER;
+        hash = (53 * hash) + getPrescriptionsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.medical_record.GetMedicalRecordResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.medical_record.GetMedicalRecordResponse)
+        zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.class, zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.Builder.class);
+      }
+
+      // Construct using zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        medicalRecord_ = null;
+        if (medicalRecordBuilder_ != null) {
+          medicalRecordBuilder_.dispose();
+          medicalRecordBuilder_ = null;
+        }
+        if (prescriptionsBuilder_ == null) {
+          prescriptions_ = java.util.Collections.emptyList();
+        } else {
+          prescriptions_ = null;
+          prescriptionsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse getDefaultInstanceForType() {
+        return zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse build() {
+        zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse buildPartial() {
+        zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse result = new zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse result) {
+        if (prescriptionsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            prescriptions_ = java.util.Collections.unmodifiableList(prescriptions_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.prescriptions_ = prescriptions_;
+        } else {
+          result.prescriptions_ = prescriptionsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.medicalRecord_ = medicalRecordBuilder_ == null
+              ? medicalRecord_
+              : medicalRecordBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse) {
+          return mergeFrom((zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse other) {
+        if (other == zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse.getDefaultInstance()) return this;
+        if (other.hasMedicalRecord()) {
+          mergeMedicalRecord(other.getMedicalRecord());
+        }
+        if (prescriptionsBuilder_ == null) {
+          if (!other.prescriptions_.isEmpty()) {
+            if (prescriptions_.isEmpty()) {
+              prescriptions_ = other.prescriptions_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensurePrescriptionsIsMutable();
+              prescriptions_.addAll(other.prescriptions_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.prescriptions_.isEmpty()) {
+            if (prescriptionsBuilder_.isEmpty()) {
+              prescriptionsBuilder_.dispose();
+              prescriptionsBuilder_ = null;
+              prescriptions_ = other.prescriptions_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              prescriptionsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPrescriptionsFieldBuilder() : null;
+            } else {
+              prescriptionsBuilder_.addAllMessages(other.prescriptions_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getMedicalRecordFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                zeus.prescription.PrescriptionOuterClass.PrescriptionResponse m =
+                    input.readMessage(
+                        zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.parser(),
+                        extensionRegistry);
+                if (prescriptionsBuilder_ == null) {
+                  ensurePrescriptionsIsMutable();
+                  prescriptions_.add(m);
+                } else {
+                  prescriptionsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private zeus.medical_record.MedicalRecordOuterClass.MedicalRecord medicalRecord_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.medical_record.MedicalRecordOuterClass.MedicalRecord, zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder> medicalRecordBuilder_;
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       * @return Whether the medicalRecord field is set.
+       */
+      public boolean hasMedicalRecord() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       * @return The medicalRecord.
+       */
+      public zeus.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord() {
+        if (medicalRecordBuilder_ == null) {
+          return medicalRecord_ == null ? zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+        } else {
+          return medicalRecordBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       */
+      public Builder setMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.MedicalRecord value) {
+        if (medicalRecordBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          medicalRecord_ = value;
+        } else {
+          medicalRecordBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       */
+      public Builder setMedicalRecord(
+          zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder builderForValue) {
+        if (medicalRecordBuilder_ == null) {
+          medicalRecord_ = builderForValue.build();
+        } else {
+          medicalRecordBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       */
+      public Builder mergeMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.MedicalRecord value) {
+        if (medicalRecordBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            medicalRecord_ != null &&
+            medicalRecord_ != zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()) {
+            getMedicalRecordBuilder().mergeFrom(value);
+          } else {
+            medicalRecord_ = value;
+          }
+        } else {
+          medicalRecordBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       */
+      public Builder clearMedicalRecord() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        medicalRecord_ = null;
+        if (medicalRecordBuilder_ != null) {
+          medicalRecordBuilder_.dispose();
+          medicalRecordBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       */
+      public zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder getMedicalRecordBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getMedicalRecordFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       */
+      public zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder() {
+        if (medicalRecordBuilder_ != null) {
+          return medicalRecordBuilder_.getMessageOrBuilder();
+        } else {
+          return medicalRecord_ == null ?
+              zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+        }
+      }
+      /**
+       * <pre>
+       * 病历基础信息
+       * </pre>
+       *
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.medical_record.MedicalRecordOuterClass.MedicalRecord, zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder> 
+          getMedicalRecordFieldBuilder() {
+        if (medicalRecordBuilder_ == null) {
+          medicalRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              zeus.medical_record.MedicalRecordOuterClass.MedicalRecord, zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder>(
+                  getMedicalRecord(),
+                  getParentForChildren(),
+                  isClean());
+          medicalRecord_ = null;
+        }
+        return medicalRecordBuilder_;
+      }
+
+      private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> prescriptions_ =
+        java.util.Collections.emptyList();
+      private void ensurePrescriptionsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          prescriptions_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse>(prescriptions_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> prescriptionsBuilder_;
+
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> getPrescriptionsList() {
+        if (prescriptionsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(prescriptions_);
+        } else {
+          return prescriptionsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public int getPrescriptionsCount() {
+        if (prescriptionsBuilder_ == null) {
+          return prescriptions_.size();
+        } else {
+          return prescriptionsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse getPrescriptions(int index) {
+        if (prescriptionsBuilder_ == null) {
+          return prescriptions_.get(index);
+        } else {
+          return prescriptionsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder setPrescriptions(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+        if (prescriptionsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePrescriptionsIsMutable();
+          prescriptions_.set(index, value);
+          onChanged();
+        } else {
+          prescriptionsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder setPrescriptions(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+        if (prescriptionsBuilder_ == null) {
+          ensurePrescriptionsIsMutable();
+          prescriptions_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          prescriptionsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder addPrescriptions(zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+        if (prescriptionsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePrescriptionsIsMutable();
+          prescriptions_.add(value);
+          onChanged();
+        } else {
+          prescriptionsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder addPrescriptions(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse value) {
+        if (prescriptionsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePrescriptionsIsMutable();
+          prescriptions_.add(index, value);
+          onChanged();
+        } else {
+          prescriptionsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder addPrescriptions(
+          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+        if (prescriptionsBuilder_ == null) {
+          ensurePrescriptionsIsMutable();
+          prescriptions_.add(builderForValue.build());
+          onChanged();
+        } else {
+          prescriptionsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder addPrescriptions(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder builderForValue) {
+        if (prescriptionsBuilder_ == null) {
+          ensurePrescriptionsIsMutable();
+          prescriptions_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          prescriptionsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder addAllPrescriptions(
+          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponse> values) {
+        if (prescriptionsBuilder_ == null) {
+          ensurePrescriptionsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, prescriptions_);
+          onChanged();
+        } else {
+          prescriptionsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder clearPrescriptions() {
+        if (prescriptionsBuilder_ == null) {
+          prescriptions_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          prescriptionsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public Builder removePrescriptions(int index) {
+        if (prescriptionsBuilder_ == null) {
+          ensurePrescriptionsIsMutable();
+          prescriptions_.remove(index);
+          onChanged();
+        } else {
+          prescriptionsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder getPrescriptionsBuilder(
+          int index) {
+        return getPrescriptionsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder getPrescriptionsOrBuilder(
+          int index) {
+        if (prescriptionsBuilder_ == null) {
+          return prescriptions_.get(index);  } else {
+          return prescriptionsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+           getPrescriptionsOrBuilderList() {
+        if (prescriptionsBuilder_ != null) {
+          return prescriptionsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(prescriptions_);
+        }
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder addPrescriptionsBuilder() {
+        return getPrescriptionsFieldBuilder().addBuilder(
+            zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder addPrescriptionsBuilder(
+          int index) {
+        return getPrescriptionsFieldBuilder().addBuilder(
+            index, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionResponse prescriptions = 2;</code>
+       */
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder> 
+           getPrescriptionsBuilderList() {
+        return getPrescriptionsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder> 
+          getPrescriptionsFieldBuilder() {
+        if (prescriptionsBuilder_ == null) {
+          prescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              zeus.prescription.PrescriptionOuterClass.PrescriptionResponse, zeus.prescription.PrescriptionOuterClass.PrescriptionResponse.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionResponseOrBuilder>(
+                  prescriptions_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          prescriptions_ = null;
+        }
+        return prescriptionsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.medical_record.GetMedicalRecordResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.medical_record.GetMedicalRecordResponse)
+    private static final zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse();
+    }
+
+    public static zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetMedicalRecordResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetMedicalRecordResponse>() {
+      @java.lang.Override
+      public GetMedicalRecordResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetMedicalRecordResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetMedicalRecordResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface CreateMedicalRecordRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:zeus.medical_record.CreateMedicalRecordRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -10050,6 +11677,16 @@ public final class MedicalRecordOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_medical_record_GetMedicalRecordRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_medical_record_GetMedicalRecordResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -10097,56 +11734,64 @@ public final class MedicalRecordOuterClass {
       "to\022\023zeus.medical_record\032\033google/protobuf" +
       "/empty.proto\032\034google/api/annotations.pro" +
       "to\032\027validate/validate.proto\032$zeus/prescr" +
-      "iption/prescription.proto\"k\n\032CreateMedic" +
-      "alRecordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030" +
-      "\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016" +
-      "\n\006doctor\030\005 \001(\t\"\204\001\n\033GetMedicalRecordListR" +
-      "equest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022" +
-      "\016\n\006filter\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart" +
-      "_time\030\005 \001(\t\022\020\n\010end_time\030\006 \001(\t\"`\n\034GetMedi" +
-      "calRecordListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005" +
-      "items\030\002 \003(\0132\".zeus.medical_record.Medica" +
-      "lRecord\"(\n\032DeleteMedicalRecordRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"\350\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022" +
-      "\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthda" +
-      "y\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027" +
-      "\n\017chief_complaint\030\006 \001(\t\022\037\n\027current_medic" +
-      "al_history\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027" +
-      "\n\017pulse_condition\030\t \001(\t\022\024\n\014tongue_image\030" +
-      "\n \001(\t\022\026\n\016blood_pressure\030\013 \001(\003\022\024\n\014blood_o" +
-      "xygen\030\014 \001(\003\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physi" +
-      "cal_examination\030\016 \001(\t\022\"\n\032western_medicin" +
-      "e_diagnosis\030\017 \001(\t\022\"\n\032chinese_medicine_di" +
-      "agnosis\030\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022" +
-      "therapeutic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023" +
-      " \001(\t\022\016\n\006status\030\024 \001(\003\"\257\001\n\032UpdateMedicalRe" +
-      "cordRequest\022\n\n\002id\030\003 \001(\003\022:\n\016medical_recor" +
-      "d\030\001 \001(\0132\".zeus.medical_record.MedicalRec" +
-      "ord\022I\n\rprescriptions\030\002 \003(\01322.zeus.prescr" +
-      "iption.CreateUpdatePrescriptionRequest\"\231" +
-      "\001\n\033UpdateMedicalRecordResponse\022:\n\016medica" +
-      "l_record\030\001 \001(\0132\".zeus.medical_record.Med" +
-      "icalRecord\022>\n\rprescriptions\030\002 \003(\0132\'.zeus" +
-      ".prescription.PrescriptionResponse2\361\004\n\024M" +
-      "edicalRecordService\022\216\001\n\023CreateMedicalRec" +
-      "ord\022/.zeus.medical_record.CreateMedicalR" +
-      "ecordRequest\032\".zeus.medical_record.Medic" +
-      "alRecord\"\"\202\323\344\223\002\034\"\027/v1/zeus/medical_recor" +
-      "d:\001*\022\234\001\n\024GetMedicalRecordList\0220.zeus.med" +
-      "ical_record.GetMedicalRecordListRequest\032" +
-      "1.zeus.medical_record.GetMedicalRecordLi" +
-      "stResponse\"\037\202\323\344\223\002\031\022\027/v1/zeus/medical_rec" +
-      "ord\022\241\001\n\023UpdateMedicalRecord\022/.zeus.medic" +
-      "al_record.UpdateMedicalRecordRequest\0320.z" +
-      "eus.medical_record.UpdateMedicalRecordRe" +
-      "sponse\"\'\202\323\344\223\002!\032\034/v1/zeus/medical_record/" +
-      "{id}:\001*\022\204\001\n\023DeleteMedicalRecord\022/.zeus.m" +
-      "edical_record.DeleteMedicalRecordRequest" +
-      "\032\026.google.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/ze" +
-      "us/medical_record/{id}Be\n\023zeus.medical_r" +
-      "ecordB\027MedicalRecordOuterClassZ5gitlab.y" +
-      "zygs.com/physician/idl/go/zeus/medical_r" +
-      "ecordb\006proto3"
+      "iption/prescription.proto\"%\n\027GetMedicalR" +
+      "ecordRequest\022\n\n\002id\030\001 \001(\003\"\226\001\n\030GetMedicalR" +
+      "ecordResponse\022:\n\016medical_record\030\001 \001(\0132\"." +
+      "zeus.medical_record.MedicalRecord\022>\n\rpre" +
+      "scriptions\030\002 \003(\0132\'.zeus.prescription.Pre" +
+      "scriptionResponse\"k\n\032CreateMedicalRecord" +
+      "Request\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n" +
+      "\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor" +
+      "\030\005 \001(\t\"\204\001\n\033GetMedicalRecordListRequest\022\014" +
+      "\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\016\n\006filte" +
+      "r\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart_time\030\005 " +
+      "\001(\t\022\020\n\010end_time\030\006 \001(\t\"`\n\034GetMedicalRecor" +
+      "dListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005items\030\002 " +
+      "\003(\0132\".zeus.medical_record.MedicalRecord\"" +
+      "(\n\032DeleteMedicalRecordRequest\022\n\n\002id\030\001 \001(" +
+      "\003\"\350\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\014\n\004name\030" +
+      "\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022" +
+      "\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027\n\017chief_" +
+      "complaint\030\006 \001(\t\022\037\n\027current_medical_histo" +
+      "ry\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pulse_" +
+      "condition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t\022\026\n" +
+      "\016blood_pressure\030\013 \001(\003\022\024\n\014blood_oxygen\030\014 " +
+      "\001(\003\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_exam" +
+      "ination\030\016 \001(\t\022\"\n\032western_medicine_diagno" +
+      "sis\030\017 \001(\t\022\"\n\032chinese_medicine_diagnosis\030" +
+      "\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022therapeu" +
+      "tic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006" +
+      "status\030\024 \001(\003\"\257\001\n\032UpdateMedicalRecordRequ" +
+      "est\022\n\n\002id\030\003 \001(\003\022:\n\016medical_record\030\001 \001(\0132" +
+      "\".zeus.medical_record.MedicalRecord\022I\n\rp" +
+      "rescriptions\030\002 \003(\01322.zeus.prescription.C" +
+      "reateUpdatePrescriptionRequest\"\231\001\n\033Updat" +
+      "eMedicalRecordResponse\022:\n\016medical_record" +
+      "\030\001 \001(\0132\".zeus.medical_record.MedicalReco" +
+      "rd\022>\n\rprescriptions\030\002 \003(\0132\'.zeus.prescri" +
+      "ption.PrescriptionResponse2\211\006\n\024MedicalRe" +
+      "cordService\022\216\001\n\023CreateMedicalRecord\022/.ze" +
+      "us.medical_record.CreateMedicalRecordReq" +
+      "uest\032\".zeus.medical_record.MedicalRecord" +
+      "\"\"\202\323\344\223\002\034\"\027/v1/zeus/medical_record:\001*\022\234\001\n" +
+      "\024GetMedicalRecordList\0220.zeus.medical_rec" +
+      "ord.GetMedicalRecordListRequest\0321.zeus.m" +
+      "edical_record.GetMedicalRecordListRespon" +
+      "se\"\037\202\323\344\223\002\031\022\027/v1/zeus/medical_record\022\241\001\n\023" +
+      "UpdateMedicalRecord\022/.zeus.medical_recor" +
+      "d.UpdateMedicalRecordRequest\0320.zeus.medi" +
+      "cal_record.UpdateMedicalRecordResponse\"\'" +
+      "\202\323\344\223\002!\032\034/v1/zeus/medical_record/{id}:\001*\022" +
+      "\204\001\n\023DeleteMedicalRecord\022/.zeus.medical_r" +
+      "ecord.DeleteMedicalRecordRequest\032\026.googl" +
+      "e.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/zeus/medic" +
+      "al_record/{id}\022\225\001\n\020GetMedicalRecord\022,.ze" +
+      "us.medical_record.GetMedicalRecordReques" +
+      "t\032-.zeus.medical_record.GetMedicalRecord" +
+      "Response\"$\202\323\344\223\002\036\022\034/v1/zeus/medical_recor" +
+      "d/{id}Be\n\023zeus.medical_recordB\027MedicalRe" +
+      "cordOuterClassZ5gitlab.yzygs.com/physici" +
+      "an/idl/go/zeus/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10156,44 +11801,56 @@ public final class MedicalRecordOuterClass {
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
           zeus.prescription.PrescriptionOuterClass.getDescriptor(),
         });
-    internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor =
+    internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_zeus_medical_record_GetMedicalRecordRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor,
+        new java.lang.String[] { "Id", });
+    internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_zeus_medical_record_GetMedicalRecordResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor,
+        new java.lang.String[] { "MedicalRecord", "Prescriptions", });
+    internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_medical_record_CreateMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor,
         new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "Doctor", });
     internal_static_zeus_medical_record_GetMedicalRecordListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_medical_record_GetMedicalRecordListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_GetMedicalRecordListRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "Filter", "Status", "StartTime", "EndTime", });
     internal_static_zeus_medical_record_GetMedicalRecordListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_medical_record_GetMedicalRecordListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_GetMedicalRecordListResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_zeus_medical_record_DeleteMedicalRecordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_zeus_medical_record_DeleteMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_DeleteMedicalRecordRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_zeus_medical_record_MedicalRecord_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_zeus_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_MedicalRecord_descriptor,
         new java.lang.String[] { "Id", "Name", "Gender", "Birthday", "Phone", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "BloodPressure", "BloodOxygen", "HeartRate", "PhysicalExamination", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", });
     internal_static_zeus_medical_record_UpdateMedicalRecordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_zeus_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_UpdateMedicalRecordRequest_descriptor,
         new java.lang.String[] { "Id", "MedicalRecord", "Prescriptions", });
     internal_static_zeus_medical_record_UpdateMedicalRecordResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_zeus_medical_record_UpdateMedicalRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_UpdateMedicalRecordResponse_descriptor,

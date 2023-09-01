@@ -2092,6 +2092,36 @@
 					"MedicalRecordService"
 				]
 			},
+			"get": {
+				"operationId": "MedicalRecordService_GetMedicalRecord",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取病历详情",
+				"tags": [
+					"MedicalRecordService"
+				]
+			},
 			"put": {
 				"operationId": "MedicalRecordService_UpdateMedicalRecord",
 				"parameters": [
@@ -11093,6 +11123,23 @@
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medical_recordGetMedicalRecordResponse": {
+			"properties": {
+				"medicalRecord": {
+					"$ref": "#/definitions/medical_recordMedicalRecord",
+					"title": "病历基础信息"
+				},
+				"prescriptions": {
+					"items": {
+						"$ref": "#/definitions/prescriptionPrescriptionResponse",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
 				}
 			},
 			"type": "object"

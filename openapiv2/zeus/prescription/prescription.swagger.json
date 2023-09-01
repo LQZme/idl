@@ -16,39 +16,6 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/prescription": {
-      "post": {
-        "summary": "新建或更新处方",
-        "operationId": "PrescriptionService_CreateUpdatePrescription",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/prescriptionPrescriptionResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/prescriptionCreateUpdatePrescriptionRequest"
-            }
-          }
-        ],
-        "tags": [
-          "PrescriptionService"
-        ]
-      }
-    },
     "/v1/zeus/prescription/{id}": {
       "delete": {
         "summary": "删除处方",
@@ -72,39 +39,6 @@
           {
             "name": "id",
             "description": "处方id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          }
-        ],
-        "tags": [
-          "PrescriptionService"
-        ]
-      }
-    },
-    "/v1/zeus/prescription/{medicalRecordId}": {
-      "get": {
-        "summary": "获取病历下的处方列表",
-        "operationId": "PrescriptionService_GetPrescription",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/prescriptionGetPrescriptionResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "medicalRecordId",
-            "description": "病历id",
             "in": "path",
             "required": true,
             "type": "string",
@@ -140,56 +74,6 @@
         }
       },
       "title": "数据中台药材信息"
-    },
-    "prescriptionCreateUpdatePrescriptionRequest": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medicalRecordId": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "prescriptionName": {
-          "type": "string",
-          "title": "处方名称"
-        },
-        "machiningType": {
-          "type": "string",
-          "format": "int64",
-          "title": "加工类型, 1无 2代煎 3打粉"
-        },
-        "dosageTotal": {
-          "type": "string",
-          "format": "int64",
-          "title": "总剂数"
-        },
-        "dailyDosage": {
-          "type": "string",
-          "format": "int64",
-          "title": "每日剂数"
-        },
-        "dailyFrequency": {
-          "type": "string",
-          "format": "int64",
-          "title": "分几次服用"
-        },
-        "desc": {
-          "type": "string",
-          "title": "处方说明"
-        },
-        "drugs": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/prescriptionCenterDrugInfo"
-          },
-          "title": "数据中台药材信息列表"
-        }
-      }
     },
     "prescriptionDrugInfo": {
       "type": "object",

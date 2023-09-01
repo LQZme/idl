@@ -116,6 +116,36 @@
       }
     },
     "/v1/zeus/medical_record/{id}": {
+      "get": {
+        "summary": "获取病历详情",
+        "operationId": "MedicalRecordService_GetMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      },
       "delete": {
         "summary": "删除病历",
         "operationId": "MedicalRecordService_DeleteMedicalRecord",
@@ -245,6 +275,23 @@
             "$ref": "#/definitions/medical_recordMedicalRecord"
           },
           "title": "病历列表"
+        }
+      }
+    },
+    "medical_recordGetMedicalRecordResponse": {
+      "type": "object",
+      "properties": {
+        "medicalRecord": {
+          "$ref": "#/definitions/medical_recordMedicalRecord",
+          "title": "病历基础信息"
+        },
+        "prescriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionPrescriptionResponse"
+          },
+          "title": "处方列表"
         }
       }
     },

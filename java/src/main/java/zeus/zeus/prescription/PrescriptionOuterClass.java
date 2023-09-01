@@ -10878,21 +10878,19 @@ public final class PrescriptionOuterClass {
       "\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022" +
       "\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_total\030" +
       "\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_fre" +
-      "quency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t2\317\003\n\023Prescript" +
-      "ionService\022\231\001\n\030CreateUpdatePrescription\022" +
-      "2.zeus.prescription.CreateUpdatePrescrip" +
-      "tionRequest\032\'.zeus.prescription.Prescrip" +
-      "tionResponse\" \202\323\344\223\002\032\"\025/v1/zeus/prescript" +
-      "ion:\001*\022\233\001\n\017GetPrescription\022).zeus.prescr" +
-      "iption.GetPrescriptionRequest\032*.zeus.pre" +
-      "scription.GetPrescriptionResponse\"1\202\323\344\223\002" +
-      "+\022)/v1/zeus/prescription/{medical_record" +
-      "_id}\022~\n\022DeletePrescription\022,.zeus.prescr" +
-      "iption.DeletePrescriptionRequest\032\026.googl" +
-      "e.protobuf.Empty\"\"\202\323\344\223\002\034*\032/v1/zeus/presc" +
-      "ription/{id}B`\n\021zeus.prescriptionB\026Presc" +
-      "riptionOuterClassZ3gitlab.yzygs.com/phys" +
-      "ician/idl/go/zeus/prescriptionb\006proto3"
+      "quency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t2\374\002\n\023Prescript" +
+      "ionService\022y\n\030CreateUpdatePrescription\0222" +
+      ".zeus.prescription.CreateUpdatePrescript" +
+      "ionRequest\032\'.zeus.prescription.Prescript" +
+      "ionResponse\"\000\022j\n\017GetPrescription\022).zeus." +
+      "prescription.GetPrescriptionRequest\032*.ze" +
+      "us.prescription.GetPrescriptionResponse\"" +
+      "\000\022~\n\022DeletePrescription\022,.zeus.prescript" +
+      "ion.DeletePrescriptionRequest\032\026.google.p" +
+      "rotobuf.Empty\"\"\202\323\344\223\002\034*\032/v1/zeus/prescrip" +
+      "tion/{id}B`\n\021zeus.prescriptionB\026Prescrip" +
+      "tionOuterClassZ3gitlab.yzygs.com/physici" +
+      "an/idl/go/zeus/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
