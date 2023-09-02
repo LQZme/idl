@@ -11498,10 +11498,10 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+						"$ref": "#/definitions/prescriptionPrescriptionCollect",
 						"type": "object"
 					},
-					"title": "处方列表",
+					"title": "收藏处方列表",
 					"type": "array"
 				}
 			},
@@ -11573,6 +11573,56 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"prescriptionPrescriptionCollect": {
+			"properties": {
+				"createTime": {
+					"title": "收藏时间",
+					"type": "string"
+				},
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（邮箱/id/...）",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugInfo": {
+					"title": "药材信息",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"title": "处方收藏表",
 			"type": "object"
 		},
 		"prescriptionPrescriptionResponse": {

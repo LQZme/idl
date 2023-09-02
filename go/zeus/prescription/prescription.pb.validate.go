@@ -900,7 +900,19 @@ func (m *PrescriptionCollect) validate(all bool) error {
 
 	// no validation rules for Doctor
 
-	// no validation rules for PrescriptionId
+	// no validation rules for Name
+
+	// no validation rules for MachiningType
+
+	// no validation rules for DosageTotal
+
+	// no validation rules for DailyDosage
+
+	// no validation rules for DailyFrequency
+
+	// no validation rules for Desc
+
+	// no validation rules for DrugInfo
 
 	// no validation rules for CreateTime
 
