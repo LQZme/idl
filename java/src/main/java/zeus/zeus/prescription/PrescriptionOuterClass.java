@@ -6706,16 +6706,6 @@ public final class PrescriptionOuterClass {
      */
     com.google.protobuf.ByteString
         getDescBytes();
-
-    /**
-     * <pre>
-     * 是否收藏， 1收藏 -1未收藏
-     * </pre>
-     *
-     * <code>int64 collected = 9;</code>
-     * @return The collected.
-     */
-    long getCollected();
   }
   /**
    * <pre>
@@ -6938,21 +6928,6 @@ public final class PrescriptionOuterClass {
       }
     }
 
-    public static final int COLLECTED_FIELD_NUMBER = 9;
-    private long collected_ = 0L;
-    /**
-     * <pre>
-     * 是否收藏， 1收藏 -1未收藏
-     * </pre>
-     *
-     * <code>int64 collected = 9;</code>
-     * @return The collected.
-     */
-    @java.lang.Override
-    public long getCollected() {
-      return collected_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6990,9 +6965,6 @@ public final class PrescriptionOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, desc_);
-      }
-      if (collected_ != 0L) {
-        output.writeInt64(9, collected_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7033,10 +7005,6 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, desc_);
       }
-      if (collected_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(9, collected_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7068,8 +7036,6 @@ public final class PrescriptionOuterClass {
           != other.getDailyFrequency()) return false;
       if (!getDesc()
           .equals(other.getDesc())) return false;
-      if (getCollected()
-          != other.getCollected()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7103,9 +7069,6 @@ public final class PrescriptionOuterClass {
           getDailyFrequency());
       hash = (37 * hash) + DESC_FIELD_NUMBER;
       hash = (53 * hash) + getDesc().hashCode();
-      hash = (37 * hash) + COLLECTED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCollected());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7249,7 +7212,6 @@ public final class PrescriptionOuterClass {
         dailyDosage_ = 0L;
         dailyFrequency_ = 0L;
         desc_ = "";
-        collected_ = 0L;
         return this;
       }
 
@@ -7306,9 +7268,6 @@ public final class PrescriptionOuterClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.desc_ = desc_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.collected_ = collected_;
         }
       }
 
@@ -7384,9 +7343,6 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.getCollected() != 0L) {
-          setCollected(other.getCollected());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7453,11 +7409,6 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
-              case 72: {
-                collected_ = input.readInt64();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7907,50 +7858,6 @@ public final class PrescriptionOuterClass {
         checkByteStringIsUtf8(value);
         desc_ = value;
         bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-
-      private long collected_ ;
-      /**
-       * <pre>
-       * 是否收藏， 1收藏 -1未收藏
-       * </pre>
-       *
-       * <code>int64 collected = 9;</code>
-       * @return The collected.
-       */
-      @java.lang.Override
-      public long getCollected() {
-        return collected_;
-      }
-      /**
-       * <pre>
-       * 是否收藏， 1收藏 -1未收藏
-       * </pre>
-       *
-       * <code>int64 collected = 9;</code>
-       * @param value The collected to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCollected(long value) {
-
-        collected_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 是否收藏， 1收藏 -1未收藏
-       * </pre>
-       *
-       * <code>int64 collected = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCollected() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        collected_ = 0L;
         onChanged();
         return this;
       }
@@ -12044,42 +11951,42 @@ public final class PrescriptionOuterClass {
       "Request\022\n\n\002id\030\001 \001(\003\"p\n\004Herb\022\n\n\002id\030\005 \001(\003\022" +
       "\026\n\016center_drug_id\030\001 \001(\t\022\030\n\020center_drug_n" +
       "ame\030\002 \001(\t\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\rhis_dr" +
-      "ug_name\030\004 \001(\t\"\301\001\n\014Prescription\022\n\n\002id\030\001 \001" +
+      "ug_name\030\004 \001(\t\"\256\001\n\014Prescription\022\n\n\002id\030\001 \001" +
       "(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 " +
       "\001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_to" +
       "tal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily" +
-      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\021\n\tcollec" +
-      "ted\030\t \001(\003\"\322\001\n\023PrescriptionCollect\022\n\n\002id\030" +
-      "\001 \001(\003\022\016\n\006doctor\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016m" +
-      "achining_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(" +
-      "\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequen" +
-      "cy\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\021\n\tdrug_info\030\t \001(" +
-      "\t\022\023\n\013create_time\030\n \001(\t\"8\n\032CollectPrescri" +
-      "ptionRequest\022\016\n\006doctor\030\001 \001(\t\022\n\n\002id\030\002 \001(\003" +
-      "\"1\n\037GetCollectedPrescriptionRequest\022\016\n\006d" +
-      "octor\030\001 \001(\t\"Y\n GetCollectedPrescriptionR" +
-      "esponse\0225\n\005items\030\001 \003(\0132&.zeus.prescripti" +
-      "on.PrescriptionCollect2\275\005\n\023PrescriptionS" +
-      "ervice\022~\n\030CreateUpdatePrescription\022/.zeu" +
-      "s.prescription.PrescriptionBasicAndDrugI" +
-      "nfo\032/.zeus.prescription.PrescriptionBasi" +
-      "cAndDrugInfo\"\000\022j\n\017GetPrescription\022).zeus" +
-      ".prescription.GetPrescriptionRequest\032*.z" +
-      "eus.prescription.GetPrescriptionResponse" +
-      "\"\000\022~\n\022DeletePrescription\022,.zeus.prescrip" +
-      "tion.DeletePrescriptionRequest\032\026.google." +
-      "protobuf.Empty\"\"\202\323\344\223\002\034*\032/v1/zeus/prescri" +
-      "ption/{id}\022\212\001\n\023CollectPrescription\022-.zeu" +
-      "s.prescription.CollectPrescriptionReques" +
-      "t\032\026.google.protobuf.Empty\",\202\323\344\223\002&\"$/v1/z" +
-      "eus/prescription/collected/{id}\022\254\001\n\030GetC" +
-      "ollectedPrescription\0222.zeus.prescription" +
-      ".GetCollectedPrescriptionRequest\0323.zeus." +
-      "prescription.GetCollectedPrescriptionRes" +
-      "ponse\"\'\202\323\344\223\002!\022\037/v1/zeus/prescription/col" +
-      "lectedB`\n\021zeus.prescriptionB\026Prescriptio" +
-      "nOuterClassZ3gitlab.yzygs.com/physician/" +
-      "idl/go/zeus/prescriptionb\006proto3"
+      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\"\322\001\n\023Presc" +
+      "riptionCollect\022\n\n\002id\030\001 \001(\003\022\016\n\006doctor\030\002 \001" +
+      "(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003" +
+      "\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006" +
+      " \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 " +
+      "\001(\t\022\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time\030\n " +
+      "\001(\t\"8\n\032CollectPrescriptionRequest\022\016\n\006doc" +
+      "tor\030\001 \001(\t\022\n\n\002id\030\002 \001(\003\"1\n\037GetCollectedPre" +
+      "scriptionRequest\022\016\n\006doctor\030\001 \001(\t\"Y\n GetC" +
+      "ollectedPrescriptionResponse\0225\n\005items\030\001 " +
+      "\003(\0132&.zeus.prescription.PrescriptionColl" +
+      "ect2\275\005\n\023PrescriptionService\022~\n\030CreateUpd" +
+      "atePrescription\022/.zeus.prescription.Pres" +
+      "criptionBasicAndDrugInfo\032/.zeus.prescrip" +
+      "tion.PrescriptionBasicAndDrugInfo\"\000\022j\n\017G" +
+      "etPrescription\022).zeus.prescription.GetPr" +
+      "escriptionRequest\032*.zeus.prescription.Ge" +
+      "tPrescriptionResponse\"\000\022~\n\022DeletePrescri" +
+      "ption\022,.zeus.prescription.DeletePrescrip" +
+      "tionRequest\032\026.google.protobuf.Empty\"\"\202\323\344" +
+      "\223\002\034*\032/v1/zeus/prescription/{id}\022\212\001\n\023Coll" +
+      "ectPrescription\022-.zeus.prescription.Coll" +
+      "ectPrescriptionRequest\032\026.google.protobuf" +
+      ".Empty\",\202\323\344\223\002&\"$/v1/zeus/prescription/co" +
+      "llected/{id}\022\254\001\n\030GetCollectedPrescriptio" +
+      "n\0222.zeus.prescription.GetCollectedPrescr" +
+      "iptionRequest\0323.zeus.prescription.GetCol" +
+      "lectedPrescriptionResponse\"\'\202\323\344\223\002!\022\037/v1/" +
+      "zeus/prescription/collectedB`\n\021zeus.pres" +
+      "criptionB\026PrescriptionOuterClassZ3gitlab" +
+      ".yzygs.com/physician/idl/go/zeus/prescri" +
+      "ptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12129,7 +12036,7 @@ public final class PrescriptionOuterClass {
     internal_static_zeus_prescription_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_prescription_Prescription_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "Collected", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", });
     internal_static_zeus_prescription_PrescriptionCollect_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_zeus_prescription_PrescriptionCollect_fieldAccessorTable = new
