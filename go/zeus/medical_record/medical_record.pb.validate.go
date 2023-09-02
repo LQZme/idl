@@ -838,6 +838,8 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for Age
+
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)
 	}

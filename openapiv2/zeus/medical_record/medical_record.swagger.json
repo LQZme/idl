@@ -387,6 +387,11 @@
           "type": "string",
           "format": "int64",
           "title": "状态, 1待诊 2接诊中 3已完成"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
         }
       },
       "title": "病历"

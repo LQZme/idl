@@ -29,6 +29,10 @@ type PrescriptionServiceClient interface {
 	GetPrescription(ctx context.Context, in *GetPrescriptionRequest, opts ...grpc.CallOption) (*GetPrescriptionResponse, error)
 	// 删除处方
 	DeletePrescription(ctx context.Context, in *DeletePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 收藏处方
+	CollectPrescription(ctx context.Context, in *CollectPrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取已收藏的处方
+	GetCollectedPrescription(ctx context.Context, in *GetCollectedPrescriptionRequest, opts ...grpc.CallOption) (*GetCollectedPrescriptionResponse, error)
 }
 
 type prescriptionServiceClient struct {
@@ -66,6 +70,24 @@ func (c *prescriptionServiceClient) DeletePrescription(ctx context.Context, in *
 	return out, nil
 }
 
+func (c *prescriptionServiceClient) CollectPrescription(ctx context.Context, in *CollectPrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.prescription.PrescriptionService/CollectPrescription", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *prescriptionServiceClient) GetCollectedPrescription(ctx context.Context, in *GetCollectedPrescriptionRequest, opts ...grpc.CallOption) (*GetCollectedPrescriptionResponse, error) {
+	out := new(GetCollectedPrescriptionResponse)
+	err := c.cc.Invoke(ctx, "/zeus.prescription.PrescriptionService/GetCollectedPrescription", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PrescriptionServiceServer is the server API for PrescriptionService service.
 // All implementations must embed UnimplementedPrescriptionServiceServer
 // for forward compatibility
@@ -76,6 +98,10 @@ type PrescriptionServiceServer interface {
 	GetPrescription(context.Context, *GetPrescriptionRequest) (*GetPrescriptionResponse, error)
 	// 删除处方
 	DeletePrescription(context.Context, *DeletePrescriptionRequest) (*emptypb.Empty, error)
+	// 收藏处方
+	CollectPrescription(context.Context, *CollectPrescriptionRequest) (*emptypb.Empty, error)
+	// 获取已收藏的处方
+	GetCollectedPrescription(context.Context, *GetCollectedPrescriptionRequest) (*GetCollectedPrescriptionResponse, error)
 	mustEmbedUnimplementedPrescriptionServiceServer()
 }
 
@@ -91,6 +117,12 @@ func (UnimplementedPrescriptionServiceServer) GetPrescription(context.Context, *
 }
 func (UnimplementedPrescriptionServiceServer) DeletePrescription(context.Context, *DeletePrescriptionRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeletePrescription not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) CollectPrescription(context.Context, *CollectPrescriptionRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CollectPrescription not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) GetCollectedPrescription(context.Context, *GetCollectedPrescriptionRequest) (*GetCollectedPrescriptionResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetCollectedPrescription not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) mustEmbedUnimplementedPrescriptionServiceServer() {}
 
@@ -159,6 +191,42 @@ func _PrescriptionService_DeletePrescription_Handler(srv interface{}, ctx contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PrescriptionService_CollectPrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CollectPrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).CollectPrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.prescription.PrescriptionService/CollectPrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).CollectPrescription(ctx, req.(*CollectPrescriptionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PrescriptionService_GetCollectedPrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetCollectedPrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).GetCollectedPrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.prescription.PrescriptionService/GetCollectedPrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).GetCollectedPrescription(ctx, req.(*GetCollectedPrescriptionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PrescriptionService_ServiceDesc is the grpc.ServiceDesc for PrescriptionService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -177,6 +245,14 @@ var PrescriptionService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "DeletePrescription",
 			Handler:    _PrescriptionService_DeletePrescription_Handler,
+		},
+		{
+			MethodName: "CollectPrescription",
+			Handler:    _PrescriptionService_CollectPrescription_Handler,
+		},
+		{
+			MethodName: "GetCollectedPrescription",
+			Handler:    _PrescriptionService_GetCollectedPrescription_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
