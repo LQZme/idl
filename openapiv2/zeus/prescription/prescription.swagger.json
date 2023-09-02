@@ -16,6 +16,79 @@
     "application/json"
   ],
   "paths": {
+    "/v1/zeus/prescription/collected": {
+      "get": {
+        "summary": "获取已收藏的处方",
+        "operationId": "PrescriptionService_GetCollectedPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/prescriptionGetCollectedPrescriptionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctor",
+            "description": "医生（邮箱/id/...）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
+    "/v1/zeus/prescription/collected/{id}": {
+      "post": {
+        "summary": "收藏处方",
+        "operationId": "PrescriptionService_CollectPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "处方id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "doctor",
+            "description": "医生（邮箱/id/...）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
     "/v1/zeus/prescription/{id}": {
       "delete": {
         "summary": "删除处方",
@@ -91,6 +164,19 @@
         }
       },
       "title": "处方药材信息表（关联表）"
+    },
+    "prescriptionGetCollectedPrescriptionResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+          },
+          "title": "处方列表"
+        }
+      }
     },
     "prescriptionGetPrescriptionResponse": {
       "type": "object",
