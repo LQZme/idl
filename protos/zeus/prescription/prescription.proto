@@ -103,7 +103,7 @@ message PrescriptionCollect {
 
 message CollectPrescriptionRequest {
   string doctor = 1; // 医生（邮箱/id/...）
-  int64 prescription_id = 2; // 处方id
+  int64 id = 2; // 处方id
 }
 
 message GetCollectedPrescriptionRequest {
