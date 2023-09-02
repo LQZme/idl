@@ -23,15 +23,15 @@ service PrescriptionService {
   // 收藏处方
   rpc CollectPrescription(CollectPrescriptionRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/zeus/prescription/{id}"
+      post: "/v1/zeus/prescription/collected/{id}"
     };
-  }
+  };
   // 获取已收藏的处方
   rpc GetCollectedPrescription(GetCollectedPrescriptionRequest) returns(GetCollectedPrescriptionResponse) {
     option (google.api.http) = {
       get: "/v1/zeus/prescription/collected"
     };
-  }
+  };
 }
 
 message PrescriptionBasicAndDrugInfo {
