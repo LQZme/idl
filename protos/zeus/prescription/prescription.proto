@@ -90,7 +90,6 @@ message Prescription {
   int64 daily_dosage = 6; // 每日剂数
   int64 daily_frequency = 7; // 分几次服用
   string desc = 8; // 处方说明
-  int64 collected = 9; // 是否收藏， 1收藏 -1未收藏
 }
 
 // 处方收藏表
