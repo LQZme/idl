@@ -2209,6 +2209,79 @@
 				]
 			}
 		},
+		"/v1/zeus/prescription/collected": {
+			"get": {
+				"operationId": "PrescriptionService_GetCollectedPrescription",
+				"parameters": [
+					{
+						"description": "医生（邮箱/id/...）",
+						"in": "query",
+						"name": "doctor",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/prescriptionGetCollectedPrescriptionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取已收藏的处方",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
+		"/v1/zeus/prescription/collected/{id}": {
+			"post": {
+				"operationId": "PrescriptionService_CollectPrescription",
+				"parameters": [
+					{
+						"description": "处方id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "医生（邮箱/id/...）",
+						"in": "query",
+						"name": "doctor",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "收藏处方",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
 		"/v1/zeus/prescription/drug/{id}": {
 			"delete": {
 				"operationId": "PrescriptionService_DeletePrescriptionDrug",
@@ -11146,6 +11219,11 @@
 		},
 		"medical_recordMedicalRecord": {
 			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "生日",
 					"type": "string"
@@ -11416,6 +11494,19 @@
 			"title": "处方药材信息表（关联表）",
 			"type": "object"
 		},
+		"prescriptionGetCollectedPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/prescriptionPrescriptionCollect",
+						"type": "object"
+					},
+					"title": "收藏处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"prescriptionGetPrescriptionResponse": {
 			"properties": {
 				"items": {
@@ -11482,6 +11573,56 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"prescriptionPrescriptionCollect": {
+			"properties": {
+				"createTime": {
+					"title": "收藏时间",
+					"type": "string"
+				},
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（邮箱/id/...）",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugInfo": {
+					"title": "药材信息",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"title": "处方收藏表",
 			"type": "object"
 		},
 		"prescriptionPrescriptionResponse": {

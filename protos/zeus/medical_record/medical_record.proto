@@ -103,6 +103,7 @@ message MedicalRecord {
   string therapeutic_method = 18; // 治法
   string visit_time = 19; // 就诊时间
   int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
+  int64 age = 22; // 年龄
 }
 
 message UpdateMedicalRecordRequest {

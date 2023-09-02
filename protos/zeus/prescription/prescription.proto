@@ -20,6 +20,18 @@ service PrescriptionService {
       delete: "/v1/zeus/prescription/{id}"
     };
   };
+  // 收藏处方
+  rpc CollectPrescription(CollectPrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/zeus/prescription/collected/{id}"
+    };
+  };
+  // 获取已收藏的处方
+  rpc GetCollectedPrescription(GetCollectedPrescriptionRequest) returns(GetCollectedPrescriptionResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/prescription/collected"
+    };
+  };
 }
 
 message PrescriptionBasicAndDrugInfo {
@@ -78,4 +90,31 @@ message Prescription {
   int64 daily_dosage = 6; // 每日剂数
   int64 daily_frequency = 7; // 分几次服用
   string desc = 8; // 处方说明
+}
+
+// 处方收藏表
+message PrescriptionCollect {
+  int64 id = 1;
+  string doctor = 2; // 医生（邮箱/id/...）
+  string name = 3; // 处方名称
+  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 5; // 总剂数
+  int64 daily_dosage = 6; // 每日剂数
+  int64 daily_frequency = 7; // 分几次服用
+  string desc = 8; // 处方说明
+  string drug_info = 9; // 药材信息
+  string create_time = 10; // 收藏时间
+}
+
+message CollectPrescriptionRequest {
+  string doctor = 1; // 医生（邮箱/id/...）
+  int64 id = 2; // 处方id
+}
+
+message GetCollectedPrescriptionRequest {
+  string doctor = 1; // 医生（邮箱/id/...）
+}
+
+message GetCollectedPrescriptionResponse {
+  repeated PrescriptionCollect items = 1; // 收藏处方列表
 }

@@ -7925,6 +7925,3946 @@ public final class PrescriptionOuterClass {
 
   }
 
+  public interface PrescriptionCollectOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.prescription.PrescriptionCollect)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 2;</code>
+     * @return The doctor.
+     */
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 2;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
+
+    /**
+     * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 加工类型, 1无 2代煎 3打粉
+     * </pre>
+     *
+     * <code>int64 machining_type = 4;</code>
+     * @return The machiningType.
+     */
+    long getMachiningType();
+
+    /**
+     * <pre>
+     * 总剂数
+     * </pre>
+     *
+     * <code>int64 dosage_total = 5;</code>
+     * @return The dosageTotal.
+     */
+    long getDosageTotal();
+
+    /**
+     * <pre>
+     * 每日剂数
+     * </pre>
+     *
+     * <code>int64 daily_dosage = 6;</code>
+     * @return The dailyDosage.
+     */
+    long getDailyDosage();
+
+    /**
+     * <pre>
+     * 分几次服用
+     * </pre>
+     *
+     * <code>int64 daily_frequency = 7;</code>
+     * @return The dailyFrequency.
+     */
+    long getDailyFrequency();
+
+    /**
+     * <pre>
+     * 处方说明
+     * </pre>
+     *
+     * <code>string desc = 8;</code>
+     * @return The desc.
+     */
+    java.lang.String getDesc();
+    /**
+     * <pre>
+     * 处方说明
+     * </pre>
+     *
+     * <code>string desc = 8;</code>
+     * @return The bytes for desc.
+     */
+    com.google.protobuf.ByteString
+        getDescBytes();
+
+    /**
+     * <pre>
+     * 药材信息
+     * </pre>
+     *
+     * <code>string drug_info = 9;</code>
+     * @return The drugInfo.
+     */
+    java.lang.String getDrugInfo();
+    /**
+     * <pre>
+     * 药材信息
+     * </pre>
+     *
+     * <code>string drug_info = 9;</code>
+     * @return The bytes for drugInfo.
+     */
+    com.google.protobuf.ByteString
+        getDrugInfoBytes();
+
+    /**
+     * <pre>
+     * 收藏时间
+     * </pre>
+     *
+     * <code>string create_time = 10;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 收藏时间
+     * </pre>
+     *
+     * <code>string create_time = 10;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+  }
+  /**
+   * <pre>
+   * 处方收藏表
+   * </pre>
+   *
+   * Protobuf type {@code zeus.prescription.PrescriptionCollect}
+   */
+  public static final class PrescriptionCollect extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.prescription.PrescriptionCollect)
+      PrescriptionCollectOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PrescriptionCollect.newBuilder() to construct.
+    private PrescriptionCollect(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PrescriptionCollect() {
+      doctor_ = "";
+      name_ = "";
+      desc_ = "";
+      drugInfo_ = "";
+      createTime_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PrescriptionCollect();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_PrescriptionCollect_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_PrescriptionCollect_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.class, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int DOCTOR_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 2;</code>
+     * @return The doctor.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 2;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 处方名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MACHINING_TYPE_FIELD_NUMBER = 4;
+    private long machiningType_ = 0L;
+    /**
+     * <pre>
+     * 加工类型, 1无 2代煎 3打粉
+     * </pre>
+     *
+     * <code>int64 machining_type = 4;</code>
+     * @return The machiningType.
+     */
+    @java.lang.Override
+    public long getMachiningType() {
+      return machiningType_;
+    }
+
+    public static final int DOSAGE_TOTAL_FIELD_NUMBER = 5;
+    private long dosageTotal_ = 0L;
+    /**
+     * <pre>
+     * 总剂数
+     * </pre>
+     *
+     * <code>int64 dosage_total = 5;</code>
+     * @return The dosageTotal.
+     */
+    @java.lang.Override
+    public long getDosageTotal() {
+      return dosageTotal_;
+    }
+
+    public static final int DAILY_DOSAGE_FIELD_NUMBER = 6;
+    private long dailyDosage_ = 0L;
+    /**
+     * <pre>
+     * 每日剂数
+     * </pre>
+     *
+     * <code>int64 daily_dosage = 6;</code>
+     * @return The dailyDosage.
+     */
+    @java.lang.Override
+    public long getDailyDosage() {
+      return dailyDosage_;
+    }
+
+    public static final int DAILY_FREQUENCY_FIELD_NUMBER = 7;
+    private long dailyFrequency_ = 0L;
+    /**
+     * <pre>
+     * 分几次服用
+     * </pre>
+     *
+     * <code>int64 daily_frequency = 7;</code>
+     * @return The dailyFrequency.
+     */
+    @java.lang.Override
+    public long getDailyFrequency() {
+      return dailyFrequency_;
+    }
+
+    public static final int DESC_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object desc_ = "";
+    /**
+     * <pre>
+     * 处方说明
+     * </pre>
+     *
+     * <code>string desc = 8;</code>
+     * @return The desc.
+     */
+    @java.lang.Override
+    public java.lang.String getDesc() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        desc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 处方说明
+     * </pre>
+     *
+     * <code>string desc = 8;</code>
+     * @return The bytes for desc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDescBytes() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        desc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DRUG_INFO_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object drugInfo_ = "";
+    /**
+     * <pre>
+     * 药材信息
+     * </pre>
+     *
+     * <code>string drug_info = 9;</code>
+     * @return The drugInfo.
+     */
+    @java.lang.Override
+    public java.lang.String getDrugInfo() {
+      java.lang.Object ref = drugInfo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        drugInfo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药材信息
+     * </pre>
+     *
+     * <code>string drug_info = 9;</code>
+     * @return The bytes for drugInfo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDrugInfoBytes() {
+      java.lang.Object ref = drugInfo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        drugInfo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 收藏时间
+     * </pre>
+     *
+     * <code>string create_time = 10;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 收藏时间
+     * </pre>
+     *
+     * <code>string create_time = 10;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
+      }
+      if (machiningType_ != 0L) {
+        output.writeInt64(4, machiningType_);
+      }
+      if (dosageTotal_ != 0L) {
+        output.writeInt64(5, dosageTotal_);
+      }
+      if (dailyDosage_ != 0L) {
+        output.writeInt64(6, dailyDosage_);
+      }
+      if (dailyFrequency_ != 0L) {
+        output.writeInt64(7, dailyFrequency_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(drugInfo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, drugInfo_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, createTime_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      }
+      if (machiningType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, machiningType_);
+      }
+      if (dosageTotal_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, dosageTotal_);
+      }
+      if (dailyDosage_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, dailyDosage_);
+      }
+      if (dailyFrequency_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, dailyFrequency_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(drugInfo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, drugInfo_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, createTime_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.prescription.PrescriptionOuterClass.PrescriptionCollect)) {
+        return super.equals(obj);
+      }
+      zeus.prescription.PrescriptionOuterClass.PrescriptionCollect other = (zeus.prescription.PrescriptionOuterClass.PrescriptionCollect) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (getMachiningType()
+          != other.getMachiningType()) return false;
+      if (getDosageTotal()
+          != other.getDosageTotal()) return false;
+      if (getDailyDosage()
+          != other.getDailyDosage()) return false;
+      if (getDailyFrequency()
+          != other.getDailyFrequency()) return false;
+      if (!getDesc()
+          .equals(other.getDesc())) return false;
+      if (!getDrugInfo()
+          .equals(other.getDrugInfo())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMachiningType());
+      hash = (37 * hash) + DOSAGE_TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDosageTotal());
+      hash = (37 * hash) + DAILY_DOSAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDailyDosage());
+      hash = (37 * hash) + DAILY_FREQUENCY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDailyFrequency());
+      hash = (37 * hash) + DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getDesc().hashCode();
+      hash = (37 * hash) + DRUG_INFO_FIELD_NUMBER;
+      hash = (53 * hash) + getDrugInfo().hashCode();
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.prescription.PrescriptionOuterClass.PrescriptionCollect prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 处方收藏表
+     * </pre>
+     *
+     * Protobuf type {@code zeus.prescription.PrescriptionCollect}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.prescription.PrescriptionCollect)
+        zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_PrescriptionCollect_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_PrescriptionCollect_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.class, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder.class);
+      }
+
+      // Construct using zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        doctor_ = "";
+        name_ = "";
+        machiningType_ = 0L;
+        dosageTotal_ = 0L;
+        dailyDosage_ = 0L;
+        dailyFrequency_ = 0L;
+        desc_ = "";
+        drugInfo_ = "";
+        createTime_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_PrescriptionCollect_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect getDefaultInstanceForType() {
+        return zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect build() {
+        zeus.prescription.PrescriptionOuterClass.PrescriptionCollect result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect buildPartial() {
+        zeus.prescription.PrescriptionOuterClass.PrescriptionCollect result = new zeus.prescription.PrescriptionOuterClass.PrescriptionCollect(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.prescription.PrescriptionOuterClass.PrescriptionCollect result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.doctor_ = doctor_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.machiningType_ = machiningType_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.dosageTotal_ = dosageTotal_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.dailyDosage_ = dailyDosage_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.dailyFrequency_ = dailyFrequency_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.desc_ = desc_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.drugInfo_ = drugInfo_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.createTime_ = createTime_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.prescription.PrescriptionOuterClass.PrescriptionCollect) {
+          return mergeFrom((zeus.prescription.PrescriptionOuterClass.PrescriptionCollect)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.prescription.PrescriptionOuterClass.PrescriptionCollect other) {
+        if (other == zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getMachiningType() != 0L) {
+          setMachiningType(other.getMachiningType());
+        }
+        if (other.getDosageTotal() != 0L) {
+          setDosageTotal(other.getDosageTotal());
+        }
+        if (other.getDailyDosage() != 0L) {
+          setDailyDosage(other.getDailyDosage());
+        }
+        if (other.getDailyFrequency() != 0L) {
+          setDailyFrequency(other.getDailyFrequency());
+        }
+        if (!other.getDesc().isEmpty()) {
+          desc_ = other.desc_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getDrugInfo().isEmpty()) {
+          drugInfo_ = other.drugInfo_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                machiningType_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                dosageTotal_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                dailyDosage_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                dailyFrequency_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 66: {
+                desc_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                drugInfo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctor_ = "";
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 2;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 2;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 2;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 2;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long machiningType_ ;
+      /**
+       * <pre>
+       * 加工类型, 1无 2代煎 3打粉
+       * </pre>
+       *
+       * <code>int64 machining_type = 4;</code>
+       * @return The machiningType.
+       */
+      @java.lang.Override
+      public long getMachiningType() {
+        return machiningType_;
+      }
+      /**
+       * <pre>
+       * 加工类型, 1无 2代煎 3打粉
+       * </pre>
+       *
+       * <code>int64 machining_type = 4;</code>
+       * @param value The machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningType(long value) {
+
+        machiningType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型, 1无 2代煎 3打粉
+       * </pre>
+       *
+       * <code>int64 machining_type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMachiningType() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        machiningType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long dosageTotal_ ;
+      /**
+       * <pre>
+       * 总剂数
+       * </pre>
+       *
+       * <code>int64 dosage_total = 5;</code>
+       * @return The dosageTotal.
+       */
+      @java.lang.Override
+      public long getDosageTotal() {
+        return dosageTotal_;
+      }
+      /**
+       * <pre>
+       * 总剂数
+       * </pre>
+       *
+       * <code>int64 dosage_total = 5;</code>
+       * @param value The dosageTotal to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDosageTotal(long value) {
+
+        dosageTotal_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 总剂数
+       * </pre>
+       *
+       * <code>int64 dosage_total = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDosageTotal() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        dosageTotal_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long dailyDosage_ ;
+      /**
+       * <pre>
+       * 每日剂数
+       * </pre>
+       *
+       * <code>int64 daily_dosage = 6;</code>
+       * @return The dailyDosage.
+       */
+      @java.lang.Override
+      public long getDailyDosage() {
+        return dailyDosage_;
+      }
+      /**
+       * <pre>
+       * 每日剂数
+       * </pre>
+       *
+       * <code>int64 daily_dosage = 6;</code>
+       * @param value The dailyDosage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDailyDosage(long value) {
+
+        dailyDosage_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 每日剂数
+       * </pre>
+       *
+       * <code>int64 daily_dosage = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDailyDosage() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        dailyDosage_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long dailyFrequency_ ;
+      /**
+       * <pre>
+       * 分几次服用
+       * </pre>
+       *
+       * <code>int64 daily_frequency = 7;</code>
+       * @return The dailyFrequency.
+       */
+      @java.lang.Override
+      public long getDailyFrequency() {
+        return dailyFrequency_;
+      }
+      /**
+       * <pre>
+       * 分几次服用
+       * </pre>
+       *
+       * <code>int64 daily_frequency = 7;</code>
+       * @param value The dailyFrequency to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDailyFrequency(long value) {
+
+        dailyFrequency_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 分几次服用
+       * </pre>
+       *
+       * <code>int64 daily_frequency = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDailyFrequency() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        dailyFrequency_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object desc_ = "";
+      /**
+       * <pre>
+       * 处方说明
+       * </pre>
+       *
+       * <code>string desc = 8;</code>
+       * @return The desc.
+       */
+      public java.lang.String getDesc() {
+        java.lang.Object ref = desc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          desc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方说明
+       * </pre>
+       *
+       * <code>string desc = 8;</code>
+       * @return The bytes for desc.
+       */
+      public com.google.protobuf.ByteString
+          getDescBytes() {
+        java.lang.Object ref = desc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          desc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方说明
+       * </pre>
+       *
+       * <code>string desc = 8;</code>
+       * @param value The desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        desc_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方说明
+       * </pre>
+       *
+       * <code>string desc = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDesc() {
+        desc_ = getDefaultInstance().getDesc();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方说明
+       * </pre>
+       *
+       * <code>string desc = 8;</code>
+       * @param value The bytes for desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        desc_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object drugInfo_ = "";
+      /**
+       * <pre>
+       * 药材信息
+       * </pre>
+       *
+       * <code>string drug_info = 9;</code>
+       * @return The drugInfo.
+       */
+      public java.lang.String getDrugInfo() {
+        java.lang.Object ref = drugInfo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          drugInfo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材信息
+       * </pre>
+       *
+       * <code>string drug_info = 9;</code>
+       * @return The bytes for drugInfo.
+       */
+      public com.google.protobuf.ByteString
+          getDrugInfoBytes() {
+        java.lang.Object ref = drugInfo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          drugInfo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材信息
+       * </pre>
+       *
+       * <code>string drug_info = 9;</code>
+       * @param value The drugInfo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDrugInfo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        drugInfo_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材信息
+       * </pre>
+       *
+       * <code>string drug_info = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDrugInfo() {
+        drugInfo_ = getDefaultInstance().getDrugInfo();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材信息
+       * </pre>
+       *
+       * <code>string drug_info = 9;</code>
+       * @param value The bytes for drugInfo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDrugInfoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        drugInfo_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 收藏时间
+       * </pre>
+       *
+       * <code>string create_time = 10;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 收藏时间
+       * </pre>
+       *
+       * <code>string create_time = 10;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 收藏时间
+       * </pre>
+       *
+       * <code>string create_time = 10;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏时间
+       * </pre>
+       *
+       * <code>string create_time = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏时间
+       * </pre>
+       *
+       * <code>string create_time = 10;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.prescription.PrescriptionCollect)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.prescription.PrescriptionCollect)
+    private static final zeus.prescription.PrescriptionOuterClass.PrescriptionCollect DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.prescription.PrescriptionOuterClass.PrescriptionCollect();
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.PrescriptionCollect getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PrescriptionCollect>
+        PARSER = new com.google.protobuf.AbstractParser<PrescriptionCollect>() {
+      @java.lang.Override
+      public PrescriptionCollect parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PrescriptionCollect> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PrescriptionCollect> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CollectPrescriptionRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.prescription.CollectPrescriptionRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The doctor.
+     */
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
+
+    /**
+     * <pre>
+     * 处方id
+     * </pre>
+     *
+     * <code>int64 id = 2;</code>
+     * @return The id.
+     */
+    long getId();
+  }
+  /**
+   * Protobuf type {@code zeus.prescription.CollectPrescriptionRequest}
+   */
+  public static final class CollectPrescriptionRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.prescription.CollectPrescriptionRequest)
+      CollectPrescriptionRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CollectPrescriptionRequest.newBuilder() to construct.
+    private CollectPrescriptionRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CollectPrescriptionRequest() {
+      doctor_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CollectPrescriptionRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_CollectPrescriptionRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_CollectPrescriptionRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest.class, zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest.Builder.class);
+    }
+
+    public static final int DOCTOR_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The doctor.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ID_FIELD_NUMBER = 2;
+    private long id_ = 0L;
+    /**
+     * <pre>
+     * 处方id
+     * </pre>
+     *
+     * <code>int64 id = 2;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, doctor_);
+      }
+      if (id_ != 0L) {
+        output.writeInt64(2, id_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, doctor_);
+      }
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, id_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest)) {
+        return super.equals(obj);
+      }
+      zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest other = (zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest) obj;
+
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.prescription.CollectPrescriptionRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.prescription.CollectPrescriptionRequest)
+        zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_CollectPrescriptionRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_CollectPrescriptionRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest.class, zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest.Builder.class);
+      }
+
+      // Construct using zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        doctor_ = "";
+        id_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_CollectPrescriptionRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest getDefaultInstanceForType() {
+        return zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest build() {
+        zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest buildPartial() {
+        zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest result = new zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.doctor_ = doctor_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.id_ = id_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest) {
+          return mergeFrom((zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest other) {
+        if (other == zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest.getDefaultInstance()) return this;
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object doctor_ = "";
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private long id_ ;
+      /**
+       * <pre>
+       * 处方id
+       * </pre>
+       *
+       * <code>int64 id = 2;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <pre>
+       * 处方id
+       * </pre>
+       *
+       * <code>int64 id = 2;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方id
+       * </pre>
+       *
+       * <code>int64 id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.prescription.CollectPrescriptionRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.prescription.CollectPrescriptionRequest)
+    private static final zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest();
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CollectPrescriptionRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CollectPrescriptionRequest>() {
+      @java.lang.Override
+      public CollectPrescriptionRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CollectPrescriptionRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CollectPrescriptionRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.CollectPrescriptionRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetCollectedPrescriptionRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.prescription.GetCollectedPrescriptionRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The doctor.
+     */
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.prescription.GetCollectedPrescriptionRequest}
+   */
+  public static final class GetCollectedPrescriptionRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.prescription.GetCollectedPrescriptionRequest)
+      GetCollectedPrescriptionRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetCollectedPrescriptionRequest.newBuilder() to construct.
+    private GetCollectedPrescriptionRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetCollectedPrescriptionRequest() {
+      doctor_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetCollectedPrescriptionRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest.class, zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest.Builder.class);
+    }
+
+    public static final int DOCTOR_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The doctor.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生（邮箱/id/...）
+     * </pre>
+     *
+     * <code>string doctor = 1;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, doctor_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, doctor_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest)) {
+        return super.equals(obj);
+      }
+      zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest other = (zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest) obj;
+
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.prescription.GetCollectedPrescriptionRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.prescription.GetCollectedPrescriptionRequest)
+        zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest.class, zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest.Builder.class);
+      }
+
+      // Construct using zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        doctor_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest getDefaultInstanceForType() {
+        return zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest build() {
+        zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest buildPartial() {
+        zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest result = new zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.doctor_ = doctor_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest) {
+          return mergeFrom((zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest other) {
+        if (other == zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest.getDefaultInstance()) return this;
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object doctor_ = "";
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（邮箱/id/...）
+       * </pre>
+       *
+       * <code>string doctor = 1;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.prescription.GetCollectedPrescriptionRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.prescription.GetCollectedPrescriptionRequest)
+    private static final zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest();
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetCollectedPrescriptionRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetCollectedPrescriptionRequest>() {
+      @java.lang.Override
+      public GetCollectedPrescriptionRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetCollectedPrescriptionRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetCollectedPrescriptionRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetCollectedPrescriptionResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.prescription.GetCollectedPrescriptionResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionCollect> 
+        getItemsList();
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    zeus.prescription.PrescriptionOuterClass.PrescriptionCollect getItems(int index);
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code zeus.prescription.GetCollectedPrescriptionResponse}
+   */
+  public static final class GetCollectedPrescriptionResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.prescription.GetCollectedPrescriptionResponse)
+      GetCollectedPrescriptionResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetCollectedPrescriptionResponse.newBuilder() to construct.
+    private GetCollectedPrescriptionResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetCollectedPrescriptionResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetCollectedPrescriptionResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse.class, zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionCollect> items_;
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionCollect> getItemsList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <pre>
+     * 收藏处方列表
+     * </pre>
+     *
+     * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+     */
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse)) {
+        return super.equals(obj);
+      }
+      zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse other = (zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.prescription.GetCollectedPrescriptionResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.prescription.GetCollectedPrescriptionResponse)
+        zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse.class, zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse.Builder.class);
+      }
+
+      // Construct using zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.prescription.PrescriptionOuterClass.internal_static_zeus_prescription_GetCollectedPrescriptionResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse getDefaultInstanceForType() {
+        return zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse build() {
+        zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse buildPartial() {
+        zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse result = new zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse) {
+          return mergeFrom((zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse other) {
+        if (other == zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                zeus.prescription.PrescriptionOuterClass.PrescriptionCollect m =
+                    input.readMessage(
+                        zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionCollect> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<zeus.prescription.PrescriptionOuterClass.PrescriptionCollect>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          zeus.prescription.PrescriptionOuterClass.PrescriptionCollect, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder> itemsBuilder_;
+
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionCollect> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder setItems(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder setItems(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder addItems(zeus.prescription.PrescriptionOuterClass.PrescriptionCollect value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder addItems(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder addItems(
+          zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder addItems(
+          int index, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionCollect> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public java.util.List<? extends zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 收藏处方列表
+       * </pre>
+       *
+       * <code>repeated .zeus.prescription.PrescriptionCollect items = 1;</code>
+       */
+      public java.util.List<zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          zeus.prescription.PrescriptionOuterClass.PrescriptionCollect, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              zeus.prescription.PrescriptionOuterClass.PrescriptionCollect, zeus.prescription.PrescriptionOuterClass.PrescriptionCollect.Builder, zeus.prescription.PrescriptionOuterClass.PrescriptionCollectOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.prescription.GetCollectedPrescriptionResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.prescription.GetCollectedPrescriptionResponse)
+    private static final zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse();
+    }
+
+    public static zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetCollectedPrescriptionResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetCollectedPrescriptionResponse>() {
+      @java.lang.Override
+      public GetCollectedPrescriptionResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetCollectedPrescriptionResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetCollectedPrescriptionResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.prescription.PrescriptionOuterClass.GetCollectedPrescriptionResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_prescription_PrescriptionBasicAndDrugInfo_descriptor;
   private static final 
@@ -7960,6 +11900,26 @@ public final class PrescriptionOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_prescription_Prescription_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_prescription_PrescriptionCollect_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_prescription_PrescriptionCollect_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_prescription_CollectPrescriptionRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_prescription_CollectPrescriptionRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_prescription_GetCollectedPrescriptionRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_prescription_GetCollectedPrescriptionRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_prescription_GetCollectedPrescriptionResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_prescription_GetCollectedPrescriptionResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -7995,20 +11955,38 @@ public final class PrescriptionOuterClass {
       "(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 " +
       "\001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_to" +
       "tal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily" +
-      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t2\201\003\n\023Presc" +
-      "riptionService\022~\n\030CreateUpdatePrescripti" +
-      "on\022/.zeus.prescription.PrescriptionBasic" +
-      "AndDrugInfo\032/.zeus.prescription.Prescrip" +
-      "tionBasicAndDrugInfo\"\000\022j\n\017GetPrescriptio" +
-      "n\022).zeus.prescription.GetPrescriptionReq" +
-      "uest\032*.zeus.prescription.GetPrescription" +
-      "Response\"\000\022~\n\022DeletePrescription\022,.zeus." +
-      "prescription.DeletePrescriptionRequest\032\026" +
-      ".google.protobuf.Empty\"\"\202\323\344\223\002\034*\032/v1/zeus" +
-      "/prescription/{id}B`\n\021zeus.prescriptionB" +
-      "\026PrescriptionOuterClassZ3gitlab.yzygs.co" +
-      "m/physician/idl/go/zeus/prescriptionb\006pr" +
-      "oto3"
+      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\"\322\001\n\023Presc" +
+      "riptionCollect\022\n\n\002id\030\001 \001(\003\022\016\n\006doctor\030\002 \001" +
+      "(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003" +
+      "\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006" +
+      " \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 " +
+      "\001(\t\022\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time\030\n " +
+      "\001(\t\"8\n\032CollectPrescriptionRequest\022\016\n\006doc" +
+      "tor\030\001 \001(\t\022\n\n\002id\030\002 \001(\003\"1\n\037GetCollectedPre" +
+      "scriptionRequest\022\016\n\006doctor\030\001 \001(\t\"Y\n GetC" +
+      "ollectedPrescriptionResponse\0225\n\005items\030\001 " +
+      "\003(\0132&.zeus.prescription.PrescriptionColl" +
+      "ect2\275\005\n\023PrescriptionService\022~\n\030CreateUpd" +
+      "atePrescription\022/.zeus.prescription.Pres" +
+      "criptionBasicAndDrugInfo\032/.zeus.prescrip" +
+      "tion.PrescriptionBasicAndDrugInfo\"\000\022j\n\017G" +
+      "etPrescription\022).zeus.prescription.GetPr" +
+      "escriptionRequest\032*.zeus.prescription.Ge" +
+      "tPrescriptionResponse\"\000\022~\n\022DeletePrescri" +
+      "ption\022,.zeus.prescription.DeletePrescrip" +
+      "tionRequest\032\026.google.protobuf.Empty\"\"\202\323\344" +
+      "\223\002\034*\032/v1/zeus/prescription/{id}\022\212\001\n\023Coll" +
+      "ectPrescription\022-.zeus.prescription.Coll" +
+      "ectPrescriptionRequest\032\026.google.protobuf" +
+      ".Empty\",\202\323\344\223\002&\"$/v1/zeus/prescription/co" +
+      "llected/{id}\022\254\001\n\030GetCollectedPrescriptio" +
+      "n\0222.zeus.prescription.GetCollectedPrescr" +
+      "iptionRequest\0323.zeus.prescription.GetCol" +
+      "lectedPrescriptionResponse\"\'\202\323\344\223\002!\022\037/v1/" +
+      "zeus/prescription/collectedB`\n\021zeus.pres" +
+      "criptionB\026PrescriptionOuterClassZ3gitlab" +
+      ".yzygs.com/physician/idl/go/zeus/prescri" +
+      "ptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8059,6 +12037,30 @@ public final class PrescriptionOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_prescription_Prescription_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", });
+    internal_static_zeus_prescription_PrescriptionCollect_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_zeus_prescription_PrescriptionCollect_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_prescription_PrescriptionCollect_descriptor,
+        new java.lang.String[] { "Id", "Doctor", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "DrugInfo", "CreateTime", });
+    internal_static_zeus_prescription_CollectPrescriptionRequest_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_zeus_prescription_CollectPrescriptionRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_prescription_CollectPrescriptionRequest_descriptor,
+        new java.lang.String[] { "Doctor", "Id", });
+    internal_static_zeus_prescription_GetCollectedPrescriptionRequest_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_zeus_prescription_GetCollectedPrescriptionRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_prescription_GetCollectedPrescriptionRequest_descriptor,
+        new java.lang.String[] { "Doctor", });
+    internal_static_zeus_prescription_GetCollectedPrescriptionResponse_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_zeus_prescription_GetCollectedPrescriptionResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_prescription_GetCollectedPrescriptionResponse_descriptor,
+        new java.lang.String[] { "Items", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

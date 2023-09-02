@@ -5916,6 +5916,16 @@ public final class MedicalRecordOuterClass {
      * @return The status.
      */
     long getStatus();
+
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 22;</code>
+     * @return The age.
+     */
+    long getAge();
   }
   /**
    * <pre>
@@ -6766,6 +6776,21 @@ public final class MedicalRecordOuterClass {
       return status_;
     }
 
+    public static final int AGE_FIELD_NUMBER = 22;
+    private long age_ = 0L;
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 22;</code>
+     * @return The age.
+     */
+    @java.lang.Override
+    public long getAge() {
+      return age_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6842,6 +6867,9 @@ public final class MedicalRecordOuterClass {
       }
       if (id_ != 0L) {
         output.writeInt64(21, id_);
+      }
+      if (age_ != 0L) {
+        output.writeInt64(22, age_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6921,6 +6949,10 @@ public final class MedicalRecordOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(21, id_);
       }
+      if (age_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(22, age_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6978,6 +7010,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getVisitTime())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (getAge()
+          != other.getAge()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7037,6 +7071,9 @@ public final class MedicalRecordOuterClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
+      hash = (37 * hash) + AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAge());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7193,6 +7230,7 @@ public final class MedicalRecordOuterClass {
         therapeuticMethod_ = "";
         visitTime_ = "";
         status_ = 0L;
+        age_ = 0L;
         return this;
       }
 
@@ -7288,6 +7326,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.age_ = age_;
         }
       }
 
@@ -7428,6 +7469,9 @@ public final class MedicalRecordOuterClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
+        if (other.getAge() != 0L) {
+          setAge(other.getAge());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7559,6 +7603,11 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 168
+              case 176: {
+                age_ = input.readInt64();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 176
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9216,6 +9265,50 @@ public final class MedicalRecordOuterClass {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00100000);
         status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long age_ ;
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 22;</code>
+       * @return The age.
+       */
+      @java.lang.Override
+      public long getAge() {
+        return age_;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 22;</code>
+       * @param value The age to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAge(long value) {
+
+        age_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAge() {
+        bitField0_ = (bitField0_ & ~0x00200000);
+        age_ = 0L;
         onChanged();
         return this;
       }
@@ -11749,7 +11842,7 @@ public final class MedicalRecordOuterClass {
       "calRecordListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005" +
       "items\030\002 \003(\0132\".zeus.medical_record.Medica" +
       "lRecord\"(\n\032DeleteMedicalRecordRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"\350\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022" +
+      "\002id\030\001 \001(\003\"\365\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022" +
       "\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthda" +
       "y\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027" +
       "\n\017chief_complaint\030\006 \001(\t\022\037\n\027current_medic" +
@@ -11761,38 +11854,38 @@ public final class MedicalRecordOuterClass {
       "e_diagnosis\030\017 \001(\t\022\"\n\032chinese_medicine_di" +
       "agnosis\030\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022" +
       "therapeutic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023" +
-      " \001(\t\022\016\n\006status\030\024 \001(\003\"\254\001\n\032UpdateMedicalRe" +
-      "cordRequest\022\n\n\002id\030\003 \001(\003\022:\n\016medical_recor" +
-      "d\030\001 \001(\0132\".zeus.medical_record.MedicalRec" +
-      "ord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.prescr" +
-      "iption.PrescriptionBasicAndDrugInfo\"\241\001\n\033" +
-      "UpdateMedicalRecordResponse\022:\n\016medical_r" +
-      "ecord\030\001 \001(\0132\".zeus.medical_record.Medica" +
-      "lRecord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.pr" +
-      "escription.PrescriptionBasicAndDrugInfo2" +
-      "\211\006\n\024MedicalRecordService\022\216\001\n\023CreateMedic" +
-      "alRecord\022/.zeus.medical_record.CreateMed" +
-      "icalRecordRequest\032\".zeus.medical_record." +
-      "MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1/zeus/medical_" +
-      "record:\001*\022\234\001\n\024GetMedicalRecordList\0220.zeu" +
-      "s.medical_record.GetMedicalRecordListReq" +
-      "uest\0321.zeus.medical_record.GetMedicalRec" +
-      "ordListResponse\"\037\202\323\344\223\002\031\022\027/v1/zeus/medica" +
-      "l_record\022\241\001\n\023UpdateMedicalRecord\022/.zeus." +
-      "medical_record.UpdateMedicalRecordReques" +
-      "t\0320.zeus.medical_record.UpdateMedicalRec" +
-      "ordResponse\"\'\202\323\344\223\002!\032\034/v1/zeus/medical_re" +
-      "cord/{id}:\001*\022\204\001\n\023DeleteMedicalRecord\022/.z" +
-      "eus.medical_record.DeleteMedicalRecordRe" +
-      "quest\032\026.google.protobuf.Empty\"$\202\323\344\223\002\036*\034/" +
-      "v1/zeus/medical_record/{id}\022\225\001\n\020GetMedic" +
-      "alRecord\022,.zeus.medical_record.GetMedica" +
-      "lRecordRequest\032-.zeus.medical_record.Get" +
-      "MedicalRecordResponse\"$\202\323\344\223\002\036\022\034/v1/zeus/" +
-      "medical_record/{id}Be\n\023zeus.medical_reco" +
-      "rdB\027MedicalRecordOuterClassZ5gitlab.yzyg" +
-      "s.com/physician/idl/go/zeus/medical_reco" +
-      "rdb\006proto3"
+      " \001(\t\022\016\n\006status\030\024 \001(\003\022\013\n\003age\030\026 \001(\003\"\254\001\n\032Up" +
+      "dateMedicalRecordRequest\022\n\n\002id\030\003 \001(\003\022:\n\016" +
+      "medical_record\030\001 \001(\0132\".zeus.medical_reco" +
+      "rd.MedicalRecord\022F\n\rprescriptions\030\002 \003(\0132" +
+      "/.zeus.prescription.PrescriptionBasicAnd" +
+      "DrugInfo\"\241\001\n\033UpdateMedicalRecordResponse" +
+      "\022:\n\016medical_record\030\001 \001(\0132\".zeus.medical_" +
+      "record.MedicalRecord\022F\n\rprescriptions\030\002 " +
+      "\003(\0132/.zeus.prescription.PrescriptionBasi" +
+      "cAndDrugInfo2\211\006\n\024MedicalRecordService\022\216\001" +
+      "\n\023CreateMedicalRecord\022/.zeus.medical_rec" +
+      "ord.CreateMedicalRecordRequest\032\".zeus.me" +
+      "dical_record.MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1/" +
+      "zeus/medical_record:\001*\022\234\001\n\024GetMedicalRec" +
+      "ordList\0220.zeus.medical_record.GetMedical" +
+      "RecordListRequest\0321.zeus.medical_record." +
+      "GetMedicalRecordListResponse\"\037\202\323\344\223\002\031\022\027/v" +
+      "1/zeus/medical_record\022\241\001\n\023UpdateMedicalR" +
+      "ecord\022/.zeus.medical_record.UpdateMedica" +
+      "lRecordRequest\0320.zeus.medical_record.Upd" +
+      "ateMedicalRecordResponse\"\'\202\323\344\223\002!\032\034/v1/ze" +
+      "us/medical_record/{id}:\001*\022\204\001\n\023DeleteMedi" +
+      "calRecord\022/.zeus.medical_record.DeleteMe" +
+      "dicalRecordRequest\032\026.google.protobuf.Emp" +
+      "ty\"$\202\323\344\223\002\036*\034/v1/zeus/medical_record/{id}" +
+      "\022\225\001\n\020GetMedicalRecord\022,.zeus.medical_rec" +
+      "ord.GetMedicalRecordRequest\032-.zeus.medic" +
+      "al_record.GetMedicalRecordResponse\"$\202\323\344\223" +
+      "\002\036\022\034/v1/zeus/medical_record/{id}Be\n\023zeus" +
+      ".medical_recordB\027MedicalRecordOuterClass" +
+      "Z5gitlab.yzygs.com/physician/idl/go/zeus" +
+      "/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11843,7 +11936,7 @@ public final class MedicalRecordOuterClass {
     internal_static_zeus_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "Name", "Gender", "Birthday", "Phone", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "BloodPressure", "BloodOxygen", "HeartRate", "PhysicalExamination", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", });
+        new java.lang.String[] { "Id", "Name", "Gender", "Birthday", "Phone", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "BloodPressure", "BloodOxygen", "HeartRate", "PhysicalExamination", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", });
     internal_static_zeus_medical_record_UpdateMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_zeus_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable = new
