@@ -33,8 +33,7 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --grpc-gateway_opt logtostderr=true \
     --grpc-gateway_opt paths=source_relative \
     --grpc-gateway_opt generate_unbound_methods=true \
-    --openapiv2_out \
-    --field_naming keep:${OPENAPI_V2_OUT_DIR} \
+    --openapiv2_out --field_naming keep:${OPENAPI_V2_OUT_DIR} \
     --openapiv2_opt logtostderr=true \
     --validate_out="lang=go:./${GO_OUT_DIR}" \
     --validate_opt=paths=source_relative \
