@@ -1876,7 +1876,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -1885,7 +1885,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugId();
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -1896,7 +1896,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -1905,7 +1905,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugName();
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -1943,6 +1943,16 @@ public final class PrescriptionOuterClass {
      * @return The quantity.
      */
     long getQuantity();
+
+    /**
+     * <pre>
+     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * </pre>
+     *
+     * <code>int64 machining_type = 9;</code>
+     * @return The machiningType.
+     */
+    long getMachiningType();
   }
   /**
    * <pre>
@@ -2113,7 +2123,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugId_ = "";
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -2134,7 +2144,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -2160,7 +2170,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugName_ = "";
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -2181,7 +2191,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -2264,6 +2274,21 @@ public final class PrescriptionOuterClass {
       return quantity_;
     }
 
+    public static final int MACHINING_TYPE_FIELD_NUMBER = 9;
+    private long machiningType_ = 0L;
+    /**
+     * <pre>
+     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * </pre>
+     *
+     * <code>int64 machining_type = 9;</code>
+     * @return The machiningType.
+     */
+    @java.lang.Override
+    public long getMachiningType() {
+      return machiningType_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2302,6 +2327,9 @@ public final class PrescriptionOuterClass {
       if (prescriptionId_ != 0L) {
         output.writeInt64(8, prescriptionId_);
       }
+      if (machiningType_ != 0L) {
+        output.writeInt64(9, machiningType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2338,6 +2366,10 @@ public final class PrescriptionOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, prescriptionId_);
       }
+      if (machiningType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, machiningType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2369,6 +2401,8 @@ public final class PrescriptionOuterClass {
           .equals(other.getUnit())) return false;
       if (getQuantity()
           != other.getQuantity()) return false;
+      if (getMachiningType()
+          != other.getMachiningType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2399,6 +2433,9 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + QUANTITY_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getQuantity());
+      hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMachiningType());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2542,6 +2579,7 @@ public final class PrescriptionOuterClass {
         centerDrugName_ = "";
         unit_ = "";
         quantity_ = 0L;
+        machiningType_ = 0L;
         return this;
       }
 
@@ -2598,6 +2636,9 @@ public final class PrescriptionOuterClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.quantity_ = quantity_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.machiningType_ = machiningType_;
         }
       }
 
@@ -2679,6 +2720,9 @@ public final class PrescriptionOuterClass {
         if (other.getQuantity() != 0L) {
           setQuantity(other.getQuantity());
         }
+        if (other.getMachiningType() != 0L) {
+          setMachiningType(other.getMachiningType());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2745,6 +2789,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 64
+              case 72: {
+                machiningType_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3025,7 +3074,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugId_ = "";
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3045,7 +3094,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3066,7 +3115,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3083,7 +3132,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3097,7 +3146,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3117,7 +3166,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugName_ = "";
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3137,7 +3186,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3158,7 +3207,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3175,7 +3224,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3189,7 +3238,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3338,6 +3387,50 @@ public final class PrescriptionOuterClass {
       public Builder clearQuantity() {
         bitField0_ = (bitField0_ & ~0x00000080);
         quantity_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long machiningType_ ;
+      /**
+       * <pre>
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * </pre>
+       *
+       * <code>int64 machining_type = 9;</code>
+       * @return The machiningType.
+       */
+      @java.lang.Override
+      public long getMachiningType() {
+        return machiningType_;
+      }
+      /**
+       * <pre>
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * </pre>
+       *
+       * <code>int64 machining_type = 9;</code>
+       * @param value The machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningType(long value) {
+
+        machiningType_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * </pre>
+       *
+       * <code>int64 machining_type = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMachiningType() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        machiningType_ = 0L;
         onChanged();
         return this;
       }
@@ -5398,7 +5491,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5407,7 +5500,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugId();
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5418,7 +5511,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -5427,7 +5520,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugName();
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -5535,7 +5628,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugId_ = "";
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5556,7 +5649,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5582,7 +5675,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugName_ = "";
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -5603,7 +5696,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -6179,7 +6272,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugId_ = "";
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6199,7 +6292,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6220,7 +6313,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6237,7 +6330,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6251,7 +6344,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6271,7 +6364,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugName_ = "";
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6291,7 +6384,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6312,7 +6405,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6329,7 +6422,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6343,7 +6436,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6649,7 +6742,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
      * </pre>
      *
      * <code>int64 machining_type = 4;</code>
@@ -6825,7 +6918,7 @@ public final class PrescriptionOuterClass {
     private long machiningType_ = 0L;
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
      * </pre>
      *
      * <code>int64 machining_type = 4;</code>
@@ -7597,7 +7690,7 @@ public final class PrescriptionOuterClass {
       private long machiningType_ ;
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -7609,7 +7702,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -7625,7 +7718,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -11938,55 +12031,56 @@ public final class PrescriptionOuterClass {
       "\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_total" +
       "\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_fr" +
       "equency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022*\n\005drugs\030\t \003" +
-      "(\0132\033.zeus.prescription.DrugInfo\"\255\001\n\010Drug" +
+      "(\0132\033.zeus.prescription.DrugInfo\"\305\001\n\010Drug" +
       "Info\022\n\n\002id\030\001 \001(\003\022\027\n\017prescription_id\030\010 \001(" +
       "\003\022\023\n\013his_drug_id\030\002 \001(\t\022\025\n\rhis_drug_name\030" +
       "\003 \001(\t\022\026\n\016center_drug_id\030\006 \001(\t\022\030\n\020center_" +
       "drug_name\030\007 \001(\t\022\014\n\004unit\030\004 \001(\t\022\020\n\010quantit" +
-      "y\030\005 \001(\003\"3\n\026GetPrescriptionRequest\022\031\n\021med" +
-      "ical_record_id\030\001 \001(\003\"t\n\027GetPrescriptionR" +
-      "esponse\022\031\n\021medical_record_id\030\001 \001(\003\022>\n\005it" +
-      "ems\030\002 \003(\0132/.zeus.prescription.Prescripti" +
-      "onBasicAndDrugInfo\"\'\n\031DeletePrescription" +
-      "Request\022\n\n\002id\030\001 \001(\003\"p\n\004Herb\022\n\n\002id\030\005 \001(\003\022" +
-      "\026\n\016center_drug_id\030\001 \001(\t\022\030\n\020center_drug_n" +
-      "ame\030\002 \001(\t\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\rhis_dr" +
-      "ug_name\030\004 \001(\t\"\256\001\n\014Prescription\022\n\n\002id\030\001 \001" +
-      "(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 " +
+      "y\030\005 \001(\003\022\026\n\016machining_type\030\t \001(\003\"3\n\026GetPr" +
+      "escriptionRequest\022\031\n\021medical_record_id\030\001" +
+      " \001(\003\"t\n\027GetPrescriptionResponse\022\031\n\021medic" +
+      "al_record_id\030\001 \001(\003\022>\n\005items\030\002 \003(\0132/.zeus" +
+      ".prescription.PrescriptionBasicAndDrugIn" +
+      "fo\"\'\n\031DeletePrescriptionRequest\022\n\n\002id\030\001 " +
+      "\001(\003\"p\n\004Herb\022\n\n\002id\030\005 \001(\003\022\026\n\016center_drug_i" +
+      "d\030\001 \001(\t\022\030\n\020center_drug_name\030\002 \001(\t\022\023\n\013his" +
+      "_drug_id\030\003 \001(\t\022\025\n\rhis_drug_name\030\004 \001(\t\"\256\001" +
+      "\n\014Prescription\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_re" +
+      "cord_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machining" +
+      "_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014dai" +
+      "ly_dosage\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003" +
+      "\022\014\n\004desc\030\010 \001(\t\"\325\001\n\023PrescriptionCollect\022\n" +
+      "\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014\n\004name\030\003 " +
       "\001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_to" +
       "tal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily" +
-      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\"\325\001\n\023Presc" +
-      "riptionCollect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030" +
-      "\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 " +
-      "\001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosag" +
-      "e\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc" +
-      "\030\010 \001(\t\022\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time" +
-      "\030\n \001(\t\";\n\032CollectPrescriptionRequest\022\021\n\t" +
-      "doctor_id\030\001 \001(\t\022\n\n\002id\030\002 \001(\003\"4\n\037GetCollec" +
-      "tedPrescriptionRequest\022\021\n\tdoctor_id\030\001 \001(" +
-      "\t\"Y\n GetCollectedPrescriptionResponse\0225\n" +
-      "\005items\030\001 \003(\0132&.zeus.prescription.Prescri" +
-      "ptionCollect2\275\005\n\023PrescriptionService\022~\n\030" +
-      "CreateUpdatePrescription\022/.zeus.prescrip" +
-      "tion.PrescriptionBasicAndDrugInfo\032/.zeus" +
-      ".prescription.PrescriptionBasicAndDrugIn" +
-      "fo\"\000\022j\n\017GetPrescription\022).zeus.prescript" +
-      "ion.GetPrescriptionRequest\032*.zeus.prescr" +
-      "iption.GetPrescriptionResponse\"\000\022~\n\022Dele" +
-      "tePrescription\022,.zeus.prescription.Delet" +
-      "ePrescriptionRequest\032\026.google.protobuf.E" +
-      "mpty\"\"\202\323\344\223\002\034*\032/v1/zeus/prescription/{id}" +
-      "\022\212\001\n\023CollectPrescription\022-.zeus.prescrip" +
-      "tion.CollectPrescriptionRequest\032\026.google" +
-      ".protobuf.Empty\",\202\323\344\223\002&\"$/v1/zeus/prescr" +
-      "iption/collected/{id}\022\254\001\n\030GetCollectedPr" +
-      "escription\0222.zeus.prescription.GetCollec" +
-      "tedPrescriptionRequest\0323.zeus.prescripti" +
-      "on.GetCollectedPrescriptionResponse\"\'\202\323\344" +
-      "\223\002!\022\037/v1/zeus/prescription/collectedB`\n\021" +
-      "zeus.prescriptionB\026PrescriptionOuterClas" +
-      "sZ3gitlab.yzygs.com/physician/idl/go/zeu" +
-      "s/prescriptionb\006proto3"
+      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\021\n\tdrug_i" +
+      "nfo\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\";\n\032Collec" +
+      "tPrescriptionRequest\022\021\n\tdoctor_id\030\001 \001(\t\022" +
+      "\n\n\002id\030\002 \001(\003\"4\n\037GetCollectedPrescriptionR" +
+      "equest\022\021\n\tdoctor_id\030\001 \001(\t\"Y\n GetCollecte" +
+      "dPrescriptionResponse\0225\n\005items\030\001 \003(\0132&.z" +
+      "eus.prescription.PrescriptionCollect2\275\005\n" +
+      "\023PrescriptionService\022~\n\030CreateUpdatePres" +
+      "cription\022/.zeus.prescription.Prescriptio" +
+      "nBasicAndDrugInfo\032/.zeus.prescription.Pr" +
+      "escriptionBasicAndDrugInfo\"\000\022j\n\017GetPresc" +
+      "ription\022).zeus.prescription.GetPrescript" +
+      "ionRequest\032*.zeus.prescription.GetPrescr" +
+      "iptionResponse\"\000\022~\n\022DeletePrescription\022," +
+      ".zeus.prescription.DeletePrescriptionReq" +
+      "uest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034*\032/v" +
+      "1/zeus/prescription/{id}\022\212\001\n\023CollectPres" +
+      "cription\022-.zeus.prescription.CollectPres" +
+      "criptionRequest\032\026.google.protobuf.Empty\"" +
+      ",\202\323\344\223\002&\"$/v1/zeus/prescription/collected" +
+      "/{id}\022\254\001\n\030GetCollectedPrescription\0222.zeu" +
+      "s.prescription.GetCollectedPrescriptionR" +
+      "equest\0323.zeus.prescription.GetCollectedP" +
+      "rescriptionResponse\"\'\202\323\344\223\002!\022\037/v1/zeus/pr" +
+      "escription/collectedB`\n\021zeus.prescriptio" +
+      "nB\026PrescriptionOuterClassZ3gitlab.yzygs." +
+      "com/physician/idl/go/zeus/prescriptionb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12006,7 +12100,7 @@ public final class PrescriptionOuterClass {
     internal_static_zeus_prescription_DrugInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_prescription_DrugInfo_descriptor,
-        new java.lang.String[] { "Id", "PrescriptionId", "HisDrugId", "HisDrugName", "CenterDrugId", "CenterDrugName", "Unit", "Quantity", });
+        new java.lang.String[] { "Id", "PrescriptionId", "HisDrugId", "HisDrugName", "CenterDrugId", "CenterDrugName", "Unit", "Quantity", "MachiningType", });
     internal_static_zeus_prescription_GetPrescriptionRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_prescription_GetPrescriptionRequest_fieldAccessorTable = new

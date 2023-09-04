@@ -226,6 +226,8 @@ func (m *DrugInfo) validate(all bool) error {
 
 	// no validation rules for Quantity
 
+	// no validation rules for MachiningType
+
 	if len(errors) > 0 {
 		return DrugInfoMultiError(errors)
 	}
