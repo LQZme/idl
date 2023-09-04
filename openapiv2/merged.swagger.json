@@ -11457,11 +11457,11 @@
 		"prescriptionDrugInfo": {
 			"properties": {
 				"centerDrugId": {
-					"title": "药材id(数据中台)",
+					"title": "药材id(算法中台)",
 					"type": "string"
 				},
 				"centerDrugName": {
-					"title": "药材名称(数据中台)",
+					"title": "药材名称(算法中台)",
 					"type": "string"
 				},
 				"hisDrugId": {

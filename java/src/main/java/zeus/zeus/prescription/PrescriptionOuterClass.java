@@ -1876,7 +1876,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -1885,7 +1885,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugId();
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -1896,7 +1896,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -1905,7 +1905,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugName();
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -2113,7 +2113,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugId_ = "";
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -2134,7 +2134,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 药材id(数据中台)
+     * 药材id(算法中台)
      * </pre>
      *
      * <code>string center_drug_id = 6;</code>
@@ -2160,7 +2160,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugName_ = "";
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -2181,7 +2181,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 药材名称(数据中台)
+     * 药材名称(算法中台)
      * </pre>
      *
      * <code>string center_drug_name = 7;</code>
@@ -3025,7 +3025,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugId_ = "";
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3045,7 +3045,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3066,7 +3066,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3083,7 +3083,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3097,7 +3097,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材id(数据中台)
+       * 药材id(算法中台)
        * </pre>
        *
        * <code>string center_drug_id = 6;</code>
@@ -3117,7 +3117,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugName_ = "";
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3137,7 +3137,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3158,7 +3158,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3175,7 +3175,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -3189,7 +3189,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 药材名称(数据中台)
+       * 药材名称(算法中台)
        * </pre>
        *
        * <code>string center_drug_name = 7;</code>
@@ -5398,7 +5398,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5407,7 +5407,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugId();
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5418,7 +5418,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -5427,7 +5427,7 @@ public final class PrescriptionOuterClass {
     java.lang.String getCenterDrugName();
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -5535,7 +5535,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugId_ = "";
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5556,7 +5556,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 数据中台药材id
+     * 算法中台药材id
      * </pre>
      *
      * <code>string center_drug_id = 1;</code>
@@ -5582,7 +5582,7 @@ public final class PrescriptionOuterClass {
     private volatile java.lang.Object centerDrugName_ = "";
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -5603,7 +5603,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 数据中台药材名称
+     * 算法中台药材名称
      * </pre>
      *
      * <code>string center_drug_name = 2;</code>
@@ -6179,7 +6179,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugId_ = "";
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6199,7 +6199,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6220,7 +6220,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6237,7 +6237,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6251,7 +6251,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材id
+       * 算法中台药材id
        * </pre>
        *
        * <code>string center_drug_id = 1;</code>
@@ -6271,7 +6271,7 @@ public final class PrescriptionOuterClass {
       private java.lang.Object centerDrugName_ = "";
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6291,7 +6291,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6312,7 +6312,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6329,7 +6329,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
@@ -6343,7 +6343,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 数据中台药材名称
+       * 算法中台药材名称
        * </pre>
        *
        * <code>string center_drug_name = 2;</code>
