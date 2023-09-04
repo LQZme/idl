@@ -2214,9 +2214,9 @@
 				"operationId": "PrescriptionService_GetCollectedPrescription",
 				"parameters": [
 					{
-						"description": "医生（邮箱/id/...）",
+						"description": "医生（唯一标识）",
 						"in": "query",
-						"name": "doctor",
+						"name": "doctorId",
 						"required": false,
 						"type": "string"
 					}
@@ -2254,9 +2254,9 @@
 						"type": "string"
 					},
 					{
-						"description": "医生（邮箱/id/...）",
+						"description": "医生（唯一标识）",
 						"in": "query",
-						"name": "doctor",
+						"name": "doctorId",
 						"required": false,
 						"type": "string"
 					}
@@ -11595,8 +11595,8 @@
 					"title": "处方说明",
 					"type": "string"
 				},
-				"doctor": {
-					"title": "医生（邮箱/id/...）",
+				"doctorId": {
+					"title": "医生（唯一标识）",
 					"type": "string"
 				},
 				"dosageTotal": {

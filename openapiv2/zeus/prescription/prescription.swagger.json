@@ -36,8 +36,8 @@
         },
         "parameters": [
           {
-            "name": "doctor",
-            "description": "医生（邮箱/id/...）",
+            "name": "doctorId",
+            "description": "医生（唯一标识）",
             "in": "query",
             "required": false,
             "type": "string"
@@ -77,8 +77,8 @@
             "format": "int64"
           },
           {
-            "name": "doctor",
-            "description": "医生（邮箱/id/...）",
+            "name": "doctorId",
+            "description": "医生（唯一标识）",
             "in": "query",
             "required": false,
             "type": "string"
@@ -253,9 +253,9 @@
           "type": "string",
           "format": "int64"
         },
-        "doctor": {
+        "doctorId": {
           "type": "string",
-          "title": "医生（邮箱/id/...）"
+          "title": "医生（唯一标识）"
         },
         "name": {
           "type": "string",

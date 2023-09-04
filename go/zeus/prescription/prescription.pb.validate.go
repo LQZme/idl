@@ -896,7 +896,7 @@ func (m *PrescriptionCollect) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for Doctor
+	// no validation rules for DoctorId
 
 	// no validation rules for Name
 
@@ -1016,7 +1016,7 @@ func (m *CollectPrescriptionRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Doctor
+	// no validation rules for DoctorId
 
 	// no validation rules for Id
 
@@ -1122,7 +1122,7 @@ func (m *GetCollectedPrescriptionRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Doctor
+	// no validation rules for DoctorId
 
 	if len(errors) > 0 {
 		return GetCollectedPrescriptionRequestMultiError(errors)
