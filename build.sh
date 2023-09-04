@@ -37,6 +37,7 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --openapiv2_opt logtostderr=true \
     --validate_out="lang=go:./${GO_OUT_DIR}" \
     --validate_opt=paths=source_relative \
+    --field-naming=keep \
     "${PROTOFILE}"
 
    # Check return code, exit if failed
