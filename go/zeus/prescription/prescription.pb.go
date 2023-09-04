@@ -144,8 +144,8 @@ type DrugInfo struct {
 	PrescriptionId int64  `protobuf:"varint,8,opt,name=prescription_id,json=prescriptionId,proto3" json:"prescription_id,omitempty"`  // 处方id
 	HisDrugId      string `protobuf:"bytes,2,opt,name=his_drug_id,json=hisDrugId,proto3" json:"his_drug_id,omitempty"`                // 药材id(his)
 	HisDrugName    string `protobuf:"bytes,3,opt,name=his_drug_name,json=hisDrugName,proto3" json:"his_drug_name,omitempty"`          // 药材名称(his)
-	CenterDrugId   string `protobuf:"bytes,6,opt,name=center_drug_id,json=centerDrugId,proto3" json:"center_drug_id,omitempty"`       // 药材id(数据中台)
-	CenterDrugName string `protobuf:"bytes,7,opt,name=center_drug_name,json=centerDrugName,proto3" json:"center_drug_name,omitempty"` // 药材名称(数据中台)
+	CenterDrugId   string `protobuf:"bytes,6,opt,name=center_drug_id,json=centerDrugId,proto3" json:"center_drug_id,omitempty"`       // 药材id(算法中台)
+	CenterDrugName string `protobuf:"bytes,7,opt,name=center_drug_name,json=centerDrugName,proto3" json:"center_drug_name,omitempty"` // 药材名称(算法中台)
 	Unit           string `protobuf:"bytes,4,opt,name=unit,proto3" json:"unit,omitempty"`                                             // 单位
 	Quantity       int64  `protobuf:"varint,5,opt,name=quantity,proto3" json:"quantity,omitempty"`                                    // 数量
 }
@@ -394,8 +394,8 @@ type Herb struct {
 	unknownFields protoimpl.UnknownFields
 
 	Id             int64  `protobuf:"varint,5,opt,name=id,proto3" json:"id,omitempty"`
-	CenterDrugId   string `protobuf:"bytes,1,opt,name=center_drug_id,json=centerDrugId,proto3" json:"center_drug_id,omitempty"`       // 数据中台药材id
-	CenterDrugName string `protobuf:"bytes,2,opt,name=center_drug_name,json=centerDrugName,proto3" json:"center_drug_name,omitempty"` // 数据中台药材名称
+	CenterDrugId   string `protobuf:"bytes,1,opt,name=center_drug_id,json=centerDrugId,proto3" json:"center_drug_id,omitempty"`       // 算法中台药材id
+	CenterDrugName string `protobuf:"bytes,2,opt,name=center_drug_name,json=centerDrugName,proto3" json:"center_drug_name,omitempty"` // 算法中台药材名称
 	HisDrugId      string `protobuf:"bytes,3,opt,name=his_drug_id,json=hisDrugId,proto3" json:"his_drug_id,omitempty"`                // his药材id
 	HisDrugName    string `protobuf:"bytes,4,opt,name=his_drug_name,json=hisDrugName,proto3" json:"his_drug_name,omitempty"`          // his药材名称
 }
