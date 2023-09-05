@@ -59,6 +59,8 @@ func (m *ExternalTreatmentPlanDetail) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for MedicalRecordId
+
 	// no validation rules for MedicalAdvice
 
 	// no validation rules for Price
