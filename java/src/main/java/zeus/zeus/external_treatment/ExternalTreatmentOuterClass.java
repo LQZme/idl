@@ -26,6 +26,16 @@ public final class ExternalTreatmentOuterClass {
 
     /**
      * <pre>
+     * 病历id
+     * </pre>
+     *
+     * <code>int64 medical_record_id = 5;</code>
+     * @return The medicalRecordId.
+     */
+    long getMedicalRecordId();
+
+    /**
+     * <pre>
      * 医嘱事项
      * </pre>
      *
@@ -144,6 +154,21 @@ public final class ExternalTreatmentOuterClass {
     @java.lang.Override
     public long getId() {
       return id_;
+    }
+
+    public static final int MEDICAL_RECORD_ID_FIELD_NUMBER = 5;
+    private long medicalRecordId_ = 0L;
+    /**
+     * <pre>
+     * 病历id
+     * </pre>
+     *
+     * <code>int64 medical_record_id = 5;</code>
+     * @return The medicalRecordId.
+     */
+    @java.lang.Override
+    public long getMedicalRecordId() {
+      return medicalRecordId_;
     }
 
     public static final int MEDICAL_ADVICE_FIELD_NUMBER = 2;
@@ -295,6 +320,9 @@ public final class ExternalTreatmentOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(4, items_.get(i));
       }
+      if (medicalRecordId_ != 0L) {
+        output.writeInt64(5, medicalRecordId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -319,6 +347,10 @@ public final class ExternalTreatmentOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, items_.get(i));
       }
+      if (medicalRecordId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, medicalRecordId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -336,6 +368,8 @@ public final class ExternalTreatmentOuterClass {
 
       if (getId()
           != other.getId()) return false;
+      if (getMedicalRecordId()
+          != other.getMedicalRecordId()) return false;
       if (!getMedicalAdvice()
           .equals(other.getMedicalAdvice())) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
@@ -357,6 +391,9 @@ public final class ExternalTreatmentOuterClass {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
+      hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMedicalRecordId());
       hash = (37 * hash) + MEDICAL_ADVICE_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalAdvice().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
@@ -498,6 +535,7 @@ public final class ExternalTreatmentOuterClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
+        medicalRecordId_ = 0L;
         medicalAdvice_ = "";
         price_ = 0F;
         if (itemsBuilder_ == null) {
@@ -506,7 +544,7 @@ public final class ExternalTreatmentOuterClass {
           items_ = null;
           itemsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         return this;
       }
 
@@ -541,9 +579,9 @@ public final class ExternalTreatmentOuterClass {
 
       private void buildPartialRepeatedFields(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail result) {
         if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.items_ = items_;
         } else {
@@ -557,9 +595,12 @@ public final class ExternalTreatmentOuterClass {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.medicalAdvice_ = medicalAdvice_;
+          result.medicalRecordId_ = medicalRecordId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.medicalAdvice_ = medicalAdvice_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.price_ = price_;
         }
       }
@@ -611,9 +652,12 @@ public final class ExternalTreatmentOuterClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
+        if (other.getMedicalRecordId() != 0L) {
+          setMedicalRecordId(other.getMedicalRecordId());
+        }
         if (!other.getMedicalAdvice().isEmpty()) {
           medicalAdvice_ = other.medicalAdvice_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (other.getPrice() != 0F) {
@@ -623,7 +667,7 @@ public final class ExternalTreatmentOuterClass {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensureItemsIsMutable();
               items_.addAll(other.items_);
@@ -636,7 +680,7 @@ public final class ExternalTreatmentOuterClass {
               itemsBuilder_.dispose();
               itemsBuilder_ = null;
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000010);
               itemsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getItemsFieldBuilder() : null;
@@ -678,12 +722,12 @@ public final class ExternalTreatmentOuterClass {
               } // case 8
               case 18: {
                 medicalAdvice_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 18
               case 29: {
                 price_ = input.readFloat();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 29
               case 34: {
@@ -699,6 +743,11 @@ public final class ExternalTreatmentOuterClass {
                 }
                 break;
               } // case 34
+              case 40: {
+                medicalRecordId_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -744,6 +793,50 @@ public final class ExternalTreatmentOuterClass {
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
         id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long medicalRecordId_ ;
+      /**
+       * <pre>
+       * 病历id
+       * </pre>
+       *
+       * <code>int64 medical_record_id = 5;</code>
+       * @return The medicalRecordId.
+       */
+      @java.lang.Override
+      public long getMedicalRecordId() {
+        return medicalRecordId_;
+      }
+      /**
+       * <pre>
+       * 病历id
+       * </pre>
+       *
+       * <code>int64 medical_record_id = 5;</code>
+       * @param value The medicalRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalRecordId(long value) {
+
+        medicalRecordId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病历id
+       * </pre>
+       *
+       * <code>int64 medical_record_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalRecordId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        medicalRecordId_ = 0L;
         onChanged();
         return this;
       }
@@ -803,7 +896,7 @@ public final class ExternalTreatmentOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         medicalAdvice_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -817,7 +910,7 @@ public final class ExternalTreatmentOuterClass {
        */
       public Builder clearMedicalAdvice() {
         medicalAdvice_ = getDefaultInstance().getMedicalAdvice();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -835,7 +928,7 @@ public final class ExternalTreatmentOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         medicalAdvice_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -865,7 +958,7 @@ public final class ExternalTreatmentOuterClass {
       public Builder setPrice(float value) {
 
         price_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -878,7 +971,7 @@ public final class ExternalTreatmentOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         price_ = 0F;
         onChanged();
         return this;
@@ -887,9 +980,9 @@ public final class ExternalTreatmentOuterClass {
       private java.util.List<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanRequest> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           items_ = new java.util.ArrayList<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanRequest>(items_);
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -1083,7 +1176,7 @@ public final class ExternalTreatmentOuterClass {
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           itemsBuilder_.clear();
@@ -1188,7 +1281,7 @@ public final class ExternalTreatmentOuterClass {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanRequest, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanRequest.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanRequestOrBuilder>(
                   items_,
-                  ((bitField0_ & 0x00000008) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           items_ = null;
@@ -7103,40 +7196,40 @@ public final class ExternalTreatmentOuterClass {
       "ment.proto\022\027zeus.external_treatment\032\033goo" +
       "gle/protobuf/empty.proto\032\034google/api/ann" +
       "otations.proto\032\027validate/validate.proto\"" +
-      "\226\001\n\033ExternalTreatmentPlanDetail\022\n\n\002id\030\001 " +
-      "\001(\003\022\026\n\016medical_advice\030\002 \001(\t\022\r\n\005price\030\003 \001" +
-      "(\002\022D\n\005items\030\004 \003(\01325.zeus.external_treatm" +
-      "ent.ExternalTreatmentPlanRequest\"\262\001\n\034Ext" +
-      "ernalTreatmentPlanRequest\022U\n\032external_tr" +
-      "eatment_project\030\001 \001(\01321.zeus.external_tr" +
-      "eatment.ExternalTreatmentProject\022;\n\tmate" +
-      "rials\030\002 \003(\0132(.zeus.external_treatment.Pr" +
-      "ojectMaterial\"z\n\025ExternalTreatmentPlan\022\n" +
-      "\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\026\n" +
-      "\016medical_advice\030\003 \001(\t\022\r\n\005price\030\004 \001(\002\022\023\n\013" +
-      "create_time\030\005 \001(\t\"\252\001\n\030ExternalTreatmentP" +
-      "roject\022\n\n\002id\030\001 \001(\003\022\"\n\032external_treatment" +
-      "_plan_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004na" +
-      "me\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(" +
-      "\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\"\177\n\017Projec" +
-      "tMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_treatm" +
-      "ent_project_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004ty" +
-      "pe\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\"" +
-      "\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetReque" +
-      "st\022\031\n\021medical_record_id\030\001 \001(\0032\360\002\n\030Extern" +
-      "alTreatmentService\022|\n\014CreateUpdate\0224.zeu" +
-      "s.external_treatment.ExternalTreatmentPl" +
-      "anDetail\0324.zeus.external_treatment.Exter" +
-      "nalTreatmentPlanDetail\"\000\022r\n\006Delete\022&.zeu" +
-      "s.external_treatment.DeleteRequest\032\026.goo" +
-      "gle.protobuf.Empty\"(\202\323\344\223\002\"* /v1/zeus/ext" +
-      "ernal_treatment/{id}\022b\n\003Get\022#.zeus.exter" +
-      "nal_treatment.GetRequest\0324.zeus.external" +
-      "_treatment.ExternalTreatmentPlanDetail\"\000" +
-      "Bq\n\027zeus.external_treatmentB\033ExternalTre" +
-      "atmentOuterClassZ9gitlab.yzygs.com/physi" +
-      "cian/idl/go/zeus/external_treatmentb\006pro" +
-      "to3"
+      "\261\001\n\033ExternalTreatmentPlanDetail\022\n\n\002id\030\001 " +
+      "\001(\003\022\031\n\021medical_record_id\030\005 \001(\003\022\026\n\016medica" +
+      "l_advice\030\002 \001(\t\022\r\n\005price\030\003 \001(\002\022D\n\005items\030\004" +
+      " \003(\01325.zeus.external_treatment.ExternalT" +
+      "reatmentPlanRequest\"\262\001\n\034ExternalTreatmen" +
+      "tPlanRequest\022U\n\032external_treatment_proje" +
+      "ct\030\001 \001(\01321.zeus.external_treatment.Exter" +
+      "nalTreatmentProject\022;\n\tmaterials\030\002 \003(\0132(" +
+      ".zeus.external_treatment.ProjectMaterial" +
+      "\"z\n\025ExternalTreatmentPlan\022\n\n\002id\030\001 \001(\003\022\031\n" +
+      "\021medical_record_id\030\002 \001(\003\022\026\n\016medical_advi" +
+      "ce\030\003 \001(\t\022\r\n\005price\030\004 \001(\002\022\023\n\013create_time\030\005" +
+      " \001(\t\"\252\001\n\030ExternalTreatmentProject\022\n\n\002id\030" +
+      "\001 \001(\003\022\"\n\032external_treatment_plan_id\030\002 \001(" +
+      "\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004t" +
+      "ype\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004days\030\007 \001" +
+      "(\003\022\r\n\005total\030\010 \001(\003\"\177\n\017ProjectMaterial\022\n\n\002" +
+      "id\030\001 \001(\003\022%\n\035external_treatment_project_i" +
+      "d\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006d" +
+      "osage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\"\033\n\rDeleteRequ" +
+      "est\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical" +
+      "_record_id\030\001 \001(\0032\360\002\n\030ExternalTreatmentSe" +
+      "rvice\022|\n\014CreateUpdate\0224.zeus.external_tr" +
+      "eatment.ExternalTreatmentPlanDetail\0324.ze" +
+      "us.external_treatment.ExternalTreatmentP" +
+      "lanDetail\"\000\022r\n\006Delete\022&.zeus.external_tr" +
+      "eatment.DeleteRequest\032\026.google.protobuf." +
+      "Empty\"(\202\323\344\223\002\"* /v1/zeus/external_treatme" +
+      "nt/{id}\022b\n\003Get\022#.zeus.external_treatment" +
+      ".GetRequest\0324.zeus.external_treatment.Ex" +
+      "ternalTreatmentPlanDetail\"\000Bq\n\027zeus.exte" +
+      "rnal_treatmentB\033ExternalTreatmentOuterCl" +
+      "assZ9gitlab.yzygs.com/physician/idl/go/z" +
+      "eus/external_treatmentb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7150,7 +7243,7 @@ public final class ExternalTreatmentOuterClass {
     internal_static_zeus_external_treatment_ExternalTreatmentPlanDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_ExternalTreatmentPlanDetail_descriptor,
-        new java.lang.String[] { "Id", "MedicalAdvice", "Price", "Items", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", "Items", });
     internal_static_zeus_external_treatment_ExternalTreatmentPlanRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_zeus_external_treatment_ExternalTreatmentPlanRequest_fieldAccessorTable = new

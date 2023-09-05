@@ -245,6 +245,11 @@
           "type": "string",
           "format": "int64"
         },
+        "medicalRecordId": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
         "medicalAdvice": {
           "type": "string",
           "title": "医嘱事项"
