@@ -9,6 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "validate/validate.proto";
 import "zeus/prescription/prescription.proto";
+import "zeus/external_treatment/external_treatment.proto";
 
 service MedicalRecordService {
   // 新建病历
@@ -52,6 +53,7 @@ message GetMedicalRecordRequest {
 message GetMedicalRecordResponse {
   MedicalRecord medical_record = 1; // 病历基础信息
   repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+  external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3; // 外治方案
 }
 
 message CreateMedicalRecordRequest {
@@ -110,9 +112,11 @@ message UpdateMedicalRecordRequest {
   int64 id = 3; // 病历id
   MedicalRecord medical_record = 1; // 病历基础信息
   repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+  external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4; // 外治方案
 }
 
 message UpdateMedicalRecordResponse {
   MedicalRecord medical_record = 1; // 病历基础信息
   repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处理后的处方列表(展示用)
+  external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3; // 外治方案
 }
