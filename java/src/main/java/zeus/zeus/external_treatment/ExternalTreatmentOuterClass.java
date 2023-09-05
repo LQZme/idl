@@ -2458,6 +2458,26 @@ public final class ExternalTreatmentOuterClass {
      * @return The price.
      */
     float getPrice();
+
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 5;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 5;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
   }
   /**
    * <pre>
@@ -2477,6 +2497,7 @@ public final class ExternalTreatmentOuterClass {
     }
     private ExternalTreatmentPlan() {
       medicalAdvice_ = "";
+      createTime_ = "";
     }
 
     @java.lang.Override
@@ -2587,6 +2608,53 @@ public final class ExternalTreatmentOuterClass {
       return price_;
     }
 
+    public static final int CREATE_TIME_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 5;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 5;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2613,6 +2681,9 @@ public final class ExternalTreatmentOuterClass {
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(4, price_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, createTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2636,6 +2707,9 @@ public final class ExternalTreatmentOuterClass {
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(4, price_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, createTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2661,6 +2735,8 @@ public final class ExternalTreatmentOuterClass {
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2683,6 +2759,8 @@ public final class ExternalTreatmentOuterClass {
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2822,6 +2900,7 @@ public final class ExternalTreatmentOuterClass {
         medicalRecordId_ = 0L;
         medicalAdvice_ = "";
         price_ = 0F;
+        createTime_ = "";
         return this;
       }
 
@@ -2866,6 +2945,9 @@ public final class ExternalTreatmentOuterClass {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.price_ = price_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.createTime_ = createTime_;
         }
       }
 
@@ -2927,6 +3009,11 @@ public final class ExternalTreatmentOuterClass {
         if (other.getPrice() != 0F) {
           setPrice(other.getPrice());
         }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2973,6 +3060,11 @@ public final class ExternalTreatmentOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 37
+              case 42: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3198,6 +3290,98 @@ public final class ExternalTreatmentOuterClass {
       public Builder clearPrice() {
         bitField0_ = (bitField0_ & ~0x00000008);
         price_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 5;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 5;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 5;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 5;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -6927,31 +7111,32 @@ public final class ExternalTreatmentOuterClass {
       "eatment_project\030\001 \001(\01321.zeus.external_tr" +
       "eatment.ExternalTreatmentProject\022;\n\tmate" +
       "rials\030\002 \003(\0132(.zeus.external_treatment.Pr" +
-      "ojectMaterial\"e\n\025ExternalTreatmentPlan\022\n" +
+      "ojectMaterial\"z\n\025ExternalTreatmentPlan\022\n" +
       "\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\026\n" +
-      "\016medical_advice\030\003 \001(\t\022\r\n\005price\030\004 \001(\002\"\252\001\n" +
-      "\030ExternalTreatmentProject\022\n\n\002id\030\001 \001(\003\022\"\n" +
-      "\032external_treatment_plan_id\030\002 \001(\003\022\022\n\npro" +
-      "ject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(" +
-      "\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005to" +
-      "tal\030\010 \001(\003\"\177\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\003" +
-      "\022%\n\035external_treatment_project_id\030\002 \001(\003\022" +
-      "\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 " +
-      "\001(\003\022\r\n\005total\030\006 \001(\003\"\033\n\rDeleteRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical_record_" +
-      "id\030\001 \001(\0032\360\002\n\030ExternalTreatmentService\022|\n" +
-      "\014CreateUpdate\0224.zeus.external_treatment." +
-      "ExternalTreatmentPlanDetail\0324.zeus.exter" +
-      "nal_treatment.ExternalTreatmentPlanDetai" +
-      "l\"\000\022r\n\006Delete\022&.zeus.external_treatment." +
-      "DeleteRequest\032\026.google.protobuf.Empty\"(\202" +
-      "\323\344\223\002\"* /v1/zeus/external_treatment/{id}\022" +
-      "b\n\003Get\022#.zeus.external_treatment.GetRequ" +
-      "est\0324.zeus.external_treatment.ExternalTr" +
-      "eatmentPlanDetail\"\000Bq\n\027zeus.external_tre" +
-      "atmentB\033ExternalTreatmentOuterClassZ9git" +
-      "lab.yzygs.com/physician/idl/go/zeus/exte" +
-      "rnal_treatmentb\006proto3"
+      "\016medical_advice\030\003 \001(\t\022\r\n\005price\030\004 \001(\002\022\023\n\013" +
+      "create_time\030\005 \001(\t\"\252\001\n\030ExternalTreatmentP" +
+      "roject\022\n\n\002id\030\001 \001(\003\022\"\n\032external_treatment" +
+      "_plan_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004na" +
+      "me\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(" +
+      "\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\"\177\n\017Projec" +
+      "tMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_treatm" +
+      "ent_project_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004ty" +
+      "pe\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\"" +
+      "\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetReque" +
+      "st\022\031\n\021medical_record_id\030\001 \001(\0032\360\002\n\030Extern" +
+      "alTreatmentService\022|\n\014CreateUpdate\0224.zeu" +
+      "s.external_treatment.ExternalTreatmentPl" +
+      "anDetail\0324.zeus.external_treatment.Exter" +
+      "nalTreatmentPlanDetail\"\000\022r\n\006Delete\022&.zeu" +
+      "s.external_treatment.DeleteRequest\032\026.goo" +
+      "gle.protobuf.Empty\"(\202\323\344\223\002\"* /v1/zeus/ext" +
+      "ernal_treatment/{id}\022b\n\003Get\022#.zeus.exter" +
+      "nal_treatment.GetRequest\0324.zeus.external" +
+      "_treatment.ExternalTreatmentPlanDetail\"\000" +
+      "Bq\n\027zeus.external_treatmentB\033ExternalTre" +
+      "atmentOuterClassZ9gitlab.yzygs.com/physi" +
+      "cian/idl/go/zeus/external_treatmentb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6977,7 +7162,7 @@ public final class ExternalTreatmentOuterClass {
     internal_static_zeus_external_treatment_ExternalTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_ExternalTreatmentPlan_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", "CreateTime", });
     internal_static_zeus_external_treatment_ExternalTreatmentProject_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_external_treatment_ExternalTreatmentProject_fieldAccessorTable = new
