@@ -40,6 +40,7 @@ message ExternalTreatmentPlan {
   int64 medical_record_id = 2; // 病历id
   string medical_advice = 3; // 医嘱事项
   float price = 4; // 总价
+  string create_time = 5; // 创建时间
 }
 
 // 外治项目表
