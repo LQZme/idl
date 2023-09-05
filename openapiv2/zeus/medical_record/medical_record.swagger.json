@@ -222,6 +222,10 @@
                     "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
                   },
                   "title": "处方列表"
+                },
+                "externalTreatmentPlan": {
+                  "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+                  "title": "外治方案"
                 }
               }
             }
@@ -234,6 +238,123 @@
     }
   },
   "definitions": {
+    "external_treatmentExternalTreatmentPlanDetail": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medicalAdvice": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "price": {
+          "type": "number",
+          "format": "float",
+          "title": "总价"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatmentExternalTreatmentPlanRequest"
+          },
+          "title": "外治项目列表"
+        }
+      }
+    },
+    "external_treatmentExternalTreatmentPlanRequest": {
+      "type": "object",
+      "properties": {
+        "externalTreatmentProject": {
+          "$ref": "#/definitions/external_treatmentExternalTreatmentProject",
+          "title": "外治项目"
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatmentProjectMaterial"
+          },
+          "title": "材料列表"
+        }
+      }
+    },
+    "external_treatmentExternalTreatmentProject": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "externalTreatmentPlanId": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治方案id"
+        },
+        "projectId": {
+          "type": "string",
+          "title": "项目id"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "项目类型"
+        },
+        "frequency": {
+          "type": "string",
+          "title": "频率"
+        },
+        "days": {
+          "type": "string",
+          "format": "int64",
+          "title": "天数"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数（次）"
+        }
+      },
+      "title": "外治项目表"
+    },
+    "external_treatmentProjectMaterial": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "externalTreatmentProjectId": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治项目id"
+        },
+        "name": {
+          "type": "string",
+          "title": "材料名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "用量"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        }
+      },
+      "title": "项目材料表"
+    },
     "medical_recordCreateMedicalRecordRequest": {
       "type": "object",
       "properties": {
@@ -292,6 +413,10 @@
             "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
           },
           "title": "处方列表"
+        },
+        "externalTreatmentPlan": {
+          "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+          "title": "外治方案"
         }
       }
     },
@@ -410,6 +535,10 @@
             "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
           },
           "title": "处理后的处方列表(展示用)"
+        },
+        "externalTreatmentPlan": {
+          "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+          "title": "外治方案"
         }
       }
     },

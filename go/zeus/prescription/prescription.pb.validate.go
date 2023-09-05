@@ -797,6 +797,8 @@ func (m *Prescription) validate(all bool) error {
 
 	// no validation rules for Desc
 
+	// no validation rules for CreateTime
+
 	if len(errors) > 0 {
 		return PrescriptionMultiError(errors)
 	}

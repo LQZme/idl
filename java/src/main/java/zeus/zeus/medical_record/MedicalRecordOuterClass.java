@@ -565,6 +565,33 @@ public final class MedicalRecordOuterClass {
      */
     zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return Whether the externalTreatmentPlan field is set.
+     */
+    boolean hasExternalTreatmentPlan();
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return The externalTreatmentPlan.
+     */
+    zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan();
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     */
+    zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.medical_record.GetMedicalRecordResponse}
@@ -701,6 +728,44 @@ public final class MedicalRecordOuterClass {
       return prescriptions_.get(index);
     }
 
+    public static final int EXTERNAL_TREATMENT_PLAN_FIELD_NUMBER = 3;
+    private zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail externalTreatmentPlan_;
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return Whether the externalTreatmentPlan field is set.
+     */
+    @java.lang.Override
+    public boolean hasExternalTreatmentPlan() {
+      return externalTreatmentPlan_ != null;
+    }
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return The externalTreatmentPlan.
+     */
+    @java.lang.Override
+    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan() {
+      return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+    }
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     */
+    @java.lang.Override
+    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder() {
+      return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -721,6 +786,9 @@ public final class MedicalRecordOuterClass {
       for (int i = 0; i < prescriptions_.size(); i++) {
         output.writeMessage(2, prescriptions_.get(i));
       }
+      if (externalTreatmentPlan_ != null) {
+        output.writeMessage(3, getExternalTreatmentPlan());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -737,6 +805,10 @@ public final class MedicalRecordOuterClass {
       for (int i = 0; i < prescriptions_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, prescriptions_.get(i));
+      }
+      if (externalTreatmentPlan_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getExternalTreatmentPlan());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -760,6 +832,11 @@ public final class MedicalRecordOuterClass {
       }
       if (!getPrescriptionsList()
           .equals(other.getPrescriptionsList())) return false;
+      if (hasExternalTreatmentPlan() != other.hasExternalTreatmentPlan()) return false;
+      if (hasExternalTreatmentPlan()) {
+        if (!getExternalTreatmentPlan()
+            .equals(other.getExternalTreatmentPlan())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -778,6 +855,10 @@ public final class MedicalRecordOuterClass {
       if (getPrescriptionsCount() > 0) {
         hash = (37 * hash) + PRESCRIPTIONS_FIELD_NUMBER;
         hash = (53 * hash) + getPrescriptionsList().hashCode();
+      }
+      if (hasExternalTreatmentPlan()) {
+        hash = (37 * hash) + EXTERNAL_TREATMENT_PLAN_FIELD_NUMBER;
+        hash = (53 * hash) + getExternalTreatmentPlan().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -922,6 +1003,11 @@ public final class MedicalRecordOuterClass {
           prescriptionsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
+        externalTreatmentPlan_ = null;
+        if (externalTreatmentPlanBuilder_ != null) {
+          externalTreatmentPlanBuilder_.dispose();
+          externalTreatmentPlanBuilder_ = null;
+        }
         return this;
       }
 
@@ -972,6 +1058,11 @@ public final class MedicalRecordOuterClass {
           result.medicalRecord_ = medicalRecordBuilder_ == null
               ? medicalRecord_
               : medicalRecordBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.externalTreatmentPlan_ = externalTreatmentPlanBuilder_ == null
+              ? externalTreatmentPlan_
+              : externalTreatmentPlanBuilder_.build();
         }
       }
 
@@ -1048,6 +1139,9 @@ public final class MedicalRecordOuterClass {
             }
           }
         }
+        if (other.hasExternalTreatmentPlan()) {
+          mergeExternalTreatmentPlan(other.getExternalTreatmentPlan());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1094,6 +1188,13 @@ public final class MedicalRecordOuterClass {
                 }
                 break;
               } // case 18
+              case 26: {
+                input.readMessage(
+                    getExternalTreatmentPlanFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1576,6 +1677,161 @@ public final class MedicalRecordOuterClass {
           prescriptions_ = null;
         }
         return prescriptionsBuilder_;
+      }
+
+      private zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail externalTreatmentPlan_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder> externalTreatmentPlanBuilder_;
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       * @return Whether the externalTreatmentPlan field is set.
+       */
+      public boolean hasExternalTreatmentPlan() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       * @return The externalTreatmentPlan.
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan() {
+        if (externalTreatmentPlanBuilder_ == null) {
+          return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+        } else {
+          return externalTreatmentPlanBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder setExternalTreatmentPlan(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail value) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          externalTreatmentPlan_ = value;
+        } else {
+          externalTreatmentPlanBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder setExternalTreatmentPlan(
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder builderForValue) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          externalTreatmentPlan_ = builderForValue.build();
+        } else {
+          externalTreatmentPlanBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder mergeExternalTreatmentPlan(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail value) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            externalTreatmentPlan_ != null &&
+            externalTreatmentPlan_ != zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()) {
+            getExternalTreatmentPlanBuilder().mergeFrom(value);
+          } else {
+            externalTreatmentPlan_ = value;
+          }
+        } else {
+          externalTreatmentPlanBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder clearExternalTreatmentPlan() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        externalTreatmentPlan_ = null;
+        if (externalTreatmentPlanBuilder_ != null) {
+          externalTreatmentPlanBuilder_.dispose();
+          externalTreatmentPlanBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder getExternalTreatmentPlanBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return getExternalTreatmentPlanFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder() {
+        if (externalTreatmentPlanBuilder_ != null) {
+          return externalTreatmentPlanBuilder_.getMessageOrBuilder();
+        } else {
+          return externalTreatmentPlan_ == null ?
+              zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder> 
+          getExternalTreatmentPlanFieldBuilder() {
+        if (externalTreatmentPlanBuilder_ == null) {
+          externalTreatmentPlanBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder>(
+                  getExternalTreatmentPlan(),
+                  getParentForChildren(),
+                  isClean());
+          externalTreatmentPlan_ = null;
+        }
+        return externalTreatmentPlanBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -9460,6 +9716,33 @@ public final class MedicalRecordOuterClass {
      */
     zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+     * @return Whether the externalTreatmentPlan field is set.
+     */
+    boolean hasExternalTreatmentPlan();
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+     * @return The externalTreatmentPlan.
+     */
+    zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan();
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+     */
+    zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.medical_record.UpdateMedicalRecordRequest}
@@ -9611,6 +9894,44 @@ public final class MedicalRecordOuterClass {
       return prescriptions_.get(index);
     }
 
+    public static final int EXTERNAL_TREATMENT_PLAN_FIELD_NUMBER = 4;
+    private zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail externalTreatmentPlan_;
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+     * @return Whether the externalTreatmentPlan field is set.
+     */
+    @java.lang.Override
+    public boolean hasExternalTreatmentPlan() {
+      return externalTreatmentPlan_ != null;
+    }
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+     * @return The externalTreatmentPlan.
+     */
+    @java.lang.Override
+    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan() {
+      return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+    }
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+     */
+    @java.lang.Override
+    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder() {
+      return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9634,6 +9955,9 @@ public final class MedicalRecordOuterClass {
       if (id_ != 0L) {
         output.writeInt64(3, id_);
       }
+      if (externalTreatmentPlan_ != null) {
+        output.writeMessage(4, getExternalTreatmentPlan());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -9654,6 +9978,10 @@ public final class MedicalRecordOuterClass {
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(3, id_);
+      }
+      if (externalTreatmentPlan_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getExternalTreatmentPlan());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9679,6 +10007,11 @@ public final class MedicalRecordOuterClass {
       }
       if (!getPrescriptionsList()
           .equals(other.getPrescriptionsList())) return false;
+      if (hasExternalTreatmentPlan() != other.hasExternalTreatmentPlan()) return false;
+      if (hasExternalTreatmentPlan()) {
+        if (!getExternalTreatmentPlan()
+            .equals(other.getExternalTreatmentPlan())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9700,6 +10033,10 @@ public final class MedicalRecordOuterClass {
       if (getPrescriptionsCount() > 0) {
         hash = (37 * hash) + PRESCRIPTIONS_FIELD_NUMBER;
         hash = (53 * hash) + getPrescriptionsList().hashCode();
+      }
+      if (hasExternalTreatmentPlan()) {
+        hash = (37 * hash) + EXTERNAL_TREATMENT_PLAN_FIELD_NUMBER;
+        hash = (53 * hash) + getExternalTreatmentPlan().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -9845,6 +10182,11 @@ public final class MedicalRecordOuterClass {
           prescriptionsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
+        externalTreatmentPlan_ = null;
+        if (externalTreatmentPlanBuilder_ != null) {
+          externalTreatmentPlanBuilder_.dispose();
+          externalTreatmentPlanBuilder_ = null;
+        }
         return this;
       }
 
@@ -9898,6 +10240,11 @@ public final class MedicalRecordOuterClass {
           result.medicalRecord_ = medicalRecordBuilder_ == null
               ? medicalRecord_
               : medicalRecordBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.externalTreatmentPlan_ = externalTreatmentPlanBuilder_ == null
+              ? externalTreatmentPlan_
+              : externalTreatmentPlanBuilder_.build();
         }
       }
 
@@ -9977,6 +10324,9 @@ public final class MedicalRecordOuterClass {
             }
           }
         }
+        if (other.hasExternalTreatmentPlan()) {
+          mergeExternalTreatmentPlan(other.getExternalTreatmentPlan());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10028,6 +10378,13 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 24
+              case 34: {
+                input.readMessage(
+                    getExternalTreatmentPlanFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10555,6 +10912,161 @@ public final class MedicalRecordOuterClass {
         }
         return prescriptionsBuilder_;
       }
+
+      private zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail externalTreatmentPlan_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder> externalTreatmentPlanBuilder_;
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       * @return Whether the externalTreatmentPlan field is set.
+       */
+      public boolean hasExternalTreatmentPlan() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       * @return The externalTreatmentPlan.
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan() {
+        if (externalTreatmentPlanBuilder_ == null) {
+          return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+        } else {
+          return externalTreatmentPlanBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       */
+      public Builder setExternalTreatmentPlan(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail value) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          externalTreatmentPlan_ = value;
+        } else {
+          externalTreatmentPlanBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       */
+      public Builder setExternalTreatmentPlan(
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder builderForValue) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          externalTreatmentPlan_ = builderForValue.build();
+        } else {
+          externalTreatmentPlanBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       */
+      public Builder mergeExternalTreatmentPlan(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail value) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            externalTreatmentPlan_ != null &&
+            externalTreatmentPlan_ != zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()) {
+            getExternalTreatmentPlanBuilder().mergeFrom(value);
+          } else {
+            externalTreatmentPlan_ = value;
+          }
+        } else {
+          externalTreatmentPlanBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       */
+      public Builder clearExternalTreatmentPlan() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        externalTreatmentPlan_ = null;
+        if (externalTreatmentPlanBuilder_ != null) {
+          externalTreatmentPlanBuilder_.dispose();
+          externalTreatmentPlanBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder getExternalTreatmentPlanBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getExternalTreatmentPlanFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder() {
+        if (externalTreatmentPlanBuilder_ != null) {
+          return externalTreatmentPlanBuilder_.getMessageOrBuilder();
+        } else {
+          return externalTreatmentPlan_ == null ?
+              zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder> 
+          getExternalTreatmentPlanFieldBuilder() {
+        if (externalTreatmentPlanBuilder_ == null) {
+          externalTreatmentPlanBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder>(
+                  getExternalTreatmentPlan(),
+                  getParentForChildren(),
+                  isClean());
+          externalTreatmentPlan_ = null;
+        }
+        return externalTreatmentPlanBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -10693,6 +11205,33 @@ public final class MedicalRecordOuterClass {
      */
     zeus.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return Whether the externalTreatmentPlan field is set.
+     */
+    boolean hasExternalTreatmentPlan();
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return The externalTreatmentPlan.
+     */
+    zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan();
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     */
+    zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.medical_record.UpdateMedicalRecordResponse}
@@ -10829,6 +11368,44 @@ public final class MedicalRecordOuterClass {
       return prescriptions_.get(index);
     }
 
+    public static final int EXTERNAL_TREATMENT_PLAN_FIELD_NUMBER = 3;
+    private zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail externalTreatmentPlan_;
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return Whether the externalTreatmentPlan field is set.
+     */
+    @java.lang.Override
+    public boolean hasExternalTreatmentPlan() {
+      return externalTreatmentPlan_ != null;
+    }
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     * @return The externalTreatmentPlan.
+     */
+    @java.lang.Override
+    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan() {
+      return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+    }
+    /**
+     * <pre>
+     * 外治方案
+     * </pre>
+     *
+     * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+     */
+    @java.lang.Override
+    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder() {
+      return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10849,6 +11426,9 @@ public final class MedicalRecordOuterClass {
       for (int i = 0; i < prescriptions_.size(); i++) {
         output.writeMessage(2, prescriptions_.get(i));
       }
+      if (externalTreatmentPlan_ != null) {
+        output.writeMessage(3, getExternalTreatmentPlan());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10865,6 +11445,10 @@ public final class MedicalRecordOuterClass {
       for (int i = 0; i < prescriptions_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, prescriptions_.get(i));
+      }
+      if (externalTreatmentPlan_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getExternalTreatmentPlan());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10888,6 +11472,11 @@ public final class MedicalRecordOuterClass {
       }
       if (!getPrescriptionsList()
           .equals(other.getPrescriptionsList())) return false;
+      if (hasExternalTreatmentPlan() != other.hasExternalTreatmentPlan()) return false;
+      if (hasExternalTreatmentPlan()) {
+        if (!getExternalTreatmentPlan()
+            .equals(other.getExternalTreatmentPlan())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10906,6 +11495,10 @@ public final class MedicalRecordOuterClass {
       if (getPrescriptionsCount() > 0) {
         hash = (37 * hash) + PRESCRIPTIONS_FIELD_NUMBER;
         hash = (53 * hash) + getPrescriptionsList().hashCode();
+      }
+      if (hasExternalTreatmentPlan()) {
+        hash = (37 * hash) + EXTERNAL_TREATMENT_PLAN_FIELD_NUMBER;
+        hash = (53 * hash) + getExternalTreatmentPlan().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -11050,6 +11643,11 @@ public final class MedicalRecordOuterClass {
           prescriptionsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
+        externalTreatmentPlan_ = null;
+        if (externalTreatmentPlanBuilder_ != null) {
+          externalTreatmentPlanBuilder_.dispose();
+          externalTreatmentPlanBuilder_ = null;
+        }
         return this;
       }
 
@@ -11100,6 +11698,11 @@ public final class MedicalRecordOuterClass {
           result.medicalRecord_ = medicalRecordBuilder_ == null
               ? medicalRecord_
               : medicalRecordBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.externalTreatmentPlan_ = externalTreatmentPlanBuilder_ == null
+              ? externalTreatmentPlan_
+              : externalTreatmentPlanBuilder_.build();
         }
       }
 
@@ -11176,6 +11779,9 @@ public final class MedicalRecordOuterClass {
             }
           }
         }
+        if (other.hasExternalTreatmentPlan()) {
+          mergeExternalTreatmentPlan(other.getExternalTreatmentPlan());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -11222,6 +11828,13 @@ public final class MedicalRecordOuterClass {
                 }
                 break;
               } // case 18
+              case 26: {
+                input.readMessage(
+                    getExternalTreatmentPlanFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11705,6 +12318,161 @@ public final class MedicalRecordOuterClass {
         }
         return prescriptionsBuilder_;
       }
+
+      private zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail externalTreatmentPlan_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder> externalTreatmentPlanBuilder_;
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       * @return Whether the externalTreatmentPlan field is set.
+       */
+      public boolean hasExternalTreatmentPlan() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       * @return The externalTreatmentPlan.
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail getExternalTreatmentPlan() {
+        if (externalTreatmentPlanBuilder_ == null) {
+          return externalTreatmentPlan_ == null ? zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+        } else {
+          return externalTreatmentPlanBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder setExternalTreatmentPlan(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail value) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          externalTreatmentPlan_ = value;
+        } else {
+          externalTreatmentPlanBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder setExternalTreatmentPlan(
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder builderForValue) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          externalTreatmentPlan_ = builderForValue.build();
+        } else {
+          externalTreatmentPlanBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder mergeExternalTreatmentPlan(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail value) {
+        if (externalTreatmentPlanBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            externalTreatmentPlan_ != null &&
+            externalTreatmentPlan_ != zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()) {
+            getExternalTreatmentPlanBuilder().mergeFrom(value);
+          } else {
+            externalTreatmentPlan_ = value;
+          }
+        } else {
+          externalTreatmentPlanBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public Builder clearExternalTreatmentPlan() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        externalTreatmentPlan_ = null;
+        if (externalTreatmentPlanBuilder_ != null) {
+          externalTreatmentPlanBuilder_.dispose();
+          externalTreatmentPlanBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder getExternalTreatmentPlanBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return getExternalTreatmentPlanFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder getExternalTreatmentPlanOrBuilder() {
+        if (externalTreatmentPlanBuilder_ != null) {
+          return externalTreatmentPlanBuilder_.getMessageOrBuilder();
+        } else {
+          return externalTreatmentPlan_ == null ?
+              zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance() : externalTreatmentPlan_;
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案
+       * </pre>
+       *
+       * <code>.zeus.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder> 
+          getExternalTreatmentPlanFieldBuilder() {
+        if (externalTreatmentPlanBuilder_ == null) {
+          externalTreatmentPlanBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.Builder, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetailOrBuilder>(
+                  getExternalTreatmentPlan(),
+                  getParentForChildren(),
+                  isClean());
+          externalTreatmentPlan_ = null;
+        }
+        return externalTreatmentPlanBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -11827,65 +12595,73 @@ public final class MedicalRecordOuterClass {
       "to\022\023zeus.medical_record\032\033google/protobuf" +
       "/empty.proto\032\034google/api/annotations.pro" +
       "to\032\027validate/validate.proto\032$zeus/prescr" +
-      "iption/prescription.proto\"%\n\027GetMedicalR" +
-      "ecordRequest\022\n\n\002id\030\001 \001(\003\"\236\001\n\030GetMedicalR" +
-      "ecordResponse\022:\n\016medical_record\030\001 \001(\0132\"." +
+      "iption/prescription.proto\0320zeus/external" +
+      "_treatment/external_treatment.proto\"%\n\027G" +
+      "etMedicalRecordRequest\022\n\n\002id\030\001 \001(\003\"\365\001\n\030G" +
+      "etMedicalRecordResponse\022:\n\016medical_recor" +
+      "d\030\001 \001(\0132\".zeus.medical_record.MedicalRec" +
+      "ord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.prescr" +
+      "iption.PrescriptionBasicAndDrugInfo\022U\n\027e" +
+      "xternal_treatment_plan\030\003 \001(\01324.zeus.exte" +
+      "rnal_treatment.ExternalTreatmentPlanDeta" +
+      "il\"k\n\032CreateMedicalRecordRequest\022\014\n\004name" +
+      "\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t" +
+      "\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\"\204\001\n\033GetM" +
+      "edicalRecordListRequest\022\014\n\004page\030\001 \001(\003\022\021\n" +
+      "\tpage_size\030\002 \001(\003\022\016\n\006filter\030\004 \001(\t\022\016\n\006stat" +
+      "us\030\007 \001(\003\022\022\n\nstart_time\030\005 \001(\t\022\020\n\010end_time" +
+      "\030\006 \001(\t\"`\n\034GetMedicalRecordListResponse\022\r" +
+      "\n\005total\030\001 \001(\003\0221\n\005items\030\002 \003(\0132\".zeus.medi" +
+      "cal_record.MedicalRecord\"(\n\032DeleteMedica" +
+      "lRecordRequest\022\n\n\002id\030\001 \001(\003\"\365\003\n\rMedicalRe" +
+      "cord\022\n\n\002id\030\025 \001(\003\022\014\n\004name\030\001 \001(\t\022\016\n\006gender" +
+      "\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022" +
+      "\016\n\006doctor\030\005 \001(\t\022\027\n\017chief_complaint\030\006 \001(\t" +
+      "\022\037\n\027current_medical_history\030\007 \001(\t\022\024\n\014pas" +
+      "t_history\030\010 \001(\t\022\027\n\017pulse_condition\030\t \001(\t" +
+      "\022\024\n\014tongue_image\030\n \001(\t\022\026\n\016blood_pressure" +
+      "\030\013 \001(\003\022\024\n\014blood_oxygen\030\014 \001(\003\022\022\n\nheart_ra" +
+      "te\030\r \001(\003\022\034\n\024physical_examination\030\016 \001(\t\022\"" +
+      "\n\032western_medicine_diagnosis\030\017 \001(\t\022\"\n\032ch" +
+      "inese_medicine_diagnosis\030\020 \001(\t\022\025\n\rsyndro" +
+      "me_type\030\021 \001(\t\022\032\n\022therapeutic_method\030\022 \001(" +
+      "\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 \001(\003\022\013\n" +
+      "\003age\030\026 \001(\003\"\203\002\n\032UpdateMedicalRecordReques" +
+      "t\022\n\n\002id\030\003 \001(\003\022:\n\016medical_record\030\001 \001(\0132\"." +
       "zeus.medical_record.MedicalRecord\022F\n\rpre" +
       "scriptions\030\002 \003(\0132/.zeus.prescription.Pre" +
-      "scriptionBasicAndDrugInfo\"k\n\032CreateMedic" +
-      "alRecordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030" +
-      "\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016" +
-      "\n\006doctor\030\005 \001(\t\"\204\001\n\033GetMedicalRecordListR" +
-      "equest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022" +
-      "\016\n\006filter\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart" +
-      "_time\030\005 \001(\t\022\020\n\010end_time\030\006 \001(\t\"`\n\034GetMedi" +
-      "calRecordListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005" +
-      "items\030\002 \003(\0132\".zeus.medical_record.Medica" +
-      "lRecord\"(\n\032DeleteMedicalRecordRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"\365\003\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022" +
-      "\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthda" +
-      "y\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027" +
-      "\n\017chief_complaint\030\006 \001(\t\022\037\n\027current_medic" +
-      "al_history\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027" +
-      "\n\017pulse_condition\030\t \001(\t\022\024\n\014tongue_image\030" +
-      "\n \001(\t\022\026\n\016blood_pressure\030\013 \001(\003\022\024\n\014blood_o" +
-      "xygen\030\014 \001(\003\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physi" +
-      "cal_examination\030\016 \001(\t\022\"\n\032western_medicin" +
-      "e_diagnosis\030\017 \001(\t\022\"\n\032chinese_medicine_di" +
-      "agnosis\030\020 \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022" +
-      "therapeutic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023" +
-      " \001(\t\022\016\n\006status\030\024 \001(\003\022\013\n\003age\030\026 \001(\003\"\254\001\n\032Up" +
-      "dateMedicalRecordRequest\022\n\n\002id\030\003 \001(\003\022:\n\016" +
-      "medical_record\030\001 \001(\0132\".zeus.medical_reco" +
-      "rd.MedicalRecord\022F\n\rprescriptions\030\002 \003(\0132" +
-      "/.zeus.prescription.PrescriptionBasicAnd" +
-      "DrugInfo\"\241\001\n\033UpdateMedicalRecordResponse" +
-      "\022:\n\016medical_record\030\001 \001(\0132\".zeus.medical_" +
-      "record.MedicalRecord\022F\n\rprescriptions\030\002 " +
-      "\003(\0132/.zeus.prescription.PrescriptionBasi" +
-      "cAndDrugInfo2\211\006\n\024MedicalRecordService\022\216\001" +
-      "\n\023CreateMedicalRecord\022/.zeus.medical_rec" +
-      "ord.CreateMedicalRecordRequest\032\".zeus.me" +
-      "dical_record.MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1/" +
-      "zeus/medical_record:\001*\022\234\001\n\024GetMedicalRec" +
-      "ordList\0220.zeus.medical_record.GetMedical" +
-      "RecordListRequest\0321.zeus.medical_record." +
-      "GetMedicalRecordListResponse\"\037\202\323\344\223\002\031\022\027/v" +
-      "1/zeus/medical_record\022\241\001\n\023UpdateMedicalR" +
-      "ecord\022/.zeus.medical_record.UpdateMedica" +
-      "lRecordRequest\0320.zeus.medical_record.Upd" +
-      "ateMedicalRecordResponse\"\'\202\323\344\223\002!\032\034/v1/ze" +
-      "us/medical_record/{id}:\001*\022\204\001\n\023DeleteMedi" +
-      "calRecord\022/.zeus.medical_record.DeleteMe" +
-      "dicalRecordRequest\032\026.google.protobuf.Emp" +
-      "ty\"$\202\323\344\223\002\036*\034/v1/zeus/medical_record/{id}" +
-      "\022\225\001\n\020GetMedicalRecord\022,.zeus.medical_rec" +
-      "ord.GetMedicalRecordRequest\032-.zeus.medic" +
-      "al_record.GetMedicalRecordResponse\"$\202\323\344\223" +
-      "\002\036\022\034/v1/zeus/medical_record/{id}Be\n\023zeus" +
-      ".medical_recordB\027MedicalRecordOuterClass" +
-      "Z5gitlab.yzygs.com/physician/idl/go/zeus" +
-      "/medical_recordb\006proto3"
+      "scriptionBasicAndDrugInfo\022U\n\027external_tr" +
+      "eatment_plan\030\004 \001(\01324.zeus.external_treat" +
+      "ment.ExternalTreatmentPlanDetail\"\370\001\n\033Upd" +
+      "ateMedicalRecordResponse\022:\n\016medical_reco" +
+      "rd\030\001 \001(\0132\".zeus.medical_record.MedicalRe" +
+      "cord\022F\n\rprescriptions\030\002 \003(\0132/.zeus.presc" +
+      "ription.PrescriptionBasicAndDrugInfo\022U\n\027" +
+      "external_treatment_plan\030\003 \001(\01324.zeus.ext" +
+      "ernal_treatment.ExternalTreatmentPlanDet" +
+      "ail2\211\006\n\024MedicalRecordService\022\216\001\n\023CreateM" +
+      "edicalRecord\022/.zeus.medical_record.Creat" +
+      "eMedicalRecordRequest\032\".zeus.medical_rec" +
+      "ord.MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1/zeus/medi" +
+      "cal_record:\001*\022\234\001\n\024GetMedicalRecordList\0220" +
+      ".zeus.medical_record.GetMedicalRecordLis" +
+      "tRequest\0321.zeus.medical_record.GetMedica" +
+      "lRecordListResponse\"\037\202\323\344\223\002\031\022\027/v1/zeus/me" +
+      "dical_record\022\241\001\n\023UpdateMedicalRecord\022/.z" +
+      "eus.medical_record.UpdateMedicalRecordRe" +
+      "quest\0320.zeus.medical_record.UpdateMedica" +
+      "lRecordResponse\"\'\202\323\344\223\002!\032\034/v1/zeus/medica" +
+      "l_record/{id}:\001*\022\204\001\n\023DeleteMedicalRecord" +
+      "\022/.zeus.medical_record.DeleteMedicalReco" +
+      "rdRequest\032\026.google.protobuf.Empty\"$\202\323\344\223\002" +
+      "\036*\034/v1/zeus/medical_record/{id}\022\225\001\n\020GetM" +
+      "edicalRecord\022,.zeus.medical_record.GetMe" +
+      "dicalRecordRequest\032-.zeus.medical_record" +
+      ".GetMedicalRecordResponse\"$\202\323\344\223\002\036\022\034/v1/z" +
+      "eus/medical_record/{id}Be\n\023zeus.medical_" +
+      "recordB\027MedicalRecordOuterClassZ5gitlab." +
+      "yzygs.com/physician/idl/go/zeus/medical_" +
+      "recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11894,6 +12670,7 @@ public final class MedicalRecordOuterClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
           zeus.prescription.PrescriptionOuterClass.getDescriptor(),
+          zeus.external_treatment.ExternalTreatmentOuterClass.getDescriptor(),
         });
     internal_static_zeus_medical_record_GetMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -11906,7 +12683,7 @@ public final class MedicalRecordOuterClass {
     internal_static_zeus_medical_record_GetMedicalRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor,
-        new java.lang.String[] { "MedicalRecord", "Prescriptions", });
+        new java.lang.String[] { "MedicalRecord", "Prescriptions", "ExternalTreatmentPlan", });
     internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_medical_record_CreateMedicalRecordRequest_fieldAccessorTable = new
@@ -11942,13 +12719,13 @@ public final class MedicalRecordOuterClass {
     internal_static_zeus_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_UpdateMedicalRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecord", "Prescriptions", });
+        new java.lang.String[] { "Id", "MedicalRecord", "Prescriptions", "ExternalTreatmentPlan", });
     internal_static_zeus_medical_record_UpdateMedicalRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_zeus_medical_record_UpdateMedicalRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_UpdateMedicalRecordResponse_descriptor,
-        new java.lang.String[] { "MedicalRecord", "Prescriptions", });
+        new java.lang.String[] { "MedicalRecord", "Prescriptions", "ExternalTreatmentPlan", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
@@ -11958,6 +12735,7 @@ public final class MedicalRecordOuterClass {
     com.google.api.AnnotationsProto.getDescriptor();
     io.envoyproxy.pgv.validate.Validate.getDescriptor();
     zeus.prescription.PrescriptionOuterClass.getDescriptor();
+    zeus.external_treatment.ExternalTreatmentOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

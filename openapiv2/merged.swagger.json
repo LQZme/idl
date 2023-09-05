@@ -1960,6 +1960,39 @@
 				]
 			}
 		},
+		"/v1/zeus/external_treatment/{id}": {
+			"delete": {
+				"operationId": "ExternalTreatmentService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除外治方案",
+				"tags": [
+					"ExternalTreatmentService"
+				]
+			}
+		},
 		"/v1/zeus/medical_record": {
 			"get": {
 				"operationId": "MedicalRecordService_GetMedicalRecordList",
@@ -2139,6 +2172,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"externalTreatmentPlan": {
+									"$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+									"title": "外治方案"
+								},
 								"medicalRecord": {
 									"$ref": "#/definitions/medical_recordMedicalRecord",
 									"title": "病历基础信息"
@@ -2680,6 +2717,123 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"external_treatmentExternalTreatmentPlanDetail": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatmentExternalTreatmentPlanRequest",
+						"type": "object"
+					},
+					"title": "外治项目列表",
+					"type": "array"
+				},
+				"medicalAdvice": {
+					"title": "医嘱事项",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "总价",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatmentExternalTreatmentPlanRequest": {
+			"properties": {
+				"externalTreatmentProject": {
+					"$ref": "#/definitions/external_treatmentExternalTreatmentProject",
+					"title": "外治项目"
+				},
+				"materials": {
+					"items": {
+						"$ref": "#/definitions/external_treatmentProjectMaterial",
+						"type": "object"
+					},
+					"title": "材料列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatmentExternalTreatmentProject": {
+			"properties": {
+				"days": {
+					"format": "int64",
+					"title": "天数",
+					"type": "string"
+				},
+				"externalTreatmentPlanId": {
+					"format": "int64",
+					"title": "外治方案id",
+					"type": "string"
+				},
+				"frequency": {
+					"title": "频率",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"projectId": {
+					"title": "项目id",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数（次）",
+					"type": "string"
+				},
+				"type": {
+					"title": "项目类型",
+					"type": "string"
+				}
+			},
+			"title": "外治项目表",
+			"type": "object"
+		},
+		"external_treatmentProjectMaterial": {
+			"properties": {
+				"dosage": {
+					"format": "int64",
+					"title": "用量",
+					"type": "string"
+				},
+				"externalTreatmentProjectId": {
+					"format": "int64",
+					"title": "外治项目id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "材料名称",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				}
+			},
+			"title": "项目材料表",
 			"type": "object"
 		},
 		"fooFoo": {
@@ -11202,6 +11356,10 @@
 		},
 		"medical_recordGetMedicalRecordResponse": {
 			"properties": {
+				"externalTreatmentPlan": {
+					"$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+					"title": "外治方案"
+				},
 				"medicalRecord": {
 					"$ref": "#/definitions/medical_recordMedicalRecord",
 					"title": "病历基础信息"
@@ -11320,6 +11478,10 @@
 		},
 		"medical_recordUpdateMedicalRecordResponse": {
 			"properties": {
+				"externalTreatmentPlan": {
+					"$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+					"title": "外治方案"
+				},
 				"medicalRecord": {
 					"$ref": "#/definitions/medical_recordMedicalRecord",
 					"title": "病历基础信息"

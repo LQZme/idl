@@ -6799,6 +6799,26 @@ public final class PrescriptionOuterClass {
      */
     com.google.protobuf.ByteString
         getDescBytes();
+
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
   }
   /**
    * <pre>
@@ -6819,6 +6839,7 @@ public final class PrescriptionOuterClass {
     private Prescription() {
       name_ = "";
       desc_ = "";
+      createTime_ = "";
     }
 
     @java.lang.Override
@@ -7021,6 +7042,53 @@ public final class PrescriptionOuterClass {
       }
     }
 
+    public static final int CREATE_TIME_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7058,6 +7126,9 @@ public final class PrescriptionOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, createTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7098,6 +7169,9 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, desc_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, createTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7129,6 +7203,8 @@ public final class PrescriptionOuterClass {
           != other.getDailyFrequency()) return false;
       if (!getDesc()
           .equals(other.getDesc())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7162,6 +7238,8 @@ public final class PrescriptionOuterClass {
           getDailyFrequency());
       hash = (37 * hash) + DESC_FIELD_NUMBER;
       hash = (53 * hash) + getDesc().hashCode();
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7305,6 +7383,7 @@ public final class PrescriptionOuterClass {
         dailyDosage_ = 0L;
         dailyFrequency_ = 0L;
         desc_ = "";
+        createTime_ = "";
         return this;
       }
 
@@ -7361,6 +7440,9 @@ public final class PrescriptionOuterClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.desc_ = desc_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.createTime_ = createTime_;
         }
       }
 
@@ -7436,6 +7518,11 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7502,6 +7589,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
+              case 74: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7951,6 +8043,98 @@ public final class PrescriptionOuterClass {
         checkByteStringIsUtf8(value);
         desc_ = value;
         bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -12044,43 +12228,43 @@ public final class PrescriptionOuterClass {
       "fo\"\'\n\031DeletePrescriptionRequest\022\n\n\002id\030\001 " +
       "\001(\003\"p\n\004Herb\022\n\n\002id\030\005 \001(\003\022\026\n\016center_drug_i" +
       "d\030\001 \001(\t\022\030\n\020center_drug_name\030\002 \001(\t\022\023\n\013his" +
-      "_drug_id\030\003 \001(\t\022\025\n\rhis_drug_name\030\004 \001(\t\"\256\001" +
+      "_drug_id\030\003 \001(\t\022\025\n\rhis_drug_name\030\004 \001(\t\"\303\001" +
       "\n\014Prescription\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_re" +
       "cord_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machining" +
       "_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014dai" +
       "ly_dosage\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003" +
-      "\022\014\n\004desc\030\010 \001(\t\"\325\001\n\023PrescriptionCollect\022\n" +
-      "\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014\n\004name\030\003 " +
-      "\001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_to" +
-      "tal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily" +
-      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\021\n\tdrug_i" +
-      "nfo\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\";\n\032Collec" +
-      "tPrescriptionRequest\022\021\n\tdoctor_id\030\001 \001(\t\022" +
-      "\n\n\002id\030\002 \001(\003\"4\n\037GetCollectedPrescriptionR" +
-      "equest\022\021\n\tdoctor_id\030\001 \001(\t\"Y\n GetCollecte" +
-      "dPrescriptionResponse\0225\n\005items\030\001 \003(\0132&.z" +
-      "eus.prescription.PrescriptionCollect2\275\005\n" +
-      "\023PrescriptionService\022~\n\030CreateUpdatePres" +
-      "cription\022/.zeus.prescription.Prescriptio" +
-      "nBasicAndDrugInfo\032/.zeus.prescription.Pr" +
-      "escriptionBasicAndDrugInfo\"\000\022j\n\017GetPresc" +
-      "ription\022).zeus.prescription.GetPrescript" +
-      "ionRequest\032*.zeus.prescription.GetPrescr" +
-      "iptionResponse\"\000\022~\n\022DeletePrescription\022," +
-      ".zeus.prescription.DeletePrescriptionReq" +
-      "uest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034*\032/v" +
-      "1/zeus/prescription/{id}\022\212\001\n\023CollectPres" +
-      "cription\022-.zeus.prescription.CollectPres" +
-      "criptionRequest\032\026.google.protobuf.Empty\"" +
-      ",\202\323\344\223\002&\"$/v1/zeus/prescription/collected" +
-      "/{id}\022\254\001\n\030GetCollectedPrescription\0222.zeu" +
-      "s.prescription.GetCollectedPrescriptionR" +
-      "equest\0323.zeus.prescription.GetCollectedP" +
-      "rescriptionResponse\"\'\202\323\344\223\002!\022\037/v1/zeus/pr" +
-      "escription/collectedB`\n\021zeus.prescriptio" +
-      "nB\026PrescriptionOuterClassZ3gitlab.yzygs." +
-      "com/physician/idl/go/zeus/prescriptionb\006" +
-      "proto3"
+      "\022\014\n\004desc\030\010 \001(\t\022\023\n\013create_time\030\t \001(\t\"\325\001\n\023" +
+      "PrescriptionCollect\022\n\n\002id\030\001 \001(\003\022\021\n\tdocto" +
+      "r_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_ty" +
+      "pe\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_" +
+      "dosage\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n" +
+      "\004desc\030\010 \001(\t\022\021\n\tdrug_info\030\t \001(\t\022\023\n\013create" +
+      "_time\030\n \001(\t\";\n\032CollectPrescriptionReques" +
+      "t\022\021\n\tdoctor_id\030\001 \001(\t\022\n\n\002id\030\002 \001(\003\"4\n\037GetC" +
+      "ollectedPrescriptionRequest\022\021\n\tdoctor_id" +
+      "\030\001 \001(\t\"Y\n GetCollectedPrescriptionRespon" +
+      "se\0225\n\005items\030\001 \003(\0132&.zeus.prescription.Pr" +
+      "escriptionCollect2\275\005\n\023PrescriptionServic" +
+      "e\022~\n\030CreateUpdatePrescription\022/.zeus.pre" +
+      "scription.PrescriptionBasicAndDrugInfo\032/" +
+      ".zeus.prescription.PrescriptionBasicAndD" +
+      "rugInfo\"\000\022j\n\017GetPrescription\022).zeus.pres" +
+      "cription.GetPrescriptionRequest\032*.zeus.p" +
+      "rescription.GetPrescriptionResponse\"\000\022~\n" +
+      "\022DeletePrescription\022,.zeus.prescription." +
+      "DeletePrescriptionRequest\032\026.google.proto" +
+      "buf.Empty\"\"\202\323\344\223\002\034*\032/v1/zeus/prescription" +
+      "/{id}\022\212\001\n\023CollectPrescription\022-.zeus.pre" +
+      "scription.CollectPrescriptionRequest\032\026.g" +
+      "oogle.protobuf.Empty\",\202\323\344\223\002&\"$/v1/zeus/p" +
+      "rescription/collected/{id}\022\254\001\n\030GetCollec" +
+      "tedPrescription\0222.zeus.prescription.GetC" +
+      "ollectedPrescriptionRequest\0323.zeus.presc" +
+      "ription.GetCollectedPrescriptionResponse" +
+      "\"\'\202\323\344\223\002!\022\037/v1/zeus/prescription/collecte" +
+      "dB`\n\021zeus.prescriptionB\026PrescriptionOute" +
+      "rClassZ3gitlab.yzygs.com/physician/idl/g" +
+      "o/zeus/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12130,7 +12314,7 @@ public final class PrescriptionOuterClass {
     internal_static_zeus_prescription_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_prescription_Prescription_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "CreateTime", });
     internal_static_zeus_prescription_PrescriptionCollect_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_zeus_prescription_PrescriptionCollect_fieldAccessorTable = new
