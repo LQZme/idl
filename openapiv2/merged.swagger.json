@@ -3499,6 +3499,23 @@
 			"title": "推拿操作步骤",
 			"type": "object"
 		},
+		"external_treatMassageTreat": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatExternalTreat",
+					"title": "方案基本信息"
+				},
+				"steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatMassageStep",
+						"type": "object"
+					},
+					"title": "推拿操作步骤",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatMoxibustionStep": {
 			"properties": {
 				"content": {
@@ -3537,6 +3554,23 @@
 				}
 			},
 			"title": "灸操作步骤",
+			"type": "object"
+		},
+		"external_treatMoxibustionTreat": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatExternalTreat",
+					"title": "方案基本信息"
+				},
+				"steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatMoxibustionStep",
+						"type": "object"
+					},
+					"title": "灸操作步骤",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"external_treatPotStep": {
@@ -3582,6 +3616,23 @@
 				}
 			},
 			"title": "罐操作步骤",
+			"type": "object"
+		},
+		"external_treatPotTreat": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatExternalTreat",
+					"title": "方案基本信息"
+				},
+				"steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatPotStep",
+						"type": "object"
+					},
+					"title": "罐操作步骤",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"external_treatmentExternalTreatmentPlanDetail": {

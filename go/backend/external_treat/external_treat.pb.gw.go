@@ -31,8 +31,8 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
-func request_ExternalTreatService_CreateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateMassagePlanRequest
+func request_ExternalTreatService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq MassageTreat
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -43,13 +43,13 @@ func request_ExternalTreatService_CreateMassagePlan_0(ctx context.Context, marsh
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.CreateMassagePlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.CreateUpdateMassagePlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalTreatService_CreateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateMassagePlanRequest
+func local_request_ExternalTreatService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq MassageTreat
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -60,13 +60,13 @@ func local_request_ExternalTreatService_CreateMassagePlan_0(ctx context.Context,
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.CreateMassagePlan(ctx, &protoReq)
+	msg, err := server.CreateUpdateMassagePlan(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
-func request_ExternalTreatService_UpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdateMassagePlanRequest
+func request_ExternalTreatService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq PotTreat
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -77,30 +77,13 @@ func request_ExternalTreatService_UpdateMassagePlan_0(ctx context.Context, marsh
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := client.UpdateMassagePlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.CreateUpdatePotPlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalTreatService_UpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdateMassagePlanRequest
+func local_request_ExternalTreatService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq PotTreat
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -111,30 +94,13 @@ func local_request_ExternalTreatService_UpdateMassagePlan_0(ctx context.Context,
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := server.UpdateMassagePlan(ctx, &protoReq)
+	msg, err := server.CreateUpdatePotPlan(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
-func request_ExternalTreatService_CreatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreatePotPlanRequest
+func request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq MoxibustionTreat
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -145,13 +111,13 @@ func request_ExternalTreatService_CreatePotPlan_0(ctx context.Context, marshaler
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.CreatePotPlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.CreateUpdateMoxibustionPlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalTreatService_CreatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreatePotPlanRequest
+func local_request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq MoxibustionTreat
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -162,177 +128,7 @@ func local_request_ExternalTreatService_CreatePotPlan_0(ctx context.Context, mar
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.CreatePotPlan(ctx, &protoReq)
-	return msg, metadata, err
-
-}
-
-func request_ExternalTreatService_UpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdatePotPlanRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := client.UpdatePotPlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
-	return msg, metadata, err
-
-}
-
-func local_request_ExternalTreatService_UpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdatePotPlanRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := server.UpdatePotPlan(ctx, &protoReq)
-	return msg, metadata, err
-
-}
-
-func request_ExternalTreatService_CreateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateMoxibustionPlanRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	msg, err := client.CreateMoxibustionPlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
-	return msg, metadata, err
-
-}
-
-func local_request_ExternalTreatService_CreateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateMoxibustionPlanRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	msg, err := server.CreateMoxibustionPlan(ctx, &protoReq)
-	return msg, metadata, err
-
-}
-
-func request_ExternalTreatService_UpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdateMoxibustionPlanRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := client.UpdateMoxibustionPlan(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
-	return msg, metadata, err
-
-}
-
-func local_request_ExternalTreatService_UpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdateMoxibustionPlanRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
-	msg, err := server.UpdateMoxibustionPlan(ctx, &protoReq)
+	msg, err := server.CreateUpdateMoxibustionPlan(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -483,7 +279,7 @@ func local_request_ExternalTreatService_DeletePlan_0(ctx context.Context, marsha
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterExternalTreatServiceHandlerFromEndpoint instead.
 func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ExternalTreatServiceServer) error {
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -491,12 +287,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateMassagePlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/massage"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_CreateMassagePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -504,11 +300,11 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_CreateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("PUT", pattern_ExternalTreatService_UpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -516,12 +312,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/UpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/massage/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_UpdateMassagePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -529,11 +325,11 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_UpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -541,12 +337,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreatePotPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/pot"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_CreatePotPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -554,82 +350,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_CreatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("PUT", pattern_ExternalTreatService_UpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		var stream runtime.ServerTransportStream
-		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/UpdatePotPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/pot/{id}"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := local_request_ExternalTreatService_UpdatePotPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
-		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ExternalTreatService_UpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("POST", pattern_ExternalTreatService_CreateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		var stream runtime.ServerTransportStream
-		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/moxibustion"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := local_request_ExternalTreatService_CreateMoxibustionPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
-		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ExternalTreatService_CreateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("PUT", pattern_ExternalTreatService_UpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		var stream runtime.ServerTransportStream
-		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/UpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/moxibustion/{id}"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := local_request_ExternalTreatService_UpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
-		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ExternalTreatService_UpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -749,135 +470,69 @@ func RegisterExternalTreatServiceHandler(ctx context.Context, mux *runtime.Serve
 // "ExternalTreatServiceClient" to call the correct interceptors.
 func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ExternalTreatServiceClient) error {
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateMassagePlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/massage"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_CreateMassagePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_CreateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("PUT", pattern_ExternalTreatService_UpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/UpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/massage/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_UpdateMassagePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_UpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreatePotPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/pot"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_CreatePotPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_CreatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("PUT", pattern_ExternalTreatService_UpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/UpdatePotPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/pot/{id}"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := request_ExternalTreatService_UpdatePotPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ExternalTreatService_UpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("POST", pattern_ExternalTreatService_CreateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/CreateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/moxibustion"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := request_ExternalTreatService_CreateMoxibustionPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ExternalTreatService_CreateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("PUT", pattern_ExternalTreatService_UpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/backend.external_treat.ExternalTreatService/UpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/backend/external_treat/moxibustion/{id}"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := request_ExternalTreatService_UpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ExternalTreatService_UpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -951,17 +606,11 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 }
 
 var (
-	pattern_ExternalTreatService_CreateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "backend", "external_treat", "massage"}, ""))
+	pattern_ExternalTreatService_CreateUpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "backend", "external_treat", "massage"}, ""))
 
-	pattern_ExternalTreatService_UpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"v1", "backend", "external_treat", "massage", "id"}, ""))
+	pattern_ExternalTreatService_CreateUpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "backend", "external_treat", "pot"}, ""))
 
-	pattern_ExternalTreatService_CreatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "backend", "external_treat", "pot"}, ""))
-
-	pattern_ExternalTreatService_UpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"v1", "backend", "external_treat", "pot", "id"}, ""))
-
-	pattern_ExternalTreatService_CreateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "backend", "external_treat", "moxibustion"}, ""))
-
-	pattern_ExternalTreatService_UpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"v1", "backend", "external_treat", "moxibustion", "id"}, ""))
+	pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "backend", "external_treat", "moxibustion"}, ""))
 
 	pattern_ExternalTreatService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "backend", "external_treat", "id"}, ""))
 
@@ -971,17 +620,11 @@ var (
 )
 
 var (
-	forward_ExternalTreatService_CreateMassagePlan_0 = runtime.ForwardResponseMessage
+	forward_ExternalTreatService_CreateUpdateMassagePlan_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatService_UpdateMassagePlan_0 = runtime.ForwardResponseMessage
+	forward_ExternalTreatService_CreateUpdatePotPlan_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatService_CreatePotPlan_0 = runtime.ForwardResponseMessage
-
-	forward_ExternalTreatService_UpdatePotPlan_0 = runtime.ForwardResponseMessage
-
-	forward_ExternalTreatService_CreateMoxibustionPlan_0 = runtime.ForwardResponseMessage
-
-	forward_ExternalTreatService_UpdateMoxibustionPlan_0 = runtime.ForwardResponseMessage
+	forward_ExternalTreatService_CreateUpdateMoxibustionPlan_0 = runtime.ForwardResponseMessage
 
 	forward_ExternalTreatService_Get_0 = runtime.ForwardResponseMessage
 

@@ -2746,6 +2746,10 @@ public final class ExternalTreatOuterClass {
         int index);
   }
   /**
+   * <pre>
+   * 操作列表只返回其一
+   * </pre>
+   *
    * Protobuf type {@code backend.external_treat.GetResponse}
    */
   public static final class GetResponse extends
@@ -3206,6 +3210,10 @@ public final class ExternalTreatOuterClass {
       return builder;
     }
     /**
+     * <pre>
+     * 操作列表只返回其一
+     * </pre>
+     *
      * Protobuf type {@code backend.external_treat.GetResponse}
      */
     public static final class Builder extends
@@ -4895,6 +4903,10 @@ public final class ExternalTreatOuterClass {
         getPicturesBytes();
   }
   /**
+   * <pre>
+   * 外治方案表
+   * </pre>
+   *
    * Protobuf type {@code backend.external_treat.ExternalTreat}
    */
   public static final class ExternalTreat extends
@@ -5613,6 +5625,10 @@ public final class ExternalTreatOuterClass {
       return builder;
     }
     /**
+     * <pre>
+     * 外治方案表
+     * </pre>
+     *
      * Protobuf type {@code backend.external_treat.ExternalTreat}
      */
     public static final class Builder extends
@@ -7023,7 +7039,7 @@ public final class ExternalTreatOuterClass {
   }
   /**
    * <pre>
-   * 推拿操作步骤
+   * 推拿操作步骤表
    * </pre>
    *
    * Protobuf type {@code backend.external_treat.MassageStep}
@@ -7718,7 +7734,7 @@ public final class ExternalTreatOuterClass {
     }
     /**
      * <pre>
-     * 推拿操作步骤
+     * 推拿操作步骤表
      * </pre>
      *
      * Protobuf type {@code backend.external_treat.MassageStep}
@@ -9035,7 +9051,7 @@ public final class ExternalTreatOuterClass {
   }
   /**
    * <pre>
-   * 罐操作步骤
+   * 罐操作步骤表
    * </pre>
    *
    * Protobuf type {@code backend.external_treat.PotStep}
@@ -9614,7 +9630,7 @@ public final class ExternalTreatOuterClass {
     }
     /**
      * <pre>
-     * 罐操作步骤
+     * 罐操作步骤表
      * </pre>
      *
      * Protobuf type {@code backend.external_treat.PotStep}
@@ -10709,7 +10725,7 @@ public final class ExternalTreatOuterClass {
   }
   /**
    * <pre>
-   * 灸操作步骤
+   * 灸操作步骤表
    * </pre>
    *
    * Protobuf type {@code backend.external_treat.MoxibustionStep}
@@ -11261,7 +11277,7 @@ public final class ExternalTreatOuterClass {
     }
     /**
      * <pre>
-     * 灸操作步骤
+     * 灸操作步骤表
      * </pre>
      *
      * Protobuf type {@code backend.external_treat.MoxibustionStep}
@@ -12168,1231 +12184,8 @@ public final class ExternalTreatOuterClass {
 
   }
 
-  public interface UpdateMassagePlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:backend.external_treat.UpdateMassagePlanRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    boolean hasBasic();
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return The basic.
-     */
-    backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic();
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder();
-
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    java.util.List<backend.external_treat.ExternalTreatOuterClass.MassageStep> 
-        getStepsList();
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.MassageStep getSteps(int index);
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    int getStepsCount();
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder> 
-        getStepsOrBuilderList();
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder getStepsOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code backend.external_treat.UpdateMassagePlanRequest}
-   */
-  public static final class UpdateMassagePlanRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:backend.external_treat.UpdateMassagePlanRequest)
-      UpdateMassagePlanRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use UpdateMassagePlanRequest.newBuilder() to construct.
-    private UpdateMassagePlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private UpdateMassagePlanRequest() {
-      steps_ = java.util.Collections.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new UpdateMassagePlanRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMassagePlanRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMassagePlanRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest.class, backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
-    }
-
-    public static final int BASIC_FIELD_NUMBER = 2;
-    private backend.external_treat.ExternalTreatOuterClass.ExternalTreat basic_;
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    @java.lang.Override
-    public boolean hasBasic() {
-      return basic_ != null;
-    }
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return The basic.
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic() {
-      return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-    }
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder() {
-      return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-    }
-
-    public static final int STEPS_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private java.util.List<backend.external_treat.ExternalTreatOuterClass.MassageStep> steps_;
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<backend.external_treat.ExternalTreatOuterClass.MassageStep> getStepsList() {
-      return steps_;
-    }
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder> 
-        getStepsOrBuilderList() {
-      return steps_;
-    }
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public int getStepsCount() {
-      return steps_.size();
-    }
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.MassageStep getSteps(int index) {
-      return steps_.get(index);
-    }
-    /**
-     * <pre>
-     * 操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder getStepsOrBuilder(
-        int index) {
-      return steps_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
-      if (basic_ != null) {
-        output.writeMessage(2, getBasic());
-      }
-      for (int i = 0; i < steps_.size(); i++) {
-        output.writeMessage(3, steps_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
-      if (basic_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBasic());
-      }
-      for (int i = 0; i < steps_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, steps_.get(i));
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest)) {
-        return super.equals(obj);
-      }
-      backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest other = (backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest) obj;
-
-      if (getId()
-          != other.getId()) return false;
-      if (hasBasic() != other.hasBasic()) return false;
-      if (hasBasic()) {
-        if (!getBasic()
-            .equals(other.getBasic())) return false;
-      }
-      if (!getStepsList()
-          .equals(other.getStepsList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
-      if (hasBasic()) {
-        hash = (37 * hash) + BASIC_FIELD_NUMBER;
-        hash = (53 * hash) + getBasic().hashCode();
-      }
-      if (getStepsCount() > 0) {
-        hash = (37 * hash) + STEPS_FIELD_NUMBER;
-        hash = (53 * hash) + getStepsList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code backend.external_treat.UpdateMassagePlanRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:backend.external_treat.UpdateMassagePlanRequest)
-        backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMassagePlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMassagePlanRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest.class, backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest.Builder.class);
-      }
-
-      // Construct using backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        id_ = 0L;
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
-        if (stepsBuilder_ == null) {
-          steps_ = java.util.Collections.emptyList();
-        } else {
-          steps_ = null;
-          stepsBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMassagePlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest getDefaultInstanceForType() {
-        return backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest build() {
-        backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest buildPartial() {
-        backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest result = new backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest result) {
-        if (stepsBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
-            steps_ = java.util.Collections.unmodifiableList(steps_);
-            bitField0_ = (bitField0_ & ~0x00000004);
-          }
-          result.steps_ = steps_;
-        } else {
-          result.steps_ = stepsBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.basic_ = basicBuilder_ == null
-              ? basic_
-              : basicBuilder_.build();
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest) {
-          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest other) {
-        if (other == backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
-        if (other.hasBasic()) {
-          mergeBasic(other.getBasic());
-        }
-        if (stepsBuilder_ == null) {
-          if (!other.steps_.isEmpty()) {
-            if (steps_.isEmpty()) {
-              steps_ = other.steps_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-            } else {
-              ensureStepsIsMutable();
-              steps_.addAll(other.steps_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.steps_.isEmpty()) {
-            if (stepsBuilder_.isEmpty()) {
-              stepsBuilder_.dispose();
-              stepsBuilder_ = null;
-              steps_ = other.steps_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              stepsBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getStepsFieldBuilder() : null;
-            } else {
-              stepsBuilder_.addAllMessages(other.steps_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 18: {
-                input.readMessage(
-                    getBasicFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                backend.external_treat.ExternalTreatOuterClass.MassageStep m =
-                    input.readMessage(
-                        backend.external_treat.ExternalTreatOuterClass.MassageStep.parser(),
-                        extensionRegistry);
-                if (stepsBuilder_ == null) {
-                  ensureStepsIsMutable();
-                  steps_.add(m);
-                } else {
-                  stepsBuilder_.addMessage(m);
-                }
-                break;
-              } // case 26
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private backend.external_treat.ExternalTreatOuterClass.ExternalTreat basic_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder> basicBuilder_;
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       * @return Whether the basic field is set.
-       */
-      public boolean hasBasic() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       * @return The basic.
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic() {
-        if (basicBuilder_ == null) {
-          return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-        } else {
-          return basicBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder setBasic(backend.external_treat.ExternalTreatOuterClass.ExternalTreat value) {
-        if (basicBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          basic_ = value;
-        } else {
-          basicBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder setBasic(
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder builderForValue) {
-        if (basicBuilder_ == null) {
-          basic_ = builderForValue.build();
-        } else {
-          basicBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder mergeBasic(backend.external_treat.ExternalTreatOuterClass.ExternalTreat value) {
-        if (basicBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            basic_ != null &&
-            basic_ != backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance()) {
-            getBasicBuilder().mergeFrom(value);
-          } else {
-            basic_ = value;
-          }
-        } else {
-          basicBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder clearBasic() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder getBasicBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return getBasicFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder() {
-        if (basicBuilder_ != null) {
-          return basicBuilder_.getMessageOrBuilder();
-        } else {
-          return basic_ == null ?
-              backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-        }
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder> 
-          getBasicFieldBuilder() {
-        if (basicBuilder_ == null) {
-          basicBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder>(
-                  getBasic(),
-                  getParentForChildren(),
-                  isClean());
-          basic_ = null;
-        }
-        return basicBuilder_;
-      }
-
-      private java.util.List<backend.external_treat.ExternalTreatOuterClass.MassageStep> steps_ =
-        java.util.Collections.emptyList();
-      private void ensureStepsIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          steps_ = new java.util.ArrayList<backend.external_treat.ExternalTreatOuterClass.MassageStep>(steps_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.MassageStep, backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder, backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder> stepsBuilder_;
-
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public java.util.List<backend.external_treat.ExternalTreatOuterClass.MassageStep> getStepsList() {
-        if (stepsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(steps_);
-        } else {
-          return stepsBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public int getStepsCount() {
-        if (stepsBuilder_ == null) {
-          return steps_.size();
-        } else {
-          return stepsBuilder_.getCount();
-        }
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MassageStep getSteps(int index) {
-        if (stepsBuilder_ == null) {
-          return steps_.get(index);
-        } else {
-          return stepsBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder setSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MassageStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.set(index, value);
-          onChanged();
-        } else {
-          stepsBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder setSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder addSteps(backend.external_treat.ExternalTreatOuterClass.MassageStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.add(value);
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MassageStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.add(index, value);
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.add(builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder addAllSteps(
-          java.lang.Iterable<? extends backend.external_treat.ExternalTreatOuterClass.MassageStep> values) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, steps_);
-          onChanged();
-        } else {
-          stepsBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder clearSteps() {
-        if (stepsBuilder_ == null) {
-          steps_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          stepsBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public Builder removeSteps(int index) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.remove(index);
-          onChanged();
-        } else {
-          stepsBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder getStepsBuilder(
-          int index) {
-        return getStepsFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder getStepsOrBuilder(
-          int index) {
-        if (stepsBuilder_ == null) {
-          return steps_.get(index);  } else {
-          return stepsBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder> 
-           getStepsOrBuilderList() {
-        if (stepsBuilder_ != null) {
-          return stepsBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(steps_);
-        }
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder addStepsBuilder() {
-        return getStepsFieldBuilder().addBuilder(
-            backend.external_treat.ExternalTreatOuterClass.MassageStep.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder addStepsBuilder(
-          int index) {
-        return getStepsFieldBuilder().addBuilder(
-            index, backend.external_treat.ExternalTreatOuterClass.MassageStep.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MassageStep steps = 3;</code>
-       */
-      public java.util.List<backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder> 
-           getStepsBuilderList() {
-        return getStepsFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.MassageStep, backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder, backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder> 
-          getStepsFieldBuilder() {
-        if (stepsBuilder_ == null) {
-          stepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              backend.external_treat.ExternalTreatOuterClass.MassageStep, backend.external_treat.ExternalTreatOuterClass.MassageStep.Builder, backend.external_treat.ExternalTreatOuterClass.MassageStepOrBuilder>(
-                  steps_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          steps_ = null;
-        }
-        return stepsBuilder_;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:backend.external_treat.UpdateMassagePlanRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:backend.external_treat.UpdateMassagePlanRequest)
-    private static final backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest();
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<UpdateMassagePlanRequest>
-        PARSER = new com.google.protobuf.AbstractParser<UpdateMassagePlanRequest>() {
-      @java.lang.Override
-      public UpdateMassagePlanRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<UpdateMassagePlanRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<UpdateMassagePlanRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.UpdateMassagePlanRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface CreateMassagePlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:backend.external_treat.CreateMassagePlanRequest)
+  public interface MassageTreatOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:backend.external_treat.MassageTreat)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -13467,18 +12260,18 @@ public final class ExternalTreatOuterClass {
         int index);
   }
   /**
-   * Protobuf type {@code backend.external_treat.CreateMassagePlanRequest}
+   * Protobuf type {@code backend.external_treat.MassageTreat}
    */
-  public static final class CreateMassagePlanRequest extends
+  public static final class MassageTreat extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:backend.external_treat.CreateMassagePlanRequest)
-      CreateMassagePlanRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:backend.external_treat.MassageTreat)
+      MassageTreatOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use CreateMassagePlanRequest.newBuilder() to construct.
-    private CreateMassagePlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use MassageTreat.newBuilder() to construct.
+    private MassageTreat(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private CreateMassagePlanRequest() {
+    private MassageTreat() {
       steps_ = java.util.Collections.emptyList();
     }
 
@@ -13486,20 +12279,20 @@ public final class ExternalTreatOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new CreateMassagePlanRequest();
+      return new MassageTreat();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMassagePlanRequest_descriptor;
+      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MassageTreat_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMassagePlanRequest_fieldAccessorTable
+      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MassageTreat_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest.class, backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest.Builder.class);
+              backend.external_treat.ExternalTreatOuterClass.MassageTreat.class, backend.external_treat.ExternalTreatOuterClass.MassageTreat.Builder.class);
     }
 
     public static final int BASIC_FIELD_NUMBER = 1;
@@ -13648,10 +12441,10 @@ public final class ExternalTreatOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest)) {
+      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.MassageTreat)) {
         return super.equals(obj);
       }
-      backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest other = (backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest) obj;
+      backend.external_treat.ExternalTreatOuterClass.MassageTreat other = (backend.external_treat.ExternalTreatOuterClass.MassageTreat) obj;
 
       if (hasBasic() != other.hasBasic()) return false;
       if (hasBasic()) {
@@ -13684,44 +12477,44 @@ public final class ExternalTreatOuterClass {
       return hash;
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(byte[] data)
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(java.io.InputStream input)
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -13729,26 +12522,26 @@ public final class ExternalTreatOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseDelimitedFrom(java.io.InputStream input)
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseDelimitedFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -13761,7 +12554,7 @@ public final class ExternalTreatOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest prototype) {
+    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.MassageTreat prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -13777,26 +12570,26 @@ public final class ExternalTreatOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code backend.external_treat.CreateMassagePlanRequest}
+     * Protobuf type {@code backend.external_treat.MassageTreat}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:backend.external_treat.CreateMassagePlanRequest)
-        backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:backend.external_treat.MassageTreat)
+        backend.external_treat.ExternalTreatOuterClass.MassageTreatOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMassagePlanRequest_descriptor;
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MassageTreat_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMassagePlanRequest_fieldAccessorTable
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MassageTreat_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest.class, backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest.Builder.class);
+                backend.external_treat.ExternalTreatOuterClass.MassageTreat.class, backend.external_treat.ExternalTreatOuterClass.MassageTreat.Builder.class);
       }
 
-      // Construct using backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest.newBuilder()
+      // Construct using backend.external_treat.ExternalTreatOuterClass.MassageTreat.newBuilder()
       private Builder() {
 
       }
@@ -13828,17 +12621,17 @@ public final class ExternalTreatOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMassagePlanRequest_descriptor;
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MassageTreat_descriptor;
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest getDefaultInstanceForType() {
-        return backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest.getDefaultInstance();
+      public backend.external_treat.ExternalTreatOuterClass.MassageTreat getDefaultInstanceForType() {
+        return backend.external_treat.ExternalTreatOuterClass.MassageTreat.getDefaultInstance();
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest build() {
-        backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest result = buildPartial();
+      public backend.external_treat.ExternalTreatOuterClass.MassageTreat build() {
+        backend.external_treat.ExternalTreatOuterClass.MassageTreat result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -13846,15 +12639,15 @@ public final class ExternalTreatOuterClass {
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest buildPartial() {
-        backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest result = new backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest(this);
+      public backend.external_treat.ExternalTreatOuterClass.MassageTreat buildPartial() {
+        backend.external_treat.ExternalTreatOuterClass.MassageTreat result = new backend.external_treat.ExternalTreatOuterClass.MassageTreat(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest result) {
+      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.MassageTreat result) {
         if (stepsBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
             steps_ = java.util.Collections.unmodifiableList(steps_);
@@ -13866,7 +12659,7 @@ public final class ExternalTreatOuterClass {
         }
       }
 
-      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest result) {
+      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.MassageTreat result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.basic_ = basicBuilder_ == null
@@ -13909,16 +12702,16 @@ public final class ExternalTreatOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest) {
-          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest)other);
+        if (other instanceof backend.external_treat.ExternalTreatOuterClass.MassageTreat) {
+          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.MassageTreat)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest other) {
-        if (other == backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.MassageTreat other) {
+        if (other == backend.external_treat.ExternalTreatOuterClass.MassageTreat.getDefaultInstance()) return this;
         if (other.hasBasic()) {
           mergeBasic(other.getBasic());
         }
@@ -14490,23 +13283,23 @@ public final class ExternalTreatOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:backend.external_treat.CreateMassagePlanRequest)
+      // @@protoc_insertion_point(builder_scope:backend.external_treat.MassageTreat)
     }
 
-    // @@protoc_insertion_point(class_scope:backend.external_treat.CreateMassagePlanRequest)
-    private static final backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:backend.external_treat.MassageTreat)
+    private static final backend.external_treat.ExternalTreatOuterClass.MassageTreat DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest();
+      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.MassageTreat();
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest getDefaultInstance() {
+    public static backend.external_treat.ExternalTreatOuterClass.MassageTreat getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<CreateMassagePlanRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreateMassagePlanRequest>() {
+    private static final com.google.protobuf.Parser<MassageTreat>
+        PARSER = new com.google.protobuf.AbstractParser<MassageTreat>() {
       @java.lang.Override
-      public CreateMassagePlanRequest parsePartialFrom(
+      public MassageTreat parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -14525,24 +13318,24 @@ public final class ExternalTreatOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<CreateMassagePlanRequest> parser() {
+    public static com.google.protobuf.Parser<MassageTreat> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<CreateMassagePlanRequest> getParserForType() {
+    public com.google.protobuf.Parser<MassageTreat> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.CreateMassagePlanRequest getDefaultInstanceForType() {
+    public backend.external_treat.ExternalTreatOuterClass.MassageTreat getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface CreatePotPlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:backend.external_treat.CreatePotPlanRequest)
+  public interface PotTreatOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:backend.external_treat.PotTreat)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -14617,18 +13410,18 @@ public final class ExternalTreatOuterClass {
         int index);
   }
   /**
-   * Protobuf type {@code backend.external_treat.CreatePotPlanRequest}
+   * Protobuf type {@code backend.external_treat.PotTreat}
    */
-  public static final class CreatePotPlanRequest extends
+  public static final class PotTreat extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:backend.external_treat.CreatePotPlanRequest)
-      CreatePotPlanRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:backend.external_treat.PotTreat)
+      PotTreatOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use CreatePotPlanRequest.newBuilder() to construct.
-    private CreatePotPlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use PotTreat.newBuilder() to construct.
+    private PotTreat(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private CreatePotPlanRequest() {
+    private PotTreat() {
       steps_ = java.util.Collections.emptyList();
     }
 
@@ -14636,20 +13429,20 @@ public final class ExternalTreatOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new CreatePotPlanRequest();
+      return new PotTreat();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreatePotPlanRequest_descriptor;
+      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_PotTreat_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreatePotPlanRequest_fieldAccessorTable
+      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_PotTreat_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest.Builder.class);
+              backend.external_treat.ExternalTreatOuterClass.PotTreat.class, backend.external_treat.ExternalTreatOuterClass.PotTreat.Builder.class);
     }
 
     public static final int BASIC_FIELD_NUMBER = 1;
@@ -14798,10 +13591,10 @@ public final class ExternalTreatOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest)) {
+      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.PotTreat)) {
         return super.equals(obj);
       }
-      backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest other = (backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest) obj;
+      backend.external_treat.ExternalTreatOuterClass.PotTreat other = (backend.external_treat.ExternalTreatOuterClass.PotTreat) obj;
 
       if (hasBasic() != other.hasBasic()) return false;
       if (hasBasic()) {
@@ -14834,44 +13627,44 @@ public final class ExternalTreatOuterClass {
       return hash;
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(byte[] data)
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(java.io.InputStream input)
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -14879,26 +13672,26 @@ public final class ExternalTreatOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseDelimitedFrom(java.io.InputStream input)
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseDelimitedFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -14911,7 +13704,7 @@ public final class ExternalTreatOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest prototype) {
+    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.PotTreat prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -14927,26 +13720,26 @@ public final class ExternalTreatOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code backend.external_treat.CreatePotPlanRequest}
+     * Protobuf type {@code backend.external_treat.PotTreat}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:backend.external_treat.CreatePotPlanRequest)
-        backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:backend.external_treat.PotTreat)
+        backend.external_treat.ExternalTreatOuterClass.PotTreatOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreatePotPlanRequest_descriptor;
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_PotTreat_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreatePotPlanRequest_fieldAccessorTable
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_PotTreat_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest.Builder.class);
+                backend.external_treat.ExternalTreatOuterClass.PotTreat.class, backend.external_treat.ExternalTreatOuterClass.PotTreat.Builder.class);
       }
 
-      // Construct using backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest.newBuilder()
+      // Construct using backend.external_treat.ExternalTreatOuterClass.PotTreat.newBuilder()
       private Builder() {
 
       }
@@ -14978,17 +13771,17 @@ public final class ExternalTreatOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreatePotPlanRequest_descriptor;
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_PotTreat_descriptor;
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest getDefaultInstanceForType() {
-        return backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest.getDefaultInstance();
+      public backend.external_treat.ExternalTreatOuterClass.PotTreat getDefaultInstanceForType() {
+        return backend.external_treat.ExternalTreatOuterClass.PotTreat.getDefaultInstance();
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest build() {
-        backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest result = buildPartial();
+      public backend.external_treat.ExternalTreatOuterClass.PotTreat build() {
+        backend.external_treat.ExternalTreatOuterClass.PotTreat result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -14996,15 +13789,15 @@ public final class ExternalTreatOuterClass {
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest buildPartial() {
-        backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest result = new backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest(this);
+      public backend.external_treat.ExternalTreatOuterClass.PotTreat buildPartial() {
+        backend.external_treat.ExternalTreatOuterClass.PotTreat result = new backend.external_treat.ExternalTreatOuterClass.PotTreat(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest result) {
+      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.PotTreat result) {
         if (stepsBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
             steps_ = java.util.Collections.unmodifiableList(steps_);
@@ -15016,7 +13809,7 @@ public final class ExternalTreatOuterClass {
         }
       }
 
-      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest result) {
+      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.PotTreat result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.basic_ = basicBuilder_ == null
@@ -15059,16 +13852,16 @@ public final class ExternalTreatOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest) {
-          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest)other);
+        if (other instanceof backend.external_treat.ExternalTreatOuterClass.PotTreat) {
+          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.PotTreat)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest other) {
-        if (other == backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.PotTreat other) {
+        if (other == backend.external_treat.ExternalTreatOuterClass.PotTreat.getDefaultInstance()) return this;
         if (other.hasBasic()) {
           mergeBasic(other.getBasic());
         }
@@ -15640,23 +14433,23 @@ public final class ExternalTreatOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:backend.external_treat.CreatePotPlanRequest)
+      // @@protoc_insertion_point(builder_scope:backend.external_treat.PotTreat)
     }
 
-    // @@protoc_insertion_point(class_scope:backend.external_treat.CreatePotPlanRequest)
-    private static final backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:backend.external_treat.PotTreat)
+    private static final backend.external_treat.ExternalTreatOuterClass.PotTreat DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest();
+      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.PotTreat();
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest getDefaultInstance() {
+    public static backend.external_treat.ExternalTreatOuterClass.PotTreat getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<CreatePotPlanRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreatePotPlanRequest>() {
+    private static final com.google.protobuf.Parser<PotTreat>
+        PARSER = new com.google.protobuf.AbstractParser<PotTreat>() {
       @java.lang.Override
-      public CreatePotPlanRequest parsePartialFrom(
+      public PotTreat parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -15675,1247 +14468,24 @@ public final class ExternalTreatOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<CreatePotPlanRequest> parser() {
+    public static com.google.protobuf.Parser<PotTreat> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<CreatePotPlanRequest> getParserForType() {
+    public com.google.protobuf.Parser<PotTreat> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.CreatePotPlanRequest getDefaultInstanceForType() {
+    public backend.external_treat.ExternalTreatOuterClass.PotTreat getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface UpdatePotPlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:backend.external_treat.UpdatePotPlanRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    boolean hasBasic();
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return The basic.
-     */
-    backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic();
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder();
-
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    java.util.List<backend.external_treat.ExternalTreatOuterClass.PotStep> 
-        getStepsList();
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.PotStep getSteps(int index);
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    int getStepsCount();
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder> 
-        getStepsOrBuilderList();
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder getStepsOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code backend.external_treat.UpdatePotPlanRequest}
-   */
-  public static final class UpdatePotPlanRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:backend.external_treat.UpdatePotPlanRequest)
-      UpdatePotPlanRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use UpdatePotPlanRequest.newBuilder() to construct.
-    private UpdatePotPlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private UpdatePotPlanRequest() {
-      steps_ = java.util.Collections.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new UpdatePotPlanRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdatePotPlanRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdatePotPlanRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
-    }
-
-    public static final int BASIC_FIELD_NUMBER = 2;
-    private backend.external_treat.ExternalTreatOuterClass.ExternalTreat basic_;
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    @java.lang.Override
-    public boolean hasBasic() {
-      return basic_ != null;
-    }
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return The basic.
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic() {
-      return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-    }
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder() {
-      return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-    }
-
-    public static final int STEPS_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private java.util.List<backend.external_treat.ExternalTreatOuterClass.PotStep> steps_;
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<backend.external_treat.ExternalTreatOuterClass.PotStep> getStepsList() {
-      return steps_;
-    }
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder> 
-        getStepsOrBuilderList() {
-      return steps_;
-    }
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public int getStepsCount() {
-      return steps_.size();
-    }
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.PotStep getSteps(int index) {
-      return steps_.get(index);
-    }
-    /**
-     * <pre>
-     * 罐操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder getStepsOrBuilder(
-        int index) {
-      return steps_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
-      if (basic_ != null) {
-        output.writeMessage(2, getBasic());
-      }
-      for (int i = 0; i < steps_.size(); i++) {
-        output.writeMessage(3, steps_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
-      if (basic_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBasic());
-      }
-      for (int i = 0; i < steps_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, steps_.get(i));
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest)) {
-        return super.equals(obj);
-      }
-      backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest other = (backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest) obj;
-
-      if (getId()
-          != other.getId()) return false;
-      if (hasBasic() != other.hasBasic()) return false;
-      if (hasBasic()) {
-        if (!getBasic()
-            .equals(other.getBasic())) return false;
-      }
-      if (!getStepsList()
-          .equals(other.getStepsList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
-      if (hasBasic()) {
-        hash = (37 * hash) + BASIC_FIELD_NUMBER;
-        hash = (53 * hash) + getBasic().hashCode();
-      }
-      if (getStepsCount() > 0) {
-        hash = (37 * hash) + STEPS_FIELD_NUMBER;
-        hash = (53 * hash) + getStepsList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code backend.external_treat.UpdatePotPlanRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:backend.external_treat.UpdatePotPlanRequest)
-        backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdatePotPlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdatePotPlanRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest.Builder.class);
-      }
-
-      // Construct using backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        id_ = 0L;
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
-        if (stepsBuilder_ == null) {
-          steps_ = java.util.Collections.emptyList();
-        } else {
-          steps_ = null;
-          stepsBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdatePotPlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest getDefaultInstanceForType() {
-        return backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest build() {
-        backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest buildPartial() {
-        backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest result = new backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest result) {
-        if (stepsBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
-            steps_ = java.util.Collections.unmodifiableList(steps_);
-            bitField0_ = (bitField0_ & ~0x00000004);
-          }
-          result.steps_ = steps_;
-        } else {
-          result.steps_ = stepsBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.basic_ = basicBuilder_ == null
-              ? basic_
-              : basicBuilder_.build();
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest) {
-          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest other) {
-        if (other == backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
-        if (other.hasBasic()) {
-          mergeBasic(other.getBasic());
-        }
-        if (stepsBuilder_ == null) {
-          if (!other.steps_.isEmpty()) {
-            if (steps_.isEmpty()) {
-              steps_ = other.steps_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-            } else {
-              ensureStepsIsMutable();
-              steps_.addAll(other.steps_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.steps_.isEmpty()) {
-            if (stepsBuilder_.isEmpty()) {
-              stepsBuilder_.dispose();
-              stepsBuilder_ = null;
-              steps_ = other.steps_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              stepsBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getStepsFieldBuilder() : null;
-            } else {
-              stepsBuilder_.addAllMessages(other.steps_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 18: {
-                input.readMessage(
-                    getBasicFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                backend.external_treat.ExternalTreatOuterClass.PotStep m =
-                    input.readMessage(
-                        backend.external_treat.ExternalTreatOuterClass.PotStep.parser(),
-                        extensionRegistry);
-                if (stepsBuilder_ == null) {
-                  ensureStepsIsMutable();
-                  steps_.add(m);
-                } else {
-                  stepsBuilder_.addMessage(m);
-                }
-                break;
-              } // case 26
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private backend.external_treat.ExternalTreatOuterClass.ExternalTreat basic_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder> basicBuilder_;
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       * @return Whether the basic field is set.
-       */
-      public boolean hasBasic() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       * @return The basic.
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic() {
-        if (basicBuilder_ == null) {
-          return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-        } else {
-          return basicBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder setBasic(backend.external_treat.ExternalTreatOuterClass.ExternalTreat value) {
-        if (basicBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          basic_ = value;
-        } else {
-          basicBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder setBasic(
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder builderForValue) {
-        if (basicBuilder_ == null) {
-          basic_ = builderForValue.build();
-        } else {
-          basicBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder mergeBasic(backend.external_treat.ExternalTreatOuterClass.ExternalTreat value) {
-        if (basicBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            basic_ != null &&
-            basic_ != backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance()) {
-            getBasicBuilder().mergeFrom(value);
-          } else {
-            basic_ = value;
-          }
-        } else {
-          basicBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder clearBasic() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder getBasicBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return getBasicFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder() {
-        if (basicBuilder_ != null) {
-          return basicBuilder_.getMessageOrBuilder();
-        } else {
-          return basic_ == null ?
-              backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-        }
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder> 
-          getBasicFieldBuilder() {
-        if (basicBuilder_ == null) {
-          basicBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder>(
-                  getBasic(),
-                  getParentForChildren(),
-                  isClean());
-          basic_ = null;
-        }
-        return basicBuilder_;
-      }
-
-      private java.util.List<backend.external_treat.ExternalTreatOuterClass.PotStep> steps_ =
-        java.util.Collections.emptyList();
-      private void ensureStepsIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          steps_ = new java.util.ArrayList<backend.external_treat.ExternalTreatOuterClass.PotStep>(steps_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.PotStep, backend.external_treat.ExternalTreatOuterClass.PotStep.Builder, backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder> stepsBuilder_;
-
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public java.util.List<backend.external_treat.ExternalTreatOuterClass.PotStep> getStepsList() {
-        if (stepsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(steps_);
-        } else {
-          return stepsBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public int getStepsCount() {
-        if (stepsBuilder_ == null) {
-          return steps_.size();
-        } else {
-          return stepsBuilder_.getCount();
-        }
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.PotStep getSteps(int index) {
-        if (stepsBuilder_ == null) {
-          return steps_.get(index);
-        } else {
-          return stepsBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder setSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.PotStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.set(index, value);
-          onChanged();
-        } else {
-          stepsBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder setSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.PotStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder addSteps(backend.external_treat.ExternalTreatOuterClass.PotStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.add(value);
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.PotStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.add(index, value);
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          backend.external_treat.ExternalTreatOuterClass.PotStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.add(builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.PotStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder addAllSteps(
-          java.lang.Iterable<? extends backend.external_treat.ExternalTreatOuterClass.PotStep> values) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, steps_);
-          onChanged();
-        } else {
-          stepsBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder clearSteps() {
-        if (stepsBuilder_ == null) {
-          steps_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          stepsBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public Builder removeSteps(int index) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.remove(index);
-          onChanged();
-        } else {
-          stepsBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.PotStep.Builder getStepsBuilder(
-          int index) {
-        return getStepsFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder getStepsOrBuilder(
-          int index) {
-        if (stepsBuilder_ == null) {
-          return steps_.get(index);  } else {
-          return stepsBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder> 
-           getStepsOrBuilderList() {
-        if (stepsBuilder_ != null) {
-          return stepsBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(steps_);
-        }
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.PotStep.Builder addStepsBuilder() {
-        return getStepsFieldBuilder().addBuilder(
-            backend.external_treat.ExternalTreatOuterClass.PotStep.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.PotStep.Builder addStepsBuilder(
-          int index) {
-        return getStepsFieldBuilder().addBuilder(
-            index, backend.external_treat.ExternalTreatOuterClass.PotStep.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 罐操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.PotStep steps = 3;</code>
-       */
-      public java.util.List<backend.external_treat.ExternalTreatOuterClass.PotStep.Builder> 
-           getStepsBuilderList() {
-        return getStepsFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.PotStep, backend.external_treat.ExternalTreatOuterClass.PotStep.Builder, backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder> 
-          getStepsFieldBuilder() {
-        if (stepsBuilder_ == null) {
-          stepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              backend.external_treat.ExternalTreatOuterClass.PotStep, backend.external_treat.ExternalTreatOuterClass.PotStep.Builder, backend.external_treat.ExternalTreatOuterClass.PotStepOrBuilder>(
-                  steps_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          steps_ = null;
-        }
-        return stepsBuilder_;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:backend.external_treat.UpdatePotPlanRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:backend.external_treat.UpdatePotPlanRequest)
-    private static final backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest();
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<UpdatePotPlanRequest>
-        PARSER = new com.google.protobuf.AbstractParser<UpdatePotPlanRequest>() {
-      @java.lang.Override
-      public UpdatePotPlanRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<UpdatePotPlanRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<UpdatePotPlanRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.UpdatePotPlanRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface CreateMoxibustionPlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:backend.external_treat.CreateMoxibustionPlanRequest)
+  public interface MoxibustionTreatOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:backend.external_treat.MoxibustionTreat)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -16990,18 +14560,18 @@ public final class ExternalTreatOuterClass {
         int index);
   }
   /**
-   * Protobuf type {@code backend.external_treat.CreateMoxibustionPlanRequest}
+   * Protobuf type {@code backend.external_treat.MoxibustionTreat}
    */
-  public static final class CreateMoxibustionPlanRequest extends
+  public static final class MoxibustionTreat extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:backend.external_treat.CreateMoxibustionPlanRequest)
-      CreateMoxibustionPlanRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:backend.external_treat.MoxibustionTreat)
+      MoxibustionTreatOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use CreateMoxibustionPlanRequest.newBuilder() to construct.
-    private CreateMoxibustionPlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use MoxibustionTreat.newBuilder() to construct.
+    private MoxibustionTreat(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private CreateMoxibustionPlanRequest() {
+    private MoxibustionTreat() {
       steps_ = java.util.Collections.emptyList();
     }
 
@@ -17009,20 +14579,20 @@ public final class ExternalTreatOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new CreateMoxibustionPlanRequest();
+      return new MoxibustionTreat();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMoxibustionPlanRequest_descriptor;
+      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MoxibustionTreat_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMoxibustionPlanRequest_fieldAccessorTable
+      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MoxibustionTreat_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest.Builder.class);
+              backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat.class, backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat.Builder.class);
     }
 
     public static final int BASIC_FIELD_NUMBER = 1;
@@ -17171,10 +14741,10 @@ public final class ExternalTreatOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest)) {
+      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat)) {
         return super.equals(obj);
       }
-      backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest other = (backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest) obj;
+      backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat other = (backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat) obj;
 
       if (hasBasic() != other.hasBasic()) return false;
       if (hasBasic()) {
@@ -17207,44 +14777,44 @@ public final class ExternalTreatOuterClass {
       return hash;
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(byte[] data)
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(java.io.InputStream input)
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -17252,26 +14822,26 @@ public final class ExternalTreatOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseDelimitedFrom(java.io.InputStream input)
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseDelimitedFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest parseFrom(
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -17284,7 +14854,7 @@ public final class ExternalTreatOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest prototype) {
+    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -17300,26 +14870,26 @@ public final class ExternalTreatOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code backend.external_treat.CreateMoxibustionPlanRequest}
+     * Protobuf type {@code backend.external_treat.MoxibustionTreat}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:backend.external_treat.CreateMoxibustionPlanRequest)
-        backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:backend.external_treat.MoxibustionTreat)
+        backend.external_treat.ExternalTreatOuterClass.MoxibustionTreatOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMoxibustionPlanRequest_descriptor;
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MoxibustionTreat_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMoxibustionPlanRequest_fieldAccessorTable
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MoxibustionTreat_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest.Builder.class);
+                backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat.class, backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat.Builder.class);
       }
 
-      // Construct using backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest.newBuilder()
+      // Construct using backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat.newBuilder()
       private Builder() {
 
       }
@@ -17351,17 +14921,17 @@ public final class ExternalTreatOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_CreateMoxibustionPlanRequest_descriptor;
+        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_MoxibustionTreat_descriptor;
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest getDefaultInstanceForType() {
-        return backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest.getDefaultInstance();
+      public backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat getDefaultInstanceForType() {
+        return backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat.getDefaultInstance();
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest build() {
-        backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest result = buildPartial();
+      public backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat build() {
+        backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -17369,15 +14939,15 @@ public final class ExternalTreatOuterClass {
       }
 
       @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest buildPartial() {
-        backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest result = new backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest(this);
+      public backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat buildPartial() {
+        backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat result = new backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest result) {
+      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat result) {
         if (stepsBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
             steps_ = java.util.Collections.unmodifiableList(steps_);
@@ -17389,7 +14959,7 @@ public final class ExternalTreatOuterClass {
         }
       }
 
-      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest result) {
+      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.basic_ = basicBuilder_ == null
@@ -17432,16 +15002,16 @@ public final class ExternalTreatOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest) {
-          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest)other);
+        if (other instanceof backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat) {
+          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest other) {
-        if (other == backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat other) {
+        if (other == backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat.getDefaultInstance()) return this;
         if (other.hasBasic()) {
           mergeBasic(other.getBasic());
         }
@@ -18013,23 +15583,23 @@ public final class ExternalTreatOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:backend.external_treat.CreateMoxibustionPlanRequest)
+      // @@protoc_insertion_point(builder_scope:backend.external_treat.MoxibustionTreat)
     }
 
-    // @@protoc_insertion_point(class_scope:backend.external_treat.CreateMoxibustionPlanRequest)
-    private static final backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:backend.external_treat.MoxibustionTreat)
+    private static final backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest();
+      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat();
     }
 
-    public static backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest getDefaultInstance() {
+    public static backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<CreateMoxibustionPlanRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreateMoxibustionPlanRequest>() {
+    private static final com.google.protobuf.Parser<MoxibustionTreat>
+        PARSER = new com.google.protobuf.AbstractParser<MoxibustionTreat>() {
       @java.lang.Override
-      public CreateMoxibustionPlanRequest parsePartialFrom(
+      public MoxibustionTreat parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -18048,1240 +15618,17 @@ public final class ExternalTreatOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<CreateMoxibustionPlanRequest> parser() {
+    public static com.google.protobuf.Parser<MoxibustionTreat> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<CreateMoxibustionPlanRequest> getParserForType() {
+    public com.google.protobuf.Parser<MoxibustionTreat> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.CreateMoxibustionPlanRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface UpdateMoxibustionPlanRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:backend.external_treat.UpdateMoxibustionPlanRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    boolean hasBasic();
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return The basic.
-     */
-    backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic();
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder();
-
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    java.util.List<backend.external_treat.ExternalTreatOuterClass.MoxibustionStep> 
-        getStepsList();
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.MoxibustionStep getSteps(int index);
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    int getStepsCount();
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder> 
-        getStepsOrBuilderList();
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder getStepsOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code backend.external_treat.UpdateMoxibustionPlanRequest}
-   */
-  public static final class UpdateMoxibustionPlanRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:backend.external_treat.UpdateMoxibustionPlanRequest)
-      UpdateMoxibustionPlanRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use UpdateMoxibustionPlanRequest.newBuilder() to construct.
-    private UpdateMoxibustionPlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private UpdateMoxibustionPlanRequest() {
-      steps_ = java.util.Collections.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new UpdateMoxibustionPlanRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
-    }
-
-    public static final int BASIC_FIELD_NUMBER = 2;
-    private backend.external_treat.ExternalTreatOuterClass.ExternalTreat basic_;
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    @java.lang.Override
-    public boolean hasBasic() {
-      return basic_ != null;
-    }
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     * @return The basic.
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic() {
-      return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-    }
-    /**
-     * <pre>
-     * 方案基本信息
-     * </pre>
-     *
-     * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder() {
-      return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-    }
-
-    public static final int STEPS_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private java.util.List<backend.external_treat.ExternalTreatOuterClass.MoxibustionStep> steps_;
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<backend.external_treat.ExternalTreatOuterClass.MoxibustionStep> getStepsList() {
-      return steps_;
-    }
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder> 
-        getStepsOrBuilderList() {
-      return steps_;
-    }
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public int getStepsCount() {
-      return steps_.size();
-    }
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.MoxibustionStep getSteps(int index) {
-      return steps_.get(index);
-    }
-    /**
-     * <pre>
-     * 灸操作步骤
-     * </pre>
-     *
-     * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-     */
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder getStepsOrBuilder(
-        int index) {
-      return steps_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
-      if (basic_ != null) {
-        output.writeMessage(2, getBasic());
-      }
-      for (int i = 0; i < steps_.size(); i++) {
-        output.writeMessage(3, steps_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
-      if (basic_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBasic());
-      }
-      for (int i = 0; i < steps_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, steps_.get(i));
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest)) {
-        return super.equals(obj);
-      }
-      backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest other = (backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest) obj;
-
-      if (getId()
-          != other.getId()) return false;
-      if (hasBasic() != other.hasBasic()) return false;
-      if (hasBasic()) {
-        if (!getBasic()
-            .equals(other.getBasic())) return false;
-      }
-      if (!getStepsList()
-          .equals(other.getStepsList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
-      if (hasBasic()) {
-        hash = (37 * hash) + BASIC_FIELD_NUMBER;
-        hash = (53 * hash) + getBasic().hashCode();
-      }
-      if (getStepsCount() > 0) {
-        hash = (37 * hash) + STEPS_FIELD_NUMBER;
-        hash = (53 * hash) + getStepsList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code backend.external_treat.UpdateMoxibustionPlanRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:backend.external_treat.UpdateMoxibustionPlanRequest)
-        backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest.class, backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest.Builder.class);
-      }
-
-      // Construct using backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        id_ = 0L;
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
-        if (stepsBuilder_ == null) {
-          steps_ = java.util.Collections.emptyList();
-        } else {
-          steps_ = null;
-          stepsBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return backend.external_treat.ExternalTreatOuterClass.internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest getDefaultInstanceForType() {
-        return backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest build() {
-        backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest buildPartial() {
-        backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest result = new backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest result) {
-        if (stepsBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
-            steps_ = java.util.Collections.unmodifiableList(steps_);
-            bitField0_ = (bitField0_ & ~0x00000004);
-          }
-          result.steps_ = steps_;
-        } else {
-          result.steps_ = stepsBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.basic_ = basicBuilder_ == null
-              ? basic_
-              : basicBuilder_.build();
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest) {
-          return mergeFrom((backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest other) {
-        if (other == backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
-        if (other.hasBasic()) {
-          mergeBasic(other.getBasic());
-        }
-        if (stepsBuilder_ == null) {
-          if (!other.steps_.isEmpty()) {
-            if (steps_.isEmpty()) {
-              steps_ = other.steps_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-            } else {
-              ensureStepsIsMutable();
-              steps_.addAll(other.steps_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.steps_.isEmpty()) {
-            if (stepsBuilder_.isEmpty()) {
-              stepsBuilder_.dispose();
-              stepsBuilder_ = null;
-              steps_ = other.steps_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              stepsBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getStepsFieldBuilder() : null;
-            } else {
-              stepsBuilder_.addAllMessages(other.steps_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 18: {
-                input.readMessage(
-                    getBasicFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                backend.external_treat.ExternalTreatOuterClass.MoxibustionStep m =
-                    input.readMessage(
-                        backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.parser(),
-                        extensionRegistry);
-                if (stepsBuilder_ == null) {
-                  ensureStepsIsMutable();
-                  steps_.add(m);
-                } else {
-                  stepsBuilder_.addMessage(m);
-                }
-                break;
-              } // case 26
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private backend.external_treat.ExternalTreatOuterClass.ExternalTreat basic_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder> basicBuilder_;
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       * @return Whether the basic field is set.
-       */
-      public boolean hasBasic() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       * @return The basic.
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreat getBasic() {
-        if (basicBuilder_ == null) {
-          return basic_ == null ? backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-        } else {
-          return basicBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder setBasic(backend.external_treat.ExternalTreatOuterClass.ExternalTreat value) {
-        if (basicBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          basic_ = value;
-        } else {
-          basicBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder setBasic(
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder builderForValue) {
-        if (basicBuilder_ == null) {
-          basic_ = builderForValue.build();
-        } else {
-          basicBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder mergeBasic(backend.external_treat.ExternalTreatOuterClass.ExternalTreat value) {
-        if (basicBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            basic_ != null &&
-            basic_ != backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance()) {
-            getBasicBuilder().mergeFrom(value);
-          } else {
-            basic_ = value;
-          }
-        } else {
-          basicBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public Builder clearBasic() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder getBasicBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return getBasicFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder getBasicOrBuilder() {
-        if (basicBuilder_ != null) {
-          return basicBuilder_.getMessageOrBuilder();
-        } else {
-          return basic_ == null ?
-              backend.external_treat.ExternalTreatOuterClass.ExternalTreat.getDefaultInstance() : basic_;
-        }
-      }
-      /**
-       * <pre>
-       * 方案基本信息
-       * </pre>
-       *
-       * <code>.backend.external_treat.ExternalTreat basic = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder> 
-          getBasicFieldBuilder() {
-        if (basicBuilder_ == null) {
-          basicBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              backend.external_treat.ExternalTreatOuterClass.ExternalTreat, backend.external_treat.ExternalTreatOuterClass.ExternalTreat.Builder, backend.external_treat.ExternalTreatOuterClass.ExternalTreatOrBuilder>(
-                  getBasic(),
-                  getParentForChildren(),
-                  isClean());
-          basic_ = null;
-        }
-        return basicBuilder_;
-      }
-
-      private java.util.List<backend.external_treat.ExternalTreatOuterClass.MoxibustionStep> steps_ =
-        java.util.Collections.emptyList();
-      private void ensureStepsIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          steps_ = new java.util.ArrayList<backend.external_treat.ExternalTreatOuterClass.MoxibustionStep>(steps_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.MoxibustionStep, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder, backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder> stepsBuilder_;
-
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public java.util.List<backend.external_treat.ExternalTreatOuterClass.MoxibustionStep> getStepsList() {
-        if (stepsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(steps_);
-        } else {
-          return stepsBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public int getStepsCount() {
-        if (stepsBuilder_ == null) {
-          return steps_.size();
-        } else {
-          return stepsBuilder_.getCount();
-        }
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MoxibustionStep getSteps(int index) {
-        if (stepsBuilder_ == null) {
-          return steps_.get(index);
-        } else {
-          return stepsBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder setSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.set(index, value);
-          onChanged();
-        } else {
-          stepsBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder setSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder addSteps(backend.external_treat.ExternalTreatOuterClass.MoxibustionStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.add(value);
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep value) {
-        if (stepsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureStepsIsMutable();
-          steps_.add(index, value);
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.add(builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder addSteps(
-          int index, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder builderForValue) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          stepsBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder addAllSteps(
-          java.lang.Iterable<? extends backend.external_treat.ExternalTreatOuterClass.MoxibustionStep> values) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, steps_);
-          onChanged();
-        } else {
-          stepsBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder clearSteps() {
-        if (stepsBuilder_ == null) {
-          steps_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          stepsBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public Builder removeSteps(int index) {
-        if (stepsBuilder_ == null) {
-          ensureStepsIsMutable();
-          steps_.remove(index);
-          onChanged();
-        } else {
-          stepsBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder getStepsBuilder(
-          int index) {
-        return getStepsFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder getStepsOrBuilder(
-          int index) {
-        if (stepsBuilder_ == null) {
-          return steps_.get(index);  } else {
-          return stepsBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public java.util.List<? extends backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder> 
-           getStepsOrBuilderList() {
-        if (stepsBuilder_ != null) {
-          return stepsBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(steps_);
-        }
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder addStepsBuilder() {
-        return getStepsFieldBuilder().addBuilder(
-            backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder addStepsBuilder(
-          int index) {
-        return getStepsFieldBuilder().addBuilder(
-            index, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 灸操作步骤
-       * </pre>
-       *
-       * <code>repeated .backend.external_treat.MoxibustionStep steps = 3;</code>
-       */
-      public java.util.List<backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder> 
-           getStepsBuilderList() {
-        return getStepsFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          backend.external_treat.ExternalTreatOuterClass.MoxibustionStep, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder, backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder> 
-          getStepsFieldBuilder() {
-        if (stepsBuilder_ == null) {
-          stepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              backend.external_treat.ExternalTreatOuterClass.MoxibustionStep, backend.external_treat.ExternalTreatOuterClass.MoxibustionStep.Builder, backend.external_treat.ExternalTreatOuterClass.MoxibustionStepOrBuilder>(
-                  steps_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          steps_ = null;
-        }
-        return stepsBuilder_;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:backend.external_treat.UpdateMoxibustionPlanRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:backend.external_treat.UpdateMoxibustionPlanRequest)
-    private static final backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest();
-    }
-
-    public static backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<UpdateMoxibustionPlanRequest>
-        PARSER = new com.google.protobuf.AbstractParser<UpdateMoxibustionPlanRequest>() {
-      @java.lang.Override
-      public UpdateMoxibustionPlanRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<UpdateMoxibustionPlanRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<UpdateMoxibustionPlanRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public backend.external_treat.ExternalTreatOuterClass.UpdateMoxibustionPlanRequest getDefaultInstanceForType() {
+    public backend.external_treat.ExternalTreatOuterClass.MoxibustionTreat getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -19805,35 +16152,20 @@ public final class ExternalTreatOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_backend_external_treat_MoxibustionStep_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_backend_external_treat_UpdateMassagePlanRequest_descriptor;
+    internal_static_backend_external_treat_MassageTreat_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_backend_external_treat_UpdateMassagePlanRequest_fieldAccessorTable;
+      internal_static_backend_external_treat_MassageTreat_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_backend_external_treat_CreateMassagePlanRequest_descriptor;
+    internal_static_backend_external_treat_PotTreat_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_backend_external_treat_CreateMassagePlanRequest_fieldAccessorTable;
+      internal_static_backend_external_treat_PotTreat_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_backend_external_treat_CreatePotPlanRequest_descriptor;
+    internal_static_backend_external_treat_MoxibustionTreat_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_backend_external_treat_CreatePotPlanRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_backend_external_treat_UpdatePotPlanRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_backend_external_treat_UpdatePotPlanRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_backend_external_treat_CreateMoxibustionPlanRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_backend_external_treat_CreateMoxibustionPlanRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_fieldAccessorTable;
+      internal_static_backend_external_treat_MoxibustionTreat_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_backend_external_treat_DeletePlanRequest_descriptor;
   private static final 
@@ -19883,66 +16215,41 @@ public final class ExternalTreatOuterClass {
       "\001\n\017MoxibustionStep\022\n\n\002id\030\001 \001(\003\022\031\n\021extern" +
       "al_treat_id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007content" +
       "\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022" +
-      "\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"\220\001\n\030" +
-      "UpdateMassagePlanRequest\022\n\n\002id\030\001 \001(\003\0224\n\005" +
-      "basic\030\002 \001(\0132%.backend.external_treat.Ext" +
-      "ernalTreat\0222\n\005steps\030\003 \003(\0132#.backend.exte" +
-      "rnal_treat.MassageStep\"\204\001\n\030CreateMassage" +
-      "PlanRequest\0224\n\005basic\030\001 \001(\0132%.backend.ext" +
+      "\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"x\n\014M" +
+      "assageTreat\0224\n\005basic\030\001 \001(\0132%.backend.ext" +
       "ernal_treat.ExternalTreat\0222\n\005steps\030\002 \003(\013" +
-      "2#.backend.external_treat.MassageStep\"|\n" +
-      "\024CreatePotPlanRequest\0224\n\005basic\030\001 \001(\0132%.b" +
-      "ackend.external_treat.ExternalTreat\022.\n\005s" +
-      "teps\030\002 \003(\0132\037.backend.external_treat.PotS" +
-      "tep\"\210\001\n\024UpdatePotPlanRequest\022\n\n\002id\030\001 \001(\003" +
-      "\0224\n\005basic\030\002 \001(\0132%.backend.external_treat" +
-      ".ExternalTreat\022.\n\005steps\030\003 \003(\0132\037.backend." +
-      "external_treat.PotStep\"\214\001\n\034CreateMoxibus" +
-      "tionPlanRequest\0224\n\005basic\030\001 \001(\0132%.backend" +
-      ".external_treat.ExternalTreat\0226\n\005steps\030\002" +
-      " \003(\0132\'.backend.external_treat.Moxibustio" +
-      "nStep\"\230\001\n\034UpdateMoxibustionPlanRequest\022\n" +
-      "\n\002id\030\001 \001(\003\0224\n\005basic\030\002 \001(\0132%.backend.exte" +
-      "rnal_treat.ExternalTreat\0226\n\005steps\030\003 \003(\0132" +
-      "\'.backend.external_treat.MoxibustionStep" +
-      "\"\037\n\021DeletePlanRequest\022\n\n\002id\030\001 \001(\0032\267\n\n\024Ex" +
-      "ternalTreatService\022\246\001\n\021CreateMassagePlan" +
-      "\0220.backend.external_treat.CreateMassageP" +
-      "lanRequest\0320.backend.external_treat.Crea" +
-      "teMassagePlanRequest\"-\202\323\344\223\002\'\"\"/v1/backen" +
-      "d/external_treat/massage:\001*\022\221\001\n\021UpdateMa" +
-      "ssagePlan\0220.backend.external_treat.Updat" +
-      "eMassagePlanRequest\032\026.google.protobuf.Em" +
-      "pty\"2\202\323\344\223\002,\032\'/v1/backend/external_treat/" +
-      "massage/{id}:\001*\022\226\001\n\rCreatePotPlan\022,.back" +
-      "end.external_treat.CreatePotPlanRequest\032" +
-      ",.backend.external_treat.CreatePotPlanRe" +
-      "quest\")\202\323\344\223\002#\"\036/v1/backend/external_trea" +
-      "t/pot:\001*\022\205\001\n\rUpdatePotPlan\022,.backend.ext" +
-      "ernal_treat.UpdatePotPlanRequest\032\026.googl" +
-      "e.protobuf.Empty\".\202\323\344\223\002(\032#/v1/backend/ex" +
-      "ternal_treat/pot/{id}:\001*\022\266\001\n\025CreateMoxib" +
-      "ustionPlan\0224.backend.external_treat.Crea" +
-      "teMoxibustionPlanRequest\0324.backend.exter" +
-      "nal_treat.CreateMoxibustionPlanRequest\"1" +
-      "\202\323\344\223\002+\"&/v1/backend/external_treat/moxib" +
-      "ustion:\001*\022\235\001\n\025UpdateMoxibustionPlan\0224.ba" +
-      "ckend.external_treat.UpdateMoxibustionPl" +
-      "anRequest\032\026.google.protobuf.Empty\"6\202\323\344\223\002" +
-      "0\032+/v1/backend/external_treat/moxibustio" +
-      "n/{id}:\001*\022w\n\003Get\022\".backend.external_trea" +
-      "t.GetRequest\032#.backend.external_treat.Ge" +
-      "tResponse\"\'\202\323\344\223\002!\022\037/v1/backend/external_" +
-      "treat/{id}\022u\n\004List\022#.backend.external_tr" +
-      "eat.ListRequest\032$.backend.external_treat" +
-      ".ListResponse\"\"\202\323\344\223\002\034\022\032/v1/backend/exter" +
-      "nal_treat\022x\n\nDeletePlan\022).backend.extern" +
-      "al_treat.DeletePlanRequest\032\026.google.prot" +
-      "obuf.Empty\"\'\202\323\344\223\002!*\037/v1/backend/external" +
-      "_treat/{id}Bk\n\026backend.external_treatB\027E" +
-      "xternalTreatOuterClassZ8gitlab.yzygs.com" +
-      "/physician/idl/go/backend/external_treat" +
-      "b\006proto3"
+      "2#.backend.external_treat.MassageStep\"p\n" +
+      "\010PotTreat\0224\n\005basic\030\001 \001(\0132%.backend.exter" +
+      "nal_treat.ExternalTreat\022.\n\005steps\030\002 \003(\0132\037" +
+      ".backend.external_treat.PotStep\"\200\001\n\020Moxi" +
+      "bustionTreat\0224\n\005basic\030\001 \001(\0132%.backend.ex" +
+      "ternal_treat.ExternalTreat\0226\n\005steps\030\002 \003(" +
+      "\0132\'.backend.external_treat.MoxibustionSt" +
+      "ep\"\037\n\021DeletePlanRequest\022\n\n\002id\030\001 \001(\0032\305\006\n\024" +
+      "ExternalTreatService\022\224\001\n\027CreateUpdateMas" +
+      "sagePlan\022$.backend.external_treat.Massag" +
+      "eTreat\032$.backend.external_treat.MassageT" +
+      "reat\"-\202\323\344\223\002\'\"\"/v1/backend/external_treat" +
+      "/massage:\001*\022\204\001\n\023CreateUpdatePotPlan\022 .ba" +
+      "ckend.external_treat.PotTreat\032 .backend." +
+      "external_treat.PotTreat\")\202\323\344\223\002#\"\036/v1/bac" +
+      "kend/external_treat/pot:\001*\022\244\001\n\033CreateUpd" +
+      "ateMoxibustionPlan\022(.backend.external_tr" +
+      "eat.MoxibustionTreat\032(.backend.external_" +
+      "treat.MoxibustionTreat\"1\202\323\344\223\002+\"&/v1/back" +
+      "end/external_treat/moxibustion:\001*\022w\n\003Get" +
+      "\022\".backend.external_treat.GetRequest\032#.b" +
+      "ackend.external_treat.GetResponse\"\'\202\323\344\223\002" +
+      "!\022\037/v1/backend/external_treat/{id}\022u\n\004Li" +
+      "st\022#.backend.external_treat.ListRequest\032" +
+      "$.backend.external_treat.ListResponse\"\"\202" +
+      "\323\344\223\002\034\022\032/v1/backend/external_treat\022x\n\nDel" +
+      "etePlan\022).backend.external_treat.DeleteP" +
+      "lanRequest\032\026.google.protobuf.Empty\"\'\202\323\344\223" +
+      "\002!*\037/v1/backend/external_treat/{id}Bk\n\026b" +
+      "ackend.external_treatB\027ExternalTreatOute" +
+      "rClassZ8gitlab.yzygs.com/physician/idl/g" +
+      "o/backend/external_treatb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19999,44 +16306,26 @@ public final class ExternalTreatOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_backend_external_treat_MoxibustionStep_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatId", "No", "Content", "Part", "Operation", "Efficacy", "Pictures", });
-    internal_static_backend_external_treat_UpdateMassagePlanRequest_descriptor =
+    internal_static_backend_external_treat_MassageTreat_descriptor =
       getDescriptor().getMessageTypes().get(8);
-    internal_static_backend_external_treat_UpdateMassagePlanRequest_fieldAccessorTable = new
+    internal_static_backend_external_treat_MassageTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_backend_external_treat_UpdateMassagePlanRequest_descriptor,
-        new java.lang.String[] { "Id", "Basic", "Steps", });
-    internal_static_backend_external_treat_CreateMassagePlanRequest_descriptor =
+        internal_static_backend_external_treat_MassageTreat_descriptor,
+        new java.lang.String[] { "Basic", "Steps", });
+    internal_static_backend_external_treat_PotTreat_descriptor =
       getDescriptor().getMessageTypes().get(9);
-    internal_static_backend_external_treat_CreateMassagePlanRequest_fieldAccessorTable = new
+    internal_static_backend_external_treat_PotTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_backend_external_treat_CreateMassagePlanRequest_descriptor,
+        internal_static_backend_external_treat_PotTreat_descriptor,
         new java.lang.String[] { "Basic", "Steps", });
-    internal_static_backend_external_treat_CreatePotPlanRequest_descriptor =
+    internal_static_backend_external_treat_MoxibustionTreat_descriptor =
       getDescriptor().getMessageTypes().get(10);
-    internal_static_backend_external_treat_CreatePotPlanRequest_fieldAccessorTable = new
+    internal_static_backend_external_treat_MoxibustionTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_backend_external_treat_CreatePotPlanRequest_descriptor,
+        internal_static_backend_external_treat_MoxibustionTreat_descriptor,
         new java.lang.String[] { "Basic", "Steps", });
-    internal_static_backend_external_treat_UpdatePotPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(11);
-    internal_static_backend_external_treat_UpdatePotPlanRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_backend_external_treat_UpdatePotPlanRequest_descriptor,
-        new java.lang.String[] { "Id", "Basic", "Steps", });
-    internal_static_backend_external_treat_CreateMoxibustionPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(12);
-    internal_static_backend_external_treat_CreateMoxibustionPlanRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_backend_external_treat_CreateMoxibustionPlanRequest_descriptor,
-        new java.lang.String[] { "Basic", "Steps", });
-    internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(13);
-    internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_backend_external_treat_UpdateMoxibustionPlanRequest_descriptor,
-        new java.lang.String[] { "Id", "Basic", "Steps", });
     internal_static_backend_external_treat_DeletePlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_backend_external_treat_DeletePlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_backend_external_treat_DeletePlanRequest_descriptor,
