@@ -17,6 +17,541 @@
 		"application/json"
 	],
 	"paths": {
+		"/v1/backend/external_treat": {
+			"get": {
+				"operationId": "ExternalTreatService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "项目名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态， 1启用 -1停用",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建人",
+						"in": "query",
+						"name": "creator",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取方案列表",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treat/massage": {
+			"post": {
+				"operationId": "ExternalTreatService_CreateMassagePlan",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatCreateMassagePlanRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatCreateMassagePlanRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建推拿外治方案",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treat/massage/{id}": {
+			"put": {
+				"operationId": "ExternalTreatService_UpdateMassagePlan",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"basic": {
+									"$ref": "#/definitions/external_treatExternalTreat",
+									"title": "方案基本信息"
+								},
+								"steps": {
+									"items": {
+										"$ref": "#/definitions/external_treatMassageStep",
+										"type": "object"
+									},
+									"title": "操作步骤",
+									"type": "array"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新推拿外治方案",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treat/moxibustion": {
+			"post": {
+				"operationId": "ExternalTreatService_CreateMoxibustionPlan",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatCreateMoxibustionPlanRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatCreateMoxibustionPlanRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建灸外治方案",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treat/moxibustion/{id}": {
+			"put": {
+				"operationId": "ExternalTreatService_UpdateMoxibustionPlan",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"basic": {
+									"$ref": "#/definitions/external_treatExternalTreat",
+									"title": "方案基本信息"
+								},
+								"steps": {
+									"items": {
+										"$ref": "#/definitions/external_treatMoxibustionStep",
+										"type": "object"
+									},
+									"title": "灸操作步骤",
+									"type": "array"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新灸外治方案",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treat/pot": {
+			"post": {
+				"operationId": "ExternalTreatService_CreatePotPlan",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatCreatePotPlanRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatCreatePotPlanRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建罐外治方案",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treat/pot/{id}": {
+			"put": {
+				"operationId": "ExternalTreatService_UpdatePotPlan",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"basic": {
+									"$ref": "#/definitions/external_treatExternalTreat",
+									"title": "方案基本信息"
+								},
+								"steps": {
+									"items": {
+										"$ref": "#/definitions/external_treatPotStep",
+										"type": "object"
+									},
+									"title": "罐操作步骤",
+									"type": "array"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新罐外治方案",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treat/{id}": {
+			"delete": {
+				"operationId": "ExternalTreatService_DeletePlan",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除外治方案",
+				"tags": [
+					"ExternalTreatService"
+				]
+			},
+			"get": {
+				"operationId": "ExternalTreatService_Get",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatGetResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取方案详情",
+				"tags": [
+					"ExternalTreatService"
+				]
+			}
+		},
+		"/v1/backend/external_treatment_service": {
+			"get": {
+				"operationId": "ExternalTreatmentServiceService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "项目名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "分类",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建人",
+						"in": "query",
+						"name": "creator",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态 1启用 -1停用",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_serviceListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"ExternalTreatmentServiceService"
+				]
+			},
+			"post": {
+				"operationId": "ExternalTreatmentServiceService_CreateUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_serviceCreateUpdateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_serviceExternalTreatmentService"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建更新外治服务",
+				"tags": [
+					"ExternalTreatmentServiceService"
+				]
+			}
+		},
+		"/v1/backend/external_treatment_service/{id}": {
+			"get": {
+				"operationId": "ExternalTreatmentServiceService_Get",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_serviceExternalTreatmentService"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取详情",
+				"tags": [
+					"ExternalTreatmentServiceService"
+				]
+			}
+		},
 		"/v1/example/bar": {
 			"get": {
 				"operationId": "BarService_GetBar",
@@ -1993,6 +2528,39 @@
 				]
 			}
 		},
+		"/v1/zeus/external_treatment_plan/{id}": {
+			"delete": {
+				"operationId": "ExternalTreatmentService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除外治方案",
+				"tags": [
+					"ExternalTreatmentService"
+				]
+			}
+		},
 		"/v1/zeus/medical_record": {
 			"get": {
 				"operationId": "MedicalRecordService_GetMedicalRecordList",
@@ -2719,6 +3287,303 @@
 			},
 			"type": "object"
 		},
+		"external_treatCreateMassagePlanRequest": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatExternalTreat",
+					"title": "方案基本信息"
+				},
+				"steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatMassageStep",
+						"type": "object"
+					},
+					"title": "推拿操作步骤",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatCreateMoxibustionPlanRequest": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatExternalTreat",
+					"title": "方案基本信息"
+				},
+				"steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatMoxibustionStep",
+						"type": "object"
+					},
+					"title": "灸操作步骤",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatCreatePotPlanRequest": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatExternalTreat",
+					"title": "方案基本信息"
+				},
+				"steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatPotStep",
+						"type": "object"
+					},
+					"title": "罐操作步骤",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatExternalTreat": {
+			"properties": {
+				"applicableSyndrome": {
+					"title": "适用证型",
+					"type": "string"
+				},
+				"classicOriginal": {
+					"title": "经典原文",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"desc": {
+					"title": "项目介绍",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"shorthandCode": {
+					"format": "int64",
+					"title": "速记码",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态， 1启用 -1停用",
+					"type": "string"
+				},
+				"totalDuration": {
+					"format": "int64",
+					"title": "总时长（分钟）",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatGetResponse": {
+			"properties": {
+				"basis": {
+					"$ref": "#/definitions/external_treatExternalTreat",
+					"title": "基础信息"
+				},
+				"massageSteps": {
+					"items": {
+						"$ref": "#/definitions/external_treatMassageStep",
+						"type": "object"
+					},
+					"title": "推拿操作列表",
+					"type": "array"
+				},
+				"moxibustionSteps": {
+					"items": {
+						"$ref": "#/definitions/external_treatMoxibustionStep",
+						"type": "object"
+					},
+					"title": "灸操作列表",
+					"type": "array"
+				},
+				"potSteps": {
+					"items": {
+						"$ref": "#/definitions/external_treatPotStep",
+						"type": "object"
+					},
+					"title": "罐操作列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatExternalTreat",
+						"type": "object"
+					},
+					"title": "方案列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatMassageStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"externalTreatId": {
+					"format": "int64",
+					"title": "外治方案id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"keyAcupoint": {
+					"title": "重点穴位",
+					"type": "string"
+				},
+				"no": {
+					"format": "int64",
+					"title": "第几步",
+					"type": "string"
+				},
+				"operationDirection": {
+					"title": "操作方向",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"technique": {
+					"title": "手法",
+					"type": "string"
+				}
+			},
+			"title": "推拿操作步骤",
+			"type": "object"
+		},
+		"external_treatMoxibustionStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"externalTreatId": {
+					"format": "int64",
+					"title": "外治方案id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"no": {
+					"format": "int64",
+					"title": "第几步",
+					"type": "string"
+				},
+				"operation": {
+					"title": "操作",
+					"type": "string"
+				},
+				"part": {
+					"title": "部位",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				}
+			},
+			"title": "灸操作步骤",
+			"type": "object"
+		},
+		"external_treatPotStep": {
+			"properties": {
+				"acupointExtraction": {
+					"title": "取穴",
+					"type": "string"
+				},
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"externalTreatId": {
+					"format": "int64",
+					"title": "外治方案id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"no": {
+					"format": "int64",
+					"title": "第几步",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"technique": {
+					"title": "手法",
+					"type": "string"
+				}
+			},
+			"title": "罐操作步骤",
+			"type": "object"
+		},
 		"external_treatmentExternalTreatmentPlanDetail": {
 			"properties": {
 				"id": {
@@ -2839,6 +3704,89 @@
 				}
 			},
 			"title": "项目材料表",
+			"type": "object"
+		},
+		"external_treatment_serviceCreateUpdateRequest": {
+			"properties": {
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
+				},
+				"type": {
+					"format": "int64",
+					"title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_serviceExternalTreatmentService": {
+			"properties": {
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_serviceListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_serviceExternalTreatmentService",
+						"type": "object"
+					},
+					"title": "外治服务列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"fooFoo": {
