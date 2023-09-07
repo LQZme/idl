@@ -2737,6 +2737,11 @@
 					"title": "医嘱事项",
 					"type": "string"
 				},
+				"medicalRecordId": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
 				"price": {
 					"format": "float",
 					"title": "总价",
