@@ -47,28 +47,28 @@ public final class ExternalTreatmentOrderServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse> getGetMethod;
+      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Get",
       requestType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest.class,
-      responseType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.class,
+      responseType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse> getGetMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse> getGetMethod;
+      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod() {
+    io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod;
     if ((getGetMethod = ExternalTreatmentOrderServiceGrpc.getGetMethod) == null) {
       synchronized (ExternalTreatmentOrderServiceGrpc.class) {
         if ((getGetMethod = ExternalTreatmentOrderServiceGrpc.getGetMethod) == null) {
           ExternalTreatmentOrderServiceGrpc.getGetMethod = getGetMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Get"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.getDefaultInstance()))
+                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentOrderServiceMethodDescriptorSupplier("Get"))
               .build();
         }
@@ -234,7 +234,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * </pre>
      */
     public void get(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMethod(), responseObserver);
     }
 
@@ -282,7 +282,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse>(
+                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>(
                   this, METHODID_GET)))
           .addMethod(
             getListMethod(),
@@ -340,7 +340,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * </pre>
      */
     public void get(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
     }
@@ -408,7 +408,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取详情
      * </pre>
      */
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse get(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request) {
+    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail get(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMethod(), getCallOptions(), request);
     }
@@ -474,7 +474,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取详情
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse> get(
+    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> get(
         zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request);
@@ -543,7 +543,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
           break;
         case METHODID_GET:
           serviceImpl.get((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>) responseObserver);
           break;
         case METHODID_LIST:
           serviceImpl.list((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest) request,
