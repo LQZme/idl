@@ -15,7 +15,7 @@ service ExternalTreatmentService {
   // 删除外治方案
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/zeus/external_treatment/{id}"
+      delete: "/v1/zeus/external_treatment_plan/{id}"
     };
   };
   // 获取外治方案

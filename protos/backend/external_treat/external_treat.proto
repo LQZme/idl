@@ -1,0 +1,190 @@
+syntax = "proto3";
+
+package backend.external_treat;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/backend/external_treat";
+option java_package = "backend.external_treat";
+option java_outer_classname = "ExternalTreatOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service ExternalTreatService {
+  // 创建推拿外治方案
+  rpc CreateMassagePlan(CreateMassagePlanRequest) returns(CreateMassagePlanRequest) {
+    option (google.api.http) = {
+      post: "/v1/backend/external_treat/massage"
+      body: "*"
+    };
+  };
+  // 更新推拿外治方案
+  rpc UpdateMassagePlan(UpdateMassagePlanRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/backend/external_treat/massage/{id}"
+      body: "*"
+    };
+  };
+  // 创建罐外治方案
+  rpc CreatePotPlan(CreatePotPlanRequest) returns(CreatePotPlanRequest) {
+    option (google.api.http) = {
+      post: "/v1/backend/external_treat/pot"
+      body: "*"
+    };
+  };
+  // 更新罐外治方案
+  rpc UpdatePotPlan(UpdatePotPlanRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/backend/external_treat/pot/{id}"
+      body: "*"
+    };
+  };
+  // 创建灸外治方案
+  rpc CreateMoxibustionPlan(CreateMoxibustionPlanRequest) returns(CreateMoxibustionPlanRequest) {
+    option (google.api.http) = {
+      post: "/v1/backend/external_treat/moxibustion"
+      body: "*"
+    };
+  };
+  // 更新灸外治方案
+  rpc UpdateMoxibustionPlan(UpdateMoxibustionPlanRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/backend/external_treat/moxibustion/{id}"
+      body: "*"
+    };
+  };
+  // 获取方案详情
+  rpc Get(GetRequest) returns(GetResponse) {
+    option (google.api.http) = {
+      get: "/v1/backend/external_treat/{id}"
+    };
+  };
+  // 获取方案列表
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/backend/external_treat"
+    };
+  };
+  // 删除外治方案
+  rpc DeletePlan(DeletePlanRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/backend/external_treat/{id}"
+    };
+  };
+}
+
+message ListRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+  string name = 3; // 项目名称
+  int64 type = 4; // 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+  int64 status = 5; // 状态， 1启用 -1停用
+  string creator = 6; // 创建人
+}
+
+message ListResponse {
+  int64 total = 1; // 总数
+  repeated ExternalTreat items = 2; // 方案列表
+}
+
+message GetRequest {
+  int64 id = 1;
+}
+
+message GetResponse {
+  ExternalTreat basis = 1; // 基础信息
+  repeated MassageStep massage_steps = 2; // 推拿操作列表
+  repeated PotStep pot_steps = 3; // 罐操作列表
+  repeated MoxibustionStep moxibustion_steps = 4; // 灸操作列表
+}
+
+message ExternalTreat {
+  int64 id = 1;
+  int64 shorthand_code = 2; // 速记码
+  string name = 3; // 项目名称
+  string desc = 4; // 项目介绍
+  string applicable_syndrome = 5; // 适用证型
+  int64 total_duration = 6; // 总时长（分钟）
+  string classic_original = 7; // 经典原文
+  int64 type = 8; // 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+  string creator = 9; // 创建人
+  string create_time = 10; // 创建时间
+  int64 status = 11; // 状态， 1启用 -1停用
+  string pictures = 12; // 配图
+}
+
+// 推拿操作步骤
+message MassageStep {
+  int64 id = 1;
+  int64 external_treat_id = 2; // 外治方案id
+  int64 no = 3; // 第几步
+  string content = 4; // 步骤内容
+  string key_acupoint = 5; // 重点穴位
+  string position = 6; // 体位
+  string technique = 7; // 手法
+  string operation_direction = 8; // 操作方向
+  int64 duration = 9; // 时长（分钟）
+  string efficacy = 10; // 功效
+  string pictures = 11; // 配图
+}
+
+// 罐操作步骤
+message PotStep {
+  int64 id = 1;
+  int64 external_treat_id = 2; // 外治方案id
+  int64 no = 3; // 第几步
+  string content = 4; // 步骤内容
+  string acupoint_extraction = 5; // 取穴
+  string technique = 6; // 手法
+  int64 duration = 7; // 时长（分钟）
+  string efficacy = 8; // 功效
+  string pictures = 9; // 配图
+}
+
+// 灸操作步骤
+message MoxibustionStep {
+  int64 id = 1;
+  int64 external_treat_id = 2; // 外治方案id
+  int64 no = 3; // 第几步
+  string content = 4; // 步骤内容
+  string part = 5; // 部位
+  string operation = 6; // 操作
+  string efficacy = 7; // 功效
+  string pictures = 8; // 配图
+}
+
+message UpdateMassagePlanRequest {
+  int64 id = 1;
+  ExternalTreat basic = 2; // 方案基本信息
+  repeated MassageStep steps = 3; // 操作步骤
+}
+
+message CreateMassagePlanRequest {
+  ExternalTreat basic = 1; // 方案基本信息
+  repeated MassageStep steps = 2; // 推拿操作步骤
+}
+
+message CreatePotPlanRequest {
+  ExternalTreat basic = 1; // 方案基本信息
+  repeated PotStep steps = 2; // 罐操作步骤
+}
+
+message UpdatePotPlanRequest {
+  int64 id = 1;
+  ExternalTreat basic = 2; // 方案基本信息
+  repeated PotStep steps = 3; // 罐操作步骤
+}
+
+message CreateMoxibustionPlanRequest {
+  ExternalTreat basic = 1; // 方案基本信息
+  repeated MoxibustionStep steps = 2; // 灸操作步骤
+}
+
+message UpdateMoxibustionPlanRequest {
+  int64 id = 1;
+  ExternalTreat basic = 2; // 方案基本信息
+  repeated MoxibustionStep steps = 3; // 灸操作步骤
+}
+
+message DeletePlanRequest {
+  int64 id = 1;
+}
