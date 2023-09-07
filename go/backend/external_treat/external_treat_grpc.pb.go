@@ -23,18 +23,12 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatServiceClient interface {
-	// 创建推拿外治方案
-	CreateMassagePlan(ctx context.Context, in *CreateMassagePlanRequest, opts ...grpc.CallOption) (*CreateMassagePlanRequest, error)
-	// 更新推拿外治方案
-	UpdateMassagePlan(ctx context.Context, in *UpdateMassagePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 创建罐外治方案
-	CreatePotPlan(ctx context.Context, in *CreatePotPlanRequest, opts ...grpc.CallOption) (*CreatePotPlanRequest, error)
-	// 更新罐外治方案
-	UpdatePotPlan(ctx context.Context, in *UpdatePotPlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 创建灸外治方案
-	CreateMoxibustionPlan(ctx context.Context, in *CreateMoxibustionPlanRequest, opts ...grpc.CallOption) (*CreateMoxibustionPlanRequest, error)
-	// 更新灸外治方案
-	UpdateMoxibustionPlan(ctx context.Context, in *UpdateMoxibustionPlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建/更新推拿外治方案
+	CreateUpdateMassagePlan(ctx context.Context, in *MassageTreat, opts ...grpc.CallOption) (*MassageTreat, error)
+	// 创建/更新罐外治方案
+	CreateUpdatePotPlan(ctx context.Context, in *PotTreat, opts ...grpc.CallOption) (*PotTreat, error)
+	// 创建/更新灸外治方案
+	CreateUpdateMoxibustionPlan(ctx context.Context, in *MoxibustionTreat, opts ...grpc.CallOption) (*MoxibustionTreat, error)
 	// 获取方案详情
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*GetResponse, error)
 	// 获取方案列表
@@ -51,54 +45,27 @@ func NewExternalTreatServiceClient(cc grpc.ClientConnInterface) ExternalTreatSer
 	return &externalTreatServiceClient{cc}
 }
 
-func (c *externalTreatServiceClient) CreateMassagePlan(ctx context.Context, in *CreateMassagePlanRequest, opts ...grpc.CallOption) (*CreateMassagePlanRequest, error) {
-	out := new(CreateMassagePlanRequest)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateMassagePlan", in, out, opts...)
+func (c *externalTreatServiceClient) CreateUpdateMassagePlan(ctx context.Context, in *MassageTreat, opts ...grpc.CallOption) (*MassageTreat, error) {
+	out := new(MassageTreat)
+	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateUpdateMassagePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) UpdateMassagePlan(ctx context.Context, in *UpdateMassagePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/UpdateMassagePlan", in, out, opts...)
+func (c *externalTreatServiceClient) CreateUpdatePotPlan(ctx context.Context, in *PotTreat, opts ...grpc.CallOption) (*PotTreat, error) {
+	out := new(PotTreat)
+	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateUpdatePotPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) CreatePotPlan(ctx context.Context, in *CreatePotPlanRequest, opts ...grpc.CallOption) (*CreatePotPlanRequest, error) {
-	out := new(CreatePotPlanRequest)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreatePotPlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatServiceClient) UpdatePotPlan(ctx context.Context, in *UpdatePotPlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/UpdatePotPlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatServiceClient) CreateMoxibustionPlan(ctx context.Context, in *CreateMoxibustionPlanRequest, opts ...grpc.CallOption) (*CreateMoxibustionPlanRequest, error) {
-	out := new(CreateMoxibustionPlanRequest)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateMoxibustionPlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatServiceClient) UpdateMoxibustionPlan(ctx context.Context, in *UpdateMoxibustionPlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/UpdateMoxibustionPlan", in, out, opts...)
+func (c *externalTreatServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *MoxibustionTreat, opts ...grpc.CallOption) (*MoxibustionTreat, error) {
+	out := new(MoxibustionTreat)
+	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateUpdateMoxibustionPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -136,18 +103,12 @@ func (c *externalTreatServiceClient) DeletePlan(ctx context.Context, in *DeleteP
 // All implementations must embed UnimplementedExternalTreatServiceServer
 // for forward compatibility
 type ExternalTreatServiceServer interface {
-	// 创建推拿外治方案
-	CreateMassagePlan(context.Context, *CreateMassagePlanRequest) (*CreateMassagePlanRequest, error)
-	// 更新推拿外治方案
-	UpdateMassagePlan(context.Context, *UpdateMassagePlanRequest) (*emptypb.Empty, error)
-	// 创建罐外治方案
-	CreatePotPlan(context.Context, *CreatePotPlanRequest) (*CreatePotPlanRequest, error)
-	// 更新罐外治方案
-	UpdatePotPlan(context.Context, *UpdatePotPlanRequest) (*emptypb.Empty, error)
-	// 创建灸外治方案
-	CreateMoxibustionPlan(context.Context, *CreateMoxibustionPlanRequest) (*CreateMoxibustionPlanRequest, error)
-	// 更新灸外治方案
-	UpdateMoxibustionPlan(context.Context, *UpdateMoxibustionPlanRequest) (*emptypb.Empty, error)
+	// 创建/更新推拿外治方案
+	CreateUpdateMassagePlan(context.Context, *MassageTreat) (*MassageTreat, error)
+	// 创建/更新罐外治方案
+	CreateUpdatePotPlan(context.Context, *PotTreat) (*PotTreat, error)
+	// 创建/更新灸外治方案
+	CreateUpdateMoxibustionPlan(context.Context, *MoxibustionTreat) (*MoxibustionTreat, error)
 	// 获取方案详情
 	Get(context.Context, *GetRequest) (*GetResponse, error)
 	// 获取方案列表
@@ -161,23 +122,14 @@ type ExternalTreatServiceServer interface {
 type UnimplementedExternalTreatServiceServer struct {
 }
 
-func (UnimplementedExternalTreatServiceServer) CreateMassagePlan(context.Context, *CreateMassagePlanRequest) (*CreateMassagePlanRequest, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateMassagePlan not implemented")
+func (UnimplementedExternalTreatServiceServer) CreateUpdateMassagePlan(context.Context, *MassageTreat) (*MassageTreat, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMassagePlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) UpdateMassagePlan(context.Context, *UpdateMassagePlanRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method UpdateMassagePlan not implemented")
+func (UnimplementedExternalTreatServiceServer) CreateUpdatePotPlan(context.Context, *PotTreat) (*PotTreat, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePotPlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) CreatePotPlan(context.Context, *CreatePotPlanRequest) (*CreatePotPlanRequest, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreatePotPlan not implemented")
-}
-func (UnimplementedExternalTreatServiceServer) UpdatePotPlan(context.Context, *UpdatePotPlanRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method UpdatePotPlan not implemented")
-}
-func (UnimplementedExternalTreatServiceServer) CreateMoxibustionPlan(context.Context, *CreateMoxibustionPlanRequest) (*CreateMoxibustionPlanRequest, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateMoxibustionPlan not implemented")
-}
-func (UnimplementedExternalTreatServiceServer) UpdateMoxibustionPlan(context.Context, *UpdateMoxibustionPlanRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method UpdateMoxibustionPlan not implemented")
+func (UnimplementedExternalTreatServiceServer) CreateUpdateMoxibustionPlan(context.Context, *MoxibustionTreat) (*MoxibustionTreat, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMoxibustionPlan not implemented")
 }
 func (UnimplementedExternalTreatServiceServer) Get(context.Context, *GetRequest) (*GetResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
@@ -201,110 +153,56 @@ func RegisterExternalTreatServiceServer(s grpc.ServiceRegistrar, srv ExternalTre
 	s.RegisterService(&ExternalTreatService_ServiceDesc, srv)
 }
 
-func _ExternalTreatService_CreateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateMassagePlanRequest)
+func _ExternalTreatService_CreateUpdateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MassageTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateMassagePlan(ctx, in)
+		return srv.(ExternalTreatServiceServer).CreateUpdateMassagePlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/CreateMassagePlan",
+		FullMethod: "/backend.external_treat.ExternalTreatService/CreateUpdateMassagePlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateMassagePlan(ctx, req.(*CreateMassagePlanRequest))
+		return srv.(ExternalTreatServiceServer).CreateUpdateMassagePlan(ctx, req.(*MassageTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_UpdateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdateMassagePlanRequest)
+func _ExternalTreatService_CreateUpdatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PotTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).UpdateMassagePlan(ctx, in)
+		return srv.(ExternalTreatServiceServer).CreateUpdatePotPlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/UpdateMassagePlan",
+		FullMethod: "/backend.external_treat.ExternalTreatService/CreateUpdatePotPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).UpdateMassagePlan(ctx, req.(*UpdateMassagePlanRequest))
+		return srv.(ExternalTreatServiceServer).CreateUpdatePotPlan(ctx, req.(*PotTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_CreatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreatePotPlanRequest)
+func _ExternalTreatService_CreateUpdateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MoxibustionTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreatePotPlan(ctx, in)
+		return srv.(ExternalTreatServiceServer).CreateUpdateMoxibustionPlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/CreatePotPlan",
+		FullMethod: "/backend.external_treat.ExternalTreatService/CreateUpdateMoxibustionPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreatePotPlan(ctx, req.(*CreatePotPlanRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatService_UpdatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdatePotPlanRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).UpdatePotPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/UpdatePotPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).UpdatePotPlan(ctx, req.(*UpdatePotPlanRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatService_CreateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateMoxibustionPlanRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateMoxibustionPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/CreateMoxibustionPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateMoxibustionPlan(ctx, req.(*CreateMoxibustionPlanRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatService_UpdateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdateMoxibustionPlanRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).UpdateMoxibustionPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/UpdateMoxibustionPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).UpdateMoxibustionPlan(ctx, req.(*UpdateMoxibustionPlanRequest))
+		return srv.(ExternalTreatServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*MoxibustionTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -371,28 +269,16 @@ var ExternalTreatService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*ExternalTreatServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "CreateMassagePlan",
-			Handler:    _ExternalTreatService_CreateMassagePlan_Handler,
+			MethodName: "CreateUpdateMassagePlan",
+			Handler:    _ExternalTreatService_CreateUpdateMassagePlan_Handler,
 		},
 		{
-			MethodName: "UpdateMassagePlan",
-			Handler:    _ExternalTreatService_UpdateMassagePlan_Handler,
+			MethodName: "CreateUpdatePotPlan",
+			Handler:    _ExternalTreatService_CreateUpdatePotPlan_Handler,
 		},
 		{
-			MethodName: "CreatePotPlan",
-			Handler:    _ExternalTreatService_CreatePotPlan_Handler,
-		},
-		{
-			MethodName: "UpdatePotPlan",
-			Handler:    _ExternalTreatService_UpdatePotPlan_Handler,
-		},
-		{
-			MethodName: "CreateMoxibustionPlan",
-			Handler:    _ExternalTreatService_CreateMoxibustionPlan_Handler,
-		},
-		{
-			MethodName: "UpdateMoxibustionPlan",
-			Handler:    _ExternalTreatService_UpdateMoxibustionPlan_Handler,
+			MethodName: "CreateUpdateMoxibustionPlan",
+			Handler:    _ExternalTreatService_CreateUpdateMoxibustionPlan_Handler,
 		},
 		{
 			MethodName: "Get",

@@ -87,13 +87,13 @@
     },
     "/v1/backend/external_treat/massage": {
       "post": {
-        "summary": "创建推拿外治方案",
-        "operationId": "ExternalTreatService_CreateMassagePlan",
+        "summary": "创建/更新推拿外治方案",
+        "operationId": "ExternalTreatService_CreateUpdateMassagePlan",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatCreateMassagePlanRequest"
+              "$ref": "#/definitions/external_treatMassageTreat"
             }
           },
           "default": {
@@ -109,62 +109,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatCreateMassagePlanRequest"
-            }
-          }
-        ],
-        "tags": [
-          "ExternalTreatService"
-        ]
-      }
-    },
-    "/v1/backend/external_treat/massage/{id}": {
-      "put": {
-        "summary": "更新推拿外治方案",
-        "operationId": "ExternalTreatService_UpdateMassagePlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "type": "object",
-              "properties": {
-                "basic": {
-                  "$ref": "#/definitions/external_treatExternalTreat",
-                  "title": "方案基本信息"
-                },
-                "steps": {
-                  "type": "array",
-                  "items": {
-                    "type": "object",
-                    "$ref": "#/definitions/external_treatMassageStep"
-                  },
-                  "title": "操作步骤"
-                }
-              }
+              "$ref": "#/definitions/external_treatMassageTreat"
             }
           }
         ],
@@ -175,13 +120,13 @@
     },
     "/v1/backend/external_treat/moxibustion": {
       "post": {
-        "summary": "创建灸外治方案",
-        "operationId": "ExternalTreatService_CreateMoxibustionPlan",
+        "summary": "创建/更新灸外治方案",
+        "operationId": "ExternalTreatService_CreateUpdateMoxibustionPlan",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatCreateMoxibustionPlanRequest"
+              "$ref": "#/definitions/external_treatMoxibustionTreat"
             }
           },
           "default": {
@@ -197,62 +142,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatCreateMoxibustionPlanRequest"
-            }
-          }
-        ],
-        "tags": [
-          "ExternalTreatService"
-        ]
-      }
-    },
-    "/v1/backend/external_treat/moxibustion/{id}": {
-      "put": {
-        "summary": "更新灸外治方案",
-        "operationId": "ExternalTreatService_UpdateMoxibustionPlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "type": "object",
-              "properties": {
-                "basic": {
-                  "$ref": "#/definitions/external_treatExternalTreat",
-                  "title": "方案基本信息"
-                },
-                "steps": {
-                  "type": "array",
-                  "items": {
-                    "type": "object",
-                    "$ref": "#/definitions/external_treatMoxibustionStep"
-                  },
-                  "title": "灸操作步骤"
-                }
-              }
+              "$ref": "#/definitions/external_treatMoxibustionTreat"
             }
           }
         ],
@@ -263,13 +153,13 @@
     },
     "/v1/backend/external_treat/pot": {
       "post": {
-        "summary": "创建罐外治方案",
-        "operationId": "ExternalTreatService_CreatePotPlan",
+        "summary": "创建/更新罐外治方案",
+        "operationId": "ExternalTreatService_CreateUpdatePotPlan",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatCreatePotPlanRequest"
+              "$ref": "#/definitions/external_treatPotTreat"
             }
           },
           "default": {
@@ -285,62 +175,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatCreatePotPlanRequest"
-            }
-          }
-        ],
-        "tags": [
-          "ExternalTreatService"
-        ]
-      }
-    },
-    "/v1/backend/external_treat/pot/{id}": {
-      "put": {
-        "summary": "更新罐外治方案",
-        "operationId": "ExternalTreatService_UpdatePotPlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "type": "object",
-              "properties": {
-                "basic": {
-                  "$ref": "#/definitions/external_treatExternalTreat",
-                  "title": "方案基本信息"
-                },
-                "steps": {
-                  "type": "array",
-                  "items": {
-                    "type": "object",
-                    "$ref": "#/definitions/external_treatPotStep"
-                  },
-                  "title": "罐操作步骤"
-                }
-              }
+              "$ref": "#/definitions/external_treatPotTreat"
             }
           }
         ],
@@ -414,57 +249,6 @@
     }
   },
   "definitions": {
-    "external_treatCreateMassagePlanRequest": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatMassageStep"
-          },
-          "title": "推拿操作步骤"
-        }
-      }
-    },
-    "external_treatCreateMoxibustionPlanRequest": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatMoxibustionStep"
-          },
-          "title": "灸操作步骤"
-        }
-      }
-    },
-    "external_treatCreatePotPlanRequest": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatPotStep"
-          },
-          "title": "罐操作步骤"
-        }
-      }
-    },
     "external_treatExternalTreat": {
       "type": "object",
       "properties": {
@@ -520,7 +304,8 @@
           "type": "string",
           "title": "配图"
         }
-      }
+      },
+      "title": "外治方案表"
     },
     "external_treatGetResponse": {
       "type": "object",
@@ -553,7 +338,8 @@
           },
           "title": "灸操作列表"
         }
-      }
+      },
+      "title": "操作列表只返回其一"
     },
     "external_treatListResponse": {
       "type": "object",
@@ -624,7 +410,24 @@
           "title": "配图"
         }
       },
-      "title": "推拿操作步骤"
+      "title": "推拿操作步骤表"
+    },
+    "external_treatMassageTreat": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/external_treatExternalTreat",
+          "title": "方案基本信息"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatMassageStep"
+          },
+          "title": "推拿操作步骤"
+        }
+      }
     },
     "external_treatMoxibustionStep": {
       "type": "object",
@@ -664,7 +467,24 @@
           "title": "配图"
         }
       },
-      "title": "灸操作步骤"
+      "title": "灸操作步骤表"
+    },
+    "external_treatMoxibustionTreat": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/external_treatExternalTreat",
+          "title": "方案基本信息"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatMoxibustionStep"
+          },
+          "title": "灸操作步骤"
+        }
+      }
     },
     "external_treatPotStep": {
       "type": "object",
@@ -709,7 +529,24 @@
           "title": "配图"
         }
       },
-      "title": "罐操作步骤"
+      "title": "罐操作步骤表"
+    },
+    "external_treatPotTreat": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/external_treatExternalTreat",
+          "title": "方案基本信息"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatPotStep"
+          },
+          "title": "罐操作步骤"
+        }
+      }
     },
     "protobufAny": {
       "type": "object",

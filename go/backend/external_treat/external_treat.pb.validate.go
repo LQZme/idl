@@ -1089,35 +1089,33 @@ var _ interface {
 	ErrorName() string
 } = MoxibustionStepValidationError{}
 
-// Validate checks the field values on UpdateMassagePlanRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *UpdateMassagePlanRequest) Validate() error {
+// Validate checks the field values on MassageTreat with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MassageTreat) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on UpdateMassagePlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// UpdateMassagePlanRequestMultiError, or nil if none found.
-func (m *UpdateMassagePlanRequest) ValidateAll() error {
+// ValidateAll checks the field values on MassageTreat with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MassageTreatMultiError, or
+// nil if none found.
+func (m *MassageTreat) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *UpdateMassagePlanRequest) validate(all bool) error {
+func (m *MassageTreat) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Id
-
 	if all {
 		switch v := interface{}(m.GetBasic()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, UpdateMassagePlanRequestValidationError{
+				errors = append(errors, MassageTreatValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1125,7 +1123,7 @@ func (m *UpdateMassagePlanRequest) validate(all bool) error {
 			}
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
-				errors = append(errors, UpdateMassagePlanRequestValidationError{
+				errors = append(errors, MassageTreatValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1134,7 +1132,7 @@ func (m *UpdateMassagePlanRequest) validate(all bool) error {
 		}
 	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
-			return UpdateMassagePlanRequestValidationError{
+			return MassageTreatValidationError{
 				field:  "Basic",
 				reason: "embedded message failed validation",
 				cause:  err,
@@ -1149,7 +1147,7 @@ func (m *UpdateMassagePlanRequest) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, UpdateMassagePlanRequestValidationError{
+					errors = append(errors, MassageTreatValidationError{
 						field:  fmt.Sprintf("Steps[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1157,7 +1155,7 @@ func (m *UpdateMassagePlanRequest) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, UpdateMassagePlanRequestValidationError{
+					errors = append(errors, MassageTreatValidationError{
 						field:  fmt.Sprintf("Steps[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1166,7 +1164,7 @@ func (m *UpdateMassagePlanRequest) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return UpdateMassagePlanRequestValidationError{
+				return MassageTreatValidationError{
 					field:  fmt.Sprintf("Steps[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1177,19 +1175,18 @@ func (m *UpdateMassagePlanRequest) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return UpdateMassagePlanRequestMultiError(errors)
+		return MassageTreatMultiError(errors)
 	}
 
 	return nil
 }
 
-// UpdateMassagePlanRequestMultiError is an error wrapping multiple validation
-// errors returned by UpdateMassagePlanRequest.ValidateAll() if the designated
-// constraints aren't met.
-type UpdateMassagePlanRequestMultiError []error
+// MassageTreatMultiError is an error wrapping multiple validation errors
+// returned by MassageTreat.ValidateAll() if the designated constraints aren't met.
+type MassageTreatMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m UpdateMassagePlanRequestMultiError) Error() string {
+func (m MassageTreatMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1198,11 +1195,11 @@ func (m UpdateMassagePlanRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m UpdateMassagePlanRequestMultiError) AllErrors() []error { return m }
+func (m MassageTreatMultiError) AllErrors() []error { return m }
 
-// UpdateMassagePlanRequestValidationError is the validation error returned by
-// UpdateMassagePlanRequest.Validate if the designated constraints aren't met.
-type UpdateMassagePlanRequestValidationError struct {
+// MassageTreatValidationError is the validation error returned by
+// MassageTreat.Validate if the designated constraints aren't met.
+type MassageTreatValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1210,24 +1207,22 @@ type UpdateMassagePlanRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e UpdateMassagePlanRequestValidationError) Field() string { return e.field }
+func (e MassageTreatValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e UpdateMassagePlanRequestValidationError) Reason() string { return e.reason }
+func (e MassageTreatValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e UpdateMassagePlanRequestValidationError) Cause() error { return e.cause }
+func (e MassageTreatValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e UpdateMassagePlanRequestValidationError) Key() bool { return e.key }
+func (e MassageTreatValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e UpdateMassagePlanRequestValidationError) ErrorName() string {
-	return "UpdateMassagePlanRequestValidationError"
-}
+func (e MassageTreatValidationError) ErrorName() string { return "MassageTreatValidationError" }
 
 // Error satisfies the builtin error interface
-func (e UpdateMassagePlanRequestValidationError) Error() string {
+func (e MassageTreatValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1239,14 +1234,14 @@ func (e UpdateMassagePlanRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sUpdateMassagePlanRequest.%s: %s%s",
+		"invalid %sMassageTreat.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = UpdateMassagePlanRequestValidationError{}
+var _ error = MassageTreatValidationError{}
 
 var _ interface {
 	Field() string
@@ -1254,24 +1249,24 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = UpdateMassagePlanRequestValidationError{}
+} = MassageTreatValidationError{}
 
-// Validate checks the field values on CreateMassagePlanRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateMassagePlanRequest) Validate() error {
+// Validate checks the field values on PotTreat with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PotTreat) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on CreateMassagePlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateMassagePlanRequestMultiError, or nil if none found.
-func (m *CreateMassagePlanRequest) ValidateAll() error {
+// ValidateAll checks the field values on PotTreat with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PotTreatMultiError, or nil
+// if none found.
+func (m *PotTreat) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *CreateMassagePlanRequest) validate(all bool) error {
+func (m *PotTreat) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1282,7 +1277,7 @@ func (m *CreateMassagePlanRequest) validate(all bool) error {
 		switch v := interface{}(m.GetBasic()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, CreateMassagePlanRequestValidationError{
+				errors = append(errors, PotTreatValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1290,7 +1285,7 @@ func (m *CreateMassagePlanRequest) validate(all bool) error {
 			}
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
-				errors = append(errors, CreateMassagePlanRequestValidationError{
+				errors = append(errors, PotTreatValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1299,7 +1294,7 @@ func (m *CreateMassagePlanRequest) validate(all bool) error {
 		}
 	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
-			return CreateMassagePlanRequestValidationError{
+			return PotTreatValidationError{
 				field:  "Basic",
 				reason: "embedded message failed validation",
 				cause:  err,
@@ -1314,7 +1309,7 @@ func (m *CreateMassagePlanRequest) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateMassagePlanRequestValidationError{
+					errors = append(errors, PotTreatValidationError{
 						field:  fmt.Sprintf("Steps[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1322,7 +1317,7 @@ func (m *CreateMassagePlanRequest) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateMassagePlanRequestValidationError{
+					errors = append(errors, PotTreatValidationError{
 						field:  fmt.Sprintf("Steps[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1331,7 +1326,7 @@ func (m *CreateMassagePlanRequest) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return CreateMassagePlanRequestValidationError{
+				return PotTreatValidationError{
 					field:  fmt.Sprintf("Steps[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1342,19 +1337,18 @@ func (m *CreateMassagePlanRequest) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return CreateMassagePlanRequestMultiError(errors)
+		return PotTreatMultiError(errors)
 	}
 
 	return nil
 }
 
-// CreateMassagePlanRequestMultiError is an error wrapping multiple validation
-// errors returned by CreateMassagePlanRequest.ValidateAll() if the designated
-// constraints aren't met.
-type CreateMassagePlanRequestMultiError []error
+// PotTreatMultiError is an error wrapping multiple validation errors returned
+// by PotTreat.ValidateAll() if the designated constraints aren't met.
+type PotTreatMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m CreateMassagePlanRequestMultiError) Error() string {
+func (m PotTreatMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1363,11 +1357,11 @@ func (m CreateMassagePlanRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m CreateMassagePlanRequestMultiError) AllErrors() []error { return m }
+func (m PotTreatMultiError) AllErrors() []error { return m }
 
-// CreateMassagePlanRequestValidationError is the validation error returned by
-// CreateMassagePlanRequest.Validate if the designated constraints aren't met.
-type CreateMassagePlanRequestValidationError struct {
+// PotTreatValidationError is the validation error returned by
+// PotTreat.Validate if the designated constraints aren't met.
+type PotTreatValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1375,24 +1369,22 @@ type CreateMassagePlanRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e CreateMassagePlanRequestValidationError) Field() string { return e.field }
+func (e PotTreatValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e CreateMassagePlanRequestValidationError) Reason() string { return e.reason }
+func (e PotTreatValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e CreateMassagePlanRequestValidationError) Cause() error { return e.cause }
+func (e PotTreatValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e CreateMassagePlanRequestValidationError) Key() bool { return e.key }
+func (e PotTreatValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e CreateMassagePlanRequestValidationError) ErrorName() string {
-	return "CreateMassagePlanRequestValidationError"
-}
+func (e PotTreatValidationError) ErrorName() string { return "PotTreatValidationError" }
 
 // Error satisfies the builtin error interface
-func (e CreateMassagePlanRequestValidationError) Error() string {
+func (e PotTreatValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1404,14 +1396,14 @@ func (e CreateMassagePlanRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sCreateMassagePlanRequest.%s: %s%s",
+		"invalid %sPotTreat.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = CreateMassagePlanRequestValidationError{}
+var _ error = PotTreatValidationError{}
 
 var _ interface {
 	Field() string
@@ -1419,24 +1411,24 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = CreateMassagePlanRequestValidationError{}
+} = PotTreatValidationError{}
 
-// Validate checks the field values on CreatePotPlanRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreatePotPlanRequest) Validate() error {
+// Validate checks the field values on MoxibustionTreat with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MoxibustionTreat) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on CreatePotPlanRequest with the rules
+// ValidateAll checks the field values on MoxibustionTreat with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// CreatePotPlanRequestMultiError, or nil if none found.
-func (m *CreatePotPlanRequest) ValidateAll() error {
+// MoxibustionTreatMultiError, or nil if none found.
+func (m *MoxibustionTreat) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *CreatePotPlanRequest) validate(all bool) error {
+func (m *MoxibustionTreat) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1447,7 +1439,7 @@ func (m *CreatePotPlanRequest) validate(all bool) error {
 		switch v := interface{}(m.GetBasic()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, CreatePotPlanRequestValidationError{
+				errors = append(errors, MoxibustionTreatValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1455,7 +1447,7 @@ func (m *CreatePotPlanRequest) validate(all bool) error {
 			}
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
-				errors = append(errors, CreatePotPlanRequestValidationError{
+				errors = append(errors, MoxibustionTreatValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1464,7 +1456,7 @@ func (m *CreatePotPlanRequest) validate(all bool) error {
 		}
 	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
-			return CreatePotPlanRequestValidationError{
+			return MoxibustionTreatValidationError{
 				field:  "Basic",
 				reason: "embedded message failed validation",
 				cause:  err,
@@ -1479,7 +1471,7 @@ func (m *CreatePotPlanRequest) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreatePotPlanRequestValidationError{
+					errors = append(errors, MoxibustionTreatValidationError{
 						field:  fmt.Sprintf("Steps[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1487,7 +1479,7 @@ func (m *CreatePotPlanRequest) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, CreatePotPlanRequestValidationError{
+					errors = append(errors, MoxibustionTreatValidationError{
 						field:  fmt.Sprintf("Steps[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1496,7 +1488,7 @@ func (m *CreatePotPlanRequest) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return CreatePotPlanRequestValidationError{
+				return MoxibustionTreatValidationError{
 					field:  fmt.Sprintf("Steps[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1507,519 +1499,19 @@ func (m *CreatePotPlanRequest) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return CreatePotPlanRequestMultiError(errors)
+		return MoxibustionTreatMultiError(errors)
 	}
 
 	return nil
 }
 
-// CreatePotPlanRequestMultiError is an error wrapping multiple validation
-// errors returned by CreatePotPlanRequest.ValidateAll() if the designated
-// constraints aren't met.
-type CreatePotPlanRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CreatePotPlanRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CreatePotPlanRequestMultiError) AllErrors() []error { return m }
-
-// CreatePotPlanRequestValidationError is the validation error returned by
-// CreatePotPlanRequest.Validate if the designated constraints aren't met.
-type CreatePotPlanRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CreatePotPlanRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CreatePotPlanRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CreatePotPlanRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CreatePotPlanRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CreatePotPlanRequestValidationError) ErrorName() string {
-	return "CreatePotPlanRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e CreatePotPlanRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCreatePotPlanRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CreatePotPlanRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CreatePotPlanRequestValidationError{}
-
-// Validate checks the field values on UpdatePotPlanRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *UpdatePotPlanRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on UpdatePotPlanRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// UpdatePotPlanRequestMultiError, or nil if none found.
-func (m *UpdatePotPlanRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *UpdatePotPlanRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	if all {
-		switch v := interface{}(m.GetBasic()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, UpdatePotPlanRequestValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, UpdatePotPlanRequestValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return UpdatePotPlanRequestValidationError{
-				field:  "Basic",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	for idx, item := range m.GetSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, UpdatePotPlanRequestValidationError{
-						field:  fmt.Sprintf("Steps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, UpdatePotPlanRequestValidationError{
-						field:  fmt.Sprintf("Steps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return UpdatePotPlanRequestValidationError{
-					field:  fmt.Sprintf("Steps[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return UpdatePotPlanRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// UpdatePotPlanRequestMultiError is an error wrapping multiple validation
-// errors returned by UpdatePotPlanRequest.ValidateAll() if the designated
-// constraints aren't met.
-type UpdatePotPlanRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m UpdatePotPlanRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m UpdatePotPlanRequestMultiError) AllErrors() []error { return m }
-
-// UpdatePotPlanRequestValidationError is the validation error returned by
-// UpdatePotPlanRequest.Validate if the designated constraints aren't met.
-type UpdatePotPlanRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e UpdatePotPlanRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e UpdatePotPlanRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e UpdatePotPlanRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e UpdatePotPlanRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e UpdatePotPlanRequestValidationError) ErrorName() string {
-	return "UpdatePotPlanRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e UpdatePotPlanRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sUpdatePotPlanRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = UpdatePotPlanRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = UpdatePotPlanRequestValidationError{}
-
-// Validate checks the field values on CreateMoxibustionPlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateMoxibustionPlanRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CreateMoxibustionPlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateMoxibustionPlanRequestMultiError, or nil if none found.
-func (m *CreateMoxibustionPlanRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CreateMoxibustionPlanRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	if all {
-		switch v := interface{}(m.GetBasic()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, CreateMoxibustionPlanRequestValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, CreateMoxibustionPlanRequestValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return CreateMoxibustionPlanRequestValidationError{
-				field:  "Basic",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	for idx, item := range m.GetSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateMoxibustionPlanRequestValidationError{
-						field:  fmt.Sprintf("Steps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateMoxibustionPlanRequestValidationError{
-						field:  fmt.Sprintf("Steps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return CreateMoxibustionPlanRequestValidationError{
-					field:  fmt.Sprintf("Steps[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return CreateMoxibustionPlanRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// CreateMoxibustionPlanRequestMultiError is an error wrapping multiple
-// validation errors returned by CreateMoxibustionPlanRequest.ValidateAll() if
-// the designated constraints aren't met.
-type CreateMoxibustionPlanRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CreateMoxibustionPlanRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CreateMoxibustionPlanRequestMultiError) AllErrors() []error { return m }
-
-// CreateMoxibustionPlanRequestValidationError is the validation error returned
-// by CreateMoxibustionPlanRequest.Validate if the designated constraints
+// MoxibustionTreatMultiError is an error wrapping multiple validation errors
+// returned by MoxibustionTreat.ValidateAll() if the designated constraints
 // aren't met.
-type CreateMoxibustionPlanRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CreateMoxibustionPlanRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CreateMoxibustionPlanRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CreateMoxibustionPlanRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CreateMoxibustionPlanRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CreateMoxibustionPlanRequestValidationError) ErrorName() string {
-	return "CreateMoxibustionPlanRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e CreateMoxibustionPlanRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCreateMoxibustionPlanRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CreateMoxibustionPlanRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CreateMoxibustionPlanRequestValidationError{}
-
-// Validate checks the field values on UpdateMoxibustionPlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *UpdateMoxibustionPlanRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on UpdateMoxibustionPlanRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// UpdateMoxibustionPlanRequestMultiError, or nil if none found.
-func (m *UpdateMoxibustionPlanRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *UpdateMoxibustionPlanRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	if all {
-		switch v := interface{}(m.GetBasic()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, UpdateMoxibustionPlanRequestValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, UpdateMoxibustionPlanRequestValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return UpdateMoxibustionPlanRequestValidationError{
-				field:  "Basic",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	for idx, item := range m.GetSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, UpdateMoxibustionPlanRequestValidationError{
-						field:  fmt.Sprintf("Steps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, UpdateMoxibustionPlanRequestValidationError{
-						field:  fmt.Sprintf("Steps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return UpdateMoxibustionPlanRequestValidationError{
-					field:  fmt.Sprintf("Steps[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return UpdateMoxibustionPlanRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// UpdateMoxibustionPlanRequestMultiError is an error wrapping multiple
-// validation errors returned by UpdateMoxibustionPlanRequest.ValidateAll() if
-// the designated constraints aren't met.
-type UpdateMoxibustionPlanRequestMultiError []error
+type MoxibustionTreatMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m UpdateMoxibustionPlanRequestMultiError) Error() string {
+func (m MoxibustionTreatMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2028,12 +1520,11 @@ func (m UpdateMoxibustionPlanRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m UpdateMoxibustionPlanRequestMultiError) AllErrors() []error { return m }
+func (m MoxibustionTreatMultiError) AllErrors() []error { return m }
 
-// UpdateMoxibustionPlanRequestValidationError is the validation error returned
-// by UpdateMoxibustionPlanRequest.Validate if the designated constraints
-// aren't met.
-type UpdateMoxibustionPlanRequestValidationError struct {
+// MoxibustionTreatValidationError is the validation error returned by
+// MoxibustionTreat.Validate if the designated constraints aren't met.
+type MoxibustionTreatValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2041,24 +1532,22 @@ type UpdateMoxibustionPlanRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e UpdateMoxibustionPlanRequestValidationError) Field() string { return e.field }
+func (e MoxibustionTreatValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e UpdateMoxibustionPlanRequestValidationError) Reason() string { return e.reason }
+func (e MoxibustionTreatValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e UpdateMoxibustionPlanRequestValidationError) Cause() error { return e.cause }
+func (e MoxibustionTreatValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e UpdateMoxibustionPlanRequestValidationError) Key() bool { return e.key }
+func (e MoxibustionTreatValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e UpdateMoxibustionPlanRequestValidationError) ErrorName() string {
-	return "UpdateMoxibustionPlanRequestValidationError"
-}
+func (e MoxibustionTreatValidationError) ErrorName() string { return "MoxibustionTreatValidationError" }
 
 // Error satisfies the builtin error interface
-func (e UpdateMoxibustionPlanRequestValidationError) Error() string {
+func (e MoxibustionTreatValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2070,14 +1559,14 @@ func (e UpdateMoxibustionPlanRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sUpdateMoxibustionPlanRequest.%s: %s%s",
+		"invalid %sMoxibustionTreat.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = UpdateMoxibustionPlanRequestValidationError{}
+var _ error = MoxibustionTreatValidationError{}
 
 var _ interface {
 	Field() string
@@ -2085,7 +1574,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = UpdateMoxibustionPlanRequestValidationError{}
+} = MoxibustionTreatValidationError{}
 
 // Validate checks the field values on DeletePlanRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
