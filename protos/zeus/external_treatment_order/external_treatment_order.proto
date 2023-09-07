@@ -18,7 +18,7 @@ service ExternalTreatmentOrderService {
     };
   };
   // 获取详情
-  rpc Get(GetRequest) returns(GetResponse) {
+  rpc Get(GetRequest) returns(OrderDetail) {
     option (google.api.http) = {
       get: "/v1/backend/external_treatment_order/{id}"
     };
@@ -89,6 +89,7 @@ message CreateRequest {
   int64 age = 5; // 年龄
   string phone = 6; // 手机号
   string diagnosis = 7; // 诊断（取自病历的中医诊断）
+  string doctor = 9; // 医生
   repeated CreateRequestProjectItem items = 8; // 该订单下的项目列表
 }
 
@@ -101,7 +102,7 @@ message GetRequest {
   int64 id = 1;
 }
 
-message GetResponse {
+message OrderDetail {
   ExternalTreatmentOrder basic = 1; // 基本信息
   repeated ExternalTreatmentOrderProject projects = 2; // 该订单下的项目列表
 }
@@ -119,7 +120,7 @@ message ListRequest {
 
 message ListResponse {
   int64 total = 1; // 总数
-  repeated ExternalTreatmentOrder items = 2; // 外治订单列表
+  repeated OrderDetail items = 2; // 外治订单详情列表
 }
 
 message ExecRequest {
@@ -140,4 +141,11 @@ message ProjectExecDetail {
   string name = 1; // 项目名称
   int64 total_times = 2; // 总次数
   int64 surplus_times = 3; // 当前剩余次数
+}
+
+// 执行单信息表
+message ExternalExecPrintInfo {
+  int64 id = 1;
+  int64 record_id = 2; // 记录id
+  string project_exec_detail = 3; // 项目执行详情
 }
