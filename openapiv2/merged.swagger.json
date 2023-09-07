@@ -413,6 +413,235 @@
 				]
 			}
 		},
+		"/v1/backend/external_treatment_order": {
+			"get": {
+				"operationId": "ExternalTreatmentOrderService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "订单编号",
+						"in": "query",
+						"name": "orderNo",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "治疗项目",
+						"in": "query",
+						"name": "projectName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "姓名",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开始时间（下单时间）",
+						"in": "query",
+						"name": "startTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间（下单时间）",
+						"in": "query",
+						"name": "endTime",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_orderListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"ExternalTreatmentOrderService"
+				]
+			},
+			"post": {
+				"operationId": "ExternalTreatmentOrderService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_orderCreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_orderExternalTreatmentOrder"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建外治订单",
+				"tags": [
+					"ExternalTreatmentOrderService"
+				]
+			}
+		},
+		"/v1/backend/external_treatment_order/project/{projectId}": {
+			"post": {
+				"operationId": "ExternalTreatmentOrderService_Exec",
+				"parameters": [
+					{
+						"description": "外治订单项目id",
+						"format": "int64",
+						"in": "path",
+						"name": "projectId",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"physiotherapist": {
+									"title": "理疗师",
+									"type": "string"
+								},
+								"treatmentRoom": {
+									"title": "治疗室",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "执行某项目",
+				"tags": [
+					"ExternalTreatmentOrderService"
+				]
+			}
+		},
+		"/v1/backend/external_treatment_order/record/{recordId}": {
+			"get": {
+				"operationId": "ExternalTreatmentOrderService_PrintSituation",
+				"parameters": [
+					{
+						"description": "记录id",
+						"format": "int64",
+						"in": "path",
+						"name": "recordId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_orderPrintSituationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取打印时项目执行情况",
+				"tags": [
+					"ExternalTreatmentOrderService"
+				]
+			}
+		},
+		"/v1/backend/external_treatment_order/{id}": {
+			"get": {
+				"operationId": "ExternalTreatmentOrderService_Get",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_orderGetResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取详情",
+				"tags": [
+					"ExternalTreatmentOrderService"
+				]
+			}
+		},
 		"/v1/backend/external_treatment_service": {
 			"get": {
 				"operationId": "ExternalTreatmentServiceService_List",
@@ -3755,6 +3984,210 @@
 				}
 			},
 			"title": "项目材料表",
+			"type": "object"
+		},
+		"external_treatment_orderCreateRequest": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "诊断（取自病历的中医诊断）",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "1男 2女",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_orderCreateRequestProjectItem",
+						"type": "object"
+					},
+					"title": "该订单下的项目列表",
+					"type": "array"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_orderCreateRequestProjectItem": {
+			"properties": {
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"totalTimes": {
+					"format": "int64",
+					"title": "总次数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_orderExternalTreatmentOrder": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"diagnosis": {
+					"title": "诊断（取自病历的中医诊断）",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "1男 2女",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"orderNo": {
+					"title": "订单编号（his接入）",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1正常 2已退费",
+					"type": "string"
+				}
+			},
+			"title": "外治订单表",
+			"type": "object"
+		},
+		"external_treatment_orderExternalTreatmentOrderProject": {
+			"properties": {
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"orderId": {
+					"format": "int64",
+					"title": "外治订单id",
+					"type": "string"
+				},
+				"price": {
+					"format": "int64",
+					"title": "价格(元)",
+					"type": "string"
+				},
+				"surplusTimes": {
+					"format": "int64",
+					"title": "剩余次数",
+					"type": "string"
+				},
+				"totalTimes": {
+					"format": "int64",
+					"title": "总次数",
+					"type": "string"
+				}
+			},
+			"title": "外治订单项目表",
+			"type": "object"
+		},
+		"external_treatment_orderGetResponse": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatment_orderExternalTreatmentOrder",
+					"title": "基本信息"
+				},
+				"projects": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_orderExternalTreatmentOrderProject",
+						"type": "object"
+					},
+					"title": "该订单下的项目列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_orderListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_orderExternalTreatmentOrder",
+						"type": "object"
+					},
+					"title": "外治订单列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_orderPrintSituationResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_orderProjectExecDetail",
+						"type": "object"
+					},
+					"title": "项目执行情况列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_orderProjectExecDetail": {
+			"properties": {
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"surplusTimes": {
+					"format": "int64",
+					"title": "当前剩余次数",
+					"type": "string"
+				},
+				"totalTimes": {
+					"format": "int64",
+					"title": "总次数",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"external_treatment_serviceCreateUpdateRequest": {
