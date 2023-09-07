@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/external_treatment/{id}": {
+    "/v1/zeus/external_treatment_plan/{id}": {
       "delete": {
         "summary": "删除外治方案",
         "operationId": "ExternalTreatmentService_Delete",
