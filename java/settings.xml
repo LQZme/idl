@@ -5,9 +5,9 @@
     <localRepository>./repository</localRepository>
     <servers>
         <server>
-            <id>ihawk-maven</id>
-            <username>weizhuang</username>
-            <password>yzy2023</password>
+            <id>${env.MAVEN_SERVER_ID}</id>
+            <username>${env.MAVEN_SERVER_USERNAME}</username>
+            <password>${env.MAVEN_SERVER_PASSWORD}</password>
         </server>
     </servers>
     <mirrors>

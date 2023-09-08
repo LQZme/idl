@@ -5,7 +5,7 @@
     <description>idl文件依赖层</description>
     <artifactId>idl-service</artifactId>
     <groupId>cn.ihawk</groupId>
-    <version>0.2.0-SNAPSHOT</version>
+    <version>${project.version}-SNAPSHOT</version>
     <name>idl-service</name>
     <properties>
         <protobuf.version>3.23.0</protobuf.version>
