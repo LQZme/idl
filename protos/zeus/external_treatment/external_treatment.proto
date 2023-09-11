@@ -11,7 +11,12 @@ import "validate/validate.proto";
 
 service ExternalTreatmentService {
   // 创建/更新外治方案
-  rpc CreateUpdate(ExternalTreatmentPlanDetail) returns(ExternalTreatmentPlanDetail) {};
+  rpc CreateUpdate(ExternalTreatmentPlanDetail) returns(ExternalTreatmentPlanDetail) {
+    option (google.api.http) = {
+      post: "/v1/zeus/external_treatment_plan"
+      body: "*"
+    };
+  };
   // 删除外治方案
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {

@@ -64,7 +64,7 @@ message ExternalTreatmentOrderProject {
   int64 order_id = 2; // 外治订单id
   string name = 3; // 项目名称
   int64 duration = 4; // 时长(分钟)
-  int64 price = 5; // 价格(元)
+  float price = 5; // 价格(元)
   int64 total_times = 6; // 总次数
   int64 surplus_times = 7; // 剩余次数
 }

@@ -47,6 +47,7 @@ message CreateUpdateRequest {
   int64 type = 2; // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
   float price = 3; // 价格
   int64 duration = 4; // 时长(分钟)
+  int64 status = 5; // 状态 1启用 -1停用
 }
 
 message ListRequest {

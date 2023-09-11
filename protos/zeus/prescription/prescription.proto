@@ -11,7 +11,12 @@ import "validate/validate.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(PrescriptionBasicAndDrugInfo) {};
+  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(PrescriptionBasicAndDrugInfo) {
+    option (google.api.http) = {
+      post: "/v1/zeus/prescription"
+      body: "*"
+    };
+  };
   // 获取病历下的处方列表
   rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {};
   // 删除处方
@@ -110,7 +115,13 @@ message PrescriptionCollect {
 
 message CollectPrescriptionRequest {
   string doctor_id = 1; // 医生（唯一标识）
-  int64 id = 2; // 处方id
+  string name = 2; // 处方名称
+  int64 machining_type = 3; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 4; // 总剂数
+  int64 daily_dosage = 5; // 每日剂数
+  int64 daily_frequency = 6; // 分几次服用
+  string desc = 7; // 处方说明
+  repeated DrugInfo drugs = 8; // 药材信息
 }
 
 message GetCollectedPrescriptionRequest {
@@ -118,5 +129,17 @@ message GetCollectedPrescriptionRequest {
 }
 
 message GetCollectedPrescriptionResponse {
-  repeated PrescriptionCollect items = 1; // 收藏处方列表
+  repeated CollectedPrescriptionInfo items = 1; // 收藏处方列表
+}
+
+message CollectedPrescriptionInfo {
+  string doctor_id = 1; // 医生（唯一标识）
+  string name = 2; // 处方名称
+  int64 machining_type = 3; // 加工类型, 1无 2代煎 3打粉
+  int64 dosage_total = 4; // 总剂数
+  int64 daily_dosage = 5; // 每日剂数
+  int64 daily_frequency = 6; // 分几次服用
+  string desc = 7; // 处方说明
+  repeated DrugInfo drugs = 8; // 药材信息
+  string create_time = 10; // 收藏时间
 }
