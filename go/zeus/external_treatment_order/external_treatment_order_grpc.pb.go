@@ -26,7 +26,7 @@ type ExternalTreatmentOrderServiceClient interface {
 	// 创建外治订单
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*ExternalTreatmentOrder, error)
 	// 获取详情
-	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*GetResponse, error)
+	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*OrderDetail, error)
 	// 获取列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 执行某项目
@@ -52,8 +52,8 @@ func (c *externalTreatmentOrderServiceClient) Create(ctx context.Context, in *Cr
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*GetResponse, error) {
-	out := new(GetResponse)
+func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*OrderDetail, error) {
+	out := new(OrderDetail)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -95,7 +95,7 @@ type ExternalTreatmentOrderServiceServer interface {
 	// 创建外治订单
 	Create(context.Context, *CreateRequest) (*ExternalTreatmentOrder, error)
 	// 获取详情
-	Get(context.Context, *GetRequest) (*GetResponse, error)
+	Get(context.Context, *GetRequest) (*OrderDetail, error)
 	// 获取列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 执行某项目
@@ -112,7 +112,7 @@ type UnimplementedExternalTreatmentOrderServiceServer struct {
 func (UnimplementedExternalTreatmentOrderServiceServer) Create(context.Context, *CreateRequest) (*ExternalTreatmentOrder, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) Get(context.Context, *GetRequest) (*GetResponse, error) {
+func (UnimplementedExternalTreatmentOrderServiceServer) Get(context.Context, *GetRequest) (*OrderDetail, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
 func (UnimplementedExternalTreatmentOrderServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {

@@ -626,7 +626,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_orderGetResponse"
+							"$ref": "#/definitions/external_treatment_orderOrderDetail"
 						}
 					},
 					"default": {
@@ -3997,6 +3997,10 @@
 					"title": "诊断（取自病历的中医诊断）",
 					"type": "string"
 				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "1男 2女",
@@ -4144,16 +4148,33 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_orderExternalTreatmentOrder",
+						"$ref": "#/definitions/external_treatment_orderOrderDetail",
 						"type": "object"
 					},
-					"title": "外治订单列表",
+					"title": "外治订单详情列表",
 					"type": "array"
 				},
 				"total": {
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_orderOrderDetail": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/external_treatment_orderExternalTreatmentOrder",
+					"title": "基本信息"
+				},
+				"projects": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_orderExternalTreatmentOrderProject",
+						"type": "object"
+					},
+					"title": "该订单下的项目列表",
+					"type": "array"
 				}
 			},
 			"type": "object"

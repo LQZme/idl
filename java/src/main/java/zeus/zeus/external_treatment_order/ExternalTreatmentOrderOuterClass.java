@@ -4879,6 +4879,26 @@ public final class ExternalTreatmentOrderOuterClass {
 
     /**
      * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The doctor.
+     */
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
+
+    /**
+     * <pre>
      * 该订单下的项目列表
      * </pre>
      *
@@ -4937,6 +4957,7 @@ public final class ExternalTreatmentOrderOuterClass {
       name_ = "";
       phone_ = "";
       diagnosis_ = "";
+      doctor_ = "";
       items_ = java.util.Collections.emptyList();
     }
 
@@ -5131,6 +5152,53 @@ public final class ExternalTreatmentOrderOuterClass {
       }
     }
 
+    public static final int DOCTOR_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The doctor.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 9;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int ITEMS_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequestProjectItem> items_;
@@ -5224,6 +5292,9 @@ public final class ExternalTreatmentOrderOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(8, items_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, doctor_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5254,6 +5325,9 @@ public final class ExternalTreatmentOrderOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(8, items_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, doctor_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5279,6 +5353,8 @@ public final class ExternalTreatmentOrderOuterClass {
           .equals(other.getPhone())) return false;
       if (!getDiagnosis()
           .equals(other.getDiagnosis())) return false;
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -5304,6 +5380,8 @@ public final class ExternalTreatmentOrderOuterClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + DIAGNOSIS_FIELD_NUMBER;
       hash = (53 * hash) + getDiagnosis().hashCode();
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
       if (getItemsCount() > 0) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
@@ -5444,13 +5522,14 @@ public final class ExternalTreatmentOrderOuterClass {
         age_ = 0L;
         phone_ = "";
         diagnosis_ = "";
+        doctor_ = "";
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
         } else {
           items_ = null;
           itemsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         return this;
       }
 
@@ -5485,9 +5564,9 @@ public final class ExternalTreatmentOrderOuterClass {
 
       private void buildPartialRepeatedFields(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest result) {
         if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
+          if (((bitField0_ & 0x00000040) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x00000020);
+            bitField0_ = (bitField0_ & ~0x00000040);
           }
           result.items_ = items_;
         } else {
@@ -5511,6 +5590,9 @@ public final class ExternalTreatmentOrderOuterClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.diagnosis_ = diagnosis_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.doctor_ = doctor_;
         }
       }
 
@@ -5579,11 +5661,16 @@ public final class ExternalTreatmentOrderOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000040);
             } else {
               ensureItemsIsMutable();
               items_.addAll(other.items_);
@@ -5596,7 +5683,7 @@ public final class ExternalTreatmentOrderOuterClass {
               itemsBuilder_.dispose();
               itemsBuilder_ = null;
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000040);
               itemsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getItemsFieldBuilder() : null;
@@ -5669,6 +5756,11 @@ public final class ExternalTreatmentOrderOuterClass {
                 }
                 break;
               } // case 66
+              case 74: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6050,12 +6142,104 @@ public final class ExternalTreatmentOrderOuterClass {
         return this;
       }
 
+      private java.lang.Object doctor_ = "";
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 9;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequestProjectItem> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
+        if (!((bitField0_ & 0x00000040) != 0)) {
           items_ = new java.util.ArrayList<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequestProjectItem>(items_);
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
          }
       }
 
@@ -6249,7 +6433,7 @@ public final class ExternalTreatmentOrderOuterClass {
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000040);
           onChanged();
         } else {
           itemsBuilder_.clear();
@@ -6354,7 +6538,7 @@ public final class ExternalTreatmentOrderOuterClass {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequestProjectItem, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequestProjectItem.Builder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequestProjectItemOrBuilder>(
                   items_,
-                  ((bitField0_ & 0x00000020) != 0),
+                  ((bitField0_ & 0x00000040) != 0),
                   getParentForChildren(),
                   isClean());
           items_ = null;
@@ -7583,8 +7767,8 @@ public final class ExternalTreatmentOrderOuterClass {
 
   }
 
-  public interface GetResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.external_treatment_order.GetResponse)
+  public interface OrderDetailOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.external_treatment_order.OrderDetail)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -7659,18 +7843,18 @@ public final class ExternalTreatmentOrderOuterClass {
         int index);
   }
   /**
-   * Protobuf type {@code zeus.external_treatment_order.GetResponse}
+   * Protobuf type {@code zeus.external_treatment_order.OrderDetail}
    */
-  public static final class GetResponse extends
+  public static final class OrderDetail extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.external_treatment_order.GetResponse)
-      GetResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:zeus.external_treatment_order.OrderDetail)
+      OrderDetailOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GetResponse.newBuilder() to construct.
-    private GetResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use OrderDetail.newBuilder() to construct.
+    private OrderDetail(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GetResponse() {
+    private OrderDetail() {
       projects_ = java.util.Collections.emptyList();
     }
 
@@ -7678,20 +7862,20 @@ public final class ExternalTreatmentOrderOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GetResponse();
+      return new OrderDetail();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_GetResponse_descriptor;
+      return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_OrderDetail_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_GetResponse_fieldAccessorTable
+      return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_OrderDetail_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.class, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.Builder.class);
+              zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.class, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder.class);
     }
 
     public static final int BASIC_FIELD_NUMBER = 1;
@@ -7840,10 +8024,10 @@ public final class ExternalTreatmentOrderOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse)) {
+      if (!(obj instanceof zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail)) {
         return super.equals(obj);
       }
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse other = (zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse) obj;
+      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail other = (zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail) obj;
 
       if (hasBasic() != other.hasBasic()) return false;
       if (hasBasic()) {
@@ -7876,44 +8060,44 @@ public final class ExternalTreatmentOrderOuterClass {
       return hash;
     }
 
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(byte[] data)
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(java.io.InputStream input)
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -7921,26 +8105,26 @@ public final class ExternalTreatmentOrderOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseDelimitedFrom(java.io.InputStream input)
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseDelimitedFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse parseFrom(
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -7953,7 +8137,7 @@ public final class ExternalTreatmentOrderOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse prototype) {
+    public static Builder newBuilder(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -7969,26 +8153,26 @@ public final class ExternalTreatmentOrderOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code zeus.external_treatment_order.GetResponse}
+     * Protobuf type {@code zeus.external_treatment_order.OrderDetail}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.external_treatment_order.GetResponse)
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:zeus.external_treatment_order.OrderDetail)
+        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_GetResponse_descriptor;
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_OrderDetail_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_GetResponse_fieldAccessorTable
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_OrderDetail_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.class, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.Builder.class);
+                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.class, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder.class);
       }
 
-      // Construct using zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.newBuilder()
+      // Construct using zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.newBuilder()
       private Builder() {
 
       }
@@ -8020,17 +8204,17 @@ public final class ExternalTreatmentOrderOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_GetResponse_descriptor;
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_OrderDetail_descriptor;
       }
 
       @java.lang.Override
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse getDefaultInstanceForType() {
-        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.getDefaultInstance();
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail getDefaultInstanceForType() {
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.getDefaultInstance();
       }
 
       @java.lang.Override
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse build() {
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse result = buildPartial();
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail build() {
+        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -8038,15 +8222,15 @@ public final class ExternalTreatmentOrderOuterClass {
       }
 
       @java.lang.Override
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse buildPartial() {
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse result = new zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse(this);
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail buildPartial() {
+        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail result = new zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse result) {
+      private void buildPartialRepeatedFields(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail result) {
         if (projectsBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
             projects_ = java.util.Collections.unmodifiableList(projects_);
@@ -8058,7 +8242,7 @@ public final class ExternalTreatmentOrderOuterClass {
         }
       }
 
-      private void buildPartial0(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse result) {
+      private void buildPartial0(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.basic_ = basicBuilder_ == null
@@ -8101,16 +8285,16 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse) {
-          return mergeFrom((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse)other);
+        if (other instanceof zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail) {
+          return mergeFrom((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse other) {
-        if (other == zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail other) {
+        if (other == zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.getDefaultInstance()) return this;
         if (other.hasBasic()) {
           mergeBasic(other.getBasic());
         }
@@ -8682,23 +8866,23 @@ public final class ExternalTreatmentOrderOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:zeus.external_treatment_order.GetResponse)
+      // @@protoc_insertion_point(builder_scope:zeus.external_treatment_order.OrderDetail)
     }
 
-    // @@protoc_insertion_point(class_scope:zeus.external_treatment_order.GetResponse)
-    private static final zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:zeus.external_treatment_order.OrderDetail)
+    private static final zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse();
+      DEFAULT_INSTANCE = new zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail();
     }
 
-    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse getDefaultInstance() {
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GetResponse>
-        PARSER = new com.google.protobuf.AbstractParser<GetResponse>() {
+    private static final com.google.protobuf.Parser<OrderDetail>
+        PARSER = new com.google.protobuf.AbstractParser<OrderDetail>() {
       @java.lang.Override
-      public GetResponse parsePartialFrom(
+      public OrderDetail parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -8717,17 +8901,17 @@ public final class ExternalTreatmentOrderOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<GetResponse> parser() {
+    public static com.google.protobuf.Parser<OrderDetail> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GetResponse> getParserForType() {
+    public com.google.protobuf.Parser<OrderDetail> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetResponse getDefaultInstanceForType() {
+    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -10403,46 +10587,46 @@ public final class ExternalTreatmentOrderOuterClass {
 
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
-    java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> 
+    java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> 
         getItemsList();
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
-    zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder getItems(int index);
+    zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail getItems(int index);
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
     int getItemsCount();
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
-    java.util.List<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder> 
+    java.util.List<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder> 
         getItemsOrBuilderList();
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
-    zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder getItemsOrBuilder(
+    zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -10498,36 +10682,36 @@ public final class ExternalTreatmentOrderOuterClass {
 
     public static final int ITEMS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> items_;
+    private java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> items_;
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getItemsList() {
+    public java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getItemsList() {
       return items_;
     }
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder> 
+    public java.util.List<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -10535,24 +10719,24 @@ public final class ExternalTreatmentOrderOuterClass {
     }
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
     @java.lang.Override
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder getItems(int index) {
+    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail getItems(int index) {
       return items_.get(index);
     }
     /**
      * <pre>
-     * 外治订单列表
+     * 外治订单详情列表
      * </pre>
      *
-     * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+     * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
      */
     @java.lang.Override
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder getItemsOrBuilder(
+    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -10926,9 +11110,9 @@ public final class ExternalTreatmentOrderOuterClass {
                 break;
               } // case 8
               case 18: {
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder m =
+                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail m =
                     input.readMessage(
-                        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.parser(),
+                        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -10999,26 +11183,26 @@ public final class ExternalTreatmentOrderOuterClass {
         return this;
       }
 
-      private java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> items_ =
+      private java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          items_ = new java.util.ArrayList<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder>(items_);
+          items_ = new java.util.ArrayList<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>(items_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder> itemsBuilder_;
+          zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder> itemsBuilder_;
 
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getItemsList() {
+      public java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -11027,10 +11211,10 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -11041,12 +11225,12 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder getItems(int index) {
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -11055,13 +11239,13 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder setItems(
-          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder value) {
+          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11076,13 +11260,13 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder setItems(
-          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder builderForValue) {
+          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -11094,12 +11278,12 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public Builder addItems(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder value) {
+      public Builder addItems(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11114,13 +11298,13 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder addItems(
-          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder value) {
+          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11135,13 +11319,13 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder addItems(
-          zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder builderForValue) {
+          zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -11153,13 +11337,13 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder addItems(
-          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder builderForValue) {
+          int index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -11171,13 +11355,13 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> values) {
+          java.lang.Iterable<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -11190,10 +11374,10 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -11207,10 +11391,10 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -11224,23 +11408,23 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder getItemsBuilder(
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder getItemsOrBuilder(
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -11249,12 +11433,12 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public java.util.List<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder> 
+      public java.util.List<? extends zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -11264,44 +11448,44 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder addItemsBuilder() {
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.getDefaultInstance());
+            zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.getDefaultInstance());
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder addItemsBuilder(
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.getDefaultInstance());
+            index, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.getDefaultInstance());
       }
       /**
        * <pre>
-       * 外治订单列表
+       * 外治订单详情列表
        * </pre>
        *
-       * <code>repeated .zeus.external_treatment_order.ExternalTreatmentOrder items = 2;</code>
+       * <code>repeated .zeus.external_treatment_order.OrderDetail items = 2;</code>
        */
-      public java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder> 
+      public java.util.List<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder> 
+          zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.Builder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrderOrBuilder>(
+              zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.Builder, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetailOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -14404,6 +14588,768 @@ public final class ExternalTreatmentOrderOuterClass {
 
   }
 
+  public interface ExternalExecPrintInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.external_treatment_order.ExternalExecPrintInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 记录id
+     * </pre>
+     *
+     * <code>int64 record_id = 2;</code>
+     * @return The recordId.
+     */
+    long getRecordId();
+
+    /**
+     * <pre>
+     * 项目执行详情
+     * </pre>
+     *
+     * <code>string project_exec_detail = 3;</code>
+     * @return The projectExecDetail.
+     */
+    java.lang.String getProjectExecDetail();
+    /**
+     * <pre>
+     * 项目执行详情
+     * </pre>
+     *
+     * <code>string project_exec_detail = 3;</code>
+     * @return The bytes for projectExecDetail.
+     */
+    com.google.protobuf.ByteString
+        getProjectExecDetailBytes();
+  }
+  /**
+   * <pre>
+   * 执行单信息表
+   * </pre>
+   *
+   * Protobuf type {@code zeus.external_treatment_order.ExternalExecPrintInfo}
+   */
+  public static final class ExternalExecPrintInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.external_treatment_order.ExternalExecPrintInfo)
+      ExternalExecPrintInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ExternalExecPrintInfo.newBuilder() to construct.
+    private ExternalExecPrintInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ExternalExecPrintInfo() {
+      projectExecDetail_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ExternalExecPrintInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo.class, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int RECORD_ID_FIELD_NUMBER = 2;
+    private long recordId_ = 0L;
+    /**
+     * <pre>
+     * 记录id
+     * </pre>
+     *
+     * <code>int64 record_id = 2;</code>
+     * @return The recordId.
+     */
+    @java.lang.Override
+    public long getRecordId() {
+      return recordId_;
+    }
+
+    public static final int PROJECT_EXEC_DETAIL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object projectExecDetail_ = "";
+    /**
+     * <pre>
+     * 项目执行详情
+     * </pre>
+     *
+     * <code>string project_exec_detail = 3;</code>
+     * @return The projectExecDetail.
+     */
+    @java.lang.Override
+    public java.lang.String getProjectExecDetail() {
+      java.lang.Object ref = projectExecDetail_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        projectExecDetail_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目执行详情
+     * </pre>
+     *
+     * <code>string project_exec_detail = 3;</code>
+     * @return The bytes for projectExecDetail.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProjectExecDetailBytes() {
+      java.lang.Object ref = projectExecDetail_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        projectExecDetail_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (recordId_ != 0L) {
+        output.writeInt64(2, recordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(projectExecDetail_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, projectExecDetail_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (recordId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, recordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(projectExecDetail_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, projectExecDetail_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo)) {
+        return super.equals(obj);
+      }
+      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo other = (zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (getRecordId()
+          != other.getRecordId()) return false;
+      if (!getProjectExecDetail()
+          .equals(other.getProjectExecDetail())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + RECORD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRecordId());
+      hash = (37 * hash) + PROJECT_EXEC_DETAIL_FIELD_NUMBER;
+      hash = (53 * hash) + getProjectExecDetail().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 执行单信息表
+     * </pre>
+     *
+     * Protobuf type {@code zeus.external_treatment_order.ExternalExecPrintInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.external_treatment_order.ExternalExecPrintInfo)
+        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo.class, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo.Builder.class);
+      }
+
+      // Construct using zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        recordId_ = 0L;
+        projectExecDetail_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo getDefaultInstanceForType() {
+        return zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo build() {
+        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo buildPartial() {
+        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo result = new zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.recordId_ = recordId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.projectExecDetail_ = projectExecDetail_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo) {
+          return mergeFrom((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo other) {
+        if (other == zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (other.getRecordId() != 0L) {
+          setRecordId(other.getRecordId());
+        }
+        if (!other.getProjectExecDetail().isEmpty()) {
+          projectExecDetail_ = other.projectExecDetail_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                recordId_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                projectExecDetail_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long recordId_ ;
+      /**
+       * <pre>
+       * 记录id
+       * </pre>
+       *
+       * <code>int64 record_id = 2;</code>
+       * @return The recordId.
+       */
+      @java.lang.Override
+      public long getRecordId() {
+        return recordId_;
+      }
+      /**
+       * <pre>
+       * 记录id
+       * </pre>
+       *
+       * <code>int64 record_id = 2;</code>
+       * @param value The recordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRecordId(long value) {
+
+        recordId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 记录id
+       * </pre>
+       *
+       * <code>int64 record_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRecordId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        recordId_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object projectExecDetail_ = "";
+      /**
+       * <pre>
+       * 项目执行详情
+       * </pre>
+       *
+       * <code>string project_exec_detail = 3;</code>
+       * @return The projectExecDetail.
+       */
+      public java.lang.String getProjectExecDetail() {
+        java.lang.Object ref = projectExecDetail_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          projectExecDetail_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目执行详情
+       * </pre>
+       *
+       * <code>string project_exec_detail = 3;</code>
+       * @return The bytes for projectExecDetail.
+       */
+      public com.google.protobuf.ByteString
+          getProjectExecDetailBytes() {
+        java.lang.Object ref = projectExecDetail_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          projectExecDetail_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目执行详情
+       * </pre>
+       *
+       * <code>string project_exec_detail = 3;</code>
+       * @param value The projectExecDetail to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProjectExecDetail(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        projectExecDetail_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目执行详情
+       * </pre>
+       *
+       * <code>string project_exec_detail = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProjectExecDetail() {
+        projectExecDetail_ = getDefaultInstance().getProjectExecDetail();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目执行详情
+       * </pre>
+       *
+       * <code>string project_exec_detail = 3;</code>
+       * @param value The bytes for projectExecDetail to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProjectExecDetailBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        projectExecDetail_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.external_treatment_order.ExternalExecPrintInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.external_treatment_order.ExternalExecPrintInfo)
+    private static final zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo();
+    }
+
+    public static zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ExternalExecPrintInfo>
+        PARSER = new com.google.protobuf.AbstractParser<ExternalExecPrintInfo>() {
+      @java.lang.Override
+      public ExternalExecPrintInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ExternalExecPrintInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ExternalExecPrintInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalExecPrintInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_external_treatment_order_ExternalTreatmentOrder_descriptor;
   private static final 
@@ -14435,10 +15381,10 @@ public final class ExternalTreatmentOrderOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_external_treatment_order_GetRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_external_treatment_order_GetResponse_descriptor;
+    internal_static_zeus_external_treatment_order_OrderDetail_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_external_treatment_order_GetResponse_fieldAccessorTable;
+      internal_static_zeus_external_treatment_order_OrderDetail_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_external_treatment_order_ListRequest_descriptor;
   private static final 
@@ -14469,6 +15415,11 @@ public final class ExternalTreatmentOrderOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_external_treatment_order_ProjectExecDetail_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -14496,55 +15447,58 @@ public final class ExternalTreatmentOrderOuterClass {
       "treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017" +
       "physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006 \001(\003\022" +
       "\r\n\005price\030\007 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013create" +
-      "_time\030\t \001(\t\"\244\001\n\rCreateRequest\022\014\n\004name\030\003 " +
+      "_time\030\t \001(\t\"\264\001\n\rCreateRequest\022\014\n\004name\030\003 " +
       "\001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phon" +
-      "e\030\006 \001(\t\022\021\n\tdiagnosis\030\007 \001(\t\022F\n\005items\030\010 \003(" +
-      "\01327.zeus.external_treatment_order.Create" +
-      "RequestProjectItem\"=\n\030CreateRequestProje" +
-      "ctItem\022\014\n\004name\030\001 \001(\t\022\023\n\013total_times\030\002 \001(" +
-      "\003\"\030\n\nGetRequest\022\n\n\002id\030\001 \001(\003\"\243\001\n\013GetRespo" +
-      "nse\022D\n\005basic\030\001 \001(\01325.zeus.external_treat" +
-      "ment_order.ExternalTreatmentOrder\022N\n\010pro" +
-      "jects\030\002 \003(\0132<.zeus.external_treatment_or" +
-      "der.ExternalTreatmentOrderProject\"\231\001\n\013Li" +
-      "stRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001" +
-      "(\003\022\020\n\010order_no\030\003 \001(\t\022\024\n\014project_name\030\004 \001" +
-      "(\t\022\014\n\004name\030\005 \001(\t\022\r\n\005phone\030\006 \001(\t\022\022\n\nstart" +
-      "_time\030\007 \001(\t\022\020\n\010end_time\030\010 \001(\t\"c\n\014ListRes" +
-      "ponse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.ze" +
-      "us.external_treatment_order.ExternalTrea" +
-      "tmentOrder\"R\n\013ExecRequest\022\022\n\nproject_id\030" +
-      "\001 \001(\003\022\026\n\016treatment_room\030\002 \001(\t\022\027\n\017physiot" +
-      "herapist\030\003 \001(\t\"*\n\025PrintSituationRequest\022" +
-      "\021\n\trecord_id\030\001 \001(\003\"Y\n\026PrintSituationResp" +
-      "onse\022?\n\005items\030\001 \003(\01320.zeus.external_trea" +
-      "tment_order.ProjectExecDetail\"M\n\021Project" +
-      "ExecDetail\022\014\n\004name\030\001 \001(\t\022\023\n\013total_times\030" +
-      "\002 \001(\003\022\025\n\rsurplus_times\030\003 \001(\0032\266\006\n\035Externa" +
-      "lTreatmentOrderService\022\236\001\n\006Create\022,.zeus" +
-      ".external_treatment_order.CreateRequest\032" +
-      "5.zeus.external_treatment_order.External" +
-      "TreatmentOrder\"/\202\323\344\223\002)\"$/v1/backend/exte" +
-      "rnal_treatment_order:\001*\022\217\001\n\003Get\022).zeus.e" +
-      "xternal_treatment_order.GetRequest\032*.zeu" +
-      "s.external_treatment_order.GetResponse\"1" +
-      "\202\323\344\223\002+\022)/v1/backend/external_treatment_o" +
-      "rder/{id}\022\215\001\n\004List\022*.zeus.external_treat" +
-      "ment_order.ListRequest\032+.zeus.external_t" +
-      "reatment_order.ListResponse\",\202\323\344\223\002&\022$/v1" +
-      "/backend/external_treatment_order\022\220\001\n\004Ex" +
-      "ec\022*.zeus.external_treatment_order.ExecR" +
-      "equest\032\026.google.protobuf.Empty\"D\202\323\344\223\002>\"9" +
-      "/v1/backend/external_treatment_order/pro" +
-      "ject/{project_id}:\001*\022\276\001\n\016PrintSituation\022" +
-      "4.zeus.external_treatment_order.PrintSit" +
-      "uationRequest\0325.zeus.external_treatment_" +
-      "order.PrintSituationResponse\"?\202\323\344\223\0029\0227/v" +
-      "1/backend/external_treatment_order/recor" +
-      "d/{record_id}B\202\001\n\035zeus.external_treatmen" +
-      "t_orderB ExternalTreatmentOrderOuterClas" +
-      "sZ?gitlab.yzygs.com/physician/idl/go/zeu" +
-      "s/external_treatment_orderb\006proto3"
+      "e\030\006 \001(\t\022\021\n\tdiagnosis\030\007 \001(\t\022\016\n\006doctor\030\t \001" +
+      "(\t\022F\n\005items\030\010 \003(\01327.zeus.external_treatm" +
+      "ent_order.CreateRequestProjectItem\"=\n\030Cr" +
+      "eateRequestProjectItem\022\014\n\004name\030\001 \001(\t\022\023\n\013" +
+      "total_times\030\002 \001(\003\"\030\n\nGetRequest\022\n\n\002id\030\001 " +
+      "\001(\003\"\243\001\n\013OrderDetail\022D\n\005basic\030\001 \001(\01325.zeu" +
+      "s.external_treatment_order.ExternalTreat" +
+      "mentOrder\022N\n\010projects\030\002 \003(\0132<.zeus.exter" +
+      "nal_treatment_order.ExternalTreatmentOrd" +
+      "erProject\"\231\001\n\013ListRequest\022\014\n\004page\030\001 \001(\003\022" +
+      "\021\n\tpage_size\030\002 \001(\003\022\020\n\010order_no\030\003 \001(\t\022\024\n\014" +
+      "project_name\030\004 \001(\t\022\014\n\004name\030\005 \001(\t\022\r\n\005phon" +
+      "e\030\006 \001(\t\022\022\n\nstart_time\030\007 \001(\t\022\020\n\010end_time\030" +
+      "\010 \001(\t\"X\n\014ListResponse\022\r\n\005total\030\001 \001(\003\0229\n\005" +
+      "items\030\002 \003(\0132*.zeus.external_treatment_or" +
+      "der.OrderDetail\"R\n\013ExecRequest\022\022\n\nprojec" +
+      "t_id\030\001 \001(\003\022\026\n\016treatment_room\030\002 \001(\t\022\027\n\017ph" +
+      "ysiotherapist\030\003 \001(\t\"*\n\025PrintSituationReq" +
+      "uest\022\021\n\trecord_id\030\001 \001(\003\"Y\n\026PrintSituatio" +
+      "nResponse\022?\n\005items\030\001 \003(\01320.zeus.external" +
+      "_treatment_order.ProjectExecDetail\"M\n\021Pr" +
+      "ojectExecDetail\022\014\n\004name\030\001 \001(\t\022\023\n\013total_t" +
+      "imes\030\002 \001(\003\022\025\n\rsurplus_times\030\003 \001(\003\"S\n\025Ext" +
+      "ernalExecPrintInfo\022\n\n\002id\030\001 \001(\003\022\021\n\trecord" +
+      "_id\030\002 \001(\003\022\033\n\023project_exec_detail\030\003 \001(\t2\266" +
+      "\006\n\035ExternalTreatmentOrderService\022\236\001\n\006Cre" +
+      "ate\022,.zeus.external_treatment_order.Crea" +
+      "teRequest\0325.zeus.external_treatment_orde" +
+      "r.ExternalTreatmentOrder\"/\202\323\344\223\002)\"$/v1/ba" +
+      "ckend/external_treatment_order:\001*\022\217\001\n\003Ge" +
+      "t\022).zeus.external_treatment_order.GetReq" +
+      "uest\032*.zeus.external_treatment_order.Ord" +
+      "erDetail\"1\202\323\344\223\002+\022)/v1/backend/external_t" +
+      "reatment_order/{id}\022\215\001\n\004List\022*.zeus.exte" +
+      "rnal_treatment_order.ListRequest\032+.zeus." +
+      "external_treatment_order.ListResponse\",\202" +
+      "\323\344\223\002&\022$/v1/backend/external_treatment_or" +
+      "der\022\220\001\n\004Exec\022*.zeus.external_treatment_o" +
+      "rder.ExecRequest\032\026.google.protobuf.Empty" +
+      "\"D\202\323\344\223\002>\"9/v1/backend/external_treatment" +
+      "_order/project/{project_id}:\001*\022\276\001\n\016Print" +
+      "Situation\0224.zeus.external_treatment_orde" +
+      "r.PrintSituationRequest\0325.zeus.external_" +
+      "treatment_order.PrintSituationResponse\"?" +
+      "\202\323\344\223\0029\0227/v1/backend/external_treatment_o" +
+      "rder/record/{record_id}B\202\001\n\035zeus.externa" +
+      "l_treatment_orderB ExternalTreatmentOrde" +
+      "rOuterClassZ?gitlab.yzygs.com/physician/" +
+      "idl/go/zeus/external_treatment_orderb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14576,7 +15530,7 @@ public final class ExternalTreatmentOrderOuterClass {
     internal_static_zeus_external_treatment_order_CreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_order_CreateRequest_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Age", "Phone", "Diagnosis", "Items", });
+        new java.lang.String[] { "Name", "Gender", "Age", "Phone", "Diagnosis", "Doctor", "Items", });
     internal_static_zeus_external_treatment_order_CreateRequestProjectItem_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_external_treatment_order_CreateRequestProjectItem_fieldAccessorTable = new
@@ -14589,11 +15543,11 @@ public final class ExternalTreatmentOrderOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_order_GetRequest_descriptor,
         new java.lang.String[] { "Id", });
-    internal_static_zeus_external_treatment_order_GetResponse_descriptor =
+    internal_static_zeus_external_treatment_order_OrderDetail_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_zeus_external_treatment_order_GetResponse_fieldAccessorTable = new
+    internal_static_zeus_external_treatment_order_OrderDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_external_treatment_order_GetResponse_descriptor,
+        internal_static_zeus_external_treatment_order_OrderDetail_descriptor,
         new java.lang.String[] { "Basic", "Projects", });
     internal_static_zeus_external_treatment_order_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
@@ -14631,6 +15585,12 @@ public final class ExternalTreatmentOrderOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_order_ProjectExecDetail_descriptor,
         new java.lang.String[] { "Name", "TotalTimes", "SurplusTimes", });
+    internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_descriptor =
+      getDescriptor().getMessageTypes().get(13);
+    internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_external_treatment_order_ExternalExecPrintInfo_descriptor,
+        new java.lang.String[] { "Id", "RecordId", "ProjectExecDetail", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

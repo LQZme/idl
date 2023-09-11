@@ -429,6 +429,8 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for Diagnosis
 
+	// no validation rules for Doctor
+
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
@@ -748,22 +750,22 @@ var _ interface {
 	ErrorName() string
 } = GetRequestValidationError{}
 
-// Validate checks the field values on GetResponse with the rules defined in
+// Validate checks the field values on OrderDetail with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *GetResponse) Validate() error {
+func (m *OrderDetail) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GetResponse with the rules defined in
+// ValidateAll checks the field values on OrderDetail with the rules defined in
 // the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in GetResponseMultiError, or
+// result is a list of violation errors wrapped in OrderDetailMultiError, or
 // nil if none found.
-func (m *GetResponse) ValidateAll() error {
+func (m *OrderDetail) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GetResponse) validate(all bool) error {
+func (m *OrderDetail) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -774,7 +776,7 @@ func (m *GetResponse) validate(all bool) error {
 		switch v := interface{}(m.GetBasic()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, GetResponseValidationError{
+				errors = append(errors, OrderDetailValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -782,7 +784,7 @@ func (m *GetResponse) validate(all bool) error {
 			}
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
-				errors = append(errors, GetResponseValidationError{
+				errors = append(errors, OrderDetailValidationError{
 					field:  "Basic",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -791,7 +793,7 @@ func (m *GetResponse) validate(all bool) error {
 		}
 	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
-			return GetResponseValidationError{
+			return OrderDetailValidationError{
 				field:  "Basic",
 				reason: "embedded message failed validation",
 				cause:  err,
@@ -806,7 +808,7 @@ func (m *GetResponse) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetResponseValidationError{
+					errors = append(errors, OrderDetailValidationError{
 						field:  fmt.Sprintf("Projects[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -814,7 +816,7 @@ func (m *GetResponse) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, GetResponseValidationError{
+					errors = append(errors, OrderDetailValidationError{
 						field:  fmt.Sprintf("Projects[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -823,7 +825,7 @@ func (m *GetResponse) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return GetResponseValidationError{
+				return OrderDetailValidationError{
 					field:  fmt.Sprintf("Projects[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -834,18 +836,18 @@ func (m *GetResponse) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return GetResponseMultiError(errors)
+		return OrderDetailMultiError(errors)
 	}
 
 	return nil
 }
 
-// GetResponseMultiError is an error wrapping multiple validation errors
-// returned by GetResponse.ValidateAll() if the designated constraints aren't met.
-type GetResponseMultiError []error
+// OrderDetailMultiError is an error wrapping multiple validation errors
+// returned by OrderDetail.ValidateAll() if the designated constraints aren't met.
+type OrderDetailMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m GetResponseMultiError) Error() string {
+func (m OrderDetailMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -854,11 +856,11 @@ func (m GetResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m GetResponseMultiError) AllErrors() []error { return m }
+func (m OrderDetailMultiError) AllErrors() []error { return m }
 
-// GetResponseValidationError is the validation error returned by
-// GetResponse.Validate if the designated constraints aren't met.
-type GetResponseValidationError struct {
+// OrderDetailValidationError is the validation error returned by
+// OrderDetail.Validate if the designated constraints aren't met.
+type OrderDetailValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -866,22 +868,22 @@ type GetResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e GetResponseValidationError) Field() string { return e.field }
+func (e OrderDetailValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e GetResponseValidationError) Reason() string { return e.reason }
+func (e OrderDetailValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e GetResponseValidationError) Cause() error { return e.cause }
+func (e OrderDetailValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e GetResponseValidationError) Key() bool { return e.key }
+func (e OrderDetailValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e GetResponseValidationError) ErrorName() string { return "GetResponseValidationError" }
+func (e OrderDetailValidationError) ErrorName() string { return "OrderDetailValidationError" }
 
 // Error satisfies the builtin error interface
-func (e GetResponseValidationError) Error() string {
+func (e OrderDetailValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -893,14 +895,14 @@ func (e GetResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sGetResponse.%s: %s%s",
+		"invalid %sOrderDetail.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = GetResponseValidationError{}
+var _ error = OrderDetailValidationError{}
 
 var _ interface {
 	Field() string
@@ -908,7 +910,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = GetResponseValidationError{}
+} = OrderDetailValidationError{}
 
 // Validate checks the field values on ListRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -1612,3 +1614,111 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ProjectExecDetailValidationError{}
+
+// Validate checks the field values on ExternalExecPrintInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalExecPrintInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalExecPrintInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalExecPrintInfoMultiError, or nil if none found.
+func (m *ExternalExecPrintInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalExecPrintInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for RecordId
+
+	// no validation rules for ProjectExecDetail
+
+	if len(errors) > 0 {
+		return ExternalExecPrintInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalExecPrintInfoMultiError is an error wrapping multiple validation
+// errors returned by ExternalExecPrintInfo.ValidateAll() if the designated
+// constraints aren't met.
+type ExternalExecPrintInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalExecPrintInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalExecPrintInfoMultiError) AllErrors() []error { return m }
+
+// ExternalExecPrintInfoValidationError is the validation error returned by
+// ExternalExecPrintInfo.Validate if the designated constraints aren't met.
+type ExternalExecPrintInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalExecPrintInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalExecPrintInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalExecPrintInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalExecPrintInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalExecPrintInfoValidationError) ErrorName() string {
+	return "ExternalExecPrintInfoValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalExecPrintInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalExecPrintInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalExecPrintInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalExecPrintInfoValidationError{}
