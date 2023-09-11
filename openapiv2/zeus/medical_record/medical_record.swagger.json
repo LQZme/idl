@@ -442,9 +442,85 @@
           "format": "int64",
           "title": "性别, 1男 2女"
         },
+        "idCard": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "district": {
+          "type": "string",
+          "title": "所在地"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "height": {
+          "type": "string",
+          "format": "int64",
+          "title": "身高(cm)"
+        },
+        "weight": {
+          "type": "number",
+          "format": "float",
+          "title": "体重(kg)"
+        },
+        "temperature": {
+          "type": "number",
+          "format": "float",
+          "title": "体温(°C)"
+        },
+        "bloodSugar": {
+          "type": "number",
+          "format": "float",
+          "title": "血糖(mmo/L)"
+        },
+        "systolicPressure": {
+          "type": "number",
+          "format": "float",
+          "title": "收缩压(mmHg)"
+        },
+        "diastolicPressure": {
+          "type": "number",
+          "format": "float",
+          "title": "舒张压(mmHg)"
+        },
+        "breath": {
+          "type": "string",
+          "format": "int64",
+          "title": "呼吸(次)"
+        },
+        "familyHistory": {
+          "type": "string",
+          "title": "家族史"
+        },
+        "maritalReproductiveHistory": {
+          "type": "string",
+          "title": "婚育史"
+        },
+        "allergyHistory": {
+          "type": "string",
+          "title": "过敏史"
+        },
+        "diagnosisTreatmentSign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
+        },
+        "onsetSolarTerm": {
+          "type": "string",
+          "title": "发病节气"
+        },
+        "treatmentRecommendations": {
+          "type": "string",
+          "title": "治疗建议"
+        },
         "birthday": {
           "type": "string",
-          "title": "生日"
+          "title": "生日（出生日期）"
         },
         "phone": {
           "type": "string",
@@ -474,16 +550,6 @@
           "type": "string",
           "title": "舌象"
         },
-        "bloodPressure": {
-          "type": "string",
-          "format": "int64",
-          "title": "血压（mmHg）"
-        },
-        "bloodOxygen": {
-          "type": "string",
-          "format": "int64",
-          "title": "血氧（%）"
-        },
         "heartRate": {
           "type": "string",
           "format": "int64",
@@ -493,13 +559,25 @@
           "type": "string",
           "title": "体格检查"
         },
+        "auxiliaryExamination": {
+          "type": "string",
+          "title": "辅助检查"
+        },
         "westernMedicineDiagnosis": {
           "type": "string",
           "title": "西医诊断"
         },
+        "westernMedicineMainDiagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
         "chineseMedicineDiagnosis": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "chineseMedicineMainDiagnosis": {
+          "type": "string",
+          "title": "中医主要诊断"
         },
         "syndromeType": {
           "type": "string",

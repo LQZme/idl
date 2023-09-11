@@ -183,6 +183,8 @@ func (m *CreateUpdateRequest) validate(all bool) error {
 
 	// no validation rules for Duration
 
+	// no validation rules for Status
+
 	if len(errors) > 0 {
 		return CreateUpdateRequestMultiError(errors)
 	}

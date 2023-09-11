@@ -831,6 +831,40 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for Gender
 
+	// no validation rules for IdCard
+
+	// no validation rules for Occupation
+
+	// no validation rules for District
+
+	// no validation rules for Address
+
+	// no validation rules for Height
+
+	// no validation rules for Weight
+
+	// no validation rules for Temperature
+
+	// no validation rules for BloodSugar
+
+	// no validation rules for SystolicPressure
+
+	// no validation rules for DiastolicPressure
+
+	// no validation rules for Breath
+
+	// no validation rules for FamilyHistory
+
+	// no validation rules for MaritalReproductiveHistory
+
+	// no validation rules for AllergyHistory
+
+	// no validation rules for DiagnosisTreatmentSign
+
+	// no validation rules for OnsetSolarTerm
+
+	// no validation rules for TreatmentRecommendations
+
 	// no validation rules for Birthday
 
 	// no validation rules for Phone
@@ -847,17 +881,19 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for TongueImage
 
-	// no validation rules for BloodPressure
-
-	// no validation rules for BloodOxygen
-
 	// no validation rules for HeartRate
 
 	// no validation rules for PhysicalExamination
 
+	// no validation rules for AuxiliaryExamination
+
 	// no validation rules for WesternMedicineDiagnosis
 
+	// no validation rules for WesternMedicineMainDiagnosis
+
 	// no validation rules for ChineseMedicineDiagnosis
+
+	// no validation rules for ChineseMedicineMainDiagnosis
 
 	// no validation rules for SyndromeType
 
