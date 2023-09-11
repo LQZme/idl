@@ -28,7 +28,8 @@ service PrescriptionService {
   // 收藏处方
   rpc CollectPrescription(CollectPrescriptionRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/zeus/prescription/collected/{id}"
+      post: "/v1/zeus/prescription/collected"
+      body: "*"
     };
   };
   // 获取已收藏的处方
