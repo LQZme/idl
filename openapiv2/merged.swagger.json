@@ -2757,6 +2757,39 @@
 				]
 			}
 		},
+		"/v1/zeus/external_treatment_plan": {
+			"post": {
+				"operationId": "ExternalTreatmentService_CreateUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建/更新外治方案",
+				"tags": [
+					"ExternalTreatmentService"
+				]
+			}
+		},
 		"/v1/zeus/external_treatment_plan/{id}": {
 			"delete": {
 				"operationId": "ExternalTreatmentService_Delete",
@@ -3019,7 +3052,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/prescriptionCreateUpdatePrescriptionRequest"
+							"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
 						}
 					}
 				],
@@ -3027,7 +3060,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/prescriptionPrescriptionResponse"
+							"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
 						}
 					},
 					"default": {
@@ -3070,6 +3103,38 @@
 					}
 				},
 				"summary": "获取已收藏的处方",
+				"tags": [
+					"PrescriptionService"
+				]
+			},
+			"post": {
+				"operationId": "PrescriptionService_CollectPrescription",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/prescriptionCollectPrescriptionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "收藏处方",
 				"tags": [
 					"PrescriptionService"
 				]
@@ -4109,9 +4174,9 @@
 					"type": "string"
 				},
 				"price": {
-					"format": "int64",
+					"format": "float",
 					"title": "价格(元)",
-					"type": "string"
+					"type": "number"
 				},
 				"surplusTimes": {
 					"format": "int64",
@@ -4226,6 +4291,11 @@
 					"format": "float",
 					"title": "价格",
 					"type": "number"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
 				},
 				"type": {
 					"format": "int64",
@@ -12835,23 +12905,35 @@
 		},
 		"medical_recordMedicalRecord": {
 			"properties": {
+				"address": {
+					"title": "详细住址",
+					"type": "string"
+				},
 				"age": {
 					"format": "int64",
 					"title": "年龄",
 					"type": "string"
 				},
+				"allergyHistory": {
+					"title": "过敏史",
+					"type": "string"
+				},
+				"auxiliaryExamination": {
+					"title": "辅助检查",
+					"type": "string"
+				},
 				"birthday": {
-					"title": "生日",
+					"title": "生日（出生日期）",
 					"type": "string"
 				},
-				"bloodOxygen": {
-					"format": "int64",
-					"title": "血氧（%）",
-					"type": "string"
+				"bloodSugar": {
+					"format": "float",
+					"title": "血糖(mmo/L)",
+					"type": "number"
 				},
-				"bloodPressure": {
+				"breath": {
 					"format": "int64",
-					"title": "血压（mmHg）",
+					"title": "呼吸(次)",
 					"type": "string"
 				},
 				"chiefComplaint": {
@@ -12862,12 +12944,34 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
+				"chineseMedicineMainDiagnosis": {
+					"title": "中医主要诊断",
+					"type": "string"
+				},
 				"currentMedicalHistory": {
 					"title": "现病史",
 					"type": "string"
 				},
+				"diagnosisTreatmentSign": {
+					"format": "int64",
+					"title": "诊疗标识 1初诊 2复诊",
+					"type": "string"
+				},
+				"diastolicPressure": {
+					"format": "float",
+					"title": "舒张压(mmHg)",
+					"type": "number"
+				},
+				"district": {
+					"title": "所在地",
+					"type": "string"
+				},
 				"doctor": {
 					"title": "医生",
+					"type": "string"
+				},
+				"familyHistory": {
+					"title": "家族史",
 					"type": "string"
 				},
 				"gender": {
@@ -12880,13 +12984,34 @@
 					"title": "心率(次/分)",
 					"type": "string"
 				},
+				"height": {
+					"format": "int64",
+					"title": "身高(cm)",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键",
 					"type": "string"
 				},
+				"idCard": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"maritalReproductiveHistory": {
+					"title": "婚育史",
+					"type": "string"
+				},
 				"name": {
 					"title": "名字",
+					"type": "string"
+				},
+				"occupation": {
+					"title": "职业",
+					"type": "string"
+				},
+				"onsetSolarTerm": {
+					"title": "发病节气",
 					"type": "string"
 				},
 				"pastHistory": {
@@ -12914,6 +13039,16 @@
 					"title": "证型",
 					"type": "string"
 				},
+				"systolicPressure": {
+					"format": "float",
+					"title": "收缩压(mmHg)",
+					"type": "number"
+				},
+				"temperature": {
+					"format": "float",
+					"title": "体温(°C)",
+					"type": "number"
+				},
 				"therapeuticMethod": {
 					"title": "治法",
 					"type": "string"
@@ -12922,12 +13057,25 @@
 					"title": "舌象",
 					"type": "string"
 				},
+				"treatmentRecommendations": {
+					"title": "治疗建议",
+					"type": "string"
+				},
 				"visitTime": {
 					"title": "就诊时间",
 					"type": "string"
 				},
+				"weight": {
+					"format": "float",
+					"title": "体重(kg)",
+					"type": "number"
+				},
 				"westernMedicineDiagnosis": {
 					"title": "西医诊断",
+					"type": "string"
+				},
+				"westernMedicineMainDiagnosis": {
+					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},
@@ -12976,6 +13124,100 @@
 				}
 			},
 			"title": "数据中台药材信息",
+			"type": "object"
+		},
+		"prescriptionCollectPrescriptionRequest": {
+			"properties": {
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctorId": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionCollectedPrescriptionInfo": {
+			"properties": {
+				"createTime": {
+					"title": "收藏时间",
+					"type": "string"
+				},
+				"dailyDosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"dailyFrequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctorId": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosageTotal": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machiningType": {
+					"format": "int64",
+					"title": "加工类型, 1无 2代煎 3打粉",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"prescriptionCreatePrescriptionRequest": {
@@ -13123,7 +13365,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionCollect",
+						"$ref": "#/definitions/prescriptionCollectedPrescriptionInfo",
 						"type": "object"
 					},
 					"title": "收藏处方列表",

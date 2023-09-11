@@ -178,6 +178,11 @@
           "type": "string",
           "format": "int64",
           "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1启用 -1停用"
         }
       }
     },

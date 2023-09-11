@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/zeus/external_treatment_plan": {
+      "post": {
+        "summary": "创建/更新外治方案",
+        "operationId": "ExternalTreatmentService_CreateUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentService"
+        ]
+      }
+    },
     "/v1/zeus/external_treatment_plan/{id}": {
       "delete": {
         "summary": "删除外治方案",

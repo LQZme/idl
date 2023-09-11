@@ -7217,19 +7217,20 @@ public final class ExternalTreatmentOuterClass {
       "d\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006d" +
       "osage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\"\033\n\rDeleteRequ" +
       "est\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical" +
-      "_record_id\030\001 \001(\0032\365\002\n\030ExternalTreatmentSe" +
-      "rvice\022|\n\014CreateUpdate\0224.zeus.external_tr" +
-      "eatment.ExternalTreatmentPlanDetail\0324.ze" +
-      "us.external_treatment.ExternalTreatmentP" +
-      "lanDetail\"\000\022w\n\006Delete\022&.zeus.external_tr" +
-      "eatment.DeleteRequest\032\026.google.protobuf." +
-      "Empty\"-\202\323\344\223\002\'*%/v1/zeus/external_treatme" +
-      "nt_plan/{id}\022b\n\003Get\022#.zeus.external_trea" +
-      "tment.GetRequest\0324.zeus.external_treatme" +
-      "nt.ExternalTreatmentPlanDetail\"\000Bq\n\027zeus" +
-      ".external_treatmentB\033ExternalTreatmentOu" +
-      "terClassZ9gitlab.yzygs.com/physician/idl" +
-      "/go/zeus/external_treatmentb\006proto3"
+      "_record_id\030\001 \001(\0032\241\003\n\030ExternalTreatmentSe" +
+      "rvice\022\247\001\n\014CreateUpdate\0224.zeus.external_t" +
+      "reatment.ExternalTreatmentPlanDetail\0324.z" +
+      "eus.external_treatment.ExternalTreatment" +
+      "PlanDetail\"+\202\323\344\223\002%\" /v1/zeus/external_tr" +
+      "eatment_plan:\001*\022w\n\006Delete\022&.zeus.externa" +
+      "l_treatment.DeleteRequest\032\026.google.proto" +
+      "buf.Empty\"-\202\323\344\223\002\'*%/v1/zeus/external_tre" +
+      "atment_plan/{id}\022b\n\003Get\022#.zeus.external_" +
+      "treatment.GetRequest\0324.zeus.external_tre" +
+      "atment.ExternalTreatmentPlanDetail\"\000Bq\n\027" +
+      "zeus.external_treatmentB\033ExternalTreatme" +
+      "ntOuterClassZ9gitlab.yzygs.com/physician" +
+      "/idl/go/zeus/external_treatmentb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

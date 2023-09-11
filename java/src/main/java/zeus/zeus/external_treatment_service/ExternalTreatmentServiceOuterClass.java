@@ -1469,6 +1469,16 @@ public final class ExternalTreatmentServiceOuterClass {
      * @return The duration.
      */
     long getDuration();
+
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 5;</code>
+     * @return The status.
+     */
+    long getStatus();
   }
   /**
    * Protobuf type {@code zeus.external_treatment_service.CreateUpdateRequest}
@@ -1598,6 +1608,21 @@ public final class ExternalTreatmentServiceOuterClass {
       return duration_;
     }
 
+    public static final int STATUS_FIELD_NUMBER = 5;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 5;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1624,6 +1649,9 @@ public final class ExternalTreatmentServiceOuterClass {
       if (duration_ != 0L) {
         output.writeInt64(4, duration_);
       }
+      if (status_ != 0L) {
+        output.writeInt64(5, status_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1647,6 +1675,10 @@ public final class ExternalTreatmentServiceOuterClass {
       if (duration_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, duration_);
+      }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, status_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1672,6 +1704,8 @@ public final class ExternalTreatmentServiceOuterClass {
               other.getPrice())) return false;
       if (getDuration()
           != other.getDuration()) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1694,6 +1728,9 @@ public final class ExternalTreatmentServiceOuterClass {
       hash = (37 * hash) + DURATION_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDuration());
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1829,6 +1866,7 @@ public final class ExternalTreatmentServiceOuterClass {
         type_ = 0L;
         price_ = 0F;
         duration_ = 0L;
+        status_ = 0L;
         return this;
       }
 
@@ -1873,6 +1911,9 @@ public final class ExternalTreatmentServiceOuterClass {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.duration_ = duration_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.status_ = status_;
         }
       }
 
@@ -1934,6 +1975,9 @@ public final class ExternalTreatmentServiceOuterClass {
         if (other.getDuration() != 0L) {
           setDuration(other.getDuration());
         }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1980,6 +2024,11 @@ public final class ExternalTreatmentServiceOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
+              case 40: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2217,6 +2266,50 @@ public final class ExternalTreatmentServiceOuterClass {
       public Builder clearDuration() {
         bitField0_ = (bitField0_ & ~0x00000008);
         duration_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 5;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 5;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        status_ = 0L;
         onChanged();
         return this;
       }
@@ -4967,32 +5060,33 @@ public final class ExternalTreatmentServiceOuterClass {
       "tmentService\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\014" +
       "\n\004type\030\003 \001(\003\022\r\n\005price\030\004 \001(\002\022\020\n\010duration\030" +
       "\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_time\030\007 " +
-      "\001(\t\022\016\n\006status\030\010 \001(\003\"R\n\023CreateUpdateReque" +
+      "\001(\t\022\016\n\006status\030\010 \001(\003\"b\n\023CreateUpdateReque" +
       "st\022\014\n\004name\030\001 \001(\t\022\014\n\004type\030\002 \001(\003\022\r\n\005price\030" +
-      "\003 \001(\002\022\020\n\010duration\030\004 \001(\003\"w\n\013ListRequest\022\014" +
-      "\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\n\n\002id\030\003 " +
-      "\001(\003\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\017\n\007creat" +
-      "or\030\006 \001(\t\022\016\n\006status\030\007 \001(\003\"g\n\014ListResponse" +
-      "\022\r\n\005total\030\001 \001(\003\022H\n\005items\030\002 \003(\01329.zeus.ex" +
-      "ternal_treatment_service.ExternalTreatme" +
-      "ntService\"\030\n\nGetRequest\022\n\n\002id\030\001 \001(\0032\221\004\n\037" +
-      "ExternalTreatmentServiceService\022\262\001\n\014Crea" +
-      "teUpdate\0224.zeus.external_treatment_servi" +
-      "ce.CreateUpdateRequest\0329.zeus.external_t" +
-      "reatment_service.ExternalTreatmentServic" +
-      "e\"1\202\323\344\223\002+\"&/v1/backend/external_treatmen" +
-      "t_service:\001*\022\223\001\n\004List\022,.zeus.external_tr" +
-      "eatment_service.ListRequest\032-.zeus.exter" +
-      "nal_treatment_service.ListResponse\".\202\323\344\223" +
-      "\002(\022&/v1/backend/external_treatment_servi" +
-      "ce\022\242\001\n\003Get\022+.zeus.external_treatment_ser" +
-      "vice.GetRequest\0329.zeus.external_treatmen" +
-      "t_service.ExternalTreatmentService\"3\202\323\344\223" +
-      "\002-\022+/v1/backend/external_treatment_servi" +
-      "ce/{id}B\210\001\n\037zeus.external_treatment_serv" +
-      "iceB\"ExternalTreatmentServiceOuterClassZ" +
-      "Agitlab.yzygs.com/physician/idl/go/zeus/" +
-      "external_treatment_serviceb\006proto3"
+      "\003 \001(\002\022\020\n\010duration\030\004 \001(\003\022\016\n\006status\030\005 \001(\003\"" +
+      "w\n\013ListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_siz" +
+      "e\030\002 \001(\003\022\n\n\002id\030\003 \001(\003\022\014\n\004name\030\004 \001(\t\022\014\n\004typ" +
+      "e\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\016\n\006status\030\007 \001(\003" +
+      "\"g\n\014ListResponse\022\r\n\005total\030\001 \001(\003\022H\n\005items" +
+      "\030\002 \003(\01329.zeus.external_treatment_service" +
+      ".ExternalTreatmentService\"\030\n\nGetRequest\022" +
+      "\n\n\002id\030\001 \001(\0032\221\004\n\037ExternalTreatmentService" +
+      "Service\022\262\001\n\014CreateUpdate\0224.zeus.external" +
+      "_treatment_service.CreateUpdateRequest\0329" +
+      ".zeus.external_treatment_service.Externa" +
+      "lTreatmentService\"1\202\323\344\223\002+\"&/v1/backend/e" +
+      "xternal_treatment_service:\001*\022\223\001\n\004List\022,." +
+      "zeus.external_treatment_service.ListRequ" +
+      "est\032-.zeus.external_treatment_service.Li" +
+      "stResponse\".\202\323\344\223\002(\022&/v1/backend/external" +
+      "_treatment_service\022\242\001\n\003Get\022+.zeus.extern" +
+      "al_treatment_service.GetRequest\0329.zeus.e" +
+      "xternal_treatment_service.ExternalTreatm" +
+      "entService\"3\202\323\344\223\002-\022+/v1/backend/external" +
+      "_treatment_service/{id}B\210\001\n\037zeus.externa" +
+      "l_treatment_serviceB\"ExternalTreatmentSe" +
+      "rviceOuterClassZAgitlab.yzygs.com/physic" +
+      "ian/idl/go/zeus/external_treatment_servi" +
+      "ceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5012,7 +5106,7 @@ public final class ExternalTreatmentServiceOuterClass {
     internal_static_zeus_external_treatment_service_CreateUpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_service_CreateUpdateRequest_descriptor,
-        new java.lang.String[] { "Name", "Type", "Price", "Duration", });
+        new java.lang.String[] { "Name", "Type", "Price", "Duration", "Status", });
     internal_static_zeus_external_treatment_service_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_external_treatment_service_ListRequest_fieldAccessorTable = new
