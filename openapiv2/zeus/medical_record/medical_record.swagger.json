@@ -255,9 +255,9 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "number",
-          "format": "float",
-          "title": "总价"
+          "type": "string",
+          "format": "int64",
+          "title": "总价(分)"
         },
         "items": {
           "type": "array",

@@ -371,9 +371,9 @@
           "title": "时长(分钟)"
         },
         "price": {
-          "type": "number",
-          "format": "float",
-          "title": "价格(元)"
+          "type": "string",
+          "format": "int64",
+          "title": "价格(分)"
         },
         "totalTimes": {
           "type": "string",
