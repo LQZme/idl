@@ -31,7 +31,7 @@ message ExternalTreatmentPlanDetail {
   int64 id = 1;
   int64 medical_record_id = 5; // 病历id
   string medical_advice = 2; // 医嘱事项
-  float price = 3; // 总价
+  int64 price = 3; // 总价(分)
   repeated ExternalTreatmentPlanRequest items = 4; // 外治项目列表
 }
 
@@ -45,7 +45,7 @@ message ExternalTreatmentPlan {
   int64 id = 1;
   int64 medical_record_id = 2; // 病历id
   string medical_advice = 3; // 医嘱事项
-  float price = 4; // 总价
+  int64 price = 4; // 总价(分)
   string create_time = 5; // 创建时间
 }
 

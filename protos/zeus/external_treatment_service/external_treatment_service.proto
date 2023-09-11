@@ -35,7 +35,7 @@ message ExternalTreatmentService {
   int64 id = 1;
   string name = 2; // 项目名称
   int64 type = 3; // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-  float price = 4; // 价格
+  int64 price = 4; // 价格(分)
   int64 duration = 5; // 时长(分钟)
   string creator = 6; // 创建人
   string create_time = 7; // 创建时间
@@ -45,7 +45,7 @@ message ExternalTreatmentService {
 message CreateUpdateRequest {
   string name = 1; // 项目名称
   int64 type = 2; // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-  float price = 3; // 价格
+  int64 price = 3; // 价格(分)
   int64 duration = 4; // 时长(分钟)
   int64 status = 5; // 状态 1启用 -1停用
 }
