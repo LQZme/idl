@@ -28,14 +28,14 @@ type ExternalTreatmentService struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id         int64   `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	Name       string  `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`                               // 项目名称
-	Type       int64   `protobuf:"varint,3,opt,name=type,proto3" json:"type,omitempty"`                              // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-	Price      float32 `protobuf:"fixed32,4,opt,name=price,proto3" json:"price,omitempty"`                           // 价格
-	Duration   int64   `protobuf:"varint,5,opt,name=duration,proto3" json:"duration,omitempty"`                      // 时长(分钟)
-	Creator    string  `protobuf:"bytes,6,opt,name=creator,proto3" json:"creator,omitempty"`                         // 创建人
-	CreateTime string  `protobuf:"bytes,7,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"` // 创建时间
-	Status     int64   `protobuf:"varint,8,opt,name=status,proto3" json:"status,omitempty"`                          // 状态 1启用 -1停用
+	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	Name       string `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`                               // 项目名称
+	Type       int64  `protobuf:"varint,3,opt,name=type,proto3" json:"type,omitempty"`                              // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+	Price      int64  `protobuf:"varint,4,opt,name=price,proto3" json:"price,omitempty"`                            // 价格(分)
+	Duration   int64  `protobuf:"varint,5,opt,name=duration,proto3" json:"duration,omitempty"`                      // 时长(分钟)
+	Creator    string `protobuf:"bytes,6,opt,name=creator,proto3" json:"creator,omitempty"`                         // 创建人
+	CreateTime string `protobuf:"bytes,7,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"` // 创建时间
+	Status     int64  `protobuf:"varint,8,opt,name=status,proto3" json:"status,omitempty"`                          // 状态 1启用 -1停用
 }
 
 func (x *ExternalTreatmentService) Reset() {
@@ -91,7 +91,7 @@ func (x *ExternalTreatmentService) GetType() int64 {
 	return 0
 }
 
-func (x *ExternalTreatmentService) GetPrice() float32 {
+func (x *ExternalTreatmentService) GetPrice() int64 {
 	if x != nil {
 		return x.Price
 	}
@@ -131,11 +131,11 @@ type CreateUpdateRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Name     string  `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`          // 项目名称
-	Type     int64   `protobuf:"varint,2,opt,name=type,proto3" json:"type,omitempty"`         // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-	Price    float32 `protobuf:"fixed32,3,opt,name=price,proto3" json:"price,omitempty"`      // 价格
-	Duration int64   `protobuf:"varint,4,opt,name=duration,proto3" json:"duration,omitempty"` // 时长(分钟)
-	Status   int64   `protobuf:"varint,5,opt,name=status,proto3" json:"status,omitempty"`     // 状态 1启用 -1停用
+	Name     string `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`          // 项目名称
+	Type     int64  `protobuf:"varint,2,opt,name=type,proto3" json:"type,omitempty"`         // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+	Price    int64  `protobuf:"varint,3,opt,name=price,proto3" json:"price,omitempty"`       // 价格(分)
+	Duration int64  `protobuf:"varint,4,opt,name=duration,proto3" json:"duration,omitempty"` // 时长(分钟)
+	Status   int64  `protobuf:"varint,5,opt,name=status,proto3" json:"status,omitempty"`     // 状态 1启用 -1停用
 }
 
 func (x *CreateUpdateRequest) Reset() {
@@ -184,7 +184,7 @@ func (x *CreateUpdateRequest) GetType() int64 {
 	return 0
 }
 
-func (x *CreateUpdateRequest) GetPrice() float32 {
+func (x *CreateUpdateRequest) GetPrice() int64 {
 	if x != nil {
 		return x.Price
 	}
@@ -422,7 +422,7 @@ var file_zeus_external_treatment_service_external_treatment_service_proto_rawDes
 	0x52, 0x02, 0x69, 0x64, 0x12, 0x12, 0x0a, 0x04, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01,
 	0x28, 0x09, 0x52, 0x04, 0x6e, 0x61, 0x6d, 0x65, 0x12, 0x12, 0x0a, 0x04, 0x74, 0x79, 0x70, 0x65,
 	0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52, 0x04, 0x74, 0x79, 0x70, 0x65, 0x12, 0x14, 0x0a, 0x05,
-	0x70, 0x72, 0x69, 0x63, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x02, 0x52, 0x05, 0x70, 0x72, 0x69,
+	0x70, 0x72, 0x69, 0x63, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x52, 0x05, 0x70, 0x72, 0x69,
 	0x63, 0x65, 0x12, 0x1a, 0x0a, 0x08, 0x64, 0x75, 0x72, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x18, 0x05,
 	0x20, 0x01, 0x28, 0x03, 0x52, 0x08, 0x64, 0x75, 0x72, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x18,
 	0x0a, 0x07, 0x63, 0x72, 0x65, 0x61, 0x74, 0x6f, 0x72, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x52,
@@ -434,7 +434,7 @@ var file_zeus_external_treatment_service_external_treatment_service_proto_rawDes
 	0x74, 0x65, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x6e, 0x61, 0x6d,
 	0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6e, 0x61, 0x6d, 0x65, 0x12, 0x12, 0x0a,
 	0x04, 0x74, 0x79, 0x70, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x04, 0x74, 0x79, 0x70,
-	0x65, 0x12, 0x14, 0x0a, 0x05, 0x70, 0x72, 0x69, 0x63, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x02,
+	0x65, 0x12, 0x14, 0x0a, 0x05, 0x70, 0x72, 0x69, 0x63, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x03,
 	0x52, 0x05, 0x70, 0x72, 0x69, 0x63, 0x65, 0x12, 0x1a, 0x0a, 0x08, 0x64, 0x75, 0x72, 0x61, 0x74,
 	0x69, 0x6f, 0x6e, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x52, 0x08, 0x64, 0x75, 0x72, 0x61, 0x74,
 	0x69, 0x6f, 0x6e, 0x12, 0x16, 0x0a, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x05, 0x20,

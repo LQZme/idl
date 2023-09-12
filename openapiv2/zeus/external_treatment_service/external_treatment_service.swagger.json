@@ -170,9 +170,9 @@
           "title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
         },
         "price": {
-          "type": "number",
-          "format": "float",
-          "title": "价格"
+          "type": "string",
+          "format": "int64",
+          "title": "价格(分)"
         },
         "duration": {
           "type": "string",
@@ -203,9 +203,9 @@
           "title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
         },
         "price": {
-          "type": "number",
-          "format": "float",
-          "title": "价格"
+          "type": "string",
+          "format": "int64",
+          "title": "价格(分)"
         },
         "duration": {
           "type": "string",

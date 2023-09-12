@@ -149,13 +149,13 @@ type ExternalTreatmentOrderProject struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id           int64   `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	OrderId      int64   `protobuf:"varint,2,opt,name=order_id,json=orderId,proto3" json:"order_id,omitempty"`                // 外治订单id
-	Name         string  `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`                                      // 项目名称
-	Duration     int64   `protobuf:"varint,4,opt,name=duration,proto3" json:"duration,omitempty"`                             // 时长(分钟)
-	Price        float32 `protobuf:"fixed32,5,opt,name=price,proto3" json:"price,omitempty"`                                  // 价格(元)
-	TotalTimes   int64   `protobuf:"varint,6,opt,name=total_times,json=totalTimes,proto3" json:"total_times,omitempty"`       // 总次数
-	SurplusTimes int64   `protobuf:"varint,7,opt,name=surplus_times,json=surplusTimes,proto3" json:"surplus_times,omitempty"` // 剩余次数
+	Id           int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	OrderId      int64  `protobuf:"varint,2,opt,name=order_id,json=orderId,proto3" json:"order_id,omitempty"`                // 外治订单id
+	Name         string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`                                      // 项目名称
+	Duration     int64  `protobuf:"varint,4,opt,name=duration,proto3" json:"duration,omitempty"`                             // 时长(分钟)
+	Price        int64  `protobuf:"varint,5,opt,name=price,proto3" json:"price,omitempty"`                                   // 价格(分)
+	TotalTimes   int64  `protobuf:"varint,6,opt,name=total_times,json=totalTimes,proto3" json:"total_times,omitempty"`       // 总次数
+	SurplusTimes int64  `protobuf:"varint,7,opt,name=surplus_times,json=surplusTimes,proto3" json:"surplus_times,omitempty"` // 剩余次数
 }
 
 func (x *ExternalTreatmentOrderProject) Reset() {
@@ -218,7 +218,7 @@ func (x *ExternalTreatmentOrderProject) GetDuration() int64 {
 	return 0
 }
 
-func (x *ExternalTreatmentOrderProject) GetPrice() float32 {
+func (x *ExternalTreatmentOrderProject) GetPrice() int64 {
 	if x != nil {
 		return x.Price
 	}
@@ -252,7 +252,7 @@ type ExternalTreatmentOrderRecord struct {
 	Doctor          string `protobuf:"bytes,4,opt,name=doctor,proto3" json:"doctor,omitempty"`                                    // 医生
 	Physiotherapist string `protobuf:"bytes,5,opt,name=physiotherapist,proto3" json:"physiotherapist,omitempty"`                  // 理疗师
 	Duration        int64  `protobuf:"varint,6,opt,name=duration,proto3" json:"duration,omitempty"`                               // 时长(分钟)
-	Price           int64  `protobuf:"varint,7,opt,name=price,proto3" json:"price,omitempty"`                                     // 价格(元)
+	Price           int64  `protobuf:"varint,7,opt,name=price,proto3" json:"price,omitempty"`                                     // 价格(分)
 	Status          int64  `protobuf:"varint,8,opt,name=status,proto3" json:"status,omitempty"`                                   // 状态 1已完成 2已开始
 	CreateTime      string `protobuf:"bytes,9,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`          // 执行时间
 }
@@ -1092,7 +1092,7 @@ var file_zeus_external_treatment_order_external_treatment_order_proto_rawDesc = 
 	0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6e, 0x61, 0x6d, 0x65, 0x12, 0x1a, 0x0a, 0x08, 0x64,
 	0x75, 0x72, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x52, 0x08, 0x64,
 	0x75, 0x72, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x14, 0x0a, 0x05, 0x70, 0x72, 0x69, 0x63, 0x65,
-	0x18, 0x05, 0x20, 0x01, 0x28, 0x02, 0x52, 0x05, 0x70, 0x72, 0x69, 0x63, 0x65, 0x12, 0x1f, 0x0a,
+	0x18, 0x05, 0x20, 0x01, 0x28, 0x03, 0x52, 0x05, 0x70, 0x72, 0x69, 0x63, 0x65, 0x12, 0x1f, 0x0a,
 	0x0b, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x73, 0x18, 0x06, 0x20, 0x01,
 	0x28, 0x03, 0x52, 0x0a, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x54, 0x69, 0x6d, 0x65, 0x73, 0x12, 0x23,
 	0x0a, 0x0d, 0x73, 0x75, 0x72, 0x70, 0x6c, 0x75, 0x73, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x73, 0x18,

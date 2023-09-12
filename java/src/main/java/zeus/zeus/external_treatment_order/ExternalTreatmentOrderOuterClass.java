@@ -1934,13 +1934,13 @@ public final class ExternalTreatmentOrderOuterClass {
 
     /**
      * <pre>
-     * 价格(元)
+     * 价格(分)
      * </pre>
      *
-     * <code>float price = 5;</code>
+     * <code>int64 price = 5;</code>
      * @return The price.
      */
-    float getPrice();
+    long getPrice();
 
     /**
      * <pre>
@@ -2091,17 +2091,17 @@ public final class ExternalTreatmentOrderOuterClass {
     }
 
     public static final int PRICE_FIELD_NUMBER = 5;
-    private float price_ = 0F;
+    private long price_ = 0L;
     /**
      * <pre>
-     * 价格(元)
+     * 价格(分)
      * </pre>
      *
-     * <code>float price = 5;</code>
+     * <code>int64 price = 5;</code>
      * @return The price.
      */
     @java.lang.Override
-    public float getPrice() {
+    public long getPrice() {
       return price_;
     }
 
@@ -2161,8 +2161,8 @@ public final class ExternalTreatmentOrderOuterClass {
       if (duration_ != 0L) {
         output.writeInt64(4, duration_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
-        output.writeFloat(5, price_);
+      if (price_ != 0L) {
+        output.writeInt64(5, price_);
       }
       if (totalTimes_ != 0L) {
         output.writeInt64(6, totalTimes_);
@@ -2194,9 +2194,9 @@ public final class ExternalTreatmentOrderOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, duration_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+      if (price_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, price_);
+          .computeInt64Size(5, price_);
       }
       if (totalTimes_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -2229,9 +2229,8 @@ public final class ExternalTreatmentOrderOuterClass {
           .equals(other.getName())) return false;
       if (getDuration()
           != other.getDuration()) return false;
-      if (java.lang.Float.floatToIntBits(getPrice())
-          != java.lang.Float.floatToIntBits(
-              other.getPrice())) return false;
+      if (getPrice()
+          != other.getPrice()) return false;
       if (getTotalTimes()
           != other.getTotalTimes()) return false;
       if (getSurplusTimes()
@@ -2259,7 +2258,7 @@ public final class ExternalTreatmentOrderOuterClass {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDuration());
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPrice());
       hash = (37 * hash) + TOTAL_TIMES_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -2406,7 +2405,7 @@ public final class ExternalTreatmentOrderOuterClass {
         orderId_ = 0L;
         name_ = "";
         duration_ = 0L;
-        price_ = 0F;
+        price_ = 0L;
         totalTimes_ = 0L;
         surplusTimes_ = 0L;
         return this;
@@ -2523,7 +2522,7 @@ public final class ExternalTreatmentOrderOuterClass {
         if (other.getDuration() != 0L) {
           setDuration(other.getDuration());
         }
-        if (other.getPrice() != 0F) {
+        if (other.getPrice() != 0L) {
           setPrice(other.getPrice());
         }
         if (other.getTotalTimes() != 0L) {
@@ -2578,11 +2577,11 @@ public final class ExternalTreatmentOrderOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 45: {
-                price_ = input.readFloat();
+              case 40: {
+                price_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 45
+              } // case 40
               case 48: {
                 totalTimes_ = input.readInt64();
                 bitField0_ |= 0x00000020;
@@ -2822,29 +2821,29 @@ public final class ExternalTreatmentOrderOuterClass {
         return this;
       }
 
-      private float price_ ;
+      private long price_ ;
       /**
        * <pre>
-       * 价格(元)
+       * 价格(分)
        * </pre>
        *
-       * <code>float price = 5;</code>
+       * <code>int64 price = 5;</code>
        * @return The price.
        */
       @java.lang.Override
-      public float getPrice() {
+      public long getPrice() {
         return price_;
       }
       /**
        * <pre>
-       * 价格(元)
+       * 价格(分)
        * </pre>
        *
-       * <code>float price = 5;</code>
+       * <code>int64 price = 5;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setPrice(float value) {
+      public Builder setPrice(long value) {
 
         price_ = value;
         bitField0_ |= 0x00000010;
@@ -2853,15 +2852,15 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 价格(元)
+       * 价格(分)
        * </pre>
        *
-       * <code>float price = 5;</code>
+       * <code>int64 price = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        price_ = 0F;
+        price_ = 0L;
         onChanged();
         return this;
       }
@@ -3129,7 +3128,7 @@ public final class ExternalTreatmentOrderOuterClass {
 
     /**
      * <pre>
-     * 价格(元)
+     * 价格(分)
      * </pre>
      *
      * <code>int64 price = 7;</code>
@@ -3444,7 +3443,7 @@ public final class ExternalTreatmentOrderOuterClass {
     private long price_ = 0L;
     /**
      * <pre>
-     * 价格(元)
+     * 价格(分)
      * </pre>
      *
      * <code>int64 price = 7;</code>
@@ -4554,7 +4553,7 @@ public final class ExternalTreatmentOrderOuterClass {
       private long price_ ;
       /**
        * <pre>
-       * 价格(元)
+       * 价格(分)
        * </pre>
        *
        * <code>int64 price = 7;</code>
@@ -4566,7 +4565,7 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 价格(元)
+       * 价格(分)
        * </pre>
        *
        * <code>int64 price = 7;</code>
@@ -4582,7 +4581,7 @@ public final class ExternalTreatmentOrderOuterClass {
       }
       /**
        * <pre>
-       * 价格(元)
+       * 价格(分)
        * </pre>
        *
        * <code>int64 price = 7;</code>
@@ -15441,7 +15440,7 @@ public final class ExternalTreatmentOrderOuterClass {
       "e_time\030\010 \001(\t\022\016\n\006status\030\t \001(\003\022\016\n\006doctor\030\n" +
       " \001(\t\"\230\001\n\035ExternalTreatmentOrderProject\022\n" +
       "\n\002id\030\001 \001(\003\022\020\n\010order_id\030\002 \001(\003\022\014\n\004name\030\003 \001" +
-      "(\t\022\020\n\010duration\030\004 \001(\003\022\r\n\005price\030\005 \001(\002\022\023\n\013t" +
+      "(\t\022\020\n\010duration\030\004 \001(\003\022\r\n\005price\030\005 \001(\003\022\023\n\013t" +
       "otal_times\030\006 \001(\003\022\025\n\rsurplus_times\030\007 \001(\003\"" +
       "\321\001\n\034ExternalTreatmentOrderRecord\022\n\n\002id\030\001" +
       " \001(\003\022\020\n\010order_id\030\n \001(\003\022\014\n\004name\030\002 \001(\t\022\026\n\016" +

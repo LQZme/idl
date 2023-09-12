@@ -3953,9 +3953,9 @@
 					"type": "string"
 				},
 				"price": {
-					"format": "float",
-					"title": "总价",
-					"type": "number"
+					"format": "int64",
+					"title": "总价(分)",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -4174,9 +4174,9 @@
 					"type": "string"
 				},
 				"price": {
-					"format": "float",
-					"title": "价格(元)",
-					"type": "number"
+					"format": "int64",
+					"title": "价格(分)",
+					"type": "string"
 				},
 				"surplusTimes": {
 					"format": "int64",
@@ -4288,9 +4288,9 @@
 					"type": "string"
 				},
 				"price": {
-					"format": "float",
-					"title": "价格",
-					"type": "number"
+					"format": "int64",
+					"title": "价格(分)",
+					"type": "string"
 				},
 				"status": {
 					"format": "int64",
@@ -4329,9 +4329,9 @@
 					"type": "string"
 				},
 				"price": {
-					"format": "float",
-					"title": "价格",
-					"type": "number"
+					"format": "int64",
+					"title": "价格(分)",
+					"type": "string"
 				},
 				"status": {
 					"format": "int64",

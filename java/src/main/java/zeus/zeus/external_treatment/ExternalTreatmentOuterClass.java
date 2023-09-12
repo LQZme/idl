@@ -56,13 +56,13 @@ public final class ExternalTreatmentOuterClass {
 
     /**
      * <pre>
-     * 总价
+     * 总价(分)
      * </pre>
      *
-     * <code>float price = 3;</code>
+     * <code>int64 price = 3;</code>
      * @return The price.
      */
-    float getPrice();
+    long getPrice();
 
     /**
      * <pre>
@@ -219,17 +219,17 @@ public final class ExternalTreatmentOuterClass {
     }
 
     public static final int PRICE_FIELD_NUMBER = 3;
-    private float price_ = 0F;
+    private long price_ = 0L;
     /**
      * <pre>
-     * 总价
+     * 总价(分)
      * </pre>
      *
-     * <code>float price = 3;</code>
+     * <code>int64 price = 3;</code>
      * @return The price.
      */
     @java.lang.Override
-    public float getPrice() {
+    public long getPrice() {
       return price_;
     }
 
@@ -314,8 +314,8 @@ public final class ExternalTreatmentOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, medicalAdvice_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
-        output.writeFloat(3, price_);
+      if (price_ != 0L) {
+        output.writeInt64(3, price_);
       }
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(4, items_.get(i));
@@ -339,9 +339,9 @@ public final class ExternalTreatmentOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, medicalAdvice_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+      if (price_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, price_);
+          .computeInt64Size(3, price_);
       }
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -372,9 +372,8 @@ public final class ExternalTreatmentOuterClass {
           != other.getMedicalRecordId()) return false;
       if (!getMedicalAdvice()
           .equals(other.getMedicalAdvice())) return false;
-      if (java.lang.Float.floatToIntBits(getPrice())
-          != java.lang.Float.floatToIntBits(
-              other.getPrice())) return false;
+      if (getPrice()
+          != other.getPrice()) return false;
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -397,7 +396,7 @@ public final class ExternalTreatmentOuterClass {
       hash = (37 * hash) + MEDICAL_ADVICE_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalAdvice().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPrice());
       if (getItemsCount() > 0) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
@@ -537,7 +536,7 @@ public final class ExternalTreatmentOuterClass {
         id_ = 0L;
         medicalRecordId_ = 0L;
         medicalAdvice_ = "";
-        price_ = 0F;
+        price_ = 0L;
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
         } else {
@@ -660,7 +659,7 @@ public final class ExternalTreatmentOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getPrice() != 0F) {
+        if (other.getPrice() != 0L) {
           setPrice(other.getPrice());
         }
         if (itemsBuilder_ == null) {
@@ -725,11 +724,11 @@ public final class ExternalTreatmentOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 18
-              case 29: {
-                price_ = input.readFloat();
+              case 24: {
+                price_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 29
+              } // case 24
               case 34: {
                 zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanRequest m =
                     input.readMessage(
@@ -933,29 +932,29 @@ public final class ExternalTreatmentOuterClass {
         return this;
       }
 
-      private float price_ ;
+      private long price_ ;
       /**
        * <pre>
-       * 总价
+       * 总价(分)
        * </pre>
        *
-       * <code>float price = 3;</code>
+       * <code>int64 price = 3;</code>
        * @return The price.
        */
       @java.lang.Override
-      public float getPrice() {
+      public long getPrice() {
         return price_;
       }
       /**
        * <pre>
-       * 总价
+       * 总价(分)
        * </pre>
        *
-       * <code>float price = 3;</code>
+       * <code>int64 price = 3;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setPrice(float value) {
+      public Builder setPrice(long value) {
 
         price_ = value;
         bitField0_ |= 0x00000008;
@@ -964,15 +963,15 @@ public final class ExternalTreatmentOuterClass {
       }
       /**
        * <pre>
-       * 总价
+       * 总价(分)
        * </pre>
        *
-       * <code>float price = 3;</code>
+       * <code>int64 price = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        price_ = 0F;
+        price_ = 0L;
         onChanged();
         return this;
       }
@@ -2544,13 +2543,13 @@ public final class ExternalTreatmentOuterClass {
 
     /**
      * <pre>
-     * 总价
+     * 总价(分)
      * </pre>
      *
-     * <code>float price = 4;</code>
+     * <code>int64 price = 4;</code>
      * @return The price.
      */
-    float getPrice();
+    long getPrice();
 
     /**
      * <pre>
@@ -2687,17 +2686,17 @@ public final class ExternalTreatmentOuterClass {
     }
 
     public static final int PRICE_FIELD_NUMBER = 4;
-    private float price_ = 0F;
+    private long price_ = 0L;
     /**
      * <pre>
-     * 总价
+     * 总价(分)
      * </pre>
      *
-     * <code>float price = 4;</code>
+     * <code>int64 price = 4;</code>
      * @return The price.
      */
     @java.lang.Override
-    public float getPrice() {
+    public long getPrice() {
       return price_;
     }
 
@@ -2771,8 +2770,8 @@ public final class ExternalTreatmentOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, medicalAdvice_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
-        output.writeFloat(4, price_);
+      if (price_ != 0L) {
+        output.writeInt64(4, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, createTime_);
@@ -2797,9 +2796,9 @@ public final class ExternalTreatmentOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, medicalAdvice_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+      if (price_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(4, price_);
+          .computeInt64Size(4, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, createTime_);
@@ -2825,9 +2824,8 @@ public final class ExternalTreatmentOuterClass {
           != other.getMedicalRecordId()) return false;
       if (!getMedicalAdvice()
           .equals(other.getMedicalAdvice())) return false;
-      if (java.lang.Float.floatToIntBits(getPrice())
-          != java.lang.Float.floatToIntBits(
-              other.getPrice())) return false;
+      if (getPrice()
+          != other.getPrice()) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -2850,7 +2848,7 @@ public final class ExternalTreatmentOuterClass {
       hash = (37 * hash) + MEDICAL_ADVICE_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalAdvice().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPrice());
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
@@ -2992,7 +2990,7 @@ public final class ExternalTreatmentOuterClass {
         id_ = 0L;
         medicalRecordId_ = 0L;
         medicalAdvice_ = "";
-        price_ = 0F;
+        price_ = 0L;
         createTime_ = "";
         return this;
       }
@@ -3099,7 +3097,7 @@ public final class ExternalTreatmentOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getPrice() != 0F) {
+        if (other.getPrice() != 0L) {
           setPrice(other.getPrice());
         }
         if (!other.getCreateTime().isEmpty()) {
@@ -3148,11 +3146,11 @@ public final class ExternalTreatmentOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 37: {
-                price_ = input.readFloat();
+              case 32: {
+                price_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 37
+              } // case 32
               case 42: {
                 createTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
@@ -3343,29 +3341,29 @@ public final class ExternalTreatmentOuterClass {
         return this;
       }
 
-      private float price_ ;
+      private long price_ ;
       /**
        * <pre>
-       * 总价
+       * 总价(分)
        * </pre>
        *
-       * <code>float price = 4;</code>
+       * <code>int64 price = 4;</code>
        * @return The price.
        */
       @java.lang.Override
-      public float getPrice() {
+      public long getPrice() {
         return price_;
       }
       /**
        * <pre>
-       * 总价
+       * 总价(分)
        * </pre>
        *
-       * <code>float price = 4;</code>
+       * <code>int64 price = 4;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setPrice(float value) {
+      public Builder setPrice(long value) {
 
         price_ = value;
         bitField0_ |= 0x00000008;
@@ -3374,15 +3372,15 @@ public final class ExternalTreatmentOuterClass {
       }
       /**
        * <pre>
-       * 总价
+       * 总价(分)
        * </pre>
        *
-       * <code>float price = 4;</code>
+       * <code>int64 price = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        price_ = 0F;
+        price_ = 0L;
         onChanged();
         return this;
       }
@@ -7198,7 +7196,7 @@ public final class ExternalTreatmentOuterClass {
       "otations.proto\032\027validate/validate.proto\"" +
       "\261\001\n\033ExternalTreatmentPlanDetail\022\n\n\002id\030\001 " +
       "\001(\003\022\031\n\021medical_record_id\030\005 \001(\003\022\026\n\016medica" +
-      "l_advice\030\002 \001(\t\022\r\n\005price\030\003 \001(\002\022D\n\005items\030\004" +
+      "l_advice\030\002 \001(\t\022\r\n\005price\030\003 \001(\003\022D\n\005items\030\004" +
       " \003(\01325.zeus.external_treatment.ExternalT" +
       "reatmentPlanRequest\"\262\001\n\034ExternalTreatmen" +
       "tPlanRequest\022U\n\032external_treatment_proje" +
@@ -7207,7 +7205,7 @@ public final class ExternalTreatmentOuterClass {
       ".zeus.external_treatment.ProjectMaterial" +
       "\"z\n\025ExternalTreatmentPlan\022\n\n\002id\030\001 \001(\003\022\031\n" +
       "\021medical_record_id\030\002 \001(\003\022\026\n\016medical_advi" +
-      "ce\030\003 \001(\t\022\r\n\005price\030\004 \001(\002\022\023\n\013create_time\030\005" +
+      "ce\030\003 \001(\t\022\r\n\005price\030\004 \001(\003\022\023\n\013create_time\030\005" +
       " \001(\t\"\252\001\n\030ExternalTreatmentProject\022\n\n\002id\030" +
       "\001 \001(\003\022\"\n\032external_treatment_plan_id\030\002 \001(" +
       "\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004t" +
