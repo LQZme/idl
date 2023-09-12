@@ -115,6 +115,33 @@ public final class MedicalRecordOuterClass {
      * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      */
     apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
+
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return Whether the patient field is set.
+     */
+    boolean hasPatient();
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return The patient.
+     */
+    apollo.patient.PatientOuterClass.Patient getPatient();
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     */
+    apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.medical_record.GetMedicalRecordResponse}
@@ -289,6 +316,44 @@ public final class MedicalRecordOuterClass {
       return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
 
+    public static final int PATIENT_FIELD_NUMBER = 4;
+    private apollo.patient.PatientOuterClass.Patient patient_;
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return Whether the patient field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatient() {
+      return patient_ != null;
+    }
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return The patient.
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.Patient getPatient() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    }
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -312,6 +377,9 @@ public final class MedicalRecordOuterClass {
       if (externalTreatmentMedicalAdvice_ != null) {
         output.writeMessage(3, getExternalTreatmentMedicalAdvice());
       }
+      if (patient_ != null) {
+        output.writeMessage(4, getPatient());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -332,6 +400,10 @@ public final class MedicalRecordOuterClass {
       if (externalTreatmentMedicalAdvice_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getExternalTreatmentMedicalAdvice());
+      }
+      if (patient_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getPatient());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -360,6 +432,11 @@ public final class MedicalRecordOuterClass {
         if (!getExternalTreatmentMedicalAdvice()
             .equals(other.getExternalTreatmentMedicalAdvice())) return false;
       }
+      if (hasPatient() != other.hasPatient()) return false;
+      if (hasPatient()) {
+        if (!getPatient()
+            .equals(other.getPatient())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -382,6 +459,10 @@ public final class MedicalRecordOuterClass {
       if (hasExternalTreatmentMedicalAdvice()) {
         hash = (37 * hash) + EXTERNAL_TREATMENT_MEDICAL_ADVICE_FIELD_NUMBER;
         hash = (53 * hash) + getExternalTreatmentMedicalAdvice().hashCode();
+      }
+      if (hasPatient()) {
+        hash = (37 * hash) + PATIENT_FIELD_NUMBER;
+        hash = (53 * hash) + getPatient().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -531,6 +612,11 @@ public final class MedicalRecordOuterClass {
           externalTreatmentMedicalAdviceBuilder_.dispose();
           externalTreatmentMedicalAdviceBuilder_ = null;
         }
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
         return this;
       }
 
@@ -586,6 +672,11 @@ public final class MedicalRecordOuterClass {
           result.externalTreatmentMedicalAdvice_ = externalTreatmentMedicalAdviceBuilder_ == null
               ? externalTreatmentMedicalAdvice_
               : externalTreatmentMedicalAdviceBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.patient_ = patientBuilder_ == null
+              ? patient_
+              : patientBuilder_.build();
         }
       }
 
@@ -665,6 +756,9 @@ public final class MedicalRecordOuterClass {
         if (other.hasExternalTreatmentMedicalAdvice()) {
           mergeExternalTreatmentMedicalAdvice(other.getExternalTreatmentMedicalAdvice());
         }
+        if (other.hasPatient()) {
+          mergePatient(other.getPatient());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -718,6 +812,13 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    getPatientFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1356,6 +1457,161 @@ public final class MedicalRecordOuterClass {
         }
         return externalTreatmentMedicalAdviceBuilder_;
       }
+
+      private apollo.patient.PatientOuterClass.Patient patient_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientBuilder_;
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       * @return Whether the patient field is set.
+       */
+      public boolean hasPatient() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       * @return The patient.
+       */
+      public apollo.patient.PatientOuterClass.Patient getPatient() {
+        if (patientBuilder_ == null) {
+          return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        } else {
+          return patientBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder setPatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          patient_ = value;
+        } else {
+          patientBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder setPatient(
+          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
+        if (patientBuilder_ == null) {
+          patient_ = builderForValue.build();
+        } else {
+          patientBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder mergePatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            patient_ != null &&
+            patient_ != apollo.patient.PatientOuterClass.Patient.getDefaultInstance()) {
+            getPatientBuilder().mergeFrom(value);
+          } else {
+            patient_ = value;
+          }
+        } else {
+          patientBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder clearPatient() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public apollo.patient.PatientOuterClass.Patient.Builder getPatientBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getPatientFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+        if (patientBuilder_ != null) {
+          return patientBuilder_.getMessageOrBuilder();
+        } else {
+          return patient_ == null ?
+              apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        }
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
+          getPatientFieldBuilder() {
+        if (patientBuilder_ == null) {
+          patientBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
+                  getPatient(),
+                  getParentForChildren(),
+                  isClean());
+          patient_ = null;
+        }
+        return patientBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -1531,6 +1787,33 @@ public final class MedicalRecordOuterClass {
      * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4;</code>
      */
     apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
+
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 5;</code>
+     * @return Whether the patient field is set.
+     */
+    boolean hasPatient();
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 5;</code>
+     * @return The patient.
+     */
+    apollo.patient.PatientOuterClass.Patient getPatient();
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 5;</code>
+     */
+    apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.medical_record.UpdateMedicalRecordRequest}
@@ -1720,6 +2003,44 @@ public final class MedicalRecordOuterClass {
       return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
 
+    public static final int PATIENT_FIELD_NUMBER = 5;
+    private apollo.patient.PatientOuterClass.Patient patient_;
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 5;</code>
+     * @return Whether the patient field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatient() {
+      return patient_ != null;
+    }
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 5;</code>
+     * @return The patient.
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.Patient getPatient() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    }
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 5;</code>
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1746,6 +2067,9 @@ public final class MedicalRecordOuterClass {
       if (externalTreatmentMedicalAdvice_ != null) {
         output.writeMessage(4, getExternalTreatmentMedicalAdvice());
       }
+      if (patient_ != null) {
+        output.writeMessage(5, getPatient());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1770,6 +2094,10 @@ public final class MedicalRecordOuterClass {
       if (externalTreatmentMedicalAdvice_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getExternalTreatmentMedicalAdvice());
+      }
+      if (patient_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getPatient());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1800,6 +2128,11 @@ public final class MedicalRecordOuterClass {
         if (!getExternalTreatmentMedicalAdvice()
             .equals(other.getExternalTreatmentMedicalAdvice())) return false;
       }
+      if (hasPatient() != other.hasPatient()) return false;
+      if (hasPatient()) {
+        if (!getPatient()
+            .equals(other.getPatient())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1825,6 +2158,10 @@ public final class MedicalRecordOuterClass {
       if (hasExternalTreatmentMedicalAdvice()) {
         hash = (37 * hash) + EXTERNAL_TREATMENT_MEDICAL_ADVICE_FIELD_NUMBER;
         hash = (53 * hash) + getExternalTreatmentMedicalAdvice().hashCode();
+      }
+      if (hasPatient()) {
+        hash = (37 * hash) + PATIENT_FIELD_NUMBER;
+        hash = (53 * hash) + getPatient().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1975,6 +2312,11 @@ public final class MedicalRecordOuterClass {
           externalTreatmentMedicalAdviceBuilder_.dispose();
           externalTreatmentMedicalAdviceBuilder_ = null;
         }
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
         return this;
       }
 
@@ -2033,6 +2375,11 @@ public final class MedicalRecordOuterClass {
           result.externalTreatmentMedicalAdvice_ = externalTreatmentMedicalAdviceBuilder_ == null
               ? externalTreatmentMedicalAdvice_
               : externalTreatmentMedicalAdviceBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.patient_ = patientBuilder_ == null
+              ? patient_
+              : patientBuilder_.build();
         }
       }
 
@@ -2115,6 +2462,9 @@ public final class MedicalRecordOuterClass {
         if (other.hasExternalTreatmentMedicalAdvice()) {
           mergeExternalTreatmentMedicalAdvice(other.getExternalTreatmentMedicalAdvice());
         }
+        if (other.hasPatient()) {
+          mergePatient(other.getPatient());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2173,6 +2523,13 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                input.readMessage(
+                    getPatientFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2855,6 +3212,161 @@ public final class MedicalRecordOuterClass {
         }
         return externalTreatmentMedicalAdviceBuilder_;
       }
+
+      private apollo.patient.PatientOuterClass.Patient patient_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientBuilder_;
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       * @return Whether the patient field is set.
+       */
+      public boolean hasPatient() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       * @return The patient.
+       */
+      public apollo.patient.PatientOuterClass.Patient getPatient() {
+        if (patientBuilder_ == null) {
+          return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        } else {
+          return patientBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       */
+      public Builder setPatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          patient_ = value;
+        } else {
+          patientBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       */
+      public Builder setPatient(
+          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
+        if (patientBuilder_ == null) {
+          patient_ = builderForValue.build();
+        } else {
+          patientBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       */
+      public Builder mergePatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            patient_ != null &&
+            patient_ != apollo.patient.PatientOuterClass.Patient.getDefaultInstance()) {
+            getPatientBuilder().mergeFrom(value);
+          } else {
+            patient_ = value;
+          }
+        } else {
+          patientBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       */
+      public Builder clearPatient() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       */
+      public apollo.patient.PatientOuterClass.Patient.Builder getPatientBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return getPatientFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+        if (patientBuilder_ != null) {
+          return patientBuilder_.getMessageOrBuilder();
+        } else {
+          return patient_ == null ?
+              apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        }
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
+          getPatientFieldBuilder() {
+        if (patientBuilder_ == null) {
+          patientBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
+                  getPatient(),
+                  getParentForChildren(),
+                  isClean());
+          patient_ = null;
+        }
+        return patientBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -3020,6 +3532,33 @@ public final class MedicalRecordOuterClass {
      * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
      */
     apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
+
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return Whether the patient field is set.
+     */
+    boolean hasPatient();
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return The patient.
+     */
+    apollo.patient.PatientOuterClass.Patient getPatient();
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     */
+    apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.medical_record.UpdateMedicalRecordResponse}
@@ -3194,6 +3733,44 @@ public final class MedicalRecordOuterClass {
       return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
 
+    public static final int PATIENT_FIELD_NUMBER = 4;
+    private apollo.patient.PatientOuterClass.Patient patient_;
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return Whether the patient field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatient() {
+      return patient_ != null;
+    }
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     * @return The patient.
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.Patient getPatient() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    }
+    /**
+     * <pre>
+     * 患者信息
+     * </pre>
+     *
+     * <code>.apollo.patient.Patient patient = 4;</code>
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3217,6 +3794,9 @@ public final class MedicalRecordOuterClass {
       if (externalTreatmentMedicalAdvice_ != null) {
         output.writeMessage(3, getExternalTreatmentMedicalAdvice());
       }
+      if (patient_ != null) {
+        output.writeMessage(4, getPatient());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3237,6 +3817,10 @@ public final class MedicalRecordOuterClass {
       if (externalTreatmentMedicalAdvice_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getExternalTreatmentMedicalAdvice());
+      }
+      if (patient_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getPatient());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3265,6 +3849,11 @@ public final class MedicalRecordOuterClass {
         if (!getExternalTreatmentMedicalAdvice()
             .equals(other.getExternalTreatmentMedicalAdvice())) return false;
       }
+      if (hasPatient() != other.hasPatient()) return false;
+      if (hasPatient()) {
+        if (!getPatient()
+            .equals(other.getPatient())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3287,6 +3876,10 @@ public final class MedicalRecordOuterClass {
       if (hasExternalTreatmentMedicalAdvice()) {
         hash = (37 * hash) + EXTERNAL_TREATMENT_MEDICAL_ADVICE_FIELD_NUMBER;
         hash = (53 * hash) + getExternalTreatmentMedicalAdvice().hashCode();
+      }
+      if (hasPatient()) {
+        hash = (37 * hash) + PATIENT_FIELD_NUMBER;
+        hash = (53 * hash) + getPatient().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3436,6 +4029,11 @@ public final class MedicalRecordOuterClass {
           externalTreatmentMedicalAdviceBuilder_.dispose();
           externalTreatmentMedicalAdviceBuilder_ = null;
         }
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
         return this;
       }
 
@@ -3491,6 +4089,11 @@ public final class MedicalRecordOuterClass {
           result.externalTreatmentMedicalAdvice_ = externalTreatmentMedicalAdviceBuilder_ == null
               ? externalTreatmentMedicalAdvice_
               : externalTreatmentMedicalAdviceBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.patient_ = patientBuilder_ == null
+              ? patient_
+              : patientBuilder_.build();
         }
       }
 
@@ -3570,6 +4173,9 @@ public final class MedicalRecordOuterClass {
         if (other.hasExternalTreatmentMedicalAdvice()) {
           mergeExternalTreatmentMedicalAdvice(other.getExternalTreatmentMedicalAdvice());
         }
+        if (other.hasPatient()) {
+          mergePatient(other.getPatient());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3623,6 +4229,13 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    getPatientFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4261,6 +4874,161 @@ public final class MedicalRecordOuterClass {
         }
         return externalTreatmentMedicalAdviceBuilder_;
       }
+
+      private apollo.patient.PatientOuterClass.Patient patient_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientBuilder_;
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       * @return Whether the patient field is set.
+       */
+      public boolean hasPatient() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       * @return The patient.
+       */
+      public apollo.patient.PatientOuterClass.Patient getPatient() {
+        if (patientBuilder_ == null) {
+          return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        } else {
+          return patientBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder setPatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          patient_ = value;
+        } else {
+          patientBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder setPatient(
+          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
+        if (patientBuilder_ == null) {
+          patient_ = builderForValue.build();
+        } else {
+          patientBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder mergePatient(apollo.patient.PatientOuterClass.Patient value) {
+        if (patientBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            patient_ != null &&
+            patient_ != apollo.patient.PatientOuterClass.Patient.getDefaultInstance()) {
+            getPatientBuilder().mergeFrom(value);
+          } else {
+            patient_ = value;
+          }
+        } else {
+          patientBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public Builder clearPatient() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public apollo.patient.PatientOuterClass.Patient.Builder getPatientBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getPatientFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+        if (patientBuilder_ != null) {
+          return patientBuilder_.getMessageOrBuilder();
+        } else {
+          return patient_ == null ?
+              apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+        }
+      }
+      /**
+       * <pre>
+       * 患者信息
+       * </pre>
+       *
+       * <code>.apollo.patient.Patient patient = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
+          getPatientFieldBuilder() {
+        if (patientBuilder_ == null) {
+          patientBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
+                  getPatient(),
+                  getParentForChildren(),
+                  isClean());
+          patient_ = null;
+        }
+        return patientBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -4356,51 +5124,55 @@ public final class MedicalRecordOuterClass {
       "to\032*apollo/medical_record/medical_record" +
       ".proto\032Papollo/external_treatment_medica" +
       "l_advice/external_treatment_medical_advi" +
-      "ce.proto\"\235\002\n\030GetMedicalRecordResponse\022<\n" +
-      "\016medical_record\030\001 \001(\0132$.apollo.medical_r" +
-      "ecord.MedicalRecord\022H\n\rprescriptions\030\002 \003" +
-      "(\01321.apollo.prescription.PrescriptionBas" +
-      "icAndDrugInfo\022y\n!external_treatment_medi" +
-      "cal_advice\030\003 \001(\0132N.apollo.external_treat" +
-      "ment_medical_advice.ExternalTreatmentMed" +
-      "icalAdviceDetail\"\253\002\n\032UpdateMedicalRecord" +
-      "Request\022\n\n\002id\030\003 \001(\003\022<\n\016medical_record\030\001 " +
-      "\001(\0132$.apollo.medical_record.MedicalRecor" +
-      "d\022H\n\rprescriptions\030\002 \003(\01321.apollo.prescr" +
-      "iption.PrescriptionBasicAndDrugInfo\022y\n!e" +
-      "xternal_treatment_medical_advice\030\004 \001(\0132N" +
-      ".apollo.external_treatment_medical_advic" +
-      "e.ExternalTreatmentMedicalAdviceDetail\"\240" +
-      "\002\n\033UpdateMedicalRecordResponse\022<\n\016medica" +
-      "l_record\030\001 \001(\0132$.apollo.medical_record.M" +
-      "edicalRecord\022H\n\rprescriptions\030\002 \003(\01321.ap" +
-      "ollo.prescription.PrescriptionBasicAndDr" +
-      "ugInfo\022y\n!external_treatment_medical_adv" +
-      "ice\030\003 \001(\0132N.apollo.external_treatment_me" +
-      "dical_advice.ExternalTreatmentMedicalAdv" +
-      "iceDetail2\225\006\n\024MedicalRecordService\022\222\001\n\023C" +
-      "reateMedicalRecord\0221.apollo.medical_reco" +
-      "rd.CreateMedicalRecordRequest\032$.apollo.m" +
-      "edical_record.MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1" +
-      "/zeus/medical_record:\001*\022\240\001\n\024GetMedicalRe" +
-      "cordList\0222.apollo.medical_record.GetMedi" +
-      "calRecordListRequest\0323.apollo.medical_re" +
-      "cord.GetMedicalRecordListResponse\"\037\202\323\344\223\002" +
-      "\031\022\027/v1/zeus/medical_record\022\241\001\n\023UpdateMed" +
-      "icalRecord\022/.zeus.medical_record.UpdateM" +
-      "edicalRecordRequest\0320.zeus.medical_recor" +
-      "d.UpdateMedicalRecordResponse\"\'\202\323\344\223\002!\032\034/" +
-      "v1/zeus/medical_record/{id}:\001*\022\206\001\n\023Delet" +
-      "eMedicalRecord\0221.apollo.medical_record.D" +
-      "eleteMedicalRecordRequest\032\026.google.proto" +
-      "buf.Empty\"$\202\323\344\223\002\036*\034/v1/zeus/medical_reco" +
-      "rd/{id}\022\227\001\n\020GetMedicalRecord\022..apollo.me" +
-      "dical_record.GetMedicalRecordRequest\032-.z" +
-      "eus.medical_record.GetMedicalRecordRespo" +
-      "nse\"$\202\323\344\223\002\036\022\034/v1/zeus/medical_record/{id" +
-      "}Be\n\023zeus.medical_recordB\027MedicalRecordO" +
-      "uterClassZ5gitlab.yzygs.com/physician/id" +
-      "l/go/zeus/medical_recordb\006proto3"
+      "ce.proto\032\034apollo/patient/patient.proto\"\307" +
+      "\002\n\030GetMedicalRecordResponse\022<\n\016medical_r" +
+      "ecord\030\001 \001(\0132$.apollo.medical_record.Medi" +
+      "calRecord\022H\n\rprescriptions\030\002 \003(\01321.apoll" +
+      "o.prescription.PrescriptionBasicAndDrugI" +
+      "nfo\022y\n!external_treatment_medical_advice" +
+      "\030\003 \001(\0132N.apollo.external_treatment_medic" +
+      "al_advice.ExternalTreatmentMedicalAdvice" +
+      "Detail\022(\n\007patient\030\004 \001(\0132\027.apollo.patient" +
+      ".Patient\"\325\002\n\032UpdateMedicalRecordRequest\022" +
+      "\n\n\002id\030\003 \001(\003\022<\n\016medical_record\030\001 \001(\0132$.ap" +
+      "ollo.medical_record.MedicalRecord\022H\n\rpre" +
+      "scriptions\030\002 \003(\01321.apollo.prescription.P" +
+      "rescriptionBasicAndDrugInfo\022y\n!external_" +
+      "treatment_medical_advice\030\004 \001(\0132N.apollo." +
+      "external_treatment_medical_advice.Extern" +
+      "alTreatmentMedicalAdviceDetail\022(\n\007patien" +
+      "t\030\005 \001(\0132\027.apollo.patient.Patient\"\312\002\n\033Upd" +
+      "ateMedicalRecordResponse\022<\n\016medical_reco" +
+      "rd\030\001 \001(\0132$.apollo.medical_record.Medical" +
+      "Record\022H\n\rprescriptions\030\002 \003(\01321.apollo.p" +
+      "rescription.PrescriptionBasicAndDrugInfo" +
+      "\022y\n!external_treatment_medical_advice\030\003 " +
+      "\001(\0132N.apollo.external_treatment_medical_" +
+      "advice.ExternalTreatmentMedicalAdviceDet" +
+      "ail\022(\n\007patient\030\004 \001(\0132\027.apollo.patient.Pa" +
+      "tient2\225\006\n\024MedicalRecordService\022\222\001\n\023Creat" +
+      "eMedicalRecord\0221.apollo.medical_record.C" +
+      "reateMedicalRecordRequest\032$.apollo.medic" +
+      "al_record.MedicalRecord\"\"\202\323\344\223\002\034\"\027/v1/zeu" +
+      "s/medical_record:\001*\022\240\001\n\024GetMedicalRecord" +
+      "List\0222.apollo.medical_record.GetMedicalR" +
+      "ecordListRequest\0323.apollo.medical_record" +
+      ".GetMedicalRecordListResponse\"\037\202\323\344\223\002\031\022\027/" +
+      "v1/zeus/medical_record\022\241\001\n\023UpdateMedical" +
+      "Record\022/.zeus.medical_record.UpdateMedic" +
+      "alRecordRequest\0320.zeus.medical_record.Up" +
+      "dateMedicalRecordResponse\"\'\202\323\344\223\002!\032\034/v1/z" +
+      "eus/medical_record/{id}:\001*\022\206\001\n\023DeleteMed" +
+      "icalRecord\0221.apollo.medical_record.Delet" +
+      "eMedicalRecordRequest\032\026.google.protobuf." +
+      "Empty\"$\202\323\344\223\002\036*\034/v1/zeus/medical_record/{" +
+      "id}\022\227\001\n\020GetMedicalRecord\022..apollo.medica" +
+      "l_record.GetMedicalRecordRequest\032-.zeus." +
+      "medical_record.GetMedicalRecordResponse\"" +
+      "$\202\323\344\223\002\036\022\034/v1/zeus/medical_record/{id}Be\n" +
+      "\023zeus.medical_recordB\027MedicalRecordOuter" +
+      "ClassZ5gitlab.yzygs.com/physician/idl/go" +
+      "/zeus/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4410,25 +5182,26 @@ public final class MedicalRecordOuterClass {
           apollo.prescription.PrescriptionOuterClass.getDescriptor(),
           apollo.medical_record.MedicalRecordOuterClass.getDescriptor(),
           apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.getDescriptor(),
+          apollo.patient.PatientOuterClass.getDescriptor(),
         });
     internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_zeus_medical_record_GetMedicalRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor,
-        new java.lang.String[] { "MedicalRecord", "Prescriptions", "ExternalTreatmentMedicalAdvice", });
+        new java.lang.String[] { "MedicalRecord", "Prescriptions", "ExternalTreatmentMedicalAdvice", "Patient", });
     internal_static_zeus_medical_record_UpdateMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_zeus_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_UpdateMedicalRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecord", "Prescriptions", "ExternalTreatmentMedicalAdvice", });
+        new java.lang.String[] { "Id", "MedicalRecord", "Prescriptions", "ExternalTreatmentMedicalAdvice", "Patient", });
     internal_static_zeus_medical_record_UpdateMedicalRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_medical_record_UpdateMedicalRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_UpdateMedicalRecordResponse_descriptor,
-        new java.lang.String[] { "MedicalRecord", "Prescriptions", "ExternalTreatmentMedicalAdvice", });
+        new java.lang.String[] { "MedicalRecord", "Prescriptions", "ExternalTreatmentMedicalAdvice", "Patient", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
@@ -4439,6 +5212,7 @@ public final class MedicalRecordOuterClass {
     apollo.prescription.PrescriptionOuterClass.getDescriptor();
     apollo.medical_record.MedicalRecordOuterClass.getDescriptor();
     apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.getDescriptor();
+    apollo.patient.PatientOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

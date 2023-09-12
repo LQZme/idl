@@ -4903,6 +4903,10 @@
 									"$ref": "#/definitions/medical_recordMedicalRecord",
 									"title": "病历基础信息"
 								},
+								"patient": {
+									"$ref": "#/definitions/patientPatient",
+									"title": "患者信息"
+								},
 								"prescriptions": {
 									"items": {
 										"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
@@ -15512,6 +15516,10 @@
 					"$ref": "#/definitions/medical_recordMedicalRecord",
 					"title": "病历基础信息"
 				},
+				"patient": {
+					"$ref": "#/definitions/patientPatient",
+					"title": "患者信息"
+				},
 				"prescriptions": {
 					"items": {
 						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
@@ -15684,6 +15692,10 @@
 					"$ref": "#/definitions/medical_recordMedicalRecord",
 					"title": "病历基础信息"
 				},
+				"patient": {
+					"$ref": "#/definitions/patientPatient",
+					"title": "患者信息"
+				},
 				"prescriptions": {
 					"items": {
 						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
@@ -15693,6 +15705,53 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"patientPatient": {
+			"properties": {
+				"address": {
+					"title": "详细住址",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"district": {
+					"title": "所在地",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"idCard": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"occupation": {
+					"title": "职业",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				}
+			},
+			"title": "患者表",
 			"type": "object"
 		},
 		"prescriptionCenterDrugInfo": {

@@ -149,6 +149,35 @@ func (m *GetMedicalRecordResponse) validate(all bool) error {
 		}
 	}
 
+	if all {
+		switch v := interface{}(m.GetPatient()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetMedicalRecordResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetMedicalRecordResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetPatient()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetMedicalRecordResponseValidationError{
+				field:  "Patient",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return GetMedicalRecordResponseMultiError(errors)
 	}
@@ -345,6 +374,35 @@ func (m *UpdateMedicalRecordRequest) validate(all bool) error {
 		}
 	}
 
+	if all {
+		switch v := interface{}(m.GetPatient()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UpdateMedicalRecordRequestValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UpdateMedicalRecordRequestValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetPatient()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UpdateMedicalRecordRequestValidationError{
+				field:  "Patient",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return UpdateMedicalRecordRequestMultiError(errors)
 	}
@@ -533,6 +591,35 @@ func (m *UpdateMedicalRecordResponse) validate(all bool) error {
 		if err := v.Validate(); err != nil {
 			return UpdateMedicalRecordResponseValidationError{
 				field:  "ExternalTreatmentMedicalAdvice",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if all {
+		switch v := interface{}(m.GetPatient()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UpdateMedicalRecordResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UpdateMedicalRecordResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetPatient()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UpdateMedicalRecordResponseValidationError{
+				field:  "Patient",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
