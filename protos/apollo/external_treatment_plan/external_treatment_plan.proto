@@ -1,14 +1,13 @@
 syntax = "proto3";
 
-package apollo.external_treat;
+package apollo.external_treatment_plan;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treat";
-option java_package = "apollo.external_treat";
-option java_outer_classname = "ExternalTreatOuterClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_plan";
+option java_package = "apollo.external_treatment_plan";
+option java_outer_classname = "ExternalTreatmentPlanOuterClass";
 import "google/protobuf/empty.proto";
-import "google/api/annotations.proto";
 
-service ExternalTreatService {
+service ExternalTreatmentPlanService {
   // 创建/更新推拿外治方案
   rpc CreateUpdateMassagePlan(MassageTreat) returns(MassageTreat) {};
   // 创建/更新罐外治方案
@@ -16,14 +15,65 @@ service ExternalTreatService {
   // 创建/更新灸外治方案
   rpc CreateUpdateMoxibustionPlan(MoxibustionTreat) returns(MoxibustionTreat) {};
   // 获取方案详情
-  rpc Get(GetRequest) returns(GetResponse) {};
+  rpc Get(GetPlanRequest) returns(GetPlanResponse) {};
   // 获取方案列表
-  rpc List(ListRequest) returns(ListResponse) {};
+  rpc List(ListPlanRequest) returns(ListPlanResponse) {};
   // 删除外治方案
   rpc DeletePlan(DeletePlanRequest) returns(google.protobuf.Empty) {};
 }
 
-message ListRequest {
+// 外治方案配置
+service ExternalTreatmentPlanAllocationService {
+  // 创建更新外治方案配置
+  rpc CreateUpdate(CreateUpdatePlanAllocationRequest) returns(ExternalTreatmentPlanAllocation) {};
+  // 获取列表
+  rpc List(ListPlanAllocationRequest) returns(ListPlanAllocationResponse) {};
+  // 获取详情
+  rpc Get(GetPlanAllocationRequest) returns(ExternalTreatmentPlanAllocation) {};
+}
+
+message ExternalTreatmentPlanAllocation {
+  int64 id = 1;
+  string name = 2; // 项目名称
+  int64 type = 3; // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+  int64 price = 4; // 价格(分)
+  int64 duration = 5; // 时长(分钟)
+  string creator = 6; // 创建人
+  string create_time = 7; // 创建时间
+  int64 status = 8; // 状态 1启用 -1停用
+  string mechanism_id = 9; // 机构id
+}
+
+message CreateUpdatePlanAllocationRequest {
+  string name = 1; // 项目名称
+  int64 type = 2; // 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+  int64 price = 3; // 价格(分)
+  int64 duration = 4; // 时长(分钟)
+  int64 status = 5; // 状态 1启用 -1停用
+  string mechanism_id = 9; // 机构id
+}
+
+message ListPlanAllocationRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+  int64 id = 3;
+  string name = 4; // 项目名称
+  int64 type = 5;  // 分类
+  string creator = 6; // 创建人
+  int64 status = 7; // 状态 1启用 -1停用
+  string mechanism_id = 9; // 机构id
+}
+
+message ListPlanAllocationResponse {
+  int64 total = 1; // 总数
+  repeated ExternalTreatmentPlanAllocation items = 2; // 外治服务列表
+}
+
+message GetPlanAllocationRequest {
+  int64 id = 1;
+}
+
+message ListPlanRequest {
   int64 page = 1;
   int64 page_size = 2;
   string name = 3; // 项目名称
@@ -32,17 +82,17 @@ message ListRequest {
   string creator = 6; // 创建人
 }
 
-message ListResponse {
+message ListPlanResponse {
   int64 total = 1; // 总数
   repeated ExternalTreat items = 2; // 方案列表
 }
 
-message GetRequest {
+message GetPlanRequest {
   int64 id = 1;
 }
 
 // 操作列表只返回其一
-message GetResponse {
+message GetPlanResponse {
   ExternalTreat basis = 1; // 基础信息
   repeated MassageStep massage_steps = 2; // 推拿操作列表
   repeated PotStep pot_steps = 3; // 罐操作列表

@@ -1186,20 +1186,20 @@ var file_zeus_medical_record_medical_record_proto_goTypes = []interface{}{
 	(*UpdateMedicalRecordRequest)(nil),                     // 7: zeus.medical_record.UpdateMedicalRecordRequest
 	(*UpdateMedicalRecordResponse)(nil),                    // 8: zeus.medical_record.UpdateMedicalRecordResponse
 	(*prescription.PrescriptionBasicAndDrugInfo)(nil),      // 9: zeus.prescription.PrescriptionBasicAndDrugInfo
-	(*external_treatment.ExternalTreatmentPlanDetail)(nil), // 10: zeus.external_treatment.ExternalTreatmentPlanDetail
+	(*external_treatment.ExternalTreatmentPlanDetail)(nil), // 10: zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
 	(*emptypb.Empty)(nil),                                  // 11: google.protobuf.Empty
 }
 var file_zeus_medical_record_medical_record_proto_depIdxs = []int32{
 	6,  // 0: zeus.medical_record.GetMedicalRecordResponse.medical_record:type_name -> zeus.medical_record.MedicalRecord
 	9,  // 1: zeus.medical_record.GetMedicalRecordResponse.prescriptions:type_name -> zeus.prescription.PrescriptionBasicAndDrugInfo
-	10, // 2: zeus.medical_record.GetMedicalRecordResponse.external_treatment_plan:type_name -> zeus.external_treatment.ExternalTreatmentPlanDetail
+	10, // 2: zeus.medical_record.GetMedicalRecordResponse.external_treatment_plan:type_name -> zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
 	6,  // 3: zeus.medical_record.GetMedicalRecordListResponse.items:type_name -> zeus.medical_record.MedicalRecord
 	6,  // 4: zeus.medical_record.UpdateMedicalRecordRequest.medical_record:type_name -> zeus.medical_record.MedicalRecord
 	9,  // 5: zeus.medical_record.UpdateMedicalRecordRequest.prescriptions:type_name -> zeus.prescription.PrescriptionBasicAndDrugInfo
-	10, // 6: zeus.medical_record.UpdateMedicalRecordRequest.external_treatment_plan:type_name -> zeus.external_treatment.ExternalTreatmentPlanDetail
+	10, // 6: zeus.medical_record.UpdateMedicalRecordRequest.external_treatment_plan:type_name -> zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
 	6,  // 7: zeus.medical_record.UpdateMedicalRecordResponse.medical_record:type_name -> zeus.medical_record.MedicalRecord
 	9,  // 8: zeus.medical_record.UpdateMedicalRecordResponse.prescriptions:type_name -> zeus.prescription.PrescriptionBasicAndDrugInfo
-	10, // 9: zeus.medical_record.UpdateMedicalRecordResponse.external_treatment_plan:type_name -> zeus.external_treatment.ExternalTreatmentPlanDetail
+	10, // 9: zeus.medical_record.UpdateMedicalRecordResponse.external_treatment_plan:type_name -> zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
 	2,  // 10: zeus.medical_record.MedicalRecordService.CreateMedicalRecord:input_type -> zeus.medical_record.CreateMedicalRecordRequest
 	3,  // 11: zeus.medical_record.MedicalRecordService.GetMedicalRecordList:input_type -> zeus.medical_record.GetMedicalRecordListRequest
 	7,  // 12: zeus.medical_record.MedicalRecordService.UpdateMedicalRecord:input_type -> zeus.medical_record.UpdateMedicalRecordRequest

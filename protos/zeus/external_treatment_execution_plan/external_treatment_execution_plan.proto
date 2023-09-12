@@ -1,0 +1,45 @@
+syntax = "proto3";
+
+package zeus.external_treatment_execution_plan;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/external_treatment_execution_plan";
+option java_package = "zeus.external_treatment_execution_plan";
+option java_outer_classname = "ExternalTreatmentExecutionPlanOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
+
+service ExternalTreatmentOrderService {
+  // 创建外治订单
+  rpc Create(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
+    option (google.api.http) = {
+      post: "/v1/zeus/external_treatment_execution_plan"
+      body: "*"
+    };
+  };
+  // 获取详情
+  rpc Get(apollo.external_treatment_execution_plan.GetRequest) returns(apollo.external_treatment_execution_plan.OrderDetail) {
+    option (google.api.http) = {
+      get: "/v1/zeus/external_treatment_execution_plan/{id}"
+    };
+  };
+  // 获取列表
+  rpc List(apollo.external_treatment_execution_plan.ListRequest) returns(apollo.external_treatment_execution_plan.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/external_treatment_execution_plan"
+    };
+  };
+  // 执行某项目
+  rpc Exec(apollo.external_treatment_execution_plan.ExecRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/zeus/external_treatment_execution_plan/project/{project_id}"
+      body: "*"
+    };
+  };
+  // 获取打印时项目执行情况
+  rpc PrintSituation(apollo.external_treatment_execution_plan.PrintSituationRequest) returns(apollo.external_treatment_execution_plan.PrintSituationResponse) {
+    option (google.api.http) = {
+      get: "/v1/zeus/external_treatment_execution_plan/record/{record_id}"
+    };
+  };
+}

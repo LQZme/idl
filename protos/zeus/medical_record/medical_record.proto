@@ -7,10 +7,9 @@ option java_package = "zeus.medical_record";
 option java_outer_classname = "MedicalRecordOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "validate/validate.proto";
 import "apollo/prescription/prescription.proto";
 import "apollo/medical_record/medical_record.proto";
-import "apollo/external_treatment/external_treatment.proto";
+import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 
 service MedicalRecordService {
   // 新建病历
@@ -50,18 +49,18 @@ service MedicalRecordService {
 message GetMedicalRecordResponse {
   apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
   repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
-  apollo.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3; // 外治方案
+  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
 }
 
 message UpdateMedicalRecordRequest {
   int64 id = 3; // 病历id
   apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
   repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
-  apollo.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4; // 外治方案
+  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4; // 外治方案
 }
 
 message UpdateMedicalRecordResponse {
   apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
   repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处理后的处方列表(展示用)
-  apollo.external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3; // 外治方案
+  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
 }

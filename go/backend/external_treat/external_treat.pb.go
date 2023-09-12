@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.28.1
 // 	protoc        v4.23.4
-// source: backend/external_treat/external_treat.proto
+// source: backend/external_treatment_plan/external_treatment_plan.proto
 
 package external_treat
 
@@ -1206,44 +1206,44 @@ func file_backend_external_treat_external_treat_proto_rawDescGZIP() []byte {
 
 var file_backend_external_treat_external_treat_proto_msgTypes = make([]protoimpl.MessageInfo, 12)
 var file_backend_external_treat_external_treat_proto_goTypes = []interface{}{
-	(*ListRequest)(nil),       // 0: backend.external_treat.ListRequest
-	(*ListResponse)(nil),      // 1: backend.external_treat.ListResponse
-	(*GetRequest)(nil),        // 2: backend.external_treat.GetRequest
-	(*GetResponse)(nil),       // 3: backend.external_treat.GetResponse
-	(*ExternalTreat)(nil),     // 4: backend.external_treat.ExternalTreat
-	(*MassageStep)(nil),       // 5: backend.external_treat.MassageStep
-	(*PotStep)(nil),           // 6: backend.external_treat.PotStep
-	(*MoxibustionStep)(nil),   // 7: backend.external_treat.MoxibustionStep
-	(*MassageTreat)(nil),      // 8: backend.external_treat.MassageTreat
-	(*PotTreat)(nil),          // 9: backend.external_treat.PotTreat
-	(*MoxibustionTreat)(nil),  // 10: backend.external_treat.MoxibustionTreat
-	(*DeletePlanRequest)(nil), // 11: backend.external_treat.DeletePlanRequest
+	(*ListRequest)(nil),       // 0: backend.external_treatment_plan.ListRequest
+	(*ListResponse)(nil),      // 1: backend.external_treatment_plan.ListResponse
+	(*GetRequest)(nil),        // 2: backend.external_treatment_plan.GetRequest
+	(*GetResponse)(nil),       // 3: backend.external_treatment_plan.GetResponse
+	(*ExternalTreat)(nil),     // 4: backend.external_treatment_plan.ExternalTreat
+	(*MassageStep)(nil),       // 5: backend.external_treatment_plan.MassageStep
+	(*PotStep)(nil),           // 6: backend.external_treatment_plan.PotStep
+	(*MoxibustionStep)(nil),   // 7: backend.external_treatment_plan.MoxibustionStep
+	(*MassageTreat)(nil),      // 8: backend.external_treatment_plan.MassageTreat
+	(*PotTreat)(nil),          // 9: backend.external_treatment_plan.PotTreat
+	(*MoxibustionTreat)(nil),  // 10: backend.external_treatment_plan.MoxibustionTreat
+	(*DeletePlanRequest)(nil), // 11: backend.external_treatment_plan.DeletePlanRequest
 	(*emptypb.Empty)(nil),     // 12: google.protobuf.Empty
 }
 var file_backend_external_treat_external_treat_proto_depIdxs = []int32{
-	4,  // 0: backend.external_treat.ListResponse.items:type_name -> backend.external_treat.ExternalTreat
-	4,  // 1: backend.external_treat.GetResponse.basis:type_name -> backend.external_treat.ExternalTreat
-	5,  // 2: backend.external_treat.GetResponse.massage_steps:type_name -> backend.external_treat.MassageStep
-	6,  // 3: backend.external_treat.GetResponse.pot_steps:type_name -> backend.external_treat.PotStep
-	7,  // 4: backend.external_treat.GetResponse.moxibustion_steps:type_name -> backend.external_treat.MoxibustionStep
-	4,  // 5: backend.external_treat.MassageTreat.basic:type_name -> backend.external_treat.ExternalTreat
-	5,  // 6: backend.external_treat.MassageTreat.steps:type_name -> backend.external_treat.MassageStep
-	4,  // 7: backend.external_treat.PotTreat.basic:type_name -> backend.external_treat.ExternalTreat
-	6,  // 8: backend.external_treat.PotTreat.steps:type_name -> backend.external_treat.PotStep
-	4,  // 9: backend.external_treat.MoxibustionTreat.basic:type_name -> backend.external_treat.ExternalTreat
-	7,  // 10: backend.external_treat.MoxibustionTreat.steps:type_name -> backend.external_treat.MoxibustionStep
-	8,  // 11: backend.external_treat.ExternalTreatService.CreateUpdateMassagePlan:input_type -> backend.external_treat.MassageTreat
-	9,  // 12: backend.external_treat.ExternalTreatService.CreateUpdatePotPlan:input_type -> backend.external_treat.PotTreat
-	10, // 13: backend.external_treat.ExternalTreatService.CreateUpdateMoxibustionPlan:input_type -> backend.external_treat.MoxibustionTreat
-	2,  // 14: backend.external_treat.ExternalTreatService.Get:input_type -> backend.external_treat.GetRequest
-	0,  // 15: backend.external_treat.ExternalTreatService.List:input_type -> backend.external_treat.ListRequest
-	11, // 16: backend.external_treat.ExternalTreatService.DeletePlan:input_type -> backend.external_treat.DeletePlanRequest
-	8,  // 17: backend.external_treat.ExternalTreatService.CreateUpdateMassagePlan:output_type -> backend.external_treat.MassageTreat
-	9,  // 18: backend.external_treat.ExternalTreatService.CreateUpdatePotPlan:output_type -> backend.external_treat.PotTreat
-	10, // 19: backend.external_treat.ExternalTreatService.CreateUpdateMoxibustionPlan:output_type -> backend.external_treat.MoxibustionTreat
-	3,  // 20: backend.external_treat.ExternalTreatService.Get:output_type -> backend.external_treat.GetResponse
-	1,  // 21: backend.external_treat.ExternalTreatService.List:output_type -> backend.external_treat.ListResponse
-	12, // 22: backend.external_treat.ExternalTreatService.DeletePlan:output_type -> google.protobuf.Empty
+	4,  // 0: backend.external_treatment_plan.ListResponse.items:type_name -> backend.external_treatment_plan.ExternalTreat
+	4,  // 1: backend.external_treatment_plan.GetResponse.basis:type_name -> backend.external_treatment_plan.ExternalTreat
+	5,  // 2: backend.external_treatment_plan.GetResponse.massage_steps:type_name -> backend.external_treatment_plan.MassageStep
+	6,  // 3: backend.external_treatment_plan.GetResponse.pot_steps:type_name -> backend.external_treatment_plan.PotStep
+	7,  // 4: backend.external_treatment_plan.GetResponse.moxibustion_steps:type_name -> backend.external_treatment_plan.MoxibustionStep
+	4,  // 5: backend.external_treatment_plan.MassageTreat.basic:type_name -> backend.external_treatment_plan.ExternalTreat
+	5,  // 6: backend.external_treatment_plan.MassageTreat.steps:type_name -> backend.external_treatment_plan.MassageStep
+	4,  // 7: backend.external_treatment_plan.PotTreat.basic:type_name -> backend.external_treatment_plan.ExternalTreat
+	6,  // 8: backend.external_treatment_plan.PotTreat.steps:type_name -> backend.external_treatment_plan.PotStep
+	4,  // 9: backend.external_treatment_plan.MoxibustionTreat.basic:type_name -> backend.external_treatment_plan.ExternalTreat
+	7,  // 10: backend.external_treatment_plan.MoxibustionTreat.steps:type_name -> backend.external_treatment_plan.MoxibustionStep
+	8,  // 11: backend.external_treatment_plan.ExternalTreatService.CreateUpdateMassagePlan:input_type -> backend.external_treatment_plan.MassageTreat
+	9,  // 12: backend.external_treatment_plan.ExternalTreatService.CreateUpdatePotPlan:input_type -> backend.external_treatment_plan.PotTreat
+	10, // 13: backend.external_treatment_plan.ExternalTreatService.CreateUpdateMoxibustionPlan:input_type -> backend.external_treatment_plan.MoxibustionTreat
+	2,  // 14: backend.external_treatment_plan.ExternalTreatService.Get:input_type -> backend.external_treatment_plan.GetRequest
+	0,  // 15: backend.external_treatment_plan.ExternalTreatService.List:input_type -> backend.external_treatment_plan.ListRequest
+	11, // 16: backend.external_treatment_plan.ExternalTreatService.DeletePlan:input_type -> backend.external_treatment_plan.DeletePlanRequest
+	8,  // 17: backend.external_treatment_plan.ExternalTreatService.CreateUpdateMassagePlan:output_type -> backend.external_treatment_plan.MassageTreat
+	9,  // 18: backend.external_treatment_plan.ExternalTreatService.CreateUpdatePotPlan:output_type -> backend.external_treatment_plan.PotTreat
+	10, // 19: backend.external_treatment_plan.ExternalTreatService.CreateUpdateMoxibustionPlan:output_type -> backend.external_treatment_plan.MoxibustionTreat
+	3,  // 20: backend.external_treatment_plan.ExternalTreatService.Get:output_type -> backend.external_treatment_plan.GetResponse
+	1,  // 21: backend.external_treatment_plan.ExternalTreatService.List:output_type -> backend.external_treatment_plan.ListResponse
+	12, // 22: backend.external_treatment_plan.ExternalTreatService.DeletePlan:output_type -> google.protobuf.Empty
 	17, // [17:23] is the sub-list for method output_type
 	11, // [11:17] is the sub-list for method input_type
 	11, // [11:11] is the sub-list for extension type_name

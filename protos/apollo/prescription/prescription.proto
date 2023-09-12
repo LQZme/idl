@@ -6,7 +6,6 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/prescription";
 option java_package = "apollo.prescription";
 option java_outer_classname = "PrescriptionOuterClass";
 import "google/protobuf/empty.proto";
-import "google/api/annotations.proto";
 
 service PrescriptionService {
   // 新建或更新处方

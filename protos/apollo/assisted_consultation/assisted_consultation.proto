@@ -6,7 +6,6 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/assisted_consultat
 option java_package = "apollo.assisted_consultation";
 option java_outer_classname = "AssistedConsultationOuterClass";
 import "google/protobuf/empty.proto";
-import "google/api/annotations.proto";
 import "validate/validate.proto";
 
 service AssistedConsultationService {

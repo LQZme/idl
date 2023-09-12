@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.28.1
 // 	protoc        v4.23.4
-// source: zeus/external_treatment_order/external_treatment_order.proto
+// source: zeus/external_treatment_execution_plan/external_treatment_execution_plan.proto
 
 package external_treatment_order
 
@@ -1279,38 +1279,38 @@ func file_zeus_external_treatment_order_external_treatment_order_proto_rawDescGZ
 
 var file_zeus_external_treatment_order_external_treatment_order_proto_msgTypes = make([]protoimpl.MessageInfo, 14)
 var file_zeus_external_treatment_order_external_treatment_order_proto_goTypes = []interface{}{
-	(*ExternalTreatmentOrder)(nil),        // 0: zeus.external_treatment_order.ExternalTreatmentOrder
-	(*ExternalTreatmentOrderProject)(nil), // 1: zeus.external_treatment_order.ExternalTreatmentOrderProject
-	(*ExternalTreatmentOrderRecord)(nil),  // 2: zeus.external_treatment_order.ExternalTreatmentOrderRecord
-	(*CreateRequest)(nil),                 // 3: zeus.external_treatment_order.CreateRequest
-	(*CreateRequestProjectItem)(nil),      // 4: zeus.external_treatment_order.CreateRequestProjectItem
-	(*GetRequest)(nil),                    // 5: zeus.external_treatment_order.GetRequest
-	(*OrderDetail)(nil),                   // 6: zeus.external_treatment_order.OrderDetail
-	(*ListRequest)(nil),                   // 7: zeus.external_treatment_order.ListRequest
-	(*ListResponse)(nil),                  // 8: zeus.external_treatment_order.ListResponse
-	(*ExecRequest)(nil),                   // 9: zeus.external_treatment_order.ExecRequest
-	(*PrintSituationRequest)(nil),         // 10: zeus.external_treatment_order.PrintSituationRequest
-	(*PrintSituationResponse)(nil),        // 11: zeus.external_treatment_order.PrintSituationResponse
-	(*ProjectExecDetail)(nil),             // 12: zeus.external_treatment_order.ProjectExecDetail
-	(*ExternalExecPrintInfo)(nil),         // 13: zeus.external_treatment_order.ExternalExecPrintInfo
+	(*ExternalTreatmentOrder)(nil),        // 0: zeus.external_treatment_execution_plan.ExternalTreatmentOrder
+	(*ExternalTreatmentOrderProject)(nil), // 1: zeus.external_treatment_execution_plan.ExternalTreatmentOrderProject
+	(*ExternalTreatmentOrderRecord)(nil),  // 2: zeus.external_treatment_execution_plan.ExternalTreatmentOrderRecord
+	(*CreateRequest)(nil),                 // 3: zeus.external_treatment_execution_plan.CreateRequest
+	(*CreateRequestProjectItem)(nil),      // 4: zeus.external_treatment_execution_plan.CreateRequestProjectItem
+	(*GetRequest)(nil),                    // 5: zeus.external_treatment_execution_plan.GetRequest
+	(*OrderDetail)(nil),                   // 6: zeus.external_treatment_execution_plan.OrderDetail
+	(*ListRequest)(nil),                   // 7: zeus.external_treatment_execution_plan.ListRequest
+	(*ListResponse)(nil),                  // 8: zeus.external_treatment_execution_plan.ListResponse
+	(*ExecRequest)(nil),                   // 9: zeus.external_treatment_execution_plan.ExecRequest
+	(*PrintSituationRequest)(nil),         // 10: zeus.external_treatment_execution_plan.PrintSituationRequest
+	(*PrintSituationResponse)(nil),        // 11: zeus.external_treatment_execution_plan.PrintSituationResponse
+	(*ProjectExecDetail)(nil),             // 12: zeus.external_treatment_execution_plan.ProjectExecDetail
+	(*ExternalExecPrintInfo)(nil),         // 13: zeus.external_treatment_execution_plan.ExternalExecPrintInfo
 	(*emptypb.Empty)(nil),                 // 14: google.protobuf.Empty
 }
 var file_zeus_external_treatment_order_external_treatment_order_proto_depIdxs = []int32{
-	4,  // 0: zeus.external_treatment_order.CreateRequest.items:type_name -> zeus.external_treatment_order.CreateRequestProjectItem
-	0,  // 1: zeus.external_treatment_order.OrderDetail.basic:type_name -> zeus.external_treatment_order.ExternalTreatmentOrder
-	1,  // 2: zeus.external_treatment_order.OrderDetail.projects:type_name -> zeus.external_treatment_order.ExternalTreatmentOrderProject
-	6,  // 3: zeus.external_treatment_order.ListResponse.items:type_name -> zeus.external_treatment_order.OrderDetail
-	12, // 4: zeus.external_treatment_order.PrintSituationResponse.items:type_name -> zeus.external_treatment_order.ProjectExecDetail
-	3,  // 5: zeus.external_treatment_order.ExternalTreatmentOrderService.Create:input_type -> zeus.external_treatment_order.CreateRequest
-	5,  // 6: zeus.external_treatment_order.ExternalTreatmentOrderService.Get:input_type -> zeus.external_treatment_order.GetRequest
-	7,  // 7: zeus.external_treatment_order.ExternalTreatmentOrderService.List:input_type -> zeus.external_treatment_order.ListRequest
-	9,  // 8: zeus.external_treatment_order.ExternalTreatmentOrderService.Exec:input_type -> zeus.external_treatment_order.ExecRequest
-	10, // 9: zeus.external_treatment_order.ExternalTreatmentOrderService.PrintSituation:input_type -> zeus.external_treatment_order.PrintSituationRequest
-	0,  // 10: zeus.external_treatment_order.ExternalTreatmentOrderService.Create:output_type -> zeus.external_treatment_order.ExternalTreatmentOrder
-	6,  // 11: zeus.external_treatment_order.ExternalTreatmentOrderService.Get:output_type -> zeus.external_treatment_order.OrderDetail
-	8,  // 12: zeus.external_treatment_order.ExternalTreatmentOrderService.List:output_type -> zeus.external_treatment_order.ListResponse
-	14, // 13: zeus.external_treatment_order.ExternalTreatmentOrderService.Exec:output_type -> google.protobuf.Empty
-	11, // 14: zeus.external_treatment_order.ExternalTreatmentOrderService.PrintSituation:output_type -> zeus.external_treatment_order.PrintSituationResponse
+	4,  // 0: zeus.external_treatment_execution_plan.CreateRequest.items:type_name -> zeus.external_treatment_execution_plan.CreateRequestProjectItem
+	0,  // 1: zeus.external_treatment_execution_plan.OrderDetail.basic:type_name -> zeus.external_treatment_execution_plan.ExternalTreatmentOrder
+	1,  // 2: zeus.external_treatment_execution_plan.OrderDetail.projects:type_name -> zeus.external_treatment_execution_plan.ExternalTreatmentOrderProject
+	6,  // 3: zeus.external_treatment_execution_plan.ListResponse.items:type_name -> zeus.external_treatment_execution_plan.OrderDetail
+	12, // 4: zeus.external_treatment_execution_plan.PrintSituationResponse.items:type_name -> zeus.external_treatment_execution_plan.ProjectExecDetail
+	3,  // 5: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.Create:input_type -> zeus.external_treatment_execution_plan.CreateRequest
+	5,  // 6: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.Get:input_type -> zeus.external_treatment_execution_plan.GetRequest
+	7,  // 7: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.List:input_type -> zeus.external_treatment_execution_plan.ListRequest
+	9,  // 8: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.Exec:input_type -> zeus.external_treatment_execution_plan.ExecRequest
+	10, // 9: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.PrintSituation:input_type -> zeus.external_treatment_execution_plan.PrintSituationRequest
+	0,  // 10: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.Create:output_type -> zeus.external_treatment_execution_plan.ExternalTreatmentOrder
+	6,  // 11: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.Get:output_type -> zeus.external_treatment_execution_plan.OrderDetail
+	8,  // 12: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.List:output_type -> zeus.external_treatment_execution_plan.ListResponse
+	14, // 13: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.Exec:output_type -> google.protobuf.Empty
+	11, // 14: zeus.external_treatment_execution_plan.ExternalTreatmentOrderService.PrintSituation:output_type -> zeus.external_treatment_execution_plan.PrintSituationResponse
 	10, // [10:15] is the sub-list for method output_type
 	5,  // [5:10] is the sub-list for method input_type
 	5,  // [5:5] is the sub-list for extension type_name

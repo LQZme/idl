@@ -1,14 +1,13 @@
 syntax = "proto3";
 
-package apollo.external_treatment_order;
+package apollo.external_treatment_execution_plan;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_order";
-option java_package = "apollo.external_treatment_order";
-option java_outer_classname = "ExternalTreatmentOrderOuterClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_execution_plan";
+option java_package = "apollo.external_treatment_execution_plan";
+option java_outer_classname = "ExternalTreatmentExecutionPlanOuterClass";
 import "google/protobuf/empty.proto";
-import "google/api/annotations.proto";
 
-service ExternalTreatmentOrderService {
+service ExternalTreatmentExecutionPlanService {
   // 创建外治订单
   rpc Create(CreateRequest) returns(ExternalTreatmentOrder) {};
   // 获取详情

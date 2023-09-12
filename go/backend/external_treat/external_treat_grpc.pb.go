@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: backend/external_treat/external_treat.proto
+// source: backend/external_treatment_plan/external_treatment_plan.proto
 
 package external_treat
 
@@ -47,7 +47,7 @@ func NewExternalTreatServiceClient(cc grpc.ClientConnInterface) ExternalTreatSer
 
 func (c *externalTreatServiceClient) CreateUpdateMassagePlan(ctx context.Context, in *MassageTreat, opts ...grpc.CallOption) (*MassageTreat, error) {
 	out := new(MassageTreat)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateUpdateMassagePlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/backend.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -56,7 +56,7 @@ func (c *externalTreatServiceClient) CreateUpdateMassagePlan(ctx context.Context
 
 func (c *externalTreatServiceClient) CreateUpdatePotPlan(ctx context.Context, in *PotTreat, opts ...grpc.CallOption) (*PotTreat, error) {
 	out := new(PotTreat)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateUpdatePotPlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/backend.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -65,7 +65,7 @@ func (c *externalTreatServiceClient) CreateUpdatePotPlan(ctx context.Context, in
 
 func (c *externalTreatServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *MoxibustionTreat, opts ...grpc.CallOption) (*MoxibustionTreat, error) {
 	out := new(MoxibustionTreat)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/CreateUpdateMoxibustionPlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/backend.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -74,7 +74,7 @@ func (c *externalTreatServiceClient) CreateUpdateMoxibustionPlan(ctx context.Con
 
 func (c *externalTreatServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*GetResponse, error) {
 	out := new(GetResponse)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/backend.external_treatment_plan.ExternalTreatService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -83,7 +83,7 @@ func (c *externalTreatServiceClient) Get(ctx context.Context, in *GetRequest, op
 
 func (c *externalTreatServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/backend.external_treatment_plan.ExternalTreatService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -92,7 +92,7 @@ func (c *externalTreatServiceClient) List(ctx context.Context, in *ListRequest, 
 
 func (c *externalTreatServiceClient) DeletePlan(ctx context.Context, in *DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/backend.external_treat.ExternalTreatService/DeletePlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/backend.external_treatment_plan.ExternalTreatService/DeletePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -163,7 +163,7 @@ func _ExternalTreatService_CreateUpdateMassagePlan_Handler(srv interface{}, ctx 
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/CreateUpdateMassagePlan",
+		FullMethod: "/backend.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatServiceServer).CreateUpdateMassagePlan(ctx, req.(*MassageTreat))
@@ -181,7 +181,7 @@ func _ExternalTreatService_CreateUpdatePotPlan_Handler(srv interface{}, ctx cont
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/CreateUpdatePotPlan",
+		FullMethod: "/backend.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatServiceServer).CreateUpdatePotPlan(ctx, req.(*PotTreat))
@@ -199,7 +199,7 @@ func _ExternalTreatService_CreateUpdateMoxibustionPlan_Handler(srv interface{}, 
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/CreateUpdateMoxibustionPlan",
+		FullMethod: "/backend.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*MoxibustionTreat))
@@ -217,7 +217,7 @@ func _ExternalTreatService_Get_Handler(srv interface{}, ctx context.Context, dec
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/Get",
+		FullMethod: "/backend.external_treatment_plan.ExternalTreatService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatServiceServer).Get(ctx, req.(*GetRequest))
@@ -235,7 +235,7 @@ func _ExternalTreatService_List_Handler(srv interface{}, ctx context.Context, de
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/List",
+		FullMethod: "/backend.external_treatment_plan.ExternalTreatService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatServiceServer).List(ctx, req.(*ListRequest))
@@ -253,7 +253,7 @@ func _ExternalTreatService_DeletePlan_Handler(srv interface{}, ctx context.Conte
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/backend.external_treat.ExternalTreatService/DeletePlan",
+		FullMethod: "/backend.external_treatment_plan.ExternalTreatService/DeletePlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatServiceServer).DeletePlan(ctx, req.(*DeletePlanRequest))
@@ -265,7 +265,7 @@ func _ExternalTreatService_DeletePlan_Handler(srv interface{}, ctx context.Conte
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var ExternalTreatService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "backend.external_treat.ExternalTreatService",
+	ServiceName: "backend.external_treatment_plan.ExternalTreatService",
 	HandlerType: (*ExternalTreatServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -294,5 +294,5 @@ var ExternalTreatService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "backend/external_treat/external_treat.proto",
+	Metadata: "backend/external_treatment_plan/external_treatment_plan.proto",
 }

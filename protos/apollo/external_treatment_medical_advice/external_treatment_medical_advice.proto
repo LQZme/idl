@@ -1,23 +1,22 @@
 syntax = "proto3";
 
-package apollo.external_treatment;
+package apollo.external_treatment_medical_advice;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment";
-option java_package = "apollo.external_treatment";
-option java_outer_classname = "ExternalTreatmentOuterClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_medical_advice";
+option java_package = "apollo.external_treatment_medical_advice";
+option java_outer_classname = "ExternalTreatmentMedicalAdviceOuterClass";
 import "google/protobuf/empty.proto";
-import "google/api/annotations.proto";
 
-service ExternalTreatmentService {
+service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
-  rpc CreateUpdate(ExternalTreatmentPlanDetail) returns(ExternalTreatmentPlanDetail) {};
+  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(ExternalTreatmentMedicalAdviceDetail) {};
   // 删除外治方案
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
   // 获取外治方案
-  rpc Get(GetRequest) returns(ExternalTreatmentPlanDetail) {};
+  rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {};
 }
 
-message ExternalTreatmentPlanDetail {
+message ExternalTreatmentMedicalAdviceDetail {
   int64 id = 1;
   int64 medical_record_id = 5; // 病历id
   string medical_advice = 2; // 医嘱事项
@@ -30,8 +29,8 @@ message ExternalTreatmentPlanRequest {
   repeated ProjectMaterial materials = 2; // 材料列表
 }
 
-// 外治方案表
-message ExternalTreatmentPlan {
+// 外治医嘱表
+message ExternalTreatmentMedicalAdvice {
   int64 id = 1;
   int64 medical_record_id = 2; // 病历id
   string medical_advice = 3; // 医嘱事项
@@ -42,7 +41,7 @@ message ExternalTreatmentPlan {
 // 外治项目表
 message ExternalTreatmentProject {
   int64 id = 1;
-  int64 external_treatment_plan_id = 2; // 外治方案id
+  int64 external_treatment_medical_advice_id = 2; // 外治医嘱id
   string project_id = 3; // 项目id
   string name = 4; // 项目名称
   string type = 5; // 项目类型

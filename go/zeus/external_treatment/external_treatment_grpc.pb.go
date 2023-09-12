@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: zeus/external_treatment/external_treatment.proto
+// source: zeus/external_treatment_medical_advice/external_treatment_medical_advice.proto
 
 package external_treatment
 
@@ -41,7 +41,7 @@ func NewExternalTreatmentServiceClient(cc grpc.ClientConnInterface) ExternalTrea
 
 func (c *externalTreatmentServiceClient) CreateUpdate(ctx context.Context, in *ExternalTreatmentPlanDetail, opts ...grpc.CallOption) (*ExternalTreatmentPlanDetail, error) {
 	out := new(ExternalTreatmentPlanDetail)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment.ExternalTreatmentService/CreateUpdate", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_medical_advice.ExternalTreatmentService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -50,7 +50,7 @@ func (c *externalTreatmentServiceClient) CreateUpdate(ctx context.Context, in *E
 
 func (c *externalTreatmentServiceClient) Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment.ExternalTreatmentService/Delete", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_medical_advice.ExternalTreatmentService/Delete", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -59,7 +59,7 @@ func (c *externalTreatmentServiceClient) Delete(ctx context.Context, in *DeleteR
 
 func (c *externalTreatmentServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanDetail, error) {
 	out := new(ExternalTreatmentPlanDetail)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment.ExternalTreatmentService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_medical_advice.ExternalTreatmentService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -116,7 +116,7 @@ func _ExternalTreatmentService_CreateUpdate_Handler(srv interface{}, ctx context
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment.ExternalTreatmentService/CreateUpdate",
+		FullMethod: "/zeus.external_treatment_medical_advice.ExternalTreatmentService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentServiceServer).CreateUpdate(ctx, req.(*ExternalTreatmentPlanDetail))
@@ -134,7 +134,7 @@ func _ExternalTreatmentService_Delete_Handler(srv interface{}, ctx context.Conte
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment.ExternalTreatmentService/Delete",
+		FullMethod: "/zeus.external_treatment_medical_advice.ExternalTreatmentService/Delete",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentServiceServer).Delete(ctx, req.(*DeleteRequest))
@@ -152,7 +152,7 @@ func _ExternalTreatmentService_Get_Handler(srv interface{}, ctx context.Context,
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment.ExternalTreatmentService/Get",
+		FullMethod: "/zeus.external_treatment_medical_advice.ExternalTreatmentService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentServiceServer).Get(ctx, req.(*GetRequest))
@@ -164,7 +164,7 @@ func _ExternalTreatmentService_Get_Handler(srv interface{}, ctx context.Context,
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var ExternalTreatmentService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.external_treatment.ExternalTreatmentService",
+	ServiceName: "zeus.external_treatment_medical_advice.ExternalTreatmentService",
 	HandlerType: (*ExternalTreatmentServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -181,5 +181,5 @@ var ExternalTreatmentService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "zeus/external_treatment/external_treatment.proto",
+	Metadata: "zeus/external_treatment_medical_advice/external_treatment_medical_advice.proto",
 }

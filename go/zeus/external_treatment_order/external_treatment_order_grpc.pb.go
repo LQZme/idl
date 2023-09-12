@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: zeus/external_treatment_order/external_treatment_order.proto
+// source: zeus/external_treatment_execution_plan/external_treatment_execution_plan.proto
 
 package external_treatment_order
 
@@ -45,7 +45,7 @@ func NewExternalTreatmentOrderServiceClient(cc grpc.ClientConnInterface) Externa
 
 func (c *externalTreatmentOrderServiceClient) Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*ExternalTreatmentOrder, error) {
 	out := new(ExternalTreatmentOrder)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/Create", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -54,7 +54,7 @@ func (c *externalTreatmentOrderServiceClient) Create(ctx context.Context, in *Cr
 
 func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*OrderDetail, error) {
 	out := new(OrderDetail)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -63,7 +63,7 @@ func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *GetRe
 
 func (c *externalTreatmentOrderServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -72,7 +72,7 @@ func (c *externalTreatmentOrderServiceClient) List(ctx context.Context, in *List
 
 func (c *externalTreatmentOrderServiceClient) Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/Exec", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Exec", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -81,7 +81,7 @@ func (c *externalTreatmentOrderServiceClient) Exec(ctx context.Context, in *Exec
 
 func (c *externalTreatmentOrderServiceClient) PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error) {
 	out := new(PrintSituationResponse)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/PrintSituation", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/PrintSituation", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -148,7 +148,7 @@ func _ExternalTreatmentOrderService_Create_Handler(srv interface{}, ctx context.
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/Create",
+		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentOrderServiceServer).Create(ctx, req.(*CreateRequest))
@@ -166,7 +166,7 @@ func _ExternalTreatmentOrderService_Get_Handler(srv interface{}, ctx context.Con
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/Get",
+		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentOrderServiceServer).Get(ctx, req.(*GetRequest))
@@ -184,7 +184,7 @@ func _ExternalTreatmentOrderService_List_Handler(srv interface{}, ctx context.Co
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/List",
+		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentOrderServiceServer).List(ctx, req.(*ListRequest))
@@ -202,7 +202,7 @@ func _ExternalTreatmentOrderService_Exec_Handler(srv interface{}, ctx context.Co
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/Exec",
+		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Exec",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentOrderServiceServer).Exec(ctx, req.(*ExecRequest))
@@ -220,7 +220,7 @@ func _ExternalTreatmentOrderService_PrintSituation_Handler(srv interface{}, ctx 
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/PrintSituation",
+		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/PrintSituation",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentOrderServiceServer).PrintSituation(ctx, req.(*PrintSituationRequest))
@@ -232,7 +232,7 @@ func _ExternalTreatmentOrderService_PrintSituation_Handler(srv interface{}, ctx 
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var ExternalTreatmentOrderService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.external_treatment_order.ExternalTreatmentOrderService",
+	ServiceName: "zeus.external_treatment_execution_plan.ExternalTreatmentOrderService",
 	HandlerType: (*ExternalTreatmentOrderServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -257,5 +257,5 @@ var ExternalTreatmentOrderService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "zeus/external_treatment_order/external_treatment_order.proto",
+	Metadata: "zeus/external_treatment_execution_plan/external_treatment_execution_plan.proto",
 }

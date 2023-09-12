@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.28.1
 // 	protoc        v4.23.4
-// source: zeus/external_treatment/external_treatment.proto
+// source: zeus/external_treatment_medical_advice/external_treatment_medical_advice.proto
 
 package external_treatment
 
@@ -659,25 +659,25 @@ func file_zeus_external_treatment_external_treatment_proto_rawDescGZIP() []byte 
 
 var file_zeus_external_treatment_external_treatment_proto_msgTypes = make([]protoimpl.MessageInfo, 7)
 var file_zeus_external_treatment_external_treatment_proto_goTypes = []interface{}{
-	(*ExternalTreatmentPlanDetail)(nil),  // 0: zeus.external_treatment.ExternalTreatmentPlanDetail
-	(*ExternalTreatmentPlanRequest)(nil), // 1: zeus.external_treatment.ExternalTreatmentPlanRequest
-	(*ExternalTreatmentPlan)(nil),        // 2: zeus.external_treatment.ExternalTreatmentPlan
-	(*ExternalTreatmentProject)(nil),     // 3: zeus.external_treatment.ExternalTreatmentProject
-	(*ProjectMaterial)(nil),              // 4: zeus.external_treatment.ProjectMaterial
-	(*DeleteRequest)(nil),                // 5: zeus.external_treatment.DeleteRequest
-	(*GetRequest)(nil),                   // 6: zeus.external_treatment.GetRequest
+	(*ExternalTreatmentPlanDetail)(nil),  // 0: zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
+	(*ExternalTreatmentPlanRequest)(nil), // 1: zeus.external_treatment_medical_advice.ExternalTreatmentPlanRequest
+	(*ExternalTreatmentPlan)(nil),        // 2: zeus.external_treatment_medical_advice.ExternalTreatmentPlan
+	(*ExternalTreatmentProject)(nil),     // 3: zeus.external_treatment_medical_advice.ExternalTreatmentProject
+	(*ProjectMaterial)(nil),              // 4: zeus.external_treatment_medical_advice.ProjectMaterial
+	(*DeleteRequest)(nil),                // 5: zeus.external_treatment_medical_advice.DeleteRequest
+	(*GetRequest)(nil),                   // 6: zeus.external_treatment_medical_advice.GetRequest
 	(*emptypb.Empty)(nil),                // 7: google.protobuf.Empty
 }
 var file_zeus_external_treatment_external_treatment_proto_depIdxs = []int32{
-	1, // 0: zeus.external_treatment.ExternalTreatmentPlanDetail.items:type_name -> zeus.external_treatment.ExternalTreatmentPlanRequest
-	3, // 1: zeus.external_treatment.ExternalTreatmentPlanRequest.external_treatment_project:type_name -> zeus.external_treatment.ExternalTreatmentProject
-	4, // 2: zeus.external_treatment.ExternalTreatmentPlanRequest.materials:type_name -> zeus.external_treatment.ProjectMaterial
-	0, // 3: zeus.external_treatment.ExternalTreatmentService.CreateUpdate:input_type -> zeus.external_treatment.ExternalTreatmentPlanDetail
-	5, // 4: zeus.external_treatment.ExternalTreatmentService.Delete:input_type -> zeus.external_treatment.DeleteRequest
-	6, // 5: zeus.external_treatment.ExternalTreatmentService.Get:input_type -> zeus.external_treatment.GetRequest
-	0, // 6: zeus.external_treatment.ExternalTreatmentService.CreateUpdate:output_type -> zeus.external_treatment.ExternalTreatmentPlanDetail
-	7, // 7: zeus.external_treatment.ExternalTreatmentService.Delete:output_type -> google.protobuf.Empty
-	0, // 8: zeus.external_treatment.ExternalTreatmentService.Get:output_type -> zeus.external_treatment.ExternalTreatmentPlanDetail
+	1, // 0: zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail.items:type_name -> zeus.external_treatment_medical_advice.ExternalTreatmentPlanRequest
+	3, // 1: zeus.external_treatment_medical_advice.ExternalTreatmentPlanRequest.external_treatment_project:type_name -> zeus.external_treatment_medical_advice.ExternalTreatmentProject
+	4, // 2: zeus.external_treatment_medical_advice.ExternalTreatmentPlanRequest.materials:type_name -> zeus.external_treatment_medical_advice.ProjectMaterial
+	0, // 3: zeus.external_treatment_medical_advice.ExternalTreatmentService.CreateUpdate:input_type -> zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
+	5, // 4: zeus.external_treatment_medical_advice.ExternalTreatmentService.Delete:input_type -> zeus.external_treatment_medical_advice.DeleteRequest
+	6, // 5: zeus.external_treatment_medical_advice.ExternalTreatmentService.Get:input_type -> zeus.external_treatment_medical_advice.GetRequest
+	0, // 6: zeus.external_treatment_medical_advice.ExternalTreatmentService.CreateUpdate:output_type -> zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
+	7, // 7: zeus.external_treatment_medical_advice.ExternalTreatmentService.Delete:output_type -> google.protobuf.Empty
+	0, // 8: zeus.external_treatment_medical_advice.ExternalTreatmentService.Get:output_type -> zeus.external_treatment_medical_advice.ExternalTreatmentPlanDetail
 	6, // [6:9] is the sub-list for method output_type
 	3, // [3:6] is the sub-list for method input_type
 	3, // [3:3] is the sub-list for extension type_name
