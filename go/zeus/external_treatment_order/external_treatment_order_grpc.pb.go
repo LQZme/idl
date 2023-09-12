@@ -8,6 +8,7 @@ package external_treatment_order
 
 import (
 	context "context"
+	external_treatment_order "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_order"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -24,15 +25,15 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentOrderServiceClient interface {
 	// 创建外治订单
-	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*ExternalTreatmentOrder, error)
+	Create(ctx context.Context, in *external_treatment_order.CreateRequest, opts ...grpc.CallOption) (*external_treatment_order.ExternalTreatmentOrder, error)
 	// 获取详情
-	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*OrderDetail, error)
+	Get(ctx context.Context, in *external_treatment_order.GetRequest, opts ...grpc.CallOption) (*external_treatment_order.OrderDetail, error)
 	// 获取列表
-	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *external_treatment_order.ListRequest, opts ...grpc.CallOption) (*external_treatment_order.ListResponse, error)
 	// 执行某项目
-	Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Exec(ctx context.Context, in *external_treatment_order.ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
-	PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error)
+	PrintSituation(ctx context.Context, in *external_treatment_order.PrintSituationRequest, opts ...grpc.CallOption) (*external_treatment_order.PrintSituationResponse, error)
 }
 
 type externalTreatmentOrderServiceClient struct {
@@ -43,8 +44,8 @@ func NewExternalTreatmentOrderServiceClient(cc grpc.ClientConnInterface) Externa
 	return &externalTreatmentOrderServiceClient{cc}
 }
 
-func (c *externalTreatmentOrderServiceClient) Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*ExternalTreatmentOrder, error) {
-	out := new(ExternalTreatmentOrder)
+func (c *externalTreatmentOrderServiceClient) Create(ctx context.Context, in *external_treatment_order.CreateRequest, opts ...grpc.CallOption) (*external_treatment_order.ExternalTreatmentOrder, error) {
+	out := new(external_treatment_order.ExternalTreatmentOrder)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -52,8 +53,8 @@ func (c *externalTreatmentOrderServiceClient) Create(ctx context.Context, in *Cr
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*OrderDetail, error) {
-	out := new(OrderDetail)
+func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *external_treatment_order.GetRequest, opts ...grpc.CallOption) (*external_treatment_order.OrderDetail, error) {
+	out := new(external_treatment_order.OrderDetail)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -61,8 +62,8 @@ func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *GetRe
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
+func (c *externalTreatmentOrderServiceClient) List(ctx context.Context, in *external_treatment_order.ListRequest, opts ...grpc.CallOption) (*external_treatment_order.ListResponse, error) {
+	out := new(external_treatment_order.ListResponse)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -70,7 +71,7 @@ func (c *externalTreatmentOrderServiceClient) List(ctx context.Context, in *List
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalTreatmentOrderServiceClient) Exec(ctx context.Context, in *external_treatment_order.ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/Exec", in, out, opts...)
 	if err != nil {
@@ -79,8 +80,8 @@ func (c *externalTreatmentOrderServiceClient) Exec(ctx context.Context, in *Exec
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error) {
-	out := new(PrintSituationResponse)
+func (c *externalTreatmentOrderServiceClient) PrintSituation(ctx context.Context, in *external_treatment_order.PrintSituationRequest, opts ...grpc.CallOption) (*external_treatment_order.PrintSituationResponse, error) {
+	out := new(external_treatment_order.PrintSituationResponse)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_order.ExternalTreatmentOrderService/PrintSituation", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -93,15 +94,15 @@ func (c *externalTreatmentOrderServiceClient) PrintSituation(ctx context.Context
 // for forward compatibility
 type ExternalTreatmentOrderServiceServer interface {
 	// 创建外治订单
-	Create(context.Context, *CreateRequest) (*ExternalTreatmentOrder, error)
+	Create(context.Context, *external_treatment_order.CreateRequest) (*external_treatment_order.ExternalTreatmentOrder, error)
 	// 获取详情
-	Get(context.Context, *GetRequest) (*OrderDetail, error)
+	Get(context.Context, *external_treatment_order.GetRequest) (*external_treatment_order.OrderDetail, error)
 	// 获取列表
-	List(context.Context, *ListRequest) (*ListResponse, error)
+	List(context.Context, *external_treatment_order.ListRequest) (*external_treatment_order.ListResponse, error)
 	// 执行某项目
-	Exec(context.Context, *ExecRequest) (*emptypb.Empty, error)
+	Exec(context.Context, *external_treatment_order.ExecRequest) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
-	PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error)
+	PrintSituation(context.Context, *external_treatment_order.PrintSituationRequest) (*external_treatment_order.PrintSituationResponse, error)
 	mustEmbedUnimplementedExternalTreatmentOrderServiceServer()
 }
 
@@ -109,19 +110,19 @@ type ExternalTreatmentOrderServiceServer interface {
 type UnimplementedExternalTreatmentOrderServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentOrderServiceServer) Create(context.Context, *CreateRequest) (*ExternalTreatmentOrder, error) {
+func (UnimplementedExternalTreatmentOrderServiceServer) Create(context.Context, *external_treatment_order.CreateRequest) (*external_treatment_order.ExternalTreatmentOrder, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) Get(context.Context, *GetRequest) (*OrderDetail, error) {
+func (UnimplementedExternalTreatmentOrderServiceServer) Get(context.Context, *external_treatment_order.GetRequest) (*external_treatment_order.OrderDetail, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
+func (UnimplementedExternalTreatmentOrderServiceServer) List(context.Context, *external_treatment_order.ListRequest) (*external_treatment_order.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) Exec(context.Context, *ExecRequest) (*emptypb.Empty, error) {
+func (UnimplementedExternalTreatmentOrderServiceServer) Exec(context.Context, *external_treatment_order.ExecRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Exec not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error) {
+func (UnimplementedExternalTreatmentOrderServiceServer) PrintSituation(context.Context, *external_treatment_order.PrintSituationRequest) (*external_treatment_order.PrintSituationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PrintSituation not implemented")
 }
 func (UnimplementedExternalTreatmentOrderServiceServer) mustEmbedUnimplementedExternalTreatmentOrderServiceServer() {
@@ -139,7 +140,7 @@ func RegisterExternalTreatmentOrderServiceServer(s grpc.ServiceRegistrar, srv Ex
 }
 
 func _ExternalTreatmentOrderService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateRequest)
+	in := new(external_treatment_order.CreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -151,13 +152,13 @@ func _ExternalTreatmentOrderService_Create_Handler(srv interface{}, ctx context.
 		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).Create(ctx, req.(*CreateRequest))
+		return srv.(ExternalTreatmentOrderServiceServer).Create(ctx, req.(*external_treatment_order.CreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentOrderService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetRequest)
+	in := new(external_treatment_order.GetRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -169,13 +170,13 @@ func _ExternalTreatmentOrderService_Get_Handler(srv interface{}, ctx context.Con
 		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).Get(ctx, req.(*GetRequest))
+		return srv.(ExternalTreatmentOrderServiceServer).Get(ctx, req.(*external_treatment_order.GetRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentOrderService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListRequest)
+	in := new(external_treatment_order.ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -187,13 +188,13 @@ func _ExternalTreatmentOrderService_List_Handler(srv interface{}, ctx context.Co
 		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).List(ctx, req.(*ListRequest))
+		return srv.(ExternalTreatmentOrderServiceServer).List(ctx, req.(*external_treatment_order.ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentOrderService_Exec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExecRequest)
+	in := new(external_treatment_order.ExecRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -205,13 +206,13 @@ func _ExternalTreatmentOrderService_Exec_Handler(srv interface{}, ctx context.Co
 		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/Exec",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).Exec(ctx, req.(*ExecRequest))
+		return srv.(ExternalTreatmentOrderServiceServer).Exec(ctx, req.(*external_treatment_order.ExecRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentOrderService_PrintSituation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(PrintSituationRequest)
+	in := new(external_treatment_order.PrintSituationRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -223,7 +224,7 @@ func _ExternalTreatmentOrderService_PrintSituation_Handler(srv interface{}, ctx 
 		FullMethod: "/zeus.external_treatment_order.ExternalTreatmentOrderService/PrintSituation",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).PrintSituation(ctx, req.(*PrintSituationRequest))
+		return srv.(ExternalTreatmentOrderServiceServer).PrintSituation(ctx, req.(*external_treatment_order.PrintSituationRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

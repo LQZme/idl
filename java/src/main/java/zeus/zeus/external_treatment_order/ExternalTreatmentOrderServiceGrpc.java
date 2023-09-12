@@ -15,29 +15,29 @@ public final class ExternalTreatmentOrderServiceGrpc {
   public static final String SERVICE_NAME = "zeus.external_treatment_order.ExternalTreatmentOrderService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest.class,
-      responseType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.class,
+      requestType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest.class,
+      responseType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getCreateMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getCreateMethod;
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> getCreateMethod;
     if ((getCreateMethod = ExternalTreatmentOrderServiceGrpc.getCreateMethod) == null) {
       synchronized (ExternalTreatmentOrderServiceGrpc.class) {
         if ((getCreateMethod = ExternalTreatmentOrderServiceGrpc.getCreateMethod) == null) {
           ExternalTreatmentOrderServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentOrderServiceMethodDescriptorSupplier("Create"))
               .build();
         }
@@ -46,29 +46,29 @@ public final class ExternalTreatmentOrderServiceGrpc {
     return getCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Get",
-      requestType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest.class,
-      responseType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.class,
+      requestType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest.class,
+      responseType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod;
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> getGetMethod;
     if ((getGetMethod = ExternalTreatmentOrderServiceGrpc.getGetMethod) == null) {
       synchronized (ExternalTreatmentOrderServiceGrpc.class) {
         if ((getGetMethod = ExternalTreatmentOrderServiceGrpc.getGetMethod) == null) {
           ExternalTreatmentOrderServiceGrpc.getGetMethod = getGetMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Get"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentOrderServiceMethodDescriptorSupplier("Get"))
               .build();
         }
@@ -77,29 +77,29 @@ public final class ExternalTreatmentOrderServiceGrpc {
     return getGetMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> getListMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest.class,
-      responseType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse.class,
+      requestType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest.class,
+      responseType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> getListMethod;
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> getListMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> getListMethod;
     if ((getListMethod = ExternalTreatmentOrderServiceGrpc.getListMethod) == null) {
       synchronized (ExternalTreatmentOrderServiceGrpc.class) {
         if ((getListMethod = ExternalTreatmentOrderServiceGrpc.getListMethod) == null) {
           ExternalTreatmentOrderServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentOrderServiceMethodDescriptorSupplier("List"))
               .build();
         }
@@ -108,27 +108,27 @@ public final class ExternalTreatmentOrderServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest,
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest,
       com.google.protobuf.Empty> getExecMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Exec",
-      requestType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest.class,
+      requestType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest,
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest,
       com.google.protobuf.Empty> getExecMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest, com.google.protobuf.Empty> getExecMethod;
+    io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest, com.google.protobuf.Empty> getExecMethod;
     if ((getExecMethod = ExternalTreatmentOrderServiceGrpc.getExecMethod) == null) {
       synchronized (ExternalTreatmentOrderServiceGrpc.class) {
         if ((getExecMethod = ExternalTreatmentOrderServiceGrpc.getExecMethod) == null) {
           ExternalTreatmentOrderServiceGrpc.getExecMethod = getExecMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Exec"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentOrderServiceMethodDescriptorSupplier("Exec"))
@@ -139,29 +139,29 @@ public final class ExternalTreatmentOrderServiceGrpc {
     return getExecMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> getPrintSituationMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> getPrintSituationMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "PrintSituation",
-      requestType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest.class,
-      responseType = zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse.class,
+      requestType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest.class,
+      responseType = apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest,
-      zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> getPrintSituationMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> getPrintSituationMethod;
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest,
+      apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> getPrintSituationMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> getPrintSituationMethod;
     if ((getPrintSituationMethod = ExternalTreatmentOrderServiceGrpc.getPrintSituationMethod) == null) {
       synchronized (ExternalTreatmentOrderServiceGrpc.class) {
         if ((getPrintSituationMethod = ExternalTreatmentOrderServiceGrpc.getPrintSituationMethod) == null) {
           ExternalTreatmentOrderServiceGrpc.getPrintSituationMethod = getPrintSituationMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest, zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest, apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PrintSituation"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse.getDefaultInstance()))
+                  apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentOrderServiceMethodDescriptorSupplier("PrintSituation"))
               .build();
         }
@@ -223,8 +223,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 创建外治订单
      * </pre>
      */
-    public void create(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> responseObserver) {
+    public void create(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
@@ -233,8 +233,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取详情
      * </pre>
      */
-    public void get(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> responseObserver) {
+    public void get(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMethod(), responseObserver);
     }
 
@@ -243,8 +243,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> responseObserver) {
+    public void list(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
 
@@ -253,7 +253,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 执行某项目
      * </pre>
      */
-    public void exec(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request,
+    public void exec(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExecMethod(), responseObserver);
     }
@@ -263,8 +263,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取打印时项目执行情况
      * </pre>
      */
-    public void printSituation(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> responseObserver) {
+    public void printSituation(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPrintSituationMethod(), responseObserver);
     }
 
@@ -274,36 +274,36 @@ public final class ExternalTreatmentOrderServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest,
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder>(
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest,
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder>(
                   this, METHODID_CREATE)))
           .addMethod(
             getGetMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>(
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest,
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>(
                   this, METHODID_GET)))
           .addMethod(
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest,
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse>(
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest,
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
             getExecMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest,
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXEC)))
           .addMethod(
             getPrintSituationMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest,
-                zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse>(
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest,
+                apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse>(
                   this, METHODID_PRINT_SITUATION)))
           .build();
     }
@@ -328,8 +328,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 创建外治订单
      * </pre>
      */
-    public void create(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> responseObserver) {
+    public void create(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -339,8 +339,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取详情
      * </pre>
      */
-    public void get(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> responseObserver) {
+    public void get(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
     }
@@ -350,8 +350,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> responseObserver) {
+    public void list(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -361,7 +361,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 执行某项目
      * </pre>
      */
-    public void exec(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request,
+    public void exec(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExecMethod(), getCallOptions()), request, responseObserver);
@@ -372,8 +372,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取打印时项目执行情况
      * </pre>
      */
-    public void printSituation(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> responseObserver) {
+    public void printSituation(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPrintSituationMethod(), getCallOptions()), request, responseObserver);
     }
@@ -398,7 +398,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 创建外治订单
      * </pre>
      */
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder create(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request) {
+    public apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder create(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -408,7 +408,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取详情
      * </pre>
      */
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail get(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request) {
+    public apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail get(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMethod(), getCallOptions(), request);
     }
@@ -418,7 +418,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse list(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request) {
+    public apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse list(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -428,7 +428,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 执行某项目
      * </pre>
      */
-    public com.google.protobuf.Empty exec(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request) {
+    public com.google.protobuf.Empty exec(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExecMethod(), getCallOptions(), request);
     }
@@ -438,7 +438,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取打印时项目执行情况
      * </pre>
      */
-    public zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse printSituation(zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request) {
+    public apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse printSituation(apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPrintSituationMethod(), getCallOptions(), request);
     }
@@ -463,8 +463,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 创建外治订单
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> create(
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder> create(
+        apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -474,8 +474,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取详情
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> get(
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail> get(
+        apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request);
     }
@@ -485,8 +485,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> list(
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse> list(
+        apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -497,7 +497,7 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> exec(
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request) {
+        apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExecMethod(), getCallOptions()), request);
     }
@@ -507,8 +507,8 @@ public final class ExternalTreatmentOrderServiceGrpc {
      * 获取打印时项目执行情况
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> printSituation(
-        zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse> printSituation(
+        apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPrintSituationMethod(), getCallOptions()), request);
     }
@@ -538,24 +538,24 @@ public final class ExternalTreatmentOrderServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE:
-          serviceImpl.create((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder>) responseObserver);
+          serviceImpl.create((apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.CreateRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExternalTreatmentOrder>) responseObserver);
           break;
         case METHODID_GET:
-          serviceImpl.get((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>) responseObserver);
+          serviceImpl.get((apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.GetRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.OrderDetail>) responseObserver);
           break;
         case METHODID_LIST:
-          serviceImpl.list((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse>) responseObserver);
+          serviceImpl.list((apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_EXEC:
-          serviceImpl.exec((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest) request,
+          serviceImpl.exec((apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.ExecRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_PRINT_SITUATION:
-          serviceImpl.printSituation((zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse>) responseObserver);
+          serviceImpl.printSituation((apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_order.ExternalTreatmentOrderOuterClass.PrintSituationResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

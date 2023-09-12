@@ -8,6 +8,7 @@ package external_treatment
 
 import (
 	context "context"
+	external_treatment "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -24,11 +25,9 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentServiceClient interface {
 	// 创建/更新外治方案
-	CreateUpdate(ctx context.Context, in *ExternalTreatmentPlanDetail, opts ...grpc.CallOption) (*ExternalTreatmentPlanDetail, error)
+	CreateUpdate(ctx context.Context, in *external_treatment.ExternalTreatmentPlanDetail, opts ...grpc.CallOption) (*external_treatment.ExternalTreatmentPlanDetail, error)
 	// 删除外治方案
-	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 获取外治方案
-	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanDetail, error)
+	Delete(ctx context.Context, in *external_treatment.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalTreatmentServiceClient struct {
@@ -39,8 +38,8 @@ func NewExternalTreatmentServiceClient(cc grpc.ClientConnInterface) ExternalTrea
 	return &externalTreatmentServiceClient{cc}
 }
 
-func (c *externalTreatmentServiceClient) CreateUpdate(ctx context.Context, in *ExternalTreatmentPlanDetail, opts ...grpc.CallOption) (*ExternalTreatmentPlanDetail, error) {
-	out := new(ExternalTreatmentPlanDetail)
+func (c *externalTreatmentServiceClient) CreateUpdate(ctx context.Context, in *external_treatment.ExternalTreatmentPlanDetail, opts ...grpc.CallOption) (*external_treatment.ExternalTreatmentPlanDetail, error) {
+	out := new(external_treatment.ExternalTreatmentPlanDetail)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment.ExternalTreatmentService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -48,18 +47,9 @@ func (c *externalTreatmentServiceClient) CreateUpdate(ctx context.Context, in *E
 	return out, nil
 }
 
-func (c *externalTreatmentServiceClient) Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalTreatmentServiceClient) Delete(ctx context.Context, in *external_treatment.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment.ExternalTreatmentService/Delete", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanDetail, error) {
-	out := new(ExternalTreatmentPlanDetail)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment.ExternalTreatmentService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -71,11 +61,9 @@ func (c *externalTreatmentServiceClient) Get(ctx context.Context, in *GetRequest
 // for forward compatibility
 type ExternalTreatmentServiceServer interface {
 	// 创建/更新外治方案
-	CreateUpdate(context.Context, *ExternalTreatmentPlanDetail) (*ExternalTreatmentPlanDetail, error)
+	CreateUpdate(context.Context, *external_treatment.ExternalTreatmentPlanDetail) (*external_treatment.ExternalTreatmentPlanDetail, error)
 	// 删除外治方案
-	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
-	// 获取外治方案
-	Get(context.Context, *GetRequest) (*ExternalTreatmentPlanDetail, error)
+	Delete(context.Context, *external_treatment.DeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentServiceServer()
 }
 
@@ -83,14 +71,11 @@ type ExternalTreatmentServiceServer interface {
 type UnimplementedExternalTreatmentServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentServiceServer) CreateUpdate(context.Context, *ExternalTreatmentPlanDetail) (*ExternalTreatmentPlanDetail, error) {
+func (UnimplementedExternalTreatmentServiceServer) CreateUpdate(context.Context, *external_treatment.ExternalTreatmentPlanDetail) (*external_treatment.ExternalTreatmentPlanDetail, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
-func (UnimplementedExternalTreatmentServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
+func (UnimplementedExternalTreatmentServiceServer) Delete(context.Context, *external_treatment.DeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
-}
-func (UnimplementedExternalTreatmentServiceServer) Get(context.Context, *GetRequest) (*ExternalTreatmentPlanDetail, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
 func (UnimplementedExternalTreatmentServiceServer) mustEmbedUnimplementedExternalTreatmentServiceServer() {
 }
@@ -107,7 +92,7 @@ func RegisterExternalTreatmentServiceServer(s grpc.ServiceRegistrar, srv Externa
 }
 
 func _ExternalTreatmentService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExternalTreatmentPlanDetail)
+	in := new(external_treatment.ExternalTreatmentPlanDetail)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -119,13 +104,13 @@ func _ExternalTreatmentService_CreateUpdate_Handler(srv interface{}, ctx context
 		FullMethod: "/zeus.external_treatment.ExternalTreatmentService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentServiceServer).CreateUpdate(ctx, req.(*ExternalTreatmentPlanDetail))
+		return srv.(ExternalTreatmentServiceServer).CreateUpdate(ctx, req.(*external_treatment.ExternalTreatmentPlanDetail))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DeleteRequest)
+	in := new(external_treatment.DeleteRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -137,25 +122,7 @@ func _ExternalTreatmentService_Delete_Handler(srv interface{}, ctx context.Conte
 		FullMethod: "/zeus.external_treatment.ExternalTreatmentService/Delete",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentServiceServer).Delete(ctx, req.(*DeleteRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentServiceServer).Get(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.external_treatment.ExternalTreatmentService/Get",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentServiceServer).Get(ctx, req.(*GetRequest))
+		return srv.(ExternalTreatmentServiceServer).Delete(ctx, req.(*external_treatment.DeleteRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -174,10 +141,6 @@ var ExternalTreatmentService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Delete",
 			Handler:    _ExternalTreatmentService_Delete_Handler,
-		},
-		{
-			MethodName: "Get",
-			Handler:    _ExternalTreatmentService_Get_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

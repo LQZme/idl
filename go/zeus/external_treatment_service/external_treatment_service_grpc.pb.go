@@ -8,6 +8,7 @@ package external_treatment_service
 
 import (
 	context "context"
+	external_treatment_service "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_service"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -23,11 +24,11 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentServiceServiceClient interface {
 	// 创建更新外治服务
-	CreateUpdate(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*ExternalTreatmentService, error)
+	CreateUpdate(ctx context.Context, in *external_treatment_service.CreateUpdateRequest, opts ...grpc.CallOption) (*external_treatment_service.ExternalTreatmentService, error)
 	// 获取列表
-	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *external_treatment_service.ListRequest, opts ...grpc.CallOption) (*external_treatment_service.ListResponse, error)
 	// 获取详情
-	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatmentService, error)
+	Get(ctx context.Context, in *external_treatment_service.GetRequest, opts ...grpc.CallOption) (*external_treatment_service.ExternalTreatmentService, error)
 }
 
 type externalTreatmentServiceServiceClient struct {
@@ -38,8 +39,8 @@ func NewExternalTreatmentServiceServiceClient(cc grpc.ClientConnInterface) Exter
 	return &externalTreatmentServiceServiceClient{cc}
 }
 
-func (c *externalTreatmentServiceServiceClient) CreateUpdate(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*ExternalTreatmentService, error) {
-	out := new(ExternalTreatmentService)
+func (c *externalTreatmentServiceServiceClient) CreateUpdate(ctx context.Context, in *external_treatment_service.CreateUpdateRequest, opts ...grpc.CallOption) (*external_treatment_service.ExternalTreatmentService, error) {
+	out := new(external_treatment_service.ExternalTreatmentService)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_service.ExternalTreatmentServiceService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -47,8 +48,8 @@ func (c *externalTreatmentServiceServiceClient) CreateUpdate(ctx context.Context
 	return out, nil
 }
 
-func (c *externalTreatmentServiceServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
+func (c *externalTreatmentServiceServiceClient) List(ctx context.Context, in *external_treatment_service.ListRequest, opts ...grpc.CallOption) (*external_treatment_service.ListResponse, error) {
+	out := new(external_treatment_service.ListResponse)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_service.ExternalTreatmentServiceService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -56,8 +57,8 @@ func (c *externalTreatmentServiceServiceClient) List(ctx context.Context, in *Li
 	return out, nil
 }
 
-func (c *externalTreatmentServiceServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatmentService, error) {
-	out := new(ExternalTreatmentService)
+func (c *externalTreatmentServiceServiceClient) Get(ctx context.Context, in *external_treatment_service.GetRequest, opts ...grpc.CallOption) (*external_treatment_service.ExternalTreatmentService, error) {
+	out := new(external_treatment_service.ExternalTreatmentService)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_service.ExternalTreatmentServiceService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -70,11 +71,11 @@ func (c *externalTreatmentServiceServiceClient) Get(ctx context.Context, in *Get
 // for forward compatibility
 type ExternalTreatmentServiceServiceServer interface {
 	// 创建更新外治服务
-	CreateUpdate(context.Context, *CreateUpdateRequest) (*ExternalTreatmentService, error)
+	CreateUpdate(context.Context, *external_treatment_service.CreateUpdateRequest) (*external_treatment_service.ExternalTreatmentService, error)
 	// 获取列表
-	List(context.Context, *ListRequest) (*ListResponse, error)
+	List(context.Context, *external_treatment_service.ListRequest) (*external_treatment_service.ListResponse, error)
 	// 获取详情
-	Get(context.Context, *GetRequest) (*ExternalTreatmentService, error)
+	Get(context.Context, *external_treatment_service.GetRequest) (*external_treatment_service.ExternalTreatmentService, error)
 	mustEmbedUnimplementedExternalTreatmentServiceServiceServer()
 }
 
@@ -82,13 +83,13 @@ type ExternalTreatmentServiceServiceServer interface {
 type UnimplementedExternalTreatmentServiceServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentServiceServiceServer) CreateUpdate(context.Context, *CreateUpdateRequest) (*ExternalTreatmentService, error) {
+func (UnimplementedExternalTreatmentServiceServiceServer) CreateUpdate(context.Context, *external_treatment_service.CreateUpdateRequest) (*external_treatment_service.ExternalTreatmentService, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
-func (UnimplementedExternalTreatmentServiceServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
+func (UnimplementedExternalTreatmentServiceServiceServer) List(context.Context, *external_treatment_service.ListRequest) (*external_treatment_service.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatmentServiceServiceServer) Get(context.Context, *GetRequest) (*ExternalTreatmentService, error) {
+func (UnimplementedExternalTreatmentServiceServiceServer) Get(context.Context, *external_treatment_service.GetRequest) (*external_treatment_service.ExternalTreatmentService, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
 func (UnimplementedExternalTreatmentServiceServiceServer) mustEmbedUnimplementedExternalTreatmentServiceServiceServer() {
@@ -106,7 +107,7 @@ func RegisterExternalTreatmentServiceServiceServer(s grpc.ServiceRegistrar, srv 
 }
 
 func _ExternalTreatmentServiceService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateUpdateRequest)
+	in := new(external_treatment_service.CreateUpdateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -118,13 +119,13 @@ func _ExternalTreatmentServiceService_CreateUpdate_Handler(srv interface{}, ctx 
 		FullMethod: "/zeus.external_treatment_service.ExternalTreatmentServiceService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentServiceServiceServer).CreateUpdate(ctx, req.(*CreateUpdateRequest))
+		return srv.(ExternalTreatmentServiceServiceServer).CreateUpdate(ctx, req.(*external_treatment_service.CreateUpdateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentServiceService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListRequest)
+	in := new(external_treatment_service.ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -136,13 +137,13 @@ func _ExternalTreatmentServiceService_List_Handler(srv interface{}, ctx context.
 		FullMethod: "/zeus.external_treatment_service.ExternalTreatmentServiceService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentServiceServiceServer).List(ctx, req.(*ListRequest))
+		return srv.(ExternalTreatmentServiceServiceServer).List(ctx, req.(*external_treatment_service.ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentServiceService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetRequest)
+	in := new(external_treatment_service.GetRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -154,7 +155,7 @@ func _ExternalTreatmentServiceService_Get_Handler(srv interface{}, ctx context.C
 		FullMethod: "/zeus.external_treatment_service.ExternalTreatmentServiceService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentServiceServiceServer).Get(ctx, req.(*GetRequest))
+		return srv.(ExternalTreatmentServiceServiceServer).Get(ctx, req.(*external_treatment_service.GetRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

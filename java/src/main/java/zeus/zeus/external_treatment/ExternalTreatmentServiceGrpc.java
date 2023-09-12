@@ -15,29 +15,29 @@ public final class ExternalTreatmentServiceGrpc {
   public static final String SERVICE_NAME = "zeus.external_treatment.ExternalTreatmentService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail,
-      zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getCreateUpdateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail,
+      apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getCreateUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateUpdate",
-      requestType = zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.class,
-      responseType = zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.class,
+      requestType = apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.class,
+      responseType = apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail,
-      zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getCreateUpdateMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getCreateUpdateMethod;
+  public static io.grpc.MethodDescriptor<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail,
+      apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getCreateUpdateMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getCreateUpdateMethod;
     if ((getCreateUpdateMethod = ExternalTreatmentServiceGrpc.getCreateUpdateMethod) == null) {
       synchronized (ExternalTreatmentServiceGrpc.class) {
         if ((getCreateUpdateMethod = ExternalTreatmentServiceGrpc.getCreateUpdateMethod) == null) {
           ExternalTreatmentServiceGrpc.getCreateUpdateMethod = getCreateUpdateMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail, apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()))
+                  apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()))
+                  apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentServiceMethodDescriptorSupplier("CreateUpdate"))
               .build();
         }
@@ -46,27 +46,27 @@ public final class ExternalTreatmentServiceGrpc {
     return getCreateUpdateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest,
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest,
       com.google.protobuf.Empty> getDeleteMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Delete",
-      requestType = zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest.class,
+      requestType = apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest,
+  public static io.grpc.MethodDescriptor<apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest,
       com.google.protobuf.Empty> getDeleteMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
+    io.grpc.MethodDescriptor<apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
     if ((getDeleteMethod = ExternalTreatmentServiceGrpc.getDeleteMethod) == null) {
       synchronized (ExternalTreatmentServiceGrpc.class) {
         if ((getDeleteMethod = ExternalTreatmentServiceGrpc.getDeleteMethod) == null) {
           ExternalTreatmentServiceGrpc.getDeleteMethod = getDeleteMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest.getDefaultInstance()))
+                  apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentServiceMethodDescriptorSupplier("Delete"))
@@ -75,37 +75,6 @@ public final class ExternalTreatmentServiceGrpc {
       }
     }
     return getDeleteMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest,
-      zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getGetMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Get",
-      requestType = zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest.class,
-      responseType = zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest,
-      zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getGetMethod() {
-    io.grpc.MethodDescriptor<zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> getGetMethod;
-    if ((getGetMethod = ExternalTreatmentServiceGrpc.getGetMethod) == null) {
-      synchronized (ExternalTreatmentServiceGrpc.class) {
-        if ((getGetMethod = ExternalTreatmentServiceGrpc.getGetMethod) == null) {
-          ExternalTreatmentServiceGrpc.getGetMethod = getGetMethod =
-              io.grpc.MethodDescriptor.<zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest, zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Get"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail.getDefaultInstance()))
-              .setSchemaDescriptor(new ExternalTreatmentServiceMethodDescriptorSupplier("Get"))
-              .build();
-        }
-      }
-    }
-    return getGetMethod;
   }
 
   /**
@@ -161,8 +130,8 @@ public final class ExternalTreatmentServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public void createUpdate(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> responseObserver) {
+    public void createUpdate(apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMethod(), responseObserver);
     }
 
@@ -171,19 +140,9 @@ public final class ExternalTreatmentServiceGrpc {
      * 删除外治方案
      * </pre>
      */
-    public void delete(zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request,
+    public void delete(apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取外治方案
-     * </pre>
-     */
-    public void get(zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -192,23 +151,16 @@ public final class ExternalTreatmentServiceGrpc {
             getCreateUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail,
-                zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>(
+                apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail,
+                apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>(
                   this, METHODID_CREATE_UPDATE)))
           .addMethod(
             getDeleteMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest,
+                apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_DELETE)))
-          .addMethod(
-            getGetMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest,
-                zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>(
-                  this, METHODID_GET)))
           .build();
     }
   }
@@ -232,8 +184,8 @@ public final class ExternalTreatmentServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public void createUpdate(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> responseObserver) {
+    public void createUpdate(apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -243,21 +195,10 @@ public final class ExternalTreatmentServiceGrpc {
      * 删除外治方案
      * </pre>
      */
-    public void delete(zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request,
+    public void delete(apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取外治方案
-     * </pre>
-     */
-    public void get(zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest request,
-        io.grpc.stub.StreamObserver<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -280,7 +221,7 @@ public final class ExternalTreatmentServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail createUpdate(zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request) {
+    public apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail createUpdate(apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdateMethod(), getCallOptions(), request);
     }
@@ -290,19 +231,9 @@ public final class ExternalTreatmentServiceGrpc {
      * 删除外治方案
      * </pre>
      */
-    public com.google.protobuf.Empty delete(zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request) {
+    public com.google.protobuf.Empty delete(apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDeleteMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 获取外治方案
-     * </pre>
-     */
-    public zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail get(zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetMethod(), getCallOptions(), request);
     }
   }
 
@@ -325,8 +256,8 @@ public final class ExternalTreatmentServiceGrpc {
      * 创建/更新外治方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> createUpdate(
-        zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> createUpdate(
+        apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request);
     }
@@ -337,26 +268,14 @@ public final class ExternalTreatmentServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(
-        zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request) {
+        apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     * 获取外治方案
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail> get(
-        zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetMethod(), getCallOptions()), request);
     }
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
   private static final int METHODID_DELETE = 1;
-  private static final int METHODID_GET = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -376,16 +295,12 @@ public final class ExternalTreatmentServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE_UPDATE:
-          serviceImpl.createUpdate((zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail) request,
-              (io.grpc.stub.StreamObserver<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>) responseObserver);
+          serviceImpl.createUpdate((apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>) responseObserver);
           break;
         case METHODID_DELETE:
-          serviceImpl.delete((zeus.external_treatment.ExternalTreatmentOuterClass.DeleteRequest) request,
+          serviceImpl.delete((apollo.external_treatment.ExternalTreatmentOuterClass.DeleteRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
-        case METHODID_GET:
-          serviceImpl.get((zeus.external_treatment.ExternalTreatmentOuterClass.GetRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.external_treatment.ExternalTreatmentOuterClass.ExternalTreatmentPlanDetail>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -450,7 +365,6 @@ public final class ExternalTreatmentServiceGrpc {
               .setSchemaDescriptor(new ExternalTreatmentServiceFileDescriptorSupplier())
               .addMethod(getCreateUpdateMethod())
               .addMethod(getDeleteMethod())
-              .addMethod(getGetMethod())
               .build();
         }
       }

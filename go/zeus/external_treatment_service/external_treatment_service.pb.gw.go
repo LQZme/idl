@@ -15,6 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
+	"gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_service"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -32,7 +33,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_ExternalTreatmentServiceService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentServiceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateUpdateRequest
+	var protoReq external_treatment_service.CreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -49,7 +50,7 @@ func request_ExternalTreatmentServiceService_CreateUpdate_0(ctx context.Context,
 }
 
 func local_request_ExternalTreatmentServiceService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentServiceServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateUpdateRequest
+	var protoReq external_treatment_service.CreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -70,7 +71,7 @@ var (
 )
 
 func request_ExternalTreatmentServiceService_List_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentServiceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq external_treatment_service.ListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -86,7 +87,7 @@ func request_ExternalTreatmentServiceService_List_0(ctx context.Context, marshal
 }
 
 func local_request_ExternalTreatmentServiceService_List_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentServiceServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq external_treatment_service.ListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -102,7 +103,7 @@ func local_request_ExternalTreatmentServiceService_List_0(ctx context.Context, m
 }
 
 func request_ExternalTreatmentServiceService_Get_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentServiceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetRequest
+	var protoReq external_treatment_service.GetRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -128,7 +129,7 @@ func request_ExternalTreatmentServiceService_Get_0(ctx context.Context, marshale
 }
 
 func local_request_ExternalTreatmentServiceService_Get_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentServiceServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetRequest
+	var protoReq external_treatment_service.GetRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -167,7 +168,7 @@ func RegisterExternalTreatmentServiceServiceHandlerServer(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/backend/external_treatment_service"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_service"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -192,7 +193,7 @@ func RegisterExternalTreatmentServiceServiceHandlerServer(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/List", runtime.WithHTTPPathPattern("/v1/backend/external_treatment_service"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/List", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_service"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -217,7 +218,7 @@ func RegisterExternalTreatmentServiceServiceHandlerServer(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/Get", runtime.WithHTTPPathPattern("/v1/backend/external_treatment_service/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/Get", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_service/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -281,7 +282,7 @@ func RegisterExternalTreatmentServiceServiceHandlerClient(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/backend/external_treatment_service"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_service"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -303,7 +304,7 @@ func RegisterExternalTreatmentServiceServiceHandlerClient(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/List", runtime.WithHTTPPathPattern("/v1/backend/external_treatment_service"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/List", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_service"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -325,7 +326,7 @@ func RegisterExternalTreatmentServiceServiceHandlerClient(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/Get", runtime.WithHTTPPathPattern("/v1/backend/external_treatment_service/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_service.ExternalTreatmentServiceService/Get", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_service/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -345,11 +346,11 @@ func RegisterExternalTreatmentServiceServiceHandlerClient(ctx context.Context, m
 }
 
 var (
-	pattern_ExternalTreatmentServiceService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "backend", "external_treatment_service"}, ""))
+	pattern_ExternalTreatmentServiceService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "external_treatment_service"}, ""))
 
-	pattern_ExternalTreatmentServiceService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "backend", "external_treatment_service"}, ""))
+	pattern_ExternalTreatmentServiceService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "external_treatment_service"}, ""))
 
-	pattern_ExternalTreatmentServiceService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "backend", "external_treatment_service", "id"}, ""))
+	pattern_ExternalTreatmentServiceService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "zeus", "external_treatment_service", "id"}, ""))
 )
 
 var (
