@@ -301,24 +301,6 @@
         }
       }
     },
-    "prescriptionGetPrescriptionResponse": {
-      "type": "object",
-      "properties": {
-        "medicalRecordId": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
-          },
-          "title": "处方列表"
-        }
-      }
-    },
     "prescriptionPrescriptionBasicAndDrugInfo": {
       "type": "object",
       "properties": {

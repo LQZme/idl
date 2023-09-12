@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/backend/external_treatment_order": {
+    "/v1/zeus/external_treatment_order": {
       "get": {
         "summary": "获取列表",
         "operationId": "ExternalTreatmentOrderService_List",
@@ -128,7 +128,7 @@
         ]
       }
     },
-    "/v1/backend/external_treatment_order/project/{projectId}": {
+    "/v1/zeus/external_treatment_order/project/{projectId}": {
       "post": {
         "summary": "执行某项目",
         "operationId": "ExternalTreatmentOrderService_Exec",
@@ -180,7 +180,7 @@
         ]
       }
     },
-    "/v1/backend/external_treatment_order/record/{recordId}": {
+    "/v1/zeus/external_treatment_order/record/{recordId}": {
       "get": {
         "summary": "获取打印时项目执行情况",
         "operationId": "ExternalTreatmentOrderService_PrintSituation",
@@ -213,7 +213,7 @@
         ]
       }
     },
-    "/v1/backend/external_treatment_order/{id}": {
+    "/v1/zeus/external_treatment_order/{id}": {
       "get": {
         "summary": "获取详情",
         "operationId": "ExternalTreatmentOrderService_Get",

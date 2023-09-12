@@ -1,0 +1,108 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/external_treatment_service/external_treatment_service.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ExternalTreatmentServiceService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "external_treatment_serviceExternalTreatmentService": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "价格(分)"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长(分钟)"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1启用 -1停用"
+        }
+      }
+    },
+    "external_treatment_serviceListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_serviceExternalTreatmentService"
+          },
+          "title": "外治服务列表"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

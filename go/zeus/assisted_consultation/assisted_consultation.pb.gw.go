@@ -15,6 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
+	"gitlab.yzygs.com/physician/idl/go/apollo/assisted_consultation"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -55,7 +56,7 @@ var (
 )
 
 func request_AssistedConsultationService_GetConsultationList_0(ctx context.Context, marshaler runtime.Marshaler, client AssistedConsultationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq Disease
+	var protoReq assisted_consultation.Disease
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -71,7 +72,7 @@ func request_AssistedConsultationService_GetConsultationList_0(ctx context.Conte
 }
 
 func local_request_AssistedConsultationService_GetConsultationList_0(ctx context.Context, marshaler runtime.Marshaler, server AssistedConsultationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq Disease
+	var protoReq assisted_consultation.Disease
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -91,7 +92,7 @@ var (
 )
 
 func request_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0(ctx context.Context, marshaler runtime.Marshaler, client AssistedConsultationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetDiseaseInfoAndTreatmentPlanRequest
+	var protoReq assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -107,7 +108,7 @@ func request_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0(ctx co
 }
 
 func local_request_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0(ctx context.Context, marshaler runtime.Marshaler, server AssistedConsultationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetDiseaseInfoAndTreatmentPlanRequest
+	var protoReq assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

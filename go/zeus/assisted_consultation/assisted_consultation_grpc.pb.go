@@ -8,6 +8,7 @@ package assisted_consultation
 
 import (
 	context "context"
+	assisted_consultation "gitlab.yzygs.com/physician/idl/go/apollo/assisted_consultation"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -24,11 +25,11 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type AssistedConsultationServiceClient interface {
 	// 获取疾病列表
-	GetDiseaseList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DiseaseListResponse, error)
+	GetDiseaseList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*assisted_consultation.DiseaseListResponse, error)
 	// 获取问诊列表
-	GetConsultationList(ctx context.Context, in *Disease, opts ...grpc.CallOption) (*ConsultationListResponse, error)
+	GetConsultationList(ctx context.Context, in *assisted_consultation.Disease, opts ...grpc.CallOption) (*assisted_consultation.ConsultationListResponse, error)
 	// 获取证型结果及治疗方案
-	GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
+	GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 }
 
 type assistedConsultationServiceClient struct {
@@ -39,8 +40,8 @@ func NewAssistedConsultationServiceClient(cc grpc.ClientConnInterface) AssistedC
 	return &assistedConsultationServiceClient{cc}
 }
 
-func (c *assistedConsultationServiceClient) GetDiseaseList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DiseaseListResponse, error) {
-	out := new(DiseaseListResponse)
+func (c *assistedConsultationServiceClient) GetDiseaseList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*assisted_consultation.DiseaseListResponse, error) {
+	out := new(assisted_consultation.DiseaseListResponse)
 	err := c.cc.Invoke(ctx, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseList", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -48,8 +49,8 @@ func (c *assistedConsultationServiceClient) GetDiseaseList(ctx context.Context, 
 	return out, nil
 }
 
-func (c *assistedConsultationServiceClient) GetConsultationList(ctx context.Context, in *Disease, opts ...grpc.CallOption) (*ConsultationListResponse, error) {
-	out := new(ConsultationListResponse)
+func (c *assistedConsultationServiceClient) GetConsultationList(ctx context.Context, in *assisted_consultation.Disease, opts ...grpc.CallOption) (*assisted_consultation.ConsultationListResponse, error) {
+	out := new(assisted_consultation.ConsultationListResponse)
 	err := c.cc.Invoke(ctx, "/zeus.assisted_consultation.AssistedConsultationService/GetConsultationList", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -57,8 +58,8 @@ func (c *assistedConsultationServiceClient) GetConsultationList(ctx context.Cont
 	return out, nil
 }
 
-func (c *assistedConsultationServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
-	out := new(GetDiseaseInfoAndTreatmentPlanResponse)
+func (c *assistedConsultationServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
+	out := new(assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse)
 	err := c.cc.Invoke(ctx, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -71,11 +72,11 @@ func (c *assistedConsultationServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx c
 // for forward compatibility
 type AssistedConsultationServiceServer interface {
 	// 获取疾病列表
-	GetDiseaseList(context.Context, *emptypb.Empty) (*DiseaseListResponse, error)
+	GetDiseaseList(context.Context, *emptypb.Empty) (*assisted_consultation.DiseaseListResponse, error)
 	// 获取问诊列表
-	GetConsultationList(context.Context, *Disease) (*ConsultationListResponse, error)
+	GetConsultationList(context.Context, *assisted_consultation.Disease) (*assisted_consultation.ConsultationListResponse, error)
 	// 获取证型结果及治疗方案
-	GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
+	GetDiseaseInfoAndTreatmentPlan(context.Context, *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	mustEmbedUnimplementedAssistedConsultationServiceServer()
 }
 
@@ -83,13 +84,13 @@ type AssistedConsultationServiceServer interface {
 type UnimplementedAssistedConsultationServiceServer struct {
 }
 
-func (UnimplementedAssistedConsultationServiceServer) GetDiseaseList(context.Context, *emptypb.Empty) (*DiseaseListResponse, error) {
+func (UnimplementedAssistedConsultationServiceServer) GetDiseaseList(context.Context, *emptypb.Empty) (*assisted_consultation.DiseaseListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseList not implemented")
 }
-func (UnimplementedAssistedConsultationServiceServer) GetConsultationList(context.Context, *Disease) (*ConsultationListResponse, error) {
+func (UnimplementedAssistedConsultationServiceServer) GetConsultationList(context.Context, *assisted_consultation.Disease) (*assisted_consultation.ConsultationListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConsultationList not implemented")
 }
-func (UnimplementedAssistedConsultationServiceServer) GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
+func (UnimplementedAssistedConsultationServiceServer) GetDiseaseInfoAndTreatmentPlan(context.Context, *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfoAndTreatmentPlan not implemented")
 }
 func (UnimplementedAssistedConsultationServiceServer) mustEmbedUnimplementedAssistedConsultationServiceServer() {
@@ -125,7 +126,7 @@ func _AssistedConsultationService_GetDiseaseList_Handler(srv interface{}, ctx co
 }
 
 func _AssistedConsultationService_GetConsultationList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(Disease)
+	in := new(assisted_consultation.Disease)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -137,13 +138,13 @@ func _AssistedConsultationService_GetConsultationList_Handler(srv interface{}, c
 		FullMethod: "/zeus.assisted_consultation.AssistedConsultationService/GetConsultationList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AssistedConsultationServiceServer).GetConsultationList(ctx, req.(*Disease))
+		return srv.(AssistedConsultationServiceServer).GetConsultationList(ctx, req.(*assisted_consultation.Disease))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetDiseaseInfoAndTreatmentPlanRequest)
+	in := new(assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -155,7 +156,7 @@ func _AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_Handler(srv int
 		FullMethod: "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AssistedConsultationServiceServer).GetDiseaseInfoAndTreatmentPlan(ctx, req.(*GetDiseaseInfoAndTreatmentPlanRequest))
+		return srv.(AssistedConsultationServiceServer).GetDiseaseInfoAndTreatmentPlan(ctx, req.(*assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

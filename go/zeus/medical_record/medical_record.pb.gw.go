@@ -15,6 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
+	"gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -32,7 +33,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_MedicalRecordService_CreateMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateMedicalRecordRequest
+	var protoReq medical_record.CreateMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -49,7 +50,7 @@ func request_MedicalRecordService_CreateMedicalRecord_0(ctx context.Context, mar
 }
 
 func local_request_MedicalRecordService_CreateMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateMedicalRecordRequest
+	var protoReq medical_record.CreateMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -70,7 +71,7 @@ var (
 )
 
 func request_MedicalRecordService_GetMedicalRecordList_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetMedicalRecordListRequest
+	var protoReq medical_record.GetMedicalRecordListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -86,7 +87,7 @@ func request_MedicalRecordService_GetMedicalRecordList_0(ctx context.Context, ma
 }
 
 func local_request_MedicalRecordService_GetMedicalRecordList_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetMedicalRecordListRequest
+	var protoReq medical_record.GetMedicalRecordListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -170,7 +171,7 @@ func local_request_MedicalRecordService_UpdateMedicalRecord_0(ctx context.Contex
 }
 
 func request_MedicalRecordService_DeleteMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DeleteMedicalRecordRequest
+	var protoReq medical_record.DeleteMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -196,7 +197,7 @@ func request_MedicalRecordService_DeleteMedicalRecord_0(ctx context.Context, mar
 }
 
 func local_request_MedicalRecordService_DeleteMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DeleteMedicalRecordRequest
+	var protoReq medical_record.DeleteMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -222,7 +223,7 @@ func local_request_MedicalRecordService_DeleteMedicalRecord_0(ctx context.Contex
 }
 
 func request_MedicalRecordService_GetMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetMedicalRecordRequest
+	var protoReq medical_record.GetMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -248,7 +249,7 @@ func request_MedicalRecordService_GetMedicalRecord_0(ctx context.Context, marsha
 }
 
 func local_request_MedicalRecordService_GetMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetMedicalRecordRequest
+	var protoReq medical_record.GetMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	var (

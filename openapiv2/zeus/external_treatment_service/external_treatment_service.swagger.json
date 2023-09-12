@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/backend/external_treatment_service": {
+    "/v1/zeus/external_treatment_service": {
       "get": {
         "summary": "获取列表",
         "operationId": "ExternalTreatmentServiceService_List",
@@ -123,7 +123,7 @@
         ]
       }
     },
-    "/v1/backend/external_treatment_service/{id}": {
+    "/v1/zeus/external_treatment_service/{id}": {
       "get": {
         "summary": "获取详情",
         "operationId": "ExternalTreatmentServiceService_Get",
