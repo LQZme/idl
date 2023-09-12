@@ -633,17 +633,7 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for Name
-
-	// no validation rules for Gender
-
-	// no validation rules for IdCard
-
-	// no validation rules for Occupation
-
-	// no validation rules for District
-
-	// no validation rules for Address
+	// no validation rules for PatientId
 
 	// no validation rules for Height
 
@@ -670,10 +660,6 @@ func (m *MedicalRecord) validate(all bool) error {
 	// no validation rules for OnsetSolarTerm
 
 	// no validation rules for TreatmentRecommendations
-
-	// no validation rules for Birthday
-
-	// no validation rules for Phone
 
 	// no validation rules for Doctor
 

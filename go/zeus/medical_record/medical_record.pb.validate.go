@@ -121,11 +121,11 @@ func (m *GetMedicalRecordResponse) validate(all bool) error {
 	}
 
 	if all {
-		switch v := interface{}(m.GetExternalTreatmentPlan()).(type) {
+		switch v := interface{}(m.GetExternalTreatmentMedicalAdvice()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, GetMedicalRecordResponseValidationError{
-					field:  "ExternalTreatmentPlan",
+					field:  "ExternalTreatmentMedicalAdvice",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -133,16 +133,16 @@ func (m *GetMedicalRecordResponse) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, GetMedicalRecordResponseValidationError{
-					field:  "ExternalTreatmentPlan",
+					field:  "ExternalTreatmentMedicalAdvice",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetExternalTreatmentPlan()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetExternalTreatmentMedicalAdvice()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return GetMedicalRecordResponseValidationError{
-				field:  "ExternalTreatmentPlan",
+				field:  "ExternalTreatmentMedicalAdvice",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -317,11 +317,11 @@ func (m *UpdateMedicalRecordRequest) validate(all bool) error {
 	}
 
 	if all {
-		switch v := interface{}(m.GetExternalTreatmentPlan()).(type) {
+		switch v := interface{}(m.GetExternalTreatmentMedicalAdvice()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, UpdateMedicalRecordRequestValidationError{
-					field:  "ExternalTreatmentPlan",
+					field:  "ExternalTreatmentMedicalAdvice",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -329,16 +329,16 @@ func (m *UpdateMedicalRecordRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, UpdateMedicalRecordRequestValidationError{
-					field:  "ExternalTreatmentPlan",
+					field:  "ExternalTreatmentMedicalAdvice",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetExternalTreatmentPlan()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetExternalTreatmentMedicalAdvice()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return UpdateMedicalRecordRequestValidationError{
-				field:  "ExternalTreatmentPlan",
+				field:  "ExternalTreatmentMedicalAdvice",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -511,11 +511,11 @@ func (m *UpdateMedicalRecordResponse) validate(all bool) error {
 	}
 
 	if all {
-		switch v := interface{}(m.GetExternalTreatmentPlan()).(type) {
+		switch v := interface{}(m.GetExternalTreatmentMedicalAdvice()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, UpdateMedicalRecordResponseValidationError{
-					field:  "ExternalTreatmentPlan",
+					field:  "ExternalTreatmentMedicalAdvice",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -523,16 +523,16 @@ func (m *UpdateMedicalRecordResponse) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, UpdateMedicalRecordResponseValidationError{
-					field:  "ExternalTreatmentPlan",
+					field:  "ExternalTreatmentMedicalAdvice",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetExternalTreatmentPlan()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetExternalTreatmentMedicalAdvice()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return UpdateMedicalRecordResponseValidationError{
-				field:  "ExternalTreatmentPlan",
+				field:  "ExternalTreatmentMedicalAdvice",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}

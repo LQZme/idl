@@ -43,30 +43,10 @@
           "format": "int64",
           "title": "主键"
         },
-        "name": {
-          "type": "string",
-          "title": "名字"
-        },
-        "gender": {
+        "patientId": {
           "type": "string",
           "format": "int64",
-          "title": "性别, 1男 2女"
-        },
-        "idCard": {
-          "type": "string",
-          "title": "身份证号"
-        },
-        "occupation": {
-          "type": "string",
-          "title": "职业"
-        },
-        "district": {
-          "type": "string",
-          "title": "所在地"
-        },
-        "address": {
-          "type": "string",
-          "title": "详细住址"
+          "title": "患者id"
         },
         "height": {
           "type": "string",
@@ -127,14 +107,6 @@
         "treatmentRecommendations": {
           "type": "string",
           "title": "治疗建议"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "生日（出生日期）"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
         },
         "doctor": {
           "type": "string",
