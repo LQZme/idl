@@ -1,0 +1,128 @@
+syntax = "proto3";
+
+package apollo.external_treatment_order;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment_order";
+option java_package = "apollo.external_treatment_order";
+option java_outer_classname = "ExternalTreatmentOrderOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service ExternalTreatmentOrderService {
+  // 创建外治订单
+  rpc Create(CreateRequest) returns(ExternalTreatmentOrder) {};
+  // 获取详情
+  rpc Get(GetRequest) returns(OrderDetail) {};
+  // 获取列表
+  rpc List(ListRequest) returns(ListResponse) {};
+  // 执行某项目
+  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {};
+  // 获取打印时项目执行情况
+  rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {};
+}
+
+// 外治订单表
+message ExternalTreatmentOrder {
+  int64 id = 1;
+  string order_no = 2; // 订单编号（his接入）
+  string name = 3; // 姓名
+  int64 gender = 4; // 1男 2女
+  int64 age = 5; // 年龄
+  string phone = 6; // 手机号
+  string diagnosis = 7; // 诊断（取自病历的中医诊断）
+  string create_time = 8; // 创建时间
+  int64 status = 9; // 状态 1正常 2已退费
+  string doctor = 10; // 开方医生
+}
+
+// 外治订单项目表
+message ExternalTreatmentOrderProject {
+  int64 id = 1;
+  int64 order_id = 2; // 外治订单id
+  string name = 3; // 项目名称
+  int64 duration = 4; // 时长(分钟)
+  int64 price = 5; // 价格(分)
+  int64 total_times = 6; // 总次数
+  int64 surplus_times = 7; // 剩余次数
+}
+
+// 外治订单项目执行记录表
+message ExternalTreatmentOrderRecord {
+  int64 id = 1;
+  int64 order_id = 10; // 订单id
+  string name = 2; // 项目名称
+  string treatment_room = 3; // 治疗室
+  string doctor = 4; // 医生
+  string physiotherapist = 5; // 理疗师
+  int64 duration = 6; // 时长(分钟)
+  int64 price = 7; // 价格(分)
+  int64 status = 8; // 状态 1已完成 2已开始
+  string create_time = 9; // 执行时间
+}
+
+message CreateRequest {
+  string name = 3; // 姓名
+  int64 gender = 4; // 1男 2女
+  int64 age = 5; // 年龄
+  string phone = 6; // 手机号
+  string diagnosis = 7; // 诊断（取自病历的中医诊断）
+  string doctor = 9; // 医生
+  repeated CreateRequestProjectItem items = 8; // 该订单下的项目列表
+}
+
+message CreateRequestProjectItem {
+  string name = 1; // 项目名称
+  int64 total_times = 2; // 总次数
+}
+
+message GetRequest {
+  int64 id = 1;
+}
+
+message OrderDetail {
+  ExternalTreatmentOrder basic = 1; // 基本信息
+  repeated ExternalTreatmentOrderProject projects = 2; // 该订单下的项目列表
+}
+
+message ListRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+  string order_no = 3; // 订单编号
+  string project_name = 4; // 治疗项目
+  string name = 5; // 姓名
+  string phone = 6; // 手机号
+  string start_time = 7; // 开始时间（下单时间）
+  string end_time = 8; // 结束时间（下单时间）
+}
+
+message ListResponse {
+  int64 total = 1; // 总数
+  repeated OrderDetail items = 2; // 外治订单详情列表
+}
+
+message ExecRequest {
+  int64 project_id = 1; // 外治订单项目id
+  string treatment_room = 2; // 治疗室
+  string physiotherapist = 3; // 理疗师
+}
+
+message PrintSituationRequest {
+  int64 record_id = 1; // 记录id
+}
+
+message PrintSituationResponse {
+  repeated ProjectExecDetail items = 1; // 项目执行情况列表
+}
+
+message ProjectExecDetail {
+  string name = 1; // 项目名称
+  int64 total_times = 2; // 总次数
+  int64 surplus_times = 3; // 当前剩余次数
+}
+
+// 执行单信息表
+message ExternalExecPrintInfo {
+  int64 id = 1;
+  int64 record_id = 2; // 记录id
+  string project_exec_detail = 3; // 项目执行详情
+}

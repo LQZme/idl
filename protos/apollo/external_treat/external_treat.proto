@@ -1,54 +1,26 @@
 syntax = "proto3";
 
-package backend.external_treat;
+package apollo.external_treat;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/backend/external_treat";
-option java_package = "backend.external_treat";
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treat";
+option java_package = "apollo.external_treat";
 option java_outer_classname = "ExternalTreatOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "validate/validate.proto";
 
 service ExternalTreatService {
   // 创建/更新推拿外治方案
-  rpc CreateUpdateMassagePlan(MassageTreat) returns(MassageTreat) {
-    option (google.api.http) = {
-      post: "/v1/backend/external_treat/massage"
-      body: "*"
-    };
-  };
+  rpc CreateUpdateMassagePlan(MassageTreat) returns(MassageTreat) {};
   // 创建/更新罐外治方案
-  rpc CreateUpdatePotPlan(PotTreat) returns(PotTreat) {
-    option (google.api.http) = {
-      post: "/v1/backend/external_treat/pot"
-      body: "*"
-    };
-  };
+  rpc CreateUpdatePotPlan(PotTreat) returns(PotTreat) {};
   // 创建/更新灸外治方案
-  rpc CreateUpdateMoxibustionPlan(MoxibustionTreat) returns(MoxibustionTreat) {
-    option (google.api.http) = {
-      post: "/v1/backend/external_treat/moxibustion"
-      body: "*"
-    };
-  };
+  rpc CreateUpdateMoxibustionPlan(MoxibustionTreat) returns(MoxibustionTreat) {};
   // 获取方案详情
-  rpc Get(GetRequest) returns(GetResponse) {
-    option (google.api.http) = {
-      get: "/v1/backend/external_treat/{id}"
-    };
-  };
+  rpc Get(GetRequest) returns(GetResponse) {};
   // 获取方案列表
-  rpc List(ListRequest) returns(ListResponse) {
-    option (google.api.http) = {
-      get: "/v1/backend/external_treat"
-    };
-  };
+  rpc List(ListRequest) returns(ListResponse) {};
   // 删除外治方案
-  rpc DeletePlan(DeletePlanRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/backend/external_treat/{id}"
-    };
-  };
+  rpc DeletePlan(DeletePlanRequest) returns(google.protobuf.Empty) {};
 }
 
 message ListRequest {

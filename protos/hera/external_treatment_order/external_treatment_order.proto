@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package hera.external_treatment_order;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hera/external_treatment_order";
+option java_package = "hera.external_treatment_order";
+option java_outer_classname = "ExternalTreatmentOrderOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/external_treatment_order/external_treatment_order.proto";
+
+service ExternalTreatmentOrderService {
+  // 获取详情
+  rpc Get(apollo.external_treatment_order.GetRequest) returns(apollo.external_treatment_order.OrderDetail) {
+    option (google.api.http) = {
+      get: "/v1/hera/external_treatment_order/{id}"
+    };
+  };
+  // 获取列表
+  rpc List(apollo.external_treatment_order.ListRequest) returns(apollo.external_treatment_order.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/hera/external_treatment_order"
+    };
+  };
+}

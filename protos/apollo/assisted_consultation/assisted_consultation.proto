@@ -1,0 +1,103 @@
+syntax = "proto3";
+
+package apollo.assisted_consultation;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/assisted_consultation";
+option java_package = "apollo.assisted_consultation";
+option java_outer_classname = "AssistedConsultationOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service AssistedConsultationService {
+  // 获取疾病列表
+  rpc GetDiseaseList(google.protobuf.Empty) returns(DiseaseListResponse){};
+  // 获取问诊列表
+  rpc GetConsultationList(Disease) returns(ConsultationListResponse){};
+  // 获取证型结果及治疗方案
+  rpc GetDiseaseInfoAndTreatmentPlan(GetDiseaseInfoAndTreatmentPlanRequest) returns(GetDiseaseInfoAndTreatmentPlanResponse){};
+}
+
+message DiseaseListResponse {
+  repeated Disease items = 1; // 疾病列表
+}
+
+message Disease {
+  string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
+  string disease_code = 2[(validate.rules).string.ignore_empty = true]; // 病/症编码
+  string disease_type = 3[(validate.rules).string.ignore_empty = true]; // 病/症类型 B-病 Z-症
+}
+
+message ConsultationListResponse {
+  string disease_name = 1; // 病/症名称
+  string disease_code = 2; // 病/症编码
+  string disease_type = 3; // 病/症类型 B-病 Z-症
+  repeated DiseaseOptionInfo disease_option_info = 4; // 选项信息列表
+}
+
+
+message OptionName {
+  string option_name = 1; // 选项名称
+  string option_code = 2; // 选项编码
+}
+
+message DiseaseOptionInfo {
+  int64 symptom_classification = 1; // 症状分类 1-主症 2-次症 3-兼症
+  string question = 2; // 问题
+  string question_code = 3; // 问题编码
+  int64 question_type = 4; // 问题类型 1-单选 2-多选
+  repeated OptionName option_name_list = 5; // 选项名称列表
+}
+
+
+message GetDiseaseInfoAndTreatmentPlanRequest {
+  string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
+  string disease_code = 2[(validate.rules).string.ignore_empty = true]; // 病/症编码
+  repeated string option_code_list = 3[(validate.rules).repeated.ignore_empty = true]; // 编码列表
+}
+
+message GetDiseaseInfoAndTreatmentPlanResponse {
+  repeated DiseaseInfoAndTreatmentPlan data = 1;
+}
+
+message DiseaseInfoAndTreatmentPlan {
+  string disease_name = 1; // 病/症名称
+  string syndrome = 2; // 证候
+  int64 result_score = 3; // 分值
+  string disease_code = 4; // 病症编码
+  string syndrome_code = 5; // 证候编码
+  string symptoms_explanation = 6; // 病症解释
+  string etiology_and_pathogenesis = 7; // 病因病机
+  string clinical_manifestation = 8; // 临床表现
+  string therapeutic_principle = 9; // 治则
+  string reference_files = 10; // 参考文献
+  repeated TreatmentPlan treatment_plans = 11; // 治疗方案列表
+}
+
+message TreatmentPlan {
+  GranularPrescriptionInfo granular_prescription_info = 1; // 颗粒处方信息
+  string tea_substitute = 2; // 代茶饮
+  string medicated_food = 3; // 药膳
+  string ointment = 4; // 膏方
+  string electroacupuncture = 5; // 电针
+  string cupping_and_scraping = 6; // 拔罐刮痧
+  string moxibustion = 7; // 灸疗
+  string acupoint_sticking = 8; // 穴位贴
+  string energy_chamber = 9; // 能量舱
+  string manual_massage = 10; // 人工按摩
+  string reference_files = 11; // 参考文献
+}
+
+message Data {
+  string drug_id = 1; // 药材id
+  string name = 2; // 药材名称
+  string unit = 3; // 单位
+  int64 quantity = 4; // 数量
+}
+
+message GranularPrescriptionInfo {
+  string id = 1; // 方剂id
+  string name = 2; // 方剂名称
+  string add_or_subtract = 3; // 随证加减
+  repeated Data data = 4; // 药材信息
+}
