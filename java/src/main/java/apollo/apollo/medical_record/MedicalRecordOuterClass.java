@@ -584,6 +584,16 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getDoctorBytes();
+
+    /**
+     * <pre>
+     * 患者id
+     * </pre>
+     *
+     * <code>int64 patient_id = 6;</code>
+     * @return The patientId.
+     */
+    long getPatientId();
   }
   /**
    * Protobuf type {@code apollo.medical_record.CreateMedicalRecordRequest}
@@ -827,6 +837,21 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int PATIENT_ID_FIELD_NUMBER = 6;
+    private long patientId_ = 0L;
+    /**
+     * <pre>
+     * 患者id
+     * </pre>
+     *
+     * <code>int64 patient_id = 6;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public long getPatientId() {
+      return patientId_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -856,6 +881,9 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, doctor_);
       }
+      if (patientId_ != 0L) {
+        output.writeInt64(6, patientId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -880,6 +908,10 @@ public final class MedicalRecordOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, doctor_);
+      }
+      if (patientId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, patientId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -906,6 +938,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getPhone())) return false;
       if (!getDoctor()
           .equals(other.getDoctor())) return false;
+      if (getPatientId()
+          != other.getPatientId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -928,6 +962,9 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
       hash = (53 * hash) + getDoctor().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPatientId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1064,6 +1101,7 @@ public final class MedicalRecordOuterClass {
         birthday_ = "";
         phone_ = "";
         doctor_ = "";
+        patientId_ = 0L;
         return this;
       }
 
@@ -1111,6 +1149,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.doctor_ = doctor_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.patientId_ = patientId_;
         }
       }
 
@@ -1181,6 +1222,9 @@ public final class MedicalRecordOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (other.getPatientId() != 0L) {
+          setPatientId(other.getPatientId());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1232,6 +1276,11 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 48: {
+                patientId_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1657,6 +1706,50 @@ public final class MedicalRecordOuterClass {
         checkByteStringIsUtf8(value);
         doctor_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private long patientId_ ;
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>int64 patient_id = 6;</code>
+       * @return The patientId.
+       */
+      @java.lang.Override
+      public long getPatientId() {
+        return patientId_;
+      }
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>int64 patient_id = 6;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(long value) {
+
+        patientId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>int64 patient_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        patientId_ = 0L;
         onChanged();
         return this;
       }
@@ -4429,6 +4522,76 @@ public final class MedicalRecordOuterClass {
 
     /**
      * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 4;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 4;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 5;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The birthday.
+     */
+    java.lang.String getBirthday();
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The bytes for birthday.
+     */
+    com.google.protobuf.ByteString
+        getBirthdayBytes();
+
+    /**
+     * <pre>
      * 身高(cm)
      * </pre>
      *
@@ -4612,7 +4775,7 @@ public final class MedicalRecordOuterClass {
      * 医生
      * </pre>
      *
-     * <code>string doctor = 5;</code>
+     * <code>string doctor = 11;</code>
      * @return The doctor.
      */
     java.lang.String getDoctor();
@@ -4621,7 +4784,7 @@ public final class MedicalRecordOuterClass {
      * 医生
      * </pre>
      *
-     * <code>string doctor = 5;</code>
+     * <code>string doctor = 11;</code>
      * @return The bytes for doctor.
      */
     com.google.protobuf.ByteString
@@ -4632,7 +4795,7 @@ public final class MedicalRecordOuterClass {
      * 主诉
      * </pre>
      *
-     * <code>string chief_complaint = 6;</code>
+     * <code>string chief_complaint = 12;</code>
      * @return The chiefComplaint.
      */
     java.lang.String getChiefComplaint();
@@ -4641,7 +4804,7 @@ public final class MedicalRecordOuterClass {
      * 主诉
      * </pre>
      *
-     * <code>string chief_complaint = 6;</code>
+     * <code>string chief_complaint = 12;</code>
      * @return The bytes for chiefComplaint.
      */
     com.google.protobuf.ByteString
@@ -4954,6 +5117,9 @@ public final class MedicalRecordOuterClass {
       super(builder);
     }
     private MedicalRecord() {
+      name_ = "";
+      phone_ = "";
+      birthday_ = "";
       familyHistory_ = "";
       maritalReproductiveHistory_ = "";
       allergyHistory_ = "";
@@ -5024,6 +5190,162 @@ public final class MedicalRecordOuterClass {
     @java.lang.Override
     public long getPatientId() {
       return patientId_;
+    }
+
+    public static final int NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 4;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 4;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 5;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 5;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthday_ = "";
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The birthday.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthday() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The bytes for birthday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthdayBytes() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int HEIGHT_FIELD_NUMBER = 27;
@@ -5381,7 +5703,7 @@ public final class MedicalRecordOuterClass {
       }
     }
 
-    public static final int DOCTOR_FIELD_NUMBER = 5;
+    public static final int DOCTOR_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object doctor_ = "";
     /**
@@ -5389,7 +5711,7 @@ public final class MedicalRecordOuterClass {
      * 医生
      * </pre>
      *
-     * <code>string doctor = 5;</code>
+     * <code>string doctor = 11;</code>
      * @return The doctor.
      */
     @java.lang.Override
@@ -5410,7 +5732,7 @@ public final class MedicalRecordOuterClass {
      * 医生
      * </pre>
      *
-     * <code>string doctor = 5;</code>
+     * <code>string doctor = 11;</code>
      * @return The bytes for doctor.
      */
     @java.lang.Override
@@ -5428,7 +5750,7 @@ public final class MedicalRecordOuterClass {
       }
     }
 
-    public static final int CHIEF_COMPLAINT_FIELD_NUMBER = 6;
+    public static final int CHIEF_COMPLAINT_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object chiefComplaint_ = "";
     /**
@@ -5436,7 +5758,7 @@ public final class MedicalRecordOuterClass {
      * 主诉
      * </pre>
      *
-     * <code>string chief_complaint = 6;</code>
+     * <code>string chief_complaint = 12;</code>
      * @return The chiefComplaint.
      */
     @java.lang.Override
@@ -5457,7 +5779,7 @@ public final class MedicalRecordOuterClass {
      * 主诉
      * </pre>
      *
-     * <code>string chief_complaint = 6;</code>
+     * <code>string chief_complaint = 12;</code>
      * @return The bytes for chiefComplaint.
      */
     @java.lang.Override
@@ -6148,11 +6470,17 @@ public final class MedicalRecordOuterClass {
       if (patientId_ != 0L) {
         output.writeInt64(2, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, doctor_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chiefComplaint_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, chiefComplaint_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, phone_);
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(5, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, birthday_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentMedicalHistory_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, currentMedicalHistory_);
@@ -6165,6 +6493,12 @@ public final class MedicalRecordOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tongueImage_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, tongueImage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chiefComplaint_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, chiefComplaint_);
       }
       if (heartRate_ != 0L) {
         output.writeInt64(13, heartRate_);
@@ -6257,11 +6591,18 @@ public final class MedicalRecordOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, doctor_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chiefComplaint_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, chiefComplaint_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, phone_);
+      }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, birthday_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentMedicalHistory_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, currentMedicalHistory_);
@@ -6274,6 +6615,12 @@ public final class MedicalRecordOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tongueImage_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, tongueImage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chiefComplaint_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, chiefComplaint_);
       }
       if (heartRate_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -6384,6 +6731,14 @@ public final class MedicalRecordOuterClass {
           != other.getId()) return false;
       if (getPatientId()
           != other.getPatientId()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (!getBirthday()
+          .equals(other.getBirthday())) return false;
       if (getHeight()
           != other.getHeight()) return false;
       if (java.lang.Float.floatToIntBits(getWeight())
@@ -6468,6 +6823,15 @@ public final class MedicalRecordOuterClass {
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPatientId());
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHeight());
@@ -6679,6 +7043,10 @@ public final class MedicalRecordOuterClass {
         bitField1_ = 0;
         id_ = 0L;
         patientId_ = 0L;
+        name_ = "";
+        phone_ = "";
+        gender_ = 0L;
+        birthday_ = "";
         height_ = 0L;
         weight_ = 0F;
         temperature_ = 0F;
@@ -6751,100 +7119,112 @@ public final class MedicalRecordOuterClass {
           result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.height_ = height_;
+          result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.weight_ = weight_;
+          result.phone_ = phone_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.temperature_ = temperature_;
+          result.gender_ = gender_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.bloodSugar_ = bloodSugar_;
+          result.birthday_ = birthday_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.systolicPressure_ = systolicPressure_;
+          result.height_ = height_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.diastolicPressure_ = diastolicPressure_;
+          result.weight_ = weight_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.breath_ = breath_;
+          result.temperature_ = temperature_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.familyHistory_ = familyHistory_;
+          result.bloodSugar_ = bloodSugar_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.maritalReproductiveHistory_ = maritalReproductiveHistory_;
+          result.systolicPressure_ = systolicPressure_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.allergyHistory_ = allergyHistory_;
+          result.diastolicPressure_ = diastolicPressure_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.diagnosisTreatmentSign_ = diagnosisTreatmentSign_;
+          result.breath_ = breath_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.onsetSolarTerm_ = onsetSolarTerm_;
+          result.familyHistory_ = familyHistory_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.treatmentRecommendations_ = treatmentRecommendations_;
+          result.maritalReproductiveHistory_ = maritalReproductiveHistory_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.doctor_ = doctor_;
+          result.allergyHistory_ = allergyHistory_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.chiefComplaint_ = chiefComplaint_;
+          result.diagnosisTreatmentSign_ = diagnosisTreatmentSign_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.currentMedicalHistory_ = currentMedicalHistory_;
+          result.onsetSolarTerm_ = onsetSolarTerm_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.pastHistory_ = pastHistory_;
+          result.treatmentRecommendations_ = treatmentRecommendations_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.pulseCondition_ = pulseCondition_;
+          result.doctor_ = doctor_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.tongueImage_ = tongueImage_;
+          result.chiefComplaint_ = chiefComplaint_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.heartRate_ = heartRate_;
+          result.currentMedicalHistory_ = currentMedicalHistory_;
         }
         if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.physicalExamination_ = physicalExamination_;
+          result.pastHistory_ = pastHistory_;
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {
-          result.auxiliaryExamination_ = auxiliaryExamination_;
+          result.pulseCondition_ = pulseCondition_;
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.westernMedicineDiagnosis_ = westernMedicineDiagnosis_;
+          result.tongueImage_ = tongueImage_;
         }
         if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.westernMedicineMainDiagnosis_ = westernMedicineMainDiagnosis_;
+          result.heartRate_ = heartRate_;
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
-          result.chineseMedicineDiagnosis_ = chineseMedicineDiagnosis_;
+          result.physicalExamination_ = physicalExamination_;
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
-          result.chineseMedicineMainDiagnosis_ = chineseMedicineMainDiagnosis_;
+          result.auxiliaryExamination_ = auxiliaryExamination_;
         }
         if (((from_bitField0_ & 0x10000000) != 0)) {
-          result.syndromeType_ = syndromeType_;
+          result.westernMedicineDiagnosis_ = westernMedicineDiagnosis_;
         }
         if (((from_bitField0_ & 0x20000000) != 0)) {
-          result.therapeuticMethod_ = therapeuticMethod_;
+          result.westernMedicineMainDiagnosis_ = westernMedicineMainDiagnosis_;
         }
         if (((from_bitField0_ & 0x40000000) != 0)) {
-          result.visitTime_ = visitTime_;
+          result.chineseMedicineDiagnosis_ = chineseMedicineDiagnosis_;
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
-          result.status_ = status_;
+          result.chineseMedicineMainDiagnosis_ = chineseMedicineMainDiagnosis_;
         }
       }
 
       private void buildPartial1(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord result) {
         int from_bitField1_ = bitField1_;
         if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.syndromeType_ = syndromeType_;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.therapeuticMethod_ = therapeuticMethod_;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.visitTime_ = visitTime_;
+        }
+        if (((from_bitField1_ & 0x00000008) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField1_ & 0x00000010) != 0)) {
           result.age_ = age_;
         }
       }
@@ -6899,6 +7279,24 @@ public final class MedicalRecordOuterClass {
         if (other.getPatientId() != 0L) {
           setPatientId(other.getPatientId());
         }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (!other.getBirthday().isEmpty()) {
+          birthday_ = other.birthday_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         if (other.getHeight() != 0L) {
           setHeight(other.getHeight());
         }
@@ -6922,17 +7320,17 @@ public final class MedicalRecordOuterClass {
         }
         if (!other.getFamilyHistory().isEmpty()) {
           familyHistory_ = other.familyHistory_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (!other.getMaritalReproductiveHistory().isEmpty()) {
           maritalReproductiveHistory_ = other.maritalReproductiveHistory_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         if (!other.getAllergyHistory().isEmpty()) {
           allergyHistory_ = other.allergyHistory_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (other.getDiagnosisTreatmentSign() != 0L) {
@@ -6940,42 +7338,42 @@ public final class MedicalRecordOuterClass {
         }
         if (!other.getOnsetSolarTerm().isEmpty()) {
           onsetSolarTerm_ = other.onsetSolarTerm_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00020000;
           onChanged();
         }
         if (!other.getTreatmentRecommendations().isEmpty()) {
           treatmentRecommendations_ = other.treatmentRecommendations_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00040000;
           onChanged();
         }
         if (!other.getDoctor().isEmpty()) {
           doctor_ = other.doctor_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00080000;
           onChanged();
         }
         if (!other.getChiefComplaint().isEmpty()) {
           chiefComplaint_ = other.chiefComplaint_;
-          bitField0_ |= 0x00010000;
+          bitField0_ |= 0x00100000;
           onChanged();
         }
         if (!other.getCurrentMedicalHistory().isEmpty()) {
           currentMedicalHistory_ = other.currentMedicalHistory_;
-          bitField0_ |= 0x00020000;
+          bitField0_ |= 0x00200000;
           onChanged();
         }
         if (!other.getPastHistory().isEmpty()) {
           pastHistory_ = other.pastHistory_;
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00400000;
           onChanged();
         }
         if (!other.getPulseCondition().isEmpty()) {
           pulseCondition_ = other.pulseCondition_;
-          bitField0_ |= 0x00080000;
+          bitField0_ |= 0x00800000;
           onChanged();
         }
         if (!other.getTongueImage().isEmpty()) {
           tongueImage_ = other.tongueImage_;
-          bitField0_ |= 0x00100000;
+          bitField0_ |= 0x01000000;
           onChanged();
         }
         if (other.getHeartRate() != 0L) {
@@ -6983,47 +7381,47 @@ public final class MedicalRecordOuterClass {
         }
         if (!other.getPhysicalExamination().isEmpty()) {
           physicalExamination_ = other.physicalExamination_;
-          bitField0_ |= 0x00400000;
+          bitField0_ |= 0x04000000;
           onChanged();
         }
         if (!other.getAuxiliaryExamination().isEmpty()) {
           auxiliaryExamination_ = other.auxiliaryExamination_;
-          bitField0_ |= 0x00800000;
+          bitField0_ |= 0x08000000;
           onChanged();
         }
         if (!other.getWesternMedicineDiagnosis().isEmpty()) {
           westernMedicineDiagnosis_ = other.westernMedicineDiagnosis_;
-          bitField0_ |= 0x01000000;
+          bitField0_ |= 0x10000000;
           onChanged();
         }
         if (!other.getWesternMedicineMainDiagnosis().isEmpty()) {
           westernMedicineMainDiagnosis_ = other.westernMedicineMainDiagnosis_;
-          bitField0_ |= 0x02000000;
+          bitField0_ |= 0x20000000;
           onChanged();
         }
         if (!other.getChineseMedicineDiagnosis().isEmpty()) {
           chineseMedicineDiagnosis_ = other.chineseMedicineDiagnosis_;
-          bitField0_ |= 0x04000000;
+          bitField0_ |= 0x40000000;
           onChanged();
         }
         if (!other.getChineseMedicineMainDiagnosis().isEmpty()) {
           chineseMedicineMainDiagnosis_ = other.chineseMedicineMainDiagnosis_;
-          bitField0_ |= 0x08000000;
+          bitField0_ |= 0x80000000;
           onChanged();
         }
         if (!other.getSyndromeType().isEmpty()) {
           syndromeType_ = other.syndromeType_;
-          bitField0_ |= 0x10000000;
+          bitField1_ |= 0x00000001;
           onChanged();
         }
         if (!other.getTherapeuticMethod().isEmpty()) {
           therapeuticMethod_ = other.therapeuticMethod_;
-          bitField0_ |= 0x20000000;
+          bitField1_ |= 0x00000002;
           onChanged();
         }
         if (!other.getVisitTime().isEmpty()) {
           visitTime_ = other.visitTime_;
-          bitField0_ |= 0x40000000;
+          bitField1_ |= 0x00000004;
           onChanged();
         }
         if (other.getStatus() != 0L) {
@@ -7063,74 +7461,94 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 42: {
-                doctor_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+              case 26: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 42
+              } // case 26
+              case 34: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               case 50: {
-                chiefComplaint_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00010000;
+                birthday_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 58: {
                 currentMedicalHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 58
               case 66: {
                 pastHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 66
               case 74: {
                 pulseCondition_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00080000;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 74
               case 82: {
                 tongueImage_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x01000000;
                 break;
               } // case 82
+              case 90: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 90
+              case 98: {
+                chiefComplaint_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 98
               case 104: {
                 heartRate_ = input.readInt64();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x02000000;
                 break;
               } // case 104
               case 114: {
                 physicalExamination_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00400000;
+                bitField0_ |= 0x04000000;
                 break;
               } // case 114
               case 122: {
                 westernMedicineDiagnosis_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x10000000;
                 break;
               } // case 122
               case 130: {
                 chineseMedicineDiagnosis_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x04000000;
+                bitField0_ |= 0x40000000;
                 break;
               } // case 130
               case 138: {
                 syndromeType_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x10000000;
+                bitField1_ |= 0x00000001;
                 break;
               } // case 138
               case 146: {
                 therapeuticMethod_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x20000000;
+                bitField1_ |= 0x00000002;
                 break;
               } // case 146
               case 154: {
                 visitTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x40000000;
+                bitField1_ |= 0x00000004;
                 break;
               } // case 154
               case 160: {
                 status_ = input.readInt64();
-                bitField0_ |= 0x80000000;
+                bitField1_ |= 0x00000008;
                 break;
               } // case 160
               case 168: {
@@ -7140,87 +7558,87 @@ public final class MedicalRecordOuterClass {
               } // case 168
               case 176: {
                 age_ = input.readInt64();
-                bitField1_ |= 0x00000001;
+                bitField1_ |= 0x00000010;
                 break;
               } // case 176
               case 216: {
                 height_ = input.readInt64();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 216
               case 229: {
                 weight_ = input.readFloat();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 229
               case 237: {
                 temperature_ = input.readFloat();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 237
               case 245: {
                 bloodSugar_ = input.readFloat();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 245
               case 253: {
                 systolicPressure_ = input.readFloat();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 253
               case 261: {
                 diastolicPressure_ = input.readFloat();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 261
               case 264: {
                 breath_ = input.readInt64();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 264
               case 274: {
                 familyHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 274
               case 282: {
                 maritalReproductiveHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 282
               case 290: {
                 allergyHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 290
               case 296: {
                 diagnosisTreatmentSign_ = input.readInt64();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 296
               case 306: {
                 onsetSolarTerm_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00020000;
                 break;
               } // case 306
               case 314: {
                 treatmentRecommendations_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00040000;
                 break;
               } // case 314
               case 322: {
                 auxiliaryExamination_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00800000;
+                bitField0_ |= 0x08000000;
                 break;
               } // case 322
               case 330: {
                 westernMedicineMainDiagnosis_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x02000000;
+                bitField0_ |= 0x20000000;
                 break;
               } // case 330
               case 338: {
                 chineseMedicineMainDiagnosis_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x08000000;
+                bitField0_ |= 0x80000000;
                 break;
               } // case 338
               default: {
@@ -7329,6 +7747,326 @@ public final class MedicalRecordOuterClass {
         return this;
       }
 
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 4;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 4;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 4;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 4;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 5;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 5;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthday_ = "";
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return The birthday.
+       */
+      public java.lang.String getBirthday() {
+        java.lang.Object ref = birthday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return The bytes for birthday.
+       */
+      public com.google.protobuf.ByteString
+          getBirthdayBytes() {
+        java.lang.Object ref = birthday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @param value The birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthday() {
+        birthday_ = getDefaultInstance().getBirthday();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @param value The bytes for birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
       private long height_ ;
       /**
        * <pre>
@@ -7354,7 +8092,7 @@ public final class MedicalRecordOuterClass {
       public Builder setHeight(long value) {
 
         height_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -7367,7 +8105,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearHeight() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000040);
         height_ = 0L;
         onChanged();
         return this;
@@ -7398,7 +8136,7 @@ public final class MedicalRecordOuterClass {
       public Builder setWeight(float value) {
 
         weight_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -7411,7 +8149,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearWeight() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000080);
         weight_ = 0F;
         onChanged();
         return this;
@@ -7442,7 +8180,7 @@ public final class MedicalRecordOuterClass {
       public Builder setTemperature(float value) {
 
         temperature_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -7455,7 +8193,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearTemperature() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000100);
         temperature_ = 0F;
         onChanged();
         return this;
@@ -7486,7 +8224,7 @@ public final class MedicalRecordOuterClass {
       public Builder setBloodSugar(float value) {
 
         bloodSugar_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -7499,7 +8237,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearBloodSugar() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000200);
         bloodSugar_ = 0F;
         onChanged();
         return this;
@@ -7530,7 +8268,7 @@ public final class MedicalRecordOuterClass {
       public Builder setSystolicPressure(float value) {
 
         systolicPressure_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -7543,7 +8281,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearSystolicPressure() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000400);
         systolicPressure_ = 0F;
         onChanged();
         return this;
@@ -7574,7 +8312,7 @@ public final class MedicalRecordOuterClass {
       public Builder setDiastolicPressure(float value) {
 
         diastolicPressure_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -7587,7 +8325,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearDiastolicPressure() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000800);
         diastolicPressure_ = 0F;
         onChanged();
         return this;
@@ -7618,7 +8356,7 @@ public final class MedicalRecordOuterClass {
       public Builder setBreath(long value) {
 
         breath_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -7631,7 +8369,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearBreath() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00001000);
         breath_ = 0L;
         onChanged();
         return this;
@@ -7692,7 +8430,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         familyHistory_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -7706,7 +8444,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearFamilyHistory() {
         familyHistory_ = getDefaultInstance().getFamilyHistory();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -7724,7 +8462,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         familyHistory_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -7784,7 +8522,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         maritalReproductiveHistory_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -7798,7 +8536,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearMaritalReproductiveHistory() {
         maritalReproductiveHistory_ = getDefaultInstance().getMaritalReproductiveHistory();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
@@ -7816,7 +8554,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         maritalReproductiveHistory_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -7876,7 +8614,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         allergyHistory_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -7890,7 +8628,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearAllergyHistory() {
         allergyHistory_ = getDefaultInstance().getAllergyHistory();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -7908,7 +8646,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         allergyHistory_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -7938,7 +8676,7 @@ public final class MedicalRecordOuterClass {
       public Builder setDiagnosisTreatmentSign(long value) {
 
         diagnosisTreatmentSign_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -7951,7 +8689,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearDiagnosisTreatmentSign() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         diagnosisTreatmentSign_ = 0L;
         onChanged();
         return this;
@@ -8012,7 +8750,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         onsetSolarTerm_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -8026,7 +8764,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearOnsetSolarTerm() {
         onsetSolarTerm_ = getDefaultInstance().getOnsetSolarTerm();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
       }
@@ -8044,7 +8782,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         onsetSolarTerm_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -8104,7 +8842,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         treatmentRecommendations_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -8118,7 +8856,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearTreatmentRecommendations() {
         treatmentRecommendations_ = getDefaultInstance().getTreatmentRecommendations();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00040000);
         onChanged();
         return this;
       }
@@ -8136,7 +8874,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         treatmentRecommendations_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -8147,7 +8885,7 @@ public final class MedicalRecordOuterClass {
        * 医生
        * </pre>
        *
-       * <code>string doctor = 5;</code>
+       * <code>string doctor = 11;</code>
        * @return The doctor.
        */
       public java.lang.String getDoctor() {
@@ -8167,7 +8905,7 @@ public final class MedicalRecordOuterClass {
        * 医生
        * </pre>
        *
-       * <code>string doctor = 5;</code>
+       * <code>string doctor = 11;</code>
        * @return The bytes for doctor.
        */
       public com.google.protobuf.ByteString
@@ -8188,7 +8926,7 @@ public final class MedicalRecordOuterClass {
        * 医生
        * </pre>
        *
-       * <code>string doctor = 5;</code>
+       * <code>string doctor = 11;</code>
        * @param value The doctor to set.
        * @return This builder for chaining.
        */
@@ -8196,7 +8934,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         doctor_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -8205,12 +8943,12 @@ public final class MedicalRecordOuterClass {
        * 医生
        * </pre>
        *
-       * <code>string doctor = 5;</code>
+       * <code>string doctor = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDoctor() {
         doctor_ = getDefaultInstance().getDoctor();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
       }
@@ -8219,7 +8957,7 @@ public final class MedicalRecordOuterClass {
        * 医生
        * </pre>
        *
-       * <code>string doctor = 5;</code>
+       * <code>string doctor = 11;</code>
        * @param value The bytes for doctor to set.
        * @return This builder for chaining.
        */
@@ -8228,7 +8966,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         doctor_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -8239,7 +8977,7 @@ public final class MedicalRecordOuterClass {
        * 主诉
        * </pre>
        *
-       * <code>string chief_complaint = 6;</code>
+       * <code>string chief_complaint = 12;</code>
        * @return The chiefComplaint.
        */
       public java.lang.String getChiefComplaint() {
@@ -8259,7 +8997,7 @@ public final class MedicalRecordOuterClass {
        * 主诉
        * </pre>
        *
-       * <code>string chief_complaint = 6;</code>
+       * <code>string chief_complaint = 12;</code>
        * @return The bytes for chiefComplaint.
        */
       public com.google.protobuf.ByteString
@@ -8280,7 +9018,7 @@ public final class MedicalRecordOuterClass {
        * 主诉
        * </pre>
        *
-       * <code>string chief_complaint = 6;</code>
+       * <code>string chief_complaint = 12;</code>
        * @param value The chiefComplaint to set.
        * @return This builder for chaining.
        */
@@ -8288,7 +9026,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         chiefComplaint_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -8297,12 +9035,12 @@ public final class MedicalRecordOuterClass {
        * 主诉
        * </pre>
        *
-       * <code>string chief_complaint = 6;</code>
+       * <code>string chief_complaint = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearChiefComplaint() {
         chiefComplaint_ = getDefaultInstance().getChiefComplaint();
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         onChanged();
         return this;
       }
@@ -8311,7 +9049,7 @@ public final class MedicalRecordOuterClass {
        * 主诉
        * </pre>
        *
-       * <code>string chief_complaint = 6;</code>
+       * <code>string chief_complaint = 12;</code>
        * @param value The bytes for chiefComplaint to set.
        * @return This builder for chaining.
        */
@@ -8320,7 +9058,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         chiefComplaint_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -8380,7 +9118,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         currentMedicalHistory_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -8394,7 +9132,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearCurrentMedicalHistory() {
         currentMedicalHistory_ = getDefaultInstance().getCurrentMedicalHistory();
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
       }
@@ -8412,7 +9150,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         currentMedicalHistory_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -8472,7 +9210,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pastHistory_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -8486,7 +9224,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearPastHistory() {
         pastHistory_ = getDefaultInstance().getPastHistory();
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;
       }
@@ -8504,7 +9242,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         pastHistory_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -8564,7 +9302,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pulseCondition_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -8578,7 +9316,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearPulseCondition() {
         pulseCondition_ = getDefaultInstance().getPulseCondition();
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00800000);
         onChanged();
         return this;
       }
@@ -8596,7 +9334,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         pulseCondition_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -8656,7 +9394,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         tongueImage_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -8670,7 +9408,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearTongueImage() {
         tongueImage_ = getDefaultInstance().getTongueImage();
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x01000000);
         onChanged();
         return this;
       }
@@ -8688,7 +9426,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         tongueImage_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -8718,7 +9456,7 @@ public final class MedicalRecordOuterClass {
       public Builder setHeartRate(long value) {
 
         heartRate_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
@@ -8731,7 +9469,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearHeartRate() {
-        bitField0_ = (bitField0_ & ~0x00200000);
+        bitField0_ = (bitField0_ & ~0x02000000);
         heartRate_ = 0L;
         onChanged();
         return this;
@@ -8792,7 +9530,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         physicalExamination_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
@@ -8806,7 +9544,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearPhysicalExamination() {
         physicalExamination_ = getDefaultInstance().getPhysicalExamination();
-        bitField0_ = (bitField0_ & ~0x00400000);
+        bitField0_ = (bitField0_ & ~0x04000000);
         onChanged();
         return this;
       }
@@ -8824,7 +9562,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         physicalExamination_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
@@ -8884,7 +9622,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         auxiliaryExamination_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -8898,7 +9636,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearAuxiliaryExamination() {
         auxiliaryExamination_ = getDefaultInstance().getAuxiliaryExamination();
-        bitField0_ = (bitField0_ & ~0x00800000);
+        bitField0_ = (bitField0_ & ~0x08000000);
         onChanged();
         return this;
       }
@@ -8916,7 +9654,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         auxiliaryExamination_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -8976,7 +9714,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         westernMedicineDiagnosis_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x10000000;
         onChanged();
         return this;
       }
@@ -8990,7 +9728,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearWesternMedicineDiagnosis() {
         westernMedicineDiagnosis_ = getDefaultInstance().getWesternMedicineDiagnosis();
-        bitField0_ = (bitField0_ & ~0x01000000);
+        bitField0_ = (bitField0_ & ~0x10000000);
         onChanged();
         return this;
       }
@@ -9008,7 +9746,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         westernMedicineDiagnosis_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x10000000;
         onChanged();
         return this;
       }
@@ -9068,7 +9806,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         westernMedicineMainDiagnosis_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x20000000;
         onChanged();
         return this;
       }
@@ -9082,7 +9820,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearWesternMedicineMainDiagnosis() {
         westernMedicineMainDiagnosis_ = getDefaultInstance().getWesternMedicineMainDiagnosis();
-        bitField0_ = (bitField0_ & ~0x02000000);
+        bitField0_ = (bitField0_ & ~0x20000000);
         onChanged();
         return this;
       }
@@ -9100,7 +9838,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         westernMedicineMainDiagnosis_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x20000000;
         onChanged();
         return this;
       }
@@ -9160,7 +9898,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         chineseMedicineDiagnosis_ = value;
-        bitField0_ |= 0x04000000;
+        bitField0_ |= 0x40000000;
         onChanged();
         return this;
       }
@@ -9174,7 +9912,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearChineseMedicineDiagnosis() {
         chineseMedicineDiagnosis_ = getDefaultInstance().getChineseMedicineDiagnosis();
-        bitField0_ = (bitField0_ & ~0x04000000);
+        bitField0_ = (bitField0_ & ~0x40000000);
         onChanged();
         return this;
       }
@@ -9192,7 +9930,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         chineseMedicineDiagnosis_ = value;
-        bitField0_ |= 0x04000000;
+        bitField0_ |= 0x40000000;
         onChanged();
         return this;
       }
@@ -9252,7 +9990,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         chineseMedicineMainDiagnosis_ = value;
-        bitField0_ |= 0x08000000;
+        bitField0_ |= 0x80000000;
         onChanged();
         return this;
       }
@@ -9266,7 +10004,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearChineseMedicineMainDiagnosis() {
         chineseMedicineMainDiagnosis_ = getDefaultInstance().getChineseMedicineMainDiagnosis();
-        bitField0_ = (bitField0_ & ~0x08000000);
+        bitField0_ = (bitField0_ & ~0x80000000);
         onChanged();
         return this;
       }
@@ -9284,7 +10022,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         chineseMedicineMainDiagnosis_ = value;
-        bitField0_ |= 0x08000000;
+        bitField0_ |= 0x80000000;
         onChanged();
         return this;
       }
@@ -9344,7 +10082,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         syndromeType_ = value;
-        bitField0_ |= 0x10000000;
+        bitField1_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -9358,7 +10096,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearSyndromeType() {
         syndromeType_ = getDefaultInstance().getSyndromeType();
-        bitField0_ = (bitField0_ & ~0x10000000);
+        bitField1_ = (bitField1_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -9376,7 +10114,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         syndromeType_ = value;
-        bitField0_ |= 0x10000000;
+        bitField1_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -9436,7 +10174,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         therapeuticMethod_ = value;
-        bitField0_ |= 0x20000000;
+        bitField1_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -9450,7 +10188,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearTherapeuticMethod() {
         therapeuticMethod_ = getDefaultInstance().getTherapeuticMethod();
-        bitField0_ = (bitField0_ & ~0x20000000);
+        bitField1_ = (bitField1_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -9468,7 +10206,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         therapeuticMethod_ = value;
-        bitField0_ |= 0x20000000;
+        bitField1_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -9528,7 +10266,7 @@ public final class MedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         visitTime_ = value;
-        bitField0_ |= 0x40000000;
+        bitField1_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -9542,7 +10280,7 @@ public final class MedicalRecordOuterClass {
        */
       public Builder clearVisitTime() {
         visitTime_ = getDefaultInstance().getVisitTime();
-        bitField0_ = (bitField0_ & ~0x40000000);
+        bitField1_ = (bitField1_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -9560,7 +10298,7 @@ public final class MedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         visitTime_ = value;
-        bitField0_ |= 0x40000000;
+        bitField1_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -9590,7 +10328,7 @@ public final class MedicalRecordOuterClass {
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x80000000;
+        bitField1_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -9603,7 +10341,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x80000000);
+        bitField1_ = (bitField1_ & ~0x00000008);
         status_ = 0L;
         onChanged();
         return this;
@@ -9634,7 +10372,7 @@ public final class MedicalRecordOuterClass {
       public Builder setAge(long value) {
 
         age_ = value;
-        bitField1_ |= 0x00000001;
+        bitField1_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -9647,7 +10385,7 @@ public final class MedicalRecordOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearAge() {
-        bitField1_ = (bitField1_ & ~0x00000001);
+        bitField1_ = (bitField1_ & ~0x00000010);
         age_ = 0L;
         onChanged();
         return this;
@@ -9716,503 +10454,6 @@ public final class MedicalRecordOuterClass {
 
   }
 
-  public interface UpdateMedicalRecordRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.medical_record.UpdateMedicalRecordRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 病历id
-     * </pre>
-     *
-     * <code>int64 id = 3;</code>
-     * @return The id.
-     */
-    long getId();
-  }
-  /**
-   * Protobuf type {@code apollo.medical_record.UpdateMedicalRecordRequest}
-   */
-  public static final class UpdateMedicalRecordRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.medical_record.UpdateMedicalRecordRequest)
-      UpdateMedicalRecordRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use UpdateMedicalRecordRequest.newBuilder() to construct.
-    private UpdateMedicalRecordRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private UpdateMedicalRecordRequest() {
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new UpdateMedicalRecordRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.medical_record.MedicalRecordOuterClass.internal_static_apollo_medical_record_UpdateMedicalRecordRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.medical_record.MedicalRecordOuterClass.internal_static_apollo_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.class, apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 3;
-    private long id_ = 0L;
-    /**
-     * <pre>
-     * 病历id
-     * </pre>
-     *
-     * <code>int64 id = 3;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(3, id_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, id_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest)) {
-        return super.equals(obj);
-      }
-      apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest other = (apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest) obj;
-
-      if (getId()
-          != other.getId()) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.medical_record.UpdateMedicalRecordRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.medical_record.UpdateMedicalRecordRequest)
-        apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.medical_record.MedicalRecordOuterClass.internal_static_apollo_medical_record_UpdateMedicalRecordRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.medical_record.MedicalRecordOuterClass.internal_static_apollo_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.class, apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.Builder.class);
-      }
-
-      // Construct using apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        id_ = 0L;
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.medical_record.MedicalRecordOuterClass.internal_static_apollo_medical_record_UpdateMedicalRecordRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest getDefaultInstanceForType() {
-        return apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest build() {
-        apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest buildPartial() {
-        apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest result = new apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest) {
-          return mergeFrom((apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest other) {
-        if (other == apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 24: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <pre>
-       * 病历id
-       * </pre>
-       *
-       * <code>int64 id = 3;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <pre>
-       * 病历id
-       * </pre>
-       *
-       * <code>int64 id = 3;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 病历id
-       * </pre>
-       *
-       * <code>int64 id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.medical_record.UpdateMedicalRecordRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.medical_record.UpdateMedicalRecordRequest)
-    private static final apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest();
-    }
-
-    public static apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<UpdateMedicalRecordRequest>
-        PARSER = new com.google.protobuf.AbstractParser<UpdateMedicalRecordRequest>() {
-      @java.lang.Override
-      public UpdateMedicalRecordRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<UpdateMedicalRecordRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<UpdateMedicalRecordRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_medical_record_GetMedicalRecordRequest_descriptor;
   private static final 
@@ -10243,11 +10484,6 @@ public final class MedicalRecordOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_medical_record_UpdateMedicalRecordRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -10260,57 +10496,57 @@ public final class MedicalRecordOuterClass {
       "\n*apollo/medical_record/medical_record.p" +
       "roto\022\025apollo.medical_record\032\033google/prot" +
       "obuf/empty.proto\"%\n\027GetMedicalRecordRequ" +
-      "est\022\n\n\002id\030\001 \001(\003\"k\n\032CreateMedicalRecordRe" +
+      "est\022\n\n\002id\030\001 \001(\003\"\177\n\032CreateMedicalRecordRe" +
       "quest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010b" +
       "irthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005" +
-      " \001(\t\"\204\001\n\033GetMedicalRecordListRequest\022\014\n\004" +
-      "page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\016\n\006filter\030" +
-      "\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart_time\030\005 \001(" +
-      "\t\022\020\n\010end_time\030\006 \001(\t\"b\n\034GetMedicalRecordL" +
-      "istResponse\022\r\n\005total\030\001 \001(\003\0223\n\005items\030\002 \003(" +
-      "\0132$.apollo.medical_record.MedicalRecord\"" +
-      "(\n\032DeleteMedicalRecordRequest\022\n\n\002id\030\001 \001(" +
-      "\003\"\324\006\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\022\n\npatie" +
-      "nt_id\030\002 \001(\003\022\016\n\006height\030\033 \001(\003\022\016\n\006weight\030\034 " +
-      "\001(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013blood_sugar\030" +
-      "\036 \001(\002\022\031\n\021systolic_pressure\030\037 \001(\002\022\032\n\022dias" +
-      "tolic_pressure\030  \001(\002\022\016\n\006breath\030! \001(\003\022\026\n\016" +
-      "family_history\030\" \001(\t\022$\n\034marital_reproduc" +
-      "tive_history\030# \001(\t\022\027\n\017allergy_history\030$ " +
-      "\001(\t\022 \n\030diagnosis_treatment_sign\030% \001(\003\022\030\n" +
-      "\020onset_solar_term\030& \001(\t\022!\n\031treatment_rec" +
-      "ommendations\030\' \001(\t\022\016\n\006doctor\030\005 \001(\t\022\027\n\017ch" +
-      "ief_complaint\030\006 \001(\t\022\037\n\027current_medical_h" +
-      "istory\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pu" +
-      "lse_condition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(" +
-      "\t\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_examin" +
-      "ation\030\016 \001(\t\022\035\n\025auxiliary_examination\030( \001" +
-      "(\t\022\"\n\032western_medicine_diagnosis\030\017 \001(\t\022\'" +
-      "\n\037western_medicine_main_diagnosis\030) \001(\t\022" +
-      "\"\n\032chinese_medicine_diagnosis\030\020 \001(\t\022\'\n\037c" +
-      "hinese_medicine_main_diagnosis\030* \001(\t\022\025\n\r" +
-      "syndrome_type\030\021 \001(\t\022\032\n\022therapeutic_metho" +
-      "d\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 " +
-      "\001(\003\022\013\n\003age\030\026 \001(\003\"(\n\032UpdateMedicalRecordR" +
-      "equest\022\n\n\002id\030\003 \001(\0032\316\004\n\024MedicalRecordServ" +
-      "ice\022p\n\023CreateMedicalRecord\0221.apollo.medi" +
-      "cal_record.CreateMedicalRecordRequest\032$." +
-      "apollo.medical_record.MedicalRecord\"\000\022\201\001" +
-      "\n\024GetMedicalRecordList\0222.apollo.medical_" +
-      "record.GetMedicalRecordListRequest\0323.apo" +
-      "llo.medical_record.GetMedicalRecordListR" +
-      "esponse\"\000\022p\n\023UpdateMedicalRecord\0221.apoll" +
-      "o.medical_record.UpdateMedicalRecordRequ" +
-      "est\032$.apollo.medical_record.MedicalRecor" +
-      "d\"\000\022b\n\023DeleteMedicalRecord\0221.apollo.medi" +
-      "cal_record.DeleteMedicalRecordRequest\032\026." +
-      "google.protobuf.Empty\"\000\022j\n\020GetMedicalRec" +
-      "ord\022..apollo.medical_record.GetMedicalRe" +
-      "cordRequest\032$.apollo.medical_record.Medi" +
-      "calRecord\"\000Bi\n\025apollo.medical_recordB\027Me" +
-      "dicalRecordOuterClassZ7gitlab.yzygs.com/" +
-      "physician/idl/go/apollo/medical_recordb\006" +
-      "proto3"
+      " \001(\t\022\022\n\npatient_id\030\006 \001(\003\"\204\001\n\033GetMedicalR" +
+      "ecordListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_s" +
+      "ize\030\002 \001(\003\022\016\n\006filter\030\004 \001(\t\022\016\n\006status\030\007 \001(" +
+      "\003\022\022\n\nstart_time\030\005 \001(\t\022\020\n\010end_time\030\006 \001(\t\"" +
+      "b\n\034GetMedicalRecordListResponse\022\r\n\005total" +
+      "\030\001 \001(\003\0223\n\005items\030\002 \003(\0132$.apollo.medical_r" +
+      "ecord.MedicalRecord\"(\n\032DeleteMedicalReco" +
+      "rdRequest\022\n\n\002id\030\001 \001(\003\"\223\007\n\rMedicalRecord\022" +
+      "\n\n\002id\030\025 \001(\003\022\022\n\npatient_id\030\002 \001(\003\022\014\n\004name\030" +
+      "\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010" +
+      "birthday\030\006 \001(\t\022\016\n\006height\030\033 \001(\003\022\016\n\006weight" +
+      "\030\034 \001(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013blood_sug" +
+      "ar\030\036 \001(\002\022\031\n\021systolic_pressure\030\037 \001(\002\022\032\n\022d" +
+      "iastolic_pressure\030  \001(\002\022\016\n\006breath\030! \001(\003\022" +
+      "\026\n\016family_history\030\" \001(\t\022$\n\034marital_repro" +
+      "ductive_history\030# \001(\t\022\027\n\017allergy_history" +
+      "\030$ \001(\t\022 \n\030diagnosis_treatment_sign\030% \001(\003" +
+      "\022\030\n\020onset_solar_term\030& \001(\t\022!\n\031treatment_" +
+      "recommendations\030\' \001(\t\022\016\n\006doctor\030\013 \001(\t\022\027\n" +
+      "\017chief_complaint\030\014 \001(\t\022\037\n\027current_medica" +
+      "l_history\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n" +
+      "\017pulse_condition\030\t \001(\t\022\024\n\014tongue_image\030\n" +
+      " \001(\t\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_exa" +
+      "mination\030\016 \001(\t\022\035\n\025auxiliary_examination\030" +
+      "( \001(\t\022\"\n\032western_medicine_diagnosis\030\017 \001(" +
+      "\t\022\'\n\037western_medicine_main_diagnosis\030) \001" +
+      "(\t\022\"\n\032chinese_medicine_diagnosis\030\020 \001(\t\022\'" +
+      "\n\037chinese_medicine_main_diagnosis\030* \001(\t\022" +
+      "\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022therapeutic_me" +
+      "thod\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status" +
+      "\030\024 \001(\003\022\013\n\003age\030\026 \001(\0032\301\004\n\024MedicalRecordSer" +
+      "vice\022p\n\023CreateMedicalRecord\0221.apollo.med" +
+      "ical_record.CreateMedicalRecordRequest\032$" +
+      ".apollo.medical_record.MedicalRecord\"\000\022\201" +
+      "\001\n\024GetMedicalRecordList\0222.apollo.medical" +
+      "_record.GetMedicalRecordListRequest\0323.ap" +
+      "ollo.medical_record.GetMedicalRecordList" +
+      "Response\"\000\022c\n\023UpdateMedicalRecord\022$.apol" +
+      "lo.medical_record.MedicalRecord\032$.apollo" +
+      ".medical_record.MedicalRecord\"\000\022b\n\023Delet" +
+      "eMedicalRecord\0221.apollo.medical_record.D" +
+      "eleteMedicalRecordRequest\032\026.google.proto" +
+      "buf.Empty\"\000\022j\n\020GetMedicalRecord\022..apollo" +
+      ".medical_record.GetMedicalRecordRequest\032" +
+      "$.apollo.medical_record.MedicalRecord\"\000B" +
+      "i\n\025apollo.medical_recordB\027MedicalRecordO" +
+      "uterClassZ7gitlab.yzygs.com/physician/id" +
+      "l/go/apollo/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10328,7 +10564,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_CreateMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_CreateMedicalRecordRequest_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "Doctor", });
+        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "Doctor", "PatientId", });
     internal_static_apollo_medical_record_GetMedicalRecordListRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_medical_record_GetMedicalRecordListRequest_fieldAccessorTable = new
@@ -10352,13 +10588,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", });
-    internal_static_apollo_medical_record_UpdateMedicalRecordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
-    internal_static_apollo_medical_record_UpdateMedicalRecordRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_medical_record_UpdateMedicalRecordRequest_descriptor,
-        new java.lang.String[] { "Id", });
+        new java.lang.String[] { "Id", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 
