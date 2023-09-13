@@ -106,7 +106,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/medical_recordCreateMedicalRecordRequest"
+              "$ref": "#/definitions/zeusmedical_recordCreateMedicalRecordRequest"
             }
           }
         ],
@@ -226,6 +226,10 @@
                 "externalTreatmentMedicalAdvice": {
                   "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
                   "title": "外治方案"
+                },
+                "patient": {
+                  "$ref": "#/definitions/patientPatient",
+                  "title": "患者信息"
                 }
               }
             }
@@ -360,32 +364,6 @@
       },
       "title": "项目材料表"
     },
-    "medical_recordCreateMedicalRecordRequest": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "title": "名字"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "性别, 1男 2女"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "生日"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "医生"
-        }
-      }
-    },
     "medical_recordGetMedicalRecordListResponse": {
       "type": "object",
       "properties": {
@@ -422,6 +400,10 @@
         "externalTreatmentMedicalAdvice": {
           "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
           "title": "外治方案"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "患者信息"
         }
       }
     },
@@ -437,6 +419,23 @@
           "type": "string",
           "format": "int64",
           "title": "患者id"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
         },
         "height": {
           "type": "string",
@@ -594,8 +593,59 @@
         "externalTreatmentMedicalAdvice": {
           "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
           "title": "外治方案"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "患者信息"
         }
       }
+    },
+    "patientPatient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "idCard": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "district": {
+          "type": "string",
+          "title": "所在地"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        }
+      },
+      "title": "患者表"
     },
     "prescriptionDrugInfo": {
       "type": "object",
@@ -717,6 +767,32 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
+        }
+      }
+    },
+    "zeusmedical_recordCreateMedicalRecordRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名字"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
         }
       }
     }

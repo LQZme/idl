@@ -48,6 +48,23 @@
           "format": "int64",
           "title": "患者id"
         },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
         "height": {
           "type": "string",
           "format": "int64",
