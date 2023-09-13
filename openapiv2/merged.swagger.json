@@ -15572,6 +15572,10 @@
 					"title": "中医主要诊断",
 					"type": "string"
 				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
 				"currentMedicalHistory": {
 					"title": "现病史",
 					"type": "string"

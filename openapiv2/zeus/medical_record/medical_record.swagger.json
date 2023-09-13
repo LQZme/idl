@@ -571,6 +571,10 @@
           "type": "string",
           "format": "int64",
           "title": "年龄"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
         }
       },
       "title": "病历"
