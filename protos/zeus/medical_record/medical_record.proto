@@ -14,7 +14,7 @@ import "apollo/patient/patient.proto";
 
 service MedicalRecordService {
   // 新建病历
-  rpc CreateMedicalRecord(apollo.medical_record.CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
+  rpc CreateMedicalRecord(CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
     option (google.api.http) = {
       post: "/v1/zeus/medical_record"
       body: "*"
@@ -45,6 +45,14 @@ service MedicalRecordService {
       get: "/v1/zeus/medical_record/{id}"
     };
   }
+}
+
+message CreateMedicalRecordRequest {
+  string name = 1; // 名字
+  int64 gender = 2; // 性别, 1男 2女
+  string birthday = 3; // 生日
+  string phone = 4; // 手机号
+  string doctor = 5; // 医生
 }
 
 message GetMedicalRecordResponse {
