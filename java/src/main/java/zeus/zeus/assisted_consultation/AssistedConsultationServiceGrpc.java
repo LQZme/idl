@@ -16,28 +16,28 @@ public final class AssistedConsultationServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getGetDiseaseListMethod;
+      apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getGetDiseaseListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetDiseaseList",
       requestType = com.google.protobuf.Empty.class,
-      responseType = zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse.class,
+      responseType = apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getGetDiseaseListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getGetDiseaseListMethod;
+      apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getGetDiseaseListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getGetDiseaseListMethod;
     if ((getGetDiseaseListMethod = AssistedConsultationServiceGrpc.getGetDiseaseListMethod) == null) {
       synchronized (AssistedConsultationServiceGrpc.class) {
         if ((getGetDiseaseListMethod = AssistedConsultationServiceGrpc.getGetDiseaseListMethod) == null) {
           AssistedConsultationServiceGrpc.getGetDiseaseListMethod = getGetDiseaseListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDiseaseList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse.getDefaultInstance()))
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new AssistedConsultationServiceMethodDescriptorSupplier("GetDiseaseList"))
               .build();
         }
@@ -46,29 +46,29 @@ public final class AssistedConsultationServiceGrpc {
     return getGetDiseaseListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.Disease,
-      zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getGetConsultationListMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.Disease,
+      apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getGetConsultationListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetConsultationList",
-      requestType = zeus.assisted_consultation.AssistedConsultationOuterClass.Disease.class,
-      responseType = zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse.class,
+      requestType = apollo.assisted_consultation.AssistedConsultationOuterClass.Disease.class,
+      responseType = apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.Disease,
-      zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getGetConsultationListMethod() {
-    io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.Disease, zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getGetConsultationListMethod;
+  public static io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.Disease,
+      apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getGetConsultationListMethod() {
+    io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.Disease, apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getGetConsultationListMethod;
     if ((getGetConsultationListMethod = AssistedConsultationServiceGrpc.getGetConsultationListMethod) == null) {
       synchronized (AssistedConsultationServiceGrpc.class) {
         if ((getGetConsultationListMethod = AssistedConsultationServiceGrpc.getGetConsultationListMethod) == null) {
           AssistedConsultationServiceGrpc.getGetConsultationListMethod = getGetConsultationListMethod =
-              io.grpc.MethodDescriptor.<zeus.assisted_consultation.AssistedConsultationOuterClass.Disease, zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.assisted_consultation.AssistedConsultationOuterClass.Disease, apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetConsultationList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.assisted_consultation.AssistedConsultationOuterClass.Disease.getDefaultInstance()))
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.Disease.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse.getDefaultInstance()))
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new AssistedConsultationServiceMethodDescriptorSupplier("GetConsultationList"))
               .build();
         }
@@ -77,29 +77,29 @@ public final class AssistedConsultationServiceGrpc {
     return getGetConsultationListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
-      zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
+      apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetDiseaseInfoAndTreatmentPlan",
-      requestType = zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.class,
-      responseType = zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.class,
+      requestType = apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.class,
+      responseType = apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
-      zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod() {
-    io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest, zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod;
+  public static io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
+      apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod() {
+    io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getGetDiseaseInfoAndTreatmentPlanMethod;
     if ((getGetDiseaseInfoAndTreatmentPlanMethod = AssistedConsultationServiceGrpc.getGetDiseaseInfoAndTreatmentPlanMethod) == null) {
       synchronized (AssistedConsultationServiceGrpc.class) {
         if ((getGetDiseaseInfoAndTreatmentPlanMethod = AssistedConsultationServiceGrpc.getGetDiseaseInfoAndTreatmentPlanMethod) == null) {
           AssistedConsultationServiceGrpc.getGetDiseaseInfoAndTreatmentPlanMethod = getGetDiseaseInfoAndTreatmentPlanMethod =
-              io.grpc.MethodDescriptor.<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest, zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDiseaseInfoAndTreatmentPlan"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.getDefaultInstance()))
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.getDefaultInstance()))
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.getDefaultInstance()))
               .setSchemaDescriptor(new AssistedConsultationServiceMethodDescriptorSupplier("GetDiseaseInfoAndTreatmentPlan"))
               .build();
         }
@@ -162,7 +162,7 @@ public final class AssistedConsultationServiceGrpc {
      * </pre>
      */
     public void getDiseaseList(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseListMethod(), responseObserver);
     }
 
@@ -171,8 +171,8 @@ public final class AssistedConsultationServiceGrpc {
      * 获取问诊列表
      * </pre>
      */
-    public void getConsultationList(zeus.assisted_consultation.AssistedConsultationOuterClass.Disease request,
-        io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> responseObserver) {
+    public void getConsultationList(apollo.assisted_consultation.AssistedConsultationOuterClass.Disease request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetConsultationListMethod(), responseObserver);
     }
 
@@ -181,8 +181,8 @@ public final class AssistedConsultationServiceGrpc {
      * 获取证型结果及治疗方案
      * </pre>
      */
-    public void getDiseaseInfoAndTreatmentPlan(zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request,
-        io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
+    public void getDiseaseInfoAndTreatmentPlan(apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseInfoAndTreatmentPlanMethod(), responseObserver);
     }
 
@@ -193,21 +193,21 @@ public final class AssistedConsultationServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse>(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse>(
                   this, METHODID_GET_DISEASE_LIST)))
           .addMethod(
             getGetConsultationListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.assisted_consultation.AssistedConsultationOuterClass.Disease,
-                zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse>(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.Disease,
+                apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse>(
                   this, METHODID_GET_CONSULTATION_LIST)))
           .addMethod(
             getGetDiseaseInfoAndTreatmentPlanMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
-                zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
+                apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
                   this, METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN)))
           .build();
     }
@@ -233,7 +233,7 @@ public final class AssistedConsultationServiceGrpc {
      * </pre>
      */
     public void getDiseaseList(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDiseaseListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -243,8 +243,8 @@ public final class AssistedConsultationServiceGrpc {
      * 获取问诊列表
      * </pre>
      */
-    public void getConsultationList(zeus.assisted_consultation.AssistedConsultationOuterClass.Disease request,
-        io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> responseObserver) {
+    public void getConsultationList(apollo.assisted_consultation.AssistedConsultationOuterClass.Disease request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetConsultationListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -254,8 +254,8 @@ public final class AssistedConsultationServiceGrpc {
      * 获取证型结果及治疗方案
      * </pre>
      */
-    public void getDiseaseInfoAndTreatmentPlan(zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request,
-        io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
+    public void getDiseaseInfoAndTreatmentPlan(apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions()), request, responseObserver);
     }
@@ -280,7 +280,7 @@ public final class AssistedConsultationServiceGrpc {
      * 获取疾病列表
      * </pre>
      */
-    public zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse getDiseaseList(com.google.protobuf.Empty request) {
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse getDiseaseList(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDiseaseListMethod(), getCallOptions(), request);
     }
@@ -290,7 +290,7 @@ public final class AssistedConsultationServiceGrpc {
      * 获取问诊列表
      * </pre>
      */
-    public zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse getConsultationList(zeus.assisted_consultation.AssistedConsultationOuterClass.Disease request) {
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse getConsultationList(apollo.assisted_consultation.AssistedConsultationOuterClass.Disease request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetConsultationListMethod(), getCallOptions(), request);
     }
@@ -300,7 +300,7 @@ public final class AssistedConsultationServiceGrpc {
      * 获取证型结果及治疗方案
      * </pre>
      */
-    public zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse getDiseaseInfoAndTreatmentPlan(zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request) {
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse getDiseaseInfoAndTreatmentPlan(apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions(), request);
     }
@@ -325,7 +325,7 @@ public final class AssistedConsultationServiceGrpc {
      * 获取疾病列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getDiseaseList(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse> getDiseaseList(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDiseaseListMethod(), getCallOptions()), request);
@@ -336,8 +336,8 @@ public final class AssistedConsultationServiceGrpc {
      * 获取问诊列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getConsultationList(
-        zeus.assisted_consultation.AssistedConsultationOuterClass.Disease request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse> getConsultationList(
+        apollo.assisted_consultation.AssistedConsultationOuterClass.Disease request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetConsultationListMethod(), getCallOptions()), request);
     }
@@ -347,8 +347,8 @@ public final class AssistedConsultationServiceGrpc {
      * 获取证型结果及治疗方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getDiseaseInfoAndTreatmentPlan(
-        zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getDiseaseInfoAndTreatmentPlan(
+        apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions()), request);
     }
@@ -377,15 +377,15 @@ public final class AssistedConsultationServiceGrpc {
       switch (methodId) {
         case METHODID_GET_DISEASE_LIST:
           serviceImpl.getDiseaseList((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.DiseaseListResponse>) responseObserver);
           break;
         case METHODID_GET_CONSULTATION_LIST:
-          serviceImpl.getConsultationList((zeus.assisted_consultation.AssistedConsultationOuterClass.Disease) request,
-              (io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse>) responseObserver);
+          serviceImpl.getConsultationList((apollo.assisted_consultation.AssistedConsultationOuterClass.Disease) request,
+              (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.ConsultationListResponse>) responseObserver);
           break;
         case METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN:
-          serviceImpl.getDiseaseInfoAndTreatmentPlan((zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
+          serviceImpl.getDiseaseInfoAndTreatmentPlan((apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

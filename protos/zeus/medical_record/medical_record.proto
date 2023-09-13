@@ -7,20 +7,21 @@ option java_package = "zeus.medical_record";
 option java_outer_classname = "MedicalRecordOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "validate/validate.proto";
-import "zeus/prescription/prescription.proto";
-import "zeus/external_treatment/external_treatment.proto";
+import "apollo/prescription/prescription.proto";
+import "apollo/medical_record/medical_record.proto";
+import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
+import "apollo/patient/patient.proto";
 
 service MedicalRecordService {
   // 新建病历
-  rpc CreateMedicalRecord(CreateMedicalRecordRequest) returns (MedicalRecord) {
+  rpc CreateMedicalRecord(apollo.medical_record.CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
     option (google.api.http) = {
       post: "/v1/zeus/medical_record"
       body: "*"
     };
   };
   // 病历列表
-  rpc GetMedicalRecordList(GetMedicalRecordListRequest) returns(GetMedicalRecordListResponse) {
+  rpc GetMedicalRecordList(apollo.medical_record.GetMedicalRecordListRequest) returns(apollo.medical_record.GetMedicalRecordListResponse) {
     option (google.api.http) = {
       get: "/v1/zeus/medical_record"
     };
@@ -33,90 +34,37 @@ service MedicalRecordService {
     };
   };
   // 删除病历
-  rpc DeleteMedicalRecord(DeleteMedicalRecordRequest) returns(google.protobuf.Empty) {
+  rpc DeleteMedicalRecord(apollo.medical_record.DeleteMedicalRecordRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/zeus/medical_record/{id}"
     };
   };
   // 获取病历详情
-  rpc GetMedicalRecord(GetMedicalRecordRequest) returns(GetMedicalRecordResponse) {
+  rpc GetMedicalRecord(apollo.medical_record.GetMedicalRecordRequest) returns(GetMedicalRecordResponse) {
     option (google.api.http) = {
       get: "/v1/zeus/medical_record/{id}"
     };
   }
 }
 
-message GetMedicalRecordRequest {
-  int64 id = 1;
-}
-
 message GetMedicalRecordResponse {
-  MedicalRecord medical_record = 1; // 病历基础信息
-  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
-  external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3; // 外治方案
-}
-
-message CreateMedicalRecordRequest {
-  string name = 1; // 名字
-  int64 gender = 2; // 性别, 1男 2女
-  string birthday = 3; // 生日
-  string phone = 4; // 手机号
-  string doctor = 5; // 医生
-}
-
-message GetMedicalRecordListRequest {
-  int64 page = 1;
-  int64 page_size = 2;
-  string filter = 4; // 名字/手机号
-  int64 status = 7; // 状态, 1待诊 2接诊中 3已完成
-  string start_time = 5; // 开始时间
-  string end_time = 6; // 结束时间
-}
-
-message GetMedicalRecordListResponse {
-  int64 total = 1; // 总数
-  repeated MedicalRecord items = 2; // 病历列表
-}
-
-message DeleteMedicalRecordRequest {
-  int64 id = 1; // 病历Id
-}
-
-// 病历
-message MedicalRecord {
-  int64 id = 21; // 主键
-  string name = 1; // 名字
-  int64 gender = 2; // 性别, 1男 2女
-  string birthday = 3; // 生日
-  string phone = 4; // 手机号
-  string doctor = 5; // 医生
-  string chief_complaint = 6; // 主诉
-  string current_medical_history = 7; // 现病史
-  string past_history = 8; // 既往史
-  string pulse_condition = 9; // 脉象
-  string tongue_image = 10; // 舌象
-  int64 blood_pressure = 11; // 血压（mmHg）
-  int64 blood_oxygen = 12; // 血氧（%）
-  int64 heart_rate = 13; // 心率(次/分)
-  string physical_examination = 14; // 体格检查
-  string western_medicine_diagnosis = 15; // 西医诊断
-  string chinese_medicine_diagnosis = 16; // 中医诊断
-  string syndrome_type = 17; // 证型
-  string therapeutic_method = 18; // 治法
-  string visit_time = 19; // 就诊时间
-  int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
-  int64 age = 22; // 年龄
+  apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
+  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
+  apollo.patient.Patient patient = 4; // 患者信息
 }
 
 message UpdateMedicalRecordRequest {
   int64 id = 3; // 病历id
-  MedicalRecord medical_record = 1; // 病历基础信息
-  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
-  external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 4; // 外治方案
+  apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
+  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4; // 外治方案
+  apollo.patient.Patient patient = 5; // 患者信息
 }
 
 message UpdateMedicalRecordResponse {
-  MedicalRecord medical_record = 1; // 病历基础信息
-  repeated prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处理后的处方列表(展示用)
-  external_treatment.ExternalTreatmentPlanDetail external_treatment_plan = 3; // 外治方案
+  apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
+  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处理后的处方列表(展示用)
+  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
+  apollo.patient.Patient patient = 4; // 患者信息
 }

@@ -223,9 +223,13 @@
                   },
                   "title": "处方列表"
                 },
-                "externalTreatmentPlan": {
-                  "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+                "externalTreatmentMedicalAdvice": {
+                  "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
                   "title": "外治方案"
+                },
+                "patient": {
+                  "$ref": "#/definitions/patientPatient",
+                  "title": "患者信息"
                 }
               }
             }
@@ -238,7 +242,7 @@
     }
   },
   "definitions": {
-    "external_treatmentExternalTreatmentPlanDetail": {
+    "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
       "properties": {
         "id": {
@@ -255,48 +259,48 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "number",
-          "format": "float",
-          "title": "总价"
+          "type": "string",
+          "format": "int64",
+          "title": "总价(分)"
         },
         "items": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatmentExternalTreatmentPlanRequest"
+            "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentPlanRequest"
           },
           "title": "外治项目列表"
         }
       }
     },
-    "external_treatmentExternalTreatmentPlanRequest": {
+    "external_treatment_medical_adviceExternalTreatmentPlanRequest": {
       "type": "object",
       "properties": {
         "externalTreatmentProject": {
-          "$ref": "#/definitions/external_treatmentExternalTreatmentProject",
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentProject",
           "title": "外治项目"
         },
         "materials": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatmentProjectMaterial"
+            "$ref": "#/definitions/external_treatment_medical_adviceProjectMaterial"
           },
           "title": "材料列表"
         }
       }
     },
-    "external_treatmentExternalTreatmentProject": {
+    "external_treatment_medical_adviceExternalTreatmentProject": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string",
           "format": "int64"
         },
-        "externalTreatmentPlanId": {
+        "externalTreatmentMedicalAdviceId": {
           "type": "string",
           "format": "int64",
-          "title": "外治方案id"
+          "title": "外治医嘱id"
         },
         "projectId": {
           "type": "string",
@@ -327,7 +331,7 @@
       },
       "title": "外治项目表"
     },
-    "external_treatmentProjectMaterial": {
+    "external_treatment_medical_adviceProjectMaterial": {
       "type": "object",
       "properties": {
         "id": {
@@ -419,9 +423,13 @@
           },
           "title": "处方列表"
         },
-        "externalTreatmentPlan": {
-          "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+        "externalTreatmentMedicalAdvice": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
           "title": "外治方案"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "患者信息"
         }
       }
     },
@@ -433,22 +441,70 @@
           "format": "int64",
           "title": "主键"
         },
-        "name": {
-          "type": "string",
-          "title": "名字"
-        },
-        "gender": {
+        "patientId": {
           "type": "string",
           "format": "int64",
-          "title": "性别, 1男 2女"
+          "title": "患者id"
         },
-        "birthday": {
+        "height": {
           "type": "string",
-          "title": "生日"
+          "format": "int64",
+          "title": "身高(cm)"
         },
-        "phone": {
+        "weight": {
+          "type": "number",
+          "format": "float",
+          "title": "体重(kg)"
+        },
+        "temperature": {
+          "type": "number",
+          "format": "float",
+          "title": "体温(°C)"
+        },
+        "bloodSugar": {
+          "type": "number",
+          "format": "float",
+          "title": "血糖(mmo/L)"
+        },
+        "systolicPressure": {
+          "type": "number",
+          "format": "float",
+          "title": "收缩压(mmHg)"
+        },
+        "diastolicPressure": {
+          "type": "number",
+          "format": "float",
+          "title": "舒张压(mmHg)"
+        },
+        "breath": {
           "type": "string",
-          "title": "手机号"
+          "format": "int64",
+          "title": "呼吸(次)"
+        },
+        "familyHistory": {
+          "type": "string",
+          "title": "家族史"
+        },
+        "maritalReproductiveHistory": {
+          "type": "string",
+          "title": "婚育史"
+        },
+        "allergyHistory": {
+          "type": "string",
+          "title": "过敏史"
+        },
+        "diagnosisTreatmentSign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
+        },
+        "onsetSolarTerm": {
+          "type": "string",
+          "title": "发病节气"
+        },
+        "treatmentRecommendations": {
+          "type": "string",
+          "title": "治疗建议"
         },
         "doctor": {
           "type": "string",
@@ -474,16 +530,6 @@
           "type": "string",
           "title": "舌象"
         },
-        "bloodPressure": {
-          "type": "string",
-          "format": "int64",
-          "title": "血压（mmHg）"
-        },
-        "bloodOxygen": {
-          "type": "string",
-          "format": "int64",
-          "title": "血氧（%）"
-        },
         "heartRate": {
           "type": "string",
           "format": "int64",
@@ -493,13 +539,25 @@
           "type": "string",
           "title": "体格检查"
         },
+        "auxiliaryExamination": {
+          "type": "string",
+          "title": "辅助检查"
+        },
         "westernMedicineDiagnosis": {
           "type": "string",
           "title": "西医诊断"
         },
+        "westernMedicineMainDiagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
         "chineseMedicineDiagnosis": {
           "type": "string",
           "title": "中医诊断"
+        },
+        "chineseMedicineMainDiagnosis": {
+          "type": "string",
+          "title": "中医主要诊断"
         },
         "syndromeType": {
           "type": "string",
@@ -541,11 +599,62 @@
           },
           "title": "处理后的处方列表(展示用)"
         },
-        "externalTreatmentPlan": {
-          "$ref": "#/definitions/external_treatmentExternalTreatmentPlanDetail",
+        "externalTreatmentMedicalAdvice": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
           "title": "外治方案"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "患者信息"
         }
       }
+    },
+    "patientPatient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "idCard": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "district": {
+          "type": "string",
+          "title": "所在地"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        }
+      },
+      "title": "患者表"
     },
     "prescriptionDrugInfo": {
       "type": "object",

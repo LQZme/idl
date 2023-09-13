@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package apollo.patient;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/patient";
+option java_package = "apollo.patient";
+option java_outer_classname = "PatientOuterClass";
+import "google/protobuf/empty.proto";
+
+
+service PatientService {
+  // 创建/更新患者
+  rpc CreateUpdate(Patient) returns(Patient) {};
+  // 患者列表
+  rpc List(ListRequest) returns(ListResponse) {};
+  // 获取患者详情
+  rpc Get(GetRequest) returns(Patient) {};
+}
+
+// 患者表
+message Patient {
+  int64 id = 1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string occupation = 6; // 职业
+  string district = 7; // 所在地
+  string address = 8; // 详细住址
+  string birthday = 9; // 生日（出生日期）
+  string create_time = 10; // 创建时间
+}
+
+message ListRequest {
+  string filter = 1; // 搜索条件，姓名/手机号
+}
+
+message ListResponse {
+  repeated Patient patients = 1; // 患者列表
+}
+
+message GetRequest {
+  int64 id = 1;
+}

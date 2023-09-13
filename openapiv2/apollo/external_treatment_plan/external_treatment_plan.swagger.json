@@ -1,0 +1,414 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/external_treatment_plan/external_treatment_plan.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ExternalTreatmentPlanService"
+    },
+    {
+      "name": "ExternalTreatmentPlanAllocationService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "external_treatment_planExternalTreat": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "shorthandCode": {
+          "type": "string",
+          "format": "int64",
+          "title": "速记码"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "desc": {
+          "type": "string",
+          "title": "项目介绍"
+        },
+        "applicableSyndrome": {
+          "type": "string",
+          "title": "适用证型"
+        },
+        "totalDuration": {
+          "type": "string",
+          "format": "int64",
+          "title": "总时长（分钟）"
+        },
+        "classicOriginal": {
+          "type": "string",
+          "title": "经典原文"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态， 1启用 -1停用"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "外治方案表"
+    },
+    "external_treatment_planExternalTreatmentPlanAllocation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "价格(分)"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长(分钟)"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1启用 -1停用"
+        },
+        "mechanismId": {
+          "type": "string",
+          "title": "机构id"
+        }
+      }
+    },
+    "external_treatment_planGetPlanResponse": {
+      "type": "object",
+      "properties": {
+        "basis": {
+          "$ref": "#/definitions/external_treatment_planExternalTreat",
+          "title": "基础信息"
+        },
+        "massageSteps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMassageStep"
+          },
+          "title": "推拿操作列表"
+        },
+        "potSteps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPotStep"
+          },
+          "title": "罐操作列表"
+        },
+        "moxibustionSteps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
+          },
+          "title": "灸操作列表"
+        }
+      },
+      "title": "操作列表只返回其一"
+    },
+    "external_treatment_planListPlanAllocationResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlanAllocation"
+          },
+          "title": "外治服务列表"
+        }
+      }
+    },
+    "external_treatment_planListPlanResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreat"
+          },
+          "title": "方案列表"
+        }
+      }
+    },
+    "external_treatment_planMassageStep": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "externalTreatId": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治方案id"
+        },
+        "no": {
+          "type": "string",
+          "format": "int64",
+          "title": "第几步"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "keyAcupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "technique": {
+          "type": "string",
+          "title": "手法"
+        },
+        "operationDirection": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "推拿操作步骤表"
+    },
+    "external_treatment_planMassageTreat": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/external_treatment_planExternalTreat",
+          "title": "方案基本信息"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMassageStep"
+          },
+          "title": "推拿操作步骤"
+        }
+      }
+    },
+    "external_treatment_planMoxibustionStep": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "externalTreatId": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治方案id"
+        },
+        "no": {
+          "type": "string",
+          "format": "int64",
+          "title": "第几步"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "灸操作步骤表"
+    },
+    "external_treatment_planMoxibustionTreat": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/external_treatment_planExternalTreat",
+          "title": "方案基本信息"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
+          },
+          "title": "灸操作步骤"
+        }
+      }
+    },
+    "external_treatment_planPotStep": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "externalTreatId": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治方案id"
+        },
+        "no": {
+          "type": "string",
+          "format": "int64",
+          "title": "第几步"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "acupointExtraction": {
+          "type": "string",
+          "title": "取穴"
+        },
+        "technique": {
+          "type": "string",
+          "title": "手法"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "罐操作步骤表"
+    },
+    "external_treatment_planPotTreat": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/external_treatment_planExternalTreat",
+          "title": "方案基本信息"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPotStep"
+          },
+          "title": "罐操作步骤"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
