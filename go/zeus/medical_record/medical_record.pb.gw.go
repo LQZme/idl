@@ -33,7 +33,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_MedicalRecordService_CreateMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medical_record.CreateMedicalRecordRequest
+	var protoReq CreateMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -50,7 +50,7 @@ func request_MedicalRecordService_CreateMedicalRecord_0(ctx context.Context, mar
 }
 
 func local_request_MedicalRecordService_CreateMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medical_record.CreateMedicalRecordRequest
+	var protoReq CreateMedicalRecordRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

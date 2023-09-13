@@ -28,7 +28,7 @@ type MedicalRecordServiceClient interface {
 	// 病历列表
 	GetMedicalRecordList(ctx context.Context, in *GetMedicalRecordListRequest, opts ...grpc.CallOption) (*GetMedicalRecordListResponse, error)
 	// 更新病历
-	UpdateMedicalRecord(ctx context.Context, in *UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*MedicalRecord, error)
+	UpdateMedicalRecord(ctx context.Context, in *MedicalRecord, opts ...grpc.CallOption) (*MedicalRecord, error)
 	// 删除病历
 	DeleteMedicalRecord(ctx context.Context, in *DeleteMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取病历详情
@@ -61,7 +61,7 @@ func (c *medicalRecordServiceClient) GetMedicalRecordList(ctx context.Context, i
 	return out, nil
 }
 
-func (c *medicalRecordServiceClient) UpdateMedicalRecord(ctx context.Context, in *UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*MedicalRecord, error) {
+func (c *medicalRecordServiceClient) UpdateMedicalRecord(ctx context.Context, in *MedicalRecord, opts ...grpc.CallOption) (*MedicalRecord, error) {
 	out := new(MedicalRecord)
 	err := c.cc.Invoke(ctx, "/apollo.medical_record.MedicalRecordService/UpdateMedicalRecord", in, out, opts...)
 	if err != nil {
@@ -97,7 +97,7 @@ type MedicalRecordServiceServer interface {
 	// 病历列表
 	GetMedicalRecordList(context.Context, *GetMedicalRecordListRequest) (*GetMedicalRecordListResponse, error)
 	// 更新病历
-	UpdateMedicalRecord(context.Context, *UpdateMedicalRecordRequest) (*MedicalRecord, error)
+	UpdateMedicalRecord(context.Context, *MedicalRecord) (*MedicalRecord, error)
 	// 删除病历
 	DeleteMedicalRecord(context.Context, *DeleteMedicalRecordRequest) (*emptypb.Empty, error)
 	// 获取病历详情
@@ -115,7 +115,7 @@ func (UnimplementedMedicalRecordServiceServer) CreateMedicalRecord(context.Conte
 func (UnimplementedMedicalRecordServiceServer) GetMedicalRecordList(context.Context, *GetMedicalRecordListRequest) (*GetMedicalRecordListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecordList not implemented")
 }
-func (UnimplementedMedicalRecordServiceServer) UpdateMedicalRecord(context.Context, *UpdateMedicalRecordRequest) (*MedicalRecord, error) {
+func (UnimplementedMedicalRecordServiceServer) UpdateMedicalRecord(context.Context, *MedicalRecord) (*MedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateMedicalRecord not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) DeleteMedicalRecord(context.Context, *DeleteMedicalRecordRequest) (*emptypb.Empty, error) {
@@ -174,7 +174,7 @@ func _MedicalRecordService_GetMedicalRecordList_Handler(srv interface{}, ctx con
 }
 
 func _MedicalRecordService_UpdateMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdateMedicalRecordRequest)
+	in := new(MedicalRecord)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -186,7 +186,7 @@ func _MedicalRecordService_UpdateMedicalRecord_Handler(srv interface{}, ctx cont
 		FullMethod: "/apollo.medical_record.MedicalRecordService/UpdateMedicalRecord",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalRecordServiceServer).UpdateMedicalRecord(ctx, req.(*UpdateMedicalRecordRequest))
+		return srv.(MedicalRecordServiceServer).UpdateMedicalRecord(ctx, req.(*MedicalRecord))
 	}
 	return interceptor(ctx, in, info, handler)
 }

@@ -77,27 +77,27 @@ public final class MedicalRecordServiceGrpc {
     return getGetMedicalRecordListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest,
+  private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
       apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getUpdateMedicalRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UpdateMedicalRecord",
-      requestType = apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.class,
+      requestType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
       responseType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest,
+  public static io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
       apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getUpdateMedicalRecordMethod() {
-    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getUpdateMedicalRecordMethod;
+    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getUpdateMedicalRecordMethod;
     if ((getUpdateMedicalRecordMethod = MedicalRecordServiceGrpc.getUpdateMedicalRecordMethod) == null) {
       synchronized (MedicalRecordServiceGrpc.class) {
         if ((getUpdateMedicalRecordMethod = MedicalRecordServiceGrpc.getUpdateMedicalRecordMethod) == null) {
           MedicalRecordServiceGrpc.getUpdateMedicalRecordMethod = getUpdateMedicalRecordMethod =
-              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateMedicalRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest.getDefaultInstance()))
+                  apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordServiceMethodDescriptorSupplier("UpdateMedicalRecord"))
@@ -243,7 +243,7 @@ public final class MedicalRecordServiceGrpc {
      * 更新病历
      * </pre>
      */
-    public void updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request,
+    public void updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request,
         io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMedicalRecordMethod(), responseObserver);
     }
@@ -288,7 +288,7 @@ public final class MedicalRecordServiceGrpc {
             getUpdateMedicalRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest,
+                apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
                 apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>(
                   this, METHODID_UPDATE_MEDICAL_RECORD)))
           .addMethod(
@@ -350,7 +350,7 @@ public final class MedicalRecordServiceGrpc {
      * 更新病历
      * </pre>
      */
-    public void updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request,
+    public void updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request,
         io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMedicalRecordMethod(), getCallOptions()), request, responseObserver);
@@ -418,7 +418,7 @@ public final class MedicalRecordServiceGrpc {
      * 更新病历
      * </pre>
      */
-    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request) {
+    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateMedicalRecordMethod(), getCallOptions(), request);
     }
@@ -486,7 +486,7 @@ public final class MedicalRecordServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> updateMedicalRecord(
-        apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest request) {
+        apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateMedicalRecordMethod(), getCallOptions()), request);
     }
@@ -546,7 +546,7 @@ public final class MedicalRecordServiceGrpc {
               (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.GetMedicalRecordListResponse>) responseObserver);
           break;
         case METHODID_UPDATE_MEDICAL_RECORD:
-          serviceImpl.updateMedicalRecord((apollo.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest) request,
+          serviceImpl.updateMedicalRecord((apollo.medical_record.MedicalRecordOuterClass.MedicalRecord) request,
               (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>) responseObserver);
           break;
         case METHODID_DELETE_MEDICAL_RECORD:

@@ -25,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicalRecordServiceClient interface {
 	// 新建病历
-	CreateMedicalRecord(ctx context.Context, in *medical_record.CreateMedicalRecordRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
+	CreateMedicalRecord(ctx context.Context, in *CreateMedicalRecordRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
 	// 病历列表
 	GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error)
 	// 更新病历
@@ -44,7 +44,7 @@ func NewMedicalRecordServiceClient(cc grpc.ClientConnInterface) MedicalRecordSer
 	return &medicalRecordServiceClient{cc}
 }
 
-func (c *medicalRecordServiceClient) CreateMedicalRecord(ctx context.Context, in *medical_record.CreateMedicalRecordRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error) {
+func (c *medicalRecordServiceClient) CreateMedicalRecord(ctx context.Context, in *CreateMedicalRecordRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error) {
 	out := new(medical_record.MedicalRecord)
 	err := c.cc.Invoke(ctx, "/zeus.medical_record.MedicalRecordService/CreateMedicalRecord", in, out, opts...)
 	if err != nil {
@@ -94,7 +94,7 @@ func (c *medicalRecordServiceClient) GetMedicalRecord(ctx context.Context, in *m
 // for forward compatibility
 type MedicalRecordServiceServer interface {
 	// 新建病历
-	CreateMedicalRecord(context.Context, *medical_record.CreateMedicalRecordRequest) (*medical_record.MedicalRecord, error)
+	CreateMedicalRecord(context.Context, *CreateMedicalRecordRequest) (*medical_record.MedicalRecord, error)
 	// 病历列表
 	GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error)
 	// 更新病历
@@ -110,7 +110,7 @@ type MedicalRecordServiceServer interface {
 type UnimplementedMedicalRecordServiceServer struct {
 }
 
-func (UnimplementedMedicalRecordServiceServer) CreateMedicalRecord(context.Context, *medical_record.CreateMedicalRecordRequest) (*medical_record.MedicalRecord, error) {
+func (UnimplementedMedicalRecordServiceServer) CreateMedicalRecord(context.Context, *CreateMedicalRecordRequest) (*medical_record.MedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateMedicalRecord not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error) {
@@ -139,7 +139,7 @@ func RegisterMedicalRecordServiceServer(s grpc.ServiceRegistrar, srv MedicalReco
 }
 
 func _MedicalRecordService_CreateMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(medical_record.CreateMedicalRecordRequest)
+	in := new(CreateMedicalRecordRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -151,7 +151,7 @@ func _MedicalRecordService_CreateMedicalRecord_Handler(srv interface{}, ctx cont
 		FullMethod: "/zeus.medical_record.MedicalRecordService/CreateMedicalRecord",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalRecordServiceServer).CreateMedicalRecord(ctx, req.(*medical_record.CreateMedicalRecordRequest))
+		return srv.(MedicalRecordServiceServer).CreateMedicalRecord(ctx, req.(*CreateMedicalRecordRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

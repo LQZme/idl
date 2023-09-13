@@ -13,7 +13,7 @@ service MedicalRecordService {
   // 病历列表
   rpc GetMedicalRecordList(GetMedicalRecordListRequest) returns(GetMedicalRecordListResponse) {};
   // 更新病历
-  rpc UpdateMedicalRecord(UpdateMedicalRecordRequest) returns(MedicalRecord) {};
+  rpc UpdateMedicalRecord(MedicalRecord) returns(MedicalRecord) {};
   // 删除病历
   rpc DeleteMedicalRecord(DeleteMedicalRecordRequest) returns(google.protobuf.Empty) {};
   // 获取病历详情
@@ -30,6 +30,7 @@ message CreateMedicalRecordRequest {
   string birthday = 3; // 生日
   string phone = 4; // 手机号
   string doctor = 5; // 医生
+  int64 patient_id = 6; // 患者id
 }
 
 message GetMedicalRecordListRequest {
@@ -54,6 +55,10 @@ message DeleteMedicalRecordRequest {
 message MedicalRecord {
   int64 id = 21; // 主键
   int64 patient_id = 2; // 患者id
+  string name = 3; // 姓名
+  string phone = 4; // 手机号
+  int64 gender = 5; // 性别, 1男 2女
+  string birthday = 6; // 生日（出生日期）
   int64 height = 27; // 身高(cm)
   float weight = 28; // 体重(kg)
   float temperature = 29; // 体温(°C)
@@ -67,8 +72,8 @@ message MedicalRecord {
   int64 diagnosis_treatment_sign = 37; // 诊疗标识 1初诊 2复诊
   string onset_solar_term = 38; // 发病节气
   string treatment_recommendations = 39; // 治疗建议
-  string doctor = 5; // 医生
-  string chief_complaint = 6; // 主诉
+  string doctor = 11; // 医生
+  string chief_complaint = 12; // 主诉
   string current_medical_history = 7; // 现病史
   string past_history = 8; // 既往史
   string pulse_condition = 9; // 脉象
@@ -85,8 +90,5 @@ message MedicalRecord {
   string visit_time = 19; // 就诊时间
   int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
   int64 age = 22; // 年龄
-}
-
-message UpdateMedicalRecordRequest {
-  int64 id = 3; // 病历id
+  string create_time = 43; // 创建时间
 }

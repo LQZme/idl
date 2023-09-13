@@ -15,27 +15,27 @@ public final class MedicalRecordServiceGrpc {
   public static final String SERVICE_NAME = "zeus.medical_record.MedicalRecordService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest,
+  private static volatile io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest,
       apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getCreateMedicalRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateMedicalRecord",
-      requestType = apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest.class,
+      requestType = zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest.class,
       responseType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest,
+  public static io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest,
       apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getCreateMedicalRecordMethod() {
-    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getCreateMedicalRecordMethod;
+    io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getCreateMedicalRecordMethod;
     if ((getCreateMedicalRecordMethod = MedicalRecordServiceGrpc.getCreateMedicalRecordMethod) == null) {
       synchronized (MedicalRecordServiceGrpc.class) {
         if ((getCreateMedicalRecordMethod = MedicalRecordServiceGrpc.getCreateMedicalRecordMethod) == null) {
           MedicalRecordServiceGrpc.getCreateMedicalRecordMethod = getCreateMedicalRecordMethod =
-              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateMedicalRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest.getDefaultInstance()))
+                  zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordServiceMethodDescriptorSupplier("CreateMedicalRecord"))
@@ -223,7 +223,7 @@ public final class MedicalRecordServiceGrpc {
      * 新建病历
      * </pre>
      */
-    public void createMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request,
+    public void createMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request,
         io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMedicalRecordMethod(), responseObserver);
     }
@@ -274,7 +274,7 @@ public final class MedicalRecordServiceGrpc {
             getCreateMedicalRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest,
+                zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest,
                 apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>(
                   this, METHODID_CREATE_MEDICAL_RECORD)))
           .addMethod(
@@ -328,7 +328,7 @@ public final class MedicalRecordServiceGrpc {
      * 新建病历
      * </pre>
      */
-    public void createMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request,
+    public void createMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request,
         io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMedicalRecordMethod(), getCallOptions()), request, responseObserver);
@@ -398,7 +398,7 @@ public final class MedicalRecordServiceGrpc {
      * 新建病历
      * </pre>
      */
-    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord createMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request) {
+    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord createMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMedicalRecordMethod(), getCallOptions(), request);
     }
@@ -464,7 +464,7 @@ public final class MedicalRecordServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> createMedicalRecord(
-        apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request) {
+        zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMedicalRecordMethod(), getCallOptions()), request);
     }
@@ -538,7 +538,7 @@ public final class MedicalRecordServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE_MEDICAL_RECORD:
-          serviceImpl.createMedicalRecord((apollo.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest) request,
+          serviceImpl.createMedicalRecord((zeus.medical_record.MedicalRecordOuterClass.CreateMedicalRecordRequest) request,
               (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>) responseObserver);
           break;
         case METHODID_GET_MEDICAL_RECORD_LIST:

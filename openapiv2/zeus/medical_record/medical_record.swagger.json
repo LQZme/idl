@@ -106,7 +106,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/medical_recordCreateMedicalRecordRequest"
+              "$ref": "#/definitions/zeusmedical_recordCreateMedicalRecordRequest"
             }
           }
         ],
@@ -364,32 +364,6 @@
       },
       "title": "项目材料表"
     },
-    "medical_recordCreateMedicalRecordRequest": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "title": "名字"
-        },
-        "gender": {
-          "type": "string",
-          "format": "int64",
-          "title": "性别, 1男 2女"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "生日"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "医生"
-        }
-      }
-    },
     "medical_recordGetMedicalRecordListResponse": {
       "type": "object",
       "properties": {
@@ -445,6 +419,23 @@
           "type": "string",
           "format": "int64",
           "title": "患者id"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
         },
         "height": {
           "type": "string",
@@ -580,6 +571,10 @@
           "type": "string",
           "format": "int64",
           "title": "年龄"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
         }
       },
       "title": "病历"
@@ -776,6 +771,32 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
+        }
+      }
+    },
+    "zeusmedical_recordCreateMedicalRecordRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名字"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
         }
       }
     }
