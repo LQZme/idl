@@ -9,7 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 
-service ExternalTreatmentService {
+service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
   rpc CreateUpdate(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) returns(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) {
     option (google.api.http) = {

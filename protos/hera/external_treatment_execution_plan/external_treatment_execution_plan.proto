@@ -9,7 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 
-service ExternalTreatmentOrderService {
+service HeraExternalTreatmentExecutionPlanService {
   // 获取详情
   rpc Get(apollo.external_treatment_execution_plan.GetRequest) returns(apollo.external_treatment_execution_plan.OrderDetail) {
     option (google.api.http) = {
