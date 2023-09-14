@@ -13,14 +13,14 @@ service ExternalTreatmentService {
   // 创建/更新外治方案
   rpc CreateUpdate(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) returns(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) {
     option (google.api.http) = {
-      post: "/v1/zeus/external_treatment_medical_advice"
+      post: "/v1/external_treatment_medical_advice"
       body: "*"
     };
   };
   // 删除外治方案
   rpc Delete(apollo.external_treatment_medical_advice.DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/zeus/external_treatment_medical_advice/{id}"
+      delete: "/v1/external_treatment_medical_advice/{id}"
     };
   };
 }

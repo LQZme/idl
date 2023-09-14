@@ -13,27 +13,27 @@ service PrescriptionService {
   // 新建或更新处方
   rpc CreateUpdatePrescription(apollo.prescription.PrescriptionBasicAndDrugInfo) returns(apollo.prescription.PrescriptionBasicAndDrugInfo) {
     option (google.api.http) = {
-      post: "/v1/zeus/prescription"
+      post: "/v1/prescription"
       body: "*"
     };
   };
   // 删除处方
   rpc DeletePrescription(apollo.prescription.DeletePrescriptionRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/zeus/prescription/{id}"
+      delete: "/v1/prescription/{id}"
     };
   };
   // 收藏处方
   rpc CollectPrescription(apollo.prescription.CollectPrescriptionRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/zeus/prescription/collected"
+      post: "/v1/prescription/collected"
       body: "*"
     };
   };
   // 获取已收藏的处方
   rpc GetCollectedPrescription(apollo.prescription.GetCollectedPrescriptionRequest) returns(apollo.prescription.GetCollectedPrescriptionResponse) {
     option (google.api.http) = {
-      get: "/v1/zeus/prescription/collected"
+      get: "/v1/prescription/collected"
     };
   };
 }
