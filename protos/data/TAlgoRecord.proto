@@ -12,7 +12,7 @@ service AlgoRecordService {
   //通过主键id获取医疗机构信息数据
   rpc GetTAlgoRecord(GetTAlgoRecordRequest) returns (TAlgoRecord) {
     option (google.api.http) = {
-      get: "/v1/algo/record/{id}"
+      get: "/v1/algo/record/{checkId}"
     };
   };
   //添加医疗机构信息数据
@@ -63,7 +63,7 @@ message TAlgoRecord {
 
 
 message GetTAlgoRecordRequest {
-  string checkId = 1;
+  int64 checkId = 1;
 }
 
 message CreateTAlgoRecordRequest {
