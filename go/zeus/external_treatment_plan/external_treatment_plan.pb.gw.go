@@ -32,7 +32,7 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
-func request_ExternalTreatService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, client ZeusExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MassageTreat
 	var metadata runtime.ServerMetadata
 
@@ -49,7 +49,7 @@ func request_ExternalTreatService_CreateUpdateMassagePlan_0(ctx context.Context,
 
 }
 
-func local_request_ExternalTreatService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, server ZeusExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MassageTreat
 	var metadata runtime.ServerMetadata
 
@@ -66,7 +66,7 @@ func local_request_ExternalTreatService_CreateUpdateMassagePlan_0(ctx context.Co
 
 }
 
-func request_ExternalTreatService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ZeusExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.PotTreat
 	var metadata runtime.ServerMetadata
 
@@ -83,7 +83,7 @@ func request_ExternalTreatService_CreateUpdatePotPlan_0(ctx context.Context, mar
 
 }
 
-func local_request_ExternalTreatService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ZeusExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.PotTreat
 	var metadata runtime.ServerMetadata
 
@@ -100,7 +100,7 @@ func local_request_ExternalTreatService_CreateUpdatePotPlan_0(ctx context.Contex
 
 }
 
-func request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ZeusExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MoxibustionTreat
 	var metadata runtime.ServerMetadata
 
@@ -117,7 +117,7 @@ func request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(ctx context.Cont
 
 }
 
-func local_request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ZeusExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MoxibustionTreat
 	var metadata runtime.ServerMetadata
 
@@ -134,7 +134,7 @@ func local_request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(ctx contex
 
 }
 
-func request_ExternalTreatService_Get_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ZeusExternalTreatmentPlanService_Get_0(ctx context.Context, marshaler runtime.Marshaler, client ZeusExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.GetPlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -160,7 +160,7 @@ func request_ExternalTreatService_Get_0(ctx context.Context, marshaler runtime.M
 
 }
 
-func local_request_ExternalTreatService_Get_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ZeusExternalTreatmentPlanService_Get_0(ctx context.Context, marshaler runtime.Marshaler, server ZeusExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.GetPlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -187,17 +187,17 @@ func local_request_ExternalTreatService_Get_0(ctx context.Context, marshaler run
 }
 
 var (
-	filter_ExternalTreatService_List_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+	filter_ZeusExternalTreatmentPlanService_List_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
 )
 
-func request_ExternalTreatService_List_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ZeusExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, client ZeusExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalTreatService_List_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ZeusExternalTreatmentPlanService_List_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -206,14 +206,14 @@ func request_ExternalTreatService_List_0(ctx context.Context, marshaler runtime.
 
 }
 
-func local_request_ExternalTreatService_List_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ZeusExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, server ZeusExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalTreatService_List_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ZeusExternalTreatmentPlanService_List_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -222,7 +222,7 @@ func local_request_ExternalTreatService_List_0(ctx context.Context, marshaler ru
 
 }
 
-func request_ExternalTreatService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ZeusExternalTreatmentPlanService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, client ZeusExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.DeletePlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -248,7 +248,7 @@ func request_ExternalTreatService_DeletePlan_0(ctx context.Context, marshaler ru
 
 }
 
-func local_request_ExternalTreatService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ZeusExternalTreatmentPlanService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, server ZeusExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.DeletePlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -396,13 +396,13 @@ func local_request_ExternalTreatmentAllocationService_Get_0(ctx context.Context,
 
 }
 
-// RegisterExternalTreatServiceHandlerServer registers the http handlers for service ExternalTreatService to "mux".
-// UnaryRPC     :call ExternalTreatServiceServer directly.
+// RegisterZeusExternalTreatmentPlanServiceHandlerServer registers the http handlers for service ZeusExternalTreatmentPlanService to "mux".
+// UnaryRPC     :call ZeusExternalTreatmentPlanServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
-// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterExternalTreatServiceHandlerFromEndpoint instead.
-func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ExternalTreatServiceServer) error {
+// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterZeusExternalTreatmentPlanServiceHandlerFromEndpoint instead.
+func RegisterZeusExternalTreatmentPlanServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ZeusExternalTreatmentPlanServiceServer) error {
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -410,12 +410,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -423,11 +423,11 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -435,12 +435,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -448,11 +448,11 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -460,12 +460,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -473,11 +473,11 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ZeusExternalTreatmentPlanService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -485,12 +485,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_Get_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ZeusExternalTreatmentPlanService_Get_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -498,11 +498,11 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ZeusExternalTreatmentPlanService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -510,12 +510,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_List_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ZeusExternalTreatmentPlanService_List_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -523,11 +523,11 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("DELETE", pattern_ExternalTreatService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_ZeusExternalTreatmentPlanService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -535,12 +535,12 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatService_DeletePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ZeusExternalTreatmentPlanService_DeletePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -548,7 +548,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 			return
 		}
 
-		forward_ExternalTreatService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -639,9 +639,9 @@ func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context
 	return nil
 }
 
-// RegisterExternalTreatServiceHandlerFromEndpoint is same as RegisterExternalTreatServiceHandler but
+// RegisterZeusExternalTreatmentPlanServiceHandlerFromEndpoint is same as RegisterZeusExternalTreatmentPlanServiceHandler but
 // automatically dials to "endpoint" and closes the connection when "ctx" gets done.
-func RegisterExternalTreatServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
+func RegisterZeusExternalTreatmentPlanServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
 	conn, err := grpc.DialContext(ctx, endpoint, opts...)
 	if err != nil {
 		return err
@@ -661,151 +661,151 @@ func RegisterExternalTreatServiceHandlerFromEndpoint(ctx context.Context, mux *r
 		}()
 	}()
 
-	return RegisterExternalTreatServiceHandler(ctx, mux, conn)
+	return RegisterZeusExternalTreatmentPlanServiceHandler(ctx, mux, conn)
 }
 
-// RegisterExternalTreatServiceHandler registers the http handlers for service ExternalTreatService to "mux".
+// RegisterZeusExternalTreatmentPlanServiceHandler registers the http handlers for service ZeusExternalTreatmentPlanService to "mux".
 // The handlers forward requests to the grpc endpoint over "conn".
-func RegisterExternalTreatServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
-	return RegisterExternalTreatServiceHandlerClient(ctx, mux, NewExternalTreatServiceClient(conn))
+func RegisterZeusExternalTreatmentPlanServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
+	return RegisterZeusExternalTreatmentPlanServiceHandlerClient(ctx, mux, NewZeusExternalTreatmentPlanServiceClient(conn))
 }
 
-// RegisterExternalTreatServiceHandlerClient registers the http handlers for service ExternalTreatService
-// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "ExternalTreatServiceClient".
-// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "ExternalTreatServiceClient"
+// RegisterZeusExternalTreatmentPlanServiceHandlerClient registers the http handlers for service ZeusExternalTreatmentPlanService
+// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "ZeusExternalTreatmentPlanServiceClient".
+// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "ZeusExternalTreatmentPlanServiceClient"
 // doesn't go through the normal gRPC flow (creating a gRPC client etc.) then it will be up to the passed in
-// "ExternalTreatServiceClient" to call the correct interceptors.
-func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ExternalTreatServiceClient) error {
+// "ZeusExternalTreatmentPlanServiceClient" to call the correct interceptors.
+func RegisterZeusExternalTreatmentPlanServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ZeusExternalTreatmentPlanServiceClient) error {
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ZeusExternalTreatmentPlanService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_Get_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ZeusExternalTreatmentPlanService_Get_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ZeusExternalTreatmentPlanService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_List_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ZeusExternalTreatmentPlanService_List_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("DELETE", pattern_ExternalTreatService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_ZeusExternalTreatmentPlanService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ZeusExternalTreatmentPlanService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatService_DeletePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ZeusExternalTreatmentPlanService_DeletePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ZeusExternalTreatmentPlanService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -813,31 +813,31 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 }
 
 var (
-	pattern_ExternalTreatService_CreateUpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "massage"}, ""))
+	pattern_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "massage"}, ""))
 
-	pattern_ExternalTreatService_CreateUpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "pot"}, ""))
+	pattern_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "pot"}, ""))
 
-	pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "moxibustion"}, ""))
+	pattern_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "moxibustion"}, ""))
 
-	pattern_ExternalTreatService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
+	pattern_ZeusExternalTreatmentPlanService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
 
-	pattern_ExternalTreatService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan"}, ""))
+	pattern_ZeusExternalTreatmentPlanService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan"}, ""))
 
-	pattern_ExternalTreatService_DeletePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
+	pattern_ZeusExternalTreatmentPlanService_DeletePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
 )
 
 var (
-	forward_ExternalTreatService_CreateUpdateMassagePlan_0 = runtime.ForwardResponseMessage
+	forward_ZeusExternalTreatmentPlanService_CreateUpdateMassagePlan_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatService_CreateUpdatePotPlan_0 = runtime.ForwardResponseMessage
+	forward_ZeusExternalTreatmentPlanService_CreateUpdatePotPlan_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatService_CreateUpdateMoxibustionPlan_0 = runtime.ForwardResponseMessage
+	forward_ZeusExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatService_Get_0 = runtime.ForwardResponseMessage
+	forward_ZeusExternalTreatmentPlanService_Get_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatService_List_0 = runtime.ForwardResponseMessage
+	forward_ZeusExternalTreatmentPlanService_List_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatService_DeletePlan_0 = runtime.ForwardResponseMessage
+	forward_ZeusExternalTreatmentPlanService_DeletePlan_0 = runtime.ForwardResponseMessage
 )
 
 // RegisterExternalTreatmentAllocationServiceHandlerFromEndpoint is same as RegisterExternalTreatmentAllocationServiceHandler but

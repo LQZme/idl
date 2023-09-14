@@ -20,10 +20,10 @@ import (
 // Requires gRPC-Go v1.32.0 or later.
 const _ = grpc.SupportPackageIsVersion7
 
-// ExternalTreatmentOrderServiceClient is the client API for ExternalTreatmentOrderService service.
+// ZeusExternalTreatmentExecutionPlanServiceClient is the client API for ZeusExternalTreatmentExecutionPlanService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type ExternalTreatmentOrderServiceClient interface {
+type ZeusExternalTreatmentExecutionPlanServiceClient interface {
 	// 创建外治订单
 	Create(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 	// 获取详情
@@ -36,63 +36,63 @@ type ExternalTreatmentOrderServiceClient interface {
 	PrintSituation(ctx context.Context, in *external_treatment_execution_plan.PrintSituationRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.PrintSituationResponse, error)
 }
 
-type externalTreatmentOrderServiceClient struct {
+type zeusExternalTreatmentExecutionPlanServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewExternalTreatmentOrderServiceClient(cc grpc.ClientConnInterface) ExternalTreatmentOrderServiceClient {
-	return &externalTreatmentOrderServiceClient{cc}
+func NewZeusExternalTreatmentExecutionPlanServiceClient(cc grpc.ClientConnInterface) ZeusExternalTreatmentExecutionPlanServiceClient {
+	return &zeusExternalTreatmentExecutionPlanServiceClient{cc}
 }
 
-func (c *externalTreatmentOrderServiceClient) Create(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
+func (c *zeusExternalTreatmentExecutionPlanServiceClient) Create(ctx context.Context, in *external_treatment_execution_plan.CreateRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
 	out := new(external_treatment_execution_plan.ExternalTreatmentOrder)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Create", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) Get(ctx context.Context, in *external_treatment_execution_plan.GetRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.OrderDetail, error) {
+func (c *zeusExternalTreatmentExecutionPlanServiceClient) Get(ctx context.Context, in *external_treatment_execution_plan.GetRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.OrderDetail, error) {
 	out := new(external_treatment_execution_plan.OrderDetail)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) List(ctx context.Context, in *external_treatment_execution_plan.ListRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListResponse, error) {
+func (c *zeusExternalTreatmentExecutionPlanServiceClient) List(ctx context.Context, in *external_treatment_execution_plan.ListRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListResponse, error) {
 	out := new(external_treatment_execution_plan.ListResponse)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) Exec(ctx context.Context, in *external_treatment_execution_plan.ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *zeusExternalTreatmentExecutionPlanServiceClient) Exec(ctx context.Context, in *external_treatment_execution_plan.ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Exec", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/Exec", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatmentOrderServiceClient) PrintSituation(ctx context.Context, in *external_treatment_execution_plan.PrintSituationRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.PrintSituationResponse, error) {
+func (c *zeusExternalTreatmentExecutionPlanServiceClient) PrintSituation(ctx context.Context, in *external_treatment_execution_plan.PrintSituationRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.PrintSituationResponse, error) {
 	out := new(external_treatment_execution_plan.PrintSituationResponse)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/PrintSituation", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/PrintSituation", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// ExternalTreatmentOrderServiceServer is the server API for ExternalTreatmentOrderService service.
-// All implementations must embed UnimplementedExternalTreatmentOrderServiceServer
+// ZeusExternalTreatmentExecutionPlanServiceServer is the server API for ZeusExternalTreatmentExecutionPlanService service.
+// All implementations must embed UnimplementedZeusExternalTreatmentExecutionPlanServiceServer
 // for forward compatibility
-type ExternalTreatmentOrderServiceServer interface {
+type ZeusExternalTreatmentExecutionPlanServiceServer interface {
 	// 创建外治订单
 	Create(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error)
 	// 获取详情
@@ -103,158 +103,158 @@ type ExternalTreatmentOrderServiceServer interface {
 	Exec(context.Context, *external_treatment_execution_plan.ExecRequest) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
 	PrintSituation(context.Context, *external_treatment_execution_plan.PrintSituationRequest) (*external_treatment_execution_plan.PrintSituationResponse, error)
-	mustEmbedUnimplementedExternalTreatmentOrderServiceServer()
+	mustEmbedUnimplementedZeusExternalTreatmentExecutionPlanServiceServer()
 }
 
-// UnimplementedExternalTreatmentOrderServiceServer must be embedded to have forward compatible implementations.
-type UnimplementedExternalTreatmentOrderServiceServer struct {
+// UnimplementedZeusExternalTreatmentExecutionPlanServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedZeusExternalTreatmentExecutionPlanServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentOrderServiceServer) Create(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
+func (UnimplementedZeusExternalTreatmentExecutionPlanServiceServer) Create(context.Context, *external_treatment_execution_plan.CreateRequest) (*external_treatment_execution_plan.ExternalTreatmentOrder, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) Get(context.Context, *external_treatment_execution_plan.GetRequest) (*external_treatment_execution_plan.OrderDetail, error) {
+func (UnimplementedZeusExternalTreatmentExecutionPlanServiceServer) Get(context.Context, *external_treatment_execution_plan.GetRequest) (*external_treatment_execution_plan.OrderDetail, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) List(context.Context, *external_treatment_execution_plan.ListRequest) (*external_treatment_execution_plan.ListResponse, error) {
+func (UnimplementedZeusExternalTreatmentExecutionPlanServiceServer) List(context.Context, *external_treatment_execution_plan.ListRequest) (*external_treatment_execution_plan.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) Exec(context.Context, *external_treatment_execution_plan.ExecRequest) (*emptypb.Empty, error) {
+func (UnimplementedZeusExternalTreatmentExecutionPlanServiceServer) Exec(context.Context, *external_treatment_execution_plan.ExecRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Exec not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) PrintSituation(context.Context, *external_treatment_execution_plan.PrintSituationRequest) (*external_treatment_execution_plan.PrintSituationResponse, error) {
+func (UnimplementedZeusExternalTreatmentExecutionPlanServiceServer) PrintSituation(context.Context, *external_treatment_execution_plan.PrintSituationRequest) (*external_treatment_execution_plan.PrintSituationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PrintSituation not implemented")
 }
-func (UnimplementedExternalTreatmentOrderServiceServer) mustEmbedUnimplementedExternalTreatmentOrderServiceServer() {
+func (UnimplementedZeusExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedZeusExternalTreatmentExecutionPlanServiceServer() {
 }
 
-// UnsafeExternalTreatmentOrderServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to ExternalTreatmentOrderServiceServer will
+// UnsafeZeusExternalTreatmentExecutionPlanServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to ZeusExternalTreatmentExecutionPlanServiceServer will
 // result in compilation errors.
-type UnsafeExternalTreatmentOrderServiceServer interface {
-	mustEmbedUnimplementedExternalTreatmentOrderServiceServer()
+type UnsafeZeusExternalTreatmentExecutionPlanServiceServer interface {
+	mustEmbedUnimplementedZeusExternalTreatmentExecutionPlanServiceServer()
 }
 
-func RegisterExternalTreatmentOrderServiceServer(s grpc.ServiceRegistrar, srv ExternalTreatmentOrderServiceServer) {
-	s.RegisterService(&ExternalTreatmentOrderService_ServiceDesc, srv)
+func RegisterZeusExternalTreatmentExecutionPlanServiceServer(s grpc.ServiceRegistrar, srv ZeusExternalTreatmentExecutionPlanServiceServer) {
+	s.RegisterService(&ZeusExternalTreatmentExecutionPlanService_ServiceDesc, srv)
 }
 
-func _ExternalTreatmentOrderService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ZeusExternalTreatmentExecutionPlanService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_execution_plan.CreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentOrderServiceServer).Create(ctx, in)
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).Create(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Create",
+		FullMethod: "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).Create(ctx, req.(*external_treatment_execution_plan.CreateRequest))
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).Create(ctx, req.(*external_treatment_execution_plan.CreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentOrderService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ZeusExternalTreatmentExecutionPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_execution_plan.GetRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentOrderServiceServer).Get(ctx, in)
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).Get(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Get",
+		FullMethod: "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).Get(ctx, req.(*external_treatment_execution_plan.GetRequest))
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).Get(ctx, req.(*external_treatment_execution_plan.GetRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentOrderService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ZeusExternalTreatmentExecutionPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_execution_plan.ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentOrderServiceServer).List(ctx, in)
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).List(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/List",
+		FullMethod: "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).List(ctx, req.(*external_treatment_execution_plan.ListRequest))
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).List(ctx, req.(*external_treatment_execution_plan.ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentOrderService_Exec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ZeusExternalTreatmentExecutionPlanService_Exec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_execution_plan.ExecRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentOrderServiceServer).Exec(ctx, in)
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).Exec(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/Exec",
+		FullMethod: "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/Exec",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).Exec(ctx, req.(*external_treatment_execution_plan.ExecRequest))
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).Exec(ctx, req.(*external_treatment_execution_plan.ExecRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentOrderService_PrintSituation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ZeusExternalTreatmentExecutionPlanService_PrintSituation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_execution_plan.PrintSituationRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentOrderServiceServer).PrintSituation(ctx, in)
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).PrintSituation(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentOrderService/PrintSituation",
+		FullMethod: "/zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService/PrintSituation",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentOrderServiceServer).PrintSituation(ctx, req.(*external_treatment_execution_plan.PrintSituationRequest))
+		return srv.(ZeusExternalTreatmentExecutionPlanServiceServer).PrintSituation(ctx, req.(*external_treatment_execution_plan.PrintSituationRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// ExternalTreatmentOrderService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentOrderService service.
+// ZeusExternalTreatmentExecutionPlanService_ServiceDesc is the grpc.ServiceDesc for ZeusExternalTreatmentExecutionPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var ExternalTreatmentOrderService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.external_treatment_execution_plan.ExternalTreatmentOrderService",
-	HandlerType: (*ExternalTreatmentOrderServiceServer)(nil),
+var ZeusExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "zeus.external_treatment_execution_plan.ZeusExternalTreatmentExecutionPlanService",
+	HandlerType: (*ZeusExternalTreatmentExecutionPlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
 			MethodName: "Create",
-			Handler:    _ExternalTreatmentOrderService_Create_Handler,
+			Handler:    _ZeusExternalTreatmentExecutionPlanService_Create_Handler,
 		},
 		{
 			MethodName: "Get",
-			Handler:    _ExternalTreatmentOrderService_Get_Handler,
+			Handler:    _ZeusExternalTreatmentExecutionPlanService_Get_Handler,
 		},
 		{
 			MethodName: "List",
-			Handler:    _ExternalTreatmentOrderService_List_Handler,
+			Handler:    _ZeusExternalTreatmentExecutionPlanService_List_Handler,
 		},
 		{
 			MethodName: "Exec",
-			Handler:    _ExternalTreatmentOrderService_Exec_Handler,
+			Handler:    _ZeusExternalTreatmentExecutionPlanService_Exec_Handler,
 		},
 		{
 			MethodName: "PrintSituation",
-			Handler:    _ExternalTreatmentOrderService_PrintSituation_Handler,
+			Handler:    _ZeusExternalTreatmentExecutionPlanService_PrintSituation_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

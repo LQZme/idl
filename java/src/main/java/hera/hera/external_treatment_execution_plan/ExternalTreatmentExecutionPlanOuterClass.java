@@ -29,20 +29,21 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
       "i/annotations.proto\032Papollo/external_tre" +
       "atment_execution_plan/external_treatment" +
-      "_execution_plan.proto2\357\002\n\035ExternalTreatm" +
-      "entOrderService\022\246\001\n\003Get\0224.apollo.externa" +
-      "l_treatment_execution_plan.GetRequest\0325." +
-      "apollo.external_treatment_execution_plan" +
-      ".OrderDetail\"2\202\323\344\223\002,\022*/v1/external_treat" +
-      "ment_execution_plan/{id}\022\244\001\n\004List\0225.apol" +
-      "lo.external_treatment_execution_plan.Lis" +
-      "tRequest\0326.apollo.external_treatment_exe" +
-      "cution_plan.ListResponse\"-\202\323\344\223\002\'\022%/v1/ex" +
-      "ternal_treatment_execution_planB\234\001\n&hera" +
-      ".external_treatment_execution_planB(Exte" +
-      "rnalTreatmentExecutionPlanOuterClassZHgi" +
-      "tlab.yzygs.com/physician/idl/go/hera/ext" +
-      "ernal_treatment_execution_planb\006proto3"
+      "_execution_plan.proto2\373\002\n)HeraExternalTr" +
+      "eatmentExecutionPlanService\022\246\001\n\003Get\0224.ap" +
+      "ollo.external_treatment_execution_plan.G" +
+      "etRequest\0325.apollo.external_treatment_ex" +
+      "ecution_plan.OrderDetail\"2\202\323\344\223\002,\022*/v1/ex" +
+      "ternal_treatment_execution_plan/{id}\022\244\001\n" +
+      "\004List\0225.apollo.external_treatment_execut" +
+      "ion_plan.ListRequest\0326.apollo.external_t" +
+      "reatment_execution_plan.ListResponse\"-\202\323" +
+      "\344\223\002\'\022%/v1/external_treatment_execution_p" +
+      "lanB\234\001\n&hera.external_treatment_executio" +
+      "n_planB(ExternalTreatmentExecutionPlanOu" +
+      "terClassZHgitlab.yzygs.com/physician/idl" +
+      "/go/hera/external_treatment_execution_pl" +
+      "anb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

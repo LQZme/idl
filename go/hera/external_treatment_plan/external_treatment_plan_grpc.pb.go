@@ -20,10 +20,10 @@ import (
 // Requires gRPC-Go v1.32.0 or later.
 const _ = grpc.SupportPackageIsVersion7
 
-// ExternalTreatServiceClient is the client API for ExternalTreatService service.
+// HeraExternalTreatmentPlanServiceClient is the client API for HeraExternalTreatmentPlanService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type ExternalTreatServiceClient interface {
+type HeraExternalTreatmentPlanServiceClient interface {
 	// 创建/更新推拿外治方案
 	CreateUpdateMassagePlan(ctx context.Context, in *external_treatment_plan.MassageTreat, opts ...grpc.CallOption) (*external_treatment_plan.MassageTreat, error)
 	// 创建/更新罐外治方案
@@ -38,72 +38,72 @@ type ExternalTreatServiceClient interface {
 	DeletePlan(ctx context.Context, in *external_treatment_plan.DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
-type externalTreatServiceClient struct {
+type heraExternalTreatmentPlanServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewExternalTreatServiceClient(cc grpc.ClientConnInterface) ExternalTreatServiceClient {
-	return &externalTreatServiceClient{cc}
+func NewHeraExternalTreatmentPlanServiceClient(cc grpc.ClientConnInterface) HeraExternalTreatmentPlanServiceClient {
+	return &heraExternalTreatmentPlanServiceClient{cc}
 }
 
-func (c *externalTreatServiceClient) CreateUpdateMassagePlan(ctx context.Context, in *external_treatment_plan.MassageTreat, opts ...grpc.CallOption) (*external_treatment_plan.MassageTreat, error) {
+func (c *heraExternalTreatmentPlanServiceClient) CreateUpdateMassagePlan(ctx context.Context, in *external_treatment_plan.MassageTreat, opts ...grpc.CallOption) (*external_treatment_plan.MassageTreat, error) {
 	out := new(external_treatment_plan.MassageTreat)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMassagePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) CreateUpdatePotPlan(ctx context.Context, in *external_treatment_plan.PotTreat, opts ...grpc.CallOption) (*external_treatment_plan.PotTreat, error) {
+func (c *heraExternalTreatmentPlanServiceClient) CreateUpdatePotPlan(ctx context.Context, in *external_treatment_plan.PotTreat, opts ...grpc.CallOption) (*external_treatment_plan.PotTreat, error) {
 	out := new(external_treatment_plan.PotTreat)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdatePotPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error) {
+func (c *heraExternalTreatmentPlanServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error) {
 	out := new(external_treatment_plan.MoxibustionTreat)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) Get(ctx context.Context, in *external_treatment_plan.GetPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error) {
+func (c *heraExternalTreatmentPlanServiceClient) Get(ctx context.Context, in *external_treatment_plan.GetPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error) {
 	out := new(external_treatment_plan.GetPlanResponse)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error) {
+func (c *heraExternalTreatmentPlanServiceClient) List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error) {
 	out := new(external_treatment_plan.ListPlanResponse)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) DeletePlan(ctx context.Context, in *external_treatment_plan.DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *heraExternalTreatmentPlanServiceClient) DeletePlan(ctx context.Context, in *external_treatment_plan.DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.ExternalTreatService/DeletePlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/DeletePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// ExternalTreatServiceServer is the server API for ExternalTreatService service.
-// All implementations must embed UnimplementedExternalTreatServiceServer
+// HeraExternalTreatmentPlanServiceServer is the server API for HeraExternalTreatmentPlanService service.
+// All implementations must embed UnimplementedHeraExternalTreatmentPlanServiceServer
 // for forward compatibility
-type ExternalTreatServiceServer interface {
+type HeraExternalTreatmentPlanServiceServer interface {
 	// 创建/更新推拿外治方案
 	CreateUpdateMassagePlan(context.Context, *external_treatment_plan.MassageTreat) (*external_treatment_plan.MassageTreat, error)
 	// 创建/更新罐外治方案
@@ -116,182 +116,183 @@ type ExternalTreatServiceServer interface {
 	List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
 	// 删除外治方案
 	DeletePlan(context.Context, *external_treatment_plan.DeletePlanRequest) (*emptypb.Empty, error)
-	mustEmbedUnimplementedExternalTreatServiceServer()
+	mustEmbedUnimplementedHeraExternalTreatmentPlanServiceServer()
 }
 
-// UnimplementedExternalTreatServiceServer must be embedded to have forward compatible implementations.
-type UnimplementedExternalTreatServiceServer struct {
+// UnimplementedHeraExternalTreatmentPlanServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedHeraExternalTreatmentPlanServiceServer struct {
 }
 
-func (UnimplementedExternalTreatServiceServer) CreateUpdateMassagePlan(context.Context, *external_treatment_plan.MassageTreat) (*external_treatment_plan.MassageTreat, error) {
+func (UnimplementedHeraExternalTreatmentPlanServiceServer) CreateUpdateMassagePlan(context.Context, *external_treatment_plan.MassageTreat) (*external_treatment_plan.MassageTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMassagePlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) CreateUpdatePotPlan(context.Context, *external_treatment_plan.PotTreat) (*external_treatment_plan.PotTreat, error) {
+func (UnimplementedHeraExternalTreatmentPlanServiceServer) CreateUpdatePotPlan(context.Context, *external_treatment_plan.PotTreat) (*external_treatment_plan.PotTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePotPlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error) {
+func (UnimplementedHeraExternalTreatmentPlanServiceServer) CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMoxibustionPlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error) {
+func (UnimplementedHeraExternalTreatmentPlanServiceServer) Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
+func (UnimplementedHeraExternalTreatmentPlanServiceServer) List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) DeletePlan(context.Context, *external_treatment_plan.DeletePlanRequest) (*emptypb.Empty, error) {
+func (UnimplementedHeraExternalTreatmentPlanServiceServer) DeletePlan(context.Context, *external_treatment_plan.DeletePlanRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeletePlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) mustEmbedUnimplementedExternalTreatServiceServer() {}
+func (UnimplementedHeraExternalTreatmentPlanServiceServer) mustEmbedUnimplementedHeraExternalTreatmentPlanServiceServer() {
+}
 
-// UnsafeExternalTreatServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to ExternalTreatServiceServer will
+// UnsafeHeraExternalTreatmentPlanServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to HeraExternalTreatmentPlanServiceServer will
 // result in compilation errors.
-type UnsafeExternalTreatServiceServer interface {
-	mustEmbedUnimplementedExternalTreatServiceServer()
+type UnsafeHeraExternalTreatmentPlanServiceServer interface {
+	mustEmbedUnimplementedHeraExternalTreatmentPlanServiceServer()
 }
 
-func RegisterExternalTreatServiceServer(s grpc.ServiceRegistrar, srv ExternalTreatServiceServer) {
-	s.RegisterService(&ExternalTreatService_ServiceDesc, srv)
+func RegisterHeraExternalTreatmentPlanServiceServer(s grpc.ServiceRegistrar, srv HeraExternalTreatmentPlanServiceServer) {
+	s.RegisterService(&HeraExternalTreatmentPlanService_ServiceDesc, srv)
 }
 
-func _ExternalTreatService_CreateUpdateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.MassageTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMassagePlan(ctx, in)
+		return srv.(HeraExternalTreatmentPlanServiceServer).CreateUpdateMassagePlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan",
+		FullMethod: "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMassagePlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMassagePlan(ctx, req.(*external_treatment_plan.MassageTreat))
+		return srv.(HeraExternalTreatmentPlanServiceServer).CreateUpdateMassagePlan(ctx, req.(*external_treatment_plan.MassageTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_CreateUpdatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _HeraExternalTreatmentPlanService_CreateUpdatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.PotTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateUpdatePotPlan(ctx, in)
+		return srv.(HeraExternalTreatmentPlanServiceServer).CreateUpdatePotPlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan",
+		FullMethod: "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdatePotPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateUpdatePotPlan(ctx, req.(*external_treatment_plan.PotTreat))
+		return srv.(HeraExternalTreatmentPlanServiceServer).CreateUpdatePotPlan(ctx, req.(*external_treatment_plan.PotTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_CreateUpdateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.MoxibustionTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMoxibustionPlan(ctx, in)
+		return srv.(HeraExternalTreatmentPlanServiceServer).CreateUpdateMoxibustionPlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan",
+		FullMethod: "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMoxibustionPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*external_treatment_plan.MoxibustionTreat))
+		return srv.(HeraExternalTreatmentPlanServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*external_treatment_plan.MoxibustionTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _HeraExternalTreatmentPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.GetPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).Get(ctx, in)
+		return srv.(HeraExternalTreatmentPlanServiceServer).Get(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_plan.ExternalTreatService/Get",
+		FullMethod: "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).Get(ctx, req.(*external_treatment_plan.GetPlanRequest))
+		return srv.(HeraExternalTreatmentPlanServiceServer).Get(ctx, req.(*external_treatment_plan.GetPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _HeraExternalTreatmentPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.ListPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).List(ctx, in)
+		return srv.(HeraExternalTreatmentPlanServiceServer).List(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_plan.ExternalTreatService/List",
+		FullMethod: "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).List(ctx, req.(*external_treatment_plan.ListPlanRequest))
+		return srv.(HeraExternalTreatmentPlanServiceServer).List(ctx, req.(*external_treatment_plan.ListPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_DeletePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _HeraExternalTreatmentPlanService_DeletePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.DeletePlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).DeletePlan(ctx, in)
+		return srv.(HeraExternalTreatmentPlanServiceServer).DeletePlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_plan.ExternalTreatService/DeletePlan",
+		FullMethod: "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/DeletePlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).DeletePlan(ctx, req.(*external_treatment_plan.DeletePlanRequest))
+		return srv.(HeraExternalTreatmentPlanServiceServer).DeletePlan(ctx, req.(*external_treatment_plan.DeletePlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// ExternalTreatService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatService service.
+// HeraExternalTreatmentPlanService_ServiceDesc is the grpc.ServiceDesc for HeraExternalTreatmentPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var ExternalTreatService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "hera.external_treatment_plan.ExternalTreatService",
-	HandlerType: (*ExternalTreatServiceServer)(nil),
+var HeraExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "hera.external_treatment_plan.HeraExternalTreatmentPlanService",
+	HandlerType: (*HeraExternalTreatmentPlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
 			MethodName: "CreateUpdateMassagePlan",
-			Handler:    _ExternalTreatService_CreateUpdateMassagePlan_Handler,
+			Handler:    _HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_Handler,
 		},
 		{
 			MethodName: "CreateUpdatePotPlan",
-			Handler:    _ExternalTreatService_CreateUpdatePotPlan_Handler,
+			Handler:    _HeraExternalTreatmentPlanService_CreateUpdatePotPlan_Handler,
 		},
 		{
 			MethodName: "CreateUpdateMoxibustionPlan",
-			Handler:    _ExternalTreatService_CreateUpdateMoxibustionPlan_Handler,
+			Handler:    _HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler,
 		},
 		{
 			MethodName: "Get",
-			Handler:    _ExternalTreatService_Get_Handler,
+			Handler:    _HeraExternalTreatmentPlanService_Get_Handler,
 		},
 		{
 			MethodName: "List",
-			Handler:    _ExternalTreatService_List_Handler,
+			Handler:    _HeraExternalTreatmentPlanService_List_Handler,
 		},
 		{
 			MethodName: "DeletePlan",
-			Handler:    _ExternalTreatService_DeletePlan_Handler,
+			Handler:    _HeraExternalTreatmentPlanService_DeletePlan_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
