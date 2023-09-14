@@ -47,7 +47,7 @@ func request_AlgoRecordService_GetTAlgoRecord_0(ctx context.Context, marshaler r
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "checkId")
 	}
 
-	protoReq.CheckId, err = runtime.Int64(val)
+	protoReq.CheckId, err = runtime.String(val)
 	if err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "checkId", err)
 	}
@@ -73,7 +73,7 @@ func local_request_AlgoRecordService_GetTAlgoRecord_0(ctx context.Context, marsh
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "checkId")
 	}
 
-	protoReq.CheckId, err = runtime.Int64(val)
+	protoReq.CheckId, err = runtime.String(val)
 	if err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "checkId", err)
 	}

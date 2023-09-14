@@ -1713,10 +1713,16 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 checkId = 1;</code>
+     * <code>string checkId = 1;</code>
      * @return The checkId.
      */
-    long getCheckId();
+    java.lang.String getCheckId();
+    /**
+     * <code>string checkId = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.GetTAlgoRecordRequest}
@@ -1731,6 +1737,7 @@ public final class AlgoRecord {
       super(builder);
     }
     private GetTAlgoRecordRequest() {
+      checkId_ = "";
     }
 
     @java.lang.Override
@@ -1754,14 +1761,42 @@ public final class AlgoRecord {
     }
 
     public static final int CHECKID_FIELD_NUMBER = 1;
-    private long checkId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
     /**
-     * <code>int64 checkId = 1;</code>
+     * <code>string checkId = 1;</code>
      * @return The checkId.
      */
     @java.lang.Override
-    public long getCheckId() {
-      return checkId_;
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string checkId = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1778,8 +1813,8 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (checkId_ != 0L) {
-        output.writeInt64(1, checkId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1790,9 +1825,8 @@ public final class AlgoRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (checkId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, checkId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1809,8 +1843,8 @@ public final class AlgoRecord {
       }
       data.medical.AlgoRecord.GetTAlgoRecordRequest other = (data.medical.AlgoRecord.GetTAlgoRecordRequest) obj;
 
-      if (getCheckId()
-          != other.getCheckId()) return false;
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1823,8 +1857,7 @@ public final class AlgoRecord {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckId());
+      hash = (53 * hash) + getCheckId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1956,7 +1989,7 @@ public final class AlgoRecord {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        checkId_ = 0L;
+        checkId_ = "";
         return this;
       }
 
@@ -2039,8 +2072,10 @@ public final class AlgoRecord {
 
       public Builder mergeFrom(data.medical.AlgoRecord.GetTAlgoRecordRequest other) {
         if (other == data.medical.AlgoRecord.GetTAlgoRecordRequest.getDefaultInstance()) return this;
-        if (other.getCheckId() != 0L) {
-          setCheckId(other.getCheckId());
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2068,11 +2103,11 @@ public final class AlgoRecord {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                checkId_ = input.readInt64();
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2090,34 +2125,74 @@ public final class AlgoRecord {
       }
       private int bitField0_;
 
-      private long checkId_ ;
+      private java.lang.Object checkId_ = "";
       /**
-       * <code>int64 checkId = 1;</code>
+       * <code>string checkId = 1;</code>
        * @return The checkId.
        */
-      @java.lang.Override
-      public long getCheckId() {
-        return checkId_;
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 checkId = 1;</code>
+       * <code>string checkId = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string checkId = 1;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckId(long value) {
-
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 checkId = 1;</code>
+       * <code>string checkId = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        checkId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string checkId = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -8286,7 +8361,7 @@ public final class AlgoRecord {
       "ckId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014reque" +
       "stParam\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n\n" +
       "createTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\"(\n\025" +
-      "GetTAlgoRecordRequest\022\017\n\007checkId\030\001 \001(\003\"~" +
+      "GetTAlgoRecordRequest\022\017\n\007checkId\030\001 \001(\t\"~" +
       "\n\030CreateTAlgoRecordRequest\022\017\n\007algo_id\030\001 " +
       "\001(\003\022\017\n\007checkId\030\002 \001(\t\022\023\n\013originParam\030\003 \001(" +
       "\t\022\024\n\014requestParam\030\004 \001(\t\022\025\n\rresponseParam" +
