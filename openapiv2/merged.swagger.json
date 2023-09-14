@@ -17,6 +17,135 @@
 		"application/json"
 	],
 	"paths": {
+		"/v1/algo/record": {
+			"post": {
+				"operationId": "AlgoRecordService_CreateTAlgoRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTAlgoRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTAlgoRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "添加医疗机构信息数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			},
+			"put": {
+				"operationId": "AlgoRecordService_UpdateTAlgoRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTAlgoRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTAlgoRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新医疗机构信息数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
+		"/v1/algo/record/list": {
+			"post": {
+				"operationId": "AlgoRecordService_QueryTAlgoRecordInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTAlgoRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListAlgoRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页时间维度查询医疗机构信息数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
+		"/v1/algo/record/{checkId}": {
+			"get": {
+				"operationId": "AlgoRecordService_GetTAlgoRecord",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "checkId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTAlgoRecord"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过主键id获取医疗机构信息数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
 		"/v1/example/bar": {
 			"get": {
 				"operationId": "BarService_GetBar",
@@ -2200,6 +2329,42 @@
 				"remark": {
 					"title": "备注",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalCreateTAlgoRecordRequest": {
+			"properties": {
+				"algoId": {
+					"format": "int64",
+					"title": "算法id",
+					"type": "string"
+				},
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"originParam": {
+					"title": "原始请求参数",
+					"type": "string"
+				},
+				"requestParam": {
+					"title": "请求参数",
+					"type": "string"
+				},
+				"responseParam": {
+					"title": "响应参数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalCreateTAlgoRecordResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"title": "添加结果",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -4803,6 +4968,19 @@
 			},
 			"type": "object"
 		},
+		"medicalListAlgoRecordResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalTAlgoRecord",
+						"type": "object"
+					},
+					"title": "list",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalListMedicalInstitutionInfoResponse": {
 			"properties": {
 				"items": {
@@ -5001,6 +5179,38 @@
 				},
 				"tongueNatureNameStr": {
 					"title": "识别出的舌质集合 名字集合，如：淡白,胖舌,裂纹",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalQueryTAlgoRecordRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"endTime": {
+					"title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键",
+					"type": "string"
+				},
+				"pageNum": {
+					"format": "int32",
+					"title": "页数",
+					"type": "integer"
+				},
+				"pageSize": {
+					"format": "int32",
+					"title": "条数",
+					"type": "integer"
+				},
+				"startTime": {
+					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
 					"type": "string"
 				}
 			},
@@ -5453,6 +5663,45 @@
 				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalTAlgoRecord": {
+			"properties": {
+				"algoId": {
+					"format": "int64",
+					"title": "算法id",
+					"type": "string"
+				},
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键id",
+					"type": "string"
+				},
+				"originParam": {
+					"title": "原始请求参数",
+					"type": "string"
+				},
+				"requestParam": {
+					"title": "请求参数",
+					"type": "string"
+				},
+				"responseParam": {
+					"title": "响应参数",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "更新时间",
 					"type": "string"
 				}
 			},
@@ -8062,6 +8311,55 @@
 				"percent": {
 					"title": "识别结果的百分比",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateTAlgoRecordRequest": {
+			"properties": {
+				"algoId": {
+					"format": "int64",
+					"title": "算法id",
+					"type": "string"
+				},
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键id",
+					"type": "string"
+				},
+				"originParam": {
+					"title": "原始请求参数",
+					"type": "string"
+				},
+				"requestParam": {
+					"title": "请求参数",
+					"type": "string"
+				},
+				"responseParam": {
+					"title": "响应参数",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateTAlgoRecordResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"title": "更新结果",
+					"type": "integer"
 				}
 			},
 			"type": "object"
