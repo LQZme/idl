@@ -19,127 +19,127 @@ import (
 // Requires gRPC-Go v1.32.0 or later.
 const _ = grpc.SupportPackageIsVersion7
 
-// HeraExternalTreatmentExecutionPlanServiceClient is the client API for HeraExternalTreatmentExecutionPlanService service.
+// OverExternalTreatmentExecutionPlanServiceClient is the client API for OverExternalTreatmentExecutionPlanService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type HeraExternalTreatmentExecutionPlanServiceClient interface {
+type OverExternalTreatmentExecutionPlanServiceClient interface {
 	// 获取详情
 	Get(ctx context.Context, in *external_treatment_execution_plan.GetRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.OrderDetail, error)
 	// 获取列表
 	List(ctx context.Context, in *external_treatment_execution_plan.ListRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListResponse, error)
 }
 
-type heraExternalTreatmentExecutionPlanServiceClient struct {
+type overExternalTreatmentExecutionPlanServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewHeraExternalTreatmentExecutionPlanServiceClient(cc grpc.ClientConnInterface) HeraExternalTreatmentExecutionPlanServiceClient {
-	return &heraExternalTreatmentExecutionPlanServiceClient{cc}
+func NewOverExternalTreatmentExecutionPlanServiceClient(cc grpc.ClientConnInterface) OverExternalTreatmentExecutionPlanServiceClient {
+	return &overExternalTreatmentExecutionPlanServiceClient{cc}
 }
 
-func (c *heraExternalTreatmentExecutionPlanServiceClient) Get(ctx context.Context, in *external_treatment_execution_plan.GetRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.OrderDetail, error) {
+func (c *overExternalTreatmentExecutionPlanServiceClient) Get(ctx context.Context, in *external_treatment_execution_plan.GetRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.OrderDetail, error) {
 	out := new(external_treatment_execution_plan.OrderDetail)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_execution_plan.HeraExternalTreatmentExecutionPlanService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_execution_plan.OverExternalTreatmentExecutionPlanService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *heraExternalTreatmentExecutionPlanServiceClient) List(ctx context.Context, in *external_treatment_execution_plan.ListRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListResponse, error) {
+func (c *overExternalTreatmentExecutionPlanServiceClient) List(ctx context.Context, in *external_treatment_execution_plan.ListRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListResponse, error) {
 	out := new(external_treatment_execution_plan.ListResponse)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_execution_plan.HeraExternalTreatmentExecutionPlanService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_execution_plan.OverExternalTreatmentExecutionPlanService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// HeraExternalTreatmentExecutionPlanServiceServer is the server API for HeraExternalTreatmentExecutionPlanService service.
-// All implementations must embed UnimplementedHeraExternalTreatmentExecutionPlanServiceServer
+// OverExternalTreatmentExecutionPlanServiceServer is the server API for OverExternalTreatmentExecutionPlanService service.
+// All implementations must embed UnimplementedOverExternalTreatmentExecutionPlanServiceServer
 // for forward compatibility
-type HeraExternalTreatmentExecutionPlanServiceServer interface {
+type OverExternalTreatmentExecutionPlanServiceServer interface {
 	// 获取详情
 	Get(context.Context, *external_treatment_execution_plan.GetRequest) (*external_treatment_execution_plan.OrderDetail, error)
 	// 获取列表
 	List(context.Context, *external_treatment_execution_plan.ListRequest) (*external_treatment_execution_plan.ListResponse, error)
-	mustEmbedUnimplementedHeraExternalTreatmentExecutionPlanServiceServer()
+	mustEmbedUnimplementedOverExternalTreatmentExecutionPlanServiceServer()
 }
 
-// UnimplementedHeraExternalTreatmentExecutionPlanServiceServer must be embedded to have forward compatible implementations.
-type UnimplementedHeraExternalTreatmentExecutionPlanServiceServer struct {
+// UnimplementedOverExternalTreatmentExecutionPlanServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedOverExternalTreatmentExecutionPlanServiceServer struct {
 }
 
-func (UnimplementedHeraExternalTreatmentExecutionPlanServiceServer) Get(context.Context, *external_treatment_execution_plan.GetRequest) (*external_treatment_execution_plan.OrderDetail, error) {
+func (UnimplementedOverExternalTreatmentExecutionPlanServiceServer) Get(context.Context, *external_treatment_execution_plan.GetRequest) (*external_treatment_execution_plan.OrderDetail, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedHeraExternalTreatmentExecutionPlanServiceServer) List(context.Context, *external_treatment_execution_plan.ListRequest) (*external_treatment_execution_plan.ListResponse, error) {
+func (UnimplementedOverExternalTreatmentExecutionPlanServiceServer) List(context.Context, *external_treatment_execution_plan.ListRequest) (*external_treatment_execution_plan.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedHeraExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedHeraExternalTreatmentExecutionPlanServiceServer() {
+func (UnimplementedOverExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedOverExternalTreatmentExecutionPlanServiceServer() {
 }
 
-// UnsafeHeraExternalTreatmentExecutionPlanServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to HeraExternalTreatmentExecutionPlanServiceServer will
+// UnsafeOverExternalTreatmentExecutionPlanServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to OverExternalTreatmentExecutionPlanServiceServer will
 // result in compilation errors.
-type UnsafeHeraExternalTreatmentExecutionPlanServiceServer interface {
-	mustEmbedUnimplementedHeraExternalTreatmentExecutionPlanServiceServer()
+type UnsafeOverExternalTreatmentExecutionPlanServiceServer interface {
+	mustEmbedUnimplementedOverExternalTreatmentExecutionPlanServiceServer()
 }
 
-func RegisterHeraExternalTreatmentExecutionPlanServiceServer(s grpc.ServiceRegistrar, srv HeraExternalTreatmentExecutionPlanServiceServer) {
-	s.RegisterService(&HeraExternalTreatmentExecutionPlanService_ServiceDesc, srv)
+func RegisterOverExternalTreatmentExecutionPlanServiceServer(s grpc.ServiceRegistrar, srv OverExternalTreatmentExecutionPlanServiceServer) {
+	s.RegisterService(&OverExternalTreatmentExecutionPlanService_ServiceDesc, srv)
 }
 
-func _HeraExternalTreatmentExecutionPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _OverExternalTreatmentExecutionPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_execution_plan.GetRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(HeraExternalTreatmentExecutionPlanServiceServer).Get(ctx, in)
+		return srv.(OverExternalTreatmentExecutionPlanServiceServer).Get(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_execution_plan.HeraExternalTreatmentExecutionPlanService/Get",
+		FullMethod: "/hera.external_treatment_execution_plan.OverExternalTreatmentExecutionPlanService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(HeraExternalTreatmentExecutionPlanServiceServer).Get(ctx, req.(*external_treatment_execution_plan.GetRequest))
+		return srv.(OverExternalTreatmentExecutionPlanServiceServer).Get(ctx, req.(*external_treatment_execution_plan.GetRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _HeraExternalTreatmentExecutionPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _OverExternalTreatmentExecutionPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_execution_plan.ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(HeraExternalTreatmentExecutionPlanServiceServer).List(ctx, in)
+		return srv.(OverExternalTreatmentExecutionPlanServiceServer).List(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_execution_plan.HeraExternalTreatmentExecutionPlanService/List",
+		FullMethod: "/hera.external_treatment_execution_plan.OverExternalTreatmentExecutionPlanService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(HeraExternalTreatmentExecutionPlanServiceServer).List(ctx, req.(*external_treatment_execution_plan.ListRequest))
+		return srv.(OverExternalTreatmentExecutionPlanServiceServer).List(ctx, req.(*external_treatment_execution_plan.ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// HeraExternalTreatmentExecutionPlanService_ServiceDesc is the grpc.ServiceDesc for HeraExternalTreatmentExecutionPlanService service.
+// OverExternalTreatmentExecutionPlanService_ServiceDesc is the grpc.ServiceDesc for OverExternalTreatmentExecutionPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var HeraExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "hera.external_treatment_execution_plan.HeraExternalTreatmentExecutionPlanService",
-	HandlerType: (*HeraExternalTreatmentExecutionPlanServiceServer)(nil),
+var OverExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "hera.external_treatment_execution_plan.OverExternalTreatmentExecutionPlanService",
+	HandlerType: (*OverExternalTreatmentExecutionPlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
 			MethodName: "Get",
-			Handler:    _HeraExternalTreatmentExecutionPlanService_Get_Handler,
+			Handler:    _OverExternalTreatmentExecutionPlanService_Get_Handler,
 		},
 		{
 			MethodName: "List",
-			Handler:    _HeraExternalTreatmentExecutionPlanService_List_Handler,
+			Handler:    _OverExternalTreatmentExecutionPlanService_List_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

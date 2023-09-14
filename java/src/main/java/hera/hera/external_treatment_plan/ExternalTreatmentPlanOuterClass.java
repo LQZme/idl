@@ -28,34 +28,35 @@ public final class ExternalTreatmentPlanOuterClass {
       "tment_plan\032\033google/protobuf/empty.proto\032" +
       "\034google/api/annotations.proto\032<apollo/ex" +
       "ternal_treatment_plan/external_treatment" +
-      "_plan.proto2\302\007\n HeraExternalTreatmentPla" +
-      "nService\022\245\001\n\027CreateUpdateMassagePlan\022,.a" +
+      "_plan.proto2\340\007\n OverExternalTreatmentPla" +
+      "nService\022\252\001\n\027CreateUpdateMassagePlan\022,.a" +
       "pollo.external_treatment_plan.MassageTre" +
       "at\032,.apollo.external_treatment_plan.Mass" +
-      "ageTreat\".\202\323\344\223\002(\"#/v1/external_treatment" +
-      "_plan/massage:\001*\022\225\001\n\023CreateUpdatePotPlan" +
-      "\022(.apollo.external_treatment_plan.PotTre" +
-      "at\032(.apollo.external_treatment_plan.PotT" +
-      "reat\"*\202\323\344\223\002$\"\037/v1/external_treatment_pla" +
-      "n/pot:\001*\022\265\001\n\033CreateUpdateMoxibustionPlan" +
-      "\0220.apollo.external_treatment_plan.Moxibu" +
-      "stionTreat\0320.apollo.external_treatment_p" +
-      "lan.MoxibustionTreat\"2\202\323\344\223\002,\"\'/v1/extern" +
-      "al_treatment_plan/moxibustion:\001*\022\220\001\n\003Get" +
-      "\022..apollo.external_treatment_plan.GetPla" +
-      "nRequest\032/.apollo.external_treatment_pla" +
-      "n.GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/external_" +
-      "treatment_plan/{id}\022\216\001\n\004List\022/.apollo.ex" +
-      "ternal_treatment_plan.ListPlanRequest\0320." +
-      "apollo.external_treatment_plan.ListPlanR" +
-      "esponse\"#\202\323\344\223\002\035\022\033/v1/external_treatment_" +
-      "plan\022\201\001\n\nDeletePlan\0221.apollo.external_tr" +
-      "eatment_plan.DeletePlanRequest\032\026.google." +
-      "protobuf.Empty\"(\202\323\344\223\002\"* /v1/external_tre" +
-      "atment_plan/{id}B\177\n\034hera.external_treatm" +
-      "ent_planB\037ExternalTreatmentPlanOuterClas" +
-      "sZ>gitlab.yzygs.com/physician/idl/go/her" +
-      "a/external_treatment_planb\006proto3"
+      "ageTreat\"3\202\323\344\223\002-\"(/v1/over/external_trea" +
+      "tment_plan/massage:\001*\022\232\001\n\023CreateUpdatePo" +
+      "tPlan\022(.apollo.external_treatment_plan.P" +
+      "otTreat\032(.apollo.external_treatment_plan" +
+      ".PotTreat\"/\202\323\344\223\002)\"$/v1/over/external_tre" +
+      "atment_plan/pot:\001*\022\272\001\n\033CreateUpdateMoxib" +
+      "ustionPlan\0220.apollo.external_treatment_p" +
+      "lan.MoxibustionTreat\0320.apollo.external_t" +
+      "reatment_plan.MoxibustionTreat\"7\202\323\344\223\0021\"," +
+      "/v1/over/external_treatment_plan/moxibus" +
+      "tion:\001*\022\225\001\n\003Get\022..apollo.external_treatm" +
+      "ent_plan.GetPlanRequest\032/.apollo.externa" +
+      "l_treatment_plan.GetPlanResponse\"-\202\323\344\223\002\'" +
+      "\022%/v1/over/external_treatment_plan/{id}\022" +
+      "\223\001\n\004List\022/.apollo.external_treatment_pla" +
+      "n.ListPlanRequest\0320.apollo.external_trea" +
+      "tment_plan.ListPlanResponse\"(\202\323\344\223\002\"\022 /v1" +
+      "/over/external_treatment_plan\022\206\001\n\nDelete" +
+      "Plan\0221.apollo.external_treatment_plan.De" +
+      "letePlanRequest\032\026.google.protobuf.Empty\"" +
+      "-\202\323\344\223\002\'*%/v1/over/external_treatment_pla" +
+      "n/{id}B\177\n\034hera.external_treatment_planB\037" +
+      "ExternalTreatmentPlanOuterClassZ>gitlab." +
+      "yzygs.com/physician/idl/go/hera/external" +
+      "_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

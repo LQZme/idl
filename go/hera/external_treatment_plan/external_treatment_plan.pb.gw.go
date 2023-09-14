@@ -32,7 +32,7 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
-func request_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, client HeraExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, client OverExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MassageTreat
 	var metadata runtime.ServerMetadata
 
@@ -49,7 +49,7 @@ func request_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ctx cont
 
 }
 
-func local_request_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, server HeraExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ctx context.Context, marshaler runtime.Marshaler, server OverExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MassageTreat
 	var metadata runtime.ServerMetadata
 
@@ -66,7 +66,7 @@ func local_request_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(ct
 
 }
 
-func request_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, client HeraExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, client OverExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.PotTreat
 	var metadata runtime.ServerMetadata
 
@@ -83,7 +83,7 @@ func request_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx context.
 
 }
 
-func local_request_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, server HeraExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx context.Context, marshaler runtime.Marshaler, server OverExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.PotTreat
 	var metadata runtime.ServerMetadata
 
@@ -100,7 +100,7 @@ func local_request_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(ctx co
 
 }
 
-func request_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, client HeraExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, client OverExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MoxibustionTreat
 	var metadata runtime.ServerMetadata
 
@@ -117,7 +117,7 @@ func request_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(ctx 
 
 }
 
-func local_request_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, server HeraExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(ctx context.Context, marshaler runtime.Marshaler, server OverExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.MoxibustionTreat
 	var metadata runtime.ServerMetadata
 
@@ -134,7 +134,7 @@ func local_request_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_
 
 }
 
-func request_HeraExternalTreatmentPlanService_Get_0(ctx context.Context, marshaler runtime.Marshaler, client HeraExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_OverExternalTreatmentPlanService_Get_0(ctx context.Context, marshaler runtime.Marshaler, client OverExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.GetPlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -160,7 +160,7 @@ func request_HeraExternalTreatmentPlanService_Get_0(ctx context.Context, marshal
 
 }
 
-func local_request_HeraExternalTreatmentPlanService_Get_0(ctx context.Context, marshaler runtime.Marshaler, server HeraExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_OverExternalTreatmentPlanService_Get_0(ctx context.Context, marshaler runtime.Marshaler, server OverExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.GetPlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -187,17 +187,17 @@ func local_request_HeraExternalTreatmentPlanService_Get_0(ctx context.Context, m
 }
 
 var (
-	filter_HeraExternalTreatmentPlanService_List_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+	filter_OverExternalTreatmentPlanService_List_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
 )
 
-func request_HeraExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, client HeraExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_OverExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, client OverExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_HeraExternalTreatmentPlanService_List_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_OverExternalTreatmentPlanService_List_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -206,14 +206,14 @@ func request_HeraExternalTreatmentPlanService_List_0(ctx context.Context, marsha
 
 }
 
-func local_request_HeraExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, server HeraExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_OverExternalTreatmentPlanService_List_0(ctx context.Context, marshaler runtime.Marshaler, server OverExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.ListPlanRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_HeraExternalTreatmentPlanService_List_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_OverExternalTreatmentPlanService_List_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -222,7 +222,7 @@ func local_request_HeraExternalTreatmentPlanService_List_0(ctx context.Context, 
 
 }
 
-func request_HeraExternalTreatmentPlanService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, client HeraExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_OverExternalTreatmentPlanService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, client OverExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.DeletePlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -248,7 +248,7 @@ func request_HeraExternalTreatmentPlanService_DeletePlan_0(ctx context.Context, 
 
 }
 
-func local_request_HeraExternalTreatmentPlanService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, server HeraExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_OverExternalTreatmentPlanService_DeletePlan_0(ctx context.Context, marshaler runtime.Marshaler, server OverExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_plan.DeletePlanRequest
 	var metadata runtime.ServerMetadata
 
@@ -274,13 +274,13 @@ func local_request_HeraExternalTreatmentPlanService_DeletePlan_0(ctx context.Con
 
 }
 
-// RegisterHeraExternalTreatmentPlanServiceHandlerServer registers the http handlers for service HeraExternalTreatmentPlanService to "mux".
-// UnaryRPC     :call HeraExternalTreatmentPlanServiceServer directly.
+// RegisterOverExternalTreatmentPlanServiceHandlerServer registers the http handlers for service OverExternalTreatmentPlanService to "mux".
+// UnaryRPC     :call OverExternalTreatmentPlanServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
-// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterHeraExternalTreatmentPlanServiceHandlerFromEndpoint instead.
-func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server HeraExternalTreatmentPlanServiceServer) error {
+// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterOverExternalTreatmentPlanServiceHandlerFromEndpoint instead.
+func RegisterOverExternalTreatmentPlanServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server OverExternalTreatmentPlanServiceServer) error {
 
-	mux.Handle("POST", pattern_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -288,12 +288,12 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -301,11 +301,11 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -313,12 +313,12 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -326,11 +326,11 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -338,12 +338,12 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -351,11 +351,11 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_HeraExternalTreatmentPlanService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OverExternalTreatmentPlanService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -363,12 +363,12 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/Get", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_HeraExternalTreatmentPlanService_Get_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_OverExternalTreatmentPlanService_Get_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -376,11 +376,11 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_HeraExternalTreatmentPlanService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OverExternalTreatmentPlanService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -388,12 +388,12 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/List", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_HeraExternalTreatmentPlanService_List_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_OverExternalTreatmentPlanService_List_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -401,11 +401,11 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("DELETE", pattern_HeraExternalTreatmentPlanService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_OverExternalTreatmentPlanService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -413,12 +413,12 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/DeletePlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_HeraExternalTreatmentPlanService_DeletePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_OverExternalTreatmentPlanService_DeletePlan_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -426,16 +426,16 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerServer(ctx context.Context, 
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
 	return nil
 }
 
-// RegisterHeraExternalTreatmentPlanServiceHandlerFromEndpoint is same as RegisterHeraExternalTreatmentPlanServiceHandler but
+// RegisterOverExternalTreatmentPlanServiceHandlerFromEndpoint is same as RegisterOverExternalTreatmentPlanServiceHandler but
 // automatically dials to "endpoint" and closes the connection when "ctx" gets done.
-func RegisterHeraExternalTreatmentPlanServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
+func RegisterOverExternalTreatmentPlanServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
 	conn, err := grpc.DialContext(ctx, endpoint, opts...)
 	if err != nil {
 		return err
@@ -455,151 +455,151 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerFromEndpoint(ctx context.Con
 		}()
 	}()
 
-	return RegisterHeraExternalTreatmentPlanServiceHandler(ctx, mux, conn)
+	return RegisterOverExternalTreatmentPlanServiceHandler(ctx, mux, conn)
 }
 
-// RegisterHeraExternalTreatmentPlanServiceHandler registers the http handlers for service HeraExternalTreatmentPlanService to "mux".
+// RegisterOverExternalTreatmentPlanServiceHandler registers the http handlers for service OverExternalTreatmentPlanService to "mux".
 // The handlers forward requests to the grpc endpoint over "conn".
-func RegisterHeraExternalTreatmentPlanServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
-	return RegisterHeraExternalTreatmentPlanServiceHandlerClient(ctx, mux, NewHeraExternalTreatmentPlanServiceClient(conn))
+func RegisterOverExternalTreatmentPlanServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
+	return RegisterOverExternalTreatmentPlanServiceHandlerClient(ctx, mux, NewOverExternalTreatmentPlanServiceClient(conn))
 }
 
-// RegisterHeraExternalTreatmentPlanServiceHandlerClient registers the http handlers for service HeraExternalTreatmentPlanService
-// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "HeraExternalTreatmentPlanServiceClient".
-// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "HeraExternalTreatmentPlanServiceClient"
+// RegisterOverExternalTreatmentPlanServiceHandlerClient registers the http handlers for service OverExternalTreatmentPlanService
+// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "OverExternalTreatmentPlanServiceClient".
+// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "OverExternalTreatmentPlanServiceClient"
 // doesn't go through the normal gRPC flow (creating a gRPC client etc.) then it will be up to the passed in
-// "HeraExternalTreatmentPlanServiceClient" to call the correct interceptors.
-func RegisterHeraExternalTreatmentPlanServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client HeraExternalTreatmentPlanServiceClient) error {
+// "OverExternalTreatmentPlanServiceClient" to call the correct interceptors.
+func RegisterOverExternalTreatmentPlanServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client OverExternalTreatmentPlanServiceClient) error {
 
-	mux.Handle("POST", pattern_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("POST", pattern_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_HeraExternalTreatmentPlanService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OverExternalTreatmentPlanService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/Get", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_HeraExternalTreatmentPlanService_Get_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_OverExternalTreatmentPlanService_Get_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_HeraExternalTreatmentPlanService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OverExternalTreatmentPlanService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/List", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_HeraExternalTreatmentPlanService_List_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_OverExternalTreatmentPlanService_List_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_List_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("DELETE", pattern_HeraExternalTreatmentPlanService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_OverExternalTreatmentPlanService_DeletePlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.HeraExternalTreatmentPlanService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.OverExternalTreatmentPlanService/DeletePlan", runtime.WithHTTPPathPattern("/v1/over/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_HeraExternalTreatmentPlanService_DeletePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_OverExternalTreatmentPlanService_DeletePlan_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_HeraExternalTreatmentPlanService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_OverExternalTreatmentPlanService_DeletePlan_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -607,29 +607,29 @@ func RegisterHeraExternalTreatmentPlanServiceHandlerClient(ctx context.Context, 
 }
 
 var (
-	pattern_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "massage"}, ""))
+	pattern_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "over", "external_treatment_plan", "massage"}, ""))
 
-	pattern_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "pot"}, ""))
+	pattern_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "over", "external_treatment_plan", "pot"}, ""))
 
-	pattern_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "moxibustion"}, ""))
+	pattern_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "over", "external_treatment_plan", "moxibustion"}, ""))
 
-	pattern_HeraExternalTreatmentPlanService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
+	pattern_OverExternalTreatmentPlanService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "over", "external_treatment_plan", "id"}, ""))
 
-	pattern_HeraExternalTreatmentPlanService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan"}, ""))
+	pattern_OverExternalTreatmentPlanService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "over", "external_treatment_plan"}, ""))
 
-	pattern_HeraExternalTreatmentPlanService_DeletePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
+	pattern_OverExternalTreatmentPlanService_DeletePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "over", "external_treatment_plan", "id"}, ""))
 )
 
 var (
-	forward_HeraExternalTreatmentPlanService_CreateUpdateMassagePlan_0 = runtime.ForwardResponseMessage
+	forward_OverExternalTreatmentPlanService_CreateUpdateMassagePlan_0 = runtime.ForwardResponseMessage
 
-	forward_HeraExternalTreatmentPlanService_CreateUpdatePotPlan_0 = runtime.ForwardResponseMessage
+	forward_OverExternalTreatmentPlanService_CreateUpdatePotPlan_0 = runtime.ForwardResponseMessage
 
-	forward_HeraExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0 = runtime.ForwardResponseMessage
+	forward_OverExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_0 = runtime.ForwardResponseMessage
 
-	forward_HeraExternalTreatmentPlanService_Get_0 = runtime.ForwardResponseMessage
+	forward_OverExternalTreatmentPlanService_Get_0 = runtime.ForwardResponseMessage
 
-	forward_HeraExternalTreatmentPlanService_List_0 = runtime.ForwardResponseMessage
+	forward_OverExternalTreatmentPlanService_List_0 = runtime.ForwardResponseMessage
 
-	forward_HeraExternalTreatmentPlanService_DeletePlan_0 = runtime.ForwardResponseMessage
+	forward_OverExternalTreatmentPlanService_DeletePlan_0 = runtime.ForwardResponseMessage
 )
