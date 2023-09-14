@@ -566,6 +566,14 @@
         "livestockCode": {
           "type": "string",
           "title": "1 单设 2室内 3室外"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

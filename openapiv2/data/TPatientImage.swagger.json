@@ -1,0 +1,358 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TPatientImage.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "PatientImageService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/patient/image/info": {
+      "post": {
+        "summary": "添加三方舌面仪算法结果数据",
+        "operationId": "PatientImageService_CreateTPatientImage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTPatientImageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalTPatientImage"
+            }
+          }
+        ],
+        "tags": [
+          "PatientImageService"
+        ]
+      }
+    },
+    "/v1/patient/image/list": {
+      "post": {
+        "summary": "分页时间维度查询三方舌面仪算法结果数据",
+        "operationId": "PatientImageService_QueryTPatientImage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListPatientImageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTPatientImageRequest"
+            }
+          }
+        ],
+        "tags": [
+          "PatientImageService"
+        ]
+      }
+    },
+    "/v1/patient/image/{id}": {
+      "get": {
+        "summary": "通过主键id三方舌面仪算法结果数据",
+        "operationId": "PatientImageService_GetTPatientImage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTPatientImage"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "主键id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "PatientImageService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalClassNameExplain": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "id"
+        },
+        "name": {
+          "type": "string",
+          "title": "舌面/底 分类名称"
+        },
+        "category": {
+          "type": "string",
+          "title": "舌面/底 所属分类"
+        },
+        "clinicalSignificance": {
+          "type": "string",
+          "title": "临床意义"
+        },
+        "explain": {
+          "type": "string",
+          "title": "解释"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        }
+      }
+    },
+    "medicalCreateTPatientImageResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "创建结果"
+        }
+      }
+    },
+    "medicalListPatientImageResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTPatientImage"
+          },
+          "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "medicalPatientTongueImgAiResultJoinVo": {
+      "type": "object",
+      "properties": {
+        "tongueNatureNameStr": {
+          "type": "string",
+          "title": "识别出的舌质集合 名字集合，如：淡白,胖舌,裂纹"
+        },
+        "tongueNature": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTongueNature"
+          },
+          "title": "识别出的舌质集合"
+        }
+      }
+    },
+    "medicalQueryTPatientImageRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "mobile": {
+          "type": "string",
+          "title": "病人手机号"
+        },
+        "hardwareNum": {
+          "type": "string",
+          "title": "设备编号"
+        },
+        "doctorMobile": {
+          "type": "string",
+          "title": "医生手机号"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        }
+      }
+    },
+    "medicalTPatientImage": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者图片 id"
+        },
+        "mobile": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "hardwareNum": {
+          "type": "string",
+          "title": "设备编号"
+        },
+        "doctorMobile": {
+          "type": "string",
+          "title": "医生手机号"
+        },
+        "faceImageOriginal": {
+          "type": "string",
+          "title": "面部图片 URL"
+        },
+        "handImageOriginal": {
+          "type": "string",
+          "title": "手部图片 URL"
+        },
+        "tongueImageOriginal": {
+          "type": "string",
+          "title": "舌面图片 URL"
+        },
+        "tongueBottomImageOriginal": {
+          "type": "string",
+          "title": "舌底图片 URL"
+        },
+        "pulseLeftImageOriginal": {
+          "type": "string",
+          "title": "左手脉象图片 URL"
+        },
+        "pulseRightImageOriginal": {
+          "type": "string",
+          "title": "右手脉象图片 URL"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "采集时间"
+        },
+        "patientTongueImgAiResultJoinVo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalPatientTongueImgAiResultJoinVo"
+          },
+          "title": "舌面识别结果"
+        }
+      }
+    },
+    "medicalTongueNature": {
+      "type": "object",
+      "properties": {
+        "className": {
+          "type": "string",
+          "title": "识别类型名称，如: 舌质_淡白"
+        },
+        "percent": {
+          "type": "string",
+          "title": "识别结果的百分比"
+        },
+        "isShow": {
+          "type": "integer",
+          "format": "int32",
+          "title": "显示状态（0：不显示，1：显示）"
+        },
+        "classNameExplain": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalClassNameExplain"
+          },
+          "title": "识别出的结果类型的解释 list"
+        }
+      }
+    },
+    "medicalpatientImageSubResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "data": {
+          "type": "string"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

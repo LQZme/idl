@@ -288,6 +288,14 @@
           "type": "number",
           "format": "double",
           "title": "个人承担费用金额"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

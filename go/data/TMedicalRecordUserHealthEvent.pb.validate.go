@@ -109,6 +109,10 @@ func (m *TMedicalRecordUserHealthEvent) validate(all bool) error {
 
 	// no validation rules for OtherDisposals
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordUserHealthEventMultiError(errors)
 	}

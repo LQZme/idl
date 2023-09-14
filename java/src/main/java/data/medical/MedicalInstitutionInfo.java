@@ -267,6 +267,46 @@ public final class MedicalInstitutionInfo {
      */
     com.google.protobuf.ByteString
         getPostalCodeBytes();
+
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 14;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 14;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 15;</code>
+     * @return The updateTime.
+     */
+    java.lang.String getUpdateTime();
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 15;</code>
+     * @return The bytes for updateTime.
+     */
+    com.google.protobuf.ByteString
+        getUpdateTimeBytes();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalInstitutionInfo}
@@ -293,6 +333,8 @@ public final class MedicalInstitutionInfo {
       hamlet_ = "";
       houseNumber_ = "";
       postalCode_ = "";
+      createTime_ = "";
+      updateTime_ = "";
     }
 
     @java.lang.Override
@@ -894,6 +936,100 @@ public final class MedicalInstitutionInfo {
       }
     }
 
+    public static final int CREATETIME_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 14;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 14;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATETIME_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updateTime_ = "";
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 15;</code>
+     * @return The updateTime.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdateTime() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updateTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 15;</code>
+     * @return The bytes for updateTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdateTimeBytes() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updateTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -947,6 +1083,12 @@ public final class MedicalInstitutionInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(postalCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, postalCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, updateTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -996,6 +1138,12 @@ public final class MedicalInstitutionInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(postalCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, postalCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, updateTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1037,6 +1185,10 @@ public final class MedicalInstitutionInfo {
           .equals(other.getHouseNumber())) return false;
       if (!getPostalCode()
           .equals(other.getPostalCode())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (!getUpdateTime()
+          .equals(other.getUpdateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1075,6 +1227,10 @@ public final class MedicalInstitutionInfo {
       hash = (53 * hash) + getHouseNumber().hashCode();
       hash = (37 * hash) + POSTALCODE_FIELD_NUMBER;
       hash = (53 * hash) + getPostalCode().hashCode();
+      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1219,6 +1375,8 @@ public final class MedicalInstitutionInfo {
         hamlet_ = "";
         houseNumber_ = "";
         postalCode_ = "";
+        createTime_ = "";
+        updateTime_ = "";
         return this;
       }
 
@@ -1290,6 +1448,12 @@ public final class MedicalInstitutionInfo {
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
           result.postalCode_ = postalCode_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.updateTime_ = updateTime_;
         }
       }
 
@@ -1400,6 +1564,16 @@ public final class MedicalInstitutionInfo {
           bitField0_ |= 0x00001000;
           onChanged();
         }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getUpdateTime().isEmpty()) {
+          updateTime_ = other.updateTime_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1491,6 +1665,16 @@ public final class MedicalInstitutionInfo {
                 bitField0_ |= 0x00001000;
                 break;
               } // case 106
+              case 114: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2652,6 +2836,190 @@ public final class MedicalInstitutionInfo {
         checkByteStringIsUtf8(value);
         postalCode_ = value;
         bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 14;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 14;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 14;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 14;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updateTime_ = "";
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 15;</code>
+       * @return The updateTime.
+       */
+      public java.lang.String getUpdateTime() {
+        java.lang.Object ref = updateTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updateTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 15;</code>
+       * @return The bytes for updateTime.
+       */
+      public com.google.protobuf.ByteString
+          getUpdateTimeBytes() {
+        java.lang.Object ref = updateTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updateTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 15;</code>
+       * @param value The updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updateTime_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdateTime() {
+        updateTime_ = getDefaultInstance().getUpdateTime();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 15;</code>
+       * @param value The bytes for updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updateTime_ = value;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -11756,14 +12124,15 @@ public final class MedicalInstitutionInfo {
     java.lang.String[] descriptorData = {
       "\n\"data/TMedicalInstitutionInfo.proto\022\014da" +
       "ta.medical\032\034google/api/annotations.proto" +
-      "\"\254\002\n\027TMedicalInstitutionInfo\022\n\n\002id\030\001 \001(\003" +
+      "\"\324\002\n\027TMedicalInstitutionInfo\022\n\n\002id\030\001 \001(\003" +
       "\022\023\n\013medicalName\030\002 \001(\t\022\037\n\027medicalOrganiza" +
       "tionCode\030\003 \001(\t\022\024\n\014medicalPhone\030\004 \001(\t\022\036\n\026" +
       "medicalCorporationName\030\005 \001(\t\022\037\n\027medicalC" +
       "orporationPhone\030\006 \001(\t\022\020\n\010province\030\007 \001(\t\022" +
       "\014\n\004city\030\010 \001(\t\022\016\n\006county\030\t \001(\t\022\017\n\007village" +
       "\030\n \001(\t\022\016\n\006hamlet\030\013 \001(\t\022\023\n\013houseNumber\030\014 " +
-      "\001(\t\022\022\n\npostalCode\030\r \001(\t\"/\n!GetTMedicalIn" +
+      "\001(\t\022\022\n\npostalCode\030\r \001(\t\022\022\n\ncreateTime\030\016 " +
+      "\001(\t\022\022\n\nupdateTime\030\017 \001(\t\"/\n!GetTMedicalIn" +
       "stitutionInfoRequest\022\n\n\002id\030\001 \001(\003\"\255\002\n$Cre" +
       "ateTMedicalInstitutionInfoRequest\022\023\n\013med" +
       "icalName\030\001 \001(\t\022\037\n\027medicalOrganizationCod" +
@@ -11821,7 +12190,7 @@ public final class MedicalInstitutionInfo {
     internal_static_data_medical_TMedicalInstitutionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalInstitutionInfo_descriptor,
-        new java.lang.String[] { "Id", "MedicalName", "MedicalOrganizationCode", "MedicalPhone", "MedicalCorporationName", "MedicalCorporationPhone", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", });
+        new java.lang.String[] { "Id", "MedicalName", "MedicalOrganizationCode", "MedicalPhone", "MedicalCorporationName", "MedicalCorporationPhone", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "CreateTime", "UpdateTime", });
     internal_static_data_medical_GetTMedicalInstitutionInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTMedicalInstitutionInfoRequest_fieldAccessorTable = new

@@ -181,6 +181,10 @@ func (m *TMedicalRecordOutpatientObserve) validate(all bool) error {
 
 	// no validation rules for OperationMethod
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientObserveMultiError(errors)
 	}

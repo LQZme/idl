@@ -157,6 +157,10 @@ func (m *TMedicalRecordOutpatient) validate(all bool) error {
 
 	// no validation rules for Phone
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientMultiError(errors)
 	}

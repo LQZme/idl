@@ -738,6 +738,14 @@
         "description": {
           "type": "string",
           "title": "诊疗过程描述"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },
