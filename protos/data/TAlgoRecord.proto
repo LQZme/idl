@@ -63,7 +63,7 @@ message TAlgoRecord {
 
 
 message GetTAlgoRecordRequest {
-  int64 checkId = 1;
+  string checkId = 1;
 }
 
 message CreateTAlgoRecordRequest {
