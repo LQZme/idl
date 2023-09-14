@@ -141,13 +141,9 @@
           "type": "string",
           "title": "既往史"
         },
-        "pulseCondition": {
+        "chineseMedicineFourDiagnosis": {
           "type": "string",
-          "title": "脉象"
-        },
-        "tongueImage": {
-          "type": "string",
-          "title": "舌象"
+          "title": "中医四诊（舌象，脉象）"
         },
         "heartRate": {
           "type": "string",

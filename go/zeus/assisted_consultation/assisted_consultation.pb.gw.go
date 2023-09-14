@@ -137,7 +137,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/v1/zeus/disease"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -162,7 +162,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/v1/zeus/consultation"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/consultation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -187,7 +187,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/v1/zeus/disease_and_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease_and_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -251,7 +251,7 @@ func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/v1/zeus/disease"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -273,7 +273,7 @@ func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/v1/zeus/consultation"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/consultation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -295,7 +295,7 @@ func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/v1/zeus/disease_and_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease_and_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -315,11 +315,11 @@ func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *
 }
 
 var (
-	pattern_AssistedConsultationService_GetDiseaseList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "disease"}, ""))
+	pattern_AssistedConsultationService_GetDiseaseList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "assisted_consultation", "disease"}, ""))
 
-	pattern_AssistedConsultationService_GetConsultationList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "consultation"}, ""))
+	pattern_AssistedConsultationService_GetConsultationList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "assisted_consultation", "consultation"}, ""))
 
-	pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "disease_and_treatment_plan"}, ""))
+	pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "assisted_consultation", "disease_and_treatment_plan"}, ""))
 )
 
 var (

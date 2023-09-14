@@ -202,7 +202,7 @@ func RegisterPrescriptionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CreateUpdatePrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CreateUpdatePrescription", runtime.WithHTTPPathPattern("/v1/prescription"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -227,7 +227,7 @@ func RegisterPrescriptionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/DeletePrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/DeletePrescription", runtime.WithHTTPPathPattern("/v1/prescription/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -252,7 +252,7 @@ func RegisterPrescriptionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CollectPrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription/collected"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CollectPrescription", runtime.WithHTTPPathPattern("/v1/prescription/collected"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -277,7 +277,7 @@ func RegisterPrescriptionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/GetCollectedPrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription/collected"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/GetCollectedPrescription", runtime.WithHTTPPathPattern("/v1/prescription/collected"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -341,7 +341,7 @@ func RegisterPrescriptionServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CreateUpdatePrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CreateUpdatePrescription", runtime.WithHTTPPathPattern("/v1/prescription"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -363,7 +363,7 @@ func RegisterPrescriptionServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/DeletePrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/DeletePrescription", runtime.WithHTTPPathPattern("/v1/prescription/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -385,7 +385,7 @@ func RegisterPrescriptionServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CollectPrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription/collected"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/CollectPrescription", runtime.WithHTTPPathPattern("/v1/prescription/collected"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -407,7 +407,7 @@ func RegisterPrescriptionServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/GetCollectedPrescription", runtime.WithHTTPPathPattern("/v1/zeus/prescription/collected"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.prescription.PrescriptionService/GetCollectedPrescription", runtime.WithHTTPPathPattern("/v1/prescription/collected"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -427,13 +427,13 @@ func RegisterPrescriptionServiceHandlerClient(ctx context.Context, mux *runtime.
 }
 
 var (
-	pattern_PrescriptionService_CreateUpdatePrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "prescription"}, ""))
+	pattern_PrescriptionService_CreateUpdatePrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "prescription"}, ""))
 
-	pattern_PrescriptionService_DeletePrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "zeus", "prescription", "id"}, ""))
+	pattern_PrescriptionService_DeletePrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "prescription", "id"}, ""))
 
-	pattern_PrescriptionService_CollectPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "zeus", "prescription", "collected"}, ""))
+	pattern_PrescriptionService_CollectPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "prescription", "collected"}, ""))
 
-	pattern_PrescriptionService_GetCollectedPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "zeus", "prescription", "collected"}, ""))
+	pattern_PrescriptionService_GetCollectedPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "prescription", "collected"}, ""))
 )
 
 var (

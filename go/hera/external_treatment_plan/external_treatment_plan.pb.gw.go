@@ -288,7 +288,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/massage"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -313,7 +313,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/pot"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -338,7 +338,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/moxibustion"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -363,7 +363,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/Get", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -388,7 +388,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/List", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -413,7 +413,7 @@ func RegisterExternalTreatServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/DeletePlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -477,7 +477,7 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/massage"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/massage"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -499,7 +499,7 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/pot"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/pot"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -521,7 +521,7 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/moxibustion"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/moxibustion"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -543,7 +543,7 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/Get", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -565,7 +565,7 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/List", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/List", runtime.WithHTTPPathPattern("/v1/external_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -587,7 +587,7 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/DeletePlan", runtime.WithHTTPPathPattern("/v1/hera/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.external_treatment_plan.ExternalTreatService/DeletePlan", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -607,17 +607,17 @@ func RegisterExternalTreatServiceHandlerClient(ctx context.Context, mux *runtime
 }
 
 var (
-	pattern_ExternalTreatService_CreateUpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "hera", "external_treatment_plan", "massage"}, ""))
+	pattern_ExternalTreatService_CreateUpdateMassagePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "massage"}, ""))
 
-	pattern_ExternalTreatService_CreateUpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "hera", "external_treatment_plan", "pot"}, ""))
+	pattern_ExternalTreatService_CreateUpdatePotPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "pot"}, ""))
 
-	pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "hera", "external_treatment_plan", "moxibustion"}, ""))
+	pattern_ExternalTreatService_CreateUpdateMoxibustionPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_plan", "moxibustion"}, ""))
 
-	pattern_ExternalTreatService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "hera", "external_treatment_plan", "id"}, ""))
+	pattern_ExternalTreatService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
 
-	pattern_ExternalTreatService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "hera", "external_treatment_plan"}, ""))
+	pattern_ExternalTreatService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan"}, ""))
 
-	pattern_ExternalTreatService_DeletePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "hera", "external_treatment_plan", "id"}, ""))
+	pattern_ExternalTreatService_DeletePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
 )
 
 var (
