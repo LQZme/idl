@@ -42,71 +42,24 @@ message TPatientImage {
   string hardwareNum = 3;
   //医生手机号
   string doctorMobile = 4;
-  //面部图片 URL
-  string faceImageOriginal = 5;
-  //手部图片 URL
-  string handImageOriginal = 6;
-  //舌面图片 URL
-  string tongueImageOriginal = 7;
-  //舌底图片 URL
-  string tongueBottomImageOriginal = 8;
-  //左手脉象图片 URL
-  string pulseLeftImageOriginal = 9;
-  //右手脉象图片 URL
-  string pulseRightImageOriginal = 10;
-  //采集时间
-  string createTime = 11;
-  //舌面识别结果
-  repeated PatientTongueImgAiResultJoinVo patientTongueImgAiResultJoinVo = 12;
+  //三方结果集json
+  string dataJson = 5;
+  //系统创建时间 非采集时间 不用传
+  string createTime = 6;
 }
 
-message PatientTongueImgAiResultJoinVo {
-  //识别出的舌质集合 名字集合，如：淡白,胖舌,裂纹
-  string tongueNatureNameStr = 1;
-  //识别出的舌质集合
-  repeated TongueNature tongueNature = 2;
-}
-
-message TongueNature {
-  //识别类型名称，如: 舌质_淡白
-  string className = 1;
-  //识别结果的百分比
-  string percent = 2;
-  //显示状态（0：不显示，1：显示）
-  int32 isShow = 3;
-  //识别出的结果类型的解释 list
-  repeated ClassNameExplain classNameExplain = 4;
-}
-
-message ClassNameExplain {
-  //id
-  string id = 1;
-  //舌面/底 分类名称
-  string name = 2;
-  //舌面/底 所属分类
-  string category = 3;
-  //临床意义
-  string clinicalSignificance = 4;
-  //解释
-  string explain = 5;
-  //备注
-  string remark = 6;
-
-}
 
 message GetTPatientImageRequest {
   //主键id
   int64 id = 1;
 }
 
-//没用 测试request后期删除
 message patientImageSubRequest {
   string requestId = 1;
 }
 
 message patientImageSubResponse{
-  int64 id = 1;
-  string data = 2;
+  string data = 1;
 }
 
 message CreateTPatientImageResponse {
