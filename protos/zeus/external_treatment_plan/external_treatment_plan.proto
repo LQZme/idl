@@ -9,7 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
-service ZeusExternalTreatmentPlanService {
+service ExternalTreatmentPlanService {
   // 创建/更新推拿外治方案
   rpc CreateUpdateMassagePlan(apollo.external_treatment_plan.MassageTreat) returns(apollo.external_treatment_plan.MassageTreat) {
     option (google.api.http) = {
