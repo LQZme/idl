@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/medical_record": {
+    "/v1/medical_record": {
       "get": {
         "summary": "病历列表",
         "operationId": "MedicalRecordService_GetMedicalRecordList",
@@ -115,7 +115,7 @@
         ]
       }
     },
-    "/v1/zeus/medical_record/{id}": {
+    "/v1/medical_record/{id}": {
       "get": {
         "summary": "获取病历详情",
         "operationId": "MedicalRecordService_GetMedicalRecord",
@@ -513,13 +513,9 @@
           "type": "string",
           "title": "既往史"
         },
-        "pulseCondition": {
+        "chineseMedicineFourDiagnosis": {
           "type": "string",
-          "title": "脉象"
-        },
-        "tongueImage": {
-          "type": "string",
-          "title": "舌象"
+          "title": "中医四诊（舌象，脉象）"
         },
         "heartRate": {
           "type": "string",

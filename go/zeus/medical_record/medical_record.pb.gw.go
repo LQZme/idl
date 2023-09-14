@@ -288,7 +288,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/CreateMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/CreateMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -313,7 +313,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/v1/zeus/medical_record"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/v1/medical_record"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -338,7 +338,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/UpdateMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/UpdateMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -363,7 +363,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/DeleteMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/DeleteMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -388,7 +388,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -452,7 +452,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/CreateMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/CreateMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -474,7 +474,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/v1/zeus/medical_record"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/v1/medical_record"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -496,7 +496,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/UpdateMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/UpdateMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -518,7 +518,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/DeleteMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/DeleteMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -540,7 +540,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/zeus/medical_record/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -560,15 +560,15 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 }
 
 var (
-	pattern_MedicalRecordService_CreateMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "medical_record"}, ""))
+	pattern_MedicalRecordService_CreateMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "medical_record"}, ""))
 
-	pattern_MedicalRecordService_GetMedicalRecordList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "medical_record"}, ""))
+	pattern_MedicalRecordService_GetMedicalRecordList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "medical_record"}, ""))
 
-	pattern_MedicalRecordService_UpdateMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "zeus", "medical_record", "id"}, ""))
+	pattern_MedicalRecordService_UpdateMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medical_record", "id"}, ""))
 
-	pattern_MedicalRecordService_DeleteMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "zeus", "medical_record", "id"}, ""))
+	pattern_MedicalRecordService_DeleteMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medical_record", "id"}, ""))
 
-	pattern_MedicalRecordService_GetMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "zeus", "medical_record", "id"}, ""))
+	pattern_MedicalRecordService_GetMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medical_record", "id"}, ""))
 )
 
 var (

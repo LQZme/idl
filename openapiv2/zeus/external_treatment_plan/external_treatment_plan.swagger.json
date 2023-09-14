@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "ExternalTreatService"
+      "name": "ExternalTreatmentPlanService"
     },
     {
       "name": "ExternalTreatmentAllocationService"
@@ -19,10 +19,10 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/external_treatment_plan": {
+    "/v1/external_treatment_plan": {
       "get": {
         "summary": "获取方案列表",
-        "operationId": "ExternalTreatService_List",
+        "operationId": "ExternalTreatmentPlanService_List",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -84,14 +84,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatService"
+          "ExternalTreatmentPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_plan/massage": {
+    "/v1/external_treatment_plan/massage": {
       "post": {
         "summary": "创建/更新推拿外治方案",
-        "operationId": "ExternalTreatService_CreateUpdateMassagePlan",
+        "operationId": "ExternalTreatmentPlanService_CreateUpdateMassagePlan",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -117,14 +117,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatService"
+          "ExternalTreatmentPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_plan/moxibustion": {
+    "/v1/external_treatment_plan/moxibustion": {
       "post": {
         "summary": "创建/更新灸外治方案",
-        "operationId": "ExternalTreatService_CreateUpdateMoxibustionPlan",
+        "operationId": "ExternalTreatmentPlanService_CreateUpdateMoxibustionPlan",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -150,14 +150,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatService"
+          "ExternalTreatmentPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_plan/pot": {
+    "/v1/external_treatment_plan/pot": {
       "post": {
         "summary": "创建/更新罐外治方案",
-        "operationId": "ExternalTreatService_CreateUpdatePotPlan",
+        "operationId": "ExternalTreatmentPlanService_CreateUpdatePotPlan",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -183,14 +183,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatService"
+          "ExternalTreatmentPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_plan/{id}": {
+    "/v1/external_treatment_plan/{id}": {
       "get": {
         "summary": "获取方案详情",
-        "operationId": "ExternalTreatService_Get",
+        "operationId": "ExternalTreatmentPlanService_Get",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -215,12 +215,12 @@
           }
         ],
         "tags": [
-          "ExternalTreatService"
+          "ExternalTreatmentPlanService"
         ]
       },
       "delete": {
         "summary": "删除外治方案",
-        "operationId": "ExternalTreatService_DeletePlan",
+        "operationId": "ExternalTreatmentPlanService_DeletePlan",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -246,11 +246,11 @@
           }
         ],
         "tags": [
-          "ExternalTreatService"
+          "ExternalTreatmentPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_plan_allocation": {
+    "/v1/external_treatment_plan_allocation": {
       "get": {
         "summary": "获取列表",
         "operationId": "ExternalTreatmentAllocationService_List",
@@ -364,7 +364,7 @@
         ]
       }
     },
-    "/v1/zeus/external_treatment_plan_allocation/{id}": {
+    "/v1/external_treatment_plan_allocation/{id}": {
       "get": {
         "summary": "获取详情",
         "operationId": "ExternalTreatmentAllocationService_Get",

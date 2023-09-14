@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/prescription": {
+    "/v1/prescription": {
       "post": {
         "summary": "新建或更新处方",
         "operationId": "PrescriptionService_CreateUpdatePrescription",
@@ -49,7 +49,7 @@
         ]
       }
     },
-    "/v1/zeus/prescription/collected": {
+    "/v1/prescription/collected": {
       "get": {
         "summary": "获取已收藏的处方",
         "operationId": "PrescriptionService_GetCollectedPrescription",
@@ -113,7 +113,7 @@
         ]
       }
     },
-    "/v1/zeus/prescription/{id}": {
+    "/v1/prescription/{id}": {
       "delete": {
         "summary": "删除处方",
         "operationId": "PrescriptionService_DeletePrescription",

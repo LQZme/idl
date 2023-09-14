@@ -29,21 +29,21 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
       "i/annotations.proto\032Papollo/external_tre" +
       "atment_execution_plan/external_treatment" +
-      "_execution_plan.proto2\371\002\n\035ExternalTreatm" +
-      "entOrderService\022\253\001\n\003Get\0224.apollo.externa" +
-      "l_treatment_execution_plan.GetRequest\0325." +
-      "apollo.external_treatment_execution_plan" +
-      ".OrderDetail\"7\202\323\344\223\0021\022//v1/hera/external_" +
-      "treatment_execution_plan/{id}\022\251\001\n\004List\0225" +
-      ".apollo.external_treatment_execution_pla" +
-      "n.ListRequest\0326.apollo.external_treatmen" +
-      "t_execution_plan.ListResponse\"2\202\323\344\223\002,\022*/" +
-      "v1/hera/external_treatment_execution_pla" +
-      "nB\234\001\n&hera.external_treatment_execution_" +
-      "planB(ExternalTreatmentExecutionPlanOute" +
-      "rClassZHgitlab.yzygs.com/physician/idl/g" +
-      "o/hera/external_treatment_execution_plan" +
-      "b\006proto3"
+      "_execution_plan.proto2\205\003\n)OverExternalTr" +
+      "eatmentExecutionPlanService\022\253\001\n\003Get\0224.ap" +
+      "ollo.external_treatment_execution_plan.G" +
+      "etRequest\0325.apollo.external_treatment_ex" +
+      "ecution_plan.OrderDetail\"7\202\323\344\223\0021\022//v1/ov" +
+      "er/external_treatment_execution_plan/{id" +
+      "}\022\251\001\n\004List\0225.apollo.external_treatment_e" +
+      "xecution_plan.ListRequest\0326.apollo.exter" +
+      "nal_treatment_execution_plan.ListRespons" +
+      "e\"2\202\323\344\223\002,\022*/v1/over/external_treatment_e" +
+      "xecution_planB\234\001\n&hera.external_treatmen" +
+      "t_execution_planB(ExternalTreatmentExecu" +
+      "tionPlanOuterClassZHgitlab.yzygs.com/phy" +
+      "sician/idl/go/hera/external_treatment_ex" +
+      "ecution_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

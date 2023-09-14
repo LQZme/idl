@@ -14,19 +14,19 @@ service AssistedConsultationService {
   // 获取疾病列表
   rpc GetDiseaseList(google.protobuf.Empty) returns(apollo.assisted_consultation.DiseaseListResponse){
     option (google.api.http) = {
-      get: "/v1/zeus/disease"
+      get: "/v1/assisted_consultation/disease"
     };
   };
   // 获取问诊列表
   rpc GetConsultationList(apollo.assisted_consultation.Disease) returns(apollo.assisted_consultation.ConsultationListResponse){
     option (google.api.http) = {
-      get: "/v1/zeus/consultation"
+      get: "/v1/assisted_consultation/consultation"
     };
   };
   // 获取证型结果及治疗方案
   rpc GetDiseaseInfoAndTreatmentPlan(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
     option (google.api.http) = {
-      get: "/v1/zeus/disease_and_treatment_plan"
+      get: "/v1/assisted_consultation/disease_and_treatment_plan"
     };
   };
 }

@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "ExternalTreatmentOrderService"
+      "name": "OverExternalTreatmentExecutionPlanService"
     }
   ],
   "consumes": [
@@ -16,10 +16,10 @@
     "application/json"
   ],
   "paths": {
-    "/v1/hera/external_treatment_execution_plan": {
+    "/v1/over/external_treatment_execution_plan": {
       "get": {
         "summary": "获取列表",
-        "operationId": "ExternalTreatmentOrderService_List",
+        "operationId": "OverExternalTreatmentExecutionPlanService_List",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -93,14 +93,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentOrderService"
+          "OverExternalTreatmentExecutionPlanService"
         ]
       }
     },
-    "/v1/hera/external_treatment_execution_plan/{id}": {
+    "/v1/over/external_treatment_execution_plan/{id}": {
       "get": {
         "summary": "获取详情",
-        "operationId": "ExternalTreatmentOrderService_Get",
+        "operationId": "OverExternalTreatmentExecutionPlanService_Get",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -125,7 +125,7 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentOrderService"
+          "OverExternalTreatmentExecutionPlanService"
         ]
       }
     }

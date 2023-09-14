@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "ExternalTreatmentOrderService"
+      "name": "ExternalTreatmentExecutionPlanService"
     }
   ],
   "consumes": [
@@ -16,10 +16,10 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/external_treatment_execution_plan": {
+    "/v1/external_treatment_execution_plan": {
       "get": {
         "summary": "获取列表",
-        "operationId": "ExternalTreatmentOrderService_List",
+        "operationId": "ExternalTreatmentExecutionPlanService_List",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -93,12 +93,12 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentOrderService"
+          "ExternalTreatmentExecutionPlanService"
         ]
       },
       "post": {
         "summary": "创建外治订单",
-        "operationId": "ExternalTreatmentOrderService_Create",
+        "operationId": "ExternalTreatmentExecutionPlanService_Create",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -124,14 +124,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentOrderService"
+          "ExternalTreatmentExecutionPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_execution_plan/project/{projectId}": {
+    "/v1/external_treatment_execution_plan/project/{projectId}": {
       "post": {
         "summary": "执行某项目",
-        "operationId": "ExternalTreatmentOrderService_Exec",
+        "operationId": "ExternalTreatmentExecutionPlanService_Exec",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -176,14 +176,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentOrderService"
+          "ExternalTreatmentExecutionPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_execution_plan/record/{recordId}": {
+    "/v1/external_treatment_execution_plan/record/{recordId}": {
       "get": {
         "summary": "获取打印时项目执行情况",
-        "operationId": "ExternalTreatmentOrderService_PrintSituation",
+        "operationId": "ExternalTreatmentExecutionPlanService_PrintSituation",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -209,14 +209,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentOrderService"
+          "ExternalTreatmentExecutionPlanService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_execution_plan/{id}": {
+    "/v1/external_treatment_execution_plan/{id}": {
       "get": {
         "summary": "获取详情",
-        "operationId": "ExternalTreatmentOrderService_Get",
+        "operationId": "ExternalTreatmentExecutionPlanService_Get",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -241,7 +241,7 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentOrderService"
+          "ExternalTreatmentExecutionPlanService"
         ]
       }
     }

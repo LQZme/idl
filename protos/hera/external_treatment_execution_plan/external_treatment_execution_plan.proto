@@ -9,17 +9,17 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 
-service ExternalTreatmentOrderService {
+service OverExternalTreatmentExecutionPlanService {
   // 获取详情
   rpc Get(apollo.external_treatment_execution_plan.GetRequest) returns(apollo.external_treatment_execution_plan.OrderDetail) {
     option (google.api.http) = {
-      get: "/v1/hera/external_treatment_execution_plan/{id}"
+      get: "/v1/over/external_treatment_execution_plan/{id}"
     };
   };
   // 获取列表
   rpc List(apollo.external_treatment_execution_plan.ListRequest) returns(apollo.external_treatment_execution_plan.ListResponse) {
     option (google.api.http) = {
-      get: "/v1/hera/external_treatment_execution_plan"
+      get: "/v1/over/external_treatment_execution_plan"
     };
   };
 }

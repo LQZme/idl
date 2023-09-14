@@ -20,10 +20,10 @@ import (
 // Requires gRPC-Go v1.32.0 or later.
 const _ = grpc.SupportPackageIsVersion7
 
-// ExternalTreatServiceClient is the client API for ExternalTreatService service.
+// ExternalTreatmentPlanServiceClient is the client API for ExternalTreatmentPlanService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type ExternalTreatServiceClient interface {
+type ExternalTreatmentPlanServiceClient interface {
 	// 创建/更新推拿外治方案
 	CreateUpdateMassagePlan(ctx context.Context, in *external_treatment_plan.MassageTreat, opts ...grpc.CallOption) (*external_treatment_plan.MassageTreat, error)
 	// 创建/更新罐外治方案
@@ -38,72 +38,72 @@ type ExternalTreatServiceClient interface {
 	DeletePlan(ctx context.Context, in *external_treatment_plan.DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
-type externalTreatServiceClient struct {
+type externalTreatmentPlanServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewExternalTreatServiceClient(cc grpc.ClientConnInterface) ExternalTreatServiceClient {
-	return &externalTreatServiceClient{cc}
+func NewExternalTreatmentPlanServiceClient(cc grpc.ClientConnInterface) ExternalTreatmentPlanServiceClient {
+	return &externalTreatmentPlanServiceClient{cc}
 }
 
-func (c *externalTreatServiceClient) CreateUpdateMassagePlan(ctx context.Context, in *external_treatment_plan.MassageTreat, opts ...grpc.CallOption) (*external_treatment_plan.MassageTreat, error) {
+func (c *externalTreatmentPlanServiceClient) CreateUpdateMassagePlan(ctx context.Context, in *external_treatment_plan.MassageTreat, opts ...grpc.CallOption) (*external_treatment_plan.MassageTreat, error) {
 	out := new(external_treatment_plan.MassageTreat)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMassagePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) CreateUpdatePotPlan(ctx context.Context, in *external_treatment_plan.PotTreat, opts ...grpc.CallOption) (*external_treatment_plan.PotTreat, error) {
+func (c *externalTreatmentPlanServiceClient) CreateUpdatePotPlan(ctx context.Context, in *external_treatment_plan.PotTreat, opts ...grpc.CallOption) (*external_treatment_plan.PotTreat, error) {
 	out := new(external_treatment_plan.PotTreat)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePotPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error) {
+func (c *externalTreatmentPlanServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error) {
 	out := new(external_treatment_plan.MoxibustionTreat)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) Get(ctx context.Context, in *external_treatment_plan.GetPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error) {
+func (c *externalTreatmentPlanServiceClient) Get(ctx context.Context, in *external_treatment_plan.GetPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error) {
 	out := new(external_treatment_plan.GetPlanResponse)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/Get", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error) {
+func (c *externalTreatmentPlanServiceClient) List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error) {
 	out := new(external_treatment_plan.ListPlanResponse)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalTreatServiceClient) DeletePlan(ctx context.Context, in *external_treatment_plan.DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalTreatmentPlanServiceClient) DeletePlan(ctx context.Context, in *external_treatment_plan.DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatService/DeletePlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/DeletePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// ExternalTreatServiceServer is the server API for ExternalTreatService service.
-// All implementations must embed UnimplementedExternalTreatServiceServer
+// ExternalTreatmentPlanServiceServer is the server API for ExternalTreatmentPlanService service.
+// All implementations must embed UnimplementedExternalTreatmentPlanServiceServer
 // for forward compatibility
-type ExternalTreatServiceServer interface {
+type ExternalTreatmentPlanServiceServer interface {
 	// 创建/更新推拿外治方案
 	CreateUpdateMassagePlan(context.Context, *external_treatment_plan.MassageTreat) (*external_treatment_plan.MassageTreat, error)
 	// 创建/更新罐外治方案
@@ -116,182 +116,183 @@ type ExternalTreatServiceServer interface {
 	List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
 	// 删除外治方案
 	DeletePlan(context.Context, *external_treatment_plan.DeletePlanRequest) (*emptypb.Empty, error)
-	mustEmbedUnimplementedExternalTreatServiceServer()
+	mustEmbedUnimplementedExternalTreatmentPlanServiceServer()
 }
 
-// UnimplementedExternalTreatServiceServer must be embedded to have forward compatible implementations.
-type UnimplementedExternalTreatServiceServer struct {
+// UnimplementedExternalTreatmentPlanServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedExternalTreatmentPlanServiceServer struct {
 }
 
-func (UnimplementedExternalTreatServiceServer) CreateUpdateMassagePlan(context.Context, *external_treatment_plan.MassageTreat) (*external_treatment_plan.MassageTreat, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdateMassagePlan(context.Context, *external_treatment_plan.MassageTreat) (*external_treatment_plan.MassageTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMassagePlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) CreateUpdatePotPlan(context.Context, *external_treatment_plan.PotTreat) (*external_treatment_plan.PotTreat, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdatePotPlan(context.Context, *external_treatment_plan.PotTreat) (*external_treatment_plan.PotTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePotPlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMoxibustionPlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) DeletePlan(context.Context, *external_treatment_plan.DeletePlanRequest) (*emptypb.Empty, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) DeletePlan(context.Context, *external_treatment_plan.DeletePlanRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeletePlan not implemented")
 }
-func (UnimplementedExternalTreatServiceServer) mustEmbedUnimplementedExternalTreatServiceServer() {}
+func (UnimplementedExternalTreatmentPlanServiceServer) mustEmbedUnimplementedExternalTreatmentPlanServiceServer() {
+}
 
-// UnsafeExternalTreatServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to ExternalTreatServiceServer will
+// UnsafeExternalTreatmentPlanServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to ExternalTreatmentPlanServiceServer will
 // result in compilation errors.
-type UnsafeExternalTreatServiceServer interface {
-	mustEmbedUnimplementedExternalTreatServiceServer()
+type UnsafeExternalTreatmentPlanServiceServer interface {
+	mustEmbedUnimplementedExternalTreatmentPlanServiceServer()
 }
 
-func RegisterExternalTreatServiceServer(s grpc.ServiceRegistrar, srv ExternalTreatServiceServer) {
-	s.RegisterService(&ExternalTreatService_ServiceDesc, srv)
+func RegisterExternalTreatmentPlanServiceServer(s grpc.ServiceRegistrar, srv ExternalTreatmentPlanServiceServer) {
+	s.RegisterService(&ExternalTreatmentPlanService_ServiceDesc, srv)
 }
 
-func _ExternalTreatService_CreateUpdateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ExternalTreatmentPlanService_CreateUpdateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.MassageTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMassagePlan(ctx, in)
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMassagePlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMassagePlan",
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMassagePlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMassagePlan(ctx, req.(*external_treatment_plan.MassageTreat))
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMassagePlan(ctx, req.(*external_treatment_plan.MassageTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_CreateUpdatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ExternalTreatmentPlanService_CreateUpdatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.PotTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateUpdatePotPlan(ctx, in)
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePotPlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdatePotPlan",
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePotPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateUpdatePotPlan(ctx, req.(*external_treatment_plan.PotTreat))
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePotPlan(ctx, req.(*external_treatment_plan.PotTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_CreateUpdateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.MoxibustionTreat)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMoxibustionPlan(ctx, in)
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMoxibustionPlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_plan.ExternalTreatService/CreateUpdateMoxibustionPlan",
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMoxibustionPlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*external_treatment_plan.MoxibustionTreat))
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*external_treatment_plan.MoxibustionTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ExternalTreatmentPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.GetPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).Get(ctx, in)
+		return srv.(ExternalTreatmentPlanServiceServer).Get(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_plan.ExternalTreatService/Get",
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/Get",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).Get(ctx, req.(*external_treatment_plan.GetPlanRequest))
+		return srv.(ExternalTreatmentPlanServiceServer).Get(ctx, req.(*external_treatment_plan.GetPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ExternalTreatmentPlanService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.ListPlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).List(ctx, in)
+		return srv.(ExternalTreatmentPlanServiceServer).List(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_plan.ExternalTreatService/List",
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).List(ctx, req.(*external_treatment_plan.ListPlanRequest))
+		return srv.(ExternalTreatmentPlanServiceServer).List(ctx, req.(*external_treatment_plan.ListPlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatService_DeletePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ExternalTreatmentPlanService_DeletePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.DeletePlanRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatServiceServer).DeletePlan(ctx, in)
+		return srv.(ExternalTreatmentPlanServiceServer).DeletePlan(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.external_treatment_plan.ExternalTreatService/DeletePlan",
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/DeletePlan",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatServiceServer).DeletePlan(ctx, req.(*external_treatment_plan.DeletePlanRequest))
+		return srv.(ExternalTreatmentPlanServiceServer).DeletePlan(ctx, req.(*external_treatment_plan.DeletePlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// ExternalTreatService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatService service.
+// ExternalTreatmentPlanService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var ExternalTreatService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.external_treatment_plan.ExternalTreatService",
-	HandlerType: (*ExternalTreatServiceServer)(nil),
+var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "zeus.external_treatment_plan.ExternalTreatmentPlanService",
+	HandlerType: (*ExternalTreatmentPlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
 			MethodName: "CreateUpdateMassagePlan",
-			Handler:    _ExternalTreatService_CreateUpdateMassagePlan_Handler,
+			Handler:    _ExternalTreatmentPlanService_CreateUpdateMassagePlan_Handler,
 		},
 		{
 			MethodName: "CreateUpdatePotPlan",
-			Handler:    _ExternalTreatService_CreateUpdatePotPlan_Handler,
+			Handler:    _ExternalTreatmentPlanService_CreateUpdatePotPlan_Handler,
 		},
 		{
 			MethodName: "CreateUpdateMoxibustionPlan",
-			Handler:    _ExternalTreatService_CreateUpdateMoxibustionPlan_Handler,
+			Handler:    _ExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler,
 		},
 		{
 			MethodName: "Get",
-			Handler:    _ExternalTreatService_Get_Handler,
+			Handler:    _ExternalTreatmentPlanService_Get_Handler,
 		},
 		{
 			MethodName: "List",
-			Handler:    _ExternalTreatService_List_Handler,
+			Handler:    _ExternalTreatmentPlanService_List_Handler,
 		},
 		{
 			MethodName: "DeletePlan",
-			Handler:    _ExternalTreatService_DeletePlan_Handler,
+			Handler:    _ExternalTreatmentPlanService_DeletePlan_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

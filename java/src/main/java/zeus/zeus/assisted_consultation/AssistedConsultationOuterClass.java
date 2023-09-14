@@ -28,23 +28,25 @@ public final class AssistedConsultationOuterClass {
       "tion\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032\027validate/valida" +
       "te.proto\0328apollo/assisted_consultation/a" +
-      "ssisted_consultation.proto2\205\004\n\033AssistedC" +
-      "onsultationService\022u\n\016GetDiseaseList\022\026.g" +
-      "oogle.protobuf.Empty\0321.apollo.assisted_c" +
-      "onsultation.DiseaseListResponse\"\030\202\323\344\223\002\022\022" +
-      "\020/v1/zeus/disease\022\223\001\n\023GetConsultationLis" +
-      "t\022%.apollo.assisted_consultation.Disease" +
-      "\0326.apollo.assisted_consultation.Consulta" +
-      "tionListResponse\"\035\202\323\344\223\002\027\022\025/v1/zeus/consu" +
-      "ltation\022\330\001\n\036GetDiseaseInfoAndTreatmentPl" +
-      "an\022C.apollo.assisted_consultation.GetDis" +
-      "easeInfoAndTreatmentPlanRequest\032D.apollo" +
-      ".assisted_consultation.GetDiseaseInfoAnd" +
-      "TreatmentPlanResponse\"+\202\323\344\223\002%\022#/v1/zeus/" +
-      "disease_and_treatment_planBz\n\032zeus.assis" +
-      "ted_consultationB\036AssistedConsultationOu" +
-      "terClassZ<gitlab.yzygs.com/physician/idl" +
-      "/go/zeus/assisted_consultationb\006proto3"
+      "ssisted_consultation.proto2\271\004\n\033AssistedC" +
+      "onsultationService\022\206\001\n\016GetDiseaseList\022\026." +
+      "google.protobuf.Empty\0321.apollo.assisted_" +
+      "consultation.DiseaseListResponse\")\202\323\344\223\002#" +
+      "\022!/v1/assisted_consultation/disease\022\244\001\n\023" +
+      "GetConsultationList\022%.apollo.assisted_co" +
+      "nsultation.Disease\0326.apollo.assisted_con" +
+      "sultation.ConsultationListResponse\".\202\323\344\223" +
+      "\002(\022&/v1/assisted_consultation/consultati" +
+      "on\022\351\001\n\036GetDiseaseInfoAndTreatmentPlan\022C." +
+      "apollo.assisted_consultation.GetDiseaseI" +
+      "nfoAndTreatmentPlanRequest\032D.apollo.assi" +
+      "sted_consultation.GetDiseaseInfoAndTreat" +
+      "mentPlanResponse\"<\202\323\344\223\0026\0224/v1/assisted_c" +
+      "onsultation/disease_and_treatment_planBz" +
+      "\n\032zeus.assisted_consultationB\036AssistedCo" +
+      "nsultationOuterClassZ<gitlab.yzygs.com/p" +
+      "hysician/idl/go/zeus/assisted_consultati" +
+      "onb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

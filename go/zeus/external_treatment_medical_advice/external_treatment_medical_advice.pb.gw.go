@@ -32,7 +32,7 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
-func request_ExternalTreatmentService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ExternalTreatmentMedicalAdviceService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentMedicalAdviceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail
 	var metadata runtime.ServerMetadata
 
@@ -49,7 +49,7 @@ func request_ExternalTreatmentService_CreateUpdate_0(ctx context.Context, marsha
 
 }
 
-func local_request_ExternalTreatmentService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ExternalTreatmentMedicalAdviceService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentMedicalAdviceServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail
 	var metadata runtime.ServerMetadata
 
@@ -66,7 +66,7 @@ func local_request_ExternalTreatmentService_CreateUpdate_0(ctx context.Context, 
 
 }
 
-func request_ExternalTreatmentService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ExternalTreatmentMedicalAdviceService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentMedicalAdviceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_medical_advice.DeleteRequest
 	var metadata runtime.ServerMetadata
 
@@ -92,7 +92,7 @@ func request_ExternalTreatmentService_Delete_0(ctx context.Context, marshaler ru
 
 }
 
-func local_request_ExternalTreatmentService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ExternalTreatmentMedicalAdviceService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentMedicalAdviceServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq external_treatment_medical_advice.DeleteRequest
 	var metadata runtime.ServerMetadata
 
@@ -118,13 +118,13 @@ func local_request_ExternalTreatmentService_Delete_0(ctx context.Context, marsha
 
 }
 
-// RegisterExternalTreatmentServiceHandlerServer registers the http handlers for service ExternalTreatmentService to "mux".
-// UnaryRPC     :call ExternalTreatmentServiceServer directly.
+// RegisterExternalTreatmentMedicalAdviceServiceHandlerServer registers the http handlers for service ExternalTreatmentMedicalAdviceService to "mux".
+// UnaryRPC     :call ExternalTreatmentMedicalAdviceServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
-// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterExternalTreatmentServiceHandlerFromEndpoint instead.
-func RegisterExternalTreatmentServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ExternalTreatmentServiceServer) error {
+// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterExternalTreatmentMedicalAdviceServiceHandlerFromEndpoint instead.
+func RegisterExternalTreatmentMedicalAdviceServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ExternalTreatmentMedicalAdviceServiceServer) error {
 
-	mux.Handle("POST", pattern_ExternalTreatmentService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatmentMedicalAdviceService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -132,12 +132,12 @@ func RegisterExternalTreatmentServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_medical_advice"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/external_treatment_medical_advice"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentService_CreateUpdate_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalTreatmentMedicalAdviceService_CreateUpdate_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -145,11 +145,11 @@ func RegisterExternalTreatmentServiceHandlerServer(ctx context.Context, mux *run
 			return
 		}
 
-		forward_ExternalTreatmentService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentMedicalAdviceService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("DELETE", pattern_ExternalTreatmentService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_ExternalTreatmentMedicalAdviceService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -157,12 +157,12 @@ func RegisterExternalTreatmentServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentService/Delete", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_medical_advice/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/Delete", runtime.WithHTTPPathPattern("/v1/external_treatment_medical_advice/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentService_Delete_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalTreatmentMedicalAdviceService_Delete_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -170,16 +170,16 @@ func RegisterExternalTreatmentServiceHandlerServer(ctx context.Context, mux *run
 			return
 		}
 
-		forward_ExternalTreatmentService_Delete_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentMedicalAdviceService_Delete_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
 	return nil
 }
 
-// RegisterExternalTreatmentServiceHandlerFromEndpoint is same as RegisterExternalTreatmentServiceHandler but
+// RegisterExternalTreatmentMedicalAdviceServiceHandlerFromEndpoint is same as RegisterExternalTreatmentMedicalAdviceServiceHandler but
 // automatically dials to "endpoint" and closes the connection when "ctx" gets done.
-func RegisterExternalTreatmentServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
+func RegisterExternalTreatmentMedicalAdviceServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
 	conn, err := grpc.DialContext(ctx, endpoint, opts...)
 	if err != nil {
 		return err
@@ -199,63 +199,63 @@ func RegisterExternalTreatmentServiceHandlerFromEndpoint(ctx context.Context, mu
 		}()
 	}()
 
-	return RegisterExternalTreatmentServiceHandler(ctx, mux, conn)
+	return RegisterExternalTreatmentMedicalAdviceServiceHandler(ctx, mux, conn)
 }
 
-// RegisterExternalTreatmentServiceHandler registers the http handlers for service ExternalTreatmentService to "mux".
+// RegisterExternalTreatmentMedicalAdviceServiceHandler registers the http handlers for service ExternalTreatmentMedicalAdviceService to "mux".
 // The handlers forward requests to the grpc endpoint over "conn".
-func RegisterExternalTreatmentServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
-	return RegisterExternalTreatmentServiceHandlerClient(ctx, mux, NewExternalTreatmentServiceClient(conn))
+func RegisterExternalTreatmentMedicalAdviceServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
+	return RegisterExternalTreatmentMedicalAdviceServiceHandlerClient(ctx, mux, NewExternalTreatmentMedicalAdviceServiceClient(conn))
 }
 
-// RegisterExternalTreatmentServiceHandlerClient registers the http handlers for service ExternalTreatmentService
-// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "ExternalTreatmentServiceClient".
-// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "ExternalTreatmentServiceClient"
+// RegisterExternalTreatmentMedicalAdviceServiceHandlerClient registers the http handlers for service ExternalTreatmentMedicalAdviceService
+// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "ExternalTreatmentMedicalAdviceServiceClient".
+// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "ExternalTreatmentMedicalAdviceServiceClient"
 // doesn't go through the normal gRPC flow (creating a gRPC client etc.) then it will be up to the passed in
-// "ExternalTreatmentServiceClient" to call the correct interceptors.
-func RegisterExternalTreatmentServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ExternalTreatmentServiceClient) error {
+// "ExternalTreatmentMedicalAdviceServiceClient" to call the correct interceptors.
+func RegisterExternalTreatmentMedicalAdviceServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ExternalTreatmentMedicalAdviceServiceClient) error {
 
-	mux.Handle("POST", pattern_ExternalTreatmentService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatmentMedicalAdviceService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_medical_advice"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/external_treatment_medical_advice"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentService_CreateUpdate_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalTreatmentMedicalAdviceService_CreateUpdate_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentMedicalAdviceService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("DELETE", pattern_ExternalTreatmentService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_ExternalTreatmentMedicalAdviceService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentService/Delete", runtime.WithHTTPPathPattern("/v1/zeus/external_treatment_medical_advice/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/Delete", runtime.WithHTTPPathPattern("/v1/external_treatment_medical_advice/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentService_Delete_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalTreatmentMedicalAdviceService_Delete_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentService_Delete_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentMedicalAdviceService_Delete_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -263,13 +263,13 @@ func RegisterExternalTreatmentServiceHandlerClient(ctx context.Context, mux *run
 }
 
 var (
-	pattern_ExternalTreatmentService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "zeus", "external_treatment_medical_advice"}, ""))
+	pattern_ExternalTreatmentMedicalAdviceService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_medical_advice"}, ""))
 
-	pattern_ExternalTreatmentService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "zeus", "external_treatment_medical_advice", "id"}, ""))
+	pattern_ExternalTreatmentMedicalAdviceService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_medical_advice", "id"}, ""))
 )
 
 var (
-	forward_ExternalTreatmentService_CreateUpdate_0 = runtime.ForwardResponseMessage
+	forward_ExternalTreatmentMedicalAdviceService_CreateUpdate_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatmentService_Delete_0 = runtime.ForwardResponseMessage
+	forward_ExternalTreatmentMedicalAdviceService_Delete_0 = runtime.ForwardResponseMessage
 )

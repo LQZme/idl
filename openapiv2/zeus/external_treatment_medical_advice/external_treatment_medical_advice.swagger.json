@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "ExternalTreatmentService"
+      "name": "ExternalTreatmentMedicalAdviceService"
     }
   ],
   "consumes": [
@@ -16,10 +16,10 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/external_treatment_medical_advice": {
+    "/v1/external_treatment_medical_advice": {
       "post": {
         "summary": "创建/更新外治方案",
-        "operationId": "ExternalTreatmentService_CreateUpdate",
+        "operationId": "ExternalTreatmentMedicalAdviceService_CreateUpdate",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -45,14 +45,14 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentService"
+          "ExternalTreatmentMedicalAdviceService"
         ]
       }
     },
-    "/v1/zeus/external_treatment_medical_advice/{id}": {
+    "/v1/external_treatment_medical_advice/{id}": {
       "delete": {
         "summary": "删除外治方案",
-        "operationId": "ExternalTreatmentService_Delete",
+        "operationId": "ExternalTreatmentMedicalAdviceService_Delete",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -78,7 +78,7 @@
           }
         ],
         "tags": [
-          "ExternalTreatmentService"
+          "ExternalTreatmentMedicalAdviceService"
         ]
       }
     }

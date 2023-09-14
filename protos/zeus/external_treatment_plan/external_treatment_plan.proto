@@ -9,44 +9,44 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
-service ExternalTreatService {
+service ExternalTreatmentPlanService {
   // 创建/更新推拿外治方案
   rpc CreateUpdateMassagePlan(apollo.external_treatment_plan.MassageTreat) returns(apollo.external_treatment_plan.MassageTreat) {
     option (google.api.http) = {
-      post: "/v1/zeus/external_treatment_plan/massage"
+      post: "/v1/external_treatment_plan/massage"
       body: "*"
     };
   };
   // 创建/更新罐外治方案
   rpc CreateUpdatePotPlan(apollo.external_treatment_plan.PotTreat) returns(apollo.external_treatment_plan.PotTreat) {
     option (google.api.http) = {
-      post: "/v1/zeus/external_treatment_plan/pot"
+      post: "/v1/external_treatment_plan/pot"
       body: "*"
     };
   };
   // 创建/更新灸外治方案
   rpc CreateUpdateMoxibustionPlan(apollo.external_treatment_plan.MoxibustionTreat) returns(apollo.external_treatment_plan.MoxibustionTreat) {
     option (google.api.http) = {
-      post: "/v1/zeus/external_treatment_plan/moxibustion"
+      post: "/v1/external_treatment_plan/moxibustion"
       body: "*"
     };
   };
   // 获取方案详情
   rpc Get(apollo.external_treatment_plan.GetPlanRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
     option (google.api.http) = {
-      get: "/v1/zeus/external_treatment_plan/{id}"
+      get: "/v1/external_treatment_plan/{id}"
     };
   };
   // 获取方案列表
   rpc List(apollo.external_treatment_plan.ListPlanRequest) returns(apollo.external_treatment_plan.ListPlanResponse) {
     option (google.api.http) = {
-      get: "/v1/zeus/external_treatment_plan"
+      get: "/v1/external_treatment_plan"
     };
   };
   // 删除外治方案
   rpc DeletePlan(apollo.external_treatment_plan.DeletePlanRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/zeus/external_treatment_plan/{id}"
+      delete: "/v1/external_treatment_plan/{id}"
     };
   };
 }
@@ -56,20 +56,20 @@ service ExternalTreatmentAllocationService {
   // 创建更新外治方案配置
   rpc CreateUpdate(apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest) returns(apollo.external_treatment_plan.ExternalTreatmentPlanAllocation) {
     option (google.api.http) = {
-      post: "/v1/zeus/external_treatment_plan_allocation"
+      post: "/v1/external_treatment_plan_allocation"
       body: "*"
     };
   };
   // 获取列表
   rpc List(apollo.external_treatment_plan.ListPlanAllocationRequest) returns(apollo.external_treatment_plan.ListPlanAllocationResponse) {
     option (google.api.http) = {
-      get: "/v1/zeus/external_treatment_plan_allocation"
+      get: "/v1/external_treatment_plan_allocation"
     };
   };
   // 获取详情
   rpc Get(apollo.external_treatment_plan.GetPlanAllocationRequest) returns(apollo.external_treatment_plan.ExternalTreatmentPlanAllocation) {
     option (google.api.http) = {
-      get: "/v1/zeus/external_treatment_plan_allocation/{id}"
+      get: "/v1/external_treatment_plan_allocation/{id}"
     };
   };
 }

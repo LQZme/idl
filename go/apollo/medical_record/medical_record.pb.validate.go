@@ -679,9 +679,7 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for PastHistory
 
-	// no validation rules for PulseCondition
-
-	// no validation rules for TongueImage
+	// no validation rules for ChineseMedicineFourDiagnosis
 
 	// no validation rules for HeartRate
 

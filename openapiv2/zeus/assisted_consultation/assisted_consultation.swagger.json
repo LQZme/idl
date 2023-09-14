@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/zeus/consultation": {
+    "/v1/assisted_consultation/consultation": {
       "get": {
         "summary": "获取问诊列表",
         "operationId": "AssistedConsultationService_GetConsultationList",
@@ -62,7 +62,7 @@
         ]
       }
     },
-    "/v1/zeus/disease": {
+    "/v1/assisted_consultation/disease": {
       "get": {
         "summary": "获取疾病列表",
         "operationId": "AssistedConsultationService_GetDiseaseList",
@@ -85,7 +85,7 @@
         ]
       }
     },
-    "/v1/zeus/disease_and_treatment_plan": {
+    "/v1/assisted_consultation/disease_and_treatment_plan": {
       "get": {
         "summary": "获取证型结果及治疗方案",
         "operationId": "AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan",
