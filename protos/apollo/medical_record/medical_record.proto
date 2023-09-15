@@ -76,7 +76,8 @@ message MedicalRecord {
   string chief_complaint = 12; // 主诉
   string current_medical_history = 7; // 现病史
   string past_history = 8; // 既往史
-  string chinese_medicine_four_diagnosis = 9; // 中医四诊（舌象，脉象）
+  string pulse_condition = 9; // 脉象
+  string tongue_image = 10; // 舌象
   int64 heart_rate = 13; // 心率(次/分)
   string physical_examination = 14; // 体格检查
   string auxiliary_examination = 40; // 辅助检查
