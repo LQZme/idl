@@ -12909,10 +12909,6 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
-				"chineseMedicineFourDiagnosis": {
-					"title": "中医四诊（舌象，脉象）",
-					"type": "string"
-				},
 				"chineseMedicineMainDiagnosis": {
 					"title": "中医主要诊断",
 					"type": "string"
@@ -12992,6 +12988,10 @@
 					"title": "体格检查",
 					"type": "string"
 				},
+				"pulseCondition": {
+					"title": "脉象",
+					"type": "string"
+				},
 				"status": {
 					"format": "int64",
 					"title": "状态, 1待诊 2接诊中 3已完成",
@@ -13013,6 +13013,10 @@
 				},
 				"therapeuticMethod": {
 					"title": "治法",
+					"type": "string"
+				},
+				"tongueImage": {
+					"title": "舌象",
 					"type": "string"
 				},
 				"treatmentRecommendations": {
