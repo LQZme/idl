@@ -13026,7 +13026,7 @@
 					"title": "外治方案"
 				},
 				"medicalRecord": {
-					"$ref": "#/definitions/apollomedical_recordMedicalRecord",
+					"$ref": "#/definitions/zeusmedical_recordMedicalRecord",
 					"title": "病历基础信息"
 				},
 				"patient": {
