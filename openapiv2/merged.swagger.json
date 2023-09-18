@@ -2457,7 +2457,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medical_recordMedicalRecord"
+							"$ref": "#/definitions/apollomedical_recordMedicalRecord"
 						}
 					},
 					"default": {
@@ -2558,7 +2558,7 @@
 									"title": "外治方案"
 								},
 								"medicalRecord": {
-									"$ref": "#/definitions/medical_recordMedicalRecord",
+									"$ref": "#/definitions/zeusmedical_recordMedicalRecord",
 									"title": "病历基础信息"
 								},
 								"patient": {
@@ -3333,6 +3333,178 @@
 		}
 	},
 	"definitions": {
+		"apollomedical_recordMedicalRecord": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"allergyHistory": {
+					"title": "过敏史",
+					"type": "string"
+				},
+				"auxiliaryExamination": {
+					"title": "辅助检查",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"bloodSugar": {
+					"format": "float",
+					"title": "血糖(mmo/L)",
+					"type": "number"
+				},
+				"breath": {
+					"format": "int64",
+					"title": "呼吸(次)",
+					"type": "string"
+				},
+				"chiefComplaint": {
+					"title": "主诉",
+					"type": "string"
+				},
+				"chineseMedicineDiagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"chineseMedicineMainDiagnosis": {
+					"title": "中医主要诊断",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"currentMedicalHistory": {
+					"title": "现病史",
+					"type": "string"
+				},
+				"diagnosisTreatmentSign": {
+					"format": "int64",
+					"title": "诊疗标识 1初诊 2复诊",
+					"type": "string"
+				},
+				"diastolicPressure": {
+					"format": "float",
+					"title": "舒张压(mmHg)",
+					"type": "number"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"familyHistory": {
+					"title": "家族史",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"heartRate": {
+					"format": "int64",
+					"title": "心率(次/分)",
+					"type": "string"
+				},
+				"height": {
+					"format": "int64",
+					"title": "身高(cm)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键",
+					"type": "string"
+				},
+				"maritalReproductiveHistory": {
+					"title": "婚育史",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"onsetSolarTerm": {
+					"title": "发病节气",
+					"type": "string"
+				},
+				"pastHistory": {
+					"title": "既往史",
+					"type": "string"
+				},
+				"patientId": {
+					"format": "int64",
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"physicalExamination": {
+					"title": "体格检查",
+					"type": "string"
+				},
+				"pulseCondition": {
+					"title": "脉象",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态, 1待诊 2接诊中 3已完成",
+					"type": "string"
+				},
+				"syndromeType": {
+					"title": "证型",
+					"type": "string"
+				},
+				"systolicPressure": {
+					"format": "float",
+					"title": "收缩压(mmHg)",
+					"type": "number"
+				},
+				"temperature": {
+					"format": "float",
+					"title": "体温(°C)",
+					"type": "number"
+				},
+				"therapeuticMethod": {
+					"title": "治法",
+					"type": "string"
+				},
+				"tongueImage": {
+					"title": "舌象",
+					"type": "string"
+				},
+				"treatmentRecommendations": {
+					"title": "治疗建议",
+					"type": "string"
+				},
+				"visitTime": {
+					"title": "就诊时间",
+					"type": "string"
+				},
+				"weight": {
+					"format": "float",
+					"title": "体重(kg)",
+					"type": "number"
+				},
+				"westernMedicineDiagnosis": {
+					"title": "西医诊断",
+					"type": "string"
+				},
+				"westernMedicineMainDiagnosis": {
+					"title": "西医主要诊断",
+					"type": "string"
+				}
+			},
+			"title": "病历",
+			"type": "object"
+		},
 		"assisted_consultationConsultationListResponse": {
 			"properties": {
 				"diseaseCode": {
@@ -12833,7 +13005,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/medical_recordMedicalRecord",
+						"$ref": "#/definitions/apollomedical_recordMedicalRecord",
 						"type": "object"
 					},
 					"title": "病历列表",
@@ -12854,7 +13026,7 @@
 					"title": "外治方案"
 				},
 				"medicalRecord": {
-					"$ref": "#/definitions/medical_recordMedicalRecord",
+					"$ref": "#/definitions/apollomedical_recordMedicalRecord",
 					"title": "病历基础信息"
 				},
 				"patient": {
@@ -13051,7 +13223,7 @@
 					"title": "外治方案"
 				},
 				"medicalRecord": {
-					"$ref": "#/definitions/medical_recordMedicalRecord",
+					"$ref": "#/definitions/zeusmedical_recordMedicalRecord",
 					"title": "病历基础信息"
 				},
 				"patient": {
@@ -13370,6 +13542,208 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"zeusmedical_recordMedicalRecord": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"allergyHistory": {
+					"title": "过敏史",
+					"type": "string"
+				},
+				"auxiliaryExamination": {
+					"items": {
+						"type": "string"
+					},
+					"title": "辅助检查",
+					"type": "array"
+				},
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"bloodSugar": {
+					"format": "float",
+					"title": "血糖(mmo/L)",
+					"type": "number"
+				},
+				"breath": {
+					"format": "int64",
+					"title": "呼吸(次)",
+					"type": "string"
+				},
+				"chiefComplaint": {
+					"items": {
+						"type": "string"
+					},
+					"title": "主诉",
+					"type": "array"
+				},
+				"chineseMedicineDiagnosis": {
+					"items": {
+						"type": "string"
+					},
+					"title": "中医诊断",
+					"type": "array"
+				},
+				"chineseMedicineMainDiagnosis": {
+					"title": "中医主要诊断",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"currentMedicalHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "现病史",
+					"type": "array"
+				},
+				"diagnosisTreatmentSign": {
+					"format": "int64",
+					"title": "诊疗标识 1初诊 2复诊",
+					"type": "string"
+				},
+				"diastolicPressure": {
+					"format": "float",
+					"title": "舒张压(mmHg)",
+					"type": "number"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"familyHistory": {
+					"title": "家族史",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"heartRate": {
+					"format": "int64",
+					"title": "心率(次/分)",
+					"type": "string"
+				},
+				"height": {
+					"format": "int64",
+					"title": "身高(cm)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键",
+					"type": "string"
+				},
+				"maritalReproductiveHistory": {
+					"title": "婚育史",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"onsetSolarTerm": {
+					"title": "发病节气",
+					"type": "string"
+				},
+				"pastHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "既往史",
+					"type": "array"
+				},
+				"patientId": {
+					"format": "int64",
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"physicalExamination": {
+					"items": {
+						"type": "string"
+					},
+					"title": "体格检查",
+					"type": "array"
+				},
+				"pulseCondition": {
+					"items": {
+						"type": "string"
+					},
+					"title": "脉象",
+					"type": "array"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态, 1待诊 2接诊中 3已完成",
+					"type": "string"
+				},
+				"syndromeType": {
+					"title": "证型",
+					"type": "string"
+				},
+				"systolicPressure": {
+					"format": "float",
+					"title": "收缩压(mmHg)",
+					"type": "number"
+				},
+				"temperature": {
+					"format": "float",
+					"title": "体温(°C)",
+					"type": "number"
+				},
+				"therapeuticMethod": {
+					"items": {
+						"type": "string"
+					},
+					"title": "治法",
+					"type": "array"
+				},
+				"tongueImage": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌象",
+					"type": "array"
+				},
+				"treatmentRecommendations": {
+					"title": "治疗建议",
+					"type": "string"
+				},
+				"visitTime": {
+					"title": "就诊时间",
+					"type": "string"
+				},
+				"weight": {
+					"format": "float",
+					"title": "体重(kg)",
+					"type": "number"
+				},
+				"westernMedicineDiagnosis": {
+					"items": {
+						"type": "string"
+					},
+					"title": "西医诊断",
+					"type": "array"
+				},
+				"westernMedicineMainDiagnosis": {
+					"title": "西医主要诊断",
+					"type": "string"
+				}
+			},
+			"title": "病历",
 			"type": "object"
 		}
 	}
