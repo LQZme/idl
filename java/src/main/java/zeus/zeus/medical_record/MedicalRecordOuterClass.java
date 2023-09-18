@@ -1256,7 +1256,7 @@ public final class MedicalRecordOuterClass {
      * 病历基础信息
      * </pre>
      *
-     * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
      * @return Whether the medicalRecord field is set.
      */
     boolean hasMedicalRecord();
@@ -1265,18 +1265,18 @@ public final class MedicalRecordOuterClass {
      * 病历基础信息
      * </pre>
      *
-     * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
      * @return The medicalRecord.
      */
-    apollo.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord();
+    zeus.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord();
     /**
      * <pre>
      * 病历基础信息
      * </pre>
      *
-     * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
      */
-    apollo.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder();
+    zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder();
 
     /**
      * <pre>
@@ -1413,13 +1413,13 @@ public final class MedicalRecordOuterClass {
     }
 
     public static final int MEDICAL_RECORD_FIELD_NUMBER = 1;
-    private apollo.medical_record.MedicalRecordOuterClass.MedicalRecord medicalRecord_;
+    private zeus.medical_record.MedicalRecordOuterClass.MedicalRecord medicalRecord_;
     /**
      * <pre>
      * 病历基础信息
      * </pre>
      *
-     * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
      * @return Whether the medicalRecord field is set.
      */
     @java.lang.Override
@@ -1431,23 +1431,23 @@ public final class MedicalRecordOuterClass {
      * 病历基础信息
      * </pre>
      *
-     * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
      * @return The medicalRecord.
      */
     @java.lang.Override
-    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord() {
-      return medicalRecord_ == null ? apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+    public zeus.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord() {
+      return medicalRecord_ == null ? zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
     }
     /**
      * <pre>
      * 病历基础信息
      * </pre>
      *
-     * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+     * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
      */
     @java.lang.Override
-    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder() {
-      return medicalRecord_ == null ? apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+    public zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder() {
+      return medicalRecord_ == null ? zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
     }
 
     public static final int PRESCRIPTIONS_FIELD_NUMBER = 2;
@@ -2069,15 +2069,15 @@ public final class MedicalRecordOuterClass {
       }
       private int bitField0_;
 
-      private apollo.medical_record.MedicalRecordOuterClass.MedicalRecord medicalRecord_;
+      private zeus.medical_record.MedicalRecordOuterClass.MedicalRecord medicalRecord_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, apollo.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder> medicalRecordBuilder_;
+          zeus.medical_record.MedicalRecordOuterClass.MedicalRecord, zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder> medicalRecordBuilder_;
       /**
        * <pre>
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        * @return Whether the medicalRecord field is set.
        */
       public boolean hasMedicalRecord() {
@@ -2088,12 +2088,12 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        * @return The medicalRecord.
        */
-      public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord() {
+      public zeus.medical_record.MedicalRecordOuterClass.MedicalRecord getMedicalRecord() {
         if (medicalRecordBuilder_ == null) {
-          return medicalRecord_ == null ? apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+          return medicalRecord_ == null ? zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
         } else {
           return medicalRecordBuilder_.getMessage();
         }
@@ -2103,9 +2103,9 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        */
-      public Builder setMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord value) {
+      public Builder setMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.MedicalRecord value) {
         if (medicalRecordBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2123,10 +2123,10 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        */
       public Builder setMedicalRecord(
-          apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder builderForValue) {
+          zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder builderForValue) {
         if (medicalRecordBuilder_ == null) {
           medicalRecord_ = builderForValue.build();
         } else {
@@ -2141,13 +2141,13 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        */
-      public Builder mergeMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord value) {
+      public Builder mergeMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.MedicalRecord value) {
         if (medicalRecordBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
             medicalRecord_ != null &&
-            medicalRecord_ != apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()) {
+            medicalRecord_ != zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()) {
             getMedicalRecordBuilder().mergeFrom(value);
           } else {
             medicalRecord_ = value;
@@ -2164,7 +2164,7 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        */
       public Builder clearMedicalRecord() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -2181,9 +2181,9 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        */
-      public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder getMedicalRecordBuilder() {
+      public zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder getMedicalRecordBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
         return getMedicalRecordFieldBuilder().getBuilder();
@@ -2193,14 +2193,14 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        */
-      public apollo.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder() {
+      public zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder getMedicalRecordOrBuilder() {
         if (medicalRecordBuilder_ != null) {
           return medicalRecordBuilder_.getMessageOrBuilder();
         } else {
           return medicalRecord_ == null ?
-              apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
+              zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance() : medicalRecord_;
         }
       }
       /**
@@ -2208,14 +2208,14 @@ public final class MedicalRecordOuterClass {
        * 病历基础信息
        * </pre>
        *
-       * <code>.apollo.medical_record.MedicalRecord medical_record = 1;</code>
+       * <code>.zeus.medical_record.MedicalRecord medical_record = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, apollo.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder> 
+          zeus.medical_record.MedicalRecordOuterClass.MedicalRecord, zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder> 
           getMedicalRecordFieldBuilder() {
         if (medicalRecordBuilder_ == null) {
           medicalRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, apollo.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder>(
+              zeus.medical_record.MedicalRecordOuterClass.MedicalRecord, zeus.medical_record.MedicalRecordOuterClass.MedicalRecord.Builder, zeus.medical_record.MedicalRecordOuterClass.MedicalRecordOrBuilder>(
                   getMedicalRecord(),
                   getParentForChildren(),
                   isClean());
@@ -13492,78 +13492,78 @@ public final class MedicalRecordOuterClass {
       "ce.proto\032\034apollo/patient/patient.proto\"k" +
       "\n\032CreateMedicalRecordRequest\022\014\n\004name\030\001 \001" +
       "(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005" +
-      "phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\"\307\002\n\030GetMedic" +
-      "alRecordResponse\022<\n\016medical_record\030\001 \001(\013" +
-      "2$.apollo.medical_record.MedicalRecord\022H" +
-      "\n\rprescriptions\030\002 \003(\01321.apollo.prescript" +
-      "ion.PrescriptionBasicAndDrugInfo\022y\n!exte" +
-      "rnal_treatment_medical_advice\030\003 \001(\0132N.ap" +
-      "ollo.external_treatment_medical_advice.E" +
-      "xternalTreatmentMedicalAdviceDetail\022(\n\007p" +
-      "atient\030\004 \001(\0132\027.apollo.patient.Patient\"\323\002" +
-      "\n\032UpdateMedicalRecordRequest\022\n\n\002id\030\003 \001(\003" +
-      "\022:\n\016medical_record\030\001 \001(\0132\".zeus.medical_" +
-      "record.MedicalRecord\022H\n\rprescriptions\030\002 " +
-      "\003(\01321.apollo.prescription.PrescriptionBa" +
-      "sicAndDrugInfo\022y\n!external_treatment_med" +
-      "ical_advice\030\004 \001(\0132N.apollo.external_trea" +
-      "tment_medical_advice.ExternalTreatmentMe" +
-      "dicalAdviceDetail\022(\n\007patient\030\005 \001(\0132\027.apo" +
-      "llo.patient.Patient\"\310\002\n\033UpdateMedicalRec" +
-      "ordResponse\022:\n\016medical_record\030\001 \001(\0132\".ze" +
-      "us.medical_record.MedicalRecord\022H\n\rpresc" +
-      "riptions\030\002 \003(\01321.apollo.prescription.Pre" +
-      "scriptionBasicAndDrugInfo\022y\n!external_tr" +
-      "eatment_medical_advice\030\003 \001(\0132N.apollo.ex" +
-      "ternal_treatment_medical_advice.External" +
-      "TreatmentMedicalAdviceDetail\022(\n\007patient\030" +
-      "\004 \001(\0132\027.apollo.patient.Patient\"\250\007\n\rMedic" +
-      "alRecord\022\n\n\002id\030\025 \001(\003\022\022\n\npatient_id\030\002 \001(\003" +
-      "\022\014\n\004name\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030" +
-      "\005 \001(\003\022\020\n\010birthday\030\006 \001(\t\022\016\n\006height\030\033 \001(\003\022" +
-      "\016\n\006weight\030\034 \001(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013" +
-      "blood_sugar\030\036 \001(\002\022\031\n\021systolic_pressure\030\037" +
-      " \001(\002\022\032\n\022diastolic_pressure\030  \001(\002\022\016\n\006brea" +
-      "th\030! \001(\003\022\026\n\016family_history\030\" \001(\t\022$\n\034mari" +
-      "tal_reproductive_history\030# \001(\t\022\027\n\017allerg" +
-      "y_history\030$ \001(\t\022 \n\030diagnosis_treatment_s" +
-      "ign\030% \001(\003\022\030\n\020onset_solar_term\030& \001(\t\022!\n\031t" +
-      "reatment_recommendations\030\' \001(\t\022\016\n\006doctor" +
-      "\030\013 \001(\t\022\027\n\017chief_complaint\030\014 \003(\t\022\037\n\027curre" +
-      "nt_medical_history\030\007 \003(\t\022\024\n\014past_history" +
-      "\030\010 \003(\t\022\027\n\017pulse_condition\030\t \003(\t\022\024\n\014tongu" +
-      "e_image\030\n \003(\t\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024phy" +
-      "sical_examination\030\016 \003(\t\022\035\n\025auxiliary_exa" +
-      "mination\030( \003(\t\022\"\n\032western_medicine_diagn" +
-      "osis\030\017 \003(\t\022\'\n\037western_medicine_main_diag" +
-      "nosis\030) \001(\t\022\"\n\032chinese_medicine_diagnosi" +
-      "s\030\020 \003(\t\022\'\n\037chinese_medicine_main_diagnos" +
-      "is\030* \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022thera" +
-      "peutic_method\030\022 \003(\t\022\022\n\nvisit_time\030\023 \001(\t\022" +
-      "\016\n\006status\030\024 \001(\003\022\013\n\003age\030\026 \001(\003\022\023\n\013create_t" +
-      "ime\030+ \001(\t2\372\005\n\024MedicalRecordService\022\213\001\n\023C" +
-      "reateMedicalRecord\022/.zeus.medical_record" +
-      ".CreateMedicalRecordRequest\032$.apollo.med" +
-      "ical_record.MedicalRecord\"\035\202\323\344\223\002\027\"\022/v1/m" +
-      "edical_record:\001*\022\233\001\n\024GetMedicalRecordLis" +
-      "t\0222.apollo.medical_record.GetMedicalReco" +
-      "rdListRequest\0323.apollo.medical_record.Ge" +
-      "tMedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/v1/" +
-      "medical_record\022\234\001\n\023UpdateMedicalRecord\022/" +
-      ".zeus.medical_record.UpdateMedicalRecord" +
-      "Request\0320.zeus.medical_record.UpdateMedi" +
-      "calRecordResponse\"\"\202\323\344\223\002\034\032\027/v1/medical_r" +
-      "ecord/{id}:\001*\022\201\001\n\023DeleteMedicalRecord\0221." +
-      "apollo.medical_record.DeleteMedicalRecor" +
-      "dRequest\032\026.google.protobuf.Empty\"\037\202\323\344\223\002\031" +
-      "*\027/v1/medical_record/{id}\022\222\001\n\020GetMedical" +
-      "Record\022..apollo.medical_record.GetMedica" +
-      "lRecordRequest\032-.zeus.medical_record.Get" +
-      "MedicalRecordResponse\"\037\202\323\344\223\002\031\022\027/v1/medic" +
-      "al_record/{id}Be\n\023zeus.medical_recordB\027M" +
-      "edicalRecordOuterClassZ5gitlab.yzygs.com" +
-      "/physician/idl/go/zeus/medical_recordb\006p" +
-      "roto3"
+      "phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\"\305\002\n\030GetMedic" +
+      "alRecordResponse\022:\n\016medical_record\030\001 \001(\013" +
+      "2\".zeus.medical_record.MedicalRecord\022H\n\r" +
+      "prescriptions\030\002 \003(\01321.apollo.prescriptio" +
+      "n.PrescriptionBasicAndDrugInfo\022y\n!extern" +
+      "al_treatment_medical_advice\030\003 \001(\0132N.apol" +
+      "lo.external_treatment_medical_advice.Ext" +
+      "ernalTreatmentMedicalAdviceDetail\022(\n\007pat" +
+      "ient\030\004 \001(\0132\027.apollo.patient.Patient\"\323\002\n\032" +
+      "UpdateMedicalRecordRequest\022\n\n\002id\030\003 \001(\003\022:" +
+      "\n\016medical_record\030\001 \001(\0132\".zeus.medical_re" +
+      "cord.MedicalRecord\022H\n\rprescriptions\030\002 \003(" +
+      "\01321.apollo.prescription.PrescriptionBasi" +
+      "cAndDrugInfo\022y\n!external_treatment_medic" +
+      "al_advice\030\004 \001(\0132N.apollo.external_treatm" +
+      "ent_medical_advice.ExternalTreatmentMedi" +
+      "calAdviceDetail\022(\n\007patient\030\005 \001(\0132\027.apoll" +
+      "o.patient.Patient\"\310\002\n\033UpdateMedicalRecor" +
+      "dResponse\022:\n\016medical_record\030\001 \001(\0132\".zeus" +
+      ".medical_record.MedicalRecord\022H\n\rprescri" +
+      "ptions\030\002 \003(\01321.apollo.prescription.Presc" +
+      "riptionBasicAndDrugInfo\022y\n!external_trea" +
+      "tment_medical_advice\030\003 \001(\0132N.apollo.exte" +
+      "rnal_treatment_medical_advice.ExternalTr" +
+      "eatmentMedicalAdviceDetail\022(\n\007patient\030\004 " +
+      "\001(\0132\027.apollo.patient.Patient\"\250\007\n\rMedical" +
+      "Record\022\n\n\002id\030\025 \001(\003\022\022\n\npatient_id\030\002 \001(\003\022\014" +
+      "\n\004name\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030\005 " +
+      "\001(\003\022\020\n\010birthday\030\006 \001(\t\022\016\n\006height\030\033 \001(\003\022\016\n" +
+      "\006weight\030\034 \001(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013bl" +
+      "ood_sugar\030\036 \001(\002\022\031\n\021systolic_pressure\030\037 \001" +
+      "(\002\022\032\n\022diastolic_pressure\030  \001(\002\022\016\n\006breath" +
+      "\030! \001(\003\022\026\n\016family_history\030\" \001(\t\022$\n\034marita" +
+      "l_reproductive_history\030# \001(\t\022\027\n\017allergy_" +
+      "history\030$ \001(\t\022 \n\030diagnosis_treatment_sig" +
+      "n\030% \001(\003\022\030\n\020onset_solar_term\030& \001(\t\022!\n\031tre" +
+      "atment_recommendations\030\' \001(\t\022\016\n\006doctor\030\013" +
+      " \001(\t\022\027\n\017chief_complaint\030\014 \003(\t\022\037\n\027current" +
+      "_medical_history\030\007 \003(\t\022\024\n\014past_history\030\010" +
+      " \003(\t\022\027\n\017pulse_condition\030\t \003(\t\022\024\n\014tongue_" +
+      "image\030\n \003(\t\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physi" +
+      "cal_examination\030\016 \003(\t\022\035\n\025auxiliary_exami" +
+      "nation\030( \003(\t\022\"\n\032western_medicine_diagnos" +
+      "is\030\017 \003(\t\022\'\n\037western_medicine_main_diagno" +
+      "sis\030) \001(\t\022\"\n\032chinese_medicine_diagnosis\030" +
+      "\020 \003(\t\022\'\n\037chinese_medicine_main_diagnosis" +
+      "\030* \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022therape" +
+      "utic_method\030\022 \003(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n" +
+      "\006status\030\024 \001(\003\022\013\n\003age\030\026 \001(\003\022\023\n\013create_tim" +
+      "e\030+ \001(\t2\372\005\n\024MedicalRecordService\022\213\001\n\023Cre" +
+      "ateMedicalRecord\022/.zeus.medical_record.C" +
+      "reateMedicalRecordRequest\032$.apollo.medic" +
+      "al_record.MedicalRecord\"\035\202\323\344\223\002\027\"\022/v1/med" +
+      "ical_record:\001*\022\233\001\n\024GetMedicalRecordList\022" +
+      "2.apollo.medical_record.GetMedicalRecord" +
+      "ListRequest\0323.apollo.medical_record.GetM" +
+      "edicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/v1/me" +
+      "dical_record\022\234\001\n\023UpdateMedicalRecord\022/.z" +
+      "eus.medical_record.UpdateMedicalRecordRe" +
+      "quest\0320.zeus.medical_record.UpdateMedica" +
+      "lRecordResponse\"\"\202\323\344\223\002\034\032\027/v1/medical_rec" +
+      "ord/{id}:\001*\022\201\001\n\023DeleteMedicalRecord\0221.ap" +
+      "ollo.medical_record.DeleteMedicalRecordR" +
+      "equest\032\026.google.protobuf.Empty\"\037\202\323\344\223\002\031*\027" +
+      "/v1/medical_record/{id}\022\222\001\n\020GetMedicalRe" +
+      "cord\022..apollo.medical_record.GetMedicalR" +
+      "ecordRequest\032-.zeus.medical_record.GetMe" +
+      "dicalRecordResponse\"\037\202\323\344\223\002\031\022\027/v1/medical" +
+      "_record/{id}Be\n\023zeus.medical_recordB\027Med" +
+      "icalRecordOuterClassZ5gitlab.yzygs.com/p" +
+      "hysician/idl/go/zeus/medical_recordb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

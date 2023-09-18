@@ -558,7 +558,7 @@
       "type": "object",
       "properties": {
         "medicalRecord": {
-          "$ref": "#/definitions/apollomedical_recordMedicalRecord",
+          "$ref": "#/definitions/zeusmedical_recordMedicalRecord",
           "title": "病历基础信息"
         },
         "prescriptions": {
