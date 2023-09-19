@@ -613,6 +613,8 @@ func (m *ProjectMaterial) validate(all bool) error {
 
 	// no validation rules for Total
 
+	// no validation rules for Unit
+
 	if len(errors) > 0 {
 		return ProjectMaterialMultiError(errors)
 	}

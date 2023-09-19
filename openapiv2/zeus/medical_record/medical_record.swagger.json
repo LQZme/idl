@@ -532,6 +532,10 @@
           "type": "string",
           "format": "int64",
           "title": "总数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
         }
       },
       "title": "项目材料表"
@@ -866,15 +870,24 @@
           "title": "呼吸(次)"
         },
         "familyHistory": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "家族史"
         },
         "maritalReproductiveHistory": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "婚育史"
         },
         "allergyHistory": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "过敏史"
         },
         "diagnosisTreatmentSign": {
@@ -887,7 +900,10 @@
           "title": "发病节气"
         },
         "treatmentRecommendations": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "治疗建议"
         },
         "doctor": {

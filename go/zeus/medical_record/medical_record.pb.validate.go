@@ -867,17 +867,9 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for Breath
 
-	// no validation rules for FamilyHistory
-
-	// no validation rules for MaritalReproductiveHistory
-
-	// no validation rules for AllergyHistory
-
 	// no validation rules for DiagnosisTreatmentSign
 
 	// no validation rules for OnsetSolarTerm
-
-	// no validation rules for TreatmentRecommendations
 
 	// no validation rules for Doctor
 
