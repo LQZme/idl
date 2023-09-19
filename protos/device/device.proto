@@ -9,9 +9,46 @@ import "google/api/annotations.proto";
 
 service DeviceService {
   // 设备列表
-  rpc QueryDeviceList(DeviceInfoQueryDto) returns (PageResponseDeviceInfoListVo){
+  rpc QueryDeviceList(DeviceInfoQueryDto) returns (DeviceInfoListVoPageResponse){
     option (google.api.http) = {
       post: "/device-manage/list"
+      body: "*"
+    };
+  };
+
+  // 设备数量统计
+  rpc QueryDeviceCount(QueryDeviceCountRequest) returns (DeviceCountVoResponse){
+    option (google.api.http) = {
+      get: "/device-manage/count"
+    };
+  };
+
+  // 通过SN码获取设备详情接口
+  rpc QueryDeviceInfoBySn(QueryDeviceInfoRequest) returns (DeviceInfoVoResponse){
+    option (google.api.http) = {
+      get: "/device-manage/info"
+    };
+  };
+
+  // 通过sn码与时间标识获取时间段内服务次数
+  rpc QueryServiceNumByTimeRange(QueryDeviceServiceNumRequest) returns (DeviceServiceNumVoResponse){
+    option (google.api.http) = {
+      get: "/device-manage/service-count"
+    };
+  };
+
+  // 获取设备的使用情况记录信息
+  rpc QueryDeviceLog(DeviceLogQueryDtoRequest) returns (DeviceLogVoPageResponse){
+    option (google.api.http) = {
+      post: "/device-manage/usage-history"
+      body: "*"
+    };
+  };
+
+  // 设备停用
+  rpc DeactivateDevice(DeactivateDeviceRequest) returns (DeactivateDeviceResponse){
+    option (google.api.http) = {
+      post: "/device-manage/deactivate"
       body: "*"
     };
   };
@@ -35,19 +72,19 @@ message DeviceInfoQueryDto{
   int32 size = 7;
 }
 
-message PageResponseDeviceInfoListVo{
+message DeviceInfoListVoPageResponse{
   // 当前页
   int64 current = 1;
   // 每页显示条数
   int64 size = 2;
   // 总数
   int64 total = 3;
-
-  repeated DeviceInfoListVo items = 4;
+  // 数组
+  repeated DeviceInfoListVoResponse items = 4;
 
 }
 
-message DeviceInfoListVo {
+message DeviceInfoListVoResponse {
   // 设备编号
   string sn = 1;
   // 设备名称
@@ -66,4 +103,100 @@ message DeviceInfoListVo {
   string lastUploadTime = 8;
   // 设备状态
   string deviceStatusStr = 9;
+}
+
+message QueryDeviceCountRequest {
+  // 门店机构ID。非必填
+  int32 clinicId = 1;
+}
+
+message DeviceCountVoResponse {
+  // 设备总数
+  int64 countNum = 1;
+  // 在线数量
+  int64 onLineNum = 2;
+  // 离线数量
+  int64 offLineNum = 3;
+  // 停用数量
+  int64 unUseNum = 4;
+  // 未激活数量
+  int64 unActivateNum = 5;
+}
+
+message QueryDeviceInfoRequest {
+  // 设备编码
+  string sn = 1;
+}
+
+message DeviceInfoVoResponse {
+  // 设备编号
+  string sn = 1;
+  // 设备类型
+  string typeStr = 2;
+  // 生产编号
+  string productionNo = 3;
+  // 软件版本
+  string softwareVersion = 4;
+  // 硬件版本
+  string hardwareVersion = 5;
+  // 所属机构名称
+  string clinicName = 6;
+  // 激活日期
+  string activateDate = 7;
+  // 绑定日期
+  string bindDate = 8;
+  // 设备状态
+  string deviceStatusStr = 9;
+}
+
+message QueryDeviceServiceNumRequest {
+  // 设备编码
+  string sn = 1;
+  // 时间标识 1：七日 ； 2：一月 ； 3：一年
+  int32 offset = 2;
+}
+
+message DeviceServiceNumVoResponse {
+  // 使用次数
+  int64 useNumCount = 1;
+  // 时间 (2023-09-11)
+  string dateStr = 2;
+}
+
+message DeviceLogQueryDtoRequest {
+  // 设备编号
+  string sn = 1;
+  // 事件类型 1：上线;2:离线;3:数据上传
+  int32 eventType = 2;
+  // 开始时间 (2023-09-11 19:30)
+  string startTime = 3;
+  // 结束时间 (2023-09-11 23:30)
+  string endTime = 4;
+}
+
+message DeviceLogVoPageResponse {
+  // 当前页
+  int64 current = 1;
+  // 每页显示条数
+  int64 size = 2;
+  // 总数
+  int64 total = 3;
+  // 数据数组
+  repeated DeviceLogVoResponse item = 4;
+}
+message DeviceLogVoResponse {
+  // 事件类型
+  string eventTypeStr = 1;
+  // 事件备注详情
+  string eventInfo = 2;
+}
+
+message DeactivateDeviceRequest {
+  // 设备编号
+  string sn = 1;
+}
+
+message DeactivateDeviceResponse {
+  // 操作成功与否
+  bool flag = 1;
 }
