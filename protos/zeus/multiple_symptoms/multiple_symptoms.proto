@@ -46,7 +46,7 @@ message DiseaseNode {
 }
 
 message WholeTopDisease {
-  repeated TopDisease item = 1;
+  repeated TopDisease items = 1;
 }
 
 message TopDisease {
