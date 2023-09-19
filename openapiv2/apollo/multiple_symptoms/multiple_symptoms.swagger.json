@@ -1,0 +1,102 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/multiple_symptoms/multiple_symptoms.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MultipleSymptomsService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "multiple_symptomsDiseaseTreeResp": {
+      "type": "object",
+      "properties": {
+        "treeCode": {
+          "type": "string"
+        }
+      }
+    },
+    "multiple_symptomsTopDisease": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "treeCode": {
+          "type": "string",
+          "title": "树编码"
+        },
+        "enable": {
+          "type": "string",
+          "format": "int64",
+          "title": "-1不可用；1可用"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        }
+      }
+    },
+    "multiple_symptomsWholeTopDisease": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/multiple_symptomsTopDisease"
+          }
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
