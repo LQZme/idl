@@ -4673,6 +4673,10 @@
 				"type": {
 					"title": "类型",
 					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
 				}
 			},
 			"title": "项目材料表",
@@ -14098,8 +14102,11 @@
 					"type": "string"
 				},
 				"allergyHistory": {
+					"items": {
+						"type": "string"
+					},
 					"title": "过敏史",
-					"type": "string"
+					"type": "array"
 				},
 				"auxiliaryExamination": {
 					"items": {
@@ -14166,8 +14173,11 @@
 					"type": "string"
 				},
 				"familyHistory": {
+					"items": {
+						"type": "string"
+					},
 					"title": "家族史",
-					"type": "string"
+					"type": "array"
 				},
 				"gender": {
 					"format": "int64",
@@ -14190,8 +14200,11 @@
 					"type": "string"
 				},
 				"maritalReproductiveHistory": {
+					"items": {
+						"type": "string"
+					},
 					"title": "婚育史",
-					"type": "string"
+					"type": "array"
 				},
 				"name": {
 					"title": "姓名",
@@ -14265,8 +14278,11 @@
 					"type": "array"
 				},
 				"treatmentRecommendations": {
+					"items": {
+						"type": "string"
+					},
 					"title": "治疗建议",
-					"type": "string"
+					"type": "array"
 				},
 				"visitTime": {
 					"title": "就诊时间",

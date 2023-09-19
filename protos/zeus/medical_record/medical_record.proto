@@ -92,12 +92,12 @@ message MedicalRecord {
   float systolic_pressure = 31; // 收缩压(mmHg)
   float diastolic_pressure = 32; // 舒张压(mmHg)
   int64 breath = 33; // 呼吸(次)
-  string family_history = 34; // 家族史
-  string marital_reproductive_history = 35; // 婚育史
-  string allergy_history = 36; // 过敏史
+  repeated string family_history = 34; // 家族史
+  repeated string marital_reproductive_history = 35; // 婚育史
+  repeated string allergy_history = 36; // 过敏史
   int64 diagnosis_treatment_sign = 37; // 诊疗标识 1初诊 2复诊
   string onset_solar_term = 38; // 发病节气
-  string treatment_recommendations = 39; // 治疗建议
+  repeated string treatment_recommendations = 39; // 治疗建议
   string doctor = 11; // 医生
   repeated string chief_complaint = 12; // 主诉
   repeated string current_medical_history = 7; // 现病史

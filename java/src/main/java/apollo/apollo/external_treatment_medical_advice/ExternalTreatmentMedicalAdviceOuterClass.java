@@ -5119,6 +5119,26 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
      * @return The total.
      */
     long getTotal();
+
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 7;</code>
+     * @return The unit.
+     */
+    java.lang.String getUnit();
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 7;</code>
+     * @return The bytes for unit.
+     */
+    com.google.protobuf.ByteString
+        getUnitBytes();
   }
   /**
    * <pre>
@@ -5139,6 +5159,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     private ProjectMaterial() {
       name_ = "";
       type_ = "";
+      unit_ = "";
     }
 
     @java.lang.Override
@@ -5311,6 +5332,53 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       return total_;
     }
 
+    public static final int UNIT_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object unit_ = "";
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 7;</code>
+     * @return The unit.
+     */
+    @java.lang.Override
+    public java.lang.String getUnit() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        unit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 7;</code>
+     * @return The bytes for unit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUnitBytes() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        unit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5343,6 +5411,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       if (total_ != 0L) {
         output.writeInt64(6, total_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, unit_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5374,6 +5445,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(6, total_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, unit_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5401,6 +5475,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           != other.getDosage()) return false;
       if (getTotal()
           != other.getTotal()) return false;
+      if (!getUnit()
+          .equals(other.getUnit())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5428,6 +5504,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       hash = (37 * hash) + TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getTotal());
+      hash = (37 * hash) + UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getUnit().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5569,6 +5647,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         type_ = "";
         dosage_ = 0L;
         total_ = 0L;
+        unit_ = "";
         return this;
       }
 
@@ -5619,6 +5698,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.total_ = total_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.unit_ = unit_;
         }
       }
 
@@ -5688,6 +5770,11 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         if (other.getTotal() != 0L) {
           setTotal(other.getTotal());
         }
+        if (!other.getUnit().isEmpty()) {
+          unit_ = other.unit_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5744,6 +5831,11 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
+              case 58: {
+                unit_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6105,6 +6197,98 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       public Builder clearTotal() {
         bitField0_ = (bitField0_ & ~0x00000020);
         total_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object unit_ = "";
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 7;</code>
+       * @return The unit.
+       */
+      public java.lang.String getUnit() {
+        java.lang.Object ref = unit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          unit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 7;</code>
+       * @return The bytes for unit.
+       */
+      public com.google.protobuf.ByteString
+          getUnitBytes() {
+        java.lang.Object ref = unit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          unit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 7;</code>
+       * @param value The unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        unit_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnit() {
+        unit_ = getDefaultInstance().getUnit();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 7;</code>
+       * @param value The bytes for unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        unit_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -7212,27 +7396,28 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "l_treatment_medical_advice_id\030\002 \001(\003\022\022\n\np" +
       "roject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 " +
       "\001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005" +
-      "total\030\010 \001(\003\"\177\n\017ProjectMaterial\022\n\n\002id\030\001 \001" +
-      "(\003\022%\n\035external_treatment_project_id\030\002 \001(" +
-      "\003\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030" +
-      "\005 \001(\003\022\r\n\005total\030\006 \001(\003\"\033\n\rDeleteRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical_recor" +
-      "d_id\030\001 \001(\0032\307\003\n%ExternalTreatmentMedicalA" +
-      "dviceService\022\260\001\n\014CreateUpdate\022N.apollo.e" +
-      "xternal_treatment_medical_advice.Externa" +
-      "lTreatmentMedicalAdviceDetail\032N.apollo.e" +
-      "xternal_treatment_medical_advice.Externa" +
-      "lTreatmentMedicalAdviceDetail\"\000\022[\n\006Delet" +
-      "e\0227.apollo.external_treatment_medical_ad" +
-      "vice.DeleteRequest\032\026.google.protobuf.Emp" +
-      "ty\"\000\022\215\001\n\003Get\0224.apollo.external_treatment" +
-      "_medical_advice.GetRequest\032N.apollo.exte" +
-      "rnal_treatment_medical_advice.ExternalTr" +
-      "eatmentMedicalAdviceDetail\"\000B\240\001\n(apollo." +
-      "external_treatment_medical_adviceB(Exter" +
-      "nalTreatmentMedicalAdviceOuterClassZJgit" +
-      "lab.yzygs.com/physician/idl/go/apollo/ex" +
-      "ternal_treatment_medical_adviceb\006proto3"
+      "total\030\010 \001(\003\"\215\001\n\017ProjectMaterial\022\n\n\002id\030\001 " +
+      "\001(\003\022%\n\035external_treatment_project_id\030\002 \001" +
+      "(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage" +
+      "\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rD" +
+      "eleteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031" +
+      "\n\021medical_record_id\030\001 \001(\0032\307\003\n%ExternalTr" +
+      "eatmentMedicalAdviceService\022\260\001\n\014CreateUp" +
+      "date\022N.apollo.external_treatment_medical" +
+      "_advice.ExternalTreatmentMedicalAdviceDe" +
+      "tail\032N.apollo.external_treatment_medical" +
+      "_advice.ExternalTreatmentMedicalAdviceDe" +
+      "tail\"\000\022[\n\006Delete\0227.apollo.external_treat" +
+      "ment_medical_advice.DeleteRequest\032\026.goog" +
+      "le.protobuf.Empty\"\000\022\215\001\n\003Get\0224.apollo.ext" +
+      "ernal_treatment_medical_advice.GetReques" +
+      "t\032N.apollo.external_treatment_medical_ad" +
+      "vice.ExternalTreatmentMedicalAdviceDetai" +
+      "l\"\000B\240\001\n(apollo.external_treatment_medica" +
+      "l_adviceB(ExternalTreatmentMedicalAdvice" +
+      "OuterClassZJgitlab.yzygs.com/physician/i" +
+      "dl/go/apollo/external_treatment_medical_" +
+      "adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7268,7 +7453,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_descriptor,
-        new java.lang.String[] { "Id", "ExternalTreatmentProjectId", "Name", "Type", "Dosage", "Total", });
+        new java.lang.String[] { "Id", "ExternalTreatmentProjectId", "Name", "Type", "Dosage", "Total", "Unit", });
     internal_static_apollo_external_treatment_medical_advice_DeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_external_treatment_medical_advice_DeleteRequest_fieldAccessorTable = new
