@@ -17,6 +17,62 @@
 		"application/json"
 	],
 	"paths": {
+		"/device-manage/bind": {
+			"post": {
+				"operationId": "DeviceService_BindDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceBindDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceBindDeviceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "绑定并激活设备",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
+		"/device-manage/clinic-list": {
+			"get": {
+				"operationId": "DeviceService_QueryClinicList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceClinicListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构列表",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/count": {
 			"get": {
 				"operationId": "DeviceService_QueryDeviceCount",
@@ -183,6 +239,39 @@
 					}
 				},
 				"summary": "通过sn码与时间标识获取时间段内服务次数",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
+		"/device-manage/unbound-list": {
+			"post": {
+				"operationId": "DeviceService_QueryUnboundDeviceList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUnboundDeviceListRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUnboundDeviceListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取未绑定的设备列表",
 				"tags": [
 					"DeviceService"
 				]
@@ -4060,6 +4149,58 @@
 			},
 			"type": "object"
 		},
+		"deviceBindDeviceRequest": {
+			"properties": {
+				"clinicCode": {
+					"title": "机构编号",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceSnCodes",
+						"type": "object"
+					},
+					"title": "设备编号-数组",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceBindDeviceResponse": {
+			"properties": {
+				"flag": {
+					"title": "绑定成功与否",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceClinicInfo": {
+			"properties": {
+				"clinicCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"clinicName": {
+					"title": "机构名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceClinicListResponse": {
+			"properties": {
+				"item": {
+					"items": {
+						"$ref": "#/definitions/deviceClinicInfo",
+						"type": "object"
+					},
+					"title": "门店信息数据",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"deviceDeactivateDeviceRequest": {
 			"properties": {
 				"sn": {
@@ -4103,6 +4244,23 @@
 				"unUseNum": {
 					"format": "int64",
 					"title": "停用数量",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeviceInfo": {
+			"properties": {
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编号",
 					"type": "string"
 				}
 			},
@@ -4361,6 +4519,20 @@
 			},
 			"type": "object"
 		},
+		"deviceDeviceServiceNumVo": {
+			"properties": {
+				"dateStr": {
+					"title": "时间 (2023-09-11)",
+					"type": "string"
+				},
+				"useNumCount": {
+					"format": "int64",
+					"title": "使用次数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"deviceDeviceServiceNumVoResponse": {
 			"properties": {
 				"dateStr": {
@@ -4370,6 +4542,15 @@
 				"useNumCount": {
 					"format": "int64",
 					"title": "使用次数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeviceSnCodes": {
+			"properties": {
+				"sn": {
+					"title": "设备编码",
 					"type": "string"
 				}
 			},
@@ -4398,6 +4579,31 @@
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUnboundDeviceListRequest": {
+			"properties": {
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUnboundDeviceListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceInfo",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
