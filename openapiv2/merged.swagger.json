@@ -3534,6 +3534,60 @@
 					"ResidentHealthRecordsUserInfoService"
 				]
 			}
+		},
+		"/v1/top_disease": {
+			"get": {
+				"operationId": "MultipleSymptomsService_GetTopDisease",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/multiple_symptomsWholeTopDisease"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取所有的一级病症",
+				"tags": [
+					"MultipleSymptomsService"
+				]
+			}
+		},
+		"/v1/top_disease/tree/{code}": {
+			"get": {
+				"operationId": "MultipleSymptomsService_GetDiseaseTree",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/multiple_symptomsDiseaseTreeResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取当前一级病症下的所有病症",
+				"tags": [
+					"MultipleSymptomsService"
+				]
+			}
 		}
 	},
 	"definitions": {
@@ -13786,6 +13840,59 @@
 						"type": "object"
 					},
 					"title": "处理后的处方列表(展示用)",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_symptomsDiseaseTreeResp": {
+			"properties": {
+				"treeCode": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_symptomsTopDisease": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"enable": {
+					"format": "int64",
+					"title": "-1不可用；1可用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"treeCode": {
+					"title": "树编码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_symptomsWholeTopDisease": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/multiple_symptomsTopDisease",
+						"type": "object"
+					},
 					"type": "array"
 				}
 			},

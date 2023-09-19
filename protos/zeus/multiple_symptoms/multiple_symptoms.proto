@@ -25,7 +25,7 @@ service MultipleSymptomsService {
 }
 
 message DiseaseTreeParam {
-  string tree_code = 1;
+  string code = 1;
 }
 
 message DiseaseTreeResp {
@@ -46,7 +46,7 @@ message DiseaseNode {
 }
 
 message WholeTopDisease {
-  repeated TopDisease item = 1;
+  repeated TopDisease items = 1;
 }
 
 message TopDisease {
