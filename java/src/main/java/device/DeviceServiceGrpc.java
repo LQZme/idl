@@ -1,0 +1,718 @@
+package device;
+
+import static io.grpc.MethodDescriptor.generateFullMethodName;
+
+/**
+ */
+@javax.annotation.Generated(
+    value = "by gRPC proto compiler (version 1.50.1)",
+    comments = "Source: device/device.proto")
+@io.grpc.stub.annotations.GrpcGenerated
+public final class DeviceServiceGrpc {
+
+  private DeviceServiceGrpc() {}
+
+  public static final String SERVICE_NAME = "device.DeviceService";
+
+  // Static method descriptors that strictly reflect the proto.
+  private static volatile io.grpc.MethodDescriptor<device.Device.DeviceInfoQueryDto,
+      device.Device.DeviceInfoListVoPageResponse> getQueryDeviceListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceList",
+      requestType = device.Device.DeviceInfoQueryDto.class,
+      responseType = device.Device.DeviceInfoListVoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.DeviceInfoQueryDto,
+      device.Device.DeviceInfoListVoPageResponse> getQueryDeviceListMethod() {
+    io.grpc.MethodDescriptor<device.Device.DeviceInfoQueryDto, device.Device.DeviceInfoListVoPageResponse> getQueryDeviceListMethod;
+    if ((getQueryDeviceListMethod = DeviceServiceGrpc.getQueryDeviceListMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getQueryDeviceListMethod = DeviceServiceGrpc.getQueryDeviceListMethod) == null) {
+          DeviceServiceGrpc.getQueryDeviceListMethod = getQueryDeviceListMethod =
+              io.grpc.MethodDescriptor.<device.Device.DeviceInfoQueryDto, device.Device.DeviceInfoListVoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceInfoQueryDto.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceInfoListVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("QueryDeviceList"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.QueryDeviceCountRequest,
+      device.Device.DeviceCountVoResponse> getQueryDeviceCountMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceCount",
+      requestType = device.Device.QueryDeviceCountRequest.class,
+      responseType = device.Device.DeviceCountVoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.QueryDeviceCountRequest,
+      device.Device.DeviceCountVoResponse> getQueryDeviceCountMethod() {
+    io.grpc.MethodDescriptor<device.Device.QueryDeviceCountRequest, device.Device.DeviceCountVoResponse> getQueryDeviceCountMethod;
+    if ((getQueryDeviceCountMethod = DeviceServiceGrpc.getQueryDeviceCountMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getQueryDeviceCountMethod = DeviceServiceGrpc.getQueryDeviceCountMethod) == null) {
+          DeviceServiceGrpc.getQueryDeviceCountMethod = getQueryDeviceCountMethod =
+              io.grpc.MethodDescriptor.<device.Device.QueryDeviceCountRequest, device.Device.DeviceCountVoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceCount"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.QueryDeviceCountRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceCountVoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("QueryDeviceCount"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceCountMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.QueryDeviceInfoRequest,
+      device.Device.DeviceInfoVoResponse> getQueryDeviceInfoBySnMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceInfoBySn",
+      requestType = device.Device.QueryDeviceInfoRequest.class,
+      responseType = device.Device.DeviceInfoVoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.QueryDeviceInfoRequest,
+      device.Device.DeviceInfoVoResponse> getQueryDeviceInfoBySnMethod() {
+    io.grpc.MethodDescriptor<device.Device.QueryDeviceInfoRequest, device.Device.DeviceInfoVoResponse> getQueryDeviceInfoBySnMethod;
+    if ((getQueryDeviceInfoBySnMethod = DeviceServiceGrpc.getQueryDeviceInfoBySnMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getQueryDeviceInfoBySnMethod = DeviceServiceGrpc.getQueryDeviceInfoBySnMethod) == null) {
+          DeviceServiceGrpc.getQueryDeviceInfoBySnMethod = getQueryDeviceInfoBySnMethod =
+              io.grpc.MethodDescriptor.<device.Device.QueryDeviceInfoRequest, device.Device.DeviceInfoVoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceInfoBySn"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.QueryDeviceInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceInfoVoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("QueryDeviceInfoBySn"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceInfoBySnMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.QueryDeviceServiceNumRequest,
+      device.Device.DeviceServiceNumVoResponse> getQueryServiceNumByTimeRangeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryServiceNumByTimeRange",
+      requestType = device.Device.QueryDeviceServiceNumRequest.class,
+      responseType = device.Device.DeviceServiceNumVoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.QueryDeviceServiceNumRequest,
+      device.Device.DeviceServiceNumVoResponse> getQueryServiceNumByTimeRangeMethod() {
+    io.grpc.MethodDescriptor<device.Device.QueryDeviceServiceNumRequest, device.Device.DeviceServiceNumVoResponse> getQueryServiceNumByTimeRangeMethod;
+    if ((getQueryServiceNumByTimeRangeMethod = DeviceServiceGrpc.getQueryServiceNumByTimeRangeMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getQueryServiceNumByTimeRangeMethod = DeviceServiceGrpc.getQueryServiceNumByTimeRangeMethod) == null) {
+          DeviceServiceGrpc.getQueryServiceNumByTimeRangeMethod = getQueryServiceNumByTimeRangeMethod =
+              io.grpc.MethodDescriptor.<device.Device.QueryDeviceServiceNumRequest, device.Device.DeviceServiceNumVoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryServiceNumByTimeRange"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.QueryDeviceServiceNumRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceServiceNumVoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("QueryServiceNumByTimeRange"))
+              .build();
+        }
+      }
+    }
+    return getQueryServiceNumByTimeRangeMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.DeviceLogQueryDtoRequest,
+      device.Device.DeviceLogVoPageResponse> getQueryDeviceLogMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceLog",
+      requestType = device.Device.DeviceLogQueryDtoRequest.class,
+      responseType = device.Device.DeviceLogVoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.DeviceLogQueryDtoRequest,
+      device.Device.DeviceLogVoPageResponse> getQueryDeviceLogMethod() {
+    io.grpc.MethodDescriptor<device.Device.DeviceLogQueryDtoRequest, device.Device.DeviceLogVoPageResponse> getQueryDeviceLogMethod;
+    if ((getQueryDeviceLogMethod = DeviceServiceGrpc.getQueryDeviceLogMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getQueryDeviceLogMethod = DeviceServiceGrpc.getQueryDeviceLogMethod) == null) {
+          DeviceServiceGrpc.getQueryDeviceLogMethod = getQueryDeviceLogMethod =
+              io.grpc.MethodDescriptor.<device.Device.DeviceLogQueryDtoRequest, device.Device.DeviceLogVoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceLog"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceLogQueryDtoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceLogVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("QueryDeviceLog"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceLogMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.DeactivateDeviceRequest,
+      device.Device.DeactivateDeviceResponse> getDeactivateDeviceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DeactivateDevice",
+      requestType = device.Device.DeactivateDeviceRequest.class,
+      responseType = device.Device.DeactivateDeviceResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.DeactivateDeviceRequest,
+      device.Device.DeactivateDeviceResponse> getDeactivateDeviceMethod() {
+    io.grpc.MethodDescriptor<device.Device.DeactivateDeviceRequest, device.Device.DeactivateDeviceResponse> getDeactivateDeviceMethod;
+    if ((getDeactivateDeviceMethod = DeviceServiceGrpc.getDeactivateDeviceMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getDeactivateDeviceMethod = DeviceServiceGrpc.getDeactivateDeviceMethod) == null) {
+          DeviceServiceGrpc.getDeactivateDeviceMethod = getDeactivateDeviceMethod =
+              io.grpc.MethodDescriptor.<device.Device.DeactivateDeviceRequest, device.Device.DeactivateDeviceResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeactivateDevice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeactivateDeviceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeactivateDeviceResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("DeactivateDevice"))
+              .build();
+        }
+      }
+    }
+    return getDeactivateDeviceMethod;
+  }
+
+  /**
+   * Creates a new async stub that supports all call types for the service
+   */
+  public static DeviceServiceStub newStub(io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<DeviceServiceStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<DeviceServiceStub>() {
+        @java.lang.Override
+        public DeviceServiceStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new DeviceServiceStub(channel, callOptions);
+        }
+      };
+    return DeviceServiceStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new blocking-style stub that supports unary and streaming output calls on the service
+   */
+  public static DeviceServiceBlockingStub newBlockingStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<DeviceServiceBlockingStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<DeviceServiceBlockingStub>() {
+        @java.lang.Override
+        public DeviceServiceBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new DeviceServiceBlockingStub(channel, callOptions);
+        }
+      };
+    return DeviceServiceBlockingStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new ListenableFuture-style stub that supports unary calls on the service
+   */
+  public static DeviceServiceFutureStub newFutureStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<DeviceServiceFutureStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<DeviceServiceFutureStub>() {
+        @java.lang.Override
+        public DeviceServiceFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new DeviceServiceFutureStub(channel, callOptions);
+        }
+      };
+    return DeviceServiceFutureStub.newStub(factory, channel);
+  }
+
+  /**
+   */
+  public static abstract class DeviceServiceImplBase implements io.grpc.BindableService {
+
+    /**
+     * <pre>
+     * 设备列表
+     * </pre>
+     */
+    public void queryDeviceList(device.Device.DeviceInfoQueryDto request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备数量统计
+     * </pre>
+     */
+    public void queryDeviceCount(device.Device.QueryDeviceCountRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceCountVoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceCountMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过SN码获取设备详情接口
+     * </pre>
+     */
+    public void queryDeviceInfoBySn(device.Device.QueryDeviceInfoRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceInfoVoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceInfoBySnMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过sn码与时间标识获取时间段内服务次数
+     * </pre>
+     */
+    public void queryServiceNumByTimeRange(device.Device.QueryDeviceServiceNumRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceServiceNumVoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryServiceNumByTimeRangeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取设备的使用情况记录信息
+     * </pre>
+     */
+    public void queryDeviceLog(device.Device.DeviceLogQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceLogVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceLogMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备停用
+     * </pre>
+     */
+    public void deactivateDevice(device.Device.DeactivateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeactivateDeviceResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeactivateDeviceMethod(), responseObserver);
+    }
+
+    @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
+      return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+          .addMethod(
+            getQueryDeviceListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.DeviceInfoQueryDto,
+                device.Device.DeviceInfoListVoPageResponse>(
+                  this, METHODID_QUERY_DEVICE_LIST)))
+          .addMethod(
+            getQueryDeviceCountMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.QueryDeviceCountRequest,
+                device.Device.DeviceCountVoResponse>(
+                  this, METHODID_QUERY_DEVICE_COUNT)))
+          .addMethod(
+            getQueryDeviceInfoBySnMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.QueryDeviceInfoRequest,
+                device.Device.DeviceInfoVoResponse>(
+                  this, METHODID_QUERY_DEVICE_INFO_BY_SN)))
+          .addMethod(
+            getQueryServiceNumByTimeRangeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.QueryDeviceServiceNumRequest,
+                device.Device.DeviceServiceNumVoResponse>(
+                  this, METHODID_QUERY_SERVICE_NUM_BY_TIME_RANGE)))
+          .addMethod(
+            getQueryDeviceLogMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.DeviceLogQueryDtoRequest,
+                device.Device.DeviceLogVoPageResponse>(
+                  this, METHODID_QUERY_DEVICE_LOG)))
+          .addMethod(
+            getDeactivateDeviceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.DeactivateDeviceRequest,
+                device.Device.DeactivateDeviceResponse>(
+                  this, METHODID_DEACTIVATE_DEVICE)))
+          .build();
+    }
+  }
+
+  /**
+   */
+  public static final class DeviceServiceStub extends io.grpc.stub.AbstractAsyncStub<DeviceServiceStub> {
+    private DeviceServiceStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected DeviceServiceStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new DeviceServiceStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 设备列表
+     * </pre>
+     */
+    public void queryDeviceList(device.Device.DeviceInfoQueryDto request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备数量统计
+     * </pre>
+     */
+    public void queryDeviceCount(device.Device.QueryDeviceCountRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceCountVoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceCountMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过SN码获取设备详情接口
+     * </pre>
+     */
+    public void queryDeviceInfoBySn(device.Device.QueryDeviceInfoRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceInfoVoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceInfoBySnMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过sn码与时间标识获取时间段内服务次数
+     * </pre>
+     */
+    public void queryServiceNumByTimeRange(device.Device.QueryDeviceServiceNumRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceServiceNumVoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryServiceNumByTimeRangeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取设备的使用情况记录信息
+     * </pre>
+     */
+    public void queryDeviceLog(device.Device.DeviceLogQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceLogVoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceLogMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备停用
+     * </pre>
+     */
+    public void deactivateDevice(device.Device.DeactivateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeactivateDeviceResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDeactivateDeviceMethod(), getCallOptions()), request, responseObserver);
+    }
+  }
+
+  /**
+   */
+  public static final class DeviceServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<DeviceServiceBlockingStub> {
+    private DeviceServiceBlockingStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected DeviceServiceBlockingStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new DeviceServiceBlockingStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 设备列表
+     * </pre>
+     */
+    public device.Device.DeviceInfoListVoPageResponse queryDeviceList(device.Device.DeviceInfoQueryDto request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 设备数量统计
+     * </pre>
+     */
+    public device.Device.DeviceCountVoResponse queryDeviceCount(device.Device.QueryDeviceCountRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceCountMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 通过SN码获取设备详情接口
+     * </pre>
+     */
+    public device.Device.DeviceInfoVoResponse queryDeviceInfoBySn(device.Device.QueryDeviceInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceInfoBySnMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 通过sn码与时间标识获取时间段内服务次数
+     * </pre>
+     */
+    public device.Device.DeviceServiceNumVoResponse queryServiceNumByTimeRange(device.Device.QueryDeviceServiceNumRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryServiceNumByTimeRangeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取设备的使用情况记录信息
+     * </pre>
+     */
+    public device.Device.DeviceLogVoPageResponse queryDeviceLog(device.Device.DeviceLogQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceLogMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 设备停用
+     * </pre>
+     */
+    public device.Device.DeactivateDeviceResponse deactivateDevice(device.Device.DeactivateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDeactivateDeviceMethod(), getCallOptions(), request);
+    }
+  }
+
+  /**
+   */
+  public static final class DeviceServiceFutureStub extends io.grpc.stub.AbstractFutureStub<DeviceServiceFutureStub> {
+    private DeviceServiceFutureStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected DeviceServiceFutureStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new DeviceServiceFutureStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 设备列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeviceInfoListVoPageResponse> queryDeviceList(
+        device.Device.DeviceInfoQueryDto request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 设备数量统计
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeviceCountVoResponse> queryDeviceCount(
+        device.Device.QueryDeviceCountRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceCountMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 通过SN码获取设备详情接口
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeviceInfoVoResponse> queryDeviceInfoBySn(
+        device.Device.QueryDeviceInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceInfoBySnMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 通过sn码与时间标识获取时间段内服务次数
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeviceServiceNumVoResponse> queryServiceNumByTimeRange(
+        device.Device.QueryDeviceServiceNumRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryServiceNumByTimeRangeMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 获取设备的使用情况记录信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeviceLogVoPageResponse> queryDeviceLog(
+        device.Device.DeviceLogQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceLogMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 设备停用
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeactivateDeviceResponse> deactivateDevice(
+        device.Device.DeactivateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDeactivateDeviceMethod(), getCallOptions()), request);
+    }
+  }
+
+  private static final int METHODID_QUERY_DEVICE_LIST = 0;
+  private static final int METHODID_QUERY_DEVICE_COUNT = 1;
+  private static final int METHODID_QUERY_DEVICE_INFO_BY_SN = 2;
+  private static final int METHODID_QUERY_SERVICE_NUM_BY_TIME_RANGE = 3;
+  private static final int METHODID_QUERY_DEVICE_LOG = 4;
+  private static final int METHODID_DEACTIVATE_DEVICE = 5;
+
+  private static final class MethodHandlers<Req, Resp> implements
+      io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ServerStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ClientStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.BidiStreamingMethod<Req, Resp> {
+    private final DeviceServiceImplBase serviceImpl;
+    private final int methodId;
+
+    MethodHandlers(DeviceServiceImplBase serviceImpl, int methodId) {
+      this.serviceImpl = serviceImpl;
+      this.methodId = methodId;
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        case METHODID_QUERY_DEVICE_LIST:
+          serviceImpl.queryDeviceList((device.Device.DeviceInfoQueryDto) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeviceInfoListVoPageResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_DEVICE_COUNT:
+          serviceImpl.queryDeviceCount((device.Device.QueryDeviceCountRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeviceCountVoResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_DEVICE_INFO_BY_SN:
+          serviceImpl.queryDeviceInfoBySn((device.Device.QueryDeviceInfoRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeviceInfoVoResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_SERVICE_NUM_BY_TIME_RANGE:
+          serviceImpl.queryServiceNumByTimeRange((device.Device.QueryDeviceServiceNumRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeviceServiceNumVoResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_DEVICE_LOG:
+          serviceImpl.queryDeviceLog((device.Device.DeviceLogQueryDtoRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeviceLogVoPageResponse>) responseObserver);
+          break;
+        case METHODID_DEACTIVATE_DEVICE:
+          serviceImpl.deactivateDevice((device.Device.DeactivateDeviceRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeactivateDeviceResponse>) responseObserver);
+          break;
+        default:
+          throw new AssertionError();
+      }
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public io.grpc.stub.StreamObserver<Req> invoke(
+        io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        default:
+          throw new AssertionError();
+      }
+    }
+  }
+
+  private static abstract class DeviceServiceBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoFileDescriptorSupplier, io.grpc.protobuf.ProtoServiceDescriptorSupplier {
+    DeviceServiceBaseDescriptorSupplier() {}
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
+      return device.Device.getDescriptor();
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.ServiceDescriptor getServiceDescriptor() {
+      return getFileDescriptor().findServiceByName("DeviceService");
+    }
+  }
+
+  private static final class DeviceServiceFileDescriptorSupplier
+      extends DeviceServiceBaseDescriptorSupplier {
+    DeviceServiceFileDescriptorSupplier() {}
+  }
+
+  private static final class DeviceServiceMethodDescriptorSupplier
+      extends DeviceServiceBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoMethodDescriptorSupplier {
+    private final String methodName;
+
+    DeviceServiceMethodDescriptorSupplier(String methodName) {
+      this.methodName = methodName;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.MethodDescriptor getMethodDescriptor() {
+      return getServiceDescriptor().findMethodByName(methodName);
+    }
+  }
+
+  private static volatile io.grpc.ServiceDescriptor serviceDescriptor;
+
+  public static io.grpc.ServiceDescriptor getServiceDescriptor() {
+    io.grpc.ServiceDescriptor result = serviceDescriptor;
+    if (result == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        result = serviceDescriptor;
+        if (result == null) {
+          serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
+              .setSchemaDescriptor(new DeviceServiceFileDescriptorSupplier())
+              .addMethod(getQueryDeviceListMethod())
+              .addMethod(getQueryDeviceCountMethod())
+              .addMethod(getQueryDeviceInfoBySnMethod())
+              .addMethod(getQueryServiceNumByTimeRangeMethod())
+              .addMethod(getQueryDeviceLogMethod())
+              .addMethod(getDeactivateDeviceMethod())
+              .build();
+        }
+      }
+    }
+    return result;
+  }
+}
