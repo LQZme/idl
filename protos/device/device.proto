@@ -7,6 +7,7 @@ option java_package = "device";
 option java_outer_classname = "Device";
 import "google/api/annotations.proto";
 
+// 设备管理
 service DeviceService {
   // 设备列表
   rpc QueryDeviceList(DeviceInfoQueryDto) returns (DeviceInfoListVoPageResponse){
@@ -52,6 +53,29 @@ service DeviceService {
       body: "*"
     };
   };
+
+  // 获取机构列表
+  rpc QueryClinicList(ClinicListRequest) returns (ClinicListResponse){
+    option (google.api.http) = {
+      get: "/device-manage/clinic-list"
+    };
+  }
+
+  // 获取未绑定的设备列表
+  rpc QueryUnboundDeviceList(UnboundDeviceListRequest) returns (UnboundDeviceListResponse){
+    option (google.api.http) = {
+      post: "/device-manage/unbound-list"
+      body: "*"
+    };
+  }
+
+  // 绑定并激活设备
+  rpc BindDevice(BindDeviceRequest) returns(BindDeviceResponse){
+    option (google.api.http) = {
+      post: "/device-manage/bind"
+      body: "*"
+    };
+  }
 }
 
 // 查询设备信息
@@ -61,7 +85,7 @@ message DeviceInfoQueryDto{
   // 设备名称
   string deviceName = 2;
   // 所属机构Id
-  int32 bindClinicId =3;
+  string bindClinicCode =3;
   // 激活状态 1：已激活 ； 2：未激活
   int32 activateStatus = 4;
   // 设备状态 （1:在线；2:离线;3:停用）
@@ -88,7 +112,7 @@ message DeviceInfoListVoResponse {
   // 设备编号
   string sn = 1;
   // 设备名称
-  string hardwareName = 2;
+  string deviceName = 2;
   // 型号
   string model = 3;
   // 设备类型
@@ -107,7 +131,7 @@ message DeviceInfoListVoResponse {
 
 message QueryDeviceCountRequest {
   // 门店机构ID。非必填
-  int32 clinicId = 1;
+  string clinicCode = 1;
 }
 
 message DeviceCountVoResponse {
@@ -157,6 +181,11 @@ message QueryDeviceServiceNumRequest {
 }
 
 message DeviceServiceNumVoResponse {
+  // 数组
+  repeated DeviceServiceNumVo item = 1;
+}
+
+message DeviceServiceNumVo {
   // 使用次数
   int64 useNumCount = 1;
   // 时间 (2023-09-11)
@@ -198,5 +227,58 @@ message DeactivateDeviceRequest {
 
 message DeactivateDeviceResponse {
   // 操作成功与否
+  bool flag = 1;
+}
+
+message ClinicListRequest {
+
+}
+
+message ClinicListResponse {
+  // 门店信息数据
+  repeated ClinicInfo item  = 1;
+}
+
+message ClinicInfo{
+  // 机构编码
+  string clinicCode = 1;
+  // 机构名称
+  string clinicName = 2;
+}
+
+message UnboundDeviceListRequest {
+  // 设备编号
+  string sn = 1;
+  // 设备名称
+  string deviceName = 2;
+}
+
+message UnboundDeviceListResponse {
+  repeated DeviceInfo items = 1;
+}
+
+message DeviceInfo{
+  // 设备编号
+  string sn = 1;
+  // 设备名称
+  string deviceName = 2;
+  // 设备型号
+  string model = 3;
+}
+
+message BindDeviceRequest {
+  // 机构编号
+  string clinicCode = 1;
+  // 设备编号-数组
+  repeated DeviceSnCodes items = 2;
+}
+
+message DeviceSnCodes {
+  // 设备编码
+  string sn = 1;
+}
+
+message BindDeviceResponse {
+  // 绑定成功与否
   bool flag = 1;
 }
