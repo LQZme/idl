@@ -34,6 +34,12 @@ type DeviceServiceClient interface {
 	QueryDeviceLog(ctx context.Context, in *DeviceLogQueryDtoRequest, opts ...grpc.CallOption) (*DeviceLogVoPageResponse, error)
 	// 设备停用
 	DeactivateDevice(ctx context.Context, in *DeactivateDeviceRequest, opts ...grpc.CallOption) (*DeactivateDeviceResponse, error)
+	// 获取机构列表
+	QueryClinicList(ctx context.Context, in *ClinicListRequest, opts ...grpc.CallOption) (*ClinicListResponse, error)
+	// 获取未绑定的设备列表
+	QueryUnboundDeviceList(ctx context.Context, in *UnboundDeviceListRequest, opts ...grpc.CallOption) (*UnboundDeviceListResponse, error)
+	// 绑定并激活设备
+	BindDevice(ctx context.Context, in *BindDeviceRequest, opts ...grpc.CallOption) (*BindDeviceResponse, error)
 }
 
 type deviceServiceClient struct {
@@ -98,6 +104,33 @@ func (c *deviceServiceClient) DeactivateDevice(ctx context.Context, in *Deactiva
 	return out, nil
 }
 
+func (c *deviceServiceClient) QueryClinicList(ctx context.Context, in *ClinicListRequest, opts ...grpc.CallOption) (*ClinicListResponse, error) {
+	out := new(ClinicListResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/QueryClinicList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *deviceServiceClient) QueryUnboundDeviceList(ctx context.Context, in *UnboundDeviceListRequest, opts ...grpc.CallOption) (*UnboundDeviceListResponse, error) {
+	out := new(UnboundDeviceListResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/QueryUnboundDeviceList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *deviceServiceClient) BindDevice(ctx context.Context, in *BindDeviceRequest, opts ...grpc.CallOption) (*BindDeviceResponse, error) {
+	out := new(BindDeviceResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/BindDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DeviceServiceServer is the server API for DeviceService service.
 // All implementations must embed UnimplementedDeviceServiceServer
 // for forward compatibility
@@ -114,6 +147,12 @@ type DeviceServiceServer interface {
 	QueryDeviceLog(context.Context, *DeviceLogQueryDtoRequest) (*DeviceLogVoPageResponse, error)
 	// 设备停用
 	DeactivateDevice(context.Context, *DeactivateDeviceRequest) (*DeactivateDeviceResponse, error)
+	// 获取机构列表
+	QueryClinicList(context.Context, *ClinicListRequest) (*ClinicListResponse, error)
+	// 获取未绑定的设备列表
+	QueryUnboundDeviceList(context.Context, *UnboundDeviceListRequest) (*UnboundDeviceListResponse, error)
+	// 绑定并激活设备
+	BindDevice(context.Context, *BindDeviceRequest) (*BindDeviceResponse, error)
 	mustEmbedUnimplementedDeviceServiceServer()
 }
 
@@ -138,6 +177,15 @@ func (UnimplementedDeviceServiceServer) QueryDeviceLog(context.Context, *DeviceL
 }
 func (UnimplementedDeviceServiceServer) DeactivateDevice(context.Context, *DeactivateDeviceRequest) (*DeactivateDeviceResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeactivateDevice not implemented")
+}
+func (UnimplementedDeviceServiceServer) QueryClinicList(context.Context, *ClinicListRequest) (*ClinicListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryClinicList not implemented")
+}
+func (UnimplementedDeviceServiceServer) QueryUnboundDeviceList(context.Context, *UnboundDeviceListRequest) (*UnboundDeviceListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryUnboundDeviceList not implemented")
+}
+func (UnimplementedDeviceServiceServer) BindDevice(context.Context, *BindDeviceRequest) (*BindDeviceResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BindDevice not implemented")
 }
 func (UnimplementedDeviceServiceServer) mustEmbedUnimplementedDeviceServiceServer() {}
 
@@ -260,6 +308,60 @@ func _DeviceService_DeactivateDevice_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DeviceService_QueryClinicList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ClinicListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).QueryClinicList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/QueryClinicList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).QueryClinicList(ctx, req.(*ClinicListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _DeviceService_QueryUnboundDeviceList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UnboundDeviceListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).QueryUnboundDeviceList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/QueryUnboundDeviceList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).QueryUnboundDeviceList(ctx, req.(*UnboundDeviceListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _DeviceService_BindDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BindDeviceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).BindDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/BindDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).BindDevice(ctx, req.(*BindDeviceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DeviceService_ServiceDesc is the grpc.ServiceDesc for DeviceService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -290,6 +392,18 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "DeactivateDevice",
 			Handler:    _DeviceService_DeactivateDevice_Handler,
+		},
+		{
+			MethodName: "QueryClinicList",
+			Handler:    _DeviceService_QueryClinicList_Handler,
+		},
+		{
+			MethodName: "QueryUnboundDeviceList",
+			Handler:    _DeviceService_QueryUnboundDeviceList_Handler,
+		},
+		{
+			MethodName: "BindDevice",
+			Handler:    _DeviceService_BindDevice_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

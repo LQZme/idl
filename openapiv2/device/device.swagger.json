@@ -16,6 +16,62 @@
     "application/json"
   ],
   "paths": {
+    "/device-manage/bind": {
+      "post": {
+        "summary": "绑定并激活设备",
+        "operationId": "DeviceService_BindDevice",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceBindDeviceResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceBindDeviceRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
+    "/device-manage/clinic-list": {
+      "get": {
+        "summary": "获取机构列表",
+        "operationId": "DeviceService_QueryClinicList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceClinicListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
     "/device-manage/count": {
       "get": {
         "summary": "设备数量统计",
@@ -36,12 +92,11 @@
         },
         "parameters": [
           {
-            "name": "clinicId",
+            "name": "clinicCode",
             "description": "门店机构ID。非必填",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           }
         ],
         "tags": [
@@ -187,6 +242,39 @@
         ]
       }
     },
+    "/device-manage/unbound-list": {
+      "post": {
+        "summary": "获取未绑定的设备列表",
+        "operationId": "DeviceService_QueryUnboundDeviceList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceUnboundDeviceListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceUnboundDeviceListRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
     "/device-manage/usage-history": {
       "post": {
         "summary": "获取设备的使用情况记录信息",
@@ -222,6 +310,58 @@
     }
   },
   "definitions": {
+    "deviceBindDeviceRequest": {
+      "type": "object",
+      "properties": {
+        "clinicCode": {
+          "type": "string",
+          "title": "机构编号"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceDeviceSnCodes"
+          },
+          "title": "设备编号-数组"
+        }
+      }
+    },
+    "deviceBindDeviceResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "绑定成功与否"
+        }
+      }
+    },
+    "deviceClinicInfo": {
+      "type": "object",
+      "properties": {
+        "clinicCode": {
+          "type": "string",
+          "title": "机构编码"
+        },
+        "clinicName": {
+          "type": "string",
+          "title": "机构名称"
+        }
+      }
+    },
+    "deviceClinicListResponse": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceClinicInfo"
+          },
+          "title": "门店信息数据"
+        }
+      }
+    },
     "deviceDeactivateDeviceRequest": {
       "type": "object",
       "properties": {
@@ -270,6 +410,23 @@
         }
       }
     },
+    "deviceDeviceInfo": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备编号"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "model": {
+          "type": "string",
+          "title": "设备型号"
+        }
+      }
+    },
     "deviceDeviceInfoListVoPageResponse": {
       "type": "object",
       "properties": {
@@ -305,7 +462,7 @@
           "type": "string",
           "title": "设备编号"
         },
-        "hardwareName": {
+        "deviceName": {
           "type": "string",
           "title": "设备名称"
         },
@@ -350,9 +507,8 @@
           "type": "string",
           "title": "设备名称"
         },
-        "bindClinicId": {
-          "type": "integer",
-          "format": "int32",
+        "bindClinicCode": {
+          "type": "string",
           "title": "所属机构Id"
         },
         "activateStatus": {
@@ -482,7 +638,7 @@
         }
       }
     },
-    "deviceDeviceServiceNumVoResponse": {
+    "deviceDeviceServiceNumVo": {
       "type": "object",
       "properties": {
         "useNumCount": {
@@ -493,6 +649,53 @@
         "dateStr": {
           "type": "string",
           "title": "时间 (2023-09-11)"
+        }
+      }
+    },
+    "deviceDeviceServiceNumVoResponse": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceDeviceServiceNumVo"
+          },
+          "title": "数组"
+        }
+      }
+    },
+    "deviceDeviceSnCodes": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备编码"
+        }
+      }
+    },
+    "deviceUnboundDeviceListRequest": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备编号"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        }
+      }
+    },
+    "deviceUnboundDeviceListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceDeviceInfo"
+          }
         }
       }
     },
