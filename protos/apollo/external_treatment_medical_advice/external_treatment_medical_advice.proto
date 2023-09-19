@@ -58,6 +58,7 @@ message ProjectMaterial {
   string type = 4; // 类型
   int64 dosage = 5; // 用量
   int64 total = 6; // 总数
+  string unit = 7; // 单位
 }
 
 message DeleteRequest {
