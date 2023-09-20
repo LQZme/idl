@@ -3366,6 +3366,39 @@
 				]
 			}
 		},
+		"/v1/region/{parentId}": {
+			"get": {
+				"operationId": "RegionService_List",
+				"parameters": [
+					{
+						"description": "父id",
+						"format": "int64",
+						"in": "path",
+						"name": "parentId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/regionListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取某级列表，parent_id为0则是省级",
+				"tags": [
+					"RegionService"
+				]
+			}
+		},
 		"/v1/resident/health/info": {
 			"post": {
 				"operationId": "ResidentHealthRecordsUserInfoService_CreateTResidentHealthRecordsUserInfo",
@@ -14360,6 +14393,53 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"regionListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/regionRegionItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"regionRegionItem": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"fullName": {
+					"title": "全称",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"itemType": {
+					"format": "int64",
+					"title": "类型, 1省级、2地市级、3区县级、4乡级",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"title": "地区item表",
 			"type": "object"
 		},
 		"rpcStatus": {
