@@ -4,35 +4,17 @@ package zeus.multiple_symptoms;
 option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/multiple_symptoms";
 option java_package = "zeus.multiple_symptoms";
 option java_outer_classname = "MultipleSymptomsOuterClass";
+import "apollo/multiple_symptoms/multiple_symptoms.proto";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
 service MultipleSymptomsService {
 
   //获取所有病症的树行结构
-  rpc GetDiseaseTree(google.protobuf.Empty) returns (DiseaseTreeResp) {
+  rpc GetDiseaseTree(google.protobuf.Empty) returns (apollo.multiple_symptoms.DiseaseTreeResp) {
     option (google.api.http) = {
       get: "/v1/symptoms/tree"
     };
   };
 
 }
-
-message DiseaseTreeResp {
-  repeated TreeNode tree = 1;
-}
-
-message TreeNode {
-  DiseaseNode node =1;
-  repeated TreeNode child =2;
-}
-
-message DiseaseNode {
-  int64 id =1;
-  int64 name =2;
-  string code =3;
-  string position = 6;
-  int64 sequence =4;
-  int64  parent_id =5;
-}
-
