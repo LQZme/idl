@@ -16,28 +16,28 @@ public final class MultipleSymptomsServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getGetDiseaseTreeMethod;
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getGetDiseaseTreeMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetDiseaseTree",
       requestType = com.google.protobuf.Empty.class,
-      responseType = zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp.class,
+      responseType = apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getGetDiseaseTreeMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getGetDiseaseTreeMethod;
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getGetDiseaseTreeMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getGetDiseaseTreeMethod;
     if ((getGetDiseaseTreeMethod = MultipleSymptomsServiceGrpc.getGetDiseaseTreeMethod) == null) {
       synchronized (MultipleSymptomsServiceGrpc.class) {
         if ((getGetDiseaseTreeMethod = MultipleSymptomsServiceGrpc.getGetDiseaseTreeMethod) == null) {
           MultipleSymptomsServiceGrpc.getGetDiseaseTreeMethod = getGetDiseaseTreeMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>newBuilder()
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDiseaseTree"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp.getDefaultInstance()))
+                  apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp.getDefaultInstance()))
               .setSchemaDescriptor(new MultipleSymptomsServiceMethodDescriptorSupplier("GetDiseaseTree"))
               .build();
         }
@@ -100,7 +100,7 @@ public final class MultipleSymptomsServiceGrpc {
      * </pre>
      */
     public void getDiseaseTree(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseTreeMethod(), responseObserver);
     }
 
@@ -111,7 +111,7 @@ public final class MultipleSymptomsServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>(
+                apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>(
                   this, METHODID_GET_DISEASE_TREE)))
           .build();
     }
@@ -137,7 +137,7 @@ public final class MultipleSymptomsServiceGrpc {
      * </pre>
      */
     public void getDiseaseTree(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDiseaseTreeMethod(), getCallOptions()), request, responseObserver);
     }
@@ -162,7 +162,7 @@ public final class MultipleSymptomsServiceGrpc {
      *获取所有病症的树行结构
      * </pre>
      */
-    public zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp getDiseaseTree(com.google.protobuf.Empty request) {
+    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp getDiseaseTree(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDiseaseTreeMethod(), getCallOptions(), request);
     }
@@ -187,7 +187,7 @@ public final class MultipleSymptomsServiceGrpc {
      *获取所有病症的树行结构
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getDiseaseTree(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp> getDiseaseTree(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDiseaseTreeMethod(), getCallOptions()), request);
@@ -215,7 +215,7 @@ public final class MultipleSymptomsServiceGrpc {
       switch (methodId) {
         case METHODID_GET_DISEASE_TREE:
           serviceImpl.getDiseaseTree((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<zeus.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>) responseObserver);
           break;
         default:
           throw new AssertionError();

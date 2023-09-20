@@ -8,6 +8,7 @@ package multiple_symptoms
 
 import (
 	context "context"
+	multiple_symptoms "gitlab.yzygs.com/physician/idl/go/apollo/multiple_symptoms"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -24,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MultipleSymptomsServiceClient interface {
 	// 获取所有病症的树行结构
-	GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DiseaseTreeResp, error)
+	GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*multiple_symptoms.DiseaseTreeResp, error)
 }
 
 type multipleSymptomsServiceClient struct {
@@ -35,8 +36,8 @@ func NewMultipleSymptomsServiceClient(cc grpc.ClientConnInterface) MultipleSympt
 	return &multipleSymptomsServiceClient{cc}
 }
 
-func (c *multipleSymptomsServiceClient) GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DiseaseTreeResp, error) {
-	out := new(DiseaseTreeResp)
+func (c *multipleSymptomsServiceClient) GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*multiple_symptoms.DiseaseTreeResp, error) {
+	out := new(multiple_symptoms.DiseaseTreeResp)
 	err := c.cc.Invoke(ctx, "/zeus.multiple_symptoms.MultipleSymptomsService/GetDiseaseTree", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -49,7 +50,7 @@ func (c *multipleSymptomsServiceClient) GetDiseaseTree(ctx context.Context, in *
 // for forward compatibility
 type MultipleSymptomsServiceServer interface {
 	// 获取所有病症的树行结构
-	GetDiseaseTree(context.Context, *emptypb.Empty) (*DiseaseTreeResp, error)
+	GetDiseaseTree(context.Context, *emptypb.Empty) (*multiple_symptoms.DiseaseTreeResp, error)
 	mustEmbedUnimplementedMultipleSymptomsServiceServer()
 }
 
@@ -57,7 +58,7 @@ type MultipleSymptomsServiceServer interface {
 type UnimplementedMultipleSymptomsServiceServer struct {
 }
 
-func (UnimplementedMultipleSymptomsServiceServer) GetDiseaseTree(context.Context, *emptypb.Empty) (*DiseaseTreeResp, error) {
+func (UnimplementedMultipleSymptomsServiceServer) GetDiseaseTree(context.Context, *emptypb.Empty) (*multiple_symptoms.DiseaseTreeResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseTree not implemented")
 }
 func (UnimplementedMultipleSymptomsServiceServer) mustEmbedUnimplementedMultipleSymptomsServiceServer() {
