@@ -14117,7 +14117,6 @@
 					"type": "string"
 				},
 				"name": {
-					"format": "int64",
 					"type": "string"
 				},
 				"parentId": {

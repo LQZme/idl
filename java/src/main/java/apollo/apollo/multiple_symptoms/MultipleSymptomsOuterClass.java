@@ -1785,10 +1785,16 @@ public final class MultipleSymptomsOuterClass {
     long getId();
 
     /**
-     * <code>int64 name = 2;</code>
+     * <code>string name = 2;</code>
      * @return The name.
      */
-    long getName();
+    java.lang.String getName();
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
 
     /**
      * <code>string code = 3;</code>
@@ -1839,6 +1845,7 @@ public final class MultipleSymptomsOuterClass {
       super(builder);
     }
     private DiseaseNode() {
+      name_ = "";
       code_ = "";
       position_ = "";
     }
@@ -1875,14 +1882,42 @@ public final class MultipleSymptomsOuterClass {
     }
 
     public static final int NAME_FIELD_NUMBER = 2;
-    private long name_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
     /**
-     * <code>int64 name = 2;</code>
+     * <code>string name = 2;</code>
      * @return The name.
      */
     @java.lang.Override
-    public long getName() {
-      return name_;
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CODE_FIELD_NUMBER = 3;
@@ -2002,8 +2037,8 @@ public final class MultipleSymptomsOuterClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (name_ != 0L) {
-        output.writeInt64(2, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, code_);
@@ -2030,9 +2065,8 @@ public final class MultipleSymptomsOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (name_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, code_);
@@ -2065,8 +2099,8 @@ public final class MultipleSymptomsOuterClass {
 
       if (getId()
           != other.getId()) return false;
-      if (getName()
-          != other.getName()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
       if (!getCode()
           .equals(other.getCode())) return false;
       if (!getPosition()
@@ -2090,8 +2124,7 @@ public final class MultipleSymptomsOuterClass {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
       hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getName());
+      hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + POSITION_FIELD_NUMBER;
@@ -2234,7 +2267,7 @@ public final class MultipleSymptomsOuterClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        name_ = 0L;
+        name_ = "";
         code_ = "";
         position_ = "";
         sequence_ = 0L;
@@ -2339,8 +2372,10 @@ public final class MultipleSymptomsOuterClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        if (other.getName() != 0L) {
-          setName(other.getName());
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
         }
         if (!other.getCode().isEmpty()) {
           code_ = other.code_;
@@ -2389,11 +2424,11 @@ public final class MultipleSymptomsOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 16: {
-                name_ = input.readInt64();
+              case 18: {
+                name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 18
               case 26: {
                 code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
@@ -2463,34 +2498,74 @@ public final class MultipleSymptomsOuterClass {
         return this;
       }
 
-      private long name_ ;
+      private java.lang.Object name_ = "";
       /**
-       * <code>int64 name = 2;</code>
+       * <code>string name = 2;</code>
        * @return The name.
        */
-      @java.lang.Override
-      public long getName() {
-        return name_;
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 name = 2;</code>
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
-      public Builder setName(long value) {
-
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         name_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 name = 2;</code>
+       * <code>string name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
+        name_ = getDefaultInstance().getName();
         bitField0_ = (bitField0_ & ~0x00000002);
-        name_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2777,10 +2852,16 @@ public final class MultipleSymptomsOuterClass {
     long getId();
 
     /**
-     * <code>int64 name = 2;</code>
+     * <code>string name = 2;</code>
      * @return The name.
      */
-    long getName();
+    java.lang.String getName();
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
 
     /**
      * <code>string code = 3;</code>
@@ -2837,6 +2918,7 @@ public final class MultipleSymptomsOuterClass {
       super(builder);
     }
     private DiseaseTree() {
+      name_ = "";
       code_ = "";
       position_ = "";
     }
@@ -2873,14 +2955,42 @@ public final class MultipleSymptomsOuterClass {
     }
 
     public static final int NAME_FIELD_NUMBER = 2;
-    private long name_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
     /**
-     * <code>int64 name = 2;</code>
+     * <code>string name = 2;</code>
      * @return The name.
      */
     @java.lang.Override
-    public long getName() {
-      return name_;
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CODE_FIELD_NUMBER = 3;
@@ -3011,8 +3121,8 @@ public final class MultipleSymptomsOuterClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (name_ != 0L) {
-        output.writeInt64(2, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, code_);
@@ -3042,9 +3152,8 @@ public final class MultipleSymptomsOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (name_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, code_);
@@ -3081,8 +3190,8 @@ public final class MultipleSymptomsOuterClass {
 
       if (getId()
           != other.getId()) return false;
-      if (getName()
-          != other.getName()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
       if (!getCode()
           .equals(other.getCode())) return false;
       if (!getPosition()
@@ -3108,8 +3217,7 @@ public final class MultipleSymptomsOuterClass {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
       hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getName());
+      hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + POSITION_FIELD_NUMBER;
@@ -3255,7 +3363,7 @@ public final class MultipleSymptomsOuterClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        name_ = 0L;
+        name_ = "";
         code_ = "";
         position_ = "";
         sequence_ = 0L;
@@ -3364,8 +3472,10 @@ public final class MultipleSymptomsOuterClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        if (other.getName() != 0L) {
-          setName(other.getName());
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
         }
         if (!other.getCode().isEmpty()) {
           code_ = other.code_;
@@ -3417,11 +3527,11 @@ public final class MultipleSymptomsOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 16: {
-                name_ = input.readInt64();
+              case 18: {
+                name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 18
               case 26: {
                 code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
@@ -3496,34 +3606,74 @@ public final class MultipleSymptomsOuterClass {
         return this;
       }
 
-      private long name_ ;
+      private java.lang.Object name_ = "";
       /**
-       * <code>int64 name = 2;</code>
+       * <code>string name = 2;</code>
        * @return The name.
        */
-      @java.lang.Override
-      public long getName() {
-        return name_;
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 name = 2;</code>
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
-      public Builder setName(long value) {
-
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         name_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 name = 2;</code>
+       * <code>string name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
+        name_ = getDefaultInstance().getName();
         bitField0_ = (bitField0_ & ~0x00000002);
-        name_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -3868,10 +4018,10 @@ public final class MultipleSymptomsOuterClass {
       "2%.apollo.multiple_symptoms.DiseaseNode\022" +
       "1\n\005child\030\002 \003(\0132\".apollo.multiple_symptom" +
       "s.TreeNode\"l\n\013DiseaseNode\022\n\n\002id\030\001 \001(\003\022\014\n" +
-      "\004name\030\002 \001(\003\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 " +
+      "\004name\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 " +
       "\001(\t\022\020\n\010sequence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003" +
       "\"|\n\013DiseaseTree\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
-      "\003\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010seq" +
+      "\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010seq" +
       "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006enable" +
       "\030\007 \001(\0032p\n\027MultipleSymptomsService\022U\n\016Get" +
       "DiseaseTree\022\026.google.protobuf.Empty\032).ap" +

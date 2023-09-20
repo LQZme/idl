@@ -25,8 +25,7 @@
           "format": "int64"
         },
         "name": {
-          "type": "string",
-          "format": "int64"
+          "type": "string"
         },
         "code": {
           "type": "string"
