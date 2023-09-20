@@ -17,15 +17,7 @@
   ],
   "paths": {},
   "definitions": {
-    "multiple_symptomsDiseaseTreeResp": {
-      "type": "object",
-      "properties": {
-        "treeCode": {
-          "type": "string"
-        }
-      }
-    },
-    "multiple_symptomsTopDisease": {
+    "multiple_symptomsDiseaseNode": {
       "type": "object",
       "properties": {
         "id": {
@@ -33,39 +25,48 @@
           "format": "int64"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         },
         "code": {
-          "type": "string",
-          "title": "编码"
+          "type": "string"
         },
-        "treeCode": {
-          "type": "string",
-          "title": "树编码"
+        "position": {
+          "type": "string"
         },
-        "enable": {
+        "sequence": {
           "type": "string",
-          "format": "int64",
-          "title": "-1不可用；1可用"
+          "format": "int64"
         },
-        "createTime": {
+        "parentId": {
           "type": "string",
-          "title": "创建时间"
-        },
-        "creator": {
-          "type": "string",
-          "title": "创建人"
+          "format": "int64"
         }
       }
     },
-    "multiple_symptomsWholeTopDisease": {
+    "multiple_symptomsDiseaseTreeResp": {
       "type": "object",
       "properties": {
-        "items": {
+        "tree": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/multiple_symptomsTopDisease"
+            "$ref": "#/definitions/multiple_symptomsTreeNode"
+          }
+        }
+      }
+    },
+    "multiple_symptomsTreeNode": {
+      "type": "object",
+      "properties": {
+        "node": {
+          "$ref": "#/definitions/multiple_symptomsDiseaseNode"
+        },
+        "child": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/multiple_symptomsTreeNode"
           }
         }
       }
