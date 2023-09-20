@@ -28,3 +28,13 @@ message DiseaseNode {
   int64 sequence =4;
   int64  parent_id =5;
 }
+
+message DiseaseTree {
+  int64 id =1;
+  int64 name =2;
+  string code =3;
+  string position = 6;
+  int64 sequence =4;
+  int64  parent_id =5;
+  int64 enable = 7;
+}
