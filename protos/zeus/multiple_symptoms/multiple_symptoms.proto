@@ -10,14 +10,17 @@ import "google/api/annotations.proto";
 service MultipleSymptomsService {
 
   //获取所有病症的树行结构
-  rpc GetDiseaseTree(google.protobuf.Empty) returns (TreeNode) {
+  rpc GetDiseaseTree(google.protobuf.Empty) returns (DiseaseTreeResp) {
     option (google.api.http) = {
-      get: "/v1/top_disease/tree/{code}"
+      get: "/v1/symptoms/tree"
     };
   };
 
 }
 
+message DiseaseTreeResp {
+  repeated TreeNode tree = 1;
+}
 
 message TreeNode {
   DiseaseNode node =1;
