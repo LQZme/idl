@@ -2766,6 +2766,1071 @@ public final class MultipleSymptomsOuterClass {
 
   }
 
+  public interface DiseaseTreeOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.multiple_symptoms.DiseaseTree)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <code>int64 name = 2;</code>
+     * @return The name.
+     */
+    long getName();
+
+    /**
+     * <code>string code = 3;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 3;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string position = 6;</code>
+     * @return The position.
+     */
+    java.lang.String getPosition();
+    /**
+     * <code>string position = 6;</code>
+     * @return The bytes for position.
+     */
+    com.google.protobuf.ByteString
+        getPositionBytes();
+
+    /**
+     * <code>int64 sequence = 4;</code>
+     * @return The sequence.
+     */
+    long getSequence();
+
+    /**
+     * <code>int64 parent_id = 5;</code>
+     * @return The parentId.
+     */
+    long getParentId();
+
+    /**
+     * <code>int64 enable = 7;</code>
+     * @return The enable.
+     */
+    long getEnable();
+  }
+  /**
+   * Protobuf type {@code apollo.multiple_symptoms.DiseaseTree}
+   */
+  public static final class DiseaseTree extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.multiple_symptoms.DiseaseTree)
+      DiseaseTreeOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DiseaseTree.newBuilder() to construct.
+    private DiseaseTree(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DiseaseTree() {
+      code_ = "";
+      position_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DiseaseTree();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_DiseaseTree_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    private long name_ = 0L;
+    /**
+     * <code>int64 name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public long getName() {
+      return name_;
+    }
+
+    public static final int CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 3;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 3;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int POSITION_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object position_ = "";
+    /**
+     * <code>string position = 6;</code>
+     * @return The position.
+     */
+    @java.lang.Override
+    public java.lang.String getPosition() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        position_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string position = 6;</code>
+     * @return The bytes for position.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionBytes() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        position_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SEQUENCE_FIELD_NUMBER = 4;
+    private long sequence_ = 0L;
+    /**
+     * <code>int64 sequence = 4;</code>
+     * @return The sequence.
+     */
+    @java.lang.Override
+    public long getSequence() {
+      return sequence_;
+    }
+
+    public static final int PARENT_ID_FIELD_NUMBER = 5;
+    private long parentId_ = 0L;
+    /**
+     * <code>int64 parent_id = 5;</code>
+     * @return The parentId.
+     */
+    @java.lang.Override
+    public long getParentId() {
+      return parentId_;
+    }
+
+    public static final int ENABLE_FIELD_NUMBER = 7;
+    private long enable_ = 0L;
+    /**
+     * <code>int64 enable = 7;</code>
+     * @return The enable.
+     */
+    @java.lang.Override
+    public long getEnable() {
+      return enable_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (name_ != 0L) {
+        output.writeInt64(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, code_);
+      }
+      if (sequence_ != 0L) {
+        output.writeInt64(4, sequence_);
+      }
+      if (parentId_ != 0L) {
+        output.writeInt64(5, parentId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, position_);
+      }
+      if (enable_ != 0L) {
+        output.writeInt64(7, enable_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (name_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, code_);
+      }
+      if (sequence_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, sequence_);
+      }
+      if (parentId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, parentId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, position_);
+      }
+      if (enable_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, enable_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree)) {
+        return super.equals(obj);
+      }
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree other = (apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (getName()
+          != other.getName()) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getPosition()
+          .equals(other.getPosition())) return false;
+      if (getSequence()
+          != other.getSequence()) return false;
+      if (getParentId()
+          != other.getParentId()) return false;
+      if (getEnable()
+          != other.getEnable()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getName());
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + getPosition().hashCode();
+      hash = (37 * hash) + SEQUENCE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSequence());
+      hash = (37 * hash) + PARENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getParentId());
+      hash = (37 * hash) + ENABLE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getEnable());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.multiple_symptoms.DiseaseTree}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.multiple_symptoms.DiseaseTree)
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_DiseaseTree_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree.Builder.class);
+      }
+
+      // Construct using apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        name_ = 0L;
+        code_ = "";
+        position_ = "";
+        sequence_ = 0L;
+        parentId_ = 0L;
+        enable_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree getDefaultInstanceForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree build() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree buildPartial() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree result = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.position_ = position_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.sequence_ = sequence_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.parentId_ = parentId_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.enable_ = enable_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree) {
+          return mergeFrom((apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree other) {
+        if (other == apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (other.getName() != 0L) {
+          setName(other.getName());
+        }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getPosition().isEmpty()) {
+          position_ = other.position_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getSequence() != 0L) {
+          setSequence(other.getSequence());
+        }
+        if (other.getParentId() != 0L) {
+          setParentId(other.getParentId());
+        }
+        if (other.getEnable() != 0L) {
+          setEnable(other.getEnable());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                name_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                sequence_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 32
+              case 40: {
+                parentId_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 40
+              case 50: {
+                position_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 50
+              case 56: {
+                enable_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long name_ ;
+      /**
+       * <code>int64 name = 2;</code>
+       * @return The name.
+       */
+      @java.lang.Override
+      public long getName() {
+        return name_;
+      }
+      /**
+       * <code>int64 name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(long value) {
+
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        name_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 3;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 3;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 3;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 3;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object position_ = "";
+      /**
+       * <code>string position = 6;</code>
+       * @return The position.
+       */
+      public java.lang.String getPosition() {
+        java.lang.Object ref = position_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          position_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string position = 6;</code>
+       * @return The bytes for position.
+       */
+      public com.google.protobuf.ByteString
+          getPositionBytes() {
+        java.lang.Object ref = position_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          position_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string position = 6;</code>
+       * @param value The position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPosition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        position_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string position = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPosition() {
+        position_ = getDefaultInstance().getPosition();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string position = 6;</code>
+       * @param value The bytes for position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        position_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long sequence_ ;
+      /**
+       * <code>int64 sequence = 4;</code>
+       * @return The sequence.
+       */
+      @java.lang.Override
+      public long getSequence() {
+        return sequence_;
+      }
+      /**
+       * <code>int64 sequence = 4;</code>
+       * @param value The sequence to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSequence(long value) {
+
+        sequence_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 sequence = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSequence() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        sequence_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long parentId_ ;
+      /**
+       * <code>int64 parent_id = 5;</code>
+       * @return The parentId.
+       */
+      @java.lang.Override
+      public long getParentId() {
+        return parentId_;
+      }
+      /**
+       * <code>int64 parent_id = 5;</code>
+       * @param value The parentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParentId(long value) {
+
+        parentId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 parent_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParentId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        parentId_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long enable_ ;
+      /**
+       * <code>int64 enable = 7;</code>
+       * @return The enable.
+       */
+      @java.lang.Override
+      public long getEnable() {
+        return enable_;
+      }
+      /**
+       * <code>int64 enable = 7;</code>
+       * @param value The enable to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEnable(long value) {
+
+        enable_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 enable = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnable() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        enable_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.multiple_symptoms.DiseaseTree)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.multiple_symptoms.DiseaseTree)
+    private static final apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree();
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DiseaseTree>
+        PARSER = new com.google.protobuf.AbstractParser<DiseaseTree>() {
+      @java.lang.Override
+      public DiseaseTree parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DiseaseTree> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DiseaseTree> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTree getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_multiple_symptoms_DiseaseTreeResp_descriptor;
   private static final 
@@ -2781,6 +3846,11 @@ public final class MultipleSymptomsOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_multiple_symptoms_DiseaseNode_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_multiple_symptoms_DiseaseTree_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2800,12 +3870,16 @@ public final class MultipleSymptomsOuterClass {
       "s.TreeNode\"l\n\013DiseaseNode\022\n\n\002id\030\001 \001(\003\022\014\n" +
       "\004name\030\002 \001(\003\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 " +
       "\001(\t\022\020\n\010sequence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003" +
-      "2p\n\027MultipleSymptomsService\022U\n\016GetDiseas" +
-      "eTree\022\026.google.protobuf.Empty\032).apollo.m" +
-      "ultiple_symptoms.DiseaseTreeResp\"\000Br\n\030ap" +
-      "ollo.multiple_symptomsB\032MultipleSymptoms" +
-      "OuterClassZ:gitlab.yzygs.com/physician/i" +
-      "dl/go/apollo/multiple_symptomsb\006proto3"
+      "\"|\n\013DiseaseTree\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
+      "\003\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010seq" +
+      "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006enable" +
+      "\030\007 \001(\0032p\n\027MultipleSymptomsService\022U\n\016Get" +
+      "DiseaseTree\022\026.google.protobuf.Empty\032).ap" +
+      "ollo.multiple_symptoms.DiseaseTreeResp\"\000" +
+      "Br\n\030apollo.multiple_symptomsB\032MultipleSy" +
+      "mptomsOuterClassZ:gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/multiple_symptomsb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2830,6 +3904,12 @@ public final class MultipleSymptomsOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_multiple_symptoms_DiseaseNode_descriptor,
         new java.lang.String[] { "Id", "Name", "Code", "Position", "Sequence", "ParentId", });
+    internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_apollo_multiple_symptoms_DiseaseTree_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor,
+        new java.lang.String[] { "Id", "Name", "Code", "Position", "Sequence", "ParentId", "Enable", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 
