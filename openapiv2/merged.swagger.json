@@ -14219,8 +14219,18 @@
 					"title": "市",
 					"type": "string"
 				},
+				"cityId": {
+					"format": "int64",
+					"title": "市id",
+					"type": "string"
+				},
 				"county": {
 					"title": "县",
+					"type": "string"
+				},
+				"countyId": {
+					"format": "int64",
+					"title": "县id",
 					"type": "string"
 				},
 				"createTime": {
@@ -14254,6 +14264,11 @@
 				},
 				"province": {
 					"title": "省",
+					"type": "string"
+				},
+				"provinceId": {
+					"format": "int64",
+					"title": "省id",
 					"type": "string"
 				}
 			},
