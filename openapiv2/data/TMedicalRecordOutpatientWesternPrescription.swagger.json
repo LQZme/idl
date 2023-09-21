@@ -459,6 +459,14 @@
           "type": "number",
           "format": "double",
           "title": "处方药品金额"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

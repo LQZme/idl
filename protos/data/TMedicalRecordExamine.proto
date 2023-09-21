@@ -127,6 +127,10 @@ message TMedicalRecordExamine {
   string reportDoctorName = 43;
   //审核医师签名
   string examineDoctorName = 44;
+  //创建时间
+  string createTime = 45;
+  //更新时间
+  string updateTime = 46;
 }
 
 

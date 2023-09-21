@@ -119,6 +119,10 @@ func (m *TMedicalRecordOutpatientWesternPrescription) validate(all bool) error {
 
 	// no validation rules for PrescriptionDrugsAmount
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientWesternPrescriptionMultiError(errors)
 	}

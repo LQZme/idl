@@ -143,6 +143,10 @@ func (m *TResidentHealthRecordsUserInfo) validate(all bool) error {
 
 	// no validation rules for LivestockCode
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TResidentHealthRecordsUserInfoMultiError(errors)
 	}

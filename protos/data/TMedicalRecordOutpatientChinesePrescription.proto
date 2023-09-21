@@ -115,6 +115,10 @@ message TMedicalRecordOutpatientChinesePrescription {
   double prescriptionDrugsAmount = 37;
   //中药饮片处方
   string tmcDecoctionPrescription = 38;
+  //创建时间
+  string createTime = 39;
+  //更新时间
+  string updateTime = 40;
 }
 
 

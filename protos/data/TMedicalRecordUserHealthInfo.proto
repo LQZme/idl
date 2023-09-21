@@ -69,6 +69,10 @@ message TMedicalRecordUserHealthInfo {
   string menstruationHistory = 14;
   //家族史
   string familyHistory = 15;
+  //创建时间
+  string createTime = 16;
+  //更新时间
+  string updateTime = 17;
 }
 
 message GetTMedicalRecordUserHealthInfoRequest {

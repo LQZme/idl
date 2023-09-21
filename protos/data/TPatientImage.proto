@@ -1,0 +1,97 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "PatientImage";
+import "google/api/annotations.proto";
+
+//三方舌面仪算法结果数据
+service PatientImageService {
+  //通过主键id三方舌面仪算法结果数据
+  rpc GetTPatientImage(GetTPatientImageRequest) returns (TPatientImage) {
+    option (google.api.http) = {
+      get: "/v1/patient/image/{id}"
+    };
+  };
+  //添加三方舌面仪算法结果数据
+  rpc CreateTPatientImage(TPatientImage) returns (CreateTPatientImageResponse) {
+    option (google.api.http) = {
+      post: "/v1/patient/image/info"
+      body: "*"
+    };
+  };
+  //分页时间维度查询三方舌面仪算法结果数据
+  rpc QueryTPatientImage(QueryTPatientImageRequest) returns (ListPatientImageResponse) {
+    option (google.api.http) = {
+      post: "/v1/patient/image/list"
+      body: "*"
+    };
+  };
+  //订阅三方数据服务
+  rpc subPatientImage (patientImageSubRequest) returns (stream patientImageSubResponse) {};
+}
+
+message TPatientImage {
+  //患者图片 id
+  int64 id = 1;
+  //患者手机号
+  string mobile = 2;
+  //设备编号
+  string hardwareNum = 3;
+  //医生手机号
+  string doctorMobile = 4;
+  //三方结果集json
+  string dataJson = 5;
+  //系统创建时间 非采集时间 不用传
+  string createTime = 6;
+}
+
+
+message GetTPatientImageRequest {
+  //主键id
+  int64 id = 1;
+}
+
+message patientImageSubRequest {
+  string requestId = 1;
+}
+
+message patientImageSubResponse{
+  string data = 1;
+}
+
+message CreateTPatientImageResponse {
+  //创建结果
+  int32 result = 1;
+}
+
+
+
+message QueryTPatientImageRequest {
+  //主键
+  int64 id = 1;
+  //病人手机号
+  string mobile = 2;
+  //设备编号
+  string hardwareNum = 3;
+  //医生手机号
+  string doctorMobile = 4;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 5;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 6;
+  //页数
+  int32 pageNum = 7;
+  //条数
+  int32 pageSize =8;
+}
+
+
+message ListPatientImageResponse {
+  //list
+  repeated TPatientImage items = 1;
+
+  int64 count = 2;
+}

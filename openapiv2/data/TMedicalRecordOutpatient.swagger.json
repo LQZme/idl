@@ -657,6 +657,14 @@
         "phone": {
           "type": "string",
           "title": "手机号"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

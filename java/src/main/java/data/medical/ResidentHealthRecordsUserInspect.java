@@ -3157,6 +3157,46 @@ public final class ResidentHealthRecordsUserInspect {
      */
     com.google.protobuf.ByteString
         getSuggestedVaccinationNameCodeBytes();
+
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 172;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 172;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 173;</code>
+     * @return The updateTime.
+     */
+    java.lang.String getUpdateTime();
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 173;</code>
+     * @return The bytes for updateTime.
+     */
+    com.google.protobuf.ByteString
+        getUpdateTimeBytes();
   }
   /**
    * Protobuf type {@code data.medical.TResidentHealthRecordsUserInspect}
@@ -3314,6 +3354,8 @@ public final class ResidentHealthRecordsUserInspect {
       riskFactorControlCode_ = "";
       targetWeight_ = "";
       suggestedVaccinationNameCode_ = "";
+      createTime_ = "";
+      updateTime_ = "";
     }
 
     @java.lang.Override
@@ -10477,6 +10519,100 @@ public final class ResidentHealthRecordsUserInspect {
       }
     }
 
+    public static final int CREATETIME_FIELD_NUMBER = 172;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 172;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 172;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATETIME_FIELD_NUMBER = 173;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updateTime_ = "";
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 173;</code>
+     * @return The updateTime.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdateTime() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updateTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 173;</code>
+     * @return The bytes for updateTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdateTimeBytes() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updateTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11003,6 +11139,12 @@ public final class ResidentHealthRecordsUserInspect {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(suggestedVaccinationNameCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 171, suggestedVaccinationNameCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 172, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 173, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11554,6 +11696,12 @@ public final class ResidentHealthRecordsUserInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(suggestedVaccinationNameCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(171, suggestedVaccinationNameCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(172, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(173, updateTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -11911,6 +12059,10 @@ public final class ResidentHealthRecordsUserInspect {
           .equals(other.getTargetWeight())) return false;
       if (!getSuggestedVaccinationNameCode()
           .equals(other.getSuggestedVaccinationNameCode())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (!getUpdateTime()
+          .equals(other.getUpdateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12265,6 +12417,10 @@ public final class ResidentHealthRecordsUserInspect {
       hash = (53 * hash) + getTargetWeight().hashCode();
       hash = (37 * hash) + SUGGESTEDVACCINATIONNAMECODE_FIELD_NUMBER;
       hash = (53 * hash) + getSuggestedVaccinationNameCode().hashCode();
+      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12572,6 +12728,8 @@ public final class ResidentHealthRecordsUserInspect {
         riskFactorControlCode_ = "";
         targetWeight_ = "";
         suggestedVaccinationNameCode_ = "";
+        createTime_ = "";
+        updateTime_ = "";
         return this;
       }
 
@@ -13142,6 +13300,12 @@ public final class ResidentHealthRecordsUserInspect {
         }
         if (((from_bitField5_ & 0x00000400) != 0)) {
           result.suggestedVaccinationNameCode_ = suggestedVaccinationNameCode_;
+        }
+        if (((from_bitField5_ & 0x00000800) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField5_ & 0x00001000) != 0)) {
+          result.updateTime_ = updateTime_;
         }
       }
 
@@ -13986,6 +14150,16 @@ public final class ResidentHealthRecordsUserInspect {
         if (!other.getSuggestedVaccinationNameCode().isEmpty()) {
           suggestedVaccinationNameCode_ = other.suggestedVaccinationNameCode_;
           bitField5_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField5_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getUpdateTime().isEmpty()) {
+          updateTime_ = other.updateTime_;
+          bitField5_ |= 0x00001000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -14869,6 +15043,16 @@ public final class ResidentHealthRecordsUserInspect {
                 bitField5_ |= 0x00000400;
                 break;
               } // case 1370
+              case 1378: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField5_ |= 0x00000800;
+                break;
+              } // case 1378
+              case 1386: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField5_ |= 0x00001000;
+                break;
+              } // case 1386
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -29275,6 +29459,190 @@ public final class ResidentHealthRecordsUserInspect {
         checkByteStringIsUtf8(value);
         suggestedVaccinationNameCode_ = value;
         bitField5_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 172;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 172;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 172;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField5_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 172;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField5_ = (bitField5_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 172;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField5_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updateTime_ = "";
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 173;</code>
+       * @return The updateTime.
+       */
+      public java.lang.String getUpdateTime() {
+        java.lang.Object ref = updateTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updateTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 173;</code>
+       * @return The bytes for updateTime.
+       */
+      public com.google.protobuf.ByteString
+          getUpdateTimeBytes() {
+        java.lang.Object ref = updateTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updateTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 173;</code>
+       * @param value The updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updateTime_ = value;
+        bitField5_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 173;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdateTime() {
+        updateTime_ = getDefaultInstance().getUpdateTime();
+        bitField5_ = (bitField5_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 173;</code>
+       * @param value The bytes for updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updateTime_ = value;
+        bitField5_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -91441,7 +91809,7 @@ public final class ResidentHealthRecordsUserInspect {
     java.lang.String[] descriptorData = {
       "\n,data/TResidentHealthRecordsUserInspect" +
       ".proto\022\014data.medical\032\034google/api/annotat" +
-      "ions.proto\"\274&\n!TResidentHealthRecordsUse" +
+      "ions.proto\"\346&\n!TResidentHealthRecordsUse" +
       "rInspect\022\n\n\002id\030\001 \001(\003\022\022\n\nhealthCode\030\002 \001(\t" +
       "\022\021\n\tinspectId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t\022\027\n" +
       "\017responsibleName\030\005 \001(\t\022\023\n\013inspectDate\030\006 " +
@@ -91564,289 +91932,290 @@ public final class ResidentHealthRecordsUserInspect {
       "ateDesc\030\247\001 \001(\t\022\033\n\022healthGuidanceCode\030\250\001 " +
       "\001(\t\022\036\n\025riskFactorControlCode\030\251\001 \001(\t\022\025\n\014t" +
       "argetWeight\030\252\001 \001(\t\022%\n\034suggestedVaccinati" +
-      "onNameCode\030\253\001 \001(\t\"9\n+GetTResidentHealthR" +
-      "ecordsUserInspectRequest\022\n\n\002id\030\001 \001(\003\"\274&\n" +
-      ".CreateTResidentHealthRecordsUserInspect" +
-      "Request\022\022\n\nhealthCode\030\001 \001(\t\022\021\n\tinspectId" +
-      "\030\002 \001(\t\022\020\n\010userName\030\003 \001(\t\022\027\n\017responsibleN" +
-      "ame\030\004 \001(\t\022\023\n\013inspectDate\030\005 \001(\t\022\023\n\013sympto" +
-      "mCode\030\006 \001(\t\022\023\n\013symptomName\030\007 \001(\t\022\023\n\013temp" +
-      "erature\030\010 \001(\t\022\026\n\016pulseFrequency\030\t \001(\t\022\034\n" +
-      "\024respiratoryFrequency\030\n \001(\t\022 \n\030leftContr" +
-      "actionFrequency\030\013 \001(\t\022\036\n\026leftDiastolicFr" +
-      "equency\030\014 \001(\t\022!\n\031rightContractionFrequen" +
-      "cy\030\r \001(\t\022\037\n\027rightDiastolicFrequency\030\016 \001(" +
-      "\t\022\016\n\006height\030\017 \001(\t\022\016\n\006weight\030\020 \001(\t\022\021\n\twai" +
-      "stline\030\021 \001(\t\022\031\n\021constitutionIndex\030\022 \001(\t\022" +
-      "!\n\031oldPeopleHealthStatusCode\030\023 \001(\t\022\035\n\025ol" +
-      "dPeopleSelfCareCode\030\024 \001(\t\022$\n\034oldPeopleCo" +
-      "gnitiveResultCode\030\025 \001(\t\022\037\n\027oldPeopleCogn" +
-      "itiveScore\030\026 \001(\t\022\"\n\032oldPeopleEmotionResu" +
-      "ltCode\030\027 \001(\t\022\037\n\027oldPeopleDepressedScore\030" +
-      "\030 \001(\t\022\027\n\017motionFrequency\030\031 \001(\t\022\022\n\nmotion" +
-      "Time\030\032 \001(\t\022\024\n\014exerciseTime\030\033 \001(\t\022\024\n\014mode" +
-      "OfMotion\030\034 \001(\t\022\030\n\020dietaryHabitCode\030\035 \001(\t" +
-      "\022\031\n\021smokingStatusCode\030\036 \001(\t\022\025\n\rsmokingVo" +
-      "lume\030\037 \001(\t\022\022\n\nsmokingAge\030  \001(\t\022\026\n\016quitSm" +
-      "okingAge\030! \001(\t\022\035\n\025drinkingFrequencyCode\030" +
-      "\" \001(\t\022\026\n\016drinkingVolume\030# \001(\t\022\026\n\016isStopD" +
-      "rinking\030$ \001(\005\022\027\n\017stopDrinkingAge\030% \001(\t\022\023" +
-      "\n\013drinkingAge\030& \001(\t\022\025\n\risDrunkenness\030\' \001" +
-      "(\005\022\033\n\023typesOfDrinkingCode\030( \001(\t\022\036\n\026isOcc" +
-      "upationalExposure\030) \001(\005\022\037\n\027hazardousOccu" +
-      "pationDesc\030* \001(\t\022#\n\033hazardousOccupationD" +
-      "uration\030+ \001(\t\022\037\n\027hazardousOccupationCode" +
-      "\030, \001(\t\022\037\n\027hazardousOccupationName\030- \001(\t\022" +
-      "\034\n\024isProtectiveMeasures\030. \001(\005\022\034\n\024lipInsp" +
-      "ectResultCode\030/ \001(\t\022\021\n\ttoothCode\0300 \001(\t\022\021" +
-      "\n\ttoothDesc\0301 \001(\t\022\031\n\021throatInspectCode\0302" +
-      " \001(\t\022\017\n\007leftEye\0303 \001(\t\022\020\n\010rightEye\0304 \001(\t\022" +
-      "\026\n\016leftCorrectEye\0305 \001(\t\022\027\n\017rightCorrectE" +
-      "ye\0306 \001(\t\022 \n\030hearingInspectResultCode\0307 \001" +
-      "(\t\022\030\n\020motionStatusCode\0308 \001(\t\022\037\n\027fundusIn" +
-      "spectIsAbnormal\0309 \001(\005\022\031\n\021fundusInspectDe" +
-      "sc\030: \001(\t\022\027\n\017skinInspectCode\030; \001(\t\022\031\n\021scl" +
-      "eraInspectCode\030< \001(\t\022\034\n\024lymphNodeInspect" +
-      "Code\030= \001(\t\022\025\n\risBarrelChest\030> \001(\005\022\037\n\027isP" +
-      "ulmonaryBreathSounds\030? \001(\005\022!\n\031pulmonaryB" +
-      "reathSoundsDesc\030@ \001(\t\022\022\n\nisLungRale\030A \001(" +
-      "\005\022\024\n\014lungRaleDesc\030B \001(\t\022\021\n\theartRate\030C \001" +
-      "(\t\022\025\n\rheartRateCode\030D \001(\t\022\027\n\017isCardiacMu" +
-      "rmur\030E \001(\005\022\031\n\021cardiacMurmurDesc\030F \001(\t\022\035\n" +
-      "\025isAbdominalTenderness\030G \001(\005\022\037\n\027abdomina" +
-      "lTendernessDesc\030H \001(\t\022\027\n\017isAbdominalMass" +
-      "\030I \001(\005\022\031\n\021abdominalMassDesc\030J \001(\t\022\026\n\016isH" +
-      "epatomegaly\030K \001(\005\022\030\n\020hepatomegalyDesc\030L " +
-      "\001(\t\022\026\n\016isSplenomegaly\030M \001(\005\022\030\n\020splenomeg" +
-      "alyDesc\030N \001(\t\022#\n\033isAbdominalMobilityDull" +
-      "ness\030O \001(\005\022%\n\035abdominalMobilityDullnessD" +
-      "esc\030P \001(\t\022#\n\033edemaOfLowerExtremitiesCode" +
-      "\030Q \001(\t\022(\n dorsalisPedisArteryPulsationCo" +
-      "de\030R \001(\t\022\027\n\017anusInspectCode\030S \001(\t\022\031\n\021bre" +
-      "astInspectCode\030T \001(\t\022\034\n\024isVulvaAbnormali" +
-      "ties\030U \001(\005\022\036\n\026vulvaAbnormalitiesDesc\030V \001" +
-      "(\t\022\036\n\026isVaginalAbnormalities\030W \001(\005\022 \n\030va" +
-      "ginalAbnormalitiesDesc\030X \001(\t\022\037\n\027isCervic" +
-      "alAbnormalities\030Y \001(\005\022!\n\031cervicalAbnorma" +
-      "litiesDesc\030Z \001(\t\022\035\n\025isAbnormalUterineBod" +
-      "y\030[ \001(\005\022\037\n\027abnormalUterineBodyDesc\030\\ \001(\t" +
-      "\022\037\n\027isAttachmentAbnormality\030] \001(\005\022!\n\031att" +
-      "achmentAbnormalityDesc\030^ \001(\t\022\023\n\013otherRes" +
-      "ult\030_ \001(\t\022\022\n\nhemoglobin\030` \001(\t\022\021\n\tbloodCe" +
-      "ll\030a \001(\t\022\020\n\010platelet\030b \001(\t\022!\n\031urinaryPro" +
-      "teinInspectCode\030c \001(\t\022\035\n\025urinaryProteinI" +
-      "nspect\030d \001(\t\022\032\n\022glucoseInspectCode\030e \001(\t" +
-      "\022\026\n\016glucoseInspect\030f \001(\t\022\031\n\021ketoneInspec" +
-      "tCode\030g \001(\t\022\036\n\026urinaryOccultBloodCode\030h " +
-      "\001(\t\022\027\n\017specificGravity\030i \001(\t\022\017\n\007urinePh\030" +
-      "j \001(\t\022\033\n\023urinaryMicroalbumin\030k \001(\t\022\026\n\016fa" +
-      "stingGlucose\030l \001(\t\022 \n\030postprandialGlucos" +
-      "eValue\030m \001(\t\022\033\n\023isElectrocardiogram\030n \001(" +
-      "\005\022\035\n\025electrocardiogramDesc\030o \001(\t\022\032\n\022isFe" +
-      "calOccultBlood\030p \001(\005\022#\n\033glycosylatedHemo" +
-      "globinValue\030q \001(\t\022\020\n\010hdagCode\030r \001(\t\022\021\n\th" +
-      "dagECode\030s \001(\t\022\"\n\032hepatitisVirusAntibody" +
-      "Code\030t \001(\t\022#\n\033hepatitisVirusEAntibodyCod" +
-      "e\030u \001(\t\022&\n\036hepatitisVirusCoreAntibodyCod" +
-      "e\030v \001(\t\022%\n\035serumAlanineTransaminaseValue" +
-      "\030w \001(\t\0220\n(serumGlutamicOxaloaceticRansam" +
-      "inaseValue\030x \001(\t\022\017\n\007albumin\030y \001(\t\022\026\n\016tot" +
-      "alBilirubin\030z \001(\t\022\036\n\026comprehensiveBiliru" +
-      "bin\030{ \001(\t\022\027\n\017bloodCreatinine\030| \001(\t\022\'\n\037bl" +
-      "oodUreaNitrogenDetectionValue\030} \001(\t\022#\n\033b" +
-      "loodPotassiumConcentration\030~ \001(\t\022 \n\030bloo" +
-      "dSodiumConcentration\030\177 \001(\t\022\031\n\020totalChole" +
-      "sterol\030\200\001 \001(\t\022\025\n\014triglyceride\030\201\001 \001(\t\022.\n%" +
-      "serumLowDensityLipoproteinCholesterol\030\202\001" +
-      " \001(\t\0220\n\'serumHeighDensityLipoproteinChol" +
-      "esterol\030\203\001 \001(\t\0222\n)carcinoembryonicAntige" +
-      "nConcentrationValue\030\204\001 \001(\t\022\034\n\023isChestXPh" +
-      "otography\030\205\001 \001(\005\022\036\n\025chestXPhotographyDes" +
-      "c\030\206\001 \001(\t\022!\n\030isBUltrasoundExamination\030\207\001 " +
-      "\001(\005\022#\n\032bUltrasoundExaminationDesc\030\210\001 \001(\t" +
-      "\022\030\n\017isCervicalSmear\030\211\001 \001(\005\022\032\n\021cervicalSm" +
-      "earDesc\030\212\001 \001(\t\022\"\n\031otherAuxiliaryExaminat" +
-      "ion\030\213\001 \001(\t\022*\n!tmcConstitutionClassificat" +
-      "ionCode\030\214\001 \001(\t\022\032\n\021healthProblemCode\030\215\001 \001" +
-      "(\t\0220\n\'tmcConstitutionClassificationResul" +
-      "tCode\030\216\001 \001(\t\022\031\n\020hospitalizedDate\030\217\001 \001(\t\022" +
-      "\034\n\023hospitalizedContent\030\220\001 \001(\t\022\026\n\rdischar" +
-      "geDate\030\221\001 \001(\t\022%\n\034otherMedicalOrganizatio" +
-      "nCode\030\222\001 \001(\t\022\035\n\024otherInpatientNumber\030\223\001 " +
-      "\001(\005\022%\n\034otherFamilyBedFacilitiesName\030\224\001 \001" +
-      "(\t\022\035\n\024otherFamilyBedNumber\030\225\001 \001(\005\022\026\n\rfam" +
-      "ilyBedDate\030\226\001 \001(\t\022\031\n\020familyBedContent\030\227\001" +
-      " \001(\t\022\033\n\022familyBedLeaveDate\030\230\001 \001(\t\022\020\n\007tcm" +
-      "Code\030\231\001 \001(\t\022\021\n\010drugName\030\232\001 \001(\t\022\034\n\023drugDo" +
-      "sageFrequency\030\233\001 \001(\t\022\027\n\016drugDosageUnit\030\234" +
-      "\001 \001(\t\022\030\n\017drugDosageCount\030\235\001 \001(\t\022\030\n\017drugD" +
-      "osageTotal\030\236\001 \001(\t\022\030\n\017drugChannelCode\030\237\001 " +
-      "\001(\t\022!\n\030medicationComplianceCode\030\240\001 \001(\t\022\030" +
-      "\n\017vaccineNameCode\030\241\001 \001(\t\022\033\n\022vaccineBatch" +
-      "Number\030\242\001 \001(\t\022\024\n\013vaccineDate\030\243\001 \001(\t\022\033\n\022v" +
-      "accineCompanyName\030\244\001 \001(\t\022\031\n\020isHealthEval" +
-      "uate\030\245\001 \001(\005\022\033\n\022healthEvaluateDesc\030\246\001 \001(\t" +
-      "\022\033\n\022healthGuidanceCode\030\247\001 \001(\t\022\036\n\025riskFac" +
-      "torControlCode\030\250\001 \001(\t\022\025\n\014targetWeight\030\251\001" +
-      " \001(\t\022%\n\034suggestedVaccinationNameCode\030\252\001 " +
-      "\001(\t\"A\n/CreateTResidentHealthRecordsUserI" +
-      "nspectResponse\022\016\n\006result\030\001 \001(\005\"\311&\n.Updat" +
-      "eTResidentHealthRecordsUserInspectReques" +
-      "t\022\n\n\002id\030\001 \001(\003\022\022\n\nhealthCode\030\002 \001(\t\022\021\n\tins" +
-      "pectId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t\022\027\n\017respon" +
-      "sibleName\030\005 \001(\t\022\023\n\013inspectDate\030\006 \001(\t\022\023\n\013" +
-      "symptomCode\030\007 \001(\t\022\023\n\013symptomName\030\010 \001(\t\022\023" +
-      "\n\013temperature\030\t \001(\t\022\026\n\016pulseFrequency\030\n " +
-      "\001(\t\022\034\n\024respiratoryFrequency\030\013 \001(\t\022 \n\030lef" +
-      "tContractionFrequency\030\014 \001(\t\022\036\n\026leftDiast" +
-      "olicFrequency\030\r \001(\t\022!\n\031rightContractionF" +
-      "requency\030\016 \001(\t\022\037\n\027rightDiastolicFrequenc" +
-      "y\030\017 \001(\t\022\016\n\006height\030\020 \001(\t\022\016\n\006weight\030\021 \001(\t\022" +
-      "\021\n\twaistline\030\022 \001(\t\022\031\n\021constitutionIndex\030" +
-      "\023 \001(\t\022!\n\031oldPeopleHealthStatusCode\030\024 \001(\t" +
-      "\022\035\n\025oldPeopleSelfCareCode\030\025 \001(\t\022$\n\034oldPe" +
-      "opleCognitiveResultCode\030\026 \001(\t\022\037\n\027oldPeop" +
-      "leCognitiveScore\030\027 \001(\t\022\"\n\032oldPeopleEmoti" +
-      "onResultCode\030\030 \001(\t\022\037\n\027oldPeopleDepressed" +
-      "Score\030\031 \001(\t\022\027\n\017motionFrequency\030\032 \001(\t\022\022\n\n" +
-      "motionTime\030\033 \001(\t\022\024\n\014exerciseTime\030\034 \001(\t\022\024" +
-      "\n\014modeOfMotion\030\035 \001(\t\022\030\n\020dietaryHabitCode" +
-      "\030\036 \001(\t\022\031\n\021smokingStatusCode\030\037 \001(\t\022\025\n\rsmo" +
-      "kingVolume\030  \001(\t\022\022\n\nsmokingAge\030! \001(\t\022\026\n\016" +
-      "quitSmokingAge\030\" \001(\t\022\035\n\025drinkingFrequenc" +
-      "yCode\030# \001(\t\022\026\n\016drinkingVolume\030$ \001(\t\022\026\n\016i" +
-      "sStopDrinking\030% \001(\005\022\027\n\017stopDrinkingAge\030&" +
-      " \001(\t\022\023\n\013drinkingAge\030\' \001(\t\022\025\n\risDrunkenne" +
-      "ss\030( \001(\005\022\033\n\023typesOfDrinkingCode\030) \001(\t\022\036\n" +
-      "\026isOccupationalExposure\030* \001(\005\022\037\n\027hazardo" +
-      "usOccupationDesc\030+ \001(\t\022#\n\033hazardousOccup" +
-      "ationDuration\030, \001(\t\022\037\n\027hazardousOccupati" +
-      "onCode\030- \001(\t\022\037\n\027hazardousOccupationName\030" +
-      ". \001(\t\022\034\n\024isProtectiveMeasures\030/ \001(\005\022\034\n\024l" +
-      "ipInspectResultCode\0300 \001(\t\022\021\n\ttoothCode\0301" +
-      " \001(\t\022\021\n\ttoothDesc\0302 \001(\t\022\031\n\021throatInspect" +
-      "Code\0303 \001(\t\022\017\n\007leftEye\0304 \001(\t\022\020\n\010rightEye\030" +
-      "5 \001(\t\022\026\n\016leftCorrectEye\0306 \001(\t\022\027\n\017rightCo" +
-      "rrectEye\0307 \001(\t\022 \n\030hearingInspectResultCo" +
-      "de\0308 \001(\t\022\030\n\020motionStatusCode\0309 \001(\t\022\037\n\027fu" +
-      "ndusInspectIsAbnormal\030: \001(\005\022\031\n\021fundusIns" +
-      "pectDesc\030; \001(\t\022\027\n\017skinInspectCode\030< \001(\t\022" +
-      "\031\n\021scleraInspectCode\030= \001(\t\022\034\n\024lymphNodeI" +
-      "nspectCode\030> \001(\t\022\025\n\risBarrelChest\030? \001(\005\022" +
-      "\037\n\027isPulmonaryBreathSounds\030@ \001(\005\022!\n\031pulm" +
-      "onaryBreathSoundsDesc\030A \001(\t\022\022\n\nisLungRal" +
-      "e\030B \001(\005\022\024\n\014lungRaleDesc\030C \001(\t\022\021\n\theartRa" +
-      "te\030D \001(\t\022\025\n\rheartRateCode\030E \001(\t\022\027\n\017isCar" +
-      "diacMurmur\030F \001(\005\022\031\n\021cardiacMurmurDesc\030G " +
-      "\001(\t\022\035\n\025isAbdominalTenderness\030H \001(\005\022\037\n\027ab" +
-      "dominalTendernessDesc\030I \001(\t\022\027\n\017isAbdomin" +
-      "alMass\030J \001(\005\022\031\n\021abdominalMassDesc\030K \001(\t\022" +
-      "\026\n\016isHepatomegaly\030L \001(\005\022\030\n\020hepatomegalyD" +
-      "esc\030M \001(\t\022\026\n\016isSplenomegaly\030N \001(\005\022\030\n\020spl" +
-      "enomegalyDesc\030O \001(\t\022#\n\033isAbdominalMobili" +
-      "tyDullness\030P \001(\005\022%\n\035abdominalMobilityDul" +
-      "lnessDesc\030Q \001(\t\022#\n\033edemaOfLowerExtremiti" +
-      "esCode\030R \001(\t\022(\n dorsalisPedisArteryPulsa" +
-      "tionCode\030S \001(\t\022\027\n\017anusInspectCode\030T \001(\t\022" +
-      "\031\n\021breastInspectCode\030U \001(\t\022\034\n\024isVulvaAbn" +
-      "ormalities\030V \001(\005\022\036\n\026vulvaAbnormalitiesDe" +
-      "sc\030W \001(\t\022\036\n\026isVaginalAbnormalities\030X \001(\005" +
-      "\022 \n\030vaginalAbnormalitiesDesc\030Y \001(\t\022\037\n\027is" +
-      "CervicalAbnormalities\030Z \001(\005\022!\n\031cervicalA" +
-      "bnormalitiesDesc\030[ \001(\t\022\035\n\025isAbnormalUter" +
-      "ineBody\030\\ \001(\005\022\037\n\027abnormalUterineBodyDesc" +
-      "\030] \001(\t\022\037\n\027isAttachmentAbnormality\030^ \001(\005\022" +
-      "!\n\031attachmentAbnormalityDesc\030_ \001(\t\022\023\n\013ot" +
-      "herResult\030` \001(\t\022\022\n\nhemoglobin\030a \001(\t\022\021\n\tb" +
-      "loodCell\030b \001(\t\022\020\n\010platelet\030c \001(\t\022!\n\031urin" +
-      "aryProteinInspectCode\030d \001(\t\022\035\n\025urinaryPr" +
-      "oteinInspect\030e \001(\t\022\032\n\022glucoseInspectCode" +
-      "\030f \001(\t\022\026\n\016glucoseInspect\030g \001(\t\022\031\n\021ketone" +
-      "InspectCode\030h \001(\t\022\036\n\026urinaryOccultBloodC" +
-      "ode\030i \001(\t\022\027\n\017specificGravity\030j \001(\t\022\017\n\007ur" +
-      "inePh\030k \001(\t\022\033\n\023urinaryMicroalbumin\030l \001(\t" +
-      "\022\026\n\016fastingGlucose\030m \001(\t\022 \n\030postprandial" +
-      "GlucoseValue\030n \001(\t\022\033\n\023isElectrocardiogra" +
-      "m\030o \001(\005\022\035\n\025electrocardiogramDesc\030p \001(\t\022\032" +
-      "\n\022isFecalOccultBlood\030q \001(\005\022#\n\033glycosylat" +
-      "edHemoglobinValue\030r \001(\t\022\020\n\010hdagCode\030s \001(" +
-      "\t\022\021\n\thdagECode\030t \001(\t\022\"\n\032hepatitisVirusAn" +
-      "tibodyCode\030u \001(\t\022#\n\033hepatitisVirusEAntib" +
-      "odyCode\030v \001(\t\022&\n\036hepatitisVirusCoreAntib" +
-      "odyCode\030w \001(\t\022%\n\035serumAlanineTransaminas" +
-      "eValue\030x \001(\t\0220\n(serumGlutamicOxaloacetic" +
-      "RansaminaseValue\030y \001(\t\022\017\n\007albumin\030z \001(\t\022" +
-      "\026\n\016totalBilirubin\030{ \001(\t\022\036\n\026comprehensive" +
-      "Bilirubin\030| \001(\t\022\027\n\017bloodCreatinine\030} \001(\t" +
-      "\022\'\n\037bloodUreaNitrogenDetectionValue\030~ \001(" +
-      "\t\022#\n\033bloodPotassiumConcentration\030\177 \001(\t\022!" +
-      "\n\030bloodSodiumConcentration\030\200\001 \001(\t\022\031\n\020tot" +
-      "alCholesterol\030\201\001 \001(\t\022\025\n\014triglyceride\030\202\001 " +
-      "\001(\t\022.\n%serumLowDensityLipoproteinCholest" +
-      "erol\030\203\001 \001(\t\0220\n\'serumHeighDensityLipoprot" +
-      "einCholesterol\030\204\001 \001(\t\0222\n)carcinoembryoni" +
-      "cAntigenConcentrationValue\030\205\001 \001(\t\022\034\n\023isC" +
-      "hestXPhotography\030\206\001 \001(\005\022\036\n\025chestXPhotogr" +
-      "aphyDesc\030\207\001 \001(\t\022!\n\030isBUltrasoundExaminat" +
-      "ion\030\210\001 \001(\005\022#\n\032bUltrasoundExaminationDesc" +
-      "\030\211\001 \001(\t\022\030\n\017isCervicalSmear\030\212\001 \001(\005\022\032\n\021cer" +
-      "vicalSmearDesc\030\213\001 \001(\t\022\"\n\031otherAuxiliaryE" +
-      "xamination\030\214\001 \001(\t\022*\n!tmcConstitutionClas" +
-      "sificationCode\030\215\001 \001(\t\022\032\n\021healthProblemCo" +
-      "de\030\216\001 \001(\t\0220\n\'tmcConstitutionClassificati" +
-      "onResultCode\030\217\001 \001(\t\022\031\n\020hospitalizedDate\030" +
-      "\220\001 \001(\t\022\034\n\023hospitalizedContent\030\221\001 \001(\t\022\026\n\r" +
-      "dischargeDate\030\222\001 \001(\t\022%\n\034otherMedicalOrga" +
-      "nizationCode\030\223\001 \001(\t\022\035\n\024otherInpatientNum" +
-      "ber\030\224\001 \001(\005\022%\n\034otherFamilyBedFacilitiesNa" +
-      "me\030\225\001 \001(\t\022\035\n\024otherFamilyBedNumber\030\226\001 \001(\005" +
-      "\022\026\n\rfamilyBedDate\030\227\001 \001(\t\022\031\n\020familyBedCon" +
-      "tent\030\230\001 \001(\t\022\033\n\022familyBedLeaveDate\030\231\001 \001(\t" +
-      "\022\020\n\007tcmCode\030\232\001 \001(\t\022\021\n\010drugName\030\233\001 \001(\t\022\034\n" +
-      "\023drugDosageFrequency\030\234\001 \001(\t\022\027\n\016drugDosag" +
-      "eUnit\030\235\001 \001(\t\022\030\n\017drugDosageCount\030\236\001 \001(\t\022\030" +
-      "\n\017drugDosageTotal\030\237\001 \001(\t\022\030\n\017drugChannelC" +
-      "ode\030\240\001 \001(\t\022!\n\030medicationComplianceCode\030\241" +
-      "\001 \001(\t\022\030\n\017vaccineNameCode\030\242\001 \001(\t\022\033\n\022vacci" +
-      "neBatchNumber\030\243\001 \001(\t\022\024\n\013vaccineDate\030\244\001 \001" +
-      "(\t\022\033\n\022vaccineCompanyName\030\245\001 \001(\t\022\031\n\020isHea" +
-      "lthEvaluate\030\246\001 \001(\005\022\033\n\022healthEvaluateDesc" +
-      "\030\247\001 \001(\t\022\033\n\022healthGuidanceCode\030\250\001 \001(\t\022\036\n\025" +
-      "riskFactorControlCode\030\251\001 \001(\t\022\025\n\014targetWe" +
-      "ight\030\252\001 \001(\t\022%\n\034suggestedVaccinationNameC" +
-      "ode\030\253\001 \001(\t\"A\n/UpdateTResidentHealthRecor" +
-      "dsUserInspectResponse\022\016\n\006result\030\001 \001(\005\"\202\001" +
-      "\n-QueryTResidentHealthRecordsUserInspect" +
-      "Request\022\n\n\002id\030\001 \001(\003\022\021\n\tstartTime\030\002 \001(\t\022\017" +
-      "\n\007endTime\030\003 \001(\t\022\017\n\007pageNum\030\004 \001(\005\022\020\n\010page" +
-      "Size\030\005 \001(\005\"}\n,ListResidentHealthRecordsU" +
-      "serInspectResponse\022>\n\005items\030\001 \003(\0132/.data" +
-      ".medical.TResidentHealthRecordsUserInspe" +
-      "ct\022\r\n\005count\030\002 \001(\0032\352\006\n\'ResidentHealthReco" +
-      "rdsUserInspectService\022\301\001\n$GetTResidentHe" +
-      "althRecordsUserInspect\0229.data.medical.Ge" +
-      "tTResidentHealthRecordsUserInspectReques" +
-      "t\032/.data.medical.TResidentHealthRecordsU" +
-      "serInspect\"-\202\323\344\223\002\'\022%/v1/resident/health/" +
-      "inspect/info/{id}\022\323\001\n\'CreateTResidentHea" +
-      "lthRecordsUserInspect\022<.data.medical.Cre" +
+      "onNameCode\030\253\001 \001(\t\022\023\n\ncreateTime\030\254\001 \001(\t\022\023" +
+      "\n\nupdateTime\030\255\001 \001(\t\"9\n+GetTResidentHealt" +
+      "hRecordsUserInspectRequest\022\n\n\002id\030\001 \001(\003\"\274" +
+      "&\n.CreateTResidentHealthRecordsUserInspe" +
+      "ctRequest\022\022\n\nhealthCode\030\001 \001(\t\022\021\n\tinspect" +
+      "Id\030\002 \001(\t\022\020\n\010userName\030\003 \001(\t\022\027\n\017responsibl" +
+      "eName\030\004 \001(\t\022\023\n\013inspectDate\030\005 \001(\t\022\023\n\013symp" +
+      "tomCode\030\006 \001(\t\022\023\n\013symptomName\030\007 \001(\t\022\023\n\013te" +
+      "mperature\030\010 \001(\t\022\026\n\016pulseFrequency\030\t \001(\t\022" +
+      "\034\n\024respiratoryFrequency\030\n \001(\t\022 \n\030leftCon" +
+      "tractionFrequency\030\013 \001(\t\022\036\n\026leftDiastolic" +
+      "Frequency\030\014 \001(\t\022!\n\031rightContractionFrequ" +
+      "ency\030\r \001(\t\022\037\n\027rightDiastolicFrequency\030\016 " +
+      "\001(\t\022\016\n\006height\030\017 \001(\t\022\016\n\006weight\030\020 \001(\t\022\021\n\tw" +
+      "aistline\030\021 \001(\t\022\031\n\021constitutionIndex\030\022 \001(" +
+      "\t\022!\n\031oldPeopleHealthStatusCode\030\023 \001(\t\022\035\n\025" +
+      "oldPeopleSelfCareCode\030\024 \001(\t\022$\n\034oldPeople" +
+      "CognitiveResultCode\030\025 \001(\t\022\037\n\027oldPeopleCo" +
+      "gnitiveScore\030\026 \001(\t\022\"\n\032oldPeopleEmotionRe" +
+      "sultCode\030\027 \001(\t\022\037\n\027oldPeopleDepressedScor" +
+      "e\030\030 \001(\t\022\027\n\017motionFrequency\030\031 \001(\t\022\022\n\nmoti" +
+      "onTime\030\032 \001(\t\022\024\n\014exerciseTime\030\033 \001(\t\022\024\n\014mo" +
+      "deOfMotion\030\034 \001(\t\022\030\n\020dietaryHabitCode\030\035 \001" +
+      "(\t\022\031\n\021smokingStatusCode\030\036 \001(\t\022\025\n\rsmoking" +
+      "Volume\030\037 \001(\t\022\022\n\nsmokingAge\030  \001(\t\022\026\n\016quit" +
+      "SmokingAge\030! \001(\t\022\035\n\025drinkingFrequencyCod" +
+      "e\030\" \001(\t\022\026\n\016drinkingVolume\030# \001(\t\022\026\n\016isSto" +
+      "pDrinking\030$ \001(\005\022\027\n\017stopDrinkingAge\030% \001(\t" +
+      "\022\023\n\013drinkingAge\030& \001(\t\022\025\n\risDrunkenness\030\'" +
+      " \001(\005\022\033\n\023typesOfDrinkingCode\030( \001(\t\022\036\n\026isO" +
+      "ccupationalExposure\030) \001(\005\022\037\n\027hazardousOc" +
+      "cupationDesc\030* \001(\t\022#\n\033hazardousOccupatio" +
+      "nDuration\030+ \001(\t\022\037\n\027hazardousOccupationCo" +
+      "de\030, \001(\t\022\037\n\027hazardousOccupationName\030- \001(" +
+      "\t\022\034\n\024isProtectiveMeasures\030. \001(\005\022\034\n\024lipIn" +
+      "spectResultCode\030/ \001(\t\022\021\n\ttoothCode\0300 \001(\t" +
+      "\022\021\n\ttoothDesc\0301 \001(\t\022\031\n\021throatInspectCode" +
+      "\0302 \001(\t\022\017\n\007leftEye\0303 \001(\t\022\020\n\010rightEye\0304 \001(" +
+      "\t\022\026\n\016leftCorrectEye\0305 \001(\t\022\027\n\017rightCorrec" +
+      "tEye\0306 \001(\t\022 \n\030hearingInspectResultCode\0307" +
+      " \001(\t\022\030\n\020motionStatusCode\0308 \001(\t\022\037\n\027fundus" +
+      "InspectIsAbnormal\0309 \001(\005\022\031\n\021fundusInspect" +
+      "Desc\030: \001(\t\022\027\n\017skinInspectCode\030; \001(\t\022\031\n\021s" +
+      "cleraInspectCode\030< \001(\t\022\034\n\024lymphNodeInspe" +
+      "ctCode\030= \001(\t\022\025\n\risBarrelChest\030> \001(\005\022\037\n\027i" +
+      "sPulmonaryBreathSounds\030? \001(\005\022!\n\031pulmonar" +
+      "yBreathSoundsDesc\030@ \001(\t\022\022\n\nisLungRale\030A " +
+      "\001(\005\022\024\n\014lungRaleDesc\030B \001(\t\022\021\n\theartRate\030C" +
+      " \001(\t\022\025\n\rheartRateCode\030D \001(\t\022\027\n\017isCardiac" +
+      "Murmur\030E \001(\005\022\031\n\021cardiacMurmurDesc\030F \001(\t\022" +
+      "\035\n\025isAbdominalTenderness\030G \001(\005\022\037\n\027abdomi" +
+      "nalTendernessDesc\030H \001(\t\022\027\n\017isAbdominalMa" +
+      "ss\030I \001(\005\022\031\n\021abdominalMassDesc\030J \001(\t\022\026\n\016i" +
+      "sHepatomegaly\030K \001(\005\022\030\n\020hepatomegalyDesc\030" +
+      "L \001(\t\022\026\n\016isSplenomegaly\030M \001(\005\022\030\n\020splenom" +
+      "egalyDesc\030N \001(\t\022#\n\033isAbdominalMobilityDu" +
+      "llness\030O \001(\005\022%\n\035abdominalMobilityDullnes" +
+      "sDesc\030P \001(\t\022#\n\033edemaOfLowerExtremitiesCo" +
+      "de\030Q \001(\t\022(\n dorsalisPedisArteryPulsation" +
+      "Code\030R \001(\t\022\027\n\017anusInspectCode\030S \001(\t\022\031\n\021b" +
+      "reastInspectCode\030T \001(\t\022\034\n\024isVulvaAbnorma" +
+      "lities\030U \001(\005\022\036\n\026vulvaAbnormalitiesDesc\030V" +
+      " \001(\t\022\036\n\026isVaginalAbnormalities\030W \001(\005\022 \n\030" +
+      "vaginalAbnormalitiesDesc\030X \001(\t\022\037\n\027isCerv" +
+      "icalAbnormalities\030Y \001(\005\022!\n\031cervicalAbnor" +
+      "malitiesDesc\030Z \001(\t\022\035\n\025isAbnormalUterineB" +
+      "ody\030[ \001(\005\022\037\n\027abnormalUterineBodyDesc\030\\ \001" +
+      "(\t\022\037\n\027isAttachmentAbnormality\030] \001(\005\022!\n\031a" +
+      "ttachmentAbnormalityDesc\030^ \001(\t\022\023\n\013otherR" +
+      "esult\030_ \001(\t\022\022\n\nhemoglobin\030` \001(\t\022\021\n\tblood" +
+      "Cell\030a \001(\t\022\020\n\010platelet\030b \001(\t\022!\n\031urinaryP" +
+      "roteinInspectCode\030c \001(\t\022\035\n\025urinaryProtei" +
+      "nInspect\030d \001(\t\022\032\n\022glucoseInspectCode\030e \001" +
+      "(\t\022\026\n\016glucoseInspect\030f \001(\t\022\031\n\021ketoneInsp" +
+      "ectCode\030g \001(\t\022\036\n\026urinaryOccultBloodCode\030" +
+      "h \001(\t\022\027\n\017specificGravity\030i \001(\t\022\017\n\007urineP" +
+      "h\030j \001(\t\022\033\n\023urinaryMicroalbumin\030k \001(\t\022\026\n\016" +
+      "fastingGlucose\030l \001(\t\022 \n\030postprandialGluc" +
+      "oseValue\030m \001(\t\022\033\n\023isElectrocardiogram\030n " +
+      "\001(\005\022\035\n\025electrocardiogramDesc\030o \001(\t\022\032\n\022is" +
+      "FecalOccultBlood\030p \001(\005\022#\n\033glycosylatedHe" +
+      "moglobinValue\030q \001(\t\022\020\n\010hdagCode\030r \001(\t\022\021\n" +
+      "\thdagECode\030s \001(\t\022\"\n\032hepatitisVirusAntibo" +
+      "dyCode\030t \001(\t\022#\n\033hepatitisVirusEAntibodyC" +
+      "ode\030u \001(\t\022&\n\036hepatitisVirusCoreAntibodyC" +
+      "ode\030v \001(\t\022%\n\035serumAlanineTransaminaseVal" +
+      "ue\030w \001(\t\0220\n(serumGlutamicOxaloaceticRans" +
+      "aminaseValue\030x \001(\t\022\017\n\007albumin\030y \001(\t\022\026\n\016t" +
+      "otalBilirubin\030z \001(\t\022\036\n\026comprehensiveBili" +
+      "rubin\030{ \001(\t\022\027\n\017bloodCreatinine\030| \001(\t\022\'\n\037" +
+      "bloodUreaNitrogenDetectionValue\030} \001(\t\022#\n" +
+      "\033bloodPotassiumConcentration\030~ \001(\t\022 \n\030bl" +
+      "oodSodiumConcentration\030\177 \001(\t\022\031\n\020totalCho" +
+      "lesterol\030\200\001 \001(\t\022\025\n\014triglyceride\030\201\001 \001(\t\022." +
+      "\n%serumLowDensityLipoproteinCholesterol\030" +
+      "\202\001 \001(\t\0220\n\'serumHeighDensityLipoproteinCh" +
+      "olesterol\030\203\001 \001(\t\0222\n)carcinoembryonicAnti" +
+      "genConcentrationValue\030\204\001 \001(\t\022\034\n\023isChestX" +
+      "Photography\030\205\001 \001(\005\022\036\n\025chestXPhotographyD" +
+      "esc\030\206\001 \001(\t\022!\n\030isBUltrasoundExamination\030\207" +
+      "\001 \001(\005\022#\n\032bUltrasoundExaminationDesc\030\210\001 \001" +
+      "(\t\022\030\n\017isCervicalSmear\030\211\001 \001(\005\022\032\n\021cervical" +
+      "SmearDesc\030\212\001 \001(\t\022\"\n\031otherAuxiliaryExamin" +
+      "ation\030\213\001 \001(\t\022*\n!tmcConstitutionClassific" +
+      "ationCode\030\214\001 \001(\t\022\032\n\021healthProblemCode\030\215\001" +
+      " \001(\t\0220\n\'tmcConstitutionClassificationRes" +
+      "ultCode\030\216\001 \001(\t\022\031\n\020hospitalizedDate\030\217\001 \001(" +
+      "\t\022\034\n\023hospitalizedContent\030\220\001 \001(\t\022\026\n\rdisch" +
+      "argeDate\030\221\001 \001(\t\022%\n\034otherMedicalOrganizat" +
+      "ionCode\030\222\001 \001(\t\022\035\n\024otherInpatientNumber\030\223" +
+      "\001 \001(\005\022%\n\034otherFamilyBedFacilitiesName\030\224\001" +
+      " \001(\t\022\035\n\024otherFamilyBedNumber\030\225\001 \001(\005\022\026\n\rf" +
+      "amilyBedDate\030\226\001 \001(\t\022\031\n\020familyBedContent\030" +
+      "\227\001 \001(\t\022\033\n\022familyBedLeaveDate\030\230\001 \001(\t\022\020\n\007t" +
+      "cmCode\030\231\001 \001(\t\022\021\n\010drugName\030\232\001 \001(\t\022\034\n\023drug" +
+      "DosageFrequency\030\233\001 \001(\t\022\027\n\016drugDosageUnit" +
+      "\030\234\001 \001(\t\022\030\n\017drugDosageCount\030\235\001 \001(\t\022\030\n\017dru" +
+      "gDosageTotal\030\236\001 \001(\t\022\030\n\017drugChannelCode\030\237" +
+      "\001 \001(\t\022!\n\030medicationComplianceCode\030\240\001 \001(\t" +
+      "\022\030\n\017vaccineNameCode\030\241\001 \001(\t\022\033\n\022vaccineBat" +
+      "chNumber\030\242\001 \001(\t\022\024\n\013vaccineDate\030\243\001 \001(\t\022\033\n" +
+      "\022vaccineCompanyName\030\244\001 \001(\t\022\031\n\020isHealthEv" +
+      "aluate\030\245\001 \001(\005\022\033\n\022healthEvaluateDesc\030\246\001 \001" +
+      "(\t\022\033\n\022healthGuidanceCode\030\247\001 \001(\t\022\036\n\025riskF" +
+      "actorControlCode\030\250\001 \001(\t\022\025\n\014targetWeight\030" +
+      "\251\001 \001(\t\022%\n\034suggestedVaccinationNameCode\030\252" +
+      "\001 \001(\t\"A\n/CreateTResidentHealthRecordsUse" +
+      "rInspectResponse\022\016\n\006result\030\001 \001(\005\"\311&\n.Upd" +
       "ateTResidentHealthRecordsUserInspectRequ" +
-      "est\032=.data.medical.CreateTResidentHealth" +
-      "RecordsUserInspectResponse\"+\202\323\344\223\002%\" /v1/" +
-      "resident/health/inspect/info:\001*\022\323\001\n\'Upda" +
-      "teTResidentHealthRecordsUserInspect\022<.da" +
-      "ta.medical.UpdateTResidentHealthRecordsU" +
-      "serInspectRequest\032=.data.medical.UpdateT" +
-      "ResidentHealthRecordsUserInspectResponse" +
-      "\"+\202\323\344\223\002%\032 /v1/resident/health/inspect/in",
-      "fo:\001*\022\316\001\n&QueryTResidentHealthRecordsUse" +
-      "rInspect\022;.data.medical.QueryTResidentHe" +
-      "althRecordsUserInspectRequest\032:.data.med" +
-      "ical.ListResidentHealthRecordsUserInspec" +
-      "tResponse\"+\202\323\344\223\002%\" /v1/resident/health/i" +
-      "nspect/list:\001*BX\n\014data.medicalB Resident" +
-      "HealthRecordsUserInspectZ&gitlab.yzygs.c" +
-      "om/physician/idl/go/datab\006proto3"
+      "est\022\n\n\002id\030\001 \001(\003\022\022\n\nhealthCode\030\002 \001(\t\022\021\n\ti" +
+      "nspectId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t\022\027\n\017resp" +
+      "onsibleName\030\005 \001(\t\022\023\n\013inspectDate\030\006 \001(\t\022\023" +
+      "\n\013symptomCode\030\007 \001(\t\022\023\n\013symptomName\030\010 \001(\t" +
+      "\022\023\n\013temperature\030\t \001(\t\022\026\n\016pulseFrequency\030" +
+      "\n \001(\t\022\034\n\024respiratoryFrequency\030\013 \001(\t\022 \n\030l" +
+      "eftContractionFrequency\030\014 \001(\t\022\036\n\026leftDia" +
+      "stolicFrequency\030\r \001(\t\022!\n\031rightContractio" +
+      "nFrequency\030\016 \001(\t\022\037\n\027rightDiastolicFreque" +
+      "ncy\030\017 \001(\t\022\016\n\006height\030\020 \001(\t\022\016\n\006weight\030\021 \001(" +
+      "\t\022\021\n\twaistline\030\022 \001(\t\022\031\n\021constitutionInde" +
+      "x\030\023 \001(\t\022!\n\031oldPeopleHealthStatusCode\030\024 \001" +
+      "(\t\022\035\n\025oldPeopleSelfCareCode\030\025 \001(\t\022$\n\034old" +
+      "PeopleCognitiveResultCode\030\026 \001(\t\022\037\n\027oldPe" +
+      "opleCognitiveScore\030\027 \001(\t\022\"\n\032oldPeopleEmo" +
+      "tionResultCode\030\030 \001(\t\022\037\n\027oldPeopleDepress" +
+      "edScore\030\031 \001(\t\022\027\n\017motionFrequency\030\032 \001(\t\022\022" +
+      "\n\nmotionTime\030\033 \001(\t\022\024\n\014exerciseTime\030\034 \001(\t" +
+      "\022\024\n\014modeOfMotion\030\035 \001(\t\022\030\n\020dietaryHabitCo" +
+      "de\030\036 \001(\t\022\031\n\021smokingStatusCode\030\037 \001(\t\022\025\n\rs" +
+      "mokingVolume\030  \001(\t\022\022\n\nsmokingAge\030! \001(\t\022\026" +
+      "\n\016quitSmokingAge\030\" \001(\t\022\035\n\025drinkingFreque" +
+      "ncyCode\030# \001(\t\022\026\n\016drinkingVolume\030$ \001(\t\022\026\n" +
+      "\016isStopDrinking\030% \001(\005\022\027\n\017stopDrinkingAge" +
+      "\030& \001(\t\022\023\n\013drinkingAge\030\' \001(\t\022\025\n\risDrunken" +
+      "ness\030( \001(\005\022\033\n\023typesOfDrinkingCode\030) \001(\t\022" +
+      "\036\n\026isOccupationalExposure\030* \001(\005\022\037\n\027hazar" +
+      "dousOccupationDesc\030+ \001(\t\022#\n\033hazardousOcc" +
+      "upationDuration\030, \001(\t\022\037\n\027hazardousOccupa" +
+      "tionCode\030- \001(\t\022\037\n\027hazardousOccupationNam" +
+      "e\030. \001(\t\022\034\n\024isProtectiveMeasures\030/ \001(\005\022\034\n" +
+      "\024lipInspectResultCode\0300 \001(\t\022\021\n\ttoothCode" +
+      "\0301 \001(\t\022\021\n\ttoothDesc\0302 \001(\t\022\031\n\021throatInspe" +
+      "ctCode\0303 \001(\t\022\017\n\007leftEye\0304 \001(\t\022\020\n\010rightEy" +
+      "e\0305 \001(\t\022\026\n\016leftCorrectEye\0306 \001(\t\022\027\n\017right" +
+      "CorrectEye\0307 \001(\t\022 \n\030hearingInspectResult" +
+      "Code\0308 \001(\t\022\030\n\020motionStatusCode\0309 \001(\t\022\037\n\027" +
+      "fundusInspectIsAbnormal\030: \001(\005\022\031\n\021fundusI" +
+      "nspectDesc\030; \001(\t\022\027\n\017skinInspectCode\030< \001(" +
+      "\t\022\031\n\021scleraInspectCode\030= \001(\t\022\034\n\024lymphNod" +
+      "eInspectCode\030> \001(\t\022\025\n\risBarrelChest\030? \001(" +
+      "\005\022\037\n\027isPulmonaryBreathSounds\030@ \001(\005\022!\n\031pu" +
+      "lmonaryBreathSoundsDesc\030A \001(\t\022\022\n\nisLungR" +
+      "ale\030B \001(\005\022\024\n\014lungRaleDesc\030C \001(\t\022\021\n\theart" +
+      "Rate\030D \001(\t\022\025\n\rheartRateCode\030E \001(\t\022\027\n\017isC" +
+      "ardiacMurmur\030F \001(\005\022\031\n\021cardiacMurmurDesc\030" +
+      "G \001(\t\022\035\n\025isAbdominalTenderness\030H \001(\005\022\037\n\027" +
+      "abdominalTendernessDesc\030I \001(\t\022\027\n\017isAbdom" +
+      "inalMass\030J \001(\005\022\031\n\021abdominalMassDesc\030K \001(" +
+      "\t\022\026\n\016isHepatomegaly\030L \001(\005\022\030\n\020hepatomegal" +
+      "yDesc\030M \001(\t\022\026\n\016isSplenomegaly\030N \001(\005\022\030\n\020s" +
+      "plenomegalyDesc\030O \001(\t\022#\n\033isAbdominalMobi" +
+      "lityDullness\030P \001(\005\022%\n\035abdominalMobilityD" +
+      "ullnessDesc\030Q \001(\t\022#\n\033edemaOfLowerExtremi" +
+      "tiesCode\030R \001(\t\022(\n dorsalisPedisArteryPul" +
+      "sationCode\030S \001(\t\022\027\n\017anusInspectCode\030T \001(" +
+      "\t\022\031\n\021breastInspectCode\030U \001(\t\022\034\n\024isVulvaA" +
+      "bnormalities\030V \001(\005\022\036\n\026vulvaAbnormalities" +
+      "Desc\030W \001(\t\022\036\n\026isVaginalAbnormalities\030X \001" +
+      "(\005\022 \n\030vaginalAbnormalitiesDesc\030Y \001(\t\022\037\n\027" +
+      "isCervicalAbnormalities\030Z \001(\005\022!\n\031cervica" +
+      "lAbnormalitiesDesc\030[ \001(\t\022\035\n\025isAbnormalUt" +
+      "erineBody\030\\ \001(\005\022\037\n\027abnormalUterineBodyDe" +
+      "sc\030] \001(\t\022\037\n\027isAttachmentAbnormality\030^ \001(" +
+      "\005\022!\n\031attachmentAbnormalityDesc\030_ \001(\t\022\023\n\013" +
+      "otherResult\030` \001(\t\022\022\n\nhemoglobin\030a \001(\t\022\021\n" +
+      "\tbloodCell\030b \001(\t\022\020\n\010platelet\030c \001(\t\022!\n\031ur" +
+      "inaryProteinInspectCode\030d \001(\t\022\035\n\025urinary" +
+      "ProteinInspect\030e \001(\t\022\032\n\022glucoseInspectCo" +
+      "de\030f \001(\t\022\026\n\016glucoseInspect\030g \001(\t\022\031\n\021keto" +
+      "neInspectCode\030h \001(\t\022\036\n\026urinaryOccultBloo" +
+      "dCode\030i \001(\t\022\027\n\017specificGravity\030j \001(\t\022\017\n\007" +
+      "urinePh\030k \001(\t\022\033\n\023urinaryMicroalbumin\030l \001" +
+      "(\t\022\026\n\016fastingGlucose\030m \001(\t\022 \n\030postprandi" +
+      "alGlucoseValue\030n \001(\t\022\033\n\023isElectrocardiog" +
+      "ram\030o \001(\005\022\035\n\025electrocardiogramDesc\030p \001(\t" +
+      "\022\032\n\022isFecalOccultBlood\030q \001(\005\022#\n\033glycosyl" +
+      "atedHemoglobinValue\030r \001(\t\022\020\n\010hdagCode\030s " +
+      "\001(\t\022\021\n\thdagECode\030t \001(\t\022\"\n\032hepatitisVirus" +
+      "AntibodyCode\030u \001(\t\022#\n\033hepatitisVirusEAnt" +
+      "ibodyCode\030v \001(\t\022&\n\036hepatitisVirusCoreAnt" +
+      "ibodyCode\030w \001(\t\022%\n\035serumAlanineTransamin" +
+      "aseValue\030x \001(\t\0220\n(serumGlutamicOxaloacet" +
+      "icRansaminaseValue\030y \001(\t\022\017\n\007albumin\030z \001(" +
+      "\t\022\026\n\016totalBilirubin\030{ \001(\t\022\036\n\026comprehensi" +
+      "veBilirubin\030| \001(\t\022\027\n\017bloodCreatinine\030} \001" +
+      "(\t\022\'\n\037bloodUreaNitrogenDetectionValue\030~ " +
+      "\001(\t\022#\n\033bloodPotassiumConcentration\030\177 \001(\t" +
+      "\022!\n\030bloodSodiumConcentration\030\200\001 \001(\t\022\031\n\020t" +
+      "otalCholesterol\030\201\001 \001(\t\022\025\n\014triglyceride\030\202" +
+      "\001 \001(\t\022.\n%serumLowDensityLipoproteinChole" +
+      "sterol\030\203\001 \001(\t\0220\n\'serumHeighDensityLipopr" +
+      "oteinCholesterol\030\204\001 \001(\t\0222\n)carcinoembryo" +
+      "nicAntigenConcentrationValue\030\205\001 \001(\t\022\034\n\023i" +
+      "sChestXPhotography\030\206\001 \001(\005\022\036\n\025chestXPhoto" +
+      "graphyDesc\030\207\001 \001(\t\022!\n\030isBUltrasoundExamin" +
+      "ation\030\210\001 \001(\005\022#\n\032bUltrasoundExaminationDe" +
+      "sc\030\211\001 \001(\t\022\030\n\017isCervicalSmear\030\212\001 \001(\005\022\032\n\021c" +
+      "ervicalSmearDesc\030\213\001 \001(\t\022\"\n\031otherAuxiliar" +
+      "yExamination\030\214\001 \001(\t\022*\n!tmcConstitutionCl" +
+      "assificationCode\030\215\001 \001(\t\022\032\n\021healthProblem" +
+      "Code\030\216\001 \001(\t\0220\n\'tmcConstitutionClassifica" +
+      "tionResultCode\030\217\001 \001(\t\022\031\n\020hospitalizedDat" +
+      "e\030\220\001 \001(\t\022\034\n\023hospitalizedContent\030\221\001 \001(\t\022\026" +
+      "\n\rdischargeDate\030\222\001 \001(\t\022%\n\034otherMedicalOr" +
+      "ganizationCode\030\223\001 \001(\t\022\035\n\024otherInpatientN" +
+      "umber\030\224\001 \001(\005\022%\n\034otherFamilyBedFacilities" +
+      "Name\030\225\001 \001(\t\022\035\n\024otherFamilyBedNumber\030\226\001 \001" +
+      "(\005\022\026\n\rfamilyBedDate\030\227\001 \001(\t\022\031\n\020familyBedC" +
+      "ontent\030\230\001 \001(\t\022\033\n\022familyBedLeaveDate\030\231\001 \001" +
+      "(\t\022\020\n\007tcmCode\030\232\001 \001(\t\022\021\n\010drugName\030\233\001 \001(\t\022" +
+      "\034\n\023drugDosageFrequency\030\234\001 \001(\t\022\027\n\016drugDos" +
+      "ageUnit\030\235\001 \001(\t\022\030\n\017drugDosageCount\030\236\001 \001(\t" +
+      "\022\030\n\017drugDosageTotal\030\237\001 \001(\t\022\030\n\017drugChanne" +
+      "lCode\030\240\001 \001(\t\022!\n\030medicationComplianceCode" +
+      "\030\241\001 \001(\t\022\030\n\017vaccineNameCode\030\242\001 \001(\t\022\033\n\022vac" +
+      "cineBatchNumber\030\243\001 \001(\t\022\024\n\013vaccineDate\030\244\001" +
+      " \001(\t\022\033\n\022vaccineCompanyName\030\245\001 \001(\t\022\031\n\020isH" +
+      "ealthEvaluate\030\246\001 \001(\005\022\033\n\022healthEvaluateDe" +
+      "sc\030\247\001 \001(\t\022\033\n\022healthGuidanceCode\030\250\001 \001(\t\022\036" +
+      "\n\025riskFactorControlCode\030\251\001 \001(\t\022\025\n\014target" +
+      "Weight\030\252\001 \001(\t\022%\n\034suggestedVaccinationNam" +
+      "eCode\030\253\001 \001(\t\"A\n/UpdateTResidentHealthRec" +
+      "ordsUserInspectResponse\022\016\n\006result\030\001 \001(\005\"" +
+      "\202\001\n-QueryTResidentHealthRecordsUserInspe" +
+      "ctRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tstartTime\030\002 \001(\t" +
+      "\022\017\n\007endTime\030\003 \001(\t\022\017\n\007pageNum\030\004 \001(\005\022\020\n\010pa" +
+      "geSize\030\005 \001(\005\"}\n,ListResidentHealthRecord" +
+      "sUserInspectResponse\022>\n\005items\030\001 \003(\0132/.da" +
+      "ta.medical.TResidentHealthRecordsUserIns" +
+      "pect\022\r\n\005count\030\002 \001(\0032\352\006\n\'ResidentHealthRe" +
+      "cordsUserInspectService\022\301\001\n$GetTResident" +
+      "HealthRecordsUserInspect\0229.data.medical." +
+      "GetTResidentHealthRecordsUserInspectRequ" +
+      "est\032/.data.medical.TResidentHealthRecord" +
+      "sUserInspect\"-\202\323\344\223\002\'\022%/v1/resident/healt" +
+      "h/inspect/info/{id}\022\323\001\n\'CreateTResidentH" +
+      "ealthRecordsUserInspect\022<.data.medical.C" +
+      "reateTResidentHealthRecordsUserInspectRe" +
+      "quest\032=.data.medical.CreateTResidentHeal" +
+      "thRecordsUserInspectResponse\"+\202\323\344\223\002%\" /v" +
+      "1/resident/health/inspect/info:\001*\022\323\001\n\'Up" +
+      "dateTResidentHealthRecordsUserInspect\022<." +
+      "data.medical.UpdateTResidentHealthRecord" +
+      "sUserInspectRequest\032=.data.medical.Updat" +
+      "eTResidentHealthRecordsUserInspectRespon",
+      "se\"+\202\323\344\223\002%\032 /v1/resident/health/inspect/" +
+      "info:\001*\022\316\001\n&QueryTResidentHealthRecordsU" +
+      "serInspect\022;.data.medical.QueryTResident" +
+      "HealthRecordsUserInspectRequest\032:.data.m" +
+      "edical.ListResidentHealthRecordsUserInsp" +
+      "ectResponse\"+\202\323\344\223\002%\" /v1/resident/health" +
+      "/inspect/list:\001*BX\n\014data.medicalB Reside" +
+      "ntHealthRecordsUserInspectZ&gitlab.yzygs" +
+      ".com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -91858,7 +92227,7 @@ public final class ResidentHealthRecordsUserInspect {
     internal_static_data_medical_TResidentHealthRecordsUserInspect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TResidentHealthRecordsUserInspect_descriptor,
-        new java.lang.String[] { "Id", "HealthCode", "InspectId", "UserName", "ResponsibleName", "InspectDate", "SymptomCode", "SymptomName", "Temperature", "PulseFrequency", "RespiratoryFrequency", "LeftContractionFrequency", "LeftDiastolicFrequency", "RightContractionFrequency", "RightDiastolicFrequency", "Height", "Weight", "Waistline", "ConstitutionIndex", "OldPeopleHealthStatusCode", "OldPeopleSelfCareCode", "OldPeopleCognitiveResultCode", "OldPeopleCognitiveScore", "OldPeopleEmotionResultCode", "OldPeopleDepressedScore", "MotionFrequency", "MotionTime", "ExerciseTime", "ModeOfMotion", "DietaryHabitCode", "SmokingStatusCode", "SmokingVolume", "SmokingAge", "QuitSmokingAge", "DrinkingFrequencyCode", "DrinkingVolume", "IsStopDrinking", "StopDrinkingAge", "DrinkingAge", "IsDrunkenness", "TypesOfDrinkingCode", "IsOccupationalExposure", "HazardousOccupationDesc", "HazardousOccupationDuration", "HazardousOccupationCode", "HazardousOccupationName", "IsProtectiveMeasures", "LipInspectResultCode", "ToothCode", "ToothDesc", "ThroatInspectCode", "LeftEye", "RightEye", "LeftCorrectEye", "RightCorrectEye", "HearingInspectResultCode", "MotionStatusCode", "FundusInspectIsAbnormal", "FundusInspectDesc", "SkinInspectCode", "ScleraInspectCode", "LymphNodeInspectCode", "IsBarrelChest", "IsPulmonaryBreathSounds", "PulmonaryBreathSoundsDesc", "IsLungRale", "LungRaleDesc", "HeartRate", "HeartRateCode", "IsCardiacMurmur", "CardiacMurmurDesc", "IsAbdominalTenderness", "AbdominalTendernessDesc", "IsAbdominalMass", "AbdominalMassDesc", "IsHepatomegaly", "HepatomegalyDesc", "IsSplenomegaly", "SplenomegalyDesc", "IsAbdominalMobilityDullness", "AbdominalMobilityDullnessDesc", "EdemaOfLowerExtremitiesCode", "DorsalisPedisArteryPulsationCode", "AnusInspectCode", "BreastInspectCode", "IsVulvaAbnormalities", "VulvaAbnormalitiesDesc", "IsVaginalAbnormalities", "VaginalAbnormalitiesDesc", "IsCervicalAbnormalities", "CervicalAbnormalitiesDesc", "IsAbnormalUterineBody", "AbnormalUterineBodyDesc", "IsAttachmentAbnormality", "AttachmentAbnormalityDesc", "OtherResult", "Hemoglobin", "BloodCell", "Platelet", "UrinaryProteinInspectCode", "UrinaryProteinInspect", "GlucoseInspectCode", "GlucoseInspect", "KetoneInspectCode", "UrinaryOccultBloodCode", "SpecificGravity", "UrinePh", "UrinaryMicroalbumin", "FastingGlucose", "PostprandialGlucoseValue", "IsElectrocardiogram", "ElectrocardiogramDesc", "IsFecalOccultBlood", "GlycosylatedHemoglobinValue", "HdagCode", "HdagECode", "HepatitisVirusAntibodyCode", "HepatitisVirusEAntibodyCode", "HepatitisVirusCoreAntibodyCode", "SerumAlanineTransaminaseValue", "SerumGlutamicOxaloaceticRansaminaseValue", "Albumin", "TotalBilirubin", "ComprehensiveBilirubin", "BloodCreatinine", "BloodUreaNitrogenDetectionValue", "BloodPotassiumConcentration", "BloodSodiumConcentration", "TotalCholesterol", "Triglyceride", "SerumLowDensityLipoproteinCholesterol", "SerumHeighDensityLipoproteinCholesterol", "CarcinoembryonicAntigenConcentrationValue", "IsChestXPhotography", "ChestXPhotographyDesc", "IsBUltrasoundExamination", "BUltrasoundExaminationDesc", "IsCervicalSmear", "CervicalSmearDesc", "OtherAuxiliaryExamination", "TmcConstitutionClassificationCode", "HealthProblemCode", "TmcConstitutionClassificationResultCode", "HospitalizedDate", "HospitalizedContent", "DischargeDate", "OtherMedicalOrganizationCode", "OtherInpatientNumber", "OtherFamilyBedFacilitiesName", "OtherFamilyBedNumber", "FamilyBedDate", "FamilyBedContent", "FamilyBedLeaveDate", "TcmCode", "DrugName", "DrugDosageFrequency", "DrugDosageUnit", "DrugDosageCount", "DrugDosageTotal", "DrugChannelCode", "MedicationComplianceCode", "VaccineNameCode", "VaccineBatchNumber", "VaccineDate", "VaccineCompanyName", "IsHealthEvaluate", "HealthEvaluateDesc", "HealthGuidanceCode", "RiskFactorControlCode", "TargetWeight", "SuggestedVaccinationNameCode", });
+        new java.lang.String[] { "Id", "HealthCode", "InspectId", "UserName", "ResponsibleName", "InspectDate", "SymptomCode", "SymptomName", "Temperature", "PulseFrequency", "RespiratoryFrequency", "LeftContractionFrequency", "LeftDiastolicFrequency", "RightContractionFrequency", "RightDiastolicFrequency", "Height", "Weight", "Waistline", "ConstitutionIndex", "OldPeopleHealthStatusCode", "OldPeopleSelfCareCode", "OldPeopleCognitiveResultCode", "OldPeopleCognitiveScore", "OldPeopleEmotionResultCode", "OldPeopleDepressedScore", "MotionFrequency", "MotionTime", "ExerciseTime", "ModeOfMotion", "DietaryHabitCode", "SmokingStatusCode", "SmokingVolume", "SmokingAge", "QuitSmokingAge", "DrinkingFrequencyCode", "DrinkingVolume", "IsStopDrinking", "StopDrinkingAge", "DrinkingAge", "IsDrunkenness", "TypesOfDrinkingCode", "IsOccupationalExposure", "HazardousOccupationDesc", "HazardousOccupationDuration", "HazardousOccupationCode", "HazardousOccupationName", "IsProtectiveMeasures", "LipInspectResultCode", "ToothCode", "ToothDesc", "ThroatInspectCode", "LeftEye", "RightEye", "LeftCorrectEye", "RightCorrectEye", "HearingInspectResultCode", "MotionStatusCode", "FundusInspectIsAbnormal", "FundusInspectDesc", "SkinInspectCode", "ScleraInspectCode", "LymphNodeInspectCode", "IsBarrelChest", "IsPulmonaryBreathSounds", "PulmonaryBreathSoundsDesc", "IsLungRale", "LungRaleDesc", "HeartRate", "HeartRateCode", "IsCardiacMurmur", "CardiacMurmurDesc", "IsAbdominalTenderness", "AbdominalTendernessDesc", "IsAbdominalMass", "AbdominalMassDesc", "IsHepatomegaly", "HepatomegalyDesc", "IsSplenomegaly", "SplenomegalyDesc", "IsAbdominalMobilityDullness", "AbdominalMobilityDullnessDesc", "EdemaOfLowerExtremitiesCode", "DorsalisPedisArteryPulsationCode", "AnusInspectCode", "BreastInspectCode", "IsVulvaAbnormalities", "VulvaAbnormalitiesDesc", "IsVaginalAbnormalities", "VaginalAbnormalitiesDesc", "IsCervicalAbnormalities", "CervicalAbnormalitiesDesc", "IsAbnormalUterineBody", "AbnormalUterineBodyDesc", "IsAttachmentAbnormality", "AttachmentAbnormalityDesc", "OtherResult", "Hemoglobin", "BloodCell", "Platelet", "UrinaryProteinInspectCode", "UrinaryProteinInspect", "GlucoseInspectCode", "GlucoseInspect", "KetoneInspectCode", "UrinaryOccultBloodCode", "SpecificGravity", "UrinePh", "UrinaryMicroalbumin", "FastingGlucose", "PostprandialGlucoseValue", "IsElectrocardiogram", "ElectrocardiogramDesc", "IsFecalOccultBlood", "GlycosylatedHemoglobinValue", "HdagCode", "HdagECode", "HepatitisVirusAntibodyCode", "HepatitisVirusEAntibodyCode", "HepatitisVirusCoreAntibodyCode", "SerumAlanineTransaminaseValue", "SerumGlutamicOxaloaceticRansaminaseValue", "Albumin", "TotalBilirubin", "ComprehensiveBilirubin", "BloodCreatinine", "BloodUreaNitrogenDetectionValue", "BloodPotassiumConcentration", "BloodSodiumConcentration", "TotalCholesterol", "Triglyceride", "SerumLowDensityLipoproteinCholesterol", "SerumHeighDensityLipoproteinCholesterol", "CarcinoembryonicAntigenConcentrationValue", "IsChestXPhotography", "ChestXPhotographyDesc", "IsBUltrasoundExamination", "BUltrasoundExaminationDesc", "IsCervicalSmear", "CervicalSmearDesc", "OtherAuxiliaryExamination", "TmcConstitutionClassificationCode", "HealthProblemCode", "TmcConstitutionClassificationResultCode", "HospitalizedDate", "HospitalizedContent", "DischargeDate", "OtherMedicalOrganizationCode", "OtherInpatientNumber", "OtherFamilyBedFacilitiesName", "OtherFamilyBedNumber", "FamilyBedDate", "FamilyBedContent", "FamilyBedLeaveDate", "TcmCode", "DrugName", "DrugDosageFrequency", "DrugDosageUnit", "DrugDosageCount", "DrugDosageTotal", "DrugChannelCode", "MedicationComplianceCode", "VaccineNameCode", "VaccineBatchNumber", "VaccineDate", "VaccineCompanyName", "IsHealthEvaluate", "HealthEvaluateDesc", "HealthGuidanceCode", "RiskFactorControlCode", "TargetWeight", "SuggestedVaccinationNameCode", "CreateTime", "UpdateTime", });
     internal_static_data_medical_GetTResidentHealthRecordsUserInspectRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTResidentHealthRecordsUserInspectRequest_fieldAccessorTable = new

@@ -1,0 +1,130 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "AlgoRecord";
+import "google/api/annotations.proto";
+
+// 算法记录
+service AlgoRecordService {
+  //通过主键id获取医疗机构信息数据
+  rpc GetTAlgoRecord(GetTAlgoRecordRequest) returns (TAlgoRecord) {
+    option (google.api.http) = {
+      get: "/v1/algo/record/{checkId}"
+    };
+  };
+  //添加医疗机构信息数据
+  rpc CreateTAlgoRecord(CreateTAlgoRecordRequest) returns (CreateTAlgoRecordResponse) {
+    option (google.api.http) = {
+      post: "/v1/algo/record"
+      body: "*"
+    };
+  };
+  //更新医疗机构信息数据
+  rpc UpdateTAlgoRecord(UpdateTAlgoRecordRequest) returns (UpdateTAlgoRecordResponse) {
+    option (google.api.http) = {
+      put: "/v1/algo/record"
+      body: "*"
+    };
+  };
+  //分页时间维度查询医疗机构信息数据
+  rpc QueryTAlgoRecordInfo(QueryTAlgoRecordRequest) returns (ListAlgoRecordResponse) {
+    option (google.api.http) = {
+      post: "/v1/algo/record/list"
+      body: "*"
+    };
+  };
+}
+
+message TAlgoRecord {
+  //主键id
+  int64 id = 1;
+  // 算法id
+  int64 algo_id = 2;
+  // 检查id
+  string checkId = 3;
+  // 原始请求参数
+  string originParam = 4;
+  // 请求参数
+  string requestParam = 5;
+  // 响应参数
+  string responseParam = 6;
+  // 创建时间
+  string createTime = 7;
+  // 更新时间
+  string updateTime = 8;
+
+
+}
+
+
+
+
+message GetTAlgoRecordRequest {
+  string checkId = 1;
+}
+
+message CreateTAlgoRecordRequest {
+  // 算法id
+  int64 algo_id = 1;
+  // 检查id
+  string checkId = 2;
+  // 原始请求参数
+  string originParam = 3;
+  // 请求参数
+  string requestParam = 4;
+  // 响应参数
+  string responseParam = 5;
+}
+
+message CreateTAlgoRecordResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+
+message UpdateTAlgoRecordRequest {
+  //主键id
+  int64 id = 1;
+  // 算法id
+  int64 algo_id = 2;
+  // 检查id
+  string checkId = 3;
+  // 原始请求参数
+  string originParam = 4;
+  // 请求参数
+  string requestParam = 5;
+  // 响应参数
+  string responseParam = 6;
+  // 创建时间
+  string createTime = 7;
+  // 更新时间
+  string updateTime = 8;
+}
+
+message UpdateTAlgoRecordResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTAlgoRecordRequest {
+  //主键
+  int64 id = 1;
+  //检查id
+  string checkId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize = 6;
+}
+
+message ListAlgoRecordResponse {
+  //list
+ repeated TAlgoRecord items =1 ;
+}
