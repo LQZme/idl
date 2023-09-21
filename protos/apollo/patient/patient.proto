@@ -25,7 +25,9 @@ message Patient {
   int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
   string occupation = 6; // 职业
-  string district = 7; // 所在地
+  string province = 11; // 省
+  string city = 12; // 市
+  string county = 13; // 县
   string address = 8; // 详细住址
   string birthday = 9; // 生日（出生日期）
   string create_time = 10; // 创建时间
