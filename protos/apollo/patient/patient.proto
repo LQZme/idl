@@ -28,6 +28,9 @@ message Patient {
   string province = 11; // 省
   string city = 12; // 市
   string county = 13; // 县
+  int64 province_id = 14; // 省id
+  int64 city_id = 15; // 市id
+  int64 county_id = 16; // 县id
   string address = 8; // 详细住址
   string birthday = 9; // 生日（出生日期）
   string create_time = 10; // 创建时间
