@@ -14147,12 +14147,16 @@
 					"title": "生日（出生日期）",
 					"type": "string"
 				},
-				"createTime": {
-					"title": "创建时间",
+				"city": {
+					"title": "市",
 					"type": "string"
 				},
-				"district": {
-					"title": "所在地",
+				"county": {
+					"title": "县",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
 					"type": "string"
 				},
 				"gender": {
@@ -14178,6 +14182,10 @@
 				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"province": {
+					"title": "省",
 					"type": "string"
 				}
 			},

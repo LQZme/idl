@@ -636,9 +636,17 @@
           "type": "string",
           "title": "职业"
         },
-        "district": {
+        "province": {
           "type": "string",
-          "title": "所在地"
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
         },
         "address": {
           "type": "string",
