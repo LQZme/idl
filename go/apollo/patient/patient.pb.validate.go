@@ -68,7 +68,11 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for Occupation
 
-	// no validation rules for District
+	// no validation rules for Province
+
+	// no validation rules for City
+
+	// no validation rules for County
 
 	// no validation rules for Address
 
