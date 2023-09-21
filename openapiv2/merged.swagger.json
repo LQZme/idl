@@ -3657,6 +3657,29 @@
 				]
 			}
 		},
+		"/v1/symptoms/tree": {
+			"get": {
+				"operationId": "MultipleSymptomsService_GetDiseaseTree",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/multiple_symptomsDiseaseTreeResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取所有病症的树行结构",
+				"tags": [
+					"MultipleSymptomsService"
+				]
+			}
+		},
 		"/v1/top_disease": {
 			"get": {
 				"operationId": "MultipleSymptomsService_GetTopDisease",
@@ -14084,10 +14107,40 @@
 			},
 			"type": "object"
 		},
+		"multiple_symptomsDiseaseNode": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"parentId": {
+					"format": "int64",
+					"type": "string"
+				},
+				"position": {
+					"type": "string"
+				},
+				"sequence": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"multiple_symptomsDiseaseTreeResp": {
 			"properties": {
-				"treeCode": {
-					"type": "string"
+				"tree": {
+					"items": {
+						"$ref": "#/definitions/multiple_symptomsTreeNode",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -14121,6 +14174,21 @@
 				"treeCode": {
 					"title": "树编码",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_symptomsTreeNode": {
+			"properties": {
+				"child": {
+					"items": {
+						"$ref": "#/definitions/multiple_symptomsTreeNode",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"node": {
+					"$ref": "#/definitions/multiple_symptomsDiseaseNode"
 				}
 			},
 			"type": "object"
