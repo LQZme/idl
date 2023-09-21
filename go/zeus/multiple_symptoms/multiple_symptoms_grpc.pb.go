@@ -8,6 +8,7 @@ package multiple_symptoms
 
 import (
 	context "context"
+	multiple_symptoms "gitlab.yzygs.com/physician/idl/go/apollo/multiple_symptoms"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -23,10 +24,8 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MultipleSymptomsServiceClient interface {
-	// 获取所有的一级病症
-	GetTopDisease(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*WholeTopDisease, error)
-	// 获取当前一级病症下的所有病症
-	GetDiseaseTree(ctx context.Context, in *DiseaseTreeParam, opts ...grpc.CallOption) (*DiseaseTreeResp, error)
+	// 获取所有病症的树行结构
+	GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*multiple_symptoms.DiseaseTreeResp, error)
 }
 
 type multipleSymptomsServiceClient struct {
@@ -37,17 +36,8 @@ func NewMultipleSymptomsServiceClient(cc grpc.ClientConnInterface) MultipleSympt
 	return &multipleSymptomsServiceClient{cc}
 }
 
-func (c *multipleSymptomsServiceClient) GetTopDisease(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*WholeTopDisease, error) {
-	out := new(WholeTopDisease)
-	err := c.cc.Invoke(ctx, "/zeus.multiple_symptoms.MultipleSymptomsService/GetTopDisease", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *multipleSymptomsServiceClient) GetDiseaseTree(ctx context.Context, in *DiseaseTreeParam, opts ...grpc.CallOption) (*DiseaseTreeResp, error) {
-	out := new(DiseaseTreeResp)
+func (c *multipleSymptomsServiceClient) GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*multiple_symptoms.DiseaseTreeResp, error) {
+	out := new(multiple_symptoms.DiseaseTreeResp)
 	err := c.cc.Invoke(ctx, "/zeus.multiple_symptoms.MultipleSymptomsService/GetDiseaseTree", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -59,10 +49,8 @@ func (c *multipleSymptomsServiceClient) GetDiseaseTree(ctx context.Context, in *
 // All implementations must embed UnimplementedMultipleSymptomsServiceServer
 // for forward compatibility
 type MultipleSymptomsServiceServer interface {
-	// 获取所有的一级病症
-	GetTopDisease(context.Context, *emptypb.Empty) (*WholeTopDisease, error)
-	// 获取当前一级病症下的所有病症
-	GetDiseaseTree(context.Context, *DiseaseTreeParam) (*DiseaseTreeResp, error)
+	// 获取所有病症的树行结构
+	GetDiseaseTree(context.Context, *emptypb.Empty) (*multiple_symptoms.DiseaseTreeResp, error)
 	mustEmbedUnimplementedMultipleSymptomsServiceServer()
 }
 
@@ -70,10 +58,7 @@ type MultipleSymptomsServiceServer interface {
 type UnimplementedMultipleSymptomsServiceServer struct {
 }
 
-func (UnimplementedMultipleSymptomsServiceServer) GetTopDisease(context.Context, *emptypb.Empty) (*WholeTopDisease, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetTopDisease not implemented")
-}
-func (UnimplementedMultipleSymptomsServiceServer) GetDiseaseTree(context.Context, *DiseaseTreeParam) (*DiseaseTreeResp, error) {
+func (UnimplementedMultipleSymptomsServiceServer) GetDiseaseTree(context.Context, *emptypb.Empty) (*multiple_symptoms.DiseaseTreeResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseTree not implemented")
 }
 func (UnimplementedMultipleSymptomsServiceServer) mustEmbedUnimplementedMultipleSymptomsServiceServer() {
@@ -90,26 +75,8 @@ func RegisterMultipleSymptomsServiceServer(s grpc.ServiceRegistrar, srv Multiple
 	s.RegisterService(&MultipleSymptomsService_ServiceDesc, srv)
 }
 
-func _MultipleSymptomsService_GetTopDisease_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MultipleSymptomsServiceServer).GetTopDisease(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.multiple_symptoms.MultipleSymptomsService/GetTopDisease",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MultipleSymptomsServiceServer).GetTopDisease(ctx, req.(*emptypb.Empty))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 func _MultipleSymptomsService_GetDiseaseTree_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DiseaseTreeParam)
+	in := new(emptypb.Empty)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -121,7 +88,7 @@ func _MultipleSymptomsService_GetDiseaseTree_Handler(srv interface{}, ctx contex
 		FullMethod: "/zeus.multiple_symptoms.MultipleSymptomsService/GetDiseaseTree",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MultipleSymptomsServiceServer).GetDiseaseTree(ctx, req.(*DiseaseTreeParam))
+		return srv.(MultipleSymptomsServiceServer).GetDiseaseTree(ctx, req.(*emptypb.Empty))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -133,10 +100,6 @@ var MultipleSymptomsService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "zeus.multiple_symptoms.MultipleSymptomsService",
 	HandlerType: (*MultipleSymptomsServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
-		{
-			MethodName: "GetTopDisease",
-			Handler:    _MultipleSymptomsService_GetTopDisease_Handler,
-		},
 		{
 			MethodName: "GetDiseaseTree",
 			Handler:    _MultipleSymptomsService_GetDiseaseTree_Handler,
