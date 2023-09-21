@@ -648,6 +648,21 @@
           "type": "string",
           "title": "县"
         },
+        "provinceId": {
+          "type": "string",
+          "format": "int64",
+          "title": "省id"
+        },
+        "cityId": {
+          "type": "string",
+          "format": "int64",
+          "title": "市id"
+        },
+        "countyId": {
+          "type": "string",
+          "format": "int64",
+          "title": "县id"
+        },
         "address": {
           "type": "string",
           "title": "详细住址"

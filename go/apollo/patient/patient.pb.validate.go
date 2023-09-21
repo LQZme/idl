@@ -74,6 +74,12 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for County
 
+	// no validation rules for ProvinceId
+
+	// no validation rules for CityId
+
+	// no validation rules for CountyId
+
 	// no validation rules for Address
 
 	// no validation rules for Birthday
