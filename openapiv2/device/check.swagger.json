@@ -1,0 +1,229 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "device/check.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "CheckService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/infrared-check/infrared/upload": {
+      "post": {
+        "summary": "红外图像上传处理接口",
+        "operationId": "CheckService_UploadInfrared",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceInfraredVo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceInfraredDataRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "deviceEnvironParamRequest": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "参数类型 0：温度，1：湿度"
+        },
+        "typeText": {
+          "type": "string",
+          "title": "参数类型文本 0：温度，1：湿度"
+        },
+        "paramName": {
+          "type": "string",
+          "title": "参数名称"
+        },
+        "paramValue": {
+          "type": "string",
+          "title": "参数值"
+        },
+        "asDefault": {
+          "type": "boolean",
+          "title": "标记是否作为当前环境默认使用的传感器值"
+        }
+      },
+      "title": "环境信息"
+    },
+    "deviceInfraredDataRequest": {
+      "type": "object",
+      "properties": {
+        "msgId": {
+          "type": "string",
+          "title": "消息id，不能为空"
+        },
+        "temperatures": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          },
+          "title": "图像温度数组不能为空,List\u003cint64\u003e"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度，不能为空，单位为像素"
+        },
+        "imageHeigh": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度，不能为空，单位为像素"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceEnvironParamRequest"
+          },
+          "title": "环境参数类"
+        }
+      },
+      "title": "查询设备信息"
+    },
+    "deviceInfraredVo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id  返回为空"
+        },
+        "msgId": {
+          "type": "string",
+          "title": "消息id"
+        },
+        "temperaturesUrl": {
+          "type": "string",
+          "title": "温度数组文件路径"
+        },
+        "grayscaleUrl": {
+          "type": "string",
+          "title": "灰度数组文件路径"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "灰度生成图像"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "positionName": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceEnvironParamRequest"
+          },
+          "title": "环境参数数据"
+        }
+      },
+      "title": "查询设备信息"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

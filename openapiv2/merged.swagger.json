@@ -310,6 +310,39 @@
 				]
 			}
 		},
+		"/infrared-check/infrared/upload": {
+			"post": {
+				"operationId": "CheckService_UploadInfrared",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceInfraredDataRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceInfraredVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "红外图像上传处理接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/v1/assisted_consultation/consultation": {
 			"get": {
 				"operationId": "AssistedConsultationService_GetConsultationList",
@@ -4500,6 +4533,152 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"deviceEnvironParamRequest": {
+			"properties": {
+				"asDefault": {
+					"title": "标记是否作为当前环境默认使用的传感器值",
+					"type": "boolean"
+				},
+				"paramName": {
+					"title": "参数名称",
+					"type": "string"
+				},
+				"paramValue": {
+					"title": "参数值",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "参数类型 0：温度，1：湿度",
+					"type": "string"
+				},
+				"typeText": {
+					"title": "参数类型文本 0：温度，1：湿度",
+					"type": "string"
+				}
+			},
+			"title": "环境信息",
+			"type": "object"
+		},
+		"deviceInfraredDataRequest": {
+			"properties": {
+				"acquisitionTime": {
+					"title": "采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间",
+					"type": "string"
+				},
+				"environParams": {
+					"items": {
+						"$ref": "#/definitions/deviceEnvironParamRequest",
+						"type": "object"
+					},
+					"title": "环境参数类",
+					"type": "array"
+				},
+				"imageHeigh": {
+					"format": "int64",
+					"title": "图像高度，不能为空，单位为像素",
+					"type": "string"
+				},
+				"imageWidth": {
+					"format": "int64",
+					"title": "图像宽度，不能为空，单位为像素",
+					"type": "string"
+				},
+				"msgId": {
+					"title": "消息id，不能为空",
+					"type": "string"
+				},
+				"positionType": {
+					"title": "体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位",
+					"type": "string"
+				},
+				"temperatureCoefficient": {
+					"format": "int64",
+					"title": "温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100",
+					"type": "string"
+				},
+				"temperatures": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"title": "图像温度数组不能为空,List\u003cint64\u003e",
+					"type": "array"
+				}
+			},
+			"title": "查询设备信息",
+			"type": "object"
+		},
+		"deviceInfraredVo": {
+			"properties": {
+				"acquisitionTime": {
+					"title": "采集时间 非必传，如果不传值默认为请求时间",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"environParams": {
+					"items": {
+						"$ref": "#/definitions/deviceEnvironParamRequest",
+						"type": "object"
+					},
+					"title": "环境参数数据",
+					"type": "array"
+				},
+				"grayscaleUrl": {
+					"title": "灰度数组文件路径",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id  返回为空",
+					"type": "string"
+				},
+				"imageHeight": {
+					"format": "int64",
+					"title": "图像高度px",
+					"type": "string"
+				},
+				"imageUrl": {
+					"title": "灰度生成图像",
+					"type": "string"
+				},
+				"imageWidth": {
+					"format": "int64",
+					"title": "图像宽度px",
+					"type": "string"
+				},
+				"msgId": {
+					"title": "消息id",
+					"type": "string"
+				},
+				"positionName": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"positionType": {
+					"title": "体位类型",
+					"type": "string"
+				},
+				"temperatureCoefficient": {
+					"format": "int64",
+					"title": "温度系数",
+					"type": "string"
+				},
+				"temperaturesUrl": {
+					"title": "温度数组文件路径",
+					"type": "string"
+				},
+				"uniqueId": {
+					"title": "生成唯一id做幂等",
+					"type": "string"
+				}
+			},
+			"title": "查询设备信息",
 			"type": "object"
 		},
 		"devicePageResponseDeviceInfoListVo": {
