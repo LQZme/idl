@@ -418,6 +418,14 @@
         "otherDisposals": {
           "type": "string",
           "title": "其他医院处置"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

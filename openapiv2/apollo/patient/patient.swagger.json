@@ -58,9 +58,32 @@
           "type": "string",
           "title": "职业"
         },
-        "district": {
+        "province": {
           "type": "string",
-          "title": "所在地"
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
+        },
+        "provinceId": {
+          "type": "string",
+          "format": "int64",
+          "title": "省id"
+        },
+        "cityId": {
+          "type": "string",
+          "format": "int64",
+          "title": "市id"
+        },
+        "countyId": {
+          "type": "string",
+          "format": "int64",
+          "title": "县id"
         },
         "address": {
           "type": "string",

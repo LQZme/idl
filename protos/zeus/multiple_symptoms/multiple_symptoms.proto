@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package zeus.multiple_symptoms;
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/multiple_symptoms";
+option java_package = "zeus.multiple_symptoms";
+option java_outer_classname = "MultipleSymptomsOuterClass";
+import "apollo/multiple_symptoms/multiple_symptoms.proto";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MultipleSymptomsService {
+
+  //获取所有病症的树行结构
+  rpc GetDiseaseTree(google.protobuf.Empty) returns (apollo.multiple_symptoms.DiseaseTreeResp) {
+    option (google.api.http) = {
+      get: "/v1/symptoms/tree"
+    };
+  };
+
+}

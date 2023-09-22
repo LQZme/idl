@@ -6495,60 +6495,123 @@ public final class MedicalRecordOuterClass {
      * 家族史
      * </pre>
      *
-     * <code>string family_history = 34;</code>
-     * @return The familyHistory.
+     * <code>repeated string family_history = 34;</code>
+     * @return A list containing the familyHistory.
      */
-    java.lang.String getFamilyHistory();
+    java.util.List<java.lang.String>
+        getFamilyHistoryList();
     /**
      * <pre>
      * 家族史
      * </pre>
      *
-     * <code>string family_history = 34;</code>
-     * @return The bytes for familyHistory.
+     * <code>repeated string family_history = 34;</code>
+     * @return The count of familyHistory.
+     */
+    int getFamilyHistoryCount();
+    /**
+     * <pre>
+     * 家族史
+     * </pre>
+     *
+     * <code>repeated string family_history = 34;</code>
+     * @param index The index of the element to return.
+     * @return The familyHistory at the given index.
+     */
+    java.lang.String getFamilyHistory(int index);
+    /**
+     * <pre>
+     * 家族史
+     * </pre>
+     *
+     * <code>repeated string family_history = 34;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the familyHistory at the given index.
      */
     com.google.protobuf.ByteString
-        getFamilyHistoryBytes();
+        getFamilyHistoryBytes(int index);
 
     /**
      * <pre>
      * 婚育史
      * </pre>
      *
-     * <code>string marital_reproductive_history = 35;</code>
-     * @return The maritalReproductiveHistory.
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @return A list containing the maritalReproductiveHistory.
      */
-    java.lang.String getMaritalReproductiveHistory();
+    java.util.List<java.lang.String>
+        getMaritalReproductiveHistoryList();
     /**
      * <pre>
      * 婚育史
      * </pre>
      *
-     * <code>string marital_reproductive_history = 35;</code>
-     * @return The bytes for maritalReproductiveHistory.
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @return The count of maritalReproductiveHistory.
+     */
+    int getMaritalReproductiveHistoryCount();
+    /**
+     * <pre>
+     * 婚育史
+     * </pre>
+     *
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @param index The index of the element to return.
+     * @return The maritalReproductiveHistory at the given index.
+     */
+    java.lang.String getMaritalReproductiveHistory(int index);
+    /**
+     * <pre>
+     * 婚育史
+     * </pre>
+     *
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the maritalReproductiveHistory at the given index.
      */
     com.google.protobuf.ByteString
-        getMaritalReproductiveHistoryBytes();
+        getMaritalReproductiveHistoryBytes(int index);
 
     /**
      * <pre>
      * 过敏史
      * </pre>
      *
-     * <code>string allergy_history = 36;</code>
-     * @return The allergyHistory.
+     * <code>repeated string allergy_history = 36;</code>
+     * @return A list containing the allergyHistory.
      */
-    java.lang.String getAllergyHistory();
+    java.util.List<java.lang.String>
+        getAllergyHistoryList();
     /**
      * <pre>
      * 过敏史
      * </pre>
      *
-     * <code>string allergy_history = 36;</code>
-     * @return The bytes for allergyHistory.
+     * <code>repeated string allergy_history = 36;</code>
+     * @return The count of allergyHistory.
+     */
+    int getAllergyHistoryCount();
+    /**
+     * <pre>
+     * 过敏史
+     * </pre>
+     *
+     * <code>repeated string allergy_history = 36;</code>
+     * @param index The index of the element to return.
+     * @return The allergyHistory at the given index.
+     */
+    java.lang.String getAllergyHistory(int index);
+    /**
+     * <pre>
+     * 过敏史
+     * </pre>
+     *
+     * <code>repeated string allergy_history = 36;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the allergyHistory at the given index.
      */
     com.google.protobuf.ByteString
-        getAllergyHistoryBytes();
+        getAllergyHistoryBytes(int index);
 
     /**
      * <pre>
@@ -6585,20 +6648,41 @@ public final class MedicalRecordOuterClass {
      * 治疗建议
      * </pre>
      *
-     * <code>string treatment_recommendations = 39;</code>
-     * @return The treatmentRecommendations.
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @return A list containing the treatmentRecommendations.
      */
-    java.lang.String getTreatmentRecommendations();
+    java.util.List<java.lang.String>
+        getTreatmentRecommendationsList();
     /**
      * <pre>
      * 治疗建议
      * </pre>
      *
-     * <code>string treatment_recommendations = 39;</code>
-     * @return The bytes for treatmentRecommendations.
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @return The count of treatmentRecommendations.
+     */
+    int getTreatmentRecommendationsCount();
+    /**
+     * <pre>
+     * 治疗建议
+     * </pre>
+     *
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @param index The index of the element to return.
+     * @return The treatmentRecommendations at the given index.
+     */
+    java.lang.String getTreatmentRecommendations(int index);
+    /**
+     * <pre>
+     * 治疗建议
+     * </pre>
+     *
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the treatmentRecommendations at the given index.
      */
     com.google.protobuf.ByteString
-        getTreatmentRecommendationsBytes();
+        getTreatmentRecommendationsBytes(int index);
 
     /**
      * <pre>
@@ -7180,11 +7264,15 @@ public final class MedicalRecordOuterClass {
       name_ = "";
       phone_ = "";
       birthday_ = "";
-      familyHistory_ = "";
-      maritalReproductiveHistory_ = "";
-      allergyHistory_ = "";
+      familyHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      maritalReproductiveHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      allergyHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       onsetSolarTerm_ = "";
-      treatmentRecommendations_ = "";
+      treatmentRecommendations_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       doctor_ = "";
       chiefComplaint_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
@@ -7526,143 +7614,161 @@ public final class MedicalRecordOuterClass {
 
     public static final int FAMILY_HISTORY_FIELD_NUMBER = 34;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object familyHistory_ = "";
+    private com.google.protobuf.LazyStringArrayList familyHistory_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 家族史
      * </pre>
      *
-     * <code>string family_history = 34;</code>
-     * @return The familyHistory.
+     * <code>repeated string family_history = 34;</code>
+     * @return A list containing the familyHistory.
      */
-    @java.lang.Override
-    public java.lang.String getFamilyHistory() {
-      java.lang.Object ref = familyHistory_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        familyHistory_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getFamilyHistoryList() {
+      return familyHistory_;
     }
     /**
      * <pre>
      * 家族史
      * </pre>
      *
-     * <code>string family_history = 34;</code>
-     * @return The bytes for familyHistory.
+     * <code>repeated string family_history = 34;</code>
+     * @return The count of familyHistory.
      */
-    @java.lang.Override
+    public int getFamilyHistoryCount() {
+      return familyHistory_.size();
+    }
+    /**
+     * <pre>
+     * 家族史
+     * </pre>
+     *
+     * <code>repeated string family_history = 34;</code>
+     * @param index The index of the element to return.
+     * @return The familyHistory at the given index.
+     */
+    public java.lang.String getFamilyHistory(int index) {
+      return familyHistory_.get(index);
+    }
+    /**
+     * <pre>
+     * 家族史
+     * </pre>
+     *
+     * <code>repeated string family_history = 34;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the familyHistory at the given index.
+     */
     public com.google.protobuf.ByteString
-        getFamilyHistoryBytes() {
-      java.lang.Object ref = familyHistory_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        familyHistory_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getFamilyHistoryBytes(int index) {
+      return familyHistory_.getByteString(index);
     }
 
     public static final int MARITAL_REPRODUCTIVE_HISTORY_FIELD_NUMBER = 35;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object maritalReproductiveHistory_ = "";
+    private com.google.protobuf.LazyStringArrayList maritalReproductiveHistory_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 婚育史
      * </pre>
      *
-     * <code>string marital_reproductive_history = 35;</code>
-     * @return The maritalReproductiveHistory.
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @return A list containing the maritalReproductiveHistory.
      */
-    @java.lang.Override
-    public java.lang.String getMaritalReproductiveHistory() {
-      java.lang.Object ref = maritalReproductiveHistory_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        maritalReproductiveHistory_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getMaritalReproductiveHistoryList() {
+      return maritalReproductiveHistory_;
     }
     /**
      * <pre>
      * 婚育史
      * </pre>
      *
-     * <code>string marital_reproductive_history = 35;</code>
-     * @return The bytes for maritalReproductiveHistory.
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @return The count of maritalReproductiveHistory.
      */
-    @java.lang.Override
+    public int getMaritalReproductiveHistoryCount() {
+      return maritalReproductiveHistory_.size();
+    }
+    /**
+     * <pre>
+     * 婚育史
+     * </pre>
+     *
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @param index The index of the element to return.
+     * @return The maritalReproductiveHistory at the given index.
+     */
+    public java.lang.String getMaritalReproductiveHistory(int index) {
+      return maritalReproductiveHistory_.get(index);
+    }
+    /**
+     * <pre>
+     * 婚育史
+     * </pre>
+     *
+     * <code>repeated string marital_reproductive_history = 35;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the maritalReproductiveHistory at the given index.
+     */
     public com.google.protobuf.ByteString
-        getMaritalReproductiveHistoryBytes() {
-      java.lang.Object ref = maritalReproductiveHistory_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        maritalReproductiveHistory_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getMaritalReproductiveHistoryBytes(int index) {
+      return maritalReproductiveHistory_.getByteString(index);
     }
 
     public static final int ALLERGY_HISTORY_FIELD_NUMBER = 36;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object allergyHistory_ = "";
+    private com.google.protobuf.LazyStringArrayList allergyHistory_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 过敏史
      * </pre>
      *
-     * <code>string allergy_history = 36;</code>
-     * @return The allergyHistory.
+     * <code>repeated string allergy_history = 36;</code>
+     * @return A list containing the allergyHistory.
      */
-    @java.lang.Override
-    public java.lang.String getAllergyHistory() {
-      java.lang.Object ref = allergyHistory_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        allergyHistory_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getAllergyHistoryList() {
+      return allergyHistory_;
     }
     /**
      * <pre>
      * 过敏史
      * </pre>
      *
-     * <code>string allergy_history = 36;</code>
-     * @return The bytes for allergyHistory.
+     * <code>repeated string allergy_history = 36;</code>
+     * @return The count of allergyHistory.
      */
-    @java.lang.Override
+    public int getAllergyHistoryCount() {
+      return allergyHistory_.size();
+    }
+    /**
+     * <pre>
+     * 过敏史
+     * </pre>
+     *
+     * <code>repeated string allergy_history = 36;</code>
+     * @param index The index of the element to return.
+     * @return The allergyHistory at the given index.
+     */
+    public java.lang.String getAllergyHistory(int index) {
+      return allergyHistory_.get(index);
+    }
+    /**
+     * <pre>
+     * 过敏史
+     * </pre>
+     *
+     * <code>repeated string allergy_history = 36;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the allergyHistory at the given index.
+     */
     public com.google.protobuf.ByteString
-        getAllergyHistoryBytes() {
-      java.lang.Object ref = allergyHistory_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        allergyHistory_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getAllergyHistoryBytes(int index) {
+      return allergyHistory_.getByteString(index);
     }
 
     public static final int DIAGNOSIS_TREATMENT_SIGN_FIELD_NUMBER = 37;
@@ -7729,49 +7835,55 @@ public final class MedicalRecordOuterClass {
 
     public static final int TREATMENT_RECOMMENDATIONS_FIELD_NUMBER = 39;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object treatmentRecommendations_ = "";
+    private com.google.protobuf.LazyStringArrayList treatmentRecommendations_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 治疗建议
      * </pre>
      *
-     * <code>string treatment_recommendations = 39;</code>
-     * @return The treatmentRecommendations.
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @return A list containing the treatmentRecommendations.
      */
-    @java.lang.Override
-    public java.lang.String getTreatmentRecommendations() {
-      java.lang.Object ref = treatmentRecommendations_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        treatmentRecommendations_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getTreatmentRecommendationsList() {
+      return treatmentRecommendations_;
     }
     /**
      * <pre>
      * 治疗建议
      * </pre>
      *
-     * <code>string treatment_recommendations = 39;</code>
-     * @return The bytes for treatmentRecommendations.
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @return The count of treatmentRecommendations.
      */
-    @java.lang.Override
+    public int getTreatmentRecommendationsCount() {
+      return treatmentRecommendations_.size();
+    }
+    /**
+     * <pre>
+     * 治疗建议
+     * </pre>
+     *
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @param index The index of the element to return.
+     * @return The treatmentRecommendations at the given index.
+     */
+    public java.lang.String getTreatmentRecommendations(int index) {
+      return treatmentRecommendations_.get(index);
+    }
+    /**
+     * <pre>
+     * 治疗建议
+     * </pre>
+     *
+     * <code>repeated string treatment_recommendations = 39;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the treatmentRecommendations at the given index.
+     */
     public com.google.protobuf.ByteString
-        getTreatmentRecommendationsBytes() {
-      java.lang.Object ref = treatmentRecommendations_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        treatmentRecommendations_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getTreatmentRecommendationsBytes(int index) {
+      return treatmentRecommendations_.getByteString(index);
     }
 
     public static final int DOCTOR_FIELD_NUMBER = 11;
@@ -8729,14 +8841,14 @@ public final class MedicalRecordOuterClass {
       if (breath_ != 0L) {
         output.writeInt64(33, breath_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(familyHistory_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 34, familyHistory_);
+      for (int i = 0; i < familyHistory_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 34, familyHistory_.getRaw(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalReproductiveHistory_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 35, maritalReproductiveHistory_);
+      for (int i = 0; i < maritalReproductiveHistory_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 35, maritalReproductiveHistory_.getRaw(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(allergyHistory_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 36, allergyHistory_);
+      for (int i = 0; i < allergyHistory_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 36, allergyHistory_.getRaw(i));
       }
       if (diagnosisTreatmentSign_ != 0L) {
         output.writeInt64(37, diagnosisTreatmentSign_);
@@ -8744,8 +8856,8 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(onsetSolarTerm_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 38, onsetSolarTerm_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatmentRecommendations_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, treatmentRecommendations_);
+      for (int i = 0; i < treatmentRecommendations_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, treatmentRecommendations_.getRaw(i));
       }
       for (int i = 0; i < auxiliaryExamination_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 40, auxiliaryExamination_.getRaw(i));
@@ -8910,14 +9022,29 @@ public final class MedicalRecordOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(33, breath_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(familyHistory_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, familyHistory_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < familyHistory_.size(); i++) {
+          dataSize += computeStringSizeNoTag(familyHistory_.getRaw(i));
+        }
+        size += dataSize;
+        size += 2 * getFamilyHistoryList().size();
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalReproductiveHistory_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(35, maritalReproductiveHistory_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < maritalReproductiveHistory_.size(); i++) {
+          dataSize += computeStringSizeNoTag(maritalReproductiveHistory_.getRaw(i));
+        }
+        size += dataSize;
+        size += 2 * getMaritalReproductiveHistoryList().size();
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(allergyHistory_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(36, allergyHistory_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < allergyHistory_.size(); i++) {
+          dataSize += computeStringSizeNoTag(allergyHistory_.getRaw(i));
+        }
+        size += dataSize;
+        size += 2 * getAllergyHistoryList().size();
       }
       if (diagnosisTreatmentSign_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -8926,8 +9053,13 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(onsetSolarTerm_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, onsetSolarTerm_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatmentRecommendations_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, treatmentRecommendations_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < treatmentRecommendations_.size(); i++) {
+          dataSize += computeStringSizeNoTag(treatmentRecommendations_.getRaw(i));
+        }
+        size += dataSize;
+        size += 2 * getTreatmentRecommendationsList().size();
       }
       {
         int dataSize = 0;
@@ -8992,18 +9124,18 @@ public final class MedicalRecordOuterClass {
               other.getDiastolicPressure())) return false;
       if (getBreath()
           != other.getBreath()) return false;
-      if (!getFamilyHistory()
-          .equals(other.getFamilyHistory())) return false;
-      if (!getMaritalReproductiveHistory()
-          .equals(other.getMaritalReproductiveHistory())) return false;
-      if (!getAllergyHistory()
-          .equals(other.getAllergyHistory())) return false;
+      if (!getFamilyHistoryList()
+          .equals(other.getFamilyHistoryList())) return false;
+      if (!getMaritalReproductiveHistoryList()
+          .equals(other.getMaritalReproductiveHistoryList())) return false;
+      if (!getAllergyHistoryList()
+          .equals(other.getAllergyHistoryList())) return false;
       if (getDiagnosisTreatmentSign()
           != other.getDiagnosisTreatmentSign()) return false;
       if (!getOnsetSolarTerm()
           .equals(other.getOnsetSolarTerm())) return false;
-      if (!getTreatmentRecommendations()
-          .equals(other.getTreatmentRecommendations())) return false;
+      if (!getTreatmentRecommendationsList()
+          .equals(other.getTreatmentRecommendationsList())) return false;
       if (!getDoctor()
           .equals(other.getDoctor())) return false;
       if (!getChiefComplaintList()
@@ -9089,19 +9221,27 @@ public final class MedicalRecordOuterClass {
       hash = (37 * hash) + BREATH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getBreath());
-      hash = (37 * hash) + FAMILY_HISTORY_FIELD_NUMBER;
-      hash = (53 * hash) + getFamilyHistory().hashCode();
-      hash = (37 * hash) + MARITAL_REPRODUCTIVE_HISTORY_FIELD_NUMBER;
-      hash = (53 * hash) + getMaritalReproductiveHistory().hashCode();
-      hash = (37 * hash) + ALLERGY_HISTORY_FIELD_NUMBER;
-      hash = (53 * hash) + getAllergyHistory().hashCode();
+      if (getFamilyHistoryCount() > 0) {
+        hash = (37 * hash) + FAMILY_HISTORY_FIELD_NUMBER;
+        hash = (53 * hash) + getFamilyHistoryList().hashCode();
+      }
+      if (getMaritalReproductiveHistoryCount() > 0) {
+        hash = (37 * hash) + MARITAL_REPRODUCTIVE_HISTORY_FIELD_NUMBER;
+        hash = (53 * hash) + getMaritalReproductiveHistoryList().hashCode();
+      }
+      if (getAllergyHistoryCount() > 0) {
+        hash = (37 * hash) + ALLERGY_HISTORY_FIELD_NUMBER;
+        hash = (53 * hash) + getAllergyHistoryList().hashCode();
+      }
       hash = (37 * hash) + DIAGNOSIS_TREATMENT_SIGN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDiagnosisTreatmentSign());
       hash = (37 * hash) + ONSET_SOLAR_TERM_FIELD_NUMBER;
       hash = (53 * hash) + getOnsetSolarTerm().hashCode();
-      hash = (37 * hash) + TREATMENT_RECOMMENDATIONS_FIELD_NUMBER;
-      hash = (53 * hash) + getTreatmentRecommendations().hashCode();
+      if (getTreatmentRecommendationsCount() > 0) {
+        hash = (37 * hash) + TREATMENT_RECOMMENDATIONS_FIELD_NUMBER;
+        hash = (53 * hash) + getTreatmentRecommendationsList().hashCode();
+      }
       hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
       hash = (53 * hash) + getDoctor().hashCode();
       if (getChiefComplaintCount() > 0) {
@@ -9312,12 +9452,16 @@ public final class MedicalRecordOuterClass {
         systolicPressure_ = 0F;
         diastolicPressure_ = 0F;
         breath_ = 0L;
-        familyHistory_ = "";
-        maritalReproductiveHistory_ = "";
-        allergyHistory_ = "";
+        familyHistory_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        maritalReproductiveHistory_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        allergyHistory_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         diagnosisTreatmentSign_ = 0L;
         onsetSolarTerm_ = "";
-        treatmentRecommendations_ = "";
+        treatmentRecommendations_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         doctor_ = "";
         chiefComplaint_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
@@ -9421,12 +9565,15 @@ public final class MedicalRecordOuterClass {
           result.breath_ = breath_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
+          familyHistory_.makeImmutable();
           result.familyHistory_ = familyHistory_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
+          maritalReproductiveHistory_.makeImmutable();
           result.maritalReproductiveHistory_ = maritalReproductiveHistory_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
+          allergyHistory_.makeImmutable();
           result.allergyHistory_ = allergyHistory_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
@@ -9436,6 +9583,7 @@ public final class MedicalRecordOuterClass {
           result.onsetSolarTerm_ = onsetSolarTerm_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
+          treatmentRecommendations_.makeImmutable();
           result.treatmentRecommendations_ = treatmentRecommendations_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
@@ -9600,19 +9748,34 @@ public final class MedicalRecordOuterClass {
         if (other.getBreath() != 0L) {
           setBreath(other.getBreath());
         }
-        if (!other.getFamilyHistory().isEmpty()) {
-          familyHistory_ = other.familyHistory_;
-          bitField0_ |= 0x00002000;
+        if (!other.familyHistory_.isEmpty()) {
+          if (familyHistory_.isEmpty()) {
+            familyHistory_ = other.familyHistory_;
+            bitField0_ |= 0x00002000;
+          } else {
+            ensureFamilyHistoryIsMutable();
+            familyHistory_.addAll(other.familyHistory_);
+          }
           onChanged();
         }
-        if (!other.getMaritalReproductiveHistory().isEmpty()) {
-          maritalReproductiveHistory_ = other.maritalReproductiveHistory_;
-          bitField0_ |= 0x00004000;
+        if (!other.maritalReproductiveHistory_.isEmpty()) {
+          if (maritalReproductiveHistory_.isEmpty()) {
+            maritalReproductiveHistory_ = other.maritalReproductiveHistory_;
+            bitField0_ |= 0x00004000;
+          } else {
+            ensureMaritalReproductiveHistoryIsMutable();
+            maritalReproductiveHistory_.addAll(other.maritalReproductiveHistory_);
+          }
           onChanged();
         }
-        if (!other.getAllergyHistory().isEmpty()) {
-          allergyHistory_ = other.allergyHistory_;
-          bitField0_ |= 0x00008000;
+        if (!other.allergyHistory_.isEmpty()) {
+          if (allergyHistory_.isEmpty()) {
+            allergyHistory_ = other.allergyHistory_;
+            bitField0_ |= 0x00008000;
+          } else {
+            ensureAllergyHistoryIsMutable();
+            allergyHistory_.addAll(other.allergyHistory_);
+          }
           onChanged();
         }
         if (other.getDiagnosisTreatmentSign() != 0L) {
@@ -9623,9 +9786,14 @@ public final class MedicalRecordOuterClass {
           bitField0_ |= 0x00020000;
           onChanged();
         }
-        if (!other.getTreatmentRecommendations().isEmpty()) {
-          treatmentRecommendations_ = other.treatmentRecommendations_;
-          bitField0_ |= 0x00040000;
+        if (!other.treatmentRecommendations_.isEmpty()) {
+          if (treatmentRecommendations_.isEmpty()) {
+            treatmentRecommendations_ = other.treatmentRecommendations_;
+            bitField0_ |= 0x00040000;
+          } else {
+            ensureTreatmentRecommendationsIsMutable();
+            treatmentRecommendations_.addAll(other.treatmentRecommendations_);
+          }
           onChanged();
         }
         if (!other.getDoctor().isEmpty()) {
@@ -9943,18 +10111,21 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 264
               case 274: {
-                familyHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureFamilyHistoryIsMutable();
+                familyHistory_.add(s);
                 break;
               } // case 274
               case 282: {
-                maritalReproductiveHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureMaritalReproductiveHistoryIsMutable();
+                maritalReproductiveHistory_.add(s);
                 break;
               } // case 282
               case 290: {
-                allergyHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureAllergyHistoryIsMutable();
+                allergyHistory_.add(s);
                 break;
               } // case 290
               case 296: {
@@ -9968,8 +10139,9 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 306
               case 314: {
-                treatmentRecommendations_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00040000;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureTreatmentRecommendationsIsMutable();
+                treatmentRecommendations_.add(s);
                 break;
               } // case 314
               case 322: {
@@ -10727,61 +10899,78 @@ public final class MedicalRecordOuterClass {
         return this;
       }
 
-      private java.lang.Object familyHistory_ = "";
-      /**
-       * <pre>
-       * 家族史
-       * </pre>
-       *
-       * <code>string family_history = 34;</code>
-       * @return The familyHistory.
-       */
-      public java.lang.String getFamilyHistory() {
-        java.lang.Object ref = familyHistory_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          familyHistory_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList familyHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureFamilyHistoryIsMutable() {
+        if (!familyHistory_.isModifiable()) {
+          familyHistory_ = new com.google.protobuf.LazyStringArrayList(familyHistory_);
         }
+        bitField0_ |= 0x00002000;
       }
       /**
        * <pre>
        * 家族史
        * </pre>
        *
-       * <code>string family_history = 34;</code>
-       * @return The bytes for familyHistory.
+       * <code>repeated string family_history = 34;</code>
+       * @return A list containing the familyHistory.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getFamilyHistoryList() {
+        familyHistory_.makeImmutable();
+        return familyHistory_;
+      }
+      /**
+       * <pre>
+       * 家族史
+       * </pre>
+       *
+       * <code>repeated string family_history = 34;</code>
+       * @return The count of familyHistory.
+       */
+      public int getFamilyHistoryCount() {
+        return familyHistory_.size();
+      }
+      /**
+       * <pre>
+       * 家族史
+       * </pre>
+       *
+       * <code>repeated string family_history = 34;</code>
+       * @param index The index of the element to return.
+       * @return The familyHistory at the given index.
+       */
+      public java.lang.String getFamilyHistory(int index) {
+        return familyHistory_.get(index);
+      }
+      /**
+       * <pre>
+       * 家族史
+       * </pre>
+       *
+       * <code>repeated string family_history = 34;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the familyHistory at the given index.
        */
       public com.google.protobuf.ByteString
-          getFamilyHistoryBytes() {
-        java.lang.Object ref = familyHistory_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          familyHistory_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getFamilyHistoryBytes(int index) {
+        return familyHistory_.getByteString(index);
       }
       /**
        * <pre>
        * 家族史
        * </pre>
        *
-       * <code>string family_history = 34;</code>
+       * <code>repeated string family_history = 34;</code>
+       * @param index The index to set the value at.
        * @param value The familyHistory to set.
        * @return This builder for chaining.
        */
       public Builder setFamilyHistory(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        familyHistory_ = value;
+        ensureFamilyHistoryIsMutable();
+        familyHistory_.set(index, value);
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
@@ -10791,12 +10980,16 @@ public final class MedicalRecordOuterClass {
        * 家族史
        * </pre>
        *
-       * <code>string family_history = 34;</code>
+       * <code>repeated string family_history = 34;</code>
+       * @param value The familyHistory to add.
        * @return This builder for chaining.
        */
-      public Builder clearFamilyHistory() {
-        familyHistory_ = getDefaultInstance().getFamilyHistory();
-        bitField0_ = (bitField0_ & ~0x00002000);
+      public Builder addFamilyHistory(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureFamilyHistoryIsMutable();
+        familyHistory_.add(value);
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -10805,75 +10998,126 @@ public final class MedicalRecordOuterClass {
        * 家族史
        * </pre>
        *
-       * <code>string family_history = 34;</code>
-       * @param value The bytes for familyHistory to set.
+       * <code>repeated string family_history = 34;</code>
+       * @param values The familyHistory to add.
        * @return This builder for chaining.
        */
-      public Builder setFamilyHistoryBytes(
+      public Builder addAllFamilyHistory(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureFamilyHistoryIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, familyHistory_);
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 家族史
+       * </pre>
+       *
+       * <code>repeated string family_history = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFamilyHistory() {
+        familyHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00002000);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 家族史
+       * </pre>
+       *
+       * <code>repeated string family_history = 34;</code>
+       * @param value The bytes of the familyHistory to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFamilyHistoryBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        familyHistory_ = value;
+        ensureFamilyHistoryIsMutable();
+        familyHistory_.add(value);
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
 
-      private java.lang.Object maritalReproductiveHistory_ = "";
-      /**
-       * <pre>
-       * 婚育史
-       * </pre>
-       *
-       * <code>string marital_reproductive_history = 35;</code>
-       * @return The maritalReproductiveHistory.
-       */
-      public java.lang.String getMaritalReproductiveHistory() {
-        java.lang.Object ref = maritalReproductiveHistory_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          maritalReproductiveHistory_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList maritalReproductiveHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureMaritalReproductiveHistoryIsMutable() {
+        if (!maritalReproductiveHistory_.isModifiable()) {
+          maritalReproductiveHistory_ = new com.google.protobuf.LazyStringArrayList(maritalReproductiveHistory_);
         }
+        bitField0_ |= 0x00004000;
       }
       /**
        * <pre>
        * 婚育史
        * </pre>
        *
-       * <code>string marital_reproductive_history = 35;</code>
-       * @return The bytes for maritalReproductiveHistory.
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @return A list containing the maritalReproductiveHistory.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getMaritalReproductiveHistoryList() {
+        maritalReproductiveHistory_.makeImmutable();
+        return maritalReproductiveHistory_;
+      }
+      /**
+       * <pre>
+       * 婚育史
+       * </pre>
+       *
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @return The count of maritalReproductiveHistory.
+       */
+      public int getMaritalReproductiveHistoryCount() {
+        return maritalReproductiveHistory_.size();
+      }
+      /**
+       * <pre>
+       * 婚育史
+       * </pre>
+       *
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @param index The index of the element to return.
+       * @return The maritalReproductiveHistory at the given index.
+       */
+      public java.lang.String getMaritalReproductiveHistory(int index) {
+        return maritalReproductiveHistory_.get(index);
+      }
+      /**
+       * <pre>
+       * 婚育史
+       * </pre>
+       *
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the maritalReproductiveHistory at the given index.
        */
       public com.google.protobuf.ByteString
-          getMaritalReproductiveHistoryBytes() {
-        java.lang.Object ref = maritalReproductiveHistory_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          maritalReproductiveHistory_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getMaritalReproductiveHistoryBytes(int index) {
+        return maritalReproductiveHistory_.getByteString(index);
       }
       /**
        * <pre>
        * 婚育史
        * </pre>
        *
-       * <code>string marital_reproductive_history = 35;</code>
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @param index The index to set the value at.
        * @param value The maritalReproductiveHistory to set.
        * @return This builder for chaining.
        */
       public Builder setMaritalReproductiveHistory(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        maritalReproductiveHistory_ = value;
+        ensureMaritalReproductiveHistoryIsMutable();
+        maritalReproductiveHistory_.set(index, value);
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
@@ -10883,12 +11127,16 @@ public final class MedicalRecordOuterClass {
        * 婚育史
        * </pre>
        *
-       * <code>string marital_reproductive_history = 35;</code>
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @param value The maritalReproductiveHistory to add.
        * @return This builder for chaining.
        */
-      public Builder clearMaritalReproductiveHistory() {
-        maritalReproductiveHistory_ = getDefaultInstance().getMaritalReproductiveHistory();
-        bitField0_ = (bitField0_ & ~0x00004000);
+      public Builder addMaritalReproductiveHistory(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureMaritalReproductiveHistoryIsMutable();
+        maritalReproductiveHistory_.add(value);
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -10897,75 +11145,126 @@ public final class MedicalRecordOuterClass {
        * 婚育史
        * </pre>
        *
-       * <code>string marital_reproductive_history = 35;</code>
-       * @param value The bytes for maritalReproductiveHistory to set.
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @param values The maritalReproductiveHistory to add.
        * @return This builder for chaining.
        */
-      public Builder setMaritalReproductiveHistoryBytes(
+      public Builder addAllMaritalReproductiveHistory(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureMaritalReproductiveHistoryIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, maritalReproductiveHistory_);
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 婚育史
+       * </pre>
+       *
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaritalReproductiveHistory() {
+        maritalReproductiveHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00004000);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 婚育史
+       * </pre>
+       *
+       * <code>repeated string marital_reproductive_history = 35;</code>
+       * @param value The bytes of the maritalReproductiveHistory to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMaritalReproductiveHistoryBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        maritalReproductiveHistory_ = value;
+        ensureMaritalReproductiveHistoryIsMutable();
+        maritalReproductiveHistory_.add(value);
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
 
-      private java.lang.Object allergyHistory_ = "";
-      /**
-       * <pre>
-       * 过敏史
-       * </pre>
-       *
-       * <code>string allergy_history = 36;</code>
-       * @return The allergyHistory.
-       */
-      public java.lang.String getAllergyHistory() {
-        java.lang.Object ref = allergyHistory_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          allergyHistory_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList allergyHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureAllergyHistoryIsMutable() {
+        if (!allergyHistory_.isModifiable()) {
+          allergyHistory_ = new com.google.protobuf.LazyStringArrayList(allergyHistory_);
         }
+        bitField0_ |= 0x00008000;
       }
       /**
        * <pre>
        * 过敏史
        * </pre>
        *
-       * <code>string allergy_history = 36;</code>
-       * @return The bytes for allergyHistory.
+       * <code>repeated string allergy_history = 36;</code>
+       * @return A list containing the allergyHistory.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getAllergyHistoryList() {
+        allergyHistory_.makeImmutable();
+        return allergyHistory_;
+      }
+      /**
+       * <pre>
+       * 过敏史
+       * </pre>
+       *
+       * <code>repeated string allergy_history = 36;</code>
+       * @return The count of allergyHistory.
+       */
+      public int getAllergyHistoryCount() {
+        return allergyHistory_.size();
+      }
+      /**
+       * <pre>
+       * 过敏史
+       * </pre>
+       *
+       * <code>repeated string allergy_history = 36;</code>
+       * @param index The index of the element to return.
+       * @return The allergyHistory at the given index.
+       */
+      public java.lang.String getAllergyHistory(int index) {
+        return allergyHistory_.get(index);
+      }
+      /**
+       * <pre>
+       * 过敏史
+       * </pre>
+       *
+       * <code>repeated string allergy_history = 36;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the allergyHistory at the given index.
        */
       public com.google.protobuf.ByteString
-          getAllergyHistoryBytes() {
-        java.lang.Object ref = allergyHistory_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          allergyHistory_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getAllergyHistoryBytes(int index) {
+        return allergyHistory_.getByteString(index);
       }
       /**
        * <pre>
        * 过敏史
        * </pre>
        *
-       * <code>string allergy_history = 36;</code>
+       * <code>repeated string allergy_history = 36;</code>
+       * @param index The index to set the value at.
        * @param value The allergyHistory to set.
        * @return This builder for chaining.
        */
       public Builder setAllergyHistory(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        allergyHistory_ = value;
+        ensureAllergyHistoryIsMutable();
+        allergyHistory_.set(index, value);
         bitField0_ |= 0x00008000;
         onChanged();
         return this;
@@ -10975,12 +11274,16 @@ public final class MedicalRecordOuterClass {
        * 过敏史
        * </pre>
        *
-       * <code>string allergy_history = 36;</code>
+       * <code>repeated string allergy_history = 36;</code>
+       * @param value The allergyHistory to add.
        * @return This builder for chaining.
        */
-      public Builder clearAllergyHistory() {
-        allergyHistory_ = getDefaultInstance().getAllergyHistory();
-        bitField0_ = (bitField0_ & ~0x00008000);
+      public Builder addAllergyHistory(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureAllergyHistoryIsMutable();
+        allergyHistory_.add(value);
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -10989,15 +11292,49 @@ public final class MedicalRecordOuterClass {
        * 过敏史
        * </pre>
        *
-       * <code>string allergy_history = 36;</code>
-       * @param value The bytes for allergyHistory to set.
+       * <code>repeated string allergy_history = 36;</code>
+       * @param values The allergyHistory to add.
        * @return This builder for chaining.
        */
-      public Builder setAllergyHistoryBytes(
+      public Builder addAllAllergyHistory(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureAllergyHistoryIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, allergyHistory_);
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 过敏史
+       * </pre>
+       *
+       * <code>repeated string allergy_history = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAllergyHistory() {
+        allergyHistory_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00008000);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 过敏史
+       * </pre>
+       *
+       * <code>repeated string allergy_history = 36;</code>
+       * @param value The bytes of the allergyHistory to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllergyHistoryBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        allergyHistory_ = value;
+        ensureAllergyHistoryIsMutable();
+        allergyHistory_.add(value);
         bitField0_ |= 0x00008000;
         onChanged();
         return this;
@@ -11139,61 +11476,78 @@ public final class MedicalRecordOuterClass {
         return this;
       }
 
-      private java.lang.Object treatmentRecommendations_ = "";
-      /**
-       * <pre>
-       * 治疗建议
-       * </pre>
-       *
-       * <code>string treatment_recommendations = 39;</code>
-       * @return The treatmentRecommendations.
-       */
-      public java.lang.String getTreatmentRecommendations() {
-        java.lang.Object ref = treatmentRecommendations_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          treatmentRecommendations_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList treatmentRecommendations_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureTreatmentRecommendationsIsMutable() {
+        if (!treatmentRecommendations_.isModifiable()) {
+          treatmentRecommendations_ = new com.google.protobuf.LazyStringArrayList(treatmentRecommendations_);
         }
+        bitField0_ |= 0x00040000;
       }
       /**
        * <pre>
        * 治疗建议
        * </pre>
        *
-       * <code>string treatment_recommendations = 39;</code>
-       * @return The bytes for treatmentRecommendations.
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @return A list containing the treatmentRecommendations.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getTreatmentRecommendationsList() {
+        treatmentRecommendations_.makeImmutable();
+        return treatmentRecommendations_;
+      }
+      /**
+       * <pre>
+       * 治疗建议
+       * </pre>
+       *
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @return The count of treatmentRecommendations.
+       */
+      public int getTreatmentRecommendationsCount() {
+        return treatmentRecommendations_.size();
+      }
+      /**
+       * <pre>
+       * 治疗建议
+       * </pre>
+       *
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @param index The index of the element to return.
+       * @return The treatmentRecommendations at the given index.
+       */
+      public java.lang.String getTreatmentRecommendations(int index) {
+        return treatmentRecommendations_.get(index);
+      }
+      /**
+       * <pre>
+       * 治疗建议
+       * </pre>
+       *
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the treatmentRecommendations at the given index.
        */
       public com.google.protobuf.ByteString
-          getTreatmentRecommendationsBytes() {
-        java.lang.Object ref = treatmentRecommendations_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          treatmentRecommendations_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getTreatmentRecommendationsBytes(int index) {
+        return treatmentRecommendations_.getByteString(index);
       }
       /**
        * <pre>
        * 治疗建议
        * </pre>
        *
-       * <code>string treatment_recommendations = 39;</code>
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @param index The index to set the value at.
        * @param value The treatmentRecommendations to set.
        * @return This builder for chaining.
        */
       public Builder setTreatmentRecommendations(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        treatmentRecommendations_ = value;
+        ensureTreatmentRecommendationsIsMutable();
+        treatmentRecommendations_.set(index, value);
         bitField0_ |= 0x00040000;
         onChanged();
         return this;
@@ -11203,12 +11557,16 @@ public final class MedicalRecordOuterClass {
        * 治疗建议
        * </pre>
        *
-       * <code>string treatment_recommendations = 39;</code>
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @param value The treatmentRecommendations to add.
        * @return This builder for chaining.
        */
-      public Builder clearTreatmentRecommendations() {
-        treatmentRecommendations_ = getDefaultInstance().getTreatmentRecommendations();
-        bitField0_ = (bitField0_ & ~0x00040000);
+      public Builder addTreatmentRecommendations(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureTreatmentRecommendationsIsMutable();
+        treatmentRecommendations_.add(value);
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -11217,15 +11575,49 @@ public final class MedicalRecordOuterClass {
        * 治疗建议
        * </pre>
        *
-       * <code>string treatment_recommendations = 39;</code>
-       * @param value The bytes for treatmentRecommendations to set.
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @param values The treatmentRecommendations to add.
        * @return This builder for chaining.
        */
-      public Builder setTreatmentRecommendationsBytes(
+      public Builder addAllTreatmentRecommendations(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureTreatmentRecommendationsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, treatmentRecommendations_);
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治疗建议
+       * </pre>
+       *
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTreatmentRecommendations() {
+        treatmentRecommendations_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00040000);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治疗建议
+       * </pre>
+       *
+       * <code>repeated string treatment_recommendations = 39;</code>
+       * @param value The bytes of the treatmentRecommendations to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTreatmentRecommendationsBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        treatmentRecommendations_ = value;
+        ensureTreatmentRecommendationsIsMutable();
+        treatmentRecommendations_.add(value);
         bitField0_ |= 0x00040000;
         onChanged();
         return this;
@@ -13524,11 +13916,11 @@ public final class MedicalRecordOuterClass {
       "\006weight\030\034 \001(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013bl" +
       "ood_sugar\030\036 \001(\002\022\031\n\021systolic_pressure\030\037 \001" +
       "(\002\022\032\n\022diastolic_pressure\030  \001(\002\022\016\n\006breath" +
-      "\030! \001(\003\022\026\n\016family_history\030\" \001(\t\022$\n\034marita" +
-      "l_reproductive_history\030# \001(\t\022\027\n\017allergy_" +
-      "history\030$ \001(\t\022 \n\030diagnosis_treatment_sig" +
+      "\030! \001(\003\022\026\n\016family_history\030\" \003(\t\022$\n\034marita" +
+      "l_reproductive_history\030# \003(\t\022\027\n\017allergy_" +
+      "history\030$ \003(\t\022 \n\030diagnosis_treatment_sig" +
       "n\030% \001(\003\022\030\n\020onset_solar_term\030& \001(\t\022!\n\031tre" +
-      "atment_recommendations\030\' \001(\t\022\016\n\006doctor\030\013" +
+      "atment_recommendations\030\' \003(\t\022\016\n\006doctor\030\013" +
       " \001(\t\022\027\n\017chief_complaint\030\014 \003(\t\022\037\n\027current" +
       "_medical_history\030\007 \003(\t\022\024\n\014past_history\030\010" +
       " \003(\t\022\027\n\017pulse_condition\030\t \003(\t\022\024\n\014tongue_" +

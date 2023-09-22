@@ -202,6 +202,10 @@
           "type": "string",
           "format": "int64",
           "title": "总数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
         }
       },
       "title": "项目材料表"

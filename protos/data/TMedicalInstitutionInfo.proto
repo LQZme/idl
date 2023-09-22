@@ -65,6 +65,10 @@ message TMedicalInstitutionInfo {
   string houseNumber = 12;
   //邮政编码
   string postalCode = 13;
+  //创建时间
+  string createTime = 14;
+  //更新时间
+  string updateTime = 15;
 }
 
 

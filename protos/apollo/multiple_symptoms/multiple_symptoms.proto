@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package apollo.multiple_symptoms;
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/multiple_symptoms";
+option java_package = "apollo.multiple_symptoms";
+option java_outer_classname = "MultipleSymptomsOuterClass";
+import "google/protobuf/empty.proto";
+
+service MultipleSymptomsService {
+  //获取所有病症的树行结构
+  rpc GetDiseaseTree(google.protobuf.Empty) returns (DiseaseTreeResp) {};
+}
+
+message DiseaseTreeResp {
+  repeated TreeNode tree = 1;
+}
+
+message TreeNode {
+  DiseaseNode node =1;
+  repeated TreeNode child =2;
+}
+
+message DiseaseNode {
+  int64 id =1;
+  string name =2;
+  string code =3;
+  string position = 6;
+  int64 sequence =4;
+  int64  parent_id =5;
+}
+
+message DiseaseTree {
+  int64 id =1;
+  string name =2;
+  string code =3;
+  string position = 6;
+  int64 sequence =4;
+  int64  parent_id =5;
+  int64 enable = 7;
+}

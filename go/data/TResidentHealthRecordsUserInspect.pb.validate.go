@@ -400,6 +400,10 @@ func (m *TResidentHealthRecordsUserInspect) validate(all bool) error {
 
 	// no validation rules for SuggestedVaccinationNameCode
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TResidentHealthRecordsUserInspectMultiError(errors)
 	}

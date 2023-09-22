@@ -727,6 +727,46 @@ public final class MedicalRecordOutpatientChinesePrescription {
      */
     com.google.protobuf.ByteString
         getTmcDecoctionPrescriptionBytes();
+
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 39;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 39;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 40;</code>
+     * @return The updateTime.
+     */
+    java.lang.String getUpdateTime();
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 40;</code>
+     * @return The bytes for updateTime.
+     */
+    com.google.protobuf.ByteString
+        getUpdateTimeBytes();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordOutpatientChinesePrescription}
@@ -774,6 +814,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       prescriptionGrantDoctor_ = "";
       prescriptionNote_ = "";
       tmcDecoctionPrescription_ = "";
+      createTime_ = "";
+      updateTime_ = "";
     }
 
     @java.lang.Override
@@ -2422,6 +2464,100 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
     }
 
+    public static final int CREATETIME_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 39;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 39;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATETIME_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updateTime_ = "";
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 40;</code>
+     * @return The updateTime.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdateTime() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updateTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *更新时间
+     * </pre>
+     *
+     * <code>string updateTime = 40;</code>
+     * @return The bytes for updateTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdateTimeBytes() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updateTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2549,6 +2685,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcDecoctionPrescription_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 38, tmcDecoctionPrescription_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2678,6 +2820,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcDecoctionPrescription_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, tmcDecoctionPrescription_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, updateTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2770,6 +2918,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
               other.getPrescriptionDrugsAmount())) return false;
       if (!getTmcDecoctionPrescription()
           .equals(other.getTmcDecoctionPrescription())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (!getUpdateTime()
+          .equals(other.getUpdateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2859,6 +3011,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
           java.lang.Double.doubleToLongBits(getPrescriptionDrugsAmount()));
       hash = (37 * hash) + TMCDECOCTIONPRESCRIPTION_FIELD_NUMBER;
       hash = (53 * hash) + getTmcDecoctionPrescription().hashCode();
+      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3029,6 +3185,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
         prescriptionNote_ = "";
         prescriptionDrugsAmount_ = 0D;
         tmcDecoctionPrescription_ = "";
+        createTime_ = "";
+        updateTime_ = "";
         return this;
       }
 
@@ -3180,6 +3338,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
         }
         if (((from_bitField1_ & 0x00000020) != 0)) {
           result.tmcDecoctionPrescription_ = tmcDecoctionPrescription_;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField1_ & 0x00000080) != 0)) {
+          result.updateTime_ = updateTime_;
         }
       }
 
@@ -3407,6 +3571,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField1_ |= 0x00000020;
           onChanged();
         }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField1_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getUpdateTime().isEmpty()) {
+          updateTime_ = other.updateTime_;
+          bitField1_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3623,6 +3797,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField1_ |= 0x00000020;
                 break;
               } // case 306
+              case 314: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 314
+              case 322: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 322
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6893,6 +7077,190 @@ public final class MedicalRecordOutpatientChinesePrescription {
         checkByteStringIsUtf8(value);
         tmcDecoctionPrescription_ = value;
         bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 39;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 39;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 39;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField1_ = (bitField1_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 39;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updateTime_ = "";
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 40;</code>
+       * @return The updateTime.
+       */
+      public java.lang.String getUpdateTime() {
+        java.lang.Object ref = updateTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updateTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 40;</code>
+       * @return The bytes for updateTime.
+       */
+      public com.google.protobuf.ByteString
+          getUpdateTimeBytes() {
+        java.lang.Object ref = updateTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updateTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 40;</code>
+       * @param value The updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updateTime_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdateTime() {
+        updateTime_ = getDefaultInstance().getUpdateTime();
+        bitField1_ = (bitField1_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *更新时间
+       * </pre>
+       *
+       * <code>string updateTime = 40;</code>
+       * @param value The bytes for updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updateTime_ = value;
+        bitField1_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -24499,7 +24867,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     java.lang.String[] descriptorData = {
       "\n6data/TMedicalRecordOutpatientChinesePr" +
       "escription.proto\022\014data.medical\032\034google/a" +
-      "pi/annotations.proto\"\215\010\n+TMedicalRecordO" +
+      "pi/annotations.proto\"\265\010\n+TMedicalRecordO" +
       "utpatientChinesePrescription\022\n\n\002id\030\001 \001(\003" +
       "\022\037\n\027medicalOrganizationCode\030\002 \001(\t\022\030\n\020out" +
       "patientNumber\030\003 \001(\t\022\032\n\022prescriptionNumbe" +
@@ -24525,7 +24893,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       "ckDoctor\030\" \001(\t\022\037\n\027prescriptionGrantDocto" +
       "r\030# \001(\t\022\030\n\020prescriptionNote\030$ \001(\t\022\037\n\027pre" +
       "scriptionDrugsAmount\030% \001(\001\022 \n\030tmcDecocti" +
-      "onPrescription\030& \001(\t\"C\n5GetTMedicalRecor" +
+      "onPrescription\030& \001(\t\022\022\n\ncreateTime\030\' \001(\t" +
+      "\022\022\n\nupdateTime\030( \001(\t\"C\n5GetTMedicalRecor" +
       "dOutpatientChinesePrescriptionRequest\022\n\n" +
       "\002id\030\001 \001(\003\"\216\010\n8CreateTMedicalRecordOutpat" +
       "ientChinesePrescriptionRequest\022\037\n\027medica" +
@@ -24631,7 +25000,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     internal_static_data_medical_TMedicalRecordOutpatientChinesePrescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordOutpatientChinesePrescription_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "UserName", "UserId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "UserName", "UserId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "CreateTime", "UpdateTime", });
     internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new

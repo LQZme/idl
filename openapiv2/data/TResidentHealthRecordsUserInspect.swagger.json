@@ -1628,6 +1628,14 @@
         "suggestedVaccinationNameCode": {
           "type": "string",
           "title": "建议接种疫苗名称代码"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

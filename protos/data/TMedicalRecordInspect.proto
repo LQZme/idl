@@ -167,6 +167,10 @@ message TMedicalRecordInspect {
   string narcotismResult = 63;
   //诊疗过程描述
   string description = 64;
+  //创建时间
+  string createTime = 65;
+  //更新时间
+  string updateTime = 66;
 }
 
 

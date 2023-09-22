@@ -99,6 +99,10 @@ message TMedicalRecordOutpatientWesternPrescription {
   string prescriptionNote = 29;
   //处方药品金额
   double prescriptionDrugsAmount = 30;
+  //创建时间
+  string createTime = 31;
+  //更新时间
+  string updateTime = 32;
 }
 
 

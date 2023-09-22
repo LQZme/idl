@@ -714,6 +714,14 @@
         "operationMethod": {
           "type": "string",
           "title": "手术及操作方法"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

@@ -87,6 +87,10 @@ func (m *TMedicalRecordUserHealthInfo) validate(all bool) error {
 
 	// no validation rules for FamilyHistory
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordUserHealthInfoMultiError(errors)
 	}

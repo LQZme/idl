@@ -1,0 +1,43 @@
+syntax = "proto3";
+
+package apollo.region;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/region";
+option java_package = "apollo.region";
+option java_outer_classname = "RegionOuterClass";
+import "google/protobuf/empty.proto";
+
+
+service RegionService {
+  // 获取某级列表，parent_id为0则是省级
+  rpc List(ListRequest) returns(ListResponse) {};
+}
+
+
+// 地区item表
+message RegionItem {
+  int64 id = 1;
+  string code = 2; // 编码
+  string name = 3; // 名称
+  string full_name = 4; // 全称
+  string creator = 5; // 创建人
+  string create_time = 6; // 创建时间
+  int64 item_type = 7; // 类型, 1省级、2地市级、3区县级、4乡级
+}
+
+// 地区树表
+message RegionTree {
+  int64 id = 1;
+  int64 item_id = 2; // item id
+  int64 parent_id = 3; // 父id
+  string creator = 4; // 创建人
+  string create_time = 5; // 创建时间
+}
+
+message ListResponse {
+  repeated RegionItem items = 1;
+}
+
+message ListRequest {
+  int64 parent_id = 1; // 父id
+}
