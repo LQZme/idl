@@ -1,0 +1,88 @@
+syntax = "proto3";
+
+package device;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "device";
+option java_outer_classname = "Check";
+import "google/api/annotations.proto";
+
+//红外检查管理
+service CheckService{
+    // 红外图像上传处理接口
+    rpc UploadInfrared(InfraredDataRequest) returns (InfraredVo){
+        option (google.api.http) = {
+            post: "/infrared-check/infrared/upload"
+            body: "*"
+        };
+}
+}
+
+// 查询设备信息
+message InfraredDataRequest{
+    // 消息id，不能为空
+    string msgId = 1;
+    // 图像温度数组不能为空,List<int64>
+    repeated int64 temperatures= 2;
+    //温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
+    int64 temperatureCoefficient =3;
+    // 图像宽度，不能为空，单位为像素
+    int64 imageWidth = 4;
+    // 图像高度，不能为空，单位为像素
+    int64 imageHeigh = 5;
+    //体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+    string positionType = 6;
+    // 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
+    string acquisitionTime = 7;
+    //环境参数类
+    repeated EnvironParamRequest environParams = 8;
+}
+
+// 环境信息
+message EnvironParamRequest{
+    // 参数类型 0：温度，1：湿度
+    int64 type = 1;
+    // 参数类型文本 0：温度，1：湿度
+    string typeText= 2;
+    //参数名称
+    string paramName =3;
+    // 参数值
+    string paramValue = 4;
+    // 标记是否作为当前环境默认使用的传感器值
+    bool asDefault = 5;
+}
+
+// 查询设备信息
+message InfraredVo{
+    //id  返回为空 
+    int64 id = 1;
+    //消息id
+    string msgId = 2;
+    //温度数组文件路径
+    string temperaturesUrl = 3;
+    //灰度数组文件路径
+     string grayscaleUrl = 4;
+    //灰度生成图像
+    string imageUrl = 5;
+    //图像宽度px
+    int64 imageWidth = 6;
+    //图像高度px
+    int64 imageHeight = 7;
+    //体位类型
+   string positionType = 8;
+    //体位名称
+    string positionName = 9;
+    //创建时间
+    string createTime = 10;
+    //温度系数
+    int64 temperatureCoefficient = 11;
+    //生成唯一id做幂等
+    string uniqueId = 12;
+    //采集时间 非必传，如果不传值默认为请求时间
+    string acquisitionTime = 13;
+    //环境参数数据
+    repeated EnvironParamRequest environParams = 14;
+}
+
+
+
