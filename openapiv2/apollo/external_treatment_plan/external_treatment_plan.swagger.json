@@ -20,6 +20,18 @@
   ],
   "paths": {},
   "definitions": {
+    "external_treatment_planCreatePlanAllocationRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlanAllocation"
+          }
+        }
+      }
+    },
     "external_treatment_planExternalTreat": {
       "type": "object",
       "properties": {
@@ -27,10 +39,9 @@
           "type": "string",
           "format": "int64"
         },
-        "shorthandCode": {
+        "code": {
           "type": "string",
-          "format": "int64",
-          "title": "速记码"
+          "title": "编码"
         },
         "name": {
           "type": "string",
@@ -38,11 +49,31 @@
         },
         "desc": {
           "type": "string",
-          "title": "项目介绍"
+          "title": "项目介绍(方法)"
         },
-        "applicableSyndrome": {
+        "disease": {
           "type": "string",
-          "title": "适用证型"
+          "title": "病名"
+        },
+        "dialecticalClassification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "mainAcupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matchingAcupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
         },
         "totalDuration": {
           "type": "string",
@@ -56,7 +87,7 @@
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
+          "title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义"
         },
         "creator": {
           "type": "string",
@@ -74,6 +105,19 @@
         "pictures": {
           "type": "string",
           "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "attribute": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目属性， 1官方 2机构自定义"
         }
       },
       "title": "外治方案表"
@@ -85,41 +129,49 @@
           "type": "string",
           "format": "int64"
         },
-        "name": {
+        "planName": {
           "type": "string",
           "title": "项目名称"
+        },
+        "planCode": {
+          "type": "string",
+          "title": "项目编码"
         },
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
-        },
-        "price": {
-          "type": "string",
-          "format": "int64",
-          "title": "价格(分)"
+          "title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义"
         },
         "duration": {
           "type": "string",
           "format": "int64",
           "title": "时长(分钟)"
         },
-        "creator": {
+        "operator": {
           "type": "string",
-          "title": "创建人"
+          "title": "操作人"
         },
-        "createTime": {
+        "operationTime": {
           "type": "string",
-          "title": "创建时间"
+          "title": "操作时间"
         },
         "status": {
           "type": "string",
           "format": "int64",
           "title": "状态 1启用 -1停用"
         },
-        "mechanismId": {
+        "mechanismCode": {
           "type": "string",
-          "title": "机构id"
+          "title": "机构code"
+        },
+        "mechanismName": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "attribute": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目属性， 1官方 2机构自定义"
         }
       }
     },

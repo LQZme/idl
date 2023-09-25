@@ -1043,7 +1043,7 @@
 						"type": "string"
 					},
 					{
-						"description": "项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他",
+						"description": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
 						"format": "int64",
 						"in": "query",
 						"name": "type",
@@ -1185,6 +1185,54 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan/{id_1}": {
+			"put": {
+				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id_1",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"ExternalTreatmentAllocationService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan/{id}": {
 			"delete": {
 				"operationId": "ExternalTreatmentPlanService_DeletePlan",
@@ -1246,6 +1294,52 @@
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
+			},
+			"put": {
+				"operationId": "ExternalTreatmentPlanService_ChangeStatus",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
 			}
 		},
 		"/v1/external_treatment_plan_allocation": {
@@ -1267,16 +1361,15 @@
 						"type": "string"
 					},
 					{
-						"format": "int64",
 						"in": "query",
-						"name": "id",
+						"name": "planCode",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "项目名称",
 						"in": "query",
-						"name": "name",
+						"name": "planName",
 						"required": false,
 						"type": "string"
 					},
@@ -1304,9 +1397,9 @@
 						"type": "string"
 					},
 					{
-						"description": "机构id",
+						"description": "机构code",
 						"in": "query",
-						"name": "mechanismId",
+						"name": "mechanismCode",
 						"required": false,
 						"type": "string"
 					}
@@ -1331,14 +1424,14 @@
 				]
 			},
 			"post": {
-				"operationId": "ExternalTreatmentAllocationService_CreateUpdate",
+				"operationId": "ExternalTreatmentAllocationService_Create",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planCreateUpdatePlanAllocationRequest"
+							"$ref": "#/definitions/external_treatment_planCreatePlanAllocationRequest"
 						}
 					}
 				],
@@ -1346,7 +1439,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanAllocation"
+							"$ref": "#/definitions/external_treatment_planCreatePlanAllocationRequest"
 						}
 					},
 					"default": {
@@ -1356,7 +1449,7 @@
 						}
 					}
 				},
-				"summary": "创建更新外治方案配置",
+				"summary": "创建外治方案配置",
 				"tags": [
 					"ExternalTreatmentAllocationService"
 				]
@@ -3391,6 +3484,197 @@
 				]
 			}
 		},
+		"/v1/over/external_treatment_plan_allocation": {
+			"get": {
+				"operationId": "ExternalTreatmentAllocationService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "项目编码",
+						"in": "query",
+						"name": "planCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "项目名称",
+						"in": "query",
+						"name": "planName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "分类",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人",
+						"in": "query",
+						"name": "operator",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开始时间（操作时间）",
+						"in": "query",
+						"name": "startTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间（操作时间）",
+						"in": "query",
+						"name": "endTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态 1启用 -1停用",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "mechanismName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "来源，1机构 2运营后台",
+						"format": "int64",
+						"in": "query",
+						"name": "source",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planListPlanAllocationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"ExternalTreatmentAllocationService"
+				]
+			},
+			"post": {
+				"operationId": "ExternalTreatmentAllocationService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/heraexternal_treatment_planCreatePlanAllocationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apolloexternal_treatment_planCreatePlanAllocationRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建外治方案配置",
+				"tags": [
+					"ExternalTreatmentAllocationService"
+				]
+			}
+		},
+		"/v1/over/external_treatment_plan_allocation/{id}": {
+			"put": {
+				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"ExternalTreatmentAllocationService"
+				]
+			}
+		},
 		"/v1/patient/image/info": {
 			"post": {
 				"operationId": "PatientImageService_CreateTPatientImage",
@@ -4109,6 +4393,18 @@
 		}
 	},
 	"definitions": {
+		"apolloexternal_treatment_planCreatePlanAllocationRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanAllocation",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"apollomedical_recordMedicalRecord": {
 			"properties": {
 				"age": {
@@ -5575,6 +5871,18 @@
 			"title": "项目材料表",
 			"type": "object"
 		},
+		"external_treatment_planCreatePlanAllocationRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanAllocation",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planCreateUpdatePlanAllocationRequest": {
 			"properties": {
 				"duration": {
@@ -5610,12 +5918,17 @@
 		},
 		"external_treatment_planExternalTreat": {
 			"properties": {
-				"applicableSyndrome": {
-					"title": "适用证型",
+				"attribute": {
+					"format": "int64",
+					"title": "项目属性， 1官方 2机构自定义",
 					"type": "string"
 				},
 				"classicOriginal": {
 					"title": "经典原文",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
 					"type": "string"
 				},
 				"createTime": {
@@ -5627,29 +5940,56 @@
 					"type": "string"
 				},
 				"desc": {
-					"title": "项目介绍",
+					"title": "项目介绍(方法)",
+					"type": "string"
+				},
+				"dialecticalClassification": {
+					"title": "辩证分型",
+					"type": "string"
+				},
+				"disease": {
+					"title": "病名",
 					"type": "string"
 				},
 				"id": {
 					"format": "int64",
 					"type": "string"
 				},
+				"mainAcupoint": {
+					"title": "主穴",
+					"type": "string"
+				},
+				"matchingAcupoint": {
+					"title": "配穴",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
 				"name": {
 					"title": "项目名称",
+					"type": "string"
+				},
+				"physique": {
+					"title": "体质",
 					"type": "string"
 				},
 				"pictures": {
 					"title": "配图",
 					"type": "string"
 				},
-				"shorthandCode": {
-					"format": "int64",
-					"title": "速记码",
+				"remark": {
+					"title": "备注",
 					"type": "string"
 				},
 				"status": {
 					"format": "int64",
 					"title": "状态， 1启用 -1停用",
+					"type": "string"
+				},
+				"syndrome": {
+					"title": "证候",
 					"type": "string"
 				},
 				"totalDuration": {
@@ -5659,7 +5999,7 @@
 				},
 				"type": {
 					"format": "int64",
-					"title": "项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他",
+					"title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
 					"type": "string"
 				}
 			},
@@ -5668,12 +6008,9 @@
 		},
 		"external_treatment_planExternalTreatmentPlanAllocation": {
 			"properties": {
-				"createTime": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
+				"attribute": {
+					"format": "int64",
+					"title": "项目属性， 1官方 2机构自定义",
 					"type": "string"
 				},
 				"duration": {
@@ -5685,17 +6022,28 @@
 					"format": "int64",
 					"type": "string"
 				},
-				"mechanismId": {
-					"title": "机构id",
+				"mechanismCode": {
+					"title": "机构code",
 					"type": "string"
 				},
-				"name": {
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"operationTime": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"planCode": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"planName": {
 					"title": "项目名称",
-					"type": "string"
-				},
-				"price": {
-					"format": "int64",
-					"title": "价格(分)",
 					"type": "string"
 				},
 				"status": {
@@ -5705,7 +6053,7 @@
 				},
 				"type": {
 					"format": "int64",
-					"title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他",
+					"title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
 					"type": "string"
 				}
 			},
@@ -5851,6 +6199,19 @@
 			},
 			"type": "object"
 		},
+		"external_treatment_planMechanismInfo": {
+			"properties": {
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planMoxibustionStep": {
 			"properties": {
 				"content": {
@@ -5904,6 +6265,29 @@
 					},
 					"title": "灸操作步骤",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_planPlanInfo": {
+			"properties": {
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"planCode": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"planName": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -6001,6 +6385,25 @@
 					"format": "int64",
 					"title": "total",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"heraexternal_treatment_planCreatePlanAllocationRequest": {
+			"properties": {
+				"mechanisms": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMechanismInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"plans": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planPlanInfo",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

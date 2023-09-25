@@ -201,6 +201,37 @@ public final class ExternalTreatmentPlanServiceGrpc {
     return getDeletePlanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
+      com.google.protobuf.Empty> getChangeStatusMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ChangeStatus",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
+      com.google.protobuf.Empty> getChangeStatusMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest, com.google.protobuf.Empty> getChangeStatusMethod;
+    if ((getChangeStatusMethod = ExternalTreatmentPlanServiceGrpc.getChangeStatusMethod) == null) {
+      synchronized (ExternalTreatmentPlanServiceGrpc.class) {
+        if ((getChangeStatusMethod = ExternalTreatmentPlanServiceGrpc.getChangeStatusMethod) == null) {
+          ExternalTreatmentPlanServiceGrpc.getChangeStatusMethod = getChangeStatusMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ChangeStatus"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentPlanServiceMethodDescriptorSupplier("ChangeStatus"))
+              .build();
+        }
+      }
+    }
+    return getChangeStatusMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -309,6 +340,16 @@ public final class ExternalTreatmentPlanServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeletePlanMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 启用、停用
+     * </pre>
+     */
+    public void changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChangeStatusMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -353,6 +394,13 @@ public final class ExternalTreatmentPlanServiceGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.DeletePlanRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_DELETE_PLAN)))
+          .addMethod(
+            getChangeStatusMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CHANGE_STATUS)))
           .build();
     }
   }
@@ -436,6 +484,17 @@ public final class ExternalTreatmentPlanServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeletePlanMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 启用、停用
+     * </pre>
+     */
+    public void changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -510,6 +569,16 @@ public final class ExternalTreatmentPlanServiceGrpc {
     public com.google.protobuf.Empty deletePlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.DeletePlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDeletePlanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 启用、停用
+     * </pre>
+     */
+    public com.google.protobuf.Empty changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getChangeStatusMethod(), getCallOptions(), request);
     }
   }
 
@@ -592,6 +661,17 @@ public final class ExternalTreatmentPlanServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDeletePlanMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 启用、停用
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> changeStatus(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_UPDATE_MASSAGE_PLAN = 0;
@@ -600,6 +680,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
   private static final int METHODID_GET = 3;
   private static final int METHODID_LIST = 4;
   private static final int METHODID_DELETE_PLAN = 5;
+  private static final int METHODID_CHANGE_STATUS = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -640,6 +721,10 @@ public final class ExternalTreatmentPlanServiceGrpc {
           break;
         case METHODID_DELETE_PLAN:
           serviceImpl.deletePlan((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.DeletePlanRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_CHANGE_STATUS:
+          serviceImpl.changeStatus((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
@@ -709,6 +794,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
               .addMethod(getGetMethod())
               .addMethod(getListMethod())
               .addMethod(getDeletePlanMethod())
+              .addMethod(getChangeStatusMethod())
               .build();
         }
       }
