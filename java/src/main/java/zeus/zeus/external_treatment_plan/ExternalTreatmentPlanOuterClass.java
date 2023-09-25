@@ -1501,7 +1501,7 @@ public final class ExternalTreatmentPlanOuterClass {
       "s\0223.apollo.external_treatment_plan.Chang" +
       "eStatusRequest\032\026.google.protobuf.Empty\"+" +
       "\202\323\344\223\002%\032 /v1/external_treatment_plan/{id}" +
-      ":\001*2\225\004\n\"ExternalTreatmentAllocationServi" +
+      ":\001*2\240\004\n\"ExternalTreatmentAllocationServi" +
       "ce\022\265\001\n\006Create\022;.apollo.external_treatmen" +
       "t_plan.CreatePlanAllocationRequest\032;.apo" +
       "llo.external_treatment_plan.CreatePlanAl" +
@@ -1511,13 +1511,14 @@ public final class ExternalTreatmentPlanOuterClass {
       "ationRequest\032:.apollo.external_treatment" +
       "_plan.ListPlanAllocationResponse\".\202\323\344\223\002(" +
       "\022&/v1/external_treatment_plan_allocation" +
-      "\022\210\001\n\014ChangeStatus\0223.apollo.external_trea" +
+      "\022\223\001\n\014ChangeStatus\0223.apollo.external_trea" +
       "tment_plan.ChangeStatusRequest\032\026.google." +
-      "protobuf.Empty\"+\202\323\344\223\002%\032 /v1/external_tre" +
-      "atment_plan/{id}:\001*B\177\n\034zeus.external_tre" +
-      "atment_planB\037ExternalTreatmentPlanOuterC" +
-      "lassZ>gitlab.yzygs.com/physician/idl/go/" +
-      "zeus/external_treatment_planb\006proto3"
+      "protobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_tre" +
+      "atment_plan_allocation/{id}:\001*B\177\n\034zeus.e" +
+      "xternal_treatment_planB\037ExternalTreatmen" +
+      "tPlanOuterClassZ>gitlab.yzygs.com/physic" +
+      "ian/idl/go/zeus/external_treatment_planb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

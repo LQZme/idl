@@ -728,7 +728,7 @@ func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1063,7 +1063,7 @@ func RegisterExternalTreatmentAllocationServiceHandlerClient(ctx context.Context
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1087,7 +1087,7 @@ var (
 
 	pattern_ExternalTreatmentAllocationService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
 
-	pattern_ExternalTreatmentAllocationService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
+	pattern_ExternalTreatmentAllocationService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan_allocation", "id"}, ""))
 )
 
 var (
