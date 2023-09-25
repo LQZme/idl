@@ -274,7 +274,11 @@ message QueryTMedicalRecordUserInfoRequest {
   //页数
   int32 pageNum = 5;
   //条数
-  int32 pageSize =6;
+  int32 pageSize = 6;
+
+  string idCardCode = 7;
+
+  string name = 8;
 }
 
 

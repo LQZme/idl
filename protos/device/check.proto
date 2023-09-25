@@ -2,34 +2,142 @@ syntax = "proto3";
 
 package device;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option go_package = "gitlab.yzygs.com/physician/idl/go/device";
 option java_package = "device";
 option java_outer_classname = "Check";
+
 import "google/api/annotations.proto";
 
 //红外检查管理
-service CheckService{
+service CheckService {
     // 红外图像上传处理接口
-    rpc UploadInfrared(InfraredDataRequest) returns (InfraredVo){
+    rpc UploadInfrared(InfraredDataRequest) returns (InfraredVoResponse) {
         option (google.api.http) = {
             post: "/infrared-check/infrared/upload"
             body: "*"
         };
-}
+    };
+
+    // 素问前台红外检查列表
+    rpc QueryClinicCheckList(ClinicCheckQueryDtoRequest) returns (CheckInfoListVoPageResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/list"
+            body: "*"
+        };
+    };
+
+    // 设备端红外检查列表
+    rpc QueryDeviceCheckList(DeviceCheckQueryDtoRequest) returns (CheckInfoListVoPageResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/deviceCheck/list"
+            body: "*"
+        };
+    };
+
+
+    // 外部his,素问检查创建接口
+    rpc CreateClinicCheckRecord(CreateCheckRecordRequest) returns (CreateCheckResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/createRecord"
+            body: "*"
+        };
+    };
+
+    // 设备检查创建接口
+    rpc CreateDeviceCheckRecord(CreateCheckRecordInsertDtoRequest) returns (CreateCheckResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/deviceCheck/createRecord"
+            body: "*"
+        };
+    };
+
+    // 设备端拉取所属机构服务别名列表接口
+    rpc GetDeviceCheckAlias(DeviceSnRequest) returns (CheckAliasVoResponse) {
+        option (google.api.http) = {
+            get: "/infrared-check/deviceCheck/getCheckAlias"
+        };
+    };
+
+    // 根据检查id修改检查状态
+    rpc UpdateStatusByCheckId(CheckIdStatusRequest) returns (CheckIdStatusResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/updateStatusByCheckId"
+            body: "*"
+        };
+    };
+
 }
 
-// 查询设备信息
-message InfraredDataRequest{
+
+// 素问前台红外检查请求参数
+message ClinicCheckQueryDtoRequest {
+    //搜索条件 姓名，手机号或就诊号
+    string search = 1;
+    //检查id
+    string checkId = 2;
+    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+    int64 checkStatus = 3;
+    //机构code
+    string clinicCode = 4;
+    //检查类别 0.全部  1.红外检查  2.舌面检查
+    int64 checkType = 5;
+    //开始时间  2023-09-11 15:33
+    string startTime = 6;
+    // 结束时间  2023-09-11 19:33
+    string endTime = 7;
+    // 当前页
+    int32 current = 8;
+    // 每页显示条数
+    int32 size = 9;
+}
+
+// 设备端红外检查请求参数
+message DeviceCheckQueryDtoRequest {
+    //设备sn号
+    string sn = 1;
+    //用户名
+    string username = 2;
+    //电话号
+    string phone = 3;
+    //检查类别 1.红外检查 2.舌面检查
+    int64 checkType = 4;
+    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+    int64 checkStatus = 5;
+    //开始时间  2023-09-11 15:33
+    string startTime = 6;
+    // 结束时间  2023-09-11 19:33
+    string endTime = 7;
+    // 当前页
+    int32 current = 8;
+    // 每页显示条数
+    int32 size = 9;
+}
+
+
+// 红外检查列表返回vo
+message CheckInfoListVoPageResponse {
+    // 当前页
+    int64 current = 1;
+    // 每页显示条数
+    int64 size = 2;
+    // 总数
+    int64 total = 3;
+    // 数组
+    repeated CheckRecordVo items = 4;
+}
+
+// 红外图像上传参数
+message InfraredDataRequest {
     // 消息id，不能为空
     string msgId = 1;
     // 图像温度数组不能为空,List<int64>
-    repeated int64 temperatures= 2;
+    repeated int64 temperatures = 2;
     //温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
-    int64 temperatureCoefficient =3;
+    int64 temperatureCoefficient = 3;
     // 图像宽度，不能为空，单位为像素
     int64 imageWidth = 4;
     // 图像高度，不能为空，单位为像素
-    int64 imageHeigh = 5;
+    int64 imageHeight = 5;
     //体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
     string positionType = 6;
     // 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
@@ -43,13 +151,13 @@ message InfraredDataRequest{
 }
 
 // 环境信息
-message EnvironParamRequest{
+message EnvironParamRequest {
     // 参数类型 0：温度，1：湿度
     int64 type = 1;
     // 参数类型文本 0：温度，1：湿度
-    string typeText= 2;
+    string typeText = 2;
     //参数名称
-    string paramName =3;
+    string paramName = 3;
     // 参数值
     string paramValue = 4;
     // 标记是否作为当前环境默认使用的传感器值
@@ -57,15 +165,15 @@ message EnvironParamRequest{
 }
 
 // 查询设备信息
-message InfraredVo{
-    //id  返回为空 
+message InfraredVoResponse {
+    //id  返回为空
     int64 id = 1;
     //消息id
     string msgId = 2;
     //温度数组文件路径
     string temperaturesUrl = 3;
     //灰度数组文件路径
-     string grayscaleUrl = 4;
+    string grayscaleUrl = 4;
     //灰度生成图像
     string imageUrl = 5;
     //图像宽度px
@@ -73,7 +181,7 @@ message InfraredVo{
     //图像高度px
     int64 imageHeight = 7;
     //体位类型
-   string positionType = 8;
+    string positionType = 8;
     //体位名称
     string positionName = 9;
     //创建时间
@@ -91,31 +199,127 @@ message InfraredVo{
 }
 
 // 检查记录信息
-message CheckRecordVo{
+message CheckRecordVo {
     // id
     int64 id = 1;
     // 诊所code
-    string clinicCode= 2;
+    string clinicCode = 2;
     //患者id
-    int64 patientId =3;
+    int64 patientId = 3;
     // 检查id
     string checkId = 4;
     //就诊单号
     string visitNo = 5;
+    //用户名
+    string username = 6;
+    //电话号
+    string phone = 7;
+    //性别 1.男 2.女
+    int64 gender = 8;
+    //年龄
+    int64 age = 9;
     //检查类别 1.红外检查 2.舌面检查
-    int64 checkType = 6;
+    int64 checkType = 10;
     //检查项目 1.全身红外检查 2.头面红外检查
-    int64 project = 7;
+    int64 project = 11;
     //检查项目名称 1.全身红外检查 2.头面红外检查
-    string projectName = 8;
+    string projectName = 12;
+    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+    int64 checkStatus = 13;
     //申请时间
-    string applicationTime = 9;
+    string applicationTime = 14;
     //检查时间
-    string checkTime = 10;
+    string checkTime = 15;
     //前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)
-    string aliasCode = 11;
+    string aliasCode = 16;
     //前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)
-    string aliasName = 12;
+    string aliasName = 17;
+}
+// 外部his,素问检查创建实体
+message CreateCheckRecordInsertDtoRequest {
+    //设备sn号
+    string sn = 1;
+    //创建实体
+    CreateCheckRecordRequest request = 2;
+
+}
+
+// 外部his,素问检查创建实体
+message CreateCheckRecordRequest {
+    // id
+    int64 id = 1;
+    // 诊所code
+    string clinicCode = 2;
+    //患者id
+    int64 patientId = 3;
+    // 检查id
+    string checkId = 4;
+    //就诊单号
+    string visitNo = 5;
+    //用户名
+    string username = 6;
+    //电话号
+    string phone = 7;
+    //性别 1.男 2.女
+    int64 gender = 8;
+    //年龄
+    int64 age = 9;
+    //检查类别 1.红外检查 2.舌面检查
+    int64 checkType = 10;
+    //检查项目 1.全身红外检查 2.头面红外检查
+    int64 project = 11;
+    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+    int64 checkStatus = 12;
+    //申请时间
+    string applicationTime = 13;
+    //检查时间
+    string checkTime = 14;
+    //创建时间
+    string createTime = 15;
+    //修改时间
+    string updateTime = 16;
+}
+
+message CreateCheckResponse {
+    // 创建成功与否
+    bool flag = 1;
+}
+
+message DeviceSnRequest {
+    // 设备sn号
+    string sn = 1;
+}
+
+message CheckAliasVoResponse {
+    //数组
+    repeated CheckAliasVo checkAliasVo = 1;
+}
+
+message CheckAliasVo {
+    //id
+    int32 id = 1;
+    //机构code
+    string clinicCode = 2;
+    //设备实际识别的服务code
+    int64 project = 3;
+    //设备实际识别的服务名称
+    string projectName = 4;
+    //设备显示的服务别名code
+    string aliasCode = 5;
+    //设备显示的服务别名名称
+    string aliasName = 6;
+}
+
+message CheckIdStatusRequest{
+    //检查id
+    string checkId = 1;
+    //检查状态
+    int64 checkStatus = 2;
+}
+
+message CheckIdStatusResponse{
+    // 修改成功与否
+    bool flag = 1;
 }
 
 

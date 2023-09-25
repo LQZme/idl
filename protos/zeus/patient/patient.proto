@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+package zeus.patient;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/patient";
+option java_package = "zeus.patient";
+option java_outer_classname = "PatientOuterClass";
+import "google/protobuf/empty.proto";
+import "data/TMedicalRecordOutpatient.proto";
+import "google/api/annotations.proto";
+
+service PatientService {
+  // 获取患者列表
+  rpc List(ListParam) returns(ListResp) {
+    option (google.api.http) = {
+      get: "/v1/patient/list"
+    };
+  };
+
+  // 获取患者门诊病历列表
+  rpc OutpatientList(OutpatientParam) returns(data.medical.ListMedicalRecordOutpatientResponse) {
+    option (google.api.http) = {
+      get: "/v1/outpatient/list"
+    };
+  };
+}
+
+message ListParam {
+  string patient_id = 1;
+  string id_card =2; //身份证号
+  string name = 3;
+  int64 page = 4;
+  int64 page_size = 5;
+}
+
+message ListResp {
+  repeated patient item =1;
+  int64 total = 2;
+}
+
+message patient {
+  string patient_id = 1;
+  string name = 2;
+  string sex = 3;
+  int64 age = 4;
+  string birthday = 5;
+  string health_card = 6; //医保卡号
+  string id_card =7; //身份证号
+  string phone = 8;
+  string employment = 9; //职业
+  string Permanent_residence =10; //常住地
+}
+
+message OutpatientParam {
+  int64 patient_id = 1;
+  int64 page = 4;
+  int64 page_size = 5;
+}

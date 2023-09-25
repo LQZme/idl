@@ -274,8 +274,8 @@ func local_request_ExternalTreatmentPlanService_DeletePlan_0(ctx context.Context
 
 }
 
-func request_ExternalTreatmentAllocationService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentAllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.CreateUpdatePlanAllocationRequest
+func request_ExternalTreatmentPlanService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_treatment_plan.ChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -286,13 +286,30 @@ func request_ExternalTreatmentAllocationService_CreateUpdate_0(ctx context.Conte
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.CreateUpdate(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	}
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	}
+
+	msg, err := client.ChangeStatus(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalTreatmentAllocationService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentAllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.CreateUpdatePlanAllocationRequest
+func local_request_ExternalTreatmentPlanService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_treatment_plan.ChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -303,7 +320,58 @@ func local_request_ExternalTreatmentAllocationService_CreateUpdate_0(ctx context
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.CreateUpdate(ctx, &protoReq)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	}
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	}
+
+	msg, err := server.ChangeStatus(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
+func request_ExternalTreatmentAllocationService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentAllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_treatment_plan.CreatePlanAllocationRequest
+	var metadata runtime.ServerMetadata
+
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	}
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.Create(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_ExternalTreatmentAllocationService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentAllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_treatment_plan.CreatePlanAllocationRequest
+	var metadata runtime.ServerMetadata
+
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	}
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.Create(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -313,7 +381,7 @@ var (
 )
 
 func request_ExternalTreatmentAllocationService_List_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentAllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.ListPlanAllocationRequest
+	var protoReq ListPlanAllocationRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -329,7 +397,7 @@ func request_ExternalTreatmentAllocationService_List_0(ctx context.Context, mars
 }
 
 func local_request_ExternalTreatmentAllocationService_List_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentAllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.ListPlanAllocationRequest
+	var protoReq ListPlanAllocationRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -344,9 +412,17 @@ func local_request_ExternalTreatmentAllocationService_List_0(ctx context.Context
 
 }
 
-func request_ExternalTreatmentAllocationService_Get_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentAllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.GetPlanAllocationRequest
+func request_ExternalTreatmentAllocationService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentAllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_treatment_plan.ChangeStatusRequest
 	var metadata runtime.ServerMetadata
+
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	}
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
 
 	var (
 		val string
@@ -365,14 +441,22 @@ func request_ExternalTreatmentAllocationService_Get_0(ctx context.Context, marsh
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
-	msg, err := client.Get(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.ChangeStatus(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ExternalTreatmentAllocationService_Get_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentAllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.GetPlanAllocationRequest
+func local_request_ExternalTreatmentAllocationService_ChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentAllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_treatment_plan.ChangeStatusRequest
 	var metadata runtime.ServerMetadata
+
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	}
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
 
 	var (
 		val string
@@ -391,7 +475,7 @@ func local_request_ExternalTreatmentAllocationService_Get_0(ctx context.Context,
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
-	msg, err := server.Get(ctx, &protoReq)
+	msg, err := server.ChangeStatus(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -552,6 +636,31 @@ func RegisterExternalTreatmentPlanServiceHandlerServer(ctx context.Context, mux 
 
 	})
 
+	mux.Handle("PUT", pattern_ExternalTreatmentPlanService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_ExternalTreatmentPlanService_ChangeStatus_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ExternalTreatmentPlanService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	return nil
 }
 
@@ -561,7 +670,7 @@ func RegisterExternalTreatmentPlanServiceHandlerServer(ctx context.Context, mux 
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterExternalTreatmentAllocationServiceHandlerFromEndpoint instead.
 func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ExternalTreatmentAllocationServiceServer) error {
 
-	mux.Handle("POST", pattern_ExternalTreatmentAllocationService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatmentAllocationService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -569,12 +678,12 @@ func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentAllocationService_CreateUpdate_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalTreatmentAllocationService_Create_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -582,7 +691,7 @@ func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context
 			return
 		}
 
-		forward_ExternalTreatmentAllocationService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentAllocationService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -611,7 +720,7 @@ func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatmentAllocationService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_ExternalTreatmentAllocationService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -619,12 +728,12 @@ func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ExternalTreatmentAllocationService_Get_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ExternalTreatmentAllocationService_ChangeStatus_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -632,7 +741,7 @@ func RegisterExternalTreatmentAllocationServiceHandlerServer(ctx context.Context
 			return
 		}
 
-		forward_ExternalTreatmentAllocationService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentAllocationService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -809,6 +918,28 @@ func RegisterExternalTreatmentPlanServiceHandlerClient(ctx context.Context, mux 
 
 	})
 
+	mux.Handle("PUT", pattern_ExternalTreatmentPlanService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan/{id}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_ExternalTreatmentPlanService_ChangeStatus_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ExternalTreatmentPlanService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	return nil
 }
 
@@ -824,6 +955,8 @@ var (
 	pattern_ExternalTreatmentPlanService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan"}, ""))
 
 	pattern_ExternalTreatmentPlanService_DeletePlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
+
+	pattern_ExternalTreatmentPlanService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan", "id"}, ""))
 )
 
 var (
@@ -838,6 +971,8 @@ var (
 	forward_ExternalTreatmentPlanService_List_0 = runtime.ForwardResponseMessage
 
 	forward_ExternalTreatmentPlanService_DeletePlan_0 = runtime.ForwardResponseMessage
+
+	forward_ExternalTreatmentPlanService_ChangeStatus_0 = runtime.ForwardResponseMessage
 )
 
 // RegisterExternalTreatmentAllocationServiceHandlerFromEndpoint is same as RegisterExternalTreatmentAllocationServiceHandler but
@@ -878,25 +1013,25 @@ func RegisterExternalTreatmentAllocationServiceHandler(ctx context.Context, mux 
 // "ExternalTreatmentAllocationServiceClient" to call the correct interceptors.
 func RegisterExternalTreatmentAllocationServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ExternalTreatmentAllocationServiceClient) error {
 
-	mux.Handle("POST", pattern_ExternalTreatmentAllocationService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatmentAllocationService_Create_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/Create", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentAllocationService_CreateUpdate_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalTreatmentAllocationService_Create_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentAllocationService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentAllocationService_Create_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -922,25 +1057,25 @@ func RegisterExternalTreatmentAllocationServiceHandlerClient(ctx context.Context
 
 	})
 
-	mux.Handle("GET", pattern_ExternalTreatmentAllocationService_Get_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_ExternalTreatmentAllocationService_ChangeStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/Get", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/external_treatment_plan_allocation/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ExternalTreatmentAllocationService_Get_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ExternalTreatmentAllocationService_ChangeStatus_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ExternalTreatmentAllocationService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ExternalTreatmentAllocationService_ChangeStatus_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -948,17 +1083,17 @@ func RegisterExternalTreatmentAllocationServiceHandlerClient(ctx context.Context
 }
 
 var (
-	pattern_ExternalTreatmentAllocationService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
+	pattern_ExternalTreatmentAllocationService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
 
 	pattern_ExternalTreatmentAllocationService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "external_treatment_plan_allocation"}, ""))
 
-	pattern_ExternalTreatmentAllocationService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan_allocation", "id"}, ""))
+	pattern_ExternalTreatmentAllocationService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_plan_allocation", "id"}, ""))
 )
 
 var (
-	forward_ExternalTreatmentAllocationService_CreateUpdate_0 = runtime.ForwardResponseMessage
+	forward_ExternalTreatmentAllocationService_Create_0 = runtime.ForwardResponseMessage
 
 	forward_ExternalTreatmentAllocationService_List_0 = runtime.ForwardResponseMessage
 
-	forward_ExternalTreatmentAllocationService_Get_0 = runtime.ForwardResponseMessage
+	forward_ExternalTreatmentAllocationService_ChangeStatus_0 = runtime.ForwardResponseMessage
 )

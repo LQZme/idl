@@ -19,34 +19,220 @@ public final class CheckServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<device.Check.InfraredDataRequest,
-      device.Check.InfraredVo> getUploadInfraredMethod;
+      device.Check.InfraredVoResponse> getUploadInfraredMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UploadInfrared",
       requestType = device.Check.InfraredDataRequest.class,
-      responseType = device.Check.InfraredVo.class,
+      responseType = device.Check.InfraredVoResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<device.Check.InfraredDataRequest,
-      device.Check.InfraredVo> getUploadInfraredMethod() {
-    io.grpc.MethodDescriptor<device.Check.InfraredDataRequest, device.Check.InfraredVo> getUploadInfraredMethod;
+      device.Check.InfraredVoResponse> getUploadInfraredMethod() {
+    io.grpc.MethodDescriptor<device.Check.InfraredDataRequest, device.Check.InfraredVoResponse> getUploadInfraredMethod;
     if ((getUploadInfraredMethod = CheckServiceGrpc.getUploadInfraredMethod) == null) {
       synchronized (CheckServiceGrpc.class) {
         if ((getUploadInfraredMethod = CheckServiceGrpc.getUploadInfraredMethod) == null) {
           CheckServiceGrpc.getUploadInfraredMethod = getUploadInfraredMethod =
-              io.grpc.MethodDescriptor.<device.Check.InfraredDataRequest, device.Check.InfraredVo>newBuilder()
+              io.grpc.MethodDescriptor.<device.Check.InfraredDataRequest, device.Check.InfraredVoResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UploadInfrared"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   device.Check.InfraredDataRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.InfraredVo.getDefaultInstance()))
+                  device.Check.InfraredVoResponse.getDefaultInstance()))
               .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("UploadInfrared"))
               .build();
         }
       }
     }
     return getUploadInfraredMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest,
+      device.Check.CheckInfoListVoPageResponse> getQueryClinicCheckListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryClinicCheckList",
+      requestType = device.Check.ClinicCheckQueryDtoRequest.class,
+      responseType = device.Check.CheckInfoListVoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest,
+      device.Check.CheckInfoListVoPageResponse> getQueryClinicCheckListMethod() {
+    io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest, device.Check.CheckInfoListVoPageResponse> getQueryClinicCheckListMethod;
+    if ((getQueryClinicCheckListMethod = CheckServiceGrpc.getQueryClinicCheckListMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getQueryClinicCheckListMethod = CheckServiceGrpc.getQueryClinicCheckListMethod) == null) {
+          CheckServiceGrpc.getQueryClinicCheckListMethod = getQueryClinicCheckListMethod =
+              io.grpc.MethodDescriptor.<device.Check.ClinicCheckQueryDtoRequest, device.Check.CheckInfoListVoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryClinicCheckList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.ClinicCheckQueryDtoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckInfoListVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("QueryClinicCheckList"))
+              .build();
+        }
+      }
+    }
+    return getQueryClinicCheckListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.DeviceCheckQueryDtoRequest,
+      device.Check.CheckInfoListVoPageResponse> getQueryDeviceCheckListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceCheckList",
+      requestType = device.Check.DeviceCheckQueryDtoRequest.class,
+      responseType = device.Check.CheckInfoListVoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.DeviceCheckQueryDtoRequest,
+      device.Check.CheckInfoListVoPageResponse> getQueryDeviceCheckListMethod() {
+    io.grpc.MethodDescriptor<device.Check.DeviceCheckQueryDtoRequest, device.Check.CheckInfoListVoPageResponse> getQueryDeviceCheckListMethod;
+    if ((getQueryDeviceCheckListMethod = CheckServiceGrpc.getQueryDeviceCheckListMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getQueryDeviceCheckListMethod = CheckServiceGrpc.getQueryDeviceCheckListMethod) == null) {
+          CheckServiceGrpc.getQueryDeviceCheckListMethod = getQueryDeviceCheckListMethod =
+              io.grpc.MethodDescriptor.<device.Check.DeviceCheckQueryDtoRequest, device.Check.CheckInfoListVoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceCheckList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.DeviceCheckQueryDtoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckInfoListVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("QueryDeviceCheckList"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceCheckListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.CreateCheckRecordRequest,
+      device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateClinicCheckRecord",
+      requestType = device.Check.CreateCheckRecordRequest.class,
+      responseType = device.Check.CreateCheckResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CreateCheckRecordRequest,
+      device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod() {
+    io.grpc.MethodDescriptor<device.Check.CreateCheckRecordRequest, device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod;
+    if ((getCreateClinicCheckRecordMethod = CheckServiceGrpc.getCreateClinicCheckRecordMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getCreateClinicCheckRecordMethod = CheckServiceGrpc.getCreateClinicCheckRecordMethod) == null) {
+          CheckServiceGrpc.getCreateClinicCheckRecordMethod = getCreateClinicCheckRecordMethod =
+              io.grpc.MethodDescriptor.<device.Check.CreateCheckRecordRequest, device.Check.CreateCheckResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateClinicCheckRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CreateCheckRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CreateCheckResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("CreateClinicCheckRecord"))
+              .build();
+        }
+      }
+    }
+    return getCreateClinicCheckRecordMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest,
+      device.Check.CreateCheckResponse> getCreateDeviceCheckRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateDeviceCheckRecord",
+      requestType = device.Check.CreateCheckRecordInsertDtoRequest.class,
+      responseType = device.Check.CreateCheckResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest,
+      device.Check.CreateCheckResponse> getCreateDeviceCheckRecordMethod() {
+    io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest, device.Check.CreateCheckResponse> getCreateDeviceCheckRecordMethod;
+    if ((getCreateDeviceCheckRecordMethod = CheckServiceGrpc.getCreateDeviceCheckRecordMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getCreateDeviceCheckRecordMethod = CheckServiceGrpc.getCreateDeviceCheckRecordMethod) == null) {
+          CheckServiceGrpc.getCreateDeviceCheckRecordMethod = getCreateDeviceCheckRecordMethod =
+              io.grpc.MethodDescriptor.<device.Check.CreateCheckRecordInsertDtoRequest, device.Check.CreateCheckResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateDeviceCheckRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CreateCheckRecordInsertDtoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CreateCheckResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("CreateDeviceCheckRecord"))
+              .build();
+        }
+      }
+    }
+    return getCreateDeviceCheckRecordMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.DeviceSnRequest,
+      device.Check.CheckAliasVoResponse> getGetDeviceCheckAliasMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetDeviceCheckAlias",
+      requestType = device.Check.DeviceSnRequest.class,
+      responseType = device.Check.CheckAliasVoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.DeviceSnRequest,
+      device.Check.CheckAliasVoResponse> getGetDeviceCheckAliasMethod() {
+    io.grpc.MethodDescriptor<device.Check.DeviceSnRequest, device.Check.CheckAliasVoResponse> getGetDeviceCheckAliasMethod;
+    if ((getGetDeviceCheckAliasMethod = CheckServiceGrpc.getGetDeviceCheckAliasMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getGetDeviceCheckAliasMethod = CheckServiceGrpc.getGetDeviceCheckAliasMethod) == null) {
+          CheckServiceGrpc.getGetDeviceCheckAliasMethod = getGetDeviceCheckAliasMethod =
+              io.grpc.MethodDescriptor.<device.Check.DeviceSnRequest, device.Check.CheckAliasVoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDeviceCheckAlias"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.DeviceSnRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckAliasVoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetDeviceCheckAlias"))
+              .build();
+        }
+      }
+    }
+    return getGetDeviceCheckAliasMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest,
+      device.Check.CheckIdStatusResponse> getUpdateStatusByCheckIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateStatusByCheckId",
+      requestType = device.Check.CheckIdStatusRequest.class,
+      responseType = device.Check.CheckIdStatusResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest,
+      device.Check.CheckIdStatusResponse> getUpdateStatusByCheckIdMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdStatusRequest, device.Check.CheckIdStatusResponse> getUpdateStatusByCheckIdMethod;
+    if ((getUpdateStatusByCheckIdMethod = CheckServiceGrpc.getUpdateStatusByCheckIdMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getUpdateStatusByCheckIdMethod = CheckServiceGrpc.getUpdateStatusByCheckIdMethod) == null) {
+          CheckServiceGrpc.getUpdateStatusByCheckIdMethod = getUpdateStatusByCheckIdMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdStatusRequest, device.Check.CheckIdStatusResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateStatusByCheckId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdStatusRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdStatusResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("UpdateStatusByCheckId"))
+              .build();
+        }
+      }
+    }
+    return getUpdateStatusByCheckIdMethod;
   }
 
   /**
@@ -106,8 +292,68 @@ public final class CheckServiceGrpc {
      * </pre>
      */
     public void uploadInfrared(device.Check.InfraredDataRequest request,
-        io.grpc.stub.StreamObserver<device.Check.InfraredVo> responseObserver) {
+        io.grpc.stub.StreamObserver<device.Check.InfraredVoResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUploadInfraredMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 素问前台红外检查列表
+     * </pre>
+     */
+    public void queryClinicCheckList(device.Check.ClinicCheckQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryClinicCheckListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备端红外检查列表
+     * </pre>
+     */
+    public void queryDeviceCheckList(device.Check.DeviceCheckQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceCheckListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 外部his,素问检查创建接口
+     * </pre>
+     */
+    public void createClinicCheckRecord(device.Check.CreateCheckRecordRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateClinicCheckRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备检查创建接口
+     * </pre>
+     */
+    public void createDeviceCheckRecord(device.Check.CreateCheckRecordInsertDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateDeviceCheckRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备端拉取所属机构服务别名列表接口
+     * </pre>
+     */
+    public void getDeviceCheckAlias(device.Check.DeviceSnRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckAliasVoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDeviceCheckAliasMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查状态
+     * </pre>
+     */
+    public void updateStatusByCheckId(device.Check.CheckIdStatusRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateStatusByCheckIdMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -117,8 +363,50 @@ public final class CheckServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 device.Check.InfraredDataRequest,
-                device.Check.InfraredVo>(
+                device.Check.InfraredVoResponse>(
                   this, METHODID_UPLOAD_INFRARED)))
+          .addMethod(
+            getQueryClinicCheckListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.ClinicCheckQueryDtoRequest,
+                device.Check.CheckInfoListVoPageResponse>(
+                  this, METHODID_QUERY_CLINIC_CHECK_LIST)))
+          .addMethod(
+            getQueryDeviceCheckListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.DeviceCheckQueryDtoRequest,
+                device.Check.CheckInfoListVoPageResponse>(
+                  this, METHODID_QUERY_DEVICE_CHECK_LIST)))
+          .addMethod(
+            getCreateClinicCheckRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CreateCheckRecordRequest,
+                device.Check.CreateCheckResponse>(
+                  this, METHODID_CREATE_CLINIC_CHECK_RECORD)))
+          .addMethod(
+            getCreateDeviceCheckRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CreateCheckRecordInsertDtoRequest,
+                device.Check.CreateCheckResponse>(
+                  this, METHODID_CREATE_DEVICE_CHECK_RECORD)))
+          .addMethod(
+            getGetDeviceCheckAliasMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.DeviceSnRequest,
+                device.Check.CheckAliasVoResponse>(
+                  this, METHODID_GET_DEVICE_CHECK_ALIAS)))
+          .addMethod(
+            getUpdateStatusByCheckIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdStatusRequest,
+                device.Check.CheckIdStatusResponse>(
+                  this, METHODID_UPDATE_STATUS_BY_CHECK_ID)))
           .build();
     }
   }
@@ -146,9 +434,75 @@ public final class CheckServiceGrpc {
      * </pre>
      */
     public void uploadInfrared(device.Check.InfraredDataRequest request,
-        io.grpc.stub.StreamObserver<device.Check.InfraredVo> responseObserver) {
+        io.grpc.stub.StreamObserver<device.Check.InfraredVoResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUploadInfraredMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 素问前台红外检查列表
+     * </pre>
+     */
+    public void queryClinicCheckList(device.Check.ClinicCheckQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryClinicCheckListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备端红外检查列表
+     * </pre>
+     */
+    public void queryDeviceCheckList(device.Check.DeviceCheckQueryDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceCheckListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 外部his,素问检查创建接口
+     * </pre>
+     */
+    public void createClinicCheckRecord(device.Check.CreateCheckRecordRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateClinicCheckRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备检查创建接口
+     * </pre>
+     */
+    public void createDeviceCheckRecord(device.Check.CreateCheckRecordInsertDtoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateDeviceCheckRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备端拉取所属机构服务别名列表接口
+     * </pre>
+     */
+    public void getDeviceCheckAlias(device.Check.DeviceSnRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckAliasVoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetDeviceCheckAliasMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查状态
+     * </pre>
+     */
+    public void updateStatusByCheckId(device.Check.CheckIdStatusRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateStatusByCheckIdMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -174,9 +528,69 @@ public final class CheckServiceGrpc {
      * 红外图像上传处理接口
      * </pre>
      */
-    public device.Check.InfraredVo uploadInfrared(device.Check.InfraredDataRequest request) {
+    public device.Check.InfraredVoResponse uploadInfrared(device.Check.InfraredDataRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUploadInfraredMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 素问前台红外检查列表
+     * </pre>
+     */
+    public device.Check.CheckInfoListVoPageResponse queryClinicCheckList(device.Check.ClinicCheckQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryClinicCheckListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 设备端红外检查列表
+     * </pre>
+     */
+    public device.Check.CheckInfoListVoPageResponse queryDeviceCheckList(device.Check.DeviceCheckQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceCheckListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 外部his,素问检查创建接口
+     * </pre>
+     */
+    public device.Check.CreateCheckResponse createClinicCheckRecord(device.Check.CreateCheckRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateClinicCheckRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 设备检查创建接口
+     * </pre>
+     */
+    public device.Check.CreateCheckResponse createDeviceCheckRecord(device.Check.CreateCheckRecordInsertDtoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateDeviceCheckRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 设备端拉取所属机构服务别名列表接口
+     * </pre>
+     */
+    public device.Check.CheckAliasVoResponse getDeviceCheckAlias(device.Check.DeviceSnRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetDeviceCheckAliasMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查状态
+     * </pre>
+     */
+    public device.Check.CheckIdStatusResponse updateStatusByCheckId(device.Check.CheckIdStatusRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateStatusByCheckIdMethod(), getCallOptions(), request);
     }
   }
 
@@ -202,14 +616,86 @@ public final class CheckServiceGrpc {
      * 红外图像上传处理接口
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<device.Check.InfraredVo> uploadInfrared(
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.InfraredVoResponse> uploadInfrared(
         device.Check.InfraredDataRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUploadInfraredMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 素问前台红外检查列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> queryClinicCheckList(
+        device.Check.ClinicCheckQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryClinicCheckListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 设备端红外检查列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> queryDeviceCheckList(
+        device.Check.DeviceCheckQueryDtoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceCheckListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 外部his,素问检查创建接口
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CreateCheckResponse> createClinicCheckRecord(
+        device.Check.CreateCheckRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateClinicCheckRecordMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 设备检查创建接口
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CreateCheckResponse> createDeviceCheckRecord(
+        device.Check.CreateCheckRecordInsertDtoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateDeviceCheckRecordMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 设备端拉取所属机构服务别名列表接口
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckAliasVoResponse> getDeviceCheckAlias(
+        device.Check.DeviceSnRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetDeviceCheckAliasMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 根据检查id修改检查状态
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckIdStatusResponse> updateStatusByCheckId(
+        device.Check.CheckIdStatusRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateStatusByCheckIdMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_UPLOAD_INFRARED = 0;
+  private static final int METHODID_QUERY_CLINIC_CHECK_LIST = 1;
+  private static final int METHODID_QUERY_DEVICE_CHECK_LIST = 2;
+  private static final int METHODID_CREATE_CLINIC_CHECK_RECORD = 3;
+  private static final int METHODID_CREATE_DEVICE_CHECK_RECORD = 4;
+  private static final int METHODID_GET_DEVICE_CHECK_ALIAS = 5;
+  private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -230,7 +716,31 @@ public final class CheckServiceGrpc {
       switch (methodId) {
         case METHODID_UPLOAD_INFRARED:
           serviceImpl.uploadInfrared((device.Check.InfraredDataRequest) request,
-              (io.grpc.stub.StreamObserver<device.Check.InfraredVo>) responseObserver);
+              (io.grpc.stub.StreamObserver<device.Check.InfraredVoResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_CLINIC_CHECK_LIST:
+          serviceImpl.queryClinicCheckList((device.Check.ClinicCheckQueryDtoRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_DEVICE_CHECK_LIST:
+          serviceImpl.queryDeviceCheckList((device.Check.DeviceCheckQueryDtoRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_CLINIC_CHECK_RECORD:
+          serviceImpl.createClinicCheckRecord((device.Check.CreateCheckRecordRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_DEVICE_CHECK_RECORD:
+          serviceImpl.createDeviceCheckRecord((device.Check.CreateCheckRecordInsertDtoRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse>) responseObserver);
+          break;
+        case METHODID_GET_DEVICE_CHECK_ALIAS:
+          serviceImpl.getDeviceCheckAlias((device.Check.DeviceSnRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckAliasVoResponse>) responseObserver);
+          break;
+        case METHODID_UPDATE_STATUS_BY_CHECK_ID:
+          serviceImpl.updateStatusByCheckId((device.Check.CheckIdStatusRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckIdStatusResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -294,6 +804,12 @@ public final class CheckServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new CheckServiceFileDescriptorSupplier())
               .addMethod(getUploadInfraredMethod())
+              .addMethod(getQueryClinicCheckListMethod())
+              .addMethod(getQueryDeviceCheckListMethod())
+              .addMethod(getCreateClinicCheckRecordMethod())
+              .addMethod(getCreateDeviceCheckRecordMethod())
+              .addMethod(getGetDeviceCheckAliasMethod())
+              .addMethod(getUpdateStatusByCheckIdMethod())
               .build();
         }
       }
