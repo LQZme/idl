@@ -34,6 +34,7 @@ service ExternalTreatmentPlanAllocationService {
   rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){};
 }
 
+// 外治方案机构授权表
 message ExternalTreatmentPlanAllocation {
   int64 id = 1;
   string plan_name = 2; // 项目名称
