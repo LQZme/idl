@@ -13,14 +13,14 @@ service PatientService {
   // 获取患者列表
   rpc List(ListParam) returns(ListResp) {
     option (google.api.http) = {
-      get: "/v1/patient/list?patient_id={patient_id}&id_card={id_card}&name={name}"
+      get: "/v1/patient/list"
     };
   };
 
   // 获取患者门诊病历列表
   rpc OutpatientList(OutpatientParam) returns(data.medical.ListMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
-      get: "/v1/outpatient/list?patient_id={patient_id}"
+      get: "/v1/outpatient/list"
     };
   };
 }
