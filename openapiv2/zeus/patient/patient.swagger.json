@@ -85,8 +85,7 @@
             "name": "patient_id",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "id_card",
@@ -379,8 +378,7 @@
       "type": "object",
       "properties": {
         "patient_id": {
-          "type": "string",
-          "format": "int64"
+          "type": "string"
         },
         "name": {
           "type": "string"

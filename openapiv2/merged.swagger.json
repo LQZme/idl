@@ -4040,7 +4040,6 @@
 				"operationId": "PatientService_List",
 				"parameters": [
 					{
-						"format": "int64",
 						"in": "query",
 						"name": "patient_id",
 						"required": false,
@@ -16008,7 +16007,6 @@
 					"type": "string"
 				},
 				"patient_id": {
-					"format": "int64",
 					"type": "string"
 				},
 				"phone": {
