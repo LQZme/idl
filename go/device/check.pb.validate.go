@@ -35,6 +35,389 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on ClinicCheckQueryDtoRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ClinicCheckQueryDtoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ClinicCheckQueryDtoRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ClinicCheckQueryDtoRequestMultiError, or nil if none found.
+func (m *ClinicCheckQueryDtoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ClinicCheckQueryDtoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Search
+
+	// no validation rules for CheckId
+
+	// no validation rules for CheckStatus
+
+	// no validation rules for ClinicCode
+
+	// no validation rules for CheckType
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	// no validation rules for Current
+
+	// no validation rules for Size
+
+	if len(errors) > 0 {
+		return ClinicCheckQueryDtoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ClinicCheckQueryDtoRequestMultiError is an error wrapping multiple
+// validation errors returned by ClinicCheckQueryDtoRequest.ValidateAll() if
+// the designated constraints aren't met.
+type ClinicCheckQueryDtoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ClinicCheckQueryDtoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ClinicCheckQueryDtoRequestMultiError) AllErrors() []error { return m }
+
+// ClinicCheckQueryDtoRequestValidationError is the validation error returned
+// by ClinicCheckQueryDtoRequest.Validate if the designated constraints aren't met.
+type ClinicCheckQueryDtoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ClinicCheckQueryDtoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ClinicCheckQueryDtoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ClinicCheckQueryDtoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ClinicCheckQueryDtoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ClinicCheckQueryDtoRequestValidationError) ErrorName() string {
+	return "ClinicCheckQueryDtoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ClinicCheckQueryDtoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sClinicCheckQueryDtoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ClinicCheckQueryDtoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ClinicCheckQueryDtoRequestValidationError{}
+
+// Validate checks the field values on DeviceCheckQueryDtoRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DeviceCheckQueryDtoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeviceCheckQueryDtoRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DeviceCheckQueryDtoRequestMultiError, or nil if none found.
+func (m *DeviceCheckQueryDtoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeviceCheckQueryDtoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	// no validation rules for Username
+
+	// no validation rules for Phone
+
+	// no validation rules for CheckType
+
+	// no validation rules for CheckStatus
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	// no validation rules for Current
+
+	// no validation rules for Size
+
+	if len(errors) > 0 {
+		return DeviceCheckQueryDtoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeviceCheckQueryDtoRequestMultiError is an error wrapping multiple
+// validation errors returned by DeviceCheckQueryDtoRequest.ValidateAll() if
+// the designated constraints aren't met.
+type DeviceCheckQueryDtoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeviceCheckQueryDtoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeviceCheckQueryDtoRequestMultiError) AllErrors() []error { return m }
+
+// DeviceCheckQueryDtoRequestValidationError is the validation error returned
+// by DeviceCheckQueryDtoRequest.Validate if the designated constraints aren't met.
+type DeviceCheckQueryDtoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeviceCheckQueryDtoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeviceCheckQueryDtoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeviceCheckQueryDtoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeviceCheckQueryDtoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeviceCheckQueryDtoRequestValidationError) ErrorName() string {
+	return "DeviceCheckQueryDtoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DeviceCheckQueryDtoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeviceCheckQueryDtoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeviceCheckQueryDtoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeviceCheckQueryDtoRequestValidationError{}
+
+// Validate checks the field values on CheckInfoListVoPageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckInfoListVoPageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckInfoListVoPageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckInfoListVoPageResponseMultiError, or nil if none found.
+func (m *CheckInfoListVoPageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckInfoListVoPageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Current
+
+	// no validation rules for Size
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CheckInfoListVoPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CheckInfoListVoPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CheckInfoListVoPageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return CheckInfoListVoPageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckInfoListVoPageResponseMultiError is an error wrapping multiple
+// validation errors returned by CheckInfoListVoPageResponse.ValidateAll() if
+// the designated constraints aren't met.
+type CheckInfoListVoPageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckInfoListVoPageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckInfoListVoPageResponseMultiError) AllErrors() []error { return m }
+
+// CheckInfoListVoPageResponseValidationError is the validation error returned
+// by CheckInfoListVoPageResponse.Validate if the designated constraints
+// aren't met.
+type CheckInfoListVoPageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckInfoListVoPageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckInfoListVoPageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckInfoListVoPageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckInfoListVoPageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckInfoListVoPageResponseValidationError) ErrorName() string {
+	return "CheckInfoListVoPageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckInfoListVoPageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckInfoListVoPageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckInfoListVoPageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckInfoListVoPageResponseValidationError{}
+
 // Validate checks the field values on InfraredDataRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -63,7 +446,7 @@ func (m *InfraredDataRequest) validate(all bool) error {
 
 	// no validation rules for ImageWidth
 
-	// no validation rules for ImageHeigh
+	// no validation rules for ImageHeight
 
 	// no validation rules for PositionType
 
@@ -299,22 +682,22 @@ var _ interface {
 	ErrorName() string
 } = EnvironParamRequestValidationError{}
 
-// Validate checks the field values on InfraredVo with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *InfraredVo) Validate() error {
+// Validate checks the field values on InfraredVoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InfraredVoResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on InfraredVo with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in InfraredVoMultiError, or
-// nil if none found.
-func (m *InfraredVo) ValidateAll() error {
+// ValidateAll checks the field values on InfraredVoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InfraredVoResponseMultiError, or nil if none found.
+func (m *InfraredVoResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *InfraredVo) validate(all bool) error {
+func (m *InfraredVoResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -354,7 +737,7 @@ func (m *InfraredVo) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, InfraredVoValidationError{
+					errors = append(errors, InfraredVoResponseValidationError{
 						field:  fmt.Sprintf("EnvironParams[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -362,7 +745,7 @@ func (m *InfraredVo) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, InfraredVoValidationError{
+					errors = append(errors, InfraredVoResponseValidationError{
 						field:  fmt.Sprintf("EnvironParams[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -371,7 +754,7 @@ func (m *InfraredVo) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return InfraredVoValidationError{
+				return InfraredVoResponseValidationError{
 					field:  fmt.Sprintf("EnvironParams[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -385,7 +768,7 @@ func (m *InfraredVo) validate(all bool) error {
 		switch v := interface{}(m.GetCheckRecordVo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InfraredVoValidationError{
+				errors = append(errors, InfraredVoResponseValidationError{
 					field:  "CheckRecordVo",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -393,7 +776,7 @@ func (m *InfraredVo) validate(all bool) error {
 			}
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
-				errors = append(errors, InfraredVoValidationError{
+				errors = append(errors, InfraredVoResponseValidationError{
 					field:  "CheckRecordVo",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -402,7 +785,7 @@ func (m *InfraredVo) validate(all bool) error {
 		}
 	} else if v, ok := interface{}(m.GetCheckRecordVo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
-			return InfraredVoValidationError{
+			return InfraredVoResponseValidationError{
 				field:  "CheckRecordVo",
 				reason: "embedded message failed validation",
 				cause:  err,
@@ -411,18 +794,19 @@ func (m *InfraredVo) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return InfraredVoMultiError(errors)
+		return InfraredVoResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// InfraredVoMultiError is an error wrapping multiple validation errors
-// returned by InfraredVo.ValidateAll() if the designated constraints aren't met.
-type InfraredVoMultiError []error
+// InfraredVoResponseMultiError is an error wrapping multiple validation errors
+// returned by InfraredVoResponse.ValidateAll() if the designated constraints
+// aren't met.
+type InfraredVoResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m InfraredVoMultiError) Error() string {
+func (m InfraredVoResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -431,11 +815,11 @@ func (m InfraredVoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m InfraredVoMultiError) AllErrors() []error { return m }
+func (m InfraredVoResponseMultiError) AllErrors() []error { return m }
 
-// InfraredVoValidationError is the validation error returned by
-// InfraredVo.Validate if the designated constraints aren't met.
-type InfraredVoValidationError struct {
+// InfraredVoResponseValidationError is the validation error returned by
+// InfraredVoResponse.Validate if the designated constraints aren't met.
+type InfraredVoResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -443,22 +827,24 @@ type InfraredVoValidationError struct {
 }
 
 // Field function returns field value.
-func (e InfraredVoValidationError) Field() string { return e.field }
+func (e InfraredVoResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e InfraredVoValidationError) Reason() string { return e.reason }
+func (e InfraredVoResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e InfraredVoValidationError) Cause() error { return e.cause }
+func (e InfraredVoResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e InfraredVoValidationError) Key() bool { return e.key }
+func (e InfraredVoResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e InfraredVoValidationError) ErrorName() string { return "InfraredVoValidationError" }
+func (e InfraredVoResponseValidationError) ErrorName() string {
+	return "InfraredVoResponseValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e InfraredVoValidationError) Error() string {
+func (e InfraredVoResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -470,14 +856,14 @@ func (e InfraredVoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sInfraredVo.%s: %s%s",
+		"invalid %sInfraredVoResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = InfraredVoValidationError{}
+var _ error = InfraredVoResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -485,7 +871,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = InfraredVoValidationError{}
+} = InfraredVoResponseValidationError{}
 
 // Validate checks the field values on CheckRecordVo with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -519,11 +905,21 @@ func (m *CheckRecordVo) validate(all bool) error {
 
 	// no validation rules for VisitNo
 
+	// no validation rules for Username
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
 	// no validation rules for CheckType
 
 	// no validation rules for Project
 
 	// no validation rules for ProjectName
+
+	// no validation rules for CheckStatus
 
 	// no validation rules for ApplicationTime
 
@@ -610,3 +1006,936 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckRecordVoValidationError{}
+
+// Validate checks the field values on CreateCheckRecordInsertDtoRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *CreateCheckRecordInsertDtoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateCheckRecordInsertDtoRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// CreateCheckRecordInsertDtoRequestMultiError, or nil if none found.
+func (m *CreateCheckRecordInsertDtoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateCheckRecordInsertDtoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	if all {
+		switch v := interface{}(m.GetRequest()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, CreateCheckRecordInsertDtoRequestValidationError{
+					field:  "Request",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, CreateCheckRecordInsertDtoRequestValidationError{
+					field:  "Request",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetRequest()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return CreateCheckRecordInsertDtoRequestValidationError{
+				field:  "Request",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return CreateCheckRecordInsertDtoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateCheckRecordInsertDtoRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// CreateCheckRecordInsertDtoRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CreateCheckRecordInsertDtoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateCheckRecordInsertDtoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateCheckRecordInsertDtoRequestMultiError) AllErrors() []error { return m }
+
+// CreateCheckRecordInsertDtoRequestValidationError is the validation error
+// returned by CreateCheckRecordInsertDtoRequest.Validate if the designated
+// constraints aren't met.
+type CreateCheckRecordInsertDtoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateCheckRecordInsertDtoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateCheckRecordInsertDtoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateCheckRecordInsertDtoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateCheckRecordInsertDtoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateCheckRecordInsertDtoRequestValidationError) ErrorName() string {
+	return "CreateCheckRecordInsertDtoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateCheckRecordInsertDtoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateCheckRecordInsertDtoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateCheckRecordInsertDtoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateCheckRecordInsertDtoRequestValidationError{}
+
+// Validate checks the field values on CreateCheckRecordRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateCheckRecordRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateCheckRecordRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateCheckRecordRequestMultiError, or nil if none found.
+func (m *CreateCheckRecordRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateCheckRecordRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ClinicCode
+
+	// no validation rules for PatientId
+
+	// no validation rules for CheckId
+
+	// no validation rules for VisitNo
+
+	// no validation rules for Username
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
+	// no validation rules for CheckType
+
+	// no validation rules for Project
+
+	// no validation rules for CheckStatus
+
+	// no validation rules for ApplicationTime
+
+	// no validation rules for CheckTime
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return CreateCheckRecordRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateCheckRecordRequestMultiError is an error wrapping multiple validation
+// errors returned by CreateCheckRecordRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CreateCheckRecordRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateCheckRecordRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateCheckRecordRequestMultiError) AllErrors() []error { return m }
+
+// CreateCheckRecordRequestValidationError is the validation error returned by
+// CreateCheckRecordRequest.Validate if the designated constraints aren't met.
+type CreateCheckRecordRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateCheckRecordRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateCheckRecordRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateCheckRecordRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateCheckRecordRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateCheckRecordRequestValidationError) ErrorName() string {
+	return "CreateCheckRecordRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateCheckRecordRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateCheckRecordRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateCheckRecordRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateCheckRecordRequestValidationError{}
+
+// Validate checks the field values on CreateCheckResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateCheckResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateCheckResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateCheckResponseMultiError, or nil if none found.
+func (m *CreateCheckResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateCheckResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return CreateCheckResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateCheckResponseMultiError is an error wrapping multiple validation
+// errors returned by CreateCheckResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CreateCheckResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateCheckResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateCheckResponseMultiError) AllErrors() []error { return m }
+
+// CreateCheckResponseValidationError is the validation error returned by
+// CreateCheckResponse.Validate if the designated constraints aren't met.
+type CreateCheckResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateCheckResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateCheckResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateCheckResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateCheckResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateCheckResponseValidationError) ErrorName() string {
+	return "CreateCheckResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateCheckResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateCheckResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateCheckResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateCheckResponseValidationError{}
+
+// Validate checks the field values on DeviceSnRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *DeviceSnRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeviceSnRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DeviceSnRequestMultiError, or nil if none found.
+func (m *DeviceSnRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeviceSnRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	if len(errors) > 0 {
+		return DeviceSnRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeviceSnRequestMultiError is an error wrapping multiple validation errors
+// returned by DeviceSnRequest.ValidateAll() if the designated constraints
+// aren't met.
+type DeviceSnRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeviceSnRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeviceSnRequestMultiError) AllErrors() []error { return m }
+
+// DeviceSnRequestValidationError is the validation error returned by
+// DeviceSnRequest.Validate if the designated constraints aren't met.
+type DeviceSnRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeviceSnRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeviceSnRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeviceSnRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeviceSnRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeviceSnRequestValidationError) ErrorName() string { return "DeviceSnRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DeviceSnRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeviceSnRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeviceSnRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeviceSnRequestValidationError{}
+
+// Validate checks the field values on CheckAliasVoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckAliasVoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckAliasVoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckAliasVoResponseMultiError, or nil if none found.
+func (m *CheckAliasVoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckAliasVoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetCheckAliasVo() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CheckAliasVoResponseValidationError{
+						field:  fmt.Sprintf("CheckAliasVo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CheckAliasVoResponseValidationError{
+						field:  fmt.Sprintf("CheckAliasVo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CheckAliasVoResponseValidationError{
+					field:  fmt.Sprintf("CheckAliasVo[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return CheckAliasVoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckAliasVoResponseMultiError is an error wrapping multiple validation
+// errors returned by CheckAliasVoResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CheckAliasVoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckAliasVoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckAliasVoResponseMultiError) AllErrors() []error { return m }
+
+// CheckAliasVoResponseValidationError is the validation error returned by
+// CheckAliasVoResponse.Validate if the designated constraints aren't met.
+type CheckAliasVoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckAliasVoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckAliasVoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckAliasVoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckAliasVoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckAliasVoResponseValidationError) ErrorName() string {
+	return "CheckAliasVoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckAliasVoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckAliasVoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckAliasVoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckAliasVoResponseValidationError{}
+
+// Validate checks the field values on CheckAliasVo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CheckAliasVo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckAliasVo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CheckAliasVoMultiError, or
+// nil if none found.
+func (m *CheckAliasVo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckAliasVo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ClinicCode
+
+	// no validation rules for Project
+
+	// no validation rules for ProjectName
+
+	// no validation rules for AliasCode
+
+	// no validation rules for AliasName
+
+	if len(errors) > 0 {
+		return CheckAliasVoMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckAliasVoMultiError is an error wrapping multiple validation errors
+// returned by CheckAliasVo.ValidateAll() if the designated constraints aren't met.
+type CheckAliasVoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckAliasVoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckAliasVoMultiError) AllErrors() []error { return m }
+
+// CheckAliasVoValidationError is the validation error returned by
+// CheckAliasVo.Validate if the designated constraints aren't met.
+type CheckAliasVoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckAliasVoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckAliasVoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckAliasVoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckAliasVoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckAliasVoValidationError) ErrorName() string { return "CheckAliasVoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CheckAliasVoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckAliasVo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckAliasVoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckAliasVoValidationError{}
+
+// Validate checks the field values on CheckIdStatusRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckIdStatusRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckIdStatusRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckIdStatusRequestMultiError, or nil if none found.
+func (m *CheckIdStatusRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckIdStatusRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	// no validation rules for CheckStatus
+
+	if len(errors) > 0 {
+		return CheckIdStatusRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckIdStatusRequestMultiError is an error wrapping multiple validation
+// errors returned by CheckIdStatusRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CheckIdStatusRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckIdStatusRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckIdStatusRequestMultiError) AllErrors() []error { return m }
+
+// CheckIdStatusRequestValidationError is the validation error returned by
+// CheckIdStatusRequest.Validate if the designated constraints aren't met.
+type CheckIdStatusRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckIdStatusRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckIdStatusRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckIdStatusRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckIdStatusRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckIdStatusRequestValidationError) ErrorName() string {
+	return "CheckIdStatusRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckIdStatusRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckIdStatusRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckIdStatusRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckIdStatusRequestValidationError{}
+
+// Validate checks the field values on CheckIdStatusResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckIdStatusResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckIdStatusResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckIdStatusResponseMultiError, or nil if none found.
+func (m *CheckIdStatusResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckIdStatusResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return CheckIdStatusResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckIdStatusResponseMultiError is an error wrapping multiple validation
+// errors returned by CheckIdStatusResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CheckIdStatusResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckIdStatusResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckIdStatusResponseMultiError) AllErrors() []error { return m }
+
+// CheckIdStatusResponseValidationError is the validation error returned by
+// CheckIdStatusResponse.Validate if the designated constraints aren't met.
+type CheckIdStatusResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckIdStatusResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckIdStatusResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckIdStatusResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckIdStatusResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckIdStatusResponseValidationError) ErrorName() string {
+	return "CheckIdStatusResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckIdStatusResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckIdStatusResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckIdStatusResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckIdStatusResponseValidationError{}

@@ -23,7 +23,19 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type CheckServiceClient interface {
 	// 红外图像上传处理接口
-	UploadInfrared(ctx context.Context, in *InfraredDataRequest, opts ...grpc.CallOption) (*InfraredVo, error)
+	UploadInfrared(ctx context.Context, in *InfraredDataRequest, opts ...grpc.CallOption) (*InfraredVoResponse, error)
+	// 素问前台红外检查列表
+	QueryClinicCheckList(ctx context.Context, in *ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
+	// 设备端红外检查列表
+	QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
+	// 外部his,素问检查创建接口
+	CreateClinicCheckRecord(ctx context.Context, in *CreateCheckRecordRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error)
+	// 设备检查创建接口
+	CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error)
+	// 设备端拉取所属机构服务别名列表接口
+	GetDeviceCheckAlias(ctx context.Context, in *DeviceSnRequest, opts ...grpc.CallOption) (*CheckAliasVoResponse, error)
+	// 根据检查id修改检查状态
+	UpdateStatusByCheckId(ctx context.Context, in *CheckIdStatusRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error)
 }
 
 type checkServiceClient struct {
@@ -34,9 +46,63 @@ func NewCheckServiceClient(cc grpc.ClientConnInterface) CheckServiceClient {
 	return &checkServiceClient{cc}
 }
 
-func (c *checkServiceClient) UploadInfrared(ctx context.Context, in *InfraredDataRequest, opts ...grpc.CallOption) (*InfraredVo, error) {
-	out := new(InfraredVo)
+func (c *checkServiceClient) UploadInfrared(ctx context.Context, in *InfraredDataRequest, opts ...grpc.CallOption) (*InfraredVoResponse, error) {
+	out := new(InfraredVoResponse)
 	err := c.cc.Invoke(ctx, "/device.CheckService/UploadInfrared", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) QueryClinicCheckList(ctx context.Context, in *ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
+	out := new(CheckInfoListVoPageResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/QueryClinicCheckList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
+	out := new(CheckInfoListVoPageResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/QueryDeviceCheckList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) CreateClinicCheckRecord(ctx context.Context, in *CreateCheckRecordRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error) {
+	out := new(CreateCheckResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/CreateClinicCheckRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error) {
+	out := new(CreateCheckResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/CreateDeviceCheckRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) GetDeviceCheckAlias(ctx context.Context, in *DeviceSnRequest, opts ...grpc.CallOption) (*CheckAliasVoResponse, error) {
+	out := new(CheckAliasVoResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/GetDeviceCheckAlias", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) UpdateStatusByCheckId(ctx context.Context, in *CheckIdStatusRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error) {
+	out := new(CheckIdStatusResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/UpdateStatusByCheckId", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -48,7 +114,19 @@ func (c *checkServiceClient) UploadInfrared(ctx context.Context, in *InfraredDat
 // for forward compatibility
 type CheckServiceServer interface {
 	// 红外图像上传处理接口
-	UploadInfrared(context.Context, *InfraredDataRequest) (*InfraredVo, error)
+	UploadInfrared(context.Context, *InfraredDataRequest) (*InfraredVoResponse, error)
+	// 素问前台红外检查列表
+	QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
+	// 设备端红外检查列表
+	QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
+	// 外部his,素问检查创建接口
+	CreateClinicCheckRecord(context.Context, *CreateCheckRecordRequest) (*CreateCheckResponse, error)
+	// 设备检查创建接口
+	CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CreateCheckResponse, error)
+	// 设备端拉取所属机构服务别名列表接口
+	GetDeviceCheckAlias(context.Context, *DeviceSnRequest) (*CheckAliasVoResponse, error)
+	// 根据检查id修改检查状态
+	UpdateStatusByCheckId(context.Context, *CheckIdStatusRequest) (*CheckIdStatusResponse, error)
 	mustEmbedUnimplementedCheckServiceServer()
 }
 
@@ -56,8 +134,26 @@ type CheckServiceServer interface {
 type UnimplementedCheckServiceServer struct {
 }
 
-func (UnimplementedCheckServiceServer) UploadInfrared(context.Context, *InfraredDataRequest) (*InfraredVo, error) {
+func (UnimplementedCheckServiceServer) UploadInfrared(context.Context, *InfraredDataRequest) (*InfraredVoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UploadInfrared not implemented")
+}
+func (UnimplementedCheckServiceServer) QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryClinicCheckList not implemented")
+}
+func (UnimplementedCheckServiceServer) QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceCheckList not implemented")
+}
+func (UnimplementedCheckServiceServer) CreateClinicCheckRecord(context.Context, *CreateCheckRecordRequest) (*CreateCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateClinicCheckRecord not implemented")
+}
+func (UnimplementedCheckServiceServer) CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CreateCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateDeviceCheckRecord not implemented")
+}
+func (UnimplementedCheckServiceServer) GetDeviceCheckAlias(context.Context, *DeviceSnRequest) (*CheckAliasVoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetDeviceCheckAlias not implemented")
+}
+func (UnimplementedCheckServiceServer) UpdateStatusByCheckId(context.Context, *CheckIdStatusRequest) (*CheckIdStatusResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatusByCheckId not implemented")
 }
 func (UnimplementedCheckServiceServer) mustEmbedUnimplementedCheckServiceServer() {}
 
@@ -90,6 +186,114 @@ func _CheckService_UploadInfrared_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _CheckService_QueryClinicCheckList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ClinicCheckQueryDtoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).QueryClinicCheckList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/QueryClinicCheckList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).QueryClinicCheckList(ctx, req.(*ClinicCheckQueryDtoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_QueryDeviceCheckList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeviceCheckQueryDtoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).QueryDeviceCheckList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/QueryDeviceCheckList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).QueryDeviceCheckList(ctx, req.(*DeviceCheckQueryDtoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_CreateClinicCheckRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateCheckRecordRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).CreateClinicCheckRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/CreateClinicCheckRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).CreateClinicCheckRecord(ctx, req.(*CreateCheckRecordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_CreateDeviceCheckRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateCheckRecordInsertDtoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).CreateDeviceCheckRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/CreateDeviceCheckRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).CreateDeviceCheckRecord(ctx, req.(*CreateCheckRecordInsertDtoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_GetDeviceCheckAlias_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeviceSnRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).GetDeviceCheckAlias(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/GetDeviceCheckAlias",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).GetDeviceCheckAlias(ctx, req.(*DeviceSnRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_UpdateStatusByCheckId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckIdStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).UpdateStatusByCheckId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/UpdateStatusByCheckId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).UpdateStatusByCheckId(ctx, req.(*CheckIdStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // CheckService_ServiceDesc is the grpc.ServiceDesc for CheckService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -100,6 +304,30 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UploadInfrared",
 			Handler:    _CheckService_UploadInfrared_Handler,
+		},
+		{
+			MethodName: "QueryClinicCheckList",
+			Handler:    _CheckService_QueryClinicCheckList_Handler,
+		},
+		{
+			MethodName: "QueryDeviceCheckList",
+			Handler:    _CheckService_QueryDeviceCheckList_Handler,
+		},
+		{
+			MethodName: "CreateClinicCheckRecord",
+			Handler:    _CheckService_CreateClinicCheckRecord_Handler,
+		},
+		{
+			MethodName: "CreateDeviceCheckRecord",
+			Handler:    _CheckService_CreateDeviceCheckRecord_Handler,
+		},
+		{
+			MethodName: "GetDeviceCheckAlias",
+			Handler:    _CheckService_GetDeviceCheckAlias_Handler,
+		},
+		{
+			MethodName: "UpdateStatusByCheckId",
+			Handler:    _CheckService_UpdateStatusByCheckId_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
