@@ -185,6 +185,10 @@ public final class ExternalTreatmentPlanOuterClass {
     long getAttribute();
   }
   /**
+   * <pre>
+   * 外治方案机构授权表
+   * </pre>
+   *
    * Protobuf type {@code apollo.external_treatment_plan.ExternalTreatmentPlanAllocation}
    */
   public static final class ExternalTreatmentPlanAllocation extends
@@ -845,6 +849,10 @@ public final class ExternalTreatmentPlanOuterClass {
       return builder;
     }
     /**
+     * <pre>
+     * 外治方案机构授权表
+     * </pre>
+     *
      * Protobuf type {@code apollo.external_treatment_plan.ExternalTreatmentPlanAllocation}
      */
     public static final class Builder extends

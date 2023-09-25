@@ -21,6 +21,7 @@ const (
 	_ = protoimpl.EnforceVersion(protoimpl.MaxVersion - 20)
 )
 
+// 外治方案机构授权表
 type ExternalTreatmentPlanAllocation struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
