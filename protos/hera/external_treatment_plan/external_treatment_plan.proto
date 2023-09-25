@@ -49,4 +49,52 @@ service OverExternalTreatmentPlanService {
       delete: "/v1/over/external_treatment_plan/{id}"
     };
   };
+  // 启用、停用
+  rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/over/external_treatment_plan/{id}"
+      body: "*"
+    };
+  };
+}
+
+// 外治方案配置
+service ExternalTreatmentAllocationService {
+  // 创建外治方案配置
+  rpc Create(CreatePlanAllocationRequest) returns(apollo.external_treatment_plan.CreatePlanAllocationRequest) {
+    option (google.api.http) = {
+      post: "/v1/over/external_treatment_plan_allocation"
+      body: "*"
+    };
+  };
+  // 获取列表
+  rpc List(apollo.external_treatment_plan.ListPlanAllocationRequest) returns(apollo.external_treatment_plan.ListPlanAllocationResponse) {
+    option (google.api.http) = {
+      get: "/v1/over/external_treatment_plan_allocation"
+    };
+  };
+  // 启用、停用
+  rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/over/external_treatment_plan_allocation/{id}"
+      body: "*"
+    };
+  };
+}
+
+message CreatePlanAllocationRequest {
+  repeated MechanismInfo mechanisms = 1;
+  repeated PlanInfo plans = 2;
+}
+
+message MechanismInfo {
+  string mechanism_code = 1; // 机构code
+  string mechanism_name = 2; // 机构名称
+}
+
+message PlanInfo {
+  string plan_name = 1; // 项目名称
+  string plan_code = 2; // 项目编码
+  int64 type = 3; // 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+  int64 duration = 4; // 时长(分钟)
 }
