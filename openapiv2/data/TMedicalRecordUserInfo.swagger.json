@@ -336,6 +336,12 @@
           "type": "integer",
           "format": "int32",
           "title": "条数"
+        },
+        "idCardCode": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
         }
       }
     },

@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: device/device.proto
 
-package data
+package device
 
 import (
 	context "context"

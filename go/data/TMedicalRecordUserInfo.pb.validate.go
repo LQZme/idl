@@ -996,6 +996,10 @@ func (m *QueryTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
+	// no validation rules for IdCardCode
+
+	// no validation rules for Name
+
 	if len(errors) > 0 {
 		return QueryTMedicalRecordUserInfoRequestMultiError(errors)
 	}

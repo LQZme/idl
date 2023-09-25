@@ -21104,6 +21104,30 @@ java.lang.String defaultValue) {
      * @return The pageSize.
      */
     int getPageSize();
+
+    /**
+     * <code>string idCardCode = 7;</code>
+     * @return The idCardCode.
+     */
+    java.lang.String getIdCardCode();
+    /**
+     * <code>string idCardCode = 7;</code>
+     * @return The bytes for idCardCode.
+     */
+    com.google.protobuf.ByteString
+        getIdCardCodeBytes();
+
+    /**
+     * <code>string name = 8;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 8;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserInfoRequest}
@@ -21121,6 +21145,8 @@ java.lang.String defaultValue) {
       patientId_ = "";
       startTime_ = "";
       endTime_ = "";
+      idCardCode_ = "";
+      name_ = "";
     }
 
     @java.lang.Override
@@ -21329,6 +21355,84 @@ java.lang.String defaultValue) {
       return pageSize_;
     }
 
+    public static final int IDCARDCODE_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCardCode_ = "";
+    /**
+     * <code>string idCardCode = 7;</code>
+     * @return The idCardCode.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCardCode() {
+      java.lang.Object ref = idCardCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCardCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string idCardCode = 7;</code>
+     * @return The bytes for idCardCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardCodeBytes() {
+      java.lang.Object ref = idCardCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCardCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 8;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 8;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -21361,6 +21465,12 @@ java.lang.String defaultValue) {
       if (pageSize_ != 0) {
         output.writeInt32(6, pageSize_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, idCardCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, name_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -21391,6 +21501,12 @@ java.lang.String defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(6, pageSize_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, idCardCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, name_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -21418,6 +21534,10 @@ java.lang.String defaultValue) {
           != other.getPageNum()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
+      if (!getIdCardCode()
+          .equals(other.getIdCardCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -21442,6 +21562,10 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getPageNum();
       hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
+      hash = (37 * hash) + IDCARDCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCardCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -21579,6 +21703,8 @@ java.lang.String defaultValue) {
         endTime_ = "";
         pageNum_ = 0;
         pageSize_ = 0;
+        idCardCode_ = "";
+        name_ = "";
         return this;
       }
 
@@ -21629,6 +21755,12 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.pageSize_ = pageSize_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.idCardCode_ = idCardCode_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.name_ = name_;
         }
       }
 
@@ -21700,6 +21832,16 @@ java.lang.String defaultValue) {
         if (other.getPageSize() != 0) {
           setPageSize(other.getPageSize());
         }
+        if (!other.getIdCardCode().isEmpty()) {
+          idCardCode_ = other.idCardCode_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -21756,6 +21898,16 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
+              case 58: {
+                idCardCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -22177,6 +22329,150 @@ java.lang.String defaultValue) {
       public Builder clearPageSize() {
         bitField0_ = (bitField0_ & ~0x00000020);
         pageSize_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCardCode_ = "";
+      /**
+       * <code>string idCardCode = 7;</code>
+       * @return The idCardCode.
+       */
+      public java.lang.String getIdCardCode() {
+        java.lang.Object ref = idCardCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCardCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string idCardCode = 7;</code>
+       * @return The bytes for idCardCode.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardCodeBytes() {
+        java.lang.Object ref = idCardCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCardCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string idCardCode = 7;</code>
+       * @param value The idCardCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCardCode_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string idCardCode = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCardCode() {
+        idCardCode_ = getDefaultInstance().getIdCardCode();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string idCardCode = 7;</code>
+       * @param value The bytes for idCardCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCardCode_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 8;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 8;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 8;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 8;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -23337,36 +23633,37 @@ java.lang.String defaultValue) {
       "\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020outpa" +
       "tientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 \001" +
       "(\t\"6\n$UpdateTMedicalRecordUserInfoRespon" +
-      "se\022\016\n\006result\030\001 \001(\005\"\212\001\n\"QueryTMedicalReco" +
+      "se\022\016\n\006result\030\001 \001(\005\"\254\001\n\"QueryTMedicalReco" +
       "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
       "Id\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004" +
-      " \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"" +
-      "g\n!ListMedicalRecordUserInfoResponse\0223\n\005" +
-      "items\030\001 \003(\0132$.data.medical.TMedicalRecor" +
-      "dUserInfo\022\r\n\005count\030\002 \001(\0032\256\006\n\034MedicalReco" +
-      "rdUserInfoService\022\234\001\n\031GetTMedicalRecordU" +
-      "serInfo\022..data.medical.GetTMedicalRecord" +
-      "UserInfoRequest\032$.data.medical.TMedicalR" +
-      "ecordUserInfo\")\202\323\344\223\002#\022!/v1/medical/recor" +
-      "d/user/info/{id}\022\256\001\n\034CreateTMedicalRecor" +
-      "dUserInfo\0221.data.medical.CreateTMedicalR" +
-      "ecordUserInfoRequest\0322.data.medical.Crea" +
-      "teTMedicalRecordUserInfoResponse\"\'\202\323\344\223\002!" +
-      "\"\034/v1/medical/record/user/info:\001*\022\256\001\n\034Up" +
-      "dateTMedicalRecordUserInfo\0221.data.medica" +
-      "l.UpdateTMedicalRecordUserInfoRequest\0322." +
-      "data.medical.UpdateTMedicalRecordUserInf" +
-      "oResponse\"\'\202\323\344\223\002!\032\034/v1/medical/record/us" +
-      "er/info:\001*\022\251\001\n\033QueryTMedicalRecordUserIn" +
-      "fo\0220.data.medical.QueryTMedicalRecordUse" +
-      "rInfoRequest\032/.data.medical.ListMedicalR" +
-      "ecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medic" +
-      "al/record/user/list:\001*\022a\n\013subUserInfo\022\030." +
-      "data.medical.weiRequest\0322.data.medical.U" +
-      "pdateTMedicalRecordUserInfoResponse\"\000(\0010" +
-      "\001BM\n\014data.medicalB\025MedicalRecordUserInfo" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      " \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022" +
+      "\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\"g\n!Lis" +
+      "tMedicalRecordUserInfoResponse\0223\n\005items\030" +
+      "\001 \003(\0132$.data.medical.TMedicalRecordUserI" +
+      "nfo\022\r\n\005count\030\002 \001(\0032\256\006\n\034MedicalRecordUser" +
+      "InfoService\022\234\001\n\031GetTMedicalRecordUserInf" +
+      "o\022..data.medical.GetTMedicalRecordUserIn" +
+      "foRequest\032$.data.medical.TMedicalRecordU" +
+      "serInfo\")\202\323\344\223\002#\022!/v1/medical/record/user" +
+      "/info/{id}\022\256\001\n\034CreateTMedicalRecordUserI" +
+      "nfo\0221.data.medical.CreateTMedicalRecordU" +
+      "serInfoRequest\0322.data.medical.CreateTMed" +
+      "icalRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/" +
+      "medical/record/user/info:\001*\022\256\001\n\034UpdateTM" +
+      "edicalRecordUserInfo\0221.data.medical.Upda" +
+      "teTMedicalRecordUserInfoRequest\0322.data.m" +
+      "edical.UpdateTMedicalRecordUserInfoRespo" +
+      "nse\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/inf" +
+      "o:\001*\022\251\001\n\033QueryTMedicalRecordUserInfo\0220.d" +
+      "ata.medical.QueryTMedicalRecordUserInfoR" +
+      "equest\032/.data.medical.ListMedicalRecordU" +
+      "serInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/rec" +
+      "ord/user/list:\001*\022a\n\013subUserInfo\022\030.data.m" +
+      "edical.weiRequest\0322.data.medical.UpdateT" +
+      "MedicalRecordUserInfoResponse\"\000(\0010\001BM\n\014d" +
+      "ata.medicalB\025MedicalRecordUserInfoZ&gitl" +
+      "ab.yzygs.com/physician/idl/go/datab\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -23432,7 +23729,7 @@ java.lang.String defaultValue) {
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", });
+        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", });
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new
