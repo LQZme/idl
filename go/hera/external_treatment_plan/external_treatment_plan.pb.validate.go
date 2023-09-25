@@ -34,3 +34,385 @@ var (
 	_ = anypb.Any{}
 	_ = sort.Sort
 )
+
+// Validate checks the field values on CreatePlanAllocationRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreatePlanAllocationRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreatePlanAllocationRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreatePlanAllocationRequestMultiError, or nil if none found.
+func (m *CreatePlanAllocationRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreatePlanAllocationRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetMechanisms() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CreatePlanAllocationRequestValidationError{
+						field:  fmt.Sprintf("Mechanisms[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CreatePlanAllocationRequestValidationError{
+						field:  fmt.Sprintf("Mechanisms[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CreatePlanAllocationRequestValidationError{
+					field:  fmt.Sprintf("Mechanisms[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPlans() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CreatePlanAllocationRequestValidationError{
+						field:  fmt.Sprintf("Plans[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CreatePlanAllocationRequestValidationError{
+						field:  fmt.Sprintf("Plans[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CreatePlanAllocationRequestValidationError{
+					field:  fmt.Sprintf("Plans[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return CreatePlanAllocationRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreatePlanAllocationRequestMultiError is an error wrapping multiple
+// validation errors returned by CreatePlanAllocationRequest.ValidateAll() if
+// the designated constraints aren't met.
+type CreatePlanAllocationRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreatePlanAllocationRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreatePlanAllocationRequestMultiError) AllErrors() []error { return m }
+
+// CreatePlanAllocationRequestValidationError is the validation error returned
+// by CreatePlanAllocationRequest.Validate if the designated constraints
+// aren't met.
+type CreatePlanAllocationRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreatePlanAllocationRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreatePlanAllocationRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreatePlanAllocationRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreatePlanAllocationRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreatePlanAllocationRequestValidationError) ErrorName() string {
+	return "CreatePlanAllocationRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreatePlanAllocationRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreatePlanAllocationRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreatePlanAllocationRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreatePlanAllocationRequestValidationError{}
+
+// Validate checks the field values on MechanismInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MechanismInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MechanismInfoMultiError, or
+// nil if none found.
+func (m *MechanismInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	if len(errors) > 0 {
+		return MechanismInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismInfoMultiError is an error wrapping multiple validation errors
+// returned by MechanismInfo.ValidateAll() if the designated constraints
+// aren't met.
+type MechanismInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismInfoMultiError) AllErrors() []error { return m }
+
+// MechanismInfoValidationError is the validation error returned by
+// MechanismInfo.Validate if the designated constraints aren't met.
+type MechanismInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismInfoValidationError) ErrorName() string { return "MechanismInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MechanismInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismInfoValidationError{}
+
+// Validate checks the field values on PlanInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PlanInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PlanInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PlanInfoMultiError, or nil
+// if none found.
+func (m *PlanInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PlanInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PlanName
+
+	// no validation rules for PlanCode
+
+	// no validation rules for Type
+
+	// no validation rules for Duration
+
+	if len(errors) > 0 {
+		return PlanInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// PlanInfoMultiError is an error wrapping multiple validation errors returned
+// by PlanInfo.ValidateAll() if the designated constraints aren't met.
+type PlanInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PlanInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PlanInfoMultiError) AllErrors() []error { return m }
+
+// PlanInfoValidationError is the validation error returned by
+// PlanInfo.Validate if the designated constraints aren't met.
+type PlanInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PlanInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PlanInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PlanInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PlanInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PlanInfoValidationError) ErrorName() string { return "PlanInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PlanInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPlanInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PlanInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PlanInfoValidationError{}

@@ -20,19 +20,19 @@
     "assisted_consultationConsultationListResponse": {
       "type": "object",
       "properties": {
-        "diseaseName": {
+        "disease_name": {
           "type": "string",
           "title": "病/症名称"
         },
-        "diseaseCode": {
+        "disease_code": {
           "type": "string",
           "title": "病/症编码"
         },
-        "diseaseType": {
+        "disease_type": {
           "type": "string",
           "title": "病/症类型 B-病 Z-症"
         },
-        "diseaseOptionInfo": {
+        "disease_option_info": {
           "type": "array",
           "items": {
             "type": "object",
@@ -45,7 +45,7 @@
     "assisted_consultationData": {
       "type": "object",
       "properties": {
-        "drugId": {
+        "drug_id": {
           "type": "string",
           "title": "药材id"
         },
@@ -67,15 +67,15 @@
     "assisted_consultationDisease": {
       "type": "object",
       "properties": {
-        "diseaseName": {
+        "disease_name": {
           "type": "string",
           "title": "病/症名称"
         },
-        "diseaseCode": {
+        "disease_code": {
           "type": "string",
           "title": "病/症编码"
         },
-        "diseaseType": {
+        "disease_type": {
           "type": "string",
           "title": "病/症类型 B-病 Z-症"
         }
@@ -84,7 +84,7 @@
     "assisted_consultationDiseaseInfoAndTreatmentPlan": {
       "type": "object",
       "properties": {
-        "diseaseName": {
+        "disease_name": {
           "type": "string",
           "title": "病/症名称"
         },
@@ -92,40 +92,40 @@
           "type": "string",
           "title": "证候"
         },
-        "resultScore": {
+        "result_score": {
           "type": "string",
           "format": "int64",
           "title": "分值"
         },
-        "diseaseCode": {
+        "disease_code": {
           "type": "string",
           "title": "病症编码"
         },
-        "syndromeCode": {
+        "syndrome_code": {
           "type": "string",
           "title": "证候编码"
         },
-        "symptomsExplanation": {
+        "symptoms_explanation": {
           "type": "string",
           "title": "病症解释"
         },
-        "etiologyAndPathogenesis": {
+        "etiology_and_pathogenesis": {
           "type": "string",
           "title": "病因病机"
         },
-        "clinicalManifestation": {
+        "clinical_manifestation": {
           "type": "string",
           "title": "临床表现"
         },
-        "therapeuticPrinciple": {
+        "therapeutic_principle": {
           "type": "string",
           "title": "治则"
         },
-        "referenceFiles": {
+        "reference_files": {
           "type": "string",
           "title": "参考文献"
         },
-        "treatmentPlans": {
+        "treatment_plans": {
           "type": "array",
           "items": {
             "type": "object",
@@ -151,7 +151,7 @@
     "assisted_consultationDiseaseOptionInfo": {
       "type": "object",
       "properties": {
-        "symptomClassification": {
+        "symptom_classification": {
           "type": "string",
           "format": "int64",
           "title": "症状分类 1-主症 2-次症 3-兼症"
@@ -160,16 +160,16 @@
           "type": "string",
           "title": "问题"
         },
-        "questionCode": {
+        "question_code": {
           "type": "string",
           "title": "问题编码"
         },
-        "questionType": {
+        "question_type": {
           "type": "string",
           "format": "int64",
           "title": "问题类型 1-单选 2-多选"
         },
-        "optionNameList": {
+        "option_name_list": {
           "type": "array",
           "items": {
             "type": "object",
@@ -202,7 +202,7 @@
           "type": "string",
           "title": "方剂名称"
         },
-        "addOrSubtract": {
+        "add_or_subtract": {
           "type": "string",
           "title": "随证加减"
         },
@@ -219,11 +219,11 @@
     "assisted_consultationOptionName": {
       "type": "object",
       "properties": {
-        "optionName": {
+        "option_name": {
           "type": "string",
           "title": "选项名称"
         },
-        "optionCode": {
+        "option_code": {
           "type": "string",
           "title": "选项编码"
         }
@@ -232,15 +232,15 @@
     "assisted_consultationTreatmentPlan": {
       "type": "object",
       "properties": {
-        "granularPrescriptionInfo": {
+        "granular_prescription_info": {
           "$ref": "#/definitions/assisted_consultationGranularPrescriptionInfo",
           "title": "颗粒处方信息"
         },
-        "teaSubstitute": {
+        "tea_substitute": {
           "type": "string",
           "title": "代茶饮"
         },
-        "medicatedFood": {
+        "medicated_food": {
           "type": "string",
           "title": "药膳"
         },
@@ -252,7 +252,7 @@
           "type": "string",
           "title": "电针"
         },
-        "cuppingAndScraping": {
+        "cupping_and_scraping": {
           "type": "string",
           "title": "拔罐刮痧"
         },
@@ -260,19 +260,19 @@
           "type": "string",
           "title": "灸疗"
         },
-        "acupointSticking": {
+        "acupoint_sticking": {
           "type": "string",
           "title": "穴位贴"
         },
-        "energyChamber": {
+        "energy_chamber": {
           "type": "string",
           "title": "能量舱"
         },
-        "manualMassage": {
+        "manual_massage": {
           "type": "string",
           "title": "人工按摩"
         },
-        "referenceFiles": {
+        "reference_files": {
           "type": "string",
           "title": "参考文献"
         }

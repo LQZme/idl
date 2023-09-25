@@ -24,7 +24,7 @@
           "type": "string",
           "title": "项目名称"
         },
-        "totalTimes": {
+        "total_times": {
           "type": "string",
           "format": "int64",
           "title": "总次数"
@@ -38,7 +38,7 @@
           "type": "string",
           "format": "int64"
         },
-        "orderNo": {
+        "order_no": {
           "type": "string",
           "title": "订单编号（his接入）"
         },
@@ -64,7 +64,7 @@
           "type": "string",
           "title": "诊断（取自病历的中医诊断）"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "创建时间"
         },
@@ -87,7 +87,7 @@
           "type": "string",
           "format": "int64"
         },
-        "orderId": {
+        "order_id": {
           "type": "string",
           "format": "int64",
           "title": "外治订单id"
@@ -106,12 +106,12 @@
           "format": "int64",
           "title": "价格(分)"
         },
-        "totalTimes": {
+        "total_times": {
           "type": "string",
           "format": "int64",
           "title": "总次数"
         },
-        "surplusTimes": {
+        "surplus_times": {
           "type": "string",
           "format": "int64",
           "title": "剩余次数"
@@ -174,12 +174,12 @@
           "type": "string",
           "title": "项目名称"
         },
-        "totalTimes": {
+        "total_times": {
           "type": "string",
           "format": "int64",
           "title": "总次数"
         },
-        "surplusTimes": {
+        "surplus_times": {
           "type": "string",
           "format": "int64",
           "title": "当前剩余次数"

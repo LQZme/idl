@@ -149,7 +149,7 @@
     "medicalCreateTAlgoRecordRequest": {
       "type": "object",
       "properties": {
-        "algoId": {
+        "algo_id": {
           "type": "string",
           "format": "int64",
           "title": "算法id"
@@ -235,7 +235,7 @@
           "format": "int64",
           "title": "主键id"
         },
-        "algoId": {
+        "algo_id": {
           "type": "string",
           "format": "int64",
           "title": "算法id"
@@ -274,7 +274,7 @@
           "format": "int64",
           "title": "主键id"
         },
-        "algoId": {
+        "algo_id": {
           "type": "string",
           "format": "int64",
           "title": "算法id"

@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/region/{parentId}": {
+    "/v1/region/{parent_id}": {
       "get": {
         "summary": "获取某级列表，parent_id为0则是省级",
         "operationId": "RegionService_List",
@@ -36,7 +36,7 @@
         },
         "parameters": [
           {
-            "name": "parentId",
+            "name": "parent_id",
             "description": "父id",
             "in": "path",
             "required": true,
@@ -87,7 +87,7 @@
           "type": "string",
           "title": "名称"
         },
-        "fullName": {
+        "full_name": {
           "type": "string",
           "title": "全称"
         },
@@ -95,11 +95,11 @@
           "type": "string",
           "title": "创建人"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "创建时间"
         },
-        "itemType": {
+        "item_type": {
           "type": "string",
           "format": "int64",
           "title": "类型, 1省级、2地市级、3区县级、4乡级"
