@@ -2,11 +2,11 @@
 // source: device/device.proto
 
 /*
-Package data is a reverse proxy.
+Package device is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package data
+package device
 
 import (
 	"context"
