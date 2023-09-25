@@ -76,7 +76,7 @@ service ExternalTreatmentAllocationService {
   // 启用、停用
   rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/external_treatment_plan/{id}"
+      put: "/v1/external_treatment_plan_allocation/{id}"
       body: "*"
     };
   };
