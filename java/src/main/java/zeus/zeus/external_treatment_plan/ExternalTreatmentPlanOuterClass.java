@@ -14,6 +14,1447 @@ public final class ExternalTreatmentPlanOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface ListPlanAllocationRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.external_treatment_plan.ListPlanAllocationRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
+
+    /**
+     * <code>string plan_code = 3;</code>
+     * @return The planCode.
+     */
+    java.lang.String getPlanCode();
+    /**
+     * <code>string plan_code = 3;</code>
+     * @return The bytes for planCode.
+     */
+    com.google.protobuf.ByteString
+        getPlanCodeBytes();
+
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 4;</code>
+     * @return The planName.
+     */
+    java.lang.String getPlanName();
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 4;</code>
+     * @return The bytes for planName.
+     */
+    com.google.protobuf.ByteString
+        getPlanNameBytes();
+
+    /**
+     * <pre>
+     * 分类
+     * </pre>
+     *
+     * <code>int64 type = 5;</code>
+     * @return The type.
+     */
+    long getType();
+
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 6;</code>
+     * @return The creator.
+     */
+    java.lang.String getCreator();
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 6;</code>
+     * @return The bytes for creator.
+     */
+    com.google.protobuf.ByteString
+        getCreatorBytes();
+
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 7;</code>
+     * @return The status.
+     */
+    long getStatus();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 9;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 9;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.external_treatment_plan.ListPlanAllocationRequest}
+   */
+  public static final class ListPlanAllocationRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.external_treatment_plan.ListPlanAllocationRequest)
+      ListPlanAllocationRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ListPlanAllocationRequest.newBuilder() to construct.
+    private ListPlanAllocationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ListPlanAllocationRequest() {
+      planCode_ = "";
+      planName_ = "";
+      creator_ = "";
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ListPlanAllocationRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.Builder.class);
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 1;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
+    public static final int PLAN_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planCode_ = "";
+    /**
+     * <code>string plan_code = 3;</code>
+     * @return The planCode.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanCode() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string plan_code = 3;</code>
+     * @return The bytes for planCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanCodeBytes() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLAN_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planName_ = "";
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 4;</code>
+     * @return The planName.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanName() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 4;</code>
+     * @return The bytes for planName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanNameBytes() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 5;
+    private long type_ = 0L;
+    /**
+     * <pre>
+     * 分类
+     * </pre>
+     *
+     * <code>int64 type = 5;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public long getType() {
+      return type_;
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creator_ = "";
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 6;</code>
+     * @return The creator.
+     */
+    @java.lang.Override
+    public java.lang.String getCreator() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 6;</code>
+     * @return The bytes for creator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreatorBytes() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 7;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 7;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 9;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 9;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (page_ != 0L) {
+        output.writeInt64(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(2, pageSize_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, planCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, planName_);
+      }
+      if (type_ != 0L) {
+        output.writeInt64(5, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, creator_);
+      }
+      if (status_ != 0L) {
+        output.writeInt64(7, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, pageSize_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, planCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, planName_);
+      }
+      if (type_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, creator_);
+      }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest)) {
+        return super.equals(obj);
+      }
+      zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest other = (zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest) obj;
+
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
+      if (!getPlanCode()
+          .equals(other.getPlanCode())) return false;
+      if (!getPlanName()
+          .equals(other.getPlanName())) return false;
+      if (getType()
+          != other.getType()) return false;
+      if (!getCreator()
+          .equals(other.getCreator())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
+      hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanCode().hashCode();
+      hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanName().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getType());
+      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.external_treatment_plan.ListPlanAllocationRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.external_treatment_plan.ListPlanAllocationRequest)
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.Builder.class);
+      }
+
+      // Construct using zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        page_ = 0L;
+        pageSize_ = 0L;
+        planCode_ = "";
+        planName_ = "";
+        type_ = 0L;
+        creator_ = "";
+        status_ = 0L;
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest getDefaultInstanceForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest build() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest buildPartial() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest result = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pageSize_ = pageSize_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.planCode_ = planCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.planName_ = planName_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest) {
+          return mergeFrom((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest other) {
+        if (other == zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest.getDefaultInstance()) return this;
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
+        if (!other.getPlanCode().isEmpty()) {
+          planCode_ = other.planCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getPlanName().isEmpty()) {
+          planName_ = other.planName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getType() != 0L) {
+          setType(other.getType());
+        }
+        if (!other.getCreator().isEmpty()) {
+          creator_ = other.creator_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                planCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                planName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                type_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 50: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 56: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 74: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 74
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long page_ ;
+      /**
+       * <code>int64 page = 1;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object planCode_ = "";
+      /**
+       * <code>string plan_code = 3;</code>
+       * @return The planCode.
+       */
+      public java.lang.String getPlanCode() {
+        java.lang.Object ref = planCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string plan_code = 3;</code>
+       * @return The bytes for planCode.
+       */
+      public com.google.protobuf.ByteString
+          getPlanCodeBytes() {
+        java.lang.Object ref = planCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string plan_code = 3;</code>
+       * @param value The planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string plan_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanCode() {
+        planCode_ = getDefaultInstance().getPlanCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string plan_code = 3;</code>
+       * @param value The bytes for planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object planName_ = "";
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 4;</code>
+       * @return The planName.
+       */
+      public java.lang.String getPlanName() {
+        java.lang.Object ref = planName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 4;</code>
+       * @return The bytes for planName.
+       */
+      public com.google.protobuf.ByteString
+          getPlanNameBytes() {
+        java.lang.Object ref = planName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 4;</code>
+       * @param value The planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanName() {
+        planName_ = getDefaultInstance().getPlanName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 4;</code>
+       * @param value The bytes for planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long type_ ;
+      /**
+       * <pre>
+       * 分类
+       * </pre>
+       *
+       * <code>int64 type = 5;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public long getType() {
+        return type_;
+      }
+      /**
+       * <pre>
+       * 分类
+       * </pre>
+       *
+       * <code>int64 type = 5;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(long value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 分类
+       * </pre>
+       *
+       * <code>int64 type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        type_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object creator_ = "";
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 6;</code>
+       * @return The creator.
+       */
+      public java.lang.String getCreator() {
+        java.lang.Object ref = creator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 6;</code>
+       * @return The bytes for creator.
+       */
+      public com.google.protobuf.ByteString
+          getCreatorBytes() {
+        java.lang.Object ref = creator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 6;</code>
+       * @param value The creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        creator_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreator() {
+        creator_ = getDefaultInstance().getCreator();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 6;</code>
+       * @param value The bytes for creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        creator_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 7;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 7;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 9;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 9;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 9;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 9;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.external_treatment_plan.ListPlanAllocationRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.external_treatment_plan.ListPlanAllocationRequest)
+    private static final zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest();
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ListPlanAllocationRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ListPlanAllocationRequest>() {
+      @java.lang.Override
+      public ListPlanAllocationRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ListPlanAllocationRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ListPlanAllocationRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -28,49 +1469,56 @@ public final class ExternalTreatmentPlanOuterClass {
       "tment_plan\032\033google/protobuf/empty.proto\032" +
       "\034google/api/annotations.proto\032<apollo/ex" +
       "ternal_treatment_plan/external_treatment" +
-      "_plan.proto2\276\007\n\034ExternalTreatmentPlanSer" +
-      "vice\022\245\001\n\027CreateUpdateMassagePlan\022,.apoll" +
-      "o.external_treatment_plan.MassageTreat\032," +
-      ".apollo.external_treatment_plan.MassageT" +
-      "reat\".\202\323\344\223\002(\"#/v1/external_treatment_pla" +
-      "n/massage:\001*\022\225\001\n\023CreateUpdatePotPlan\022(.a" +
-      "pollo.external_treatment_plan.PotTreat\032(" +
-      ".apollo.external_treatment_plan.PotTreat" +
-      "\"*\202\323\344\223\002$\"\037/v1/external_treatment_plan/po" +
-      "t:\001*\022\265\001\n\033CreateUpdateMoxibustionPlan\0220.a" +
-      "pollo.external_treatment_plan.Moxibustio" +
-      "nTreat\0320.apollo.external_treatment_plan." +
-      "MoxibustionTreat\"2\202\323\344\223\002,\"\'/v1/external_t" +
-      "reatment_plan/moxibustion:\001*\022\220\001\n\003Get\022..a" +
-      "pollo.external_treatment_plan.GetPlanReq" +
-      "uest\032/.apollo.external_treatment_plan.Ge" +
-      "tPlanResponse\"(\202\323\344\223\002\"\022 /v1/external_trea" +
-      "tment_plan/{id}\022\216\001\n\004List\022/.apollo.extern" +
-      "al_treatment_plan.ListPlanRequest\0320.apol" +
-      "lo.external_treatment_plan.ListPlanRespo" +
-      "nse\"#\202\323\344\223\002\035\022\033/v1/external_treatment_plan" +
-      "\022\201\001\n\nDeletePlan\0221.apollo.external_treatm" +
-      "ent_plan.DeletePlanRequest\032\026.google.prot" +
-      "obuf.Empty\"(\202\323\344\223\002\"* /v1/external_treatme" +
-      "nt_plan/{id}2\324\004\n\"ExternalTreatmentAlloca" +
-      "tionService\022\305\001\n\014CreateUpdate\022A.apollo.ex" +
-      "ternal_treatment_plan.CreateUpdatePlanAl" +
-      "locationRequest\032?.apollo.external_treatm" +
-      "ent_plan.ExternalTreatmentPlanAllocation" +
-      "\"1\202\323\344\223\002+\"&/v1/external_treatment_plan_al" +
-      "location:\001*\022\255\001\n\004List\0229.apollo.external_t" +
-      "reatment_plan.ListPlanAllocationRequest\032" +
-      ":.apollo.external_treatment_plan.ListPla" +
-      "nAllocationResponse\".\202\323\344\223\002(\022&/v1/externa" +
-      "l_treatment_plan_allocation\022\265\001\n\003Get\0228.ap" +
-      "ollo.external_treatment_plan.GetPlanAllo" +
-      "cationRequest\032?.apollo.external_treatmen" +
-      "t_plan.ExternalTreatmentPlanAllocation\"3" +
-      "\202\323\344\223\002-\022+/v1/external_treatment_plan_allo" +
-      "cation/{id}B\177\n\034zeus.external_treatment_p" +
-      "lanB\037ExternalTreatmentPlanOuterClassZ>gi" +
-      "tlab.yzygs.com/physician/idl/go/zeus/ext" +
-      "ernal_treatment_planb\006proto3"
+      "_plan.proto\"\251\001\n\031ListPlanAllocationReques" +
+      "t\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\021\n\tpl" +
+      "an_code\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004type" +
+      "\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\016\n\006status\030\007 \001(\003\022" +
+      "\026\n\016mechanism_code\030\t \001(\t2\311\010\n\034ExternalTrea" +
+      "tmentPlanService\022\245\001\n\027CreateUpdateMassage" +
+      "Plan\022,.apollo.external_treatment_plan.Ma" +
+      "ssageTreat\032,.apollo.external_treatment_p" +
+      "lan.MassageTreat\".\202\323\344\223\002(\"#/v1/external_t" +
+      "reatment_plan/massage:\001*\022\225\001\n\023CreateUpdat" +
+      "ePotPlan\022(.apollo.external_treatment_pla" +
+      "n.PotTreat\032(.apollo.external_treatment_p" +
+      "lan.PotTreat\"*\202\323\344\223\002$\"\037/v1/external_treat" +
+      "ment_plan/pot:\001*\022\265\001\n\033CreateUpdateMoxibus" +
+      "tionPlan\0220.apollo.external_treatment_pla" +
+      "n.MoxibustionTreat\0320.apollo.external_tre" +
+      "atment_plan.MoxibustionTreat\"2\202\323\344\223\002,\"\'/v" +
+      "1/external_treatment_plan/moxibustion:\001*" +
+      "\022\220\001\n\003Get\022..apollo.external_treatment_pla" +
+      "n.GetPlanRequest\032/.apollo.external_treat" +
+      "ment_plan.GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/e" +
+      "xternal_treatment_plan/{id}\022\216\001\n\004List\022/.a" +
+      "pollo.external_treatment_plan.ListPlanRe" +
+      "quest\0320.apollo.external_treatment_plan.L" +
+      "istPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_tr" +
+      "eatment_plan\022\201\001\n\nDeletePlan\0221.apollo.ext" +
+      "ernal_treatment_plan.DeletePlanRequest\032\026" +
+      ".google.protobuf.Empty\"(\202\323\344\223\002\"* /v1/exte" +
+      "rnal_treatment_plan/{id}\022\210\001\n\014ChangeStatu" +
+      "s\0223.apollo.external_treatment_plan.Chang" +
+      "eStatusRequest\032\026.google.protobuf.Empty\"+" +
+      "\202\323\344\223\002%\032 /v1/external_treatment_plan/{id}" +
+      ":\001*2\240\004\n\"ExternalTreatmentAllocationServi" +
+      "ce\022\265\001\n\006Create\022;.apollo.external_treatmen" +
+      "t_plan.CreatePlanAllocationRequest\032;.apo" +
+      "llo.external_treatment_plan.CreatePlanAl" +
+      "locationRequest\"1\202\323\344\223\002+\"&/v1/external_tr" +
+      "eatment_plan_allocation:\001*\022\253\001\n\004List\0227.ze" +
+      "us.external_treatment_plan.ListPlanAlloc" +
+      "ationRequest\032:.apollo.external_treatment" +
+      "_plan.ListPlanAllocationResponse\".\202\323\344\223\002(" +
+      "\022&/v1/external_treatment_plan_allocation" +
+      "\022\223\001\n\014ChangeStatus\0223.apollo.external_trea" +
+      "tment_plan.ChangeStatusRequest\032\026.google." +
+      "protobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_tre" +
+      "atment_plan_allocation/{id}:\001*B\177\n\034zeus.e" +
+      "xternal_treatment_planB\037ExternalTreatmen" +
+      "tPlanOuterClassZ>gitlab.yzygs.com/physic" +
+      "ian/idl/go/zeus/external_treatment_planb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -79,6 +1527,12 @@ public final class ExternalTreatmentPlanOuterClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
         });
+    internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor,
+        new java.lang.String[] { "Page", "PageSize", "PlanCode", "PlanName", "Type", "Creator", "Status", "MechanismCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

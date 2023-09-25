@@ -20,6 +20,18 @@
   ],
   "paths": {},
   "definitions": {
+    "external_treatment_planCreatePlanAllocationRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlanAllocation"
+          }
+        }
+      }
+    },
     "external_treatment_planExternalTreat": {
       "type": "object",
       "properties": {
@@ -27,10 +39,9 @@
           "type": "string",
           "format": "int64"
         },
-        "shorthandCode": {
+        "code": {
           "type": "string",
-          "format": "int64",
-          "title": "速记码"
+          "title": "编码"
         },
         "name": {
           "type": "string",
@@ -38,31 +49,51 @@
         },
         "desc": {
           "type": "string",
-          "title": "项目介绍"
+          "title": "项目介绍(方法)"
         },
-        "applicableSyndrome": {
+        "disease": {
           "type": "string",
-          "title": "适用证型"
+          "title": "病名"
         },
-        "totalDuration": {
+        "dialectical_classification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "main_acupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matching_acupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "total_duration": {
           "type": "string",
           "format": "int64",
           "title": "总时长（分钟）"
         },
-        "classicOriginal": {
+        "classic_original": {
           "type": "string",
           "title": "经典原文"
         },
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
+          "title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义"
         },
         "creator": {
           "type": "string",
           "title": "创建人"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "创建时间"
         },
@@ -74,6 +105,19 @@
         "pictures": {
           "type": "string",
           "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "attribute": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目属性， 1官方 2机构自定义"
         }
       },
       "title": "外治方案表"
@@ -85,43 +129,52 @@
           "type": "string",
           "format": "int64"
         },
-        "name": {
+        "plan_name": {
           "type": "string",
           "title": "项目名称"
+        },
+        "plan_code": {
+          "type": "string",
+          "title": "项目编码"
         },
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他"
-        },
-        "price": {
-          "type": "string",
-          "format": "int64",
-          "title": "价格(分)"
+          "title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义"
         },
         "duration": {
           "type": "string",
           "format": "int64",
           "title": "时长(分钟)"
         },
-        "creator": {
+        "operator": {
           "type": "string",
-          "title": "创建人"
+          "title": "操作人"
         },
-        "createTime": {
+        "operation_time": {
           "type": "string",
-          "title": "创建时间"
+          "title": "操作时间"
         },
         "status": {
           "type": "string",
           "format": "int64",
           "title": "状态 1启用 -1停用"
         },
-        "mechanismId": {
+        "mechanism_code": {
           "type": "string",
-          "title": "机构id"
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "attribute": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目属性， 1官方 2机构自定义"
         }
-      }
+      },
+      "title": "外治方案机构授权表"
     },
     "external_treatment_planGetPlanResponse": {
       "type": "object",
@@ -130,7 +183,7 @@
           "$ref": "#/definitions/external_treatment_planExternalTreat",
           "title": "基础信息"
         },
-        "massageSteps": {
+        "massage_steps": {
           "type": "array",
           "items": {
             "type": "object",
@@ -138,7 +191,7 @@
           },
           "title": "推拿操作列表"
         },
-        "potSteps": {
+        "pot_steps": {
           "type": "array",
           "items": {
             "type": "object",
@@ -146,7 +199,7 @@
           },
           "title": "罐操作列表"
         },
-        "moxibustionSteps": {
+        "moxibustion_steps": {
           "type": "array",
           "items": {
             "type": "object",
@@ -200,7 +253,7 @@
           "type": "string",
           "format": "int64"
         },
-        "externalTreatId": {
+        "external_treat_id": {
           "type": "string",
           "format": "int64",
           "title": "外治方案id"
@@ -214,7 +267,7 @@
           "type": "string",
           "title": "步骤内容"
         },
-        "keyAcupoint": {
+        "key_acupoint": {
           "type": "string",
           "title": "重点穴位"
         },
@@ -226,7 +279,7 @@
           "type": "string",
           "title": "手法"
         },
-        "operationDirection": {
+        "operation_direction": {
           "type": "string",
           "title": "操作方向"
         },
@@ -270,7 +323,7 @@
           "type": "string",
           "format": "int64"
         },
-        "externalTreatId": {
+        "external_treat_id": {
           "type": "string",
           "format": "int64",
           "title": "外治方案id"
@@ -327,7 +380,7 @@
           "type": "string",
           "format": "int64"
         },
-        "externalTreatId": {
+        "external_treat_id": {
           "type": "string",
           "format": "int64",
           "title": "外治方案id"
@@ -341,7 +394,7 @@
           "type": "string",
           "title": "步骤内容"
         },
-        "acupointExtraction": {
+        "acupoint_extraction": {
           "type": "string",
           "title": "取穴"
         },

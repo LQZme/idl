@@ -14,6 +14,2907 @@ public final class ExternalTreatmentPlanOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface CreatePlanAllocationRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hera.external_treatment_plan.CreatePlanAllocationRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> 
+        getMechanismsList();
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getMechanisms(int index);
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    int getMechanismsCount();
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    java.util.List<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+        getMechanismsOrBuilderList();
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder getMechanismsOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo> 
+        getPlansList();
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo getPlans(int index);
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    int getPlansCount();
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    java.util.List<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder> 
+        getPlansOrBuilderList();
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder getPlansOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code hera.external_treatment_plan.CreatePlanAllocationRequest}
+   */
+  public static final class CreatePlanAllocationRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hera.external_treatment_plan.CreatePlanAllocationRequest)
+      CreatePlanAllocationRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreatePlanAllocationRequest.newBuilder() to construct.
+    private CreatePlanAllocationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreatePlanAllocationRequest() {
+      mechanisms_ = java.util.Collections.emptyList();
+      plans_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreatePlanAllocationRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.Builder.class);
+    }
+
+    public static final int MECHANISMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> mechanisms_;
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> getMechanismsList() {
+      return mechanisms_;
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+        getMechanismsOrBuilderList() {
+      return mechanisms_;
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public int getMechanismsCount() {
+      return mechanisms_.size();
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getMechanisms(int index) {
+      return mechanisms_.get(index);
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder getMechanismsOrBuilder(
+        int index) {
+      return mechanisms_.get(index);
+    }
+
+    public static final int PLANS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo> plans_;
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo> getPlansList() {
+      return plans_;
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder> 
+        getPlansOrBuilderList() {
+      return plans_;
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    @java.lang.Override
+    public int getPlansCount() {
+      return plans_.size();
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    @java.lang.Override
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo getPlans(int index) {
+      return plans_.get(index);
+    }
+    /**
+     * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+     */
+    @java.lang.Override
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder getPlansOrBuilder(
+        int index) {
+      return plans_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < mechanisms_.size(); i++) {
+        output.writeMessage(1, mechanisms_.get(i));
+      }
+      for (int i = 0; i < plans_.size(); i++) {
+        output.writeMessage(2, plans_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < mechanisms_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, mechanisms_.get(i));
+      }
+      for (int i = 0; i < plans_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, plans_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest)) {
+        return super.equals(obj);
+      }
+      hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest other = (hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) obj;
+
+      if (!getMechanismsList()
+          .equals(other.getMechanismsList())) return false;
+      if (!getPlansList()
+          .equals(other.getPlansList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getMechanismsCount() > 0) {
+        hash = (37 * hash) + MECHANISMS_FIELD_NUMBER;
+        hash = (53 * hash) + getMechanismsList().hashCode();
+      }
+      if (getPlansCount() > 0) {
+        hash = (37 * hash) + PLANS_FIELD_NUMBER;
+        hash = (53 * hash) + getPlansList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hera.external_treatment_plan.CreatePlanAllocationRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hera.external_treatment_plan.CreatePlanAllocationRequest)
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.Builder.class);
+      }
+
+      // Construct using hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (mechanismsBuilder_ == null) {
+          mechanisms_ = java.util.Collections.emptyList();
+        } else {
+          mechanisms_ = null;
+          mechanismsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (plansBuilder_ == null) {
+          plans_ = java.util.Collections.emptyList();
+        } else {
+          plans_ = null;
+          plansBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstanceForType() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest build() {
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest buildPartial() {
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result = new hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result) {
+        if (mechanismsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            mechanisms_ = java.util.Collections.unmodifiableList(mechanisms_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.mechanisms_ = mechanisms_;
+        } else {
+          result.mechanisms_ = mechanismsBuilder_.build();
+        }
+        if (plansBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            plans_ = java.util.Collections.unmodifiableList(plans_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.plans_ = plans_;
+        } else {
+          result.plans_ = plansBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) {
+          return mergeFrom((hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest other) {
+        if (other == hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()) return this;
+        if (mechanismsBuilder_ == null) {
+          if (!other.mechanisms_.isEmpty()) {
+            if (mechanisms_.isEmpty()) {
+              mechanisms_ = other.mechanisms_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureMechanismsIsMutable();
+              mechanisms_.addAll(other.mechanisms_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.mechanisms_.isEmpty()) {
+            if (mechanismsBuilder_.isEmpty()) {
+              mechanismsBuilder_.dispose();
+              mechanismsBuilder_ = null;
+              mechanisms_ = other.mechanisms_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              mechanismsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMechanismsFieldBuilder() : null;
+            } else {
+              mechanismsBuilder_.addAllMessages(other.mechanisms_);
+            }
+          }
+        }
+        if (plansBuilder_ == null) {
+          if (!other.plans_.isEmpty()) {
+            if (plans_.isEmpty()) {
+              plans_ = other.plans_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensurePlansIsMutable();
+              plans_.addAll(other.plans_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.plans_.isEmpty()) {
+            if (plansBuilder_.isEmpty()) {
+              plansBuilder_.dispose();
+              plansBuilder_ = null;
+              plans_ = other.plans_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              plansBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPlansFieldBuilder() : null;
+            } else {
+              plansBuilder_.addAllMessages(other.plans_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo m =
+                    input.readMessage(
+                        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.parser(),
+                        extensionRegistry);
+                if (mechanismsBuilder_ == null) {
+                  ensureMechanismsIsMutable();
+                  mechanisms_.add(m);
+                } else {
+                  mechanismsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 18: {
+                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo m =
+                    input.readMessage(
+                        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.parser(),
+                        extensionRegistry);
+                if (plansBuilder_ == null) {
+                  ensurePlansIsMutable();
+                  plans_.add(m);
+                } else {
+                  plansBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> mechanisms_ =
+        java.util.Collections.emptyList();
+      private void ensureMechanismsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          mechanisms_ = new java.util.ArrayList<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo>(mechanisms_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> mechanismsBuilder_;
+
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> getMechanismsList() {
+        if (mechanismsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mechanisms_);
+        } else {
+          return mechanismsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public int getMechanismsCount() {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.size();
+        } else {
+          return mechanismsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getMechanisms(int index) {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.get(index);
+        } else {
+          return mechanismsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder setMechanisms(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.set(index, value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder setMechanisms(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.add(value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.add(index, value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(
+          hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addAllMechanisms(
+          java.lang.Iterable<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> values) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mechanisms_);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder clearMechanisms() {
+        if (mechanismsBuilder_ == null) {
+          mechanisms_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          mechanismsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder removeMechanisms(int index) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.remove(index);
+          onChanged();
+        } else {
+          mechanismsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder getMechanismsBuilder(
+          int index) {
+        return getMechanismsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder getMechanismsOrBuilder(
+          int index) {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.get(index);  } else {
+          return mechanismsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public java.util.List<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+           getMechanismsOrBuilderList() {
+        if (mechanismsBuilder_ != null) {
+          return mechanismsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mechanisms_);
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder addMechanismsBuilder() {
+        return getMechanismsFieldBuilder().addBuilder(
+            hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder addMechanismsBuilder(
+          int index) {
+        return getMechanismsFieldBuilder().addBuilder(
+            index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder> 
+           getMechanismsBuilderList() {
+        return getMechanismsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+          getMechanismsFieldBuilder() {
+        if (mechanismsBuilder_ == null) {
+          mechanismsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder>(
+                  mechanisms_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mechanisms_ = null;
+        }
+        return mechanismsBuilder_;
+      }
+
+      private java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo> plans_ =
+        java.util.Collections.emptyList();
+      private void ensurePlansIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          plans_ = new java.util.ArrayList<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo>(plans_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder> plansBuilder_;
+
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo> getPlansList() {
+        if (plansBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(plans_);
+        } else {
+          return plansBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public int getPlansCount() {
+        if (plansBuilder_ == null) {
+          return plans_.size();
+        } else {
+          return plansBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo getPlans(int index) {
+        if (plansBuilder_ == null) {
+          return plans_.get(index);
+        } else {
+          return plansBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder setPlans(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo value) {
+        if (plansBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePlansIsMutable();
+          plans_.set(index, value);
+          onChanged();
+        } else {
+          plansBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder setPlans(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder builderForValue) {
+        if (plansBuilder_ == null) {
+          ensurePlansIsMutable();
+          plans_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          plansBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder addPlans(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo value) {
+        if (plansBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePlansIsMutable();
+          plans_.add(value);
+          onChanged();
+        } else {
+          plansBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder addPlans(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo value) {
+        if (plansBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePlansIsMutable();
+          plans_.add(index, value);
+          onChanged();
+        } else {
+          plansBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder addPlans(
+          hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder builderForValue) {
+        if (plansBuilder_ == null) {
+          ensurePlansIsMutable();
+          plans_.add(builderForValue.build());
+          onChanged();
+        } else {
+          plansBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder addPlans(
+          int index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder builderForValue) {
+        if (plansBuilder_ == null) {
+          ensurePlansIsMutable();
+          plans_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          plansBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder addAllPlans(
+          java.lang.Iterable<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo> values) {
+        if (plansBuilder_ == null) {
+          ensurePlansIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, plans_);
+          onChanged();
+        } else {
+          plansBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder clearPlans() {
+        if (plansBuilder_ == null) {
+          plans_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          plansBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public Builder removePlans(int index) {
+        if (plansBuilder_ == null) {
+          ensurePlansIsMutable();
+          plans_.remove(index);
+          onChanged();
+        } else {
+          plansBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder getPlansBuilder(
+          int index) {
+        return getPlansFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder getPlansOrBuilder(
+          int index) {
+        if (plansBuilder_ == null) {
+          return plans_.get(index);  } else {
+          return plansBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public java.util.List<? extends hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder> 
+           getPlansOrBuilderList() {
+        if (plansBuilder_ != null) {
+          return plansBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(plans_);
+        }
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder addPlansBuilder() {
+        return getPlansFieldBuilder().addBuilder(
+            hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder addPlansBuilder(
+          int index) {
+        return getPlansFieldBuilder().addBuilder(
+            index, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .hera.external_treatment_plan.PlanInfo plans = 2;</code>
+       */
+      public java.util.List<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder> 
+           getPlansBuilderList() {
+        return getPlansFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder> 
+          getPlansFieldBuilder() {
+        if (plansBuilder_ == null) {
+          plansBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder>(
+                  plans_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          plans_ = null;
+        }
+        return plansBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hera.external_treatment_plan.CreatePlanAllocationRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:hera.external_treatment_plan.CreatePlanAllocationRequest)
+    private static final hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest();
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreatePlanAllocationRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CreatePlanAllocationRequest>() {
+      @java.lang.Override
+      public CreatePlanAllocationRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreatePlanAllocationRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreatePlanAllocationRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface MechanismInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hera.external_treatment_plan.MechanismInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+  }
+  /**
+   * Protobuf type {@code hera.external_treatment_plan.MechanismInfo}
+   */
+  public static final class MechanismInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hera.external_treatment_plan.MechanismInfo)
+      MechanismInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismInfo.newBuilder() to construct.
+    private MechanismInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismInfo() {
+      mechanismCode_ = "";
+      mechanismName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_MechanismInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_MechanismInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.class, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo)) {
+        return super.equals(obj);
+      }
+      hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo other = (hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hera.external_treatment_plan.MechanismInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hera.external_treatment_plan.MechanismInfo)
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_MechanismInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_MechanismInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.class, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder.class);
+      }
+
+      // Construct using hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        mechanismName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_MechanismInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getDefaultInstanceForType() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo build() {
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo buildPartial() {
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo result = new hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo) {
+          return mergeFrom((hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo other) {
+        if (other == hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hera.external_treatment_plan.MechanismInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:hera.external_treatment_plan.MechanismInfo)
+    private static final hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo();
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismInfo>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismInfo>() {
+      @java.lang.Override
+      public MechanismInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface PlanInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hera.external_treatment_plan.PlanInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 1;</code>
+     * @return The planName.
+     */
+    java.lang.String getPlanName();
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 1;</code>
+     * @return The bytes for planName.
+     */
+    com.google.protobuf.ByteString
+        getPlanNameBytes();
+
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 2;</code>
+     * @return The planCode.
+     */
+    java.lang.String getPlanCode();
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 2;</code>
+     * @return The bytes for planCode.
+     */
+    com.google.protobuf.ByteString
+        getPlanCodeBytes();
+
+    /**
+     * <pre>
+     * 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+     * </pre>
+     *
+     * <code>int64 type = 3;</code>
+     * @return The type.
+     */
+    long getType();
+
+    /**
+     * <pre>
+     * 时长(分钟)
+     * </pre>
+     *
+     * <code>int64 duration = 4;</code>
+     * @return The duration.
+     */
+    long getDuration();
+  }
+  /**
+   * Protobuf type {@code hera.external_treatment_plan.PlanInfo}
+   */
+  public static final class PlanInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hera.external_treatment_plan.PlanInfo)
+      PlanInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PlanInfo.newBuilder() to construct.
+    private PlanInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PlanInfo() {
+      planName_ = "";
+      planCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PlanInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_PlanInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_PlanInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.class, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder.class);
+    }
+
+    public static final int PLAN_NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planName_ = "";
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 1;</code>
+     * @return The planName.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanName() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 1;</code>
+     * @return The bytes for planName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanNameBytes() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLAN_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planCode_ = "";
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 2;</code>
+     * @return The planCode.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanCode() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 2;</code>
+     * @return The bytes for planCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanCodeBytes() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 3;
+    private long type_ = 0L;
+    /**
+     * <pre>
+     * 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+     * </pre>
+     *
+     * <code>int64 type = 3;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public long getType() {
+      return type_;
+    }
+
+    public static final int DURATION_FIELD_NUMBER = 4;
+    private long duration_ = 0L;
+    /**
+     * <pre>
+     * 时长(分钟)
+     * </pre>
+     *
+     * <code>int64 duration = 4;</code>
+     * @return The duration.
+     */
+    @java.lang.Override
+    public long getDuration() {
+      return duration_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, planName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, planCode_);
+      }
+      if (type_ != 0L) {
+        output.writeInt64(3, type_);
+      }
+      if (duration_ != 0L) {
+        output.writeInt64(4, duration_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, planName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, planCode_);
+      }
+      if (type_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, type_);
+      }
+      if (duration_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, duration_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo)) {
+        return super.equals(obj);
+      }
+      hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo other = (hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo) obj;
+
+      if (!getPlanName()
+          .equals(other.getPlanName())) return false;
+      if (!getPlanCode()
+          .equals(other.getPlanCode())) return false;
+      if (getType()
+          != other.getType()) return false;
+      if (getDuration()
+          != other.getDuration()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanName().hashCode();
+      hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanCode().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getType());
+      hash = (37 * hash) + DURATION_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDuration());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hera.external_treatment_plan.PlanInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hera.external_treatment_plan.PlanInfo)
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_PlanInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_PlanInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.class, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.Builder.class);
+      }
+
+      // Construct using hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        planName_ = "";
+        planCode_ = "";
+        type_ = 0L;
+        duration_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_hera_external_treatment_plan_PlanInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo getDefaultInstanceForType() {
+        return hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo build() {
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo buildPartial() {
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo result = new hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.planName_ = planName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.planCode_ = planCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.duration_ = duration_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo) {
+          return mergeFrom((hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo other) {
+        if (other == hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo.getDefaultInstance()) return this;
+        if (!other.getPlanName().isEmpty()) {
+          planName_ = other.planName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPlanCode().isEmpty()) {
+          planCode_ = other.planCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getType() != 0L) {
+          setType(other.getType());
+        }
+        if (other.getDuration() != 0L) {
+          setDuration(other.getDuration());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                planName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                planCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                type_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                duration_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object planName_ = "";
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 1;</code>
+       * @return The planName.
+       */
+      public java.lang.String getPlanName() {
+        java.lang.Object ref = planName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 1;</code>
+       * @return The bytes for planName.
+       */
+      public com.google.protobuf.ByteString
+          getPlanNameBytes() {
+        java.lang.Object ref = planName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 1;</code>
+       * @param value The planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanName() {
+        planName_ = getDefaultInstance().getPlanName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 1;</code>
+       * @param value The bytes for planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object planCode_ = "";
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 2;</code>
+       * @return The planCode.
+       */
+      public java.lang.String getPlanCode() {
+        java.lang.Object ref = planCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 2;</code>
+       * @return The bytes for planCode.
+       */
+      public com.google.protobuf.ByteString
+          getPlanCodeBytes() {
+        java.lang.Object ref = planCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 2;</code>
+       * @param value The planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanCode() {
+        planCode_ = getDefaultInstance().getPlanCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 2;</code>
+       * @param value The bytes for planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long type_ ;
+      /**
+       * <pre>
+       * 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+       * </pre>
+       *
+       * <code>int64 type = 3;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public long getType() {
+        return type_;
+      }
+      /**
+       * <pre>
+       * 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+       * </pre>
+       *
+       * <code>int64 type = 3;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(long value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+       * </pre>
+       *
+       * <code>int64 type = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        type_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long duration_ ;
+      /**
+       * <pre>
+       * 时长(分钟)
+       * </pre>
+       *
+       * <code>int64 duration = 4;</code>
+       * @return The duration.
+       */
+      @java.lang.Override
+      public long getDuration() {
+        return duration_;
+      }
+      /**
+       * <pre>
+       * 时长(分钟)
+       * </pre>
+       *
+       * <code>int64 duration = 4;</code>
+       * @param value The duration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDuration(long value) {
+
+        duration_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 时长(分钟)
+       * </pre>
+       *
+       * <code>int64 duration = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDuration() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        duration_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hera.external_treatment_plan.PlanInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:hera.external_treatment_plan.PlanInfo)
+    private static final hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo();
+    }
+
+    public static hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PlanInfo>
+        PARSER = new com.google.protobuf.AbstractParser<PlanInfo>() {
+      @java.lang.Override
+      public PlanInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PlanInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PlanInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.PlanInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hera_external_treatment_plan_MechanismInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hera_external_treatment_plan_MechanismInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hera_external_treatment_plan_PlanInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hera_external_treatment_plan_PlanInfo_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -28,35 +2929,61 @@ public final class ExternalTreatmentPlanOuterClass {
       "tment_plan\032\033google/protobuf/empty.proto\032" +
       "\034google/api/annotations.proto\032<apollo/ex" +
       "ternal_treatment_plan/external_treatment" +
-      "_plan.proto2\340\007\n OverExternalTreatmentPla" +
-      "nService\022\252\001\n\027CreateUpdateMassagePlan\022,.a" +
-      "pollo.external_treatment_plan.MassageTre" +
-      "at\032,.apollo.external_treatment_plan.Mass" +
-      "ageTreat\"3\202\323\344\223\002-\"(/v1/over/external_trea" +
-      "tment_plan/massage:\001*\022\232\001\n\023CreateUpdatePo" +
-      "tPlan\022(.apollo.external_treatment_plan.P" +
-      "otTreat\032(.apollo.external_treatment_plan" +
-      ".PotTreat\"/\202\323\344\223\002)\"$/v1/over/external_tre" +
-      "atment_plan/pot:\001*\022\272\001\n\033CreateUpdateMoxib" +
-      "ustionPlan\0220.apollo.external_treatment_p" +
-      "lan.MoxibustionTreat\0320.apollo.external_t" +
-      "reatment_plan.MoxibustionTreat\"7\202\323\344\223\0021\"," +
-      "/v1/over/external_treatment_plan/moxibus" +
-      "tion:\001*\022\225\001\n\003Get\022..apollo.external_treatm" +
-      "ent_plan.GetPlanRequest\032/.apollo.externa" +
-      "l_treatment_plan.GetPlanResponse\"-\202\323\344\223\002\'" +
-      "\022%/v1/over/external_treatment_plan/{id}\022" +
-      "\223\001\n\004List\022/.apollo.external_treatment_pla" +
-      "n.ListPlanRequest\0320.apollo.external_trea" +
-      "tment_plan.ListPlanResponse\"(\202\323\344\223\002\"\022 /v1" +
-      "/over/external_treatment_plan\022\206\001\n\nDelete" +
-      "Plan\0221.apollo.external_treatment_plan.De" +
-      "letePlanRequest\032\026.google.protobuf.Empty\"" +
-      "-\202\323\344\223\002\'*%/v1/over/external_treatment_pla" +
-      "n/{id}B\177\n\034hera.external_treatment_planB\037" +
-      "ExternalTreatmentPlanOuterClassZ>gitlab." +
-      "yzygs.com/physician/idl/go/hera/external" +
-      "_treatment_planb\006proto3"
+      "_plan.proto\"\225\001\n\033CreatePlanAllocationRequ" +
+      "est\022?\n\nmechanisms\030\001 \003(\0132+.hera.external_" +
+      "treatment_plan.MechanismInfo\0225\n\005plans\030\002 " +
+      "\003(\0132&.hera.external_treatment_plan.PlanI" +
+      "nfo\"?\n\rMechanismInfo\022\026\n\016mechanism_code\030\001" +
+      " \001(\t\022\026\n\016mechanism_name\030\002 \001(\t\"P\n\010PlanInfo" +
+      "\022\021\n\tplan_name\030\001 \001(\t\022\021\n\tplan_code\030\002 \001(\t\022\014" +
+      "\n\004type\030\003 \001(\003\022\020\n\010duration\030\004 \001(\0032\200\t\n\"Globa" +
+      "lExternalTreatmentPlanService\022\254\001\n\027Create" +
+      "UpdateMassagePlan\022,.apollo.external_trea" +
+      "tment_plan.MassageTreat\032,.apollo.externa" +
+      "l_treatment_plan.MassageTreat\"5\202\323\344\223\002/\"*/" +
+      "v1/global/external_treatment_plan/massag" +
+      "e:\001*\022\234\001\n\023CreateUpdatePotPlan\022(.apollo.ex" +
+      "ternal_treatment_plan.PotTreat\032(.apollo." +
+      "external_treatment_plan.PotTreat\"1\202\323\344\223\002+" +
+      "\"&/v1/global/external_treatment_plan/pot" +
+      ":\001*\022\274\001\n\033CreateUpdateMoxibustionPlan\0220.ap" +
+      "ollo.external_treatment_plan.Moxibustion" +
+      "Treat\0320.apollo.external_treatment_plan.M" +
+      "oxibustionTreat\"9\202\323\344\223\0023\"./v1/global/exte" +
+      "rnal_treatment_plan/moxibustion:\001*\022\227\001\n\003G" +
+      "et\022..apollo.external_treatment_plan.GetP" +
+      "lanRequest\032/.apollo.external_treatment_p" +
+      "lan.GetPlanResponse\"/\202\323\344\223\002)\022\'/v1/global/" +
+      "external_treatment_plan/{id}\022\225\001\n\004List\022/." +
+      "apollo.external_treatment_plan.ListPlanR" +
+      "equest\0320.apollo.external_treatment_plan." +
+      "ListPlanResponse\"*\202\323\344\223\002$\022\"/v1/global/ext" +
+      "ernal_treatment_plan\022\210\001\n\nDeletePlan\0221.ap" +
+      "ollo.external_treatment_plan.DeletePlanR" +
+      "equest\032\026.google.protobuf.Empty\"/\202\323\344\223\002)*\'" +
+      "/v1/global/external_treatment_plan/{id}\022" +
+      "\217\001\n\014ChangeStatus\0223.apollo.external_treat" +
+      "ment_plan.ChangeStatusRequest\032\026.google.p" +
+      "rotobuf.Empty\"2\202\323\344\223\002,\032\'/v1/global/extern" +
+      "al_treatment_plan/{id}:\001*2\265\004\n\"ExternalTr" +
+      "eatmentAllocationService\022\272\001\n\006Create\0229.he" +
+      "ra.external_treatment_plan.CreatePlanAll" +
+      "ocationRequest\032;.apollo.external_treatme" +
+      "nt_plan.CreatePlanAllocationRequest\"8\202\323\344" +
+      "\223\0022\"-/v1/global/external_treatment_plan_" +
+      "allocation:\001*\022\264\001\n\004List\0229.apollo.external" +
+      "_treatment_plan.ListPlanAllocationReques" +
+      "t\032:.apollo.external_treatment_plan.ListP" +
+      "lanAllocationResponse\"5\202\323\344\223\002/\022-/v1/globa" +
+      "l/external_treatment_plan_allocation\022\232\001\n" +
+      "\014ChangeStatus\0223.apollo.external_treatmen" +
+      "t_plan.ChangeStatusRequest\032\026.google.prot" +
+      "obuf.Empty\"=\202\323\344\223\0027\0322/v1/global/external_" +
+      "treatment_plan_allocation/{id}:\001*B\177\n\034her" +
+      "a.external_treatment_planB\037ExternalTreat" +
+      "mentPlanOuterClassZ>gitlab.yzygs.com/phy" +
+      "sician/idl/go/hera/external_treatment_pl" +
+      "anb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -65,6 +2992,24 @@ public final class ExternalTreatmentPlanOuterClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
         });
+    internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor,
+        new java.lang.String[] { "Mechanisms", "Plans", });
+    internal_static_hera_external_treatment_plan_MechanismInfo_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_hera_external_treatment_plan_MechanismInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hera_external_treatment_plan_MechanismInfo_descriptor,
+        new java.lang.String[] { "MechanismCode", "MechanismName", });
+    internal_static_hera_external_treatment_plan_PlanInfo_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_hera_external_treatment_plan_PlanInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hera_external_treatment_plan_PlanInfo_descriptor,
+        new java.lang.String[] { "PlanName", "PlanCode", "Type", "Duration", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

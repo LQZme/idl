@@ -43,7 +43,7 @@
           "format": "int64",
           "title": "主键"
         },
-        "patientId": {
+        "patient_id": {
           "type": "string",
           "format": "int64",
           "title": "患者id"
@@ -80,17 +80,17 @@
           "format": "float",
           "title": "体温(°C)"
         },
-        "bloodSugar": {
+        "blood_sugar": {
           "type": "number",
           "format": "float",
           "title": "血糖(mmo/L)"
         },
-        "systolicPressure": {
+        "systolic_pressure": {
           "type": "number",
           "format": "float",
           "title": "收缩压(mmHg)"
         },
-        "diastolicPressure": {
+        "diastolic_pressure": {
           "type": "number",
           "format": "float",
           "title": "舒张压(mmHg)"
@@ -100,28 +100,28 @@
           "format": "int64",
           "title": "呼吸(次)"
         },
-        "familyHistory": {
+        "family_history": {
           "type": "string",
           "title": "家族史"
         },
-        "maritalReproductiveHistory": {
+        "marital_reproductive_history": {
           "type": "string",
           "title": "婚育史"
         },
-        "allergyHistory": {
+        "allergy_history": {
           "type": "string",
           "title": "过敏史"
         },
-        "diagnosisTreatmentSign": {
+        "diagnosis_treatment_sign": {
           "type": "string",
           "format": "int64",
           "title": "诊疗标识 1初诊 2复诊"
         },
-        "onsetSolarTerm": {
+        "onset_solar_term": {
           "type": "string",
           "title": "发病节气"
         },
-        "treatmentRecommendations": {
+        "treatment_recommendations": {
           "type": "string",
           "title": "治疗建议"
         },
@@ -129,64 +129,64 @@
           "type": "string",
           "title": "医生"
         },
-        "chiefComplaint": {
+        "chief_complaint": {
           "type": "string",
           "title": "主诉"
         },
-        "currentMedicalHistory": {
+        "current_medical_history": {
           "type": "string",
           "title": "现病史"
         },
-        "pastHistory": {
+        "past_history": {
           "type": "string",
           "title": "既往史"
         },
-        "pulseCondition": {
+        "pulse_condition": {
           "type": "string",
           "title": "脉象"
         },
-        "tongueImage": {
+        "tongue_image": {
           "type": "string",
           "title": "舌象"
         },
-        "heartRate": {
+        "heart_rate": {
           "type": "string",
           "format": "int64",
           "title": "心率(次/分)"
         },
-        "physicalExamination": {
+        "physical_examination": {
           "type": "string",
           "title": "体格检查"
         },
-        "auxiliaryExamination": {
+        "auxiliary_examination": {
           "type": "string",
           "title": "辅助检查"
         },
-        "westernMedicineDiagnosis": {
+        "western_medicine_diagnosis": {
           "type": "string",
           "title": "西医诊断"
         },
-        "westernMedicineMainDiagnosis": {
+        "western_medicine_main_diagnosis": {
           "type": "string",
           "title": "西医主要诊断"
         },
-        "chineseMedicineDiagnosis": {
+        "chinese_medicine_diagnosis": {
           "type": "string",
           "title": "中医诊断"
         },
-        "chineseMedicineMainDiagnosis": {
+        "chinese_medicine_main_diagnosis": {
           "type": "string",
           "title": "中医主要诊断"
         },
-        "syndromeType": {
+        "syndrome_type": {
           "type": "string",
           "title": "证型"
         },
-        "therapeuticMethod": {
+        "therapeutic_method": {
           "type": "string",
           "title": "治法"
         },
-        "visitTime": {
+        "visit_time": {
           "type": "string",
           "title": "就诊时间"
         },
@@ -200,7 +200,7 @@
           "format": "int64",
           "title": "年龄"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "创建时间"
         }

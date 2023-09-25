@@ -37,7 +37,7 @@
           "type": "string",
           "format": "int64"
         },
-        "parentId": {
+        "parent_id": {
           "type": "string",
           "format": "int64"
         }

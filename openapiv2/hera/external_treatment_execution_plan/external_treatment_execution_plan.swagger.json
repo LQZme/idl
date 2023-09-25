@@ -43,21 +43,21 @@
             "format": "int64"
           },
           {
-            "name": "pageSize",
+            "name": "page_size",
             "in": "query",
             "required": false,
             "type": "string",
             "format": "int64"
           },
           {
-            "name": "orderNo",
+            "name": "order_no",
             "description": "订单编号",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "projectName",
+            "name": "project_name",
             "description": "治疗项目",
             "in": "query",
             "required": false,
@@ -78,14 +78,14 @@
             "type": "string"
           },
           {
-            "name": "startTime",
+            "name": "start_time",
             "description": "开始时间（下单时间）",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "endTime",
+            "name": "end_time",
             "description": "结束时间（下单时间）",
             "in": "query",
             "required": false,
@@ -138,7 +138,7 @@
           "type": "string",
           "format": "int64"
         },
-        "orderNo": {
+        "order_no": {
           "type": "string",
           "title": "订单编号（his接入）"
         },
@@ -164,7 +164,7 @@
           "type": "string",
           "title": "诊断（取自病历的中医诊断）"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "创建时间"
         },
@@ -187,7 +187,7 @@
           "type": "string",
           "format": "int64"
         },
-        "orderId": {
+        "order_id": {
           "type": "string",
           "format": "int64",
           "title": "外治订单id"
@@ -206,12 +206,12 @@
           "format": "int64",
           "title": "价格(分)"
         },
-        "totalTimes": {
+        "total_times": {
           "type": "string",
           "format": "int64",
           "title": "总次数"
         },
-        "surplusTimes": {
+        "surplus_times": {
           "type": "string",
           "format": "int64",
           "title": "剩余次数"

@@ -35,6 +35,8 @@ type ExternalTreatmentPlanServiceClient interface {
 	List(ctx context.Context, in *ListPlanRequest, opts ...grpc.CallOption) (*ListPlanResponse, error)
 	// 删除外治方案
 	DeletePlan(ctx context.Context, in *DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 启用、停用
+	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalTreatmentPlanServiceClient struct {
@@ -99,6 +101,15 @@ func (c *externalTreatmentPlanServiceClient) DeletePlan(ctx context.Context, in 
 	return out, nil
 }
 
+func (c *externalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/ChangeStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentPlanServiceServer is the server API for ExternalTreatmentPlanService service.
 // All implementations must embed UnimplementedExternalTreatmentPlanServiceServer
 // for forward compatibility
@@ -115,6 +126,8 @@ type ExternalTreatmentPlanServiceServer interface {
 	List(context.Context, *ListPlanRequest) (*ListPlanResponse, error)
 	// 删除外治方案
 	DeletePlan(context.Context, *DeletePlanRequest) (*emptypb.Empty, error)
+	// 启用、停用
+	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentPlanServiceServer()
 }
 
@@ -139,6 +152,9 @@ func (UnimplementedExternalTreatmentPlanServiceServer) List(context.Context, *Li
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) DeletePlan(context.Context, *DeletePlanRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeletePlan not implemented")
+}
+func (UnimplementedExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) mustEmbedUnimplementedExternalTreatmentPlanServiceServer() {
 }
@@ -262,6 +278,24 @@ func _ExternalTreatmentPlanService_DeletePlan_Handler(srv interface{}, ctx conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ChangeStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanServiceServer).ChangeStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/ChangeStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanServiceServer).ChangeStatus(ctx, req.(*ChangeStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentPlanService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -293,6 +327,10 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 			MethodName: "DeletePlan",
 			Handler:    _ExternalTreatmentPlanService_DeletePlan_Handler,
 		},
+		{
+			MethodName: "ChangeStatus",
+			Handler:    _ExternalTreatmentPlanService_ChangeStatus_Handler,
+		},
 	},
 	Streams:  []grpc.StreamDesc{},
 	Metadata: "apollo/external_treatment_plan/external_treatment_plan.proto",
@@ -302,12 +340,12 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentPlanAllocationServiceClient interface {
-	// 创建更新外治方案配置
-	CreateUpdate(ctx context.Context, in *CreateUpdatePlanAllocationRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanAllocation, error)
+	// 授权外治方案
+	Create(ctx context.Context, in *CreatePlanAllocationRequest, opts ...grpc.CallOption) (*CreatePlanAllocationRequest, error)
 	// 获取列表
 	List(ctx context.Context, in *ListPlanAllocationRequest, opts ...grpc.CallOption) (*ListPlanAllocationResponse, error)
-	// 获取详情
-	Get(ctx context.Context, in *GetPlanAllocationRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanAllocation, error)
+	// 启用、停用
+	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalTreatmentPlanAllocationServiceClient struct {
@@ -318,9 +356,9 @@ func NewExternalTreatmentPlanAllocationServiceClient(cc grpc.ClientConnInterface
 	return &externalTreatmentPlanAllocationServiceClient{cc}
 }
 
-func (c *externalTreatmentPlanAllocationServiceClient) CreateUpdate(ctx context.Context, in *CreateUpdatePlanAllocationRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanAllocation, error) {
-	out := new(ExternalTreatmentPlanAllocation)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/CreateUpdate", in, out, opts...)
+func (c *externalTreatmentPlanAllocationServiceClient) Create(ctx context.Context, in *CreatePlanAllocationRequest, opts ...grpc.CallOption) (*CreatePlanAllocationRequest, error) {
+	out := new(CreatePlanAllocationRequest)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -336,9 +374,9 @@ func (c *externalTreatmentPlanAllocationServiceClient) List(ctx context.Context,
 	return out, nil
 }
 
-func (c *externalTreatmentPlanAllocationServiceClient) Get(ctx context.Context, in *GetPlanAllocationRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanAllocation, error) {
-	out := new(ExternalTreatmentPlanAllocation)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/Get", in, out, opts...)
+func (c *externalTreatmentPlanAllocationServiceClient) ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/ChangeStatus", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -349,12 +387,12 @@ func (c *externalTreatmentPlanAllocationServiceClient) Get(ctx context.Context, 
 // All implementations must embed UnimplementedExternalTreatmentPlanAllocationServiceServer
 // for forward compatibility
 type ExternalTreatmentPlanAllocationServiceServer interface {
-	// 创建更新外治方案配置
-	CreateUpdate(context.Context, *CreateUpdatePlanAllocationRequest) (*ExternalTreatmentPlanAllocation, error)
+	// 授权外治方案
+	Create(context.Context, *CreatePlanAllocationRequest) (*CreatePlanAllocationRequest, error)
 	// 获取列表
 	List(context.Context, *ListPlanAllocationRequest) (*ListPlanAllocationResponse, error)
-	// 获取详情
-	Get(context.Context, *GetPlanAllocationRequest) (*ExternalTreatmentPlanAllocation, error)
+	// 启用、停用
+	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentPlanAllocationServiceServer()
 }
 
@@ -362,14 +400,14 @@ type ExternalTreatmentPlanAllocationServiceServer interface {
 type UnimplementedExternalTreatmentPlanAllocationServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentPlanAllocationServiceServer) CreateUpdate(context.Context, *CreateUpdatePlanAllocationRequest) (*ExternalTreatmentPlanAllocation, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
+func (UnimplementedExternalTreatmentPlanAllocationServiceServer) Create(context.Context, *CreatePlanAllocationRequest) (*CreatePlanAllocationRequest, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) List(context.Context, *ListPlanAllocationRequest) (*ListPlanAllocationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatmentPlanAllocationServiceServer) Get(context.Context, *GetPlanAllocationRequest) (*ExternalTreatmentPlanAllocation, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
+func (UnimplementedExternalTreatmentPlanAllocationServiceServer) ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) mustEmbedUnimplementedExternalTreatmentPlanAllocationServiceServer() {
 }
@@ -385,20 +423,20 @@ func RegisterExternalTreatmentPlanAllocationServiceServer(s grpc.ServiceRegistra
 	s.RegisterService(&ExternalTreatmentPlanAllocationService_ServiceDesc, srv)
 }
 
-func _ExternalTreatmentPlanAllocationService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateUpdatePlanAllocationRequest)
+func _ExternalTreatmentPlanAllocationService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreatePlanAllocationRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanAllocationServiceServer).CreateUpdate(ctx, in)
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).Create(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/CreateUpdate",
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanAllocationServiceServer).CreateUpdate(ctx, req.(*CreateUpdatePlanAllocationRequest))
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).Create(ctx, req.(*CreatePlanAllocationRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -421,20 +459,20 @@ func _ExternalTreatmentPlanAllocationService_List_Handler(srv interface{}, ctx c
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalTreatmentPlanAllocationService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetPlanAllocationRequest)
+func _ExternalTreatmentPlanAllocationService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ChangeStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanAllocationServiceServer).Get(ctx, in)
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).ChangeStatus(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/Get",
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/ChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanAllocationServiceServer).Get(ctx, req.(*GetPlanAllocationRequest))
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).ChangeStatus(ctx, req.(*ChangeStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -447,16 +485,16 @@ var ExternalTreatmentPlanAllocationService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*ExternalTreatmentPlanAllocationServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "CreateUpdate",
-			Handler:    _ExternalTreatmentPlanAllocationService_CreateUpdate_Handler,
+			MethodName: "Create",
+			Handler:    _ExternalTreatmentPlanAllocationService_Create_Handler,
 		},
 		{
 			MethodName: "List",
 			Handler:    _ExternalTreatmentPlanAllocationService_List_Handler,
 		},
 		{
-			MethodName: "Get",
-			Handler:    _ExternalTreatmentPlanAllocationService_Get_Handler,
+			MethodName: "ChangeStatus",
+			Handler:    _ExternalTreatmentPlanAllocationService_ChangeStatus_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

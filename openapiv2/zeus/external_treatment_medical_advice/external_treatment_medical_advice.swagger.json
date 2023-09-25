@@ -91,12 +91,12 @@
           "type": "string",
           "format": "int64"
         },
-        "medicalRecordId": {
+        "medical_record_id": {
           "type": "string",
           "format": "int64",
           "title": "病历id"
         },
-        "medicalAdvice": {
+        "medical_advice": {
           "type": "string",
           "title": "医嘱事项"
         },
@@ -118,7 +118,7 @@
     "external_treatment_medical_adviceExternalTreatmentPlanRequest": {
       "type": "object",
       "properties": {
-        "externalTreatmentProject": {
+        "external_treatment_project": {
           "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentProject",
           "title": "外治项目"
         },
@@ -139,12 +139,12 @@
           "type": "string",
           "format": "int64"
         },
-        "externalTreatmentMedicalAdviceId": {
+        "external_treatment_medical_advice_id": {
           "type": "string",
           "format": "int64",
           "title": "外治医嘱id"
         },
-        "projectId": {
+        "project_id": {
           "type": "string",
           "title": "项目id"
         },
@@ -180,7 +180,7 @@
           "type": "string",
           "format": "int64"
         },
-        "externalTreatmentProjectId": {
+        "external_treatment_project_id": {
           "type": "string",
           "format": "int64",
           "title": "外治项目id"
