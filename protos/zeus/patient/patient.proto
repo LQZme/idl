@@ -13,20 +13,20 @@ service PatientService {
   // 获取患者列表
   rpc List(ListParam) returns(ListResp) {
     option (google.api.http) = {
-      get: "/v1/patient/list?patient_id={patient_id}&id_card={id_card}&name={name}"
+      get: "/v1/patient/list"
     };
   };
 
-  // 获取门诊病历列表
+  // 获取患者门诊病历列表
   rpc OutpatientList(OutpatientParam) returns(data.medical.ListMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
-      get: "/v1/outpatient/list?patient_id={patient_id}"
+      get: "/v1/outpatient/list"
     };
   };
 }
 
 message ListParam {
-  int64 patient_id = 1;
+  string patient_id = 1;
   string id_card =2; //身份证号
   string name = 3;
   int64 page = 4;
@@ -39,7 +39,7 @@ message ListResp {
 }
 
 message patient {
-  int64 patient_id = 1;
+  string patient_id = 1;
   string name = 2;
   string sex = 3;
   int64 age = 4;

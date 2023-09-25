@@ -3777,6 +3777,52 @@
 				]
 			}
 		},
+		"/v1/outpatient/list": {
+			"get": {
+				"operationId": "PatientService_OutpatientList",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListMedicalRecordOutpatientResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取患者门诊病历列表",
+				"tags": [
+					"PatientService"
+				]
+			}
+		},
 		"/v1/over/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "OverExternalTreatmentExecutionPlanService_List",
@@ -3986,6 +4032,64 @@
 				"summary": "通过主键id三方舌面仪算法结果数据",
 				"tags": [
 					"PatientImageService"
+				]
+			}
+		},
+		"/v1/patient/list": {
+			"get": {
+				"operationId": "PatientService_List",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "身份证号",
+						"in": "query",
+						"name": "id_card",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/patientListResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取患者列表",
+				"tags": [
+					"PatientService"
 				]
 			}
 		},
@@ -15788,6 +15892,22 @@
 			},
 			"type": "object"
 		},
+		"patientListResp": {
+			"properties": {
+				"item": {
+					"items": {
+						"$ref": "#/definitions/patientpatient",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"patientPatient": {
 			"properties": {
 				"address": {
@@ -15856,6 +15976,46 @@
 				}
 			},
 			"title": "患者表",
+			"type": "object"
+		},
+		"patientpatient": {
+			"properties": {
+				"Permanent_residence": {
+					"title": "常住地",
+					"type": "string"
+				},
+				"age": {
+					"format": "int64",
+					"type": "string"
+				},
+				"birthday": {
+					"type": "string"
+				},
+				"employment": {
+					"title": "职业",
+					"type": "string"
+				},
+				"health_card": {
+					"title": "医保卡号",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"patient_id": {
+					"type": "string"
+				},
+				"phone": {
+					"type": "string"
+				},
+				"sex": {
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"prescriptionCollectPrescriptionRequest": {
