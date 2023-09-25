@@ -163,6 +163,10 @@ message TMedicalRecordOutpatientObserve {
   string rescueRecords = 61;
   //手术及操作方法
   string operationMethod = 62;
+  //创建时间
+  string createTime = 63;
+  //更新时间
+  string updateTime = 64;
 }
 
 message GetTMedicalRecordOutpatientObserveRequest {

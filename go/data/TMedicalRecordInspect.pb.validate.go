@@ -185,6 +185,10 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 
 	// no validation rules for Description
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordInspectMultiError(errors)
 	}

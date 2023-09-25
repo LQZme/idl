@@ -381,6 +381,10 @@ message TResidentHealthRecordsUserInspect {
   string targetWeight = 170;
   //建议接种疫苗名称代码
   string suggestedVaccinationNameCode = 171;
+  //创建时间
+  string createTime = 172;
+  //更新时间
+  string updateTime = 173;
 }
 
 message GetTResidentHealthRecordsUserInspectRequest {

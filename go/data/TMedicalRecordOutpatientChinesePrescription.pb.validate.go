@@ -135,6 +135,10 @@ func (m *TMedicalRecordOutpatientChinesePrescription) validate(all bool) error {
 
 	// no validation rules for TmcDecoctionPrescription
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientChinesePrescriptionMultiError(errors)
 	}

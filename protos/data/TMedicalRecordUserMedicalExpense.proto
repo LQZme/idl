@@ -59,6 +59,10 @@ message TMedicalRecordUserMedicalExpense {
   double hospitalizationExpenses = 8;
   //个人承担费用金额
   double personalExpenses = 9;
+  //创建时间
+  string createTime = 10;
+  //更新时间
+  string updateTime = 11;
 }
 
 message GetTMedicalRecordUserMedicalExpenseRequest {

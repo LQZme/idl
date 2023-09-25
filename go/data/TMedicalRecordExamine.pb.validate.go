@@ -145,6 +145,10 @@ func (m *TMedicalRecordExamine) validate(all bool) error {
 
 	// no validation rules for ExamineDoctorName
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordExamineMultiError(errors)
 	}

@@ -119,6 +119,10 @@ func (m *TMedicalRecordUserInfo) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return TMedicalRecordUserInfoMultiError(errors)
 	}
