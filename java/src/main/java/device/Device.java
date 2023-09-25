@@ -21959,8 +21959,8 @@ public final class Device {
       "-manage/unbound-list:\001*\022c\n\nBindDevice\022\031." +
       "device.BindDeviceRequest\032\032.device.BindDe" +
       "viceResponse\"\036\202\323\344\223\002\030\"\023/device-manage/bin" +
-      "d:\001*B8\n\006deviceB\006DeviceZ&gitlab.yzygs.com" +
-      "/physician/idl/go/datab\006proto3"
+      "d:\001*B:\n\006deviceB\006DeviceZ(gitlab.yzygs.com" +
+      "/physician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

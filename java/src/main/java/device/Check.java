@@ -9005,9 +9005,9 @@ public final class Check {
       "\022\021\n\taliasName\030\014 \001(\t2}\n\014CheckService\022m\n\016U" +
       "ploadInfrared\022\033.device.InfraredDataReque" +
       "st\032\022.device.InfraredVo\"*\202\323\344\223\002$\"\037/infrare" +
-      "d-check/infrared/upload:\001*B7\n\006deviceB\005Ch" +
-      "eckZ&gitlab.yzygs.com/physician/idl/go/d" +
-      "atab\006proto3"
+      "d-check/infrared/upload:\001*B9\n\006deviceB\005Ch" +
+      "eckZ(gitlab.yzygs.com/physician/idl/go/d" +
+      "eviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
