@@ -70,7 +70,7 @@ message ListPlanAllocationRequest {
   int64 status = 8; // 状态 1启用 -1停用
   string mechanism_code = 9; // 机构code
   string mechanism_name = 10; // 机构名称
-  int64 source = 11; // 来源，1机构 2运营后台
+  int64 source = 11; // 来源，1运营后台 2机构自定义
 }
 
 message ListPlanAllocationResponse {
@@ -85,6 +85,7 @@ message ListPlanRequest {
   int64 type = 4; // 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
   int64 status = 5; // 状态， 1启用 -1停用
   string creator = 6; // 创建人
+  string mechanism_code = 7; // 机构code
 }
 
 message ListPlanResponse {
