@@ -436,6 +436,11 @@
           "type": "string",
           "title": "检查id"
         },
+        "patientId": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者id"
+        },
         "checkStatus": {
           "type": "string",
           "format": "int64",

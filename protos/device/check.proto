@@ -75,20 +75,22 @@ message ClinicCheckQueryDtoRequest {
     string search = 1;
     //检查id
     string checkId = 2;
+    //患者id
+    int64 patientId = 3;
     //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
-    int64 checkStatus = 3;
+    int64 checkStatus = 4;
     //机构code
-    string clinicCode = 4;
+    string clinicCode = 5;
     //检查类别 0.全部  1.红外检查  2.舌面检查
-    int64 checkType = 5;
+    int64 checkType = 6;
     //开始时间  2023-09-11 15:33
-    string startTime = 6;
+    string startTime = 7;
     // 结束时间  2023-09-11 19:33
-    string endTime = 7;
+    string endTime = 8;
     // 当前页
-    int32 current = 8;
+    int32 current = 9;
     // 每页显示条数
-    int32 size = 9;
+    int32 size = 10;
 }
 
 // 设备端红外检查请求参数
