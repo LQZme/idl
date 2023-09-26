@@ -86,9 +86,9 @@ service DeviceService {
   }
 
   // 通过设备编码集合获取设备相应信息
-  rpc QueryDeviceAllInfoBySn(SnCodesQueryDto) returns (DeviceInfoListResponse){
+  rpc QueryDeviceAllInfoBySn(SnCodesQueryRequest) returns (DeviceInfoListResponse){
     option (google.api.http) = {
-      get: "/device-manage/device-all-info"
+      post: "/device-manage/device-all-info"
       body: "*"
     };
   }
@@ -317,9 +317,11 @@ message HeartbeatRequest {
 message HeartbeatResponse {
   bool flag = 1;
 }
-message SnCodesQueryDto {
+
+message SnCodesQueryRequest {
   repeated Sn items = 1;
 }
+
 message Sn {
   // 设备编码
   string sn = 1;
