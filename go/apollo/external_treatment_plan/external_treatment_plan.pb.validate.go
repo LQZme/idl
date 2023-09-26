@@ -703,6 +703,8 @@ func (m *ListPlanRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for Source
+
 	if len(errors) > 0 {
 		return ListPlanRequestMultiError(errors)
 	}
