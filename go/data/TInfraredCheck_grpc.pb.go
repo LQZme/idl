@@ -22,6 +22,9 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type InfraredCheckServiceClient interface {
+	// 查询红外检查影像数据
+	GetTInfraredCheck(ctx context.Context, in *GetTInfraredCheckRequest, opts ...grpc.CallOption) (*ListInfraredCheckResponse, error)
+	// 接收红外检查数据
 	CreateTInfraredCheck(ctx context.Context, in *CreateTInfraredCheckRequest, opts ...grpc.CallOption) (*CreateTInfraredCheckResponse, error)
 }
 
@@ -31,6 +34,15 @@ type infraredCheckServiceClient struct {
 
 func NewInfraredCheckServiceClient(cc grpc.ClientConnInterface) InfraredCheckServiceClient {
 	return &infraredCheckServiceClient{cc}
+}
+
+func (c *infraredCheckServiceClient) GetTInfraredCheck(ctx context.Context, in *GetTInfraredCheckRequest, opts ...grpc.CallOption) (*ListInfraredCheckResponse, error) {
+	out := new(ListInfraredCheckResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredCheckService/GetTInfraredCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
 }
 
 func (c *infraredCheckServiceClient) CreateTInfraredCheck(ctx context.Context, in *CreateTInfraredCheckRequest, opts ...grpc.CallOption) (*CreateTInfraredCheckResponse, error) {
@@ -46,6 +58,9 @@ func (c *infraredCheckServiceClient) CreateTInfraredCheck(ctx context.Context, i
 // All implementations must embed UnimplementedInfraredCheckServiceServer
 // for forward compatibility
 type InfraredCheckServiceServer interface {
+	// 查询红外检查影像数据
+	GetTInfraredCheck(context.Context, *GetTInfraredCheckRequest) (*ListInfraredCheckResponse, error)
+	// 接收红外检查数据
 	CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error)
 	mustEmbedUnimplementedInfraredCheckServiceServer()
 }
@@ -54,6 +69,9 @@ type InfraredCheckServiceServer interface {
 type UnimplementedInfraredCheckServiceServer struct {
 }
 
+func (UnimplementedInfraredCheckServiceServer) GetTInfraredCheck(context.Context, *GetTInfraredCheckRequest) (*ListInfraredCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTInfraredCheck not implemented")
+}
 func (UnimplementedInfraredCheckServiceServer) CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTInfraredCheck not implemented")
 }
@@ -68,6 +86,24 @@ type UnsafeInfraredCheckServiceServer interface {
 
 func RegisterInfraredCheckServiceServer(s grpc.ServiceRegistrar, srv InfraredCheckServiceServer) {
 	s.RegisterService(&InfraredCheckService_ServiceDesc, srv)
+}
+
+func _InfraredCheckService_GetTInfraredCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetTInfraredCheckRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredCheckServiceServer).GetTInfraredCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredCheckService/GetTInfraredCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredCheckServiceServer).GetTInfraredCheck(ctx, req.(*GetTInfraredCheckRequest))
+	}
+	return interceptor(ctx, in, info, handler)
 }
 
 func _InfraredCheckService_CreateTInfraredCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -95,6 +131,10 @@ var InfraredCheckService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "data.medical.InfraredCheckService",
 	HandlerType: (*InfraredCheckServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "GetTInfraredCheck",
+			Handler:    _InfraredCheckService_GetTInfraredCheck_Handler,
+		},
 		{
 			MethodName: "CreateTInfraredCheck",
 			Handler:    _InfraredCheckService_CreateTInfraredCheck_Handler,

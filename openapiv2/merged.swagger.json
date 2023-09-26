@@ -1621,6 +1621,37 @@
 				]
 			}
 		},
+		"/v1/infrared/check/{checkId}": {
+			"get": {
+				"operationId": "InfraredCheckService_GetTInfraredCheck",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "checkId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListInfraredCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询红外检查影像数据",
+				"tags": [
+					"InfraredCheckService"
+				]
+			}
+		},
 		"/v1/medical/institution/info": {
 			"post": {
 				"operationId": "MedicalInstitutionInfoService_CreateTMedicalInstitutionInfo",
@@ -9350,6 +9381,19 @@
 			},
 			"type": "object"
 		},
+		"medicalListInfraredCheckResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalTInfraredCheck",
+						"type": "object"
+					},
+					"title": "list",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalListMedicalInstitutionInfoResponse": {
 			"properties": {
 				"items": {
@@ -10071,6 +10115,62 @@
 				},
 				"updateTime": {
 					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalTInfraredCheck": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"checkType": {
+					"title": "检查类型",
+					"type": "string"
+				},
+				"grayscaleUrl": {
+					"title": "灰度数组文件路径",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id  返回为空",
+					"type": "string"
+				},
+				"imageHeight": {
+					"format": "int64",
+					"title": "图像高度px",
+					"type": "string"
+				},
+				"imageUrl": {
+					"title": "灰度生成图像",
+					"type": "string"
+				},
+				"imageWidth": {
+					"format": "int64",
+					"title": "图像宽度px",
+					"type": "string"
+				},
+				"infraredName": {
+					"title": "检查部位",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"positionName": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"positionType": {
+					"title": "体位类型",
+					"type": "string"
+				},
+				"temperaturesUrl": {
+					"title": "温度数组文件路径",
 					"type": "string"
 				}
 			},

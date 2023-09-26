@@ -18,6 +18,7 @@
   "paths": {
     "/v1/infrared/check": {
       "post": {
+        "summary": "接收红外检查数据",
         "operationId": "InfraredCheckService_CreateTInfraredCheck",
         "responses": {
           "200": {
@@ -41,6 +42,37 @@
             "schema": {
               "$ref": "#/definitions/medicalCreateTInfraredCheckRequest"
             }
+          }
+        ],
+        "tags": [
+          "InfraredCheckService"
+        ]
+      }
+    },
+    "/v1/infrared/check/{checkId}": {
+      "get": {
+        "summary": "查询红外检查影像数据",
+        "operationId": "InfraredCheckService_GetTInfraredCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListInfraredCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [
@@ -240,6 +272,75 @@
         }
       },
       "title": "环境信息"
+    },
+    "medicalListInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTInfraredCheck"
+          },
+          "title": "list"
+        }
+      }
+    },
+    "medicalTInfraredCheck": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id  返回为空"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "infraredName": {
+          "type": "string",
+          "title": "检查部位"
+        },
+        "temperaturesUrl": {
+          "type": "string",
+          "title": "温度数组文件路径"
+        },
+        "grayscaleUrl": {
+          "type": "string",
+          "title": "灰度数组文件路径"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "灰度生成图像"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "positionName": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "checkType": {
+          "type": "string",
+          "title": "检查类型"
+        }
+      }
     },
     "protobufAny": {
       "type": "object",
