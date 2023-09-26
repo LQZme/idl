@@ -870,29 +870,6 @@
         }
       }
     },
-    "external_treatment_planPlanInfo": {
-      "type": "object",
-      "properties": {
-        "plan_name": {
-          "type": "string",
-          "title": "项目名称"
-        },
-        "plan_code": {
-          "type": "string",
-          "title": "项目编码"
-        },
-        "type": {
-          "type": "string",
-          "format": "int64",
-          "title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义"
-        },
-        "duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "时长(分钟)"
-        }
-      }
-    },
     "external_treatment_planPotStep": {
       "type": "object",
       "properties": {
@@ -965,11 +942,11 @@
             "$ref": "#/definitions/external_treatment_planMechanismInfo"
           }
         },
-        "plans": {
+        "plan_ids": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPlanInfo"
+            "type": "string",
+            "format": "int64"
           }
         }
       }
