@@ -76,6 +76,22 @@ service DeviceService {
       body: "*"
     };
   }
+
+  // 设备心跳
+  rpc Heartbeat(HeartbeatRequest) returns(HeartbeatResponse){
+    option (google.api.http) = {
+      post: "/device-manage/heartbeat"
+      body: "*"
+    };
+  }
+
+  // 通过设备编码集合获取设备相应信息
+  rpc QueryDeviceAllInfoBySn(SnCodesQueryDto) returns (DeviceInfoListResponse){
+    option (google.api.http) = {
+      get: "/device-manage/device-all-info"
+      body: "*"
+    };
+  }
 }
 
 // 查询设备信息
@@ -119,14 +135,16 @@ message DeviceInfoListVoResponse {
   string typeStr = 4;
   // 所属机构名称
   string clinicName = 5;
-  // 激活状态
+  // 激活状态-汉字
   string activateStatusStr = 6;
   // 激活日期
   string activateDate = 7;
   // 最后上传时间
   string lastUploadTime = 8;
-  // 设备状态
+  // 设备状态-汉字
   string deviceStatusStr = 9;
+  // 设备状态 1:在线；2:离线;3:停用
+  int32 deviceStatus = 11;
 }
 
 message QueryDeviceCountRequest {
@@ -169,8 +187,10 @@ message DeviceInfoVoResponse {
   string activateDate = 7;
   // 绑定日期
   string bindDate = 8;
-  // 设备状态
+  // 设备状态-汉字
   string deviceStatusStr = 9;
+  // 设备状态 1:在线；2:离线;3:停用
+  int32 deviceStatus = 10;
 }
 
 message QueryDeviceServiceNumRequest {
@@ -281,4 +301,55 @@ message DeviceSnCodes {
 message BindDeviceResponse {
   // 绑定成功与否
   bool flag = 1;
+}
+
+message HeartbeatRequest {
+  // 设备编码
+  string sn = 1;
+  // 软件版本
+  string softwareVersion = 2;
+  // 硬件版本
+  string hardwareVersion = 3;
+  // 门店机构Code
+  string clinicCode = 4;
+}
+
+message HeartbeatResponse {
+  bool flag = 1;
+}
+message SnCodesQueryDto {
+  repeated Sn items = 1;
+}
+message Sn {
+  // 设备编码
+  string sn = 1;
+}
+
+message DeviceInfoListResponse {
+  repeated DeviceInfoResponse items = 1;
+}
+
+message DeviceInfoResponse{
+  // 设备编码
+  string sn = 1;
+  // 软件版本
+  string softwareVersion = 2;
+  // 硬件版本
+  string hardwareVersion = 3;
+  // 门店机构Code
+  string clinicCode = 4;
+  // 机构名称
+  string clinicName = 5;
+  // 设备状态 1:在线；2:离线;3:停用
+  int32 deviceStatus = 6;
+  // 激活日期
+  string activateDate = 7;
+  // 型号
+  string model = 8;
+  // 生产编号
+  string productionNo = 9;
+  // 绑定日期
+  string bindDate = 10;
+  // 设备名称
+  string deviceName = 11;
 }
