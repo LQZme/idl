@@ -88,6 +88,14 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "source",
+            "description": "来源，1运营后台 2机构自定义",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
