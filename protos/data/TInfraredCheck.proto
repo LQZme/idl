@@ -117,7 +117,7 @@ message CreateTInfraredCheckResponse {
   int32 result = 1;
 }
 
-message InfraredCheck {
+message TInfraredCheck {
   //id  返回为空
   int64 id = 1;
   // 患者id
@@ -147,5 +147,5 @@ message InfraredCheck {
 
 message ListInfraredCheckResponse {
   //list
-  repeated InfraredCheck items = 1;
+  repeated TInfraredCheck items = 1;
 }
