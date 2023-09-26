@@ -138,6 +138,72 @@
 				]
 			}
 		},
+		"/device-manage/device-all-info": {
+			"post": {
+				"operationId": "DeviceService_QueryDeviceAllInfoBySn",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceSnCodesQueryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceDeviceInfoListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过设备编码集合获取设备相应信息",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
+		"/device-manage/heartbeat": {
+			"post": {
+				"operationId": "DeviceService_Heartbeat",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceHeartbeatRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceHeartbeatResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "设备心跳",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/info": {
 			"get": {
 				"operationId": "DeviceService_QueryDeviceInfoBySn",
@@ -5507,6 +5573,18 @@
 			},
 			"type": "object"
 		},
+		"deviceDeviceInfoListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceInfoResponse",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"deviceDeviceInfoListVoPageResponse": {
 			"properties": {
 				"current": {
@@ -5612,6 +5690,56 @@
 				}
 			},
 			"title": "查询设备信息",
+			"type": "object"
+		},
+		"deviceDeviceInfoResponse": {
+			"properties": {
+				"activateDate": {
+					"title": "激活日期",
+					"type": "string"
+				},
+				"bindDate": {
+					"title": "绑定日期",
+					"type": "string"
+				},
+				"clinicCode": {
+					"title": "门店机构Code",
+					"type": "string"
+				},
+				"clinicName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"deviceStatus": {
+					"format": "int32",
+					"title": "设备状态 1:在线；2:离线;3:停用",
+					"type": "integer"
+				},
+				"hardwareVersion": {
+					"title": "硬件版本",
+					"type": "string"
+				},
+				"model": {
+					"title": "型号",
+					"type": "string"
+				},
+				"productionNo": {
+					"title": "生产编号",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				},
+				"softwareVersion": {
+					"title": "软件版本",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"deviceDeviceInfoVoResponse": {
@@ -5781,6 +5909,35 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"deviceHeartbeatRequest": {
+			"properties": {
+				"clinicCode": {
+					"title": "门店机构Code",
+					"type": "string"
+				},
+				"hardwareVersion": {
+					"title": "硬件版本",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				},
+				"softwareVersion": {
+					"title": "软件版本",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceHeartbeatResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
 		"deviceInfraredDataRequest": {
 			"properties": {
 				"acquisitionTime": {
@@ -5910,6 +6067,27 @@
 				}
 			},
 			"title": "查询设备信息",
+			"type": "object"
+		},
+		"deviceSn": {
+			"properties": {
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceSnCodesQueryRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceSn",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"deviceUnboundDeviceListRequest": {
