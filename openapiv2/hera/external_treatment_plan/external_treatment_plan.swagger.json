@@ -81,6 +81,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -396,7 +403,7 @@
           },
           {
             "name": "source",
-            "description": "来源，1机构 2运营后台",
+            "description": "来源，1运营后台 2机构自定义",
             "in": "query",
             "required": false,
             "type": "string",
