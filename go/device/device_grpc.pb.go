@@ -40,6 +40,10 @@ type DeviceServiceClient interface {
 	QueryUnboundDeviceList(ctx context.Context, in *UnboundDeviceListRequest, opts ...grpc.CallOption) (*UnboundDeviceListResponse, error)
 	// 绑定并激活设备
 	BindDevice(ctx context.Context, in *BindDeviceRequest, opts ...grpc.CallOption) (*BindDeviceResponse, error)
+	// 设备心跳
+	Heartbeat(ctx context.Context, in *HeartbeatRequest, opts ...grpc.CallOption) (*HeartbeatResponse, error)
+	// 通过设备编码集合获取设备相应信息
+	QueryDeviceAllInfoBySn(ctx context.Context, in *SnCodesQueryRequest, opts ...grpc.CallOption) (*DeviceInfoListResponse, error)
 }
 
 type deviceServiceClient struct {
@@ -131,6 +135,24 @@ func (c *deviceServiceClient) BindDevice(ctx context.Context, in *BindDeviceRequ
 	return out, nil
 }
 
+func (c *deviceServiceClient) Heartbeat(ctx context.Context, in *HeartbeatRequest, opts ...grpc.CallOption) (*HeartbeatResponse, error) {
+	out := new(HeartbeatResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/Heartbeat", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *deviceServiceClient) QueryDeviceAllInfoBySn(ctx context.Context, in *SnCodesQueryRequest, opts ...grpc.CallOption) (*DeviceInfoListResponse, error) {
+	out := new(DeviceInfoListResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/QueryDeviceAllInfoBySn", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DeviceServiceServer is the server API for DeviceService service.
 // All implementations must embed UnimplementedDeviceServiceServer
 // for forward compatibility
@@ -153,6 +175,10 @@ type DeviceServiceServer interface {
 	QueryUnboundDeviceList(context.Context, *UnboundDeviceListRequest) (*UnboundDeviceListResponse, error)
 	// 绑定并激活设备
 	BindDevice(context.Context, *BindDeviceRequest) (*BindDeviceResponse, error)
+	// 设备心跳
+	Heartbeat(context.Context, *HeartbeatRequest) (*HeartbeatResponse, error)
+	// 通过设备编码集合获取设备相应信息
+	QueryDeviceAllInfoBySn(context.Context, *SnCodesQueryRequest) (*DeviceInfoListResponse, error)
 	mustEmbedUnimplementedDeviceServiceServer()
 }
 
@@ -186,6 +212,12 @@ func (UnimplementedDeviceServiceServer) QueryUnboundDeviceList(context.Context, 
 }
 func (UnimplementedDeviceServiceServer) BindDevice(context.Context, *BindDeviceRequest) (*BindDeviceResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method BindDevice not implemented")
+}
+func (UnimplementedDeviceServiceServer) Heartbeat(context.Context, *HeartbeatRequest) (*HeartbeatResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Heartbeat not implemented")
+}
+func (UnimplementedDeviceServiceServer) QueryDeviceAllInfoBySn(context.Context, *SnCodesQueryRequest) (*DeviceInfoListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceAllInfoBySn not implemented")
 }
 func (UnimplementedDeviceServiceServer) mustEmbedUnimplementedDeviceServiceServer() {}
 
@@ -362,6 +394,42 @@ func _DeviceService_BindDevice_Handler(srv interface{}, ctx context.Context, dec
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DeviceService_Heartbeat_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(HeartbeatRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).Heartbeat(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/Heartbeat",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).Heartbeat(ctx, req.(*HeartbeatRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _DeviceService_QueryDeviceAllInfoBySn_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SnCodesQueryRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).QueryDeviceAllInfoBySn(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/QueryDeviceAllInfoBySn",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).QueryDeviceAllInfoBySn(ctx, req.(*SnCodesQueryRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DeviceService_ServiceDesc is the grpc.ServiceDesc for DeviceService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -404,6 +472,14 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "BindDevice",
 			Handler:    _DeviceService_BindDevice_Handler,
+		},
+		{
+			MethodName: "Heartbeat",
+			Handler:    _DeviceService_Heartbeat_Handler,
+		},
+		{
+			MethodName: "QueryDeviceAllInfoBySn",
+			Handler:    _DeviceService_QueryDeviceAllInfoBySn_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

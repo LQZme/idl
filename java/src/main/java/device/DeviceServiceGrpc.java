@@ -297,6 +297,68 @@ public final class DeviceServiceGrpc {
     return getBindDeviceMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Device.HeartbeatRequest,
+      device.Device.HeartbeatResponse> getHeartbeatMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Heartbeat",
+      requestType = device.Device.HeartbeatRequest.class,
+      responseType = device.Device.HeartbeatResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.HeartbeatRequest,
+      device.Device.HeartbeatResponse> getHeartbeatMethod() {
+    io.grpc.MethodDescriptor<device.Device.HeartbeatRequest, device.Device.HeartbeatResponse> getHeartbeatMethod;
+    if ((getHeartbeatMethod = DeviceServiceGrpc.getHeartbeatMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getHeartbeatMethod = DeviceServiceGrpc.getHeartbeatMethod) == null) {
+          DeviceServiceGrpc.getHeartbeatMethod = getHeartbeatMethod =
+              io.grpc.MethodDescriptor.<device.Device.HeartbeatRequest, device.Device.HeartbeatResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Heartbeat"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.HeartbeatRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.HeartbeatResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("Heartbeat"))
+              .build();
+        }
+      }
+    }
+    return getHeartbeatMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.SnCodesQueryRequest,
+      device.Device.DeviceInfoListResponse> getQueryDeviceAllInfoBySnMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceAllInfoBySn",
+      requestType = device.Device.SnCodesQueryRequest.class,
+      responseType = device.Device.DeviceInfoListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.SnCodesQueryRequest,
+      device.Device.DeviceInfoListResponse> getQueryDeviceAllInfoBySnMethod() {
+    io.grpc.MethodDescriptor<device.Device.SnCodesQueryRequest, device.Device.DeviceInfoListResponse> getQueryDeviceAllInfoBySnMethod;
+    if ((getQueryDeviceAllInfoBySnMethod = DeviceServiceGrpc.getQueryDeviceAllInfoBySnMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getQueryDeviceAllInfoBySnMethod = DeviceServiceGrpc.getQueryDeviceAllInfoBySnMethod) == null) {
+          DeviceServiceGrpc.getQueryDeviceAllInfoBySnMethod = getQueryDeviceAllInfoBySnMethod =
+              io.grpc.MethodDescriptor.<device.Device.SnCodesQueryRequest, device.Device.DeviceInfoListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceAllInfoBySn"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.SnCodesQueryRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeviceInfoListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("QueryDeviceAllInfoBySn"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceAllInfoBySnMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -438,6 +500,26 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBindDeviceMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 设备心跳
+     * </pre>
+     */
+    public void heartbeat(device.Device.HeartbeatRequest request,
+        io.grpc.stub.StreamObserver<device.Device.HeartbeatResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getHeartbeatMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过设备编码集合获取设备相应信息
+     * </pre>
+     */
+    public void queryDeviceAllInfoBySn(device.Device.SnCodesQueryRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceInfoListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceAllInfoBySnMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -503,6 +585,20 @@ public final class DeviceServiceGrpc {
                 device.Device.BindDeviceRequest,
                 device.Device.BindDeviceResponse>(
                   this, METHODID_BIND_DEVICE)))
+          .addMethod(
+            getHeartbeatMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.HeartbeatRequest,
+                device.Device.HeartbeatResponse>(
+                  this, METHODID_HEARTBEAT)))
+          .addMethod(
+            getQueryDeviceAllInfoBySnMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.SnCodesQueryRequest,
+                device.Device.DeviceInfoListResponse>(
+                  this, METHODID_QUERY_DEVICE_ALL_INFO_BY_SN)))
           .build();
     }
   }
@@ -622,6 +718,28 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getBindDeviceMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 设备心跳
+     * </pre>
+     */
+    public void heartbeat(device.Device.HeartbeatRequest request,
+        io.grpc.stub.StreamObserver<device.Device.HeartbeatResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getHeartbeatMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过设备编码集合获取设备相应信息
+     * </pre>
+     */
+    public void queryDeviceAllInfoBySn(device.Device.SnCodesQueryRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeviceInfoListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceAllInfoBySnMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -729,6 +847,26 @@ public final class DeviceServiceGrpc {
     public device.Device.BindDeviceResponse bindDevice(device.Device.BindDeviceRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getBindDeviceMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 设备心跳
+     * </pre>
+     */
+    public device.Device.HeartbeatResponse heartbeat(device.Device.HeartbeatRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getHeartbeatMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 通过设备编码集合获取设备相应信息
+     * </pre>
+     */
+    public device.Device.DeviceInfoListResponse queryDeviceAllInfoBySn(device.Device.SnCodesQueryRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceAllInfoBySnMethod(), getCallOptions(), request);
     }
   }
 
@@ -847,6 +985,28 @@ public final class DeviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getBindDeviceMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 设备心跳
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.HeartbeatResponse> heartbeat(
+        device.Device.HeartbeatRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getHeartbeatMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 通过设备编码集合获取设备相应信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeviceInfoListResponse> queryDeviceAllInfoBySn(
+        device.Device.SnCodesQueryRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceAllInfoBySnMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_DEVICE_LIST = 0;
@@ -858,6 +1018,8 @@ public final class DeviceServiceGrpc {
   private static final int METHODID_QUERY_CLINIC_LIST = 6;
   private static final int METHODID_QUERY_UNBOUND_DEVICE_LIST = 7;
   private static final int METHODID_BIND_DEVICE = 8;
+  private static final int METHODID_HEARTBEAT = 9;
+  private static final int METHODID_QUERY_DEVICE_ALL_INFO_BY_SN = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -911,6 +1073,14 @@ public final class DeviceServiceGrpc {
         case METHODID_BIND_DEVICE:
           serviceImpl.bindDevice((device.Device.BindDeviceRequest) request,
               (io.grpc.stub.StreamObserver<device.Device.BindDeviceResponse>) responseObserver);
+          break;
+        case METHODID_HEARTBEAT:
+          serviceImpl.heartbeat((device.Device.HeartbeatRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.HeartbeatResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_DEVICE_ALL_INFO_BY_SN:
+          serviceImpl.queryDeviceAllInfoBySn((device.Device.SnCodesQueryRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeviceInfoListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -982,6 +1152,8 @@ public final class DeviceServiceGrpc {
               .addMethod(getQueryClinicListMethod())
               .addMethod(getQueryUnboundDeviceListMethod())
               .addMethod(getBindDeviceMethod())
+              .addMethod(getHeartbeatMethod())
+              .addMethod(getQueryDeviceAllInfoBySnMethod())
               .build();
         }
       }
