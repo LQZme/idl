@@ -8349,30 +8349,10 @@ public final class InfraredCheck {
 
     /**
      * <pre>
-     * 检查部位
-     * </pre>
-     *
-     * <code>string infraredName = 4;</code>
-     * @return The infraredName.
-     */
-    java.lang.String getInfraredName();
-    /**
-     * <pre>
-     * 检查部位
-     * </pre>
-     *
-     * <code>string infraredName = 4;</code>
-     * @return The bytes for infraredName.
-     */
-    com.google.protobuf.ByteString
-        getInfraredNameBytes();
-
-    /**
-     * <pre>
      *温度数组文件路径
      * </pre>
      *
-     * <code>string temperaturesUrl = 5;</code>
+     * <code>string temperaturesUrl = 4;</code>
      * @return The temperaturesUrl.
      */
     java.lang.String getTemperaturesUrl();
@@ -8381,7 +8361,7 @@ public final class InfraredCheck {
      *温度数组文件路径
      * </pre>
      *
-     * <code>string temperaturesUrl = 5;</code>
+     * <code>string temperaturesUrl = 4;</code>
      * @return The bytes for temperaturesUrl.
      */
     com.google.protobuf.ByteString
@@ -8392,7 +8372,7 @@ public final class InfraredCheck {
      *灰度数组文件路径
      * </pre>
      *
-     * <code>string grayscaleUrl = 6;</code>
+     * <code>string grayscaleUrl = 5;</code>
      * @return The grayscaleUrl.
      */
     java.lang.String getGrayscaleUrl();
@@ -8401,7 +8381,7 @@ public final class InfraredCheck {
      *灰度数组文件路径
      * </pre>
      *
-     * <code>string grayscaleUrl = 6;</code>
+     * <code>string grayscaleUrl = 5;</code>
      * @return The bytes for grayscaleUrl.
      */
     com.google.protobuf.ByteString
@@ -8412,7 +8392,7 @@ public final class InfraredCheck {
      *灰度生成图像
      * </pre>
      *
-     * <code>string imageUrl = 7;</code>
+     * <code>string imageUrl = 6;</code>
      * @return The imageUrl.
      */
     java.lang.String getImageUrl();
@@ -8421,7 +8401,7 @@ public final class InfraredCheck {
      *灰度生成图像
      * </pre>
      *
-     * <code>string imageUrl = 7;</code>
+     * <code>string imageUrl = 6;</code>
      * @return The bytes for imageUrl.
      */
     com.google.protobuf.ByteString
@@ -8432,7 +8412,7 @@ public final class InfraredCheck {
      *图像宽度px
      * </pre>
      *
-     * <code>int64 imageWidth = 8;</code>
+     * <code>int64 imageWidth = 7;</code>
      * @return The imageWidth.
      */
     long getImageWidth();
@@ -8442,7 +8422,7 @@ public final class InfraredCheck {
      *图像高度px
      * </pre>
      *
-     * <code>int64 imageHeight = 9;</code>
+     * <code>int64 imageHeight = 8;</code>
      * @return The imageHeight.
      */
     long getImageHeight();
@@ -8452,7 +8432,7 @@ public final class InfraredCheck {
      *体位类型
      * </pre>
      *
-     * <code>string positionType = 10;</code>
+     * <code>string positionType = 9;</code>
      * @return The positionType.
      */
     java.lang.String getPositionType();
@@ -8461,7 +8441,7 @@ public final class InfraredCheck {
      *体位类型
      * </pre>
      *
-     * <code>string positionType = 10;</code>
+     * <code>string positionType = 9;</code>
      * @return The bytes for positionType.
      */
     com.google.protobuf.ByteString
@@ -8472,7 +8452,7 @@ public final class InfraredCheck {
      *体位名称
      * </pre>
      *
-     * <code>string positionName = 11;</code>
+     * <code>string positionName = 10;</code>
      * @return The positionName.
      */
     java.lang.String getPositionName();
@@ -8481,7 +8461,7 @@ public final class InfraredCheck {
      *体位名称
      * </pre>
      *
-     * <code>string positionName = 11;</code>
+     * <code>string positionName = 10;</code>
      * @return The bytes for positionName.
      */
     com.google.protobuf.ByteString
@@ -8492,7 +8472,7 @@ public final class InfraredCheck {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 12;</code>
+     * <code>string checkType = 11;</code>
      * @return The checkType.
      */
     java.lang.String getCheckType();
@@ -8501,7 +8481,7 @@ public final class InfraredCheck {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 12;</code>
+     * <code>string checkType = 11;</code>
      * @return The bytes for checkType.
      */
     com.google.protobuf.ByteString
@@ -8522,7 +8502,6 @@ public final class InfraredCheck {
     private TInfraredCheck() {
       patientId_ = "";
       checkId_ = "";
-      infraredName_ = "";
       temperaturesUrl_ = "";
       grayscaleUrl_ = "";
       imageUrl_ = "";
@@ -8660,54 +8639,7 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int INFRAREDNAME_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object infraredName_ = "";
-    /**
-     * <pre>
-     * 检查部位
-     * </pre>
-     *
-     * <code>string infraredName = 4;</code>
-     * @return The infraredName.
-     */
-    @java.lang.Override
-    public java.lang.String getInfraredName() {
-      java.lang.Object ref = infraredName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        infraredName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 检查部位
-     * </pre>
-     *
-     * <code>string infraredName = 4;</code>
-     * @return The bytes for infraredName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getInfraredNameBytes() {
-      java.lang.Object ref = infraredName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        infraredName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int TEMPERATURESURL_FIELD_NUMBER = 5;
+    public static final int TEMPERATURESURL_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object temperaturesUrl_ = "";
     /**
@@ -8715,7 +8647,7 @@ public final class InfraredCheck {
      *温度数组文件路径
      * </pre>
      *
-     * <code>string temperaturesUrl = 5;</code>
+     * <code>string temperaturesUrl = 4;</code>
      * @return The temperaturesUrl.
      */
     @java.lang.Override
@@ -8736,7 +8668,7 @@ public final class InfraredCheck {
      *温度数组文件路径
      * </pre>
      *
-     * <code>string temperaturesUrl = 5;</code>
+     * <code>string temperaturesUrl = 4;</code>
      * @return The bytes for temperaturesUrl.
      */
     @java.lang.Override
@@ -8754,7 +8686,7 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int GRAYSCALEURL_FIELD_NUMBER = 6;
+    public static final int GRAYSCALEURL_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object grayscaleUrl_ = "";
     /**
@@ -8762,7 +8694,7 @@ public final class InfraredCheck {
      *灰度数组文件路径
      * </pre>
      *
-     * <code>string grayscaleUrl = 6;</code>
+     * <code>string grayscaleUrl = 5;</code>
      * @return The grayscaleUrl.
      */
     @java.lang.Override
@@ -8783,7 +8715,7 @@ public final class InfraredCheck {
      *灰度数组文件路径
      * </pre>
      *
-     * <code>string grayscaleUrl = 6;</code>
+     * <code>string grayscaleUrl = 5;</code>
      * @return The bytes for grayscaleUrl.
      */
     @java.lang.Override
@@ -8801,7 +8733,7 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int IMAGEURL_FIELD_NUMBER = 7;
+    public static final int IMAGEURL_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object imageUrl_ = "";
     /**
@@ -8809,7 +8741,7 @@ public final class InfraredCheck {
      *灰度生成图像
      * </pre>
      *
-     * <code>string imageUrl = 7;</code>
+     * <code>string imageUrl = 6;</code>
      * @return The imageUrl.
      */
     @java.lang.Override
@@ -8830,7 +8762,7 @@ public final class InfraredCheck {
      *灰度生成图像
      * </pre>
      *
-     * <code>string imageUrl = 7;</code>
+     * <code>string imageUrl = 6;</code>
      * @return The bytes for imageUrl.
      */
     @java.lang.Override
@@ -8848,14 +8780,14 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int IMAGEWIDTH_FIELD_NUMBER = 8;
+    public static final int IMAGEWIDTH_FIELD_NUMBER = 7;
     private long imageWidth_ = 0L;
     /**
      * <pre>
      *图像宽度px
      * </pre>
      *
-     * <code>int64 imageWidth = 8;</code>
+     * <code>int64 imageWidth = 7;</code>
      * @return The imageWidth.
      */
     @java.lang.Override
@@ -8863,14 +8795,14 @@ public final class InfraredCheck {
       return imageWidth_;
     }
 
-    public static final int IMAGEHEIGHT_FIELD_NUMBER = 9;
+    public static final int IMAGEHEIGHT_FIELD_NUMBER = 8;
     private long imageHeight_ = 0L;
     /**
      * <pre>
      *图像高度px
      * </pre>
      *
-     * <code>int64 imageHeight = 9;</code>
+     * <code>int64 imageHeight = 8;</code>
      * @return The imageHeight.
      */
     @java.lang.Override
@@ -8878,7 +8810,7 @@ public final class InfraredCheck {
       return imageHeight_;
     }
 
-    public static final int POSITIONTYPE_FIELD_NUMBER = 10;
+    public static final int POSITIONTYPE_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private volatile java.lang.Object positionType_ = "";
     /**
@@ -8886,7 +8818,7 @@ public final class InfraredCheck {
      *体位类型
      * </pre>
      *
-     * <code>string positionType = 10;</code>
+     * <code>string positionType = 9;</code>
      * @return The positionType.
      */
     @java.lang.Override
@@ -8907,7 +8839,7 @@ public final class InfraredCheck {
      *体位类型
      * </pre>
      *
-     * <code>string positionType = 10;</code>
+     * <code>string positionType = 9;</code>
      * @return The bytes for positionType.
      */
     @java.lang.Override
@@ -8925,7 +8857,7 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int POSITIONNAME_FIELD_NUMBER = 11;
+    public static final int POSITIONNAME_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object positionName_ = "";
     /**
@@ -8933,7 +8865,7 @@ public final class InfraredCheck {
      *体位名称
      * </pre>
      *
-     * <code>string positionName = 11;</code>
+     * <code>string positionName = 10;</code>
      * @return The positionName.
      */
     @java.lang.Override
@@ -8954,7 +8886,7 @@ public final class InfraredCheck {
      *体位名称
      * </pre>
      *
-     * <code>string positionName = 11;</code>
+     * <code>string positionName = 10;</code>
      * @return The bytes for positionName.
      */
     @java.lang.Override
@@ -8972,7 +8904,7 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int CHECKTYPE_FIELD_NUMBER = 12;
+    public static final int CHECKTYPE_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkType_ = "";
     /**
@@ -8980,7 +8912,7 @@ public final class InfraredCheck {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 12;</code>
+     * <code>string checkType = 11;</code>
      * @return The checkType.
      */
     @java.lang.Override
@@ -9001,7 +8933,7 @@ public final class InfraredCheck {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 12;</code>
+     * <code>string checkType = 11;</code>
      * @return The bytes for checkType.
      */
     @java.lang.Override
@@ -9042,32 +8974,29 @@ public final class InfraredCheck {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(infraredName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, infraredName_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temperaturesUrl_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, temperaturesUrl_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, temperaturesUrl_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(grayscaleUrl_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, grayscaleUrl_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, grayscaleUrl_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageUrl_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, imageUrl_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, imageUrl_);
       }
       if (imageWidth_ != 0L) {
-        output.writeInt64(8, imageWidth_);
+        output.writeInt64(7, imageWidth_);
       }
       if (imageHeight_ != 0L) {
-        output.writeInt64(9, imageHeight_);
+        output.writeInt64(8, imageHeight_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, positionType_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, positionType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, positionName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, positionName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, checkType_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, checkType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9088,34 +9017,31 @@ public final class InfraredCheck {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(infraredName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, infraredName_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temperaturesUrl_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, temperaturesUrl_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, temperaturesUrl_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(grayscaleUrl_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, grayscaleUrl_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, grayscaleUrl_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageUrl_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, imageUrl_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, imageUrl_);
       }
       if (imageWidth_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, imageWidth_);
+          .computeInt64Size(7, imageWidth_);
       }
       if (imageHeight_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(9, imageHeight_);
+          .computeInt64Size(8, imageHeight_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, positionType_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, positionType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, positionName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, positionName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, checkType_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, checkType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9138,8 +9064,6 @@ public final class InfraredCheck {
           .equals(other.getPatientId())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
-      if (!getInfraredName()
-          .equals(other.getInfraredName())) return false;
       if (!getTemperaturesUrl()
           .equals(other.getTemperaturesUrl())) return false;
       if (!getGrayscaleUrl()
@@ -9174,8 +9098,6 @@ public final class InfraredCheck {
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
-      hash = (37 * hash) + INFRAREDNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getInfraredName().hashCode();
       hash = (37 * hash) + TEMPERATURESURL_FIELD_NUMBER;
       hash = (53 * hash) + getTemperaturesUrl().hashCode();
       hash = (37 * hash) + GRAYSCALEURL_FIELD_NUMBER;
@@ -9328,7 +9250,6 @@ public final class InfraredCheck {
         id_ = 0L;
         patientId_ = "";
         checkId_ = "";
-        infraredName_ = "";
         temperaturesUrl_ = "";
         grayscaleUrl_ = "";
         imageUrl_ = "";
@@ -9380,30 +9301,27 @@ public final class InfraredCheck {
           result.checkId_ = checkId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.infraredName_ = infraredName_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.temperaturesUrl_ = temperaturesUrl_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.grayscaleUrl_ = grayscaleUrl_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.imageUrl_ = imageUrl_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.imageWidth_ = imageWidth_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.imageHeight_ = imageHeight_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.positionType_ = positionType_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.positionName_ = positionName_;
         }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.checkType_ = checkType_;
         }
       }
@@ -9465,24 +9383,19 @@ public final class InfraredCheck {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getInfraredName().isEmpty()) {
-          infraredName_ = other.infraredName_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
         if (!other.getTemperaturesUrl().isEmpty()) {
           temperaturesUrl_ = other.temperaturesUrl_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getGrayscaleUrl().isEmpty()) {
           grayscaleUrl_ = other.grayscaleUrl_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getImageUrl().isEmpty()) {
           imageUrl_ = other.imageUrl_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (other.getImageWidth() != 0L) {
@@ -9493,17 +9406,17 @@ public final class InfraredCheck {
         }
         if (!other.getPositionType().isEmpty()) {
           positionType_ = other.positionType_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getPositionName().isEmpty()) {
           positionName_ = other.positionName_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getCheckType().isEmpty()) {
           checkType_ = other.checkType_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -9548,50 +9461,45 @@ public final class InfraredCheck {
                 break;
               } // case 26
               case 34: {
-                infraredName_ = input.readStringRequireUtf8();
+                temperaturesUrl_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
-                temperaturesUrl_ = input.readStringRequireUtf8();
+                grayscaleUrl_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 50: {
-                grayscaleUrl_ = input.readStringRequireUtf8();
+                imageUrl_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
-              case 58: {
-                imageUrl_ = input.readStringRequireUtf8();
+              case 56: {
+                imageWidth_ = input.readInt64();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 58
+              } // case 56
               case 64: {
-                imageWidth_ = input.readInt64();
+                imageHeight_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
-              case 72: {
-                imageHeight_ = input.readInt64();
+              case 74: {
+                positionType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 72
+              } // case 74
               case 82: {
-                positionType_ = input.readStringRequireUtf8();
+                positionName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
               case 90: {
-                positionName_ = input.readStringRequireUtf8();
+                checkType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
-              case 98: {
-                checkType_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9837,105 +9745,13 @@ public final class InfraredCheck {
         return this;
       }
 
-      private java.lang.Object infraredName_ = "";
-      /**
-       * <pre>
-       * 检查部位
-       * </pre>
-       *
-       * <code>string infraredName = 4;</code>
-       * @return The infraredName.
-       */
-      public java.lang.String getInfraredName() {
-        java.lang.Object ref = infraredName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          infraredName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 检查部位
-       * </pre>
-       *
-       * <code>string infraredName = 4;</code>
-       * @return The bytes for infraredName.
-       */
-      public com.google.protobuf.ByteString
-          getInfraredNameBytes() {
-        java.lang.Object ref = infraredName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          infraredName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 检查部位
-       * </pre>
-       *
-       * <code>string infraredName = 4;</code>
-       * @param value The infraredName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInfraredName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        infraredName_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查部位
-       * </pre>
-       *
-       * <code>string infraredName = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInfraredName() {
-        infraredName_ = getDefaultInstance().getInfraredName();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查部位
-       * </pre>
-       *
-       * <code>string infraredName = 4;</code>
-       * @param value The bytes for infraredName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInfraredNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        infraredName_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object temperaturesUrl_ = "";
       /**
        * <pre>
        *温度数组文件路径
        * </pre>
        *
-       * <code>string temperaturesUrl = 5;</code>
+       * <code>string temperaturesUrl = 4;</code>
        * @return The temperaturesUrl.
        */
       public java.lang.String getTemperaturesUrl() {
@@ -9955,7 +9771,7 @@ public final class InfraredCheck {
        *温度数组文件路径
        * </pre>
        *
-       * <code>string temperaturesUrl = 5;</code>
+       * <code>string temperaturesUrl = 4;</code>
        * @return The bytes for temperaturesUrl.
        */
       public com.google.protobuf.ByteString
@@ -9976,7 +9792,7 @@ public final class InfraredCheck {
        *温度数组文件路径
        * </pre>
        *
-       * <code>string temperaturesUrl = 5;</code>
+       * <code>string temperaturesUrl = 4;</code>
        * @param value The temperaturesUrl to set.
        * @return This builder for chaining.
        */
@@ -9984,7 +9800,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         temperaturesUrl_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -9993,12 +9809,12 @@ public final class InfraredCheck {
        *温度数组文件路径
        * </pre>
        *
-       * <code>string temperaturesUrl = 5;</code>
+       * <code>string temperaturesUrl = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemperaturesUrl() {
         temperaturesUrl_ = getDefaultInstance().getTemperaturesUrl();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -10007,7 +9823,7 @@ public final class InfraredCheck {
        *温度数组文件路径
        * </pre>
        *
-       * <code>string temperaturesUrl = 5;</code>
+       * <code>string temperaturesUrl = 4;</code>
        * @param value The bytes for temperaturesUrl to set.
        * @return This builder for chaining.
        */
@@ -10016,7 +9832,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         temperaturesUrl_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -10027,7 +9843,7 @@ public final class InfraredCheck {
        *灰度数组文件路径
        * </pre>
        *
-       * <code>string grayscaleUrl = 6;</code>
+       * <code>string grayscaleUrl = 5;</code>
        * @return The grayscaleUrl.
        */
       public java.lang.String getGrayscaleUrl() {
@@ -10047,7 +9863,7 @@ public final class InfraredCheck {
        *灰度数组文件路径
        * </pre>
        *
-       * <code>string grayscaleUrl = 6;</code>
+       * <code>string grayscaleUrl = 5;</code>
        * @return The bytes for grayscaleUrl.
        */
       public com.google.protobuf.ByteString
@@ -10068,7 +9884,7 @@ public final class InfraredCheck {
        *灰度数组文件路径
        * </pre>
        *
-       * <code>string grayscaleUrl = 6;</code>
+       * <code>string grayscaleUrl = 5;</code>
        * @param value The grayscaleUrl to set.
        * @return This builder for chaining.
        */
@@ -10076,7 +9892,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         grayscaleUrl_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -10085,12 +9901,12 @@ public final class InfraredCheck {
        *灰度数组文件路径
        * </pre>
        *
-       * <code>string grayscaleUrl = 6;</code>
+       * <code>string grayscaleUrl = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearGrayscaleUrl() {
         grayscaleUrl_ = getDefaultInstance().getGrayscaleUrl();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -10099,7 +9915,7 @@ public final class InfraredCheck {
        *灰度数组文件路径
        * </pre>
        *
-       * <code>string grayscaleUrl = 6;</code>
+       * <code>string grayscaleUrl = 5;</code>
        * @param value The bytes for grayscaleUrl to set.
        * @return This builder for chaining.
        */
@@ -10108,7 +9924,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         grayscaleUrl_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -10119,7 +9935,7 @@ public final class InfraredCheck {
        *灰度生成图像
        * </pre>
        *
-       * <code>string imageUrl = 7;</code>
+       * <code>string imageUrl = 6;</code>
        * @return The imageUrl.
        */
       public java.lang.String getImageUrl() {
@@ -10139,7 +9955,7 @@ public final class InfraredCheck {
        *灰度生成图像
        * </pre>
        *
-       * <code>string imageUrl = 7;</code>
+       * <code>string imageUrl = 6;</code>
        * @return The bytes for imageUrl.
        */
       public com.google.protobuf.ByteString
@@ -10160,7 +9976,7 @@ public final class InfraredCheck {
        *灰度生成图像
        * </pre>
        *
-       * <code>string imageUrl = 7;</code>
+       * <code>string imageUrl = 6;</code>
        * @param value The imageUrl to set.
        * @return This builder for chaining.
        */
@@ -10168,7 +9984,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         imageUrl_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -10177,12 +9993,12 @@ public final class InfraredCheck {
        *灰度生成图像
        * </pre>
        *
-       * <code>string imageUrl = 7;</code>
+       * <code>string imageUrl = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearImageUrl() {
         imageUrl_ = getDefaultInstance().getImageUrl();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -10191,7 +10007,7 @@ public final class InfraredCheck {
        *灰度生成图像
        * </pre>
        *
-       * <code>string imageUrl = 7;</code>
+       * <code>string imageUrl = 6;</code>
        * @param value The bytes for imageUrl to set.
        * @return This builder for chaining.
        */
@@ -10200,7 +10016,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         imageUrl_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -10211,7 +10027,7 @@ public final class InfraredCheck {
        *图像宽度px
        * </pre>
        *
-       * <code>int64 imageWidth = 8;</code>
+       * <code>int64 imageWidth = 7;</code>
        * @return The imageWidth.
        */
       @java.lang.Override
@@ -10223,14 +10039,14 @@ public final class InfraredCheck {
        *图像宽度px
        * </pre>
        *
-       * <code>int64 imageWidth = 8;</code>
+       * <code>int64 imageWidth = 7;</code>
        * @param value The imageWidth to set.
        * @return This builder for chaining.
        */
       public Builder setImageWidth(long value) {
 
         imageWidth_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -10239,11 +10055,11 @@ public final class InfraredCheck {
        *图像宽度px
        * </pre>
        *
-       * <code>int64 imageWidth = 8;</code>
+       * <code>int64 imageWidth = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearImageWidth() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         imageWidth_ = 0L;
         onChanged();
         return this;
@@ -10255,7 +10071,7 @@ public final class InfraredCheck {
        *图像高度px
        * </pre>
        *
-       * <code>int64 imageHeight = 9;</code>
+       * <code>int64 imageHeight = 8;</code>
        * @return The imageHeight.
        */
       @java.lang.Override
@@ -10267,14 +10083,14 @@ public final class InfraredCheck {
        *图像高度px
        * </pre>
        *
-       * <code>int64 imageHeight = 9;</code>
+       * <code>int64 imageHeight = 8;</code>
        * @param value The imageHeight to set.
        * @return This builder for chaining.
        */
       public Builder setImageHeight(long value) {
 
         imageHeight_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -10283,11 +10099,11 @@ public final class InfraredCheck {
        *图像高度px
        * </pre>
        *
-       * <code>int64 imageHeight = 9;</code>
+       * <code>int64 imageHeight = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearImageHeight() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000080);
         imageHeight_ = 0L;
         onChanged();
         return this;
@@ -10299,7 +10115,7 @@ public final class InfraredCheck {
        *体位类型
        * </pre>
        *
-       * <code>string positionType = 10;</code>
+       * <code>string positionType = 9;</code>
        * @return The positionType.
        */
       public java.lang.String getPositionType() {
@@ -10319,7 +10135,7 @@ public final class InfraredCheck {
        *体位类型
        * </pre>
        *
-       * <code>string positionType = 10;</code>
+       * <code>string positionType = 9;</code>
        * @return The bytes for positionType.
        */
       public com.google.protobuf.ByteString
@@ -10340,7 +10156,7 @@ public final class InfraredCheck {
        *体位类型
        * </pre>
        *
-       * <code>string positionType = 10;</code>
+       * <code>string positionType = 9;</code>
        * @param value The positionType to set.
        * @return This builder for chaining.
        */
@@ -10348,7 +10164,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         positionType_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -10357,12 +10173,12 @@ public final class InfraredCheck {
        *体位类型
        * </pre>
        *
-       * <code>string positionType = 10;</code>
+       * <code>string positionType = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearPositionType() {
         positionType_ = getDefaultInstance().getPositionType();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -10371,7 +10187,7 @@ public final class InfraredCheck {
        *体位类型
        * </pre>
        *
-       * <code>string positionType = 10;</code>
+       * <code>string positionType = 9;</code>
        * @param value The bytes for positionType to set.
        * @return This builder for chaining.
        */
@@ -10380,7 +10196,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         positionType_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -10391,7 +10207,7 @@ public final class InfraredCheck {
        *体位名称
        * </pre>
        *
-       * <code>string positionName = 11;</code>
+       * <code>string positionName = 10;</code>
        * @return The positionName.
        */
       public java.lang.String getPositionName() {
@@ -10411,7 +10227,7 @@ public final class InfraredCheck {
        *体位名称
        * </pre>
        *
-       * <code>string positionName = 11;</code>
+       * <code>string positionName = 10;</code>
        * @return The bytes for positionName.
        */
       public com.google.protobuf.ByteString
@@ -10432,7 +10248,7 @@ public final class InfraredCheck {
        *体位名称
        * </pre>
        *
-       * <code>string positionName = 11;</code>
+       * <code>string positionName = 10;</code>
        * @param value The positionName to set.
        * @return This builder for chaining.
        */
@@ -10440,7 +10256,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         positionName_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10449,12 +10265,12 @@ public final class InfraredCheck {
        *体位名称
        * </pre>
        *
-       * <code>string positionName = 11;</code>
+       * <code>string positionName = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearPositionName() {
         positionName_ = getDefaultInstance().getPositionName();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -10463,7 +10279,7 @@ public final class InfraredCheck {
        *体位名称
        * </pre>
        *
-       * <code>string positionName = 11;</code>
+       * <code>string positionName = 10;</code>
        * @param value The bytes for positionName to set.
        * @return This builder for chaining.
        */
@@ -10472,7 +10288,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         positionName_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10483,7 +10299,7 @@ public final class InfraredCheck {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 12;</code>
+       * <code>string checkType = 11;</code>
        * @return The checkType.
        */
       public java.lang.String getCheckType() {
@@ -10503,7 +10319,7 @@ public final class InfraredCheck {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 12;</code>
+       * <code>string checkType = 11;</code>
        * @return The bytes for checkType.
        */
       public com.google.protobuf.ByteString
@@ -10524,7 +10340,7 @@ public final class InfraredCheck {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 12;</code>
+       * <code>string checkType = 11;</code>
        * @param value The checkType to set.
        * @return This builder for chaining.
        */
@@ -10532,7 +10348,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkType_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -10541,12 +10357,12 @@ public final class InfraredCheck {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 12;</code>
+       * <code>string checkType = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckType() {
         checkType_ = getDefaultInstance().getCheckType();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -10555,7 +10371,7 @@ public final class InfraredCheck {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 12;</code>
+       * <code>string checkType = 11;</code>
        * @param value The bytes for checkType to set.
        * @return This builder for chaining.
        */
@@ -10564,7 +10380,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkType_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -11595,25 +11411,24 @@ public final class InfraredCheck {
       "\030\r \001(\003\022\027\n\017applicationTime\030\016 \001(\t\022\021\n\tcheck" +
       "Time\030\017 \001(\t\022\021\n\taliasCode\030\020 \001(\t\022\021\n\taliasNa" +
       "me\030\021 \001(\t\".\n\034CreateTInfraredCheckResponse" +
-      "\022\016\n\006result\030\001 \001(\005\"\377\001\n\016TInfraredCheck\022\n\n\002i" +
+      "\022\016\n\006result\030\001 \001(\005\"\351\001\n\016TInfraredCheck\022\n\n\002i" +
       "d\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\017\n\007checkId\030\003 " +
-      "\001(\t\022\024\n\014infraredName\030\004 \001(\t\022\027\n\017temperature" +
-      "sUrl\030\005 \001(\t\022\024\n\014grayscaleUrl\030\006 \001(\t\022\020\n\010imag" +
-      "eUrl\030\007 \001(\t\022\022\n\nimageWidth\030\010 \001(\003\022\023\n\013imageH" +
-      "eight\030\t \001(\003\022\024\n\014positionType\030\n \001(\t\022\024\n\014pos" +
-      "itionName\030\013 \001(\t\022\021\n\tcheckType\030\014 \001(\t\"H\n\031Li" +
-      "stInfraredCheckResponse\022+\n\005items\030\001 \003(\0132\034" +
-      ".data.medical.TInfraredCheck2\262\002\n\024Infrare" +
-      "dCheckService\022\212\001\n\021GetTInfraredCheck\022&.da" +
-      "ta.medical.GetTInfraredCheckRequest\032\'.da" +
-      "ta.medical.ListInfraredCheckResponse\"$\202\323" +
-      "\344\223\002\036\022\034/v1/infrared/check/{checkId}\022\214\001\n\024C" +
-      "reateTInfraredCheck\022).data.medical.Creat" +
-      "eTInfraredCheckRequest\032*.data.medical.Cr" +
-      "eateTInfraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/" +
-      "infrared/check:\001*BE\n\014data.medicalB\rInfra" +
-      "redCheckZ&gitlab.yzygs.com/physician/idl" +
-      "/go/datab\006proto3"
+      "\001(\t\022\027\n\017temperaturesUrl\030\004 \001(\t\022\024\n\014grayscal" +
+      "eUrl\030\005 \001(\t\022\020\n\010imageUrl\030\006 \001(\t\022\022\n\nimageWid" +
+      "th\030\007 \001(\003\022\023\n\013imageHeight\030\010 \001(\003\022\024\n\014positio" +
+      "nType\030\t \001(\t\022\024\n\014positionName\030\n \001(\t\022\021\n\tche" +
+      "ckType\030\013 \001(\t\"H\n\031ListInfraredCheckRespons" +
+      "e\022+\n\005items\030\001 \003(\0132\034.data.medical.TInfrare" +
+      "dCheck2\262\002\n\024InfraredCheckService\022\212\001\n\021GetT" +
+      "InfraredCheck\022&.data.medical.GetTInfrare" +
+      "dCheckRequest\032\'.data.medical.ListInfrare" +
+      "dCheckResponse\"$\202\323\344\223\002\036\022\034/v1/infrared/che" +
+      "ck/{checkId}\022\214\001\n\024CreateTInfraredCheck\022)." +
+      "data.medical.CreateTInfraredCheckRequest" +
+      "\032*.data.medical.CreateTInfraredCheckResp" +
+      "onse\"\035\202\323\344\223\002\027\"\022/v1/infrared/check:\001*BE\n\014d" +
+      "ata.medicalB\rInfraredCheckZ&gitlab.yzygs" +
+      ".com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11655,7 +11470,7 @@ public final class InfraredCheck {
     internal_static_data_medical_TInfraredCheck_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TInfraredCheck_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "CheckId", "InfraredName", "TemperaturesUrl", "GrayscaleUrl", "ImageUrl", "ImageWidth", "ImageHeight", "PositionType", "PositionName", "CheckType", });
+        new java.lang.String[] { "Id", "PatientId", "CheckId", "TemperaturesUrl", "GrayscaleUrl", "ImageUrl", "ImageWidth", "ImageHeight", "PositionType", "PositionName", "CheckType", });
     internal_static_data_medical_ListInfraredCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_ListInfraredCheckResponse_fieldAccessorTable = new

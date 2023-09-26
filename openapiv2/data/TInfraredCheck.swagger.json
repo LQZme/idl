@@ -302,10 +302,6 @@
           "type": "string",
           "title": "检查id"
         },
-        "infraredName": {
-          "type": "string",
-          "title": "检查部位"
-        },
         "temperaturesUrl": {
           "type": "string",
           "title": "温度数组文件路径"

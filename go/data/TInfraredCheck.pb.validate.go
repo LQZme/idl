@@ -710,8 +710,6 @@ func (m *TInfraredCheck) validate(all bool) error {
 
 	// no validation rules for CheckId
 
-	// no validation rules for InfraredName
-
 	// no validation rules for TemperaturesUrl
 
 	// no validation rules for GrayscaleUrl
