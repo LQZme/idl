@@ -124,24 +124,22 @@ message TInfraredCheck {
   string patientId = 2;
   // 检查id
   string checkId = 3;
-  // 检查部位
-  string infraredName = 4;
   //温度数组文件路径
-  string temperaturesUrl = 5;
+  string temperaturesUrl = 4;
   //灰度数组文件路径
-  string grayscaleUrl = 6;
+  string grayscaleUrl = 5;
   //灰度生成图像
-  string imageUrl = 7;
+  string imageUrl = 6;
   //图像宽度px
-  int64 imageWidth = 8;
+  int64 imageWidth = 7;
   //图像高度px
-  int64 imageHeight = 9;
+  int64 imageHeight = 8 ;
   //体位类型
-  string positionType = 10;
+  string positionType = 9;
   //体位名称
-  string positionName = 11;
+  string positionName = 10;
   // 检查类型
-  string checkType = 12;
+  string checkType = 11;
 }
 
 
