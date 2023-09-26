@@ -8,8 +8,13 @@ option java_outer_classname = "InfraredCheck";
 import "google/api/annotations.proto";
 
 service InfraredCheckService {
-
-  //
+  // 查询红外检查影像数据
+  rpc GetTInfraredCheck(GetTInfraredCheckRequest) returns (ListInfraredCheckResponse) {
+    option (google.api.http) = {
+      get: "/v1/infrared/check/{checkId}"
+    };
+  };
+  // 接收红外检查数据
   rpc CreateTInfraredCheck(CreateTInfraredCheckRequest) returns (CreateTInfraredCheckResponse) {
     option (google.api.http) = {
       post: "/v1/infrared/check"
@@ -110,4 +115,37 @@ message CheckRecordVo {
 message CreateTInfraredCheckResponse {
   //添加结果
   int32 result = 1;
+}
+
+message InfraredCheck {
+  //id  返回为空
+  int64 id = 1;
+  // 患者id
+  string patientId = 2;
+  // 检查id
+  string checkId = 3;
+  // 检查部位
+  string infraredName = 4;
+  //温度数组文件路径
+  string temperaturesUrl = 5;
+  //灰度数组文件路径
+  string grayscaleUrl = 6;
+  //灰度生成图像
+  string imageUrl = 7;
+  //图像宽度px
+  int64 imageWidth = 8;
+  //图像高度px
+  int64 imageHeight = 9;
+  //体位类型
+  string positionType = 10;
+  //体位名称
+  string positionName = 11;
+  // 检查类型
+  string checkType = 12;
+}
+
+
+message ListInfraredCheckResponse {
+  //list
+  repeated InfraredCheck items = 1;
 }
