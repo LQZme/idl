@@ -86,6 +86,7 @@ message ListPlanRequest {
   int64 status = 5; // 状态， 1启用 -1停用
   string creator = 6; // 创建人
   string mechanism_code = 7; // 机构code
+  int64 source = 8; // 来源，1运营后台 2机构自定义
 }
 
 message ListPlanResponse {
