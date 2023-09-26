@@ -60,10 +60,20 @@ public final class Check {
 
     /**
      * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>int64 patientId = 3;</code>
+     * @return The patientId.
+     */
+    long getPatientId();
+
+    /**
+     * <pre>
      *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
      * </pre>
      *
-     * <code>int64 checkStatus = 3;</code>
+     * <code>int64 checkStatus = 4;</code>
      * @return The checkStatus.
      */
     long getCheckStatus();
@@ -73,7 +83,7 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>string clinicCode = 5;</code>
      * @return The clinicCode.
      */
     java.lang.String getClinicCode();
@@ -82,7 +92,7 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>string clinicCode = 5;</code>
      * @return The bytes for clinicCode.
      */
     com.google.protobuf.ByteString
@@ -93,7 +103,7 @@ public final class Check {
      *检查类别 0.全部  1.红外检查  2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 5;</code>
+     * <code>int64 checkType = 6;</code>
      * @return The checkType.
      */
     long getCheckType();
@@ -103,7 +113,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>string startTime = 7;</code>
      * @return The startTime.
      */
     java.lang.String getStartTime();
@@ -112,7 +122,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>string startTime = 7;</code>
      * @return The bytes for startTime.
      */
     com.google.protobuf.ByteString
@@ -123,7 +133,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>string endTime = 8;</code>
      * @return The endTime.
      */
     java.lang.String getEndTime();
@@ -132,7 +142,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>string endTime = 8;</code>
      * @return The bytes for endTime.
      */
     com.google.protobuf.ByteString
@@ -143,7 +153,7 @@ public final class Check {
      * 当前页
      * </pre>
      *
-     * <code>int32 current = 8;</code>
+     * <code>int32 current = 9;</code>
      * @return The current.
      */
     int getCurrent();
@@ -153,7 +163,7 @@ public final class Check {
      * 每页显示条数
      * </pre>
      *
-     * <code>int32 size = 9;</code>
+     * <code>int32 size = 10;</code>
      * @return The size.
      */
     int getSize();
@@ -296,14 +306,29 @@ public final class Check {
       }
     }
 
-    public static final int CHECKSTATUS_FIELD_NUMBER = 3;
+    public static final int PATIENTID_FIELD_NUMBER = 3;
+    private long patientId_ = 0L;
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>int64 patientId = 3;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public long getPatientId() {
+      return patientId_;
+    }
+
+    public static final int CHECKSTATUS_FIELD_NUMBER = 4;
     private long checkStatus_ = 0L;
     /**
      * <pre>
      *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
      * </pre>
      *
-     * <code>int64 checkStatus = 3;</code>
+     * <code>int64 checkStatus = 4;</code>
      * @return The checkStatus.
      */
     @java.lang.Override
@@ -311,7 +336,7 @@ public final class Check {
       return checkStatus_;
     }
 
-    public static final int CLINICCODE_FIELD_NUMBER = 4;
+    public static final int CLINICCODE_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object clinicCode_ = "";
     /**
@@ -319,7 +344,7 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>string clinicCode = 5;</code>
      * @return The clinicCode.
      */
     @java.lang.Override
@@ -340,7 +365,7 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>string clinicCode = 5;</code>
      * @return The bytes for clinicCode.
      */
     @java.lang.Override
@@ -358,14 +383,14 @@ public final class Check {
       }
     }
 
-    public static final int CHECKTYPE_FIELD_NUMBER = 5;
+    public static final int CHECKTYPE_FIELD_NUMBER = 6;
     private long checkType_ = 0L;
     /**
      * <pre>
      *检查类别 0.全部  1.红外检查  2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 5;</code>
+     * <code>int64 checkType = 6;</code>
      * @return The checkType.
      */
     @java.lang.Override
@@ -373,7 +398,7 @@ public final class Check {
       return checkType_;
     }
 
-    public static final int STARTTIME_FIELD_NUMBER = 6;
+    public static final int STARTTIME_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object startTime_ = "";
     /**
@@ -381,7 +406,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>string startTime = 7;</code>
      * @return The startTime.
      */
     @java.lang.Override
@@ -402,7 +427,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>string startTime = 7;</code>
      * @return The bytes for startTime.
      */
     @java.lang.Override
@@ -420,7 +445,7 @@ public final class Check {
       }
     }
 
-    public static final int ENDTIME_FIELD_NUMBER = 7;
+    public static final int ENDTIME_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object endTime_ = "";
     /**
@@ -428,7 +453,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>string endTime = 8;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -449,7 +474,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>string endTime = 8;</code>
      * @return The bytes for endTime.
      */
     @java.lang.Override
@@ -467,14 +492,14 @@ public final class Check {
       }
     }
 
-    public static final int CURRENT_FIELD_NUMBER = 8;
+    public static final int CURRENT_FIELD_NUMBER = 9;
     private int current_ = 0;
     /**
      * <pre>
      * 当前页
      * </pre>
      *
-     * <code>int32 current = 8;</code>
+     * <code>int32 current = 9;</code>
      * @return The current.
      */
     @java.lang.Override
@@ -482,14 +507,14 @@ public final class Check {
       return current_;
     }
 
-    public static final int SIZE_FIELD_NUMBER = 9;
+    public static final int SIZE_FIELD_NUMBER = 10;
     private int size_ = 0;
     /**
      * <pre>
      * 每页显示条数
      * </pre>
      *
-     * <code>int32 size = 9;</code>
+     * <code>int32 size = 10;</code>
      * @return The size.
      */
     @java.lang.Override
@@ -517,26 +542,29 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
       }
+      if (patientId_ != 0L) {
+        output.writeInt64(3, patientId_);
+      }
       if (checkStatus_ != 0L) {
-        output.writeInt64(3, checkStatus_);
+        output.writeInt64(4, checkStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, clinicCode_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, clinicCode_);
       }
       if (checkType_ != 0L) {
-        output.writeInt64(5, checkType_);
+        output.writeInt64(6, checkType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, startTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, startTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, endTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, endTime_);
       }
       if (current_ != 0) {
-        output.writeInt32(8, current_);
+        output.writeInt32(9, current_);
       }
       if (size_ != 0) {
-        output.writeInt32(9, size_);
+        output.writeInt32(10, size_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -553,30 +581,34 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
       }
+      if (patientId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, patientId_);
+      }
       if (checkStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, checkStatus_);
+          .computeInt64Size(4, checkStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, clinicCode_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, clinicCode_);
       }
       if (checkType_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, checkType_);
+          .computeInt64Size(6, checkType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, startTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, startTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, endTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, endTime_);
       }
       if (current_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, current_);
+          .computeInt32Size(9, current_);
       }
       if (size_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, size_);
+          .computeInt32Size(10, size_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -597,6 +629,8 @@ public final class Check {
           .equals(other.getSearch())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
+      if (getPatientId()
+          != other.getPatientId()) return false;
       if (getCheckStatus()
           != other.getCheckStatus()) return false;
       if (!getClinicCode()
@@ -626,6 +660,9 @@ public final class Check {
       hash = (53 * hash) + getSearch().hashCode();
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPatientId());
       hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getCheckStatus());
@@ -779,6 +816,7 @@ public final class Check {
         bitField0_ = 0;
         search_ = "";
         checkId_ = "";
+        patientId_ = 0L;
         checkStatus_ = 0L;
         clinicCode_ = "";
         checkType_ = 0L;
@@ -826,24 +864,27 @@ public final class Check {
           result.checkId_ = checkId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.checkStatus_ = checkStatus_;
+          result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.clinicCode_ = clinicCode_;
+          result.checkStatus_ = checkStatus_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.checkType_ = checkType_;
+          result.clinicCode_ = clinicCode_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.startTime_ = startTime_;
+          result.checkType_ = checkType_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.endTime_ = endTime_;
+          result.startTime_ = startTime_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.current_ = current_;
+          result.endTime_ = endTime_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.current_ = current_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.size_ = size_;
         }
       }
@@ -902,12 +943,15 @@ public final class Check {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.getPatientId() != 0L) {
+          setPatientId(other.getPatientId());
+        }
         if (other.getCheckStatus() != 0L) {
           setCheckStatus(other.getCheckStatus());
         }
         if (!other.getClinicCode().isEmpty()) {
           clinicCode_ = other.clinicCode_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (other.getCheckType() != 0L) {
@@ -915,12 +959,12 @@ public final class Check {
         }
         if (!other.getStartTime().isEmpty()) {
           startTime_ = other.startTime_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getEndTime().isEmpty()) {
           endTime_ = other.endTime_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (other.getCurrent() != 0) {
@@ -966,40 +1010,45 @@ public final class Check {
                 break;
               } // case 18
               case 24: {
-                checkStatus_ = input.readInt64();
+                patientId_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
-              case 34: {
-                clinicCode_ = input.readStringRequireUtf8();
+              case 32: {
+                checkStatus_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
-              case 40: {
-                checkType_ = input.readInt64();
+              } // case 32
+              case 42: {
+                clinicCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
-              case 50: {
-                startTime_ = input.readStringRequireUtf8();
+              } // case 42
+              case 48: {
+                checkType_ = input.readInt64();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
+              } // case 48
               case 58: {
-                endTime_ = input.readStringRequireUtf8();
+                startTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
-              case 64: {
-                current_ = input.readInt32();
+              case 66: {
+                endTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 64
+              } // case 66
               case 72: {
-                size_ = input.readInt32();
+                current_ = input.readInt32();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
+              case 80: {
+                size_ = input.readInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1201,13 +1250,57 @@ public final class Check {
         return this;
       }
 
+      private long patientId_ ;
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>int64 patientId = 3;</code>
+       * @return The patientId.
+       */
+      @java.lang.Override
+      public long getPatientId() {
+        return patientId_;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>int64 patientId = 3;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(long value) {
+
+        patientId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>int64 patientId = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        patientId_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private long checkStatus_ ;
       /**
        * <pre>
        *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
        * </pre>
        *
-       * <code>int64 checkStatus = 3;</code>
+       * <code>int64 checkStatus = 4;</code>
        * @return The checkStatus.
        */
       @java.lang.Override
@@ -1219,14 +1312,14 @@ public final class Check {
        *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
        * </pre>
        *
-       * <code>int64 checkStatus = 3;</code>
+       * <code>int64 checkStatus = 4;</code>
        * @param value The checkStatus to set.
        * @return This builder for chaining.
        */
       public Builder setCheckStatus(long value) {
 
         checkStatus_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1235,11 +1328,11 @@ public final class Check {
        *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
        * </pre>
        *
-       * <code>int64 checkStatus = 3;</code>
+       * <code>int64 checkStatus = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckStatus() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         checkStatus_ = 0L;
         onChanged();
         return this;
@@ -1251,7 +1344,7 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>string clinicCode = 5;</code>
        * @return The clinicCode.
        */
       public java.lang.String getClinicCode() {
@@ -1271,7 +1364,7 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>string clinicCode = 5;</code>
        * @return The bytes for clinicCode.
        */
       public com.google.protobuf.ByteString
@@ -1292,7 +1385,7 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>string clinicCode = 5;</code>
        * @param value The clinicCode to set.
        * @return This builder for chaining.
        */
@@ -1300,7 +1393,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         clinicCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1309,12 +1402,12 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>string clinicCode = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearClinicCode() {
         clinicCode_ = getDefaultInstance().getClinicCode();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -1323,7 +1416,7 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>string clinicCode = 5;</code>
        * @param value The bytes for clinicCode to set.
        * @return This builder for chaining.
        */
@@ -1332,7 +1425,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         clinicCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1343,7 +1436,7 @@ public final class Check {
        *检查类别 0.全部  1.红外检查  2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 5;</code>
+       * <code>int64 checkType = 6;</code>
        * @return The checkType.
        */
       @java.lang.Override
@@ -1355,14 +1448,14 @@ public final class Check {
        *检查类别 0.全部  1.红外检查  2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 5;</code>
+       * <code>int64 checkType = 6;</code>
        * @param value The checkType to set.
        * @return This builder for chaining.
        */
       public Builder setCheckType(long value) {
 
         checkType_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1371,11 +1464,11 @@ public final class Check {
        *检查类别 0.全部  1.红外检查  2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 5;</code>
+       * <code>int64 checkType = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckType() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         checkType_ = 0L;
         onChanged();
         return this;
@@ -1387,7 +1480,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>string startTime = 7;</code>
        * @return The startTime.
        */
       public java.lang.String getStartTime() {
@@ -1407,7 +1500,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>string startTime = 7;</code>
        * @return The bytes for startTime.
        */
       public com.google.protobuf.ByteString
@@ -1428,7 +1521,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>string startTime = 7;</code>
        * @param value The startTime to set.
        * @return This builder for chaining.
        */
@@ -1436,7 +1529,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         startTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1445,12 +1538,12 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>string startTime = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearStartTime() {
         startTime_ = getDefaultInstance().getStartTime();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -1459,7 +1552,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>string startTime = 7;</code>
        * @param value The bytes for startTime to set.
        * @return This builder for chaining.
        */
@@ -1468,7 +1561,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         startTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1479,7 +1572,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>string endTime = 8;</code>
        * @return The endTime.
        */
       public java.lang.String getEndTime() {
@@ -1499,7 +1592,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>string endTime = 8;</code>
        * @return The bytes for endTime.
        */
       public com.google.protobuf.ByteString
@@ -1520,7 +1613,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>string endTime = 8;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -1528,7 +1621,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         endTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1537,12 +1630,12 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>string endTime = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
         endTime_ = getDefaultInstance().getEndTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -1551,7 +1644,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>string endTime = 8;</code>
        * @param value The bytes for endTime to set.
        * @return This builder for chaining.
        */
@@ -1560,7 +1653,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         endTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1571,7 +1664,7 @@ public final class Check {
        * 当前页
        * </pre>
        *
-       * <code>int32 current = 8;</code>
+       * <code>int32 current = 9;</code>
        * @return The current.
        */
       @java.lang.Override
@@ -1583,14 +1676,14 @@ public final class Check {
        * 当前页
        * </pre>
        *
-       * <code>int32 current = 8;</code>
+       * <code>int32 current = 9;</code>
        * @param value The current to set.
        * @return This builder for chaining.
        */
       public Builder setCurrent(int value) {
 
         current_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1599,11 +1692,11 @@ public final class Check {
        * 当前页
        * </pre>
        *
-       * <code>int32 current = 8;</code>
+       * <code>int32 current = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurrent() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         current_ = 0;
         onChanged();
         return this;
@@ -1615,7 +1708,7 @@ public final class Check {
        * 每页显示条数
        * </pre>
        *
-       * <code>int32 size = 9;</code>
+       * <code>int32 size = 10;</code>
        * @return The size.
        */
       @java.lang.Override
@@ -1627,14 +1720,14 @@ public final class Check {
        * 每页显示条数
        * </pre>
        *
-       * <code>int32 size = 9;</code>
+       * <code>int32 size = 10;</code>
        * @param value The size to set.
        * @return This builder for chaining.
        */
       public Builder setSize(int value) {
 
         size_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1643,11 +1736,11 @@ public final class Check {
        * 每页显示条数
        * </pre>
        *
-       * <code>int32 size = 9;</code>
+       * <code>int32 size = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSize() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         size_ = 0;
         onChanged();
         return this;
@@ -22317,92 +22410,93 @@ public final class Check {
   static {
     java.lang.String[] descriptorData = {
       "\n\022device/check.proto\022\006device\032\034google/api" +
-      "/annotations.proto\"\274\001\n\032ClinicCheckQueryD" +
+      "/annotations.proto\"\317\001\n\032ClinicCheckQueryD" +
       "toRequest\022\016\n\006search\030\001 \001(\t\022\017\n\007checkId\030\002 \001" +
-      "(\t\022\023\n\013checkStatus\030\003 \001(\003\022\022\n\nclinicCode\030\004 " +
-      "\001(\t\022\021\n\tcheckType\030\005 \001(\003\022\021\n\tstartTime\030\006 \001(" +
-      "\t\022\017\n\007endTime\030\007 \001(\t\022\017\n\007current\030\010 \001(\005\022\014\n\004s" +
-      "ize\030\t \001(\005\"\264\001\n\032DeviceCheckQueryDtoRequest" +
-      "\022\n\n\002sn\030\001 \001(\t\022\020\n\010username\030\002 \001(\t\022\r\n\005phone\030" +
-      "\003 \001(\t\022\021\n\tcheckType\030\004 \001(\003\022\023\n\013checkStatus\030" +
-      "\005 \001(\003\022\021\n\tstartTime\030\006 \001(\t\022\017\n\007endTime\030\007 \001(" +
-      "\t\022\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t \001(\005\"q\n\033Chec" +
-      "kInfoListVoPageResponse\022\017\n\007current\030\001 \001(\003" +
-      "\022\014\n\004size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022$\n\005items\030\004" +
-      " \003(\0132\025.device.CheckRecordVo\"\203\002\n\023Infrared" +
-      "DataRequest\022\r\n\005msgId\030\001 \001(\t\022\024\n\014temperatur" +
-      "es\030\002 \003(\003\022\036\n\026temperatureCoefficient\030\003 \001(\003" +
-      "\022\022\n\nimageWidth\030\004 \001(\003\022\023\n\013imageHeight\030\005 \001(" +
-      "\003\022\024\n\014positionType\030\006 \001(\t\022\027\n\017acquisitionTi" +
-      "me\030\007 \001(\t\0222\n\renvironParams\030\010 \003(\0132\033.device" +
-      ".EnvironParamRequest\022\n\n\002sn\030\t \001(\t\022\017\n\007chec" +
-      "kId\030\n \001(\t\"o\n\023EnvironParamRequest\022\014\n\004type" +
-      "\030\001 \001(\003\022\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName\030\003 " +
-      "\001(\t\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDefault\030\005 \001" +
-      "(\010\"\206\003\n\022InfraredVoResponse\022\n\n\002id\030\001 \001(\003\022\r\n" +
-      "\005msgId\030\002 \001(\t\022\027\n\017temperaturesUrl\030\003 \001(\t\022\024\n" +
-      "\014grayscaleUrl\030\004 \001(\t\022\020\n\010imageUrl\030\005 \001(\t\022\022\n" +
-      "\nimageWidth\030\006 \001(\003\022\023\n\013imageHeight\030\007 \001(\003\022\024" +
-      "\n\014positionType\030\010 \001(\t\022\024\n\014positionName\030\t \001" +
-      "(\t\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026temperatureCoe" +
-      "fficient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001(\t\022\027\n\017acqu" +
-      "isitionTime\030\r \001(\t\0222\n\renvironParams\030\016 \003(\013" +
-      "2\033.device.EnvironParamRequest\022,\n\rcheckRe" +
-      "cordVo\030\017 \001(\0132\025.device.CheckRecordVo\"\302\002\n\r" +
-      "CheckRecordVo\022\n\n\002id\030\001 \001(\003\022\022\n\nclinicCode\030" +
-      "\002 \001(\t\022\021\n\tpatientId\030\003 \001(\003\022\017\n\007checkId\030\004 \001(" +
-      "\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010username\030\006 \001(\t\022\r\n\005" +
-      "phone\030\007 \001(\t\022\016\n\006gender\030\010 \001(\003\022\013\n\003age\030\t \001(\003" +
-      "\022\021\n\tcheckType\030\n \001(\003\022\017\n\007project\030\013 \001(\003\022\023\n\013" +
-      "projectName\030\014 \001(\t\022\023\n\013checkStatus\030\r \001(\003\022\027" +
-      "\n\017applicationTime\030\016 \001(\t\022\021\n\tcheckTime\030\017 \001" +
-      "(\t\022\021\n\taliasCode\030\020 \001(\t\022\021\n\taliasName\030\021 \001(\t" +
-      "\"b\n!CreateCheckRecordInsertDtoRequest\022\n\n" +
-      "\002sn\030\001 \001(\t\0221\n\007request\030\002 \001(\0132 .device.Crea" +
-      "teCheckRecordRequest\"\272\002\n\030CreateCheckReco" +
-      "rdRequest\022\n\n\002id\030\001 \001(\003\022\022\n\nclinicCode\030\002 \001(" +
-      "\t\022\021\n\tpatientId\030\003 \001(\003\022\017\n\007checkId\030\004 \001(\t\022\017\n" +
-      "\007visitNo\030\005 \001(\t\022\020\n\010username\030\006 \001(\t\022\r\n\005phon" +
-      "e\030\007 \001(\t\022\016\n\006gender\030\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\t" +
-      "checkType\030\n \001(\003\022\017\n\007project\030\013 \001(\003\022\023\n\013chec" +
-      "kStatus\030\014 \001(\003\022\027\n\017applicationTime\030\r \001(\t\022\021" +
-      "\n\tcheckTime\030\016 \001(\t\022\022\n\ncreateTime\030\017 \001(\t\022\022\n" +
-      "\nupdateTime\030\020 \001(\t\"#\n\023CreateCheckResponse" +
-      "\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002sn\030" +
-      "\001 \001(\t\"B\n\024CheckAliasVoResponse\022*\n\014checkAl" +
-      "iasVo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014Che" +
-      "ckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 \001(" +
-      "\t\022\017\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(\t\022" +
-      "\021\n\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n" +
-      "\024CheckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023" +
-      "\n\013checkStatus\030\002 \001(\003\"%\n\025CheckIdStatusResp" +
-      "onse\022\014\n\004flag\030\001 \001(\0102\326\007\n\014CheckService\022u\n\016U" +
-      "ploadInfrared\022\033.device.InfraredDataReque" +
-      "st\032\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037" +
-      "/infrared-check/infrared/upload:\001*\022\214\001\n\024Q" +
-      "ueryClinicCheckList\022\".device.ClinicCheck" +
-      "QueryDtoRequest\032#.device.CheckInfoListVo" +
-      "PageResponse\"+\202\323\344\223\002%\" /infrared-check/cl" +
-      "inicCheck/list:\001*\022\214\001\n\024QueryDeviceCheckLi" +
-      "st\022\".device.DeviceCheckQueryDtoRequest\032#" +
-      ".device.CheckInfoListVoPageResponse\"+\202\323\344" +
-      "\223\002%\" /infrared-check/deviceCheck/list:\001*" +
-      "\022\215\001\n\027CreateClinicCheckRecord\022 .device.Cr" +
-      "eateCheckRecordRequest\032\033.device.CreateCh" +
-      "eckResponse\"3\202\323\344\223\002-\"(/infrared-check/cli" +
-      "nicCheck/createRecord:\001*\022\226\001\n\027CreateDevic" +
-      "eCheckRecord\022).device.CreateCheckRecordI" +
-      "nsertDtoRequest\032\033.device.CreateCheckResp" +
-      "onse\"3\202\323\344\223\002-\"(/infrared-check/deviceChec" +
-      "k/createRecord:\001*\022\177\n\023GetDeviceCheckAlias" +
-      "\022\027.device.DeviceSnRequest\032\034.device.Check" +
-      "AliasVoResponse\"1\202\323\344\223\002+\022)/infrared-check" +
-      "/deviceCheck/getCheckAlias\022\206\001\n\025UpdateSta" +
-      "tusByCheckId\022\034.device.CheckIdStatusReque" +
-      "st\032\035.device.CheckIdStatusResponse\"0\202\323\344\223\002" +
-      "*\"%/infrared-check/updateStatusByCheckId" +
-      ":\001*B9\n\006deviceB\005CheckZ(gitlab.yzygs.com/p" +
-      "hysician/idl/go/deviceb\006proto3"
+      "(\t\022\021\n\tpatientId\030\003 \001(\003\022\023\n\013checkStatus\030\004 \001" +
+      "(\003\022\022\n\nclinicCode\030\005 \001(\t\022\021\n\tcheckType\030\006 \001(" +
+      "\003\022\021\n\tstartTime\030\007 \001(\t\022\017\n\007endTime\030\010 \001(\t\022\017\n" +
+      "\007current\030\t \001(\005\022\014\n\004size\030\n \001(\005\"\264\001\n\032DeviceC" +
+      "heckQueryDtoRequest\022\n\n\002sn\030\001 \001(\t\022\020\n\010usern" +
+      "ame\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\021\n\tcheckType\030\004 " +
+      "\001(\003\022\023\n\013checkStatus\030\005 \001(\003\022\021\n\tstartTime\030\006 " +
+      "\001(\t\022\017\n\007endTime\030\007 \001(\t\022\017\n\007current\030\010 \001(\005\022\014\n" +
+      "\004size\030\t \001(\005\"q\n\033CheckInfoListVoPageRespon" +
+      "se\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\r\n\005tot" +
+      "al\030\003 \001(\003\022$\n\005items\030\004 \003(\0132\025.device.CheckRe" +
+      "cordVo\"\203\002\n\023InfraredDataRequest\022\r\n\005msgId\030" +
+      "\001 \001(\t\022\024\n\014temperatures\030\002 \003(\003\022\036\n\026temperatu" +
+      "reCoefficient\030\003 \001(\003\022\022\n\nimageWidth\030\004 \001(\003\022" +
+      "\023\n\013imageHeight\030\005 \001(\003\022\024\n\014positionType\030\006 \001" +
+      "(\t\022\027\n\017acquisitionTime\030\007 \001(\t\0222\n\renvironPa" +
+      "rams\030\010 \003(\0132\033.device.EnvironParamRequest\022" +
+      "\n\n\002sn\030\t \001(\t\022\017\n\007checkId\030\n \001(\t\"o\n\023EnvironP" +
+      "aramRequest\022\014\n\004type\030\001 \001(\003\022\020\n\010typeText\030\002 " +
+      "\001(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001" +
+      "(\t\022\021\n\tasDefault\030\005 \001(\010\"\206\003\n\022InfraredVoResp" +
+      "onse\022\n\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017tempe" +
+      "raturesUrl\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020" +
+      "\n\010imageUrl\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013" +
+      "imageHeight\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022" +
+      "\024\n\014positionName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(" +
+      "\t\022\036\n\026temperatureCoefficient\030\013 \001(\003\022\020\n\010uni" +
+      "queId\030\014 \001(\t\022\027\n\017acquisitionTime\030\r \001(\t\0222\n\r" +
+      "environParams\030\016 \003(\0132\033.device.EnvironPara" +
+      "mRequest\022,\n\rcheckRecordVo\030\017 \001(\0132\025.device" +
+      ".CheckRecordVo\"\302\002\n\rCheckRecordVo\022\n\n\002id\030\001" +
+      " \001(\003\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientId\030\003 " +
+      "\001(\003\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n" +
+      "\010username\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender" +
+      "\030\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\tcheckType\030\n \001(\003\022\017" +
+      "\n\007project\030\013 \001(\003\022\023\n\013projectName\030\014 \001(\t\022\023\n\013" +
+      "checkStatus\030\r \001(\003\022\027\n\017applicationTime\030\016 \001" +
+      "(\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode\030\020 \001(\t" +
+      "\022\021\n\taliasName\030\021 \001(\t\"b\n!CreateCheckRecord" +
+      "InsertDtoRequest\022\n\n\002sn\030\001 \001(\t\0221\n\007request\030" +
+      "\002 \001(\0132 .device.CreateCheckRecordRequest\"" +
+      "\272\002\n\030CreateCheckRecordRequest\022\n\n\002id\030\001 \001(\003" +
+      "\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\003\022" +
+      "\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010use" +
+      "rname\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender\030\010 \001" +
+      "(\003\022\013\n\003age\030\t \001(\003\022\021\n\tcheckType\030\n \001(\003\022\017\n\007pr" +
+      "oject\030\013 \001(\003\022\023\n\013checkStatus\030\014 \001(\003\022\027\n\017appl" +
+      "icationTime\030\r \001(\t\022\021\n\tcheckTime\030\016 \001(\t\022\022\n\n" +
+      "createTime\030\017 \001(\t\022\022\n\nupdateTime\030\020 \001(\t\"#\n\023" +
+      "CreateCheckResponse\022\014\n\004flag\030\001 \001(\010\"\035\n\017Dev" +
+      "iceSnRequest\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAliasVo" +
+      "Response\022*\n\014checkAliasVo\030\001 \003(\0132\024.device." +
+      "CheckAliasVo\"z\n\014CheckAliasVo\022\n\n\002id\030\001 \001(\005" +
+      "\022\022\n\nclinicCode\030\002 \001(\t\022\017\n\007project\030\003 \001(\003\022\023\n" +
+      "\013projectName\030\004 \001(\t\022\021\n\taliasCode\030\005 \001(\t\022\021\n" +
+      "\taliasName\030\006 \001(\t\"<\n\024CheckIdStatusRequest" +
+      "\022\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatus\030\002 \001(\003\"%" +
+      "\n\025CheckIdStatusResponse\022\014\n\004flag\030\001 \001(\0102\326\007" +
+      "\n\014CheckService\022u\n\016UploadInfrared\022\033.devic" +
+      "e.InfraredDataRequest\032\032.device.InfraredV" +
+      "oResponse\"*\202\323\344\223\002$\"\037/infrared-check/infra" +
+      "red/upload:\001*\022\214\001\n\024QueryClinicCheckList\022\"" +
+      ".device.ClinicCheckQueryDtoRequest\032#.dev" +
+      "ice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%\"" +
+      " /infrared-check/clinicCheck/list:\001*\022\214\001\n" +
+      "\024QueryDeviceCheckList\022\".device.DeviceChe" +
+      "ckQueryDtoRequest\032#.device.CheckInfoList" +
+      "VoPageResponse\"+\202\323\344\223\002%\" /infrared-check/" +
+      "deviceCheck/list:\001*\022\215\001\n\027CreateClinicChec" +
+      "kRecord\022 .device.CreateCheckRecordReques" +
+      "t\032\033.device.CreateCheckResponse\"3\202\323\344\223\002-\"(" +
+      "/infrared-check/clinicCheck/createRecord" +
+      ":\001*\022\226\001\n\027CreateDeviceCheckRecord\022).device" +
+      ".CreateCheckRecordInsertDtoRequest\032\033.dev" +
+      "ice.CreateCheckResponse\"3\202\323\344\223\002-\"(/infrar" +
+      "ed-check/deviceCheck/createRecord:\001*\022\177\n\023" +
+      "GetDeviceCheckAlias\022\027.device.DeviceSnReq" +
+      "uest\032\034.device.CheckAliasVoResponse\"1\202\323\344\223" +
+      "\002+\022)/infrared-check/deviceCheck/getCheck" +
+      "Alias\022\206\001\n\025UpdateStatusByCheckId\022\034.device" +
+      ".CheckIdStatusRequest\032\035.device.CheckIdSt" +
+      "atusResponse\"0\202\323\344\223\002*\"%/infrared-check/up" +
+      "dateStatusByCheckId:\001*B9\n\006deviceB\005CheckZ" +
+      "(gitlab.yzygs.com/physician/idl/go/devic" +
+      "eb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22414,7 +22508,7 @@ public final class Check {
     internal_static_device_ClinicCheckQueryDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_ClinicCheckQueryDtoRequest_descriptor,
-        new java.lang.String[] { "Search", "CheckId", "CheckStatus", "ClinicCode", "CheckType", "StartTime", "EndTime", "Current", "Size", });
+        new java.lang.String[] { "Search", "CheckId", "PatientId", "CheckStatus", "ClinicCode", "CheckType", "StartTime", "EndTime", "Current", "Size", });
     internal_static_device_DeviceCheckQueryDtoRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_device_DeviceCheckQueryDtoRequest_fieldAccessorTable = new

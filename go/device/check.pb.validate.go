@@ -61,6 +61,8 @@ func (m *ClinicCheckQueryDtoRequest) validate(all bool) error {
 
 	// no validation rules for CheckId
 
+	// no validation rules for PatientId
+
 	// no validation rules for CheckStatus
 
 	// no validation rules for ClinicCode
