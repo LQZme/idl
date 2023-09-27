@@ -314,12 +314,8 @@ message HeartbeatResponse {
 }
 
 message SnCodesQueryRequest {
-  repeated Sn items = 1;
-}
-
-message Sn {
-  // 设备编码
-  string sn = 1;
+  // 设备编码集合
+  repeated string snCodes = 1;
 }
 
 message DeviceInfoListResponse {
