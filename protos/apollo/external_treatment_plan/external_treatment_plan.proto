@@ -32,6 +32,8 @@ service ExternalTreatmentPlanAllocationService {
   rpc List(ListPlanAllocationRequest) returns(ListPlanAllocationResponse) {};
   // 启用、停用
   rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){};
+  // 更新授权配置
+  rpc UpdatePlanAllocation(UpdatePlanAllocationRequest) returns(google.protobuf.Empty){};
 }
 
 // 外治方案机构授权表
@@ -47,6 +49,11 @@ message ExternalTreatmentPlanAllocation {
   string mechanism_code = 9; // 机构code
   string mechanism_name = 10; // 机构名称
   int64 attribute = 11; // 项目属性， 1官方 2机构自定义
+}
+
+message UpdatePlanAllocationRequest {
+  string plan_code = 1; // 项目编码
+  int64 duration = 2; // 时长(分钟)
 }
 
 message CreatePlanAllocationRequest {
