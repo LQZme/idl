@@ -160,6 +160,113 @@ var _ interface {
 	ErrorName() string
 } = ExternalTreatmentPlanAllocationValidationError{}
 
+// Validate checks the field values on UpdatePlanAllocationRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdatePlanAllocationRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdatePlanAllocationRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdatePlanAllocationRequestMultiError, or nil if none found.
+func (m *UpdatePlanAllocationRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdatePlanAllocationRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PlanCode
+
+	// no validation rules for Duration
+
+	if len(errors) > 0 {
+		return UpdatePlanAllocationRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdatePlanAllocationRequestMultiError is an error wrapping multiple
+// validation errors returned by UpdatePlanAllocationRequest.ValidateAll() if
+// the designated constraints aren't met.
+type UpdatePlanAllocationRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdatePlanAllocationRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdatePlanAllocationRequestMultiError) AllErrors() []error { return m }
+
+// UpdatePlanAllocationRequestValidationError is the validation error returned
+// by UpdatePlanAllocationRequest.Validate if the designated constraints
+// aren't met.
+type UpdatePlanAllocationRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdatePlanAllocationRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdatePlanAllocationRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdatePlanAllocationRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdatePlanAllocationRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdatePlanAllocationRequestValidationError) ErrorName() string {
+	return "UpdatePlanAllocationRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdatePlanAllocationRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdatePlanAllocationRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdatePlanAllocationRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdatePlanAllocationRequestValidationError{}
+
 // Validate checks the field values on CreatePlanAllocationRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
