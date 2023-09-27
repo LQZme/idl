@@ -831,24 +831,15 @@
         }
       }
     },
-    "deviceSn": {
-      "type": "object",
-      "properties": {
-        "sn": {
-          "type": "string",
-          "title": "设备编码"
-        }
-      }
-    },
     "deviceSnCodesQueryRequest": {
       "type": "object",
       "properties": {
-        "items": {
+        "snCodes": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/deviceSn"
-          }
+            "type": "string"
+          },
+          "title": "设备编码集合"
         }
       }
     },
