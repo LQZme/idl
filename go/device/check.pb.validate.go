@@ -57,25 +57,41 @@ func (m *ClinicCheckQueryDtoRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Search
-
-	// no validation rules for CheckId
-
-	// no validation rules for PatientId
-
-	// no validation rules for CheckStatus
-
-	// no validation rules for ClinicCode
-
-	// no validation rules for CheckType
-
-	// no validation rules for StartTime
-
-	// no validation rules for EndTime
-
 	// no validation rules for Current
 
 	// no validation rules for Size
+
+	if m.Search != nil {
+		// no validation rules for Search
+	}
+
+	if m.CheckId != nil {
+		// no validation rules for CheckId
+	}
+
+	if m.PatientId != nil {
+		// no validation rules for PatientId
+	}
+
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
+	}
+
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
+
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
+	if m.StartTime != nil {
+		// no validation rules for StartTime
+	}
+
+	if m.EndTime != nil {
+		// no validation rules for EndTime
+	}
 
 	if len(errors) > 0 {
 		return ClinicCheckQueryDtoRequestMultiError(errors)
@@ -181,21 +197,33 @@ func (m *DeviceCheckQueryDtoRequest) validate(all bool) error {
 
 	// no validation rules for Sn
 
-	// no validation rules for Username
-
-	// no validation rules for Phone
-
-	// no validation rules for CheckType
-
-	// no validation rules for CheckStatus
-
-	// no validation rules for StartTime
-
-	// no validation rules for EndTime
-
 	// no validation rules for Current
 
 	// no validation rules for Size
+
+	if m.Username != nil {
+		// no validation rules for Username
+	}
+
+	if m.Phone != nil {
+		// no validation rules for Phone
+	}
+
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
+	}
+
+	if m.StartTime != nil {
+		// no validation rules for StartTime
+	}
+
+	if m.EndTime != nil {
+		// no validation rules for EndTime
+	}
 
 	if len(errors) > 0 {
 		return DeviceCheckQueryDtoRequestMultiError(errors)
@@ -452,8 +480,6 @@ func (m *InfraredDataRequest) validate(all bool) error {
 
 	// no validation rules for PositionType
 
-	// no validation rules for AcquisitionTime
-
 	for idx, item := range m.GetEnvironParams() {
 		_, _ = idx, item
 
@@ -491,6 +517,10 @@ func (m *InfraredDataRequest) validate(all bool) error {
 	// no validation rules for Sn
 
 	// no validation rules for CheckId
+
+	if m.AcquisitionTime != nil {
+		// no validation rules for AcquisitionTime
+	}
 
 	if len(errors) > 0 {
 		return InfraredDataRequestMultiError(errors)
@@ -1167,8 +1197,6 @@ func (m *CreateCheckRecordRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
-
 	// no validation rules for ClinicCode
 
 	// no validation rules for PatientId
@@ -1198,6 +1226,10 @@ func (m *CreateCheckRecordRequest) validate(all bool) error {
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime
+
+	if m.Id != nil {
+		// no validation rules for Id
+	}
 
 	if len(errors) > 0 {
 		return CreateCheckRecordRequestMultiError(errors)
