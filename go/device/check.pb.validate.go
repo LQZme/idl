@@ -470,15 +470,11 @@ func (m *InfraredDataRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for MsgId
-
 	// no validation rules for TemperatureCoefficient
 
 	// no validation rules for ImageWidth
 
 	// no validation rules for ImageHeight
-
-	// no validation rules for PositionType
 
 	for idx, item := range m.GetEnvironParams() {
 		_, _ = idx, item
@@ -517,6 +513,14 @@ func (m *InfraredDataRequest) validate(all bool) error {
 	// no validation rules for Sn
 
 	// no validation rules for CheckId
+
+	if m.MsgId != nil {
+		// no validation rules for MsgId
+	}
+
+	if m.PositionType != nil {
+		// no validation rules for PositionType
+	}
 
 	if m.AcquisitionTime != nil {
 		// no validation rules for AcquisitionTime
@@ -1201,34 +1205,44 @@ func (m *CreateCheckRecordRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
-	// no validation rules for CheckId
-
-	// no validation rules for VisitNo
-
-	// no validation rules for Username
-
-	// no validation rules for Phone
-
-	// no validation rules for Gender
-
-	// no validation rules for Age
-
-	// no validation rules for CheckType
-
-	// no validation rules for Project
-
-	// no validation rules for CheckStatus
-
-	// no validation rules for ApplicationTime
-
-	// no validation rules for CheckTime
-
-	// no validation rules for CreateTime
-
-	// no validation rules for UpdateTime
-
 	if m.Id != nil {
 		// no validation rules for Id
+	}
+
+	if m.CheckId != nil {
+		// no validation rules for CheckId
+	}
+
+	if m.VisitNo != nil {
+		// no validation rules for VisitNo
+	}
+
+	if m.Username != nil {
+		// no validation rules for Username
+	}
+
+	if m.Phone != nil {
+		// no validation rules for Phone
+	}
+
+	if m.Gender != nil {
+		// no validation rules for Gender
+	}
+
+	if m.Age != nil {
+		// no validation rules for Age
+	}
+
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
+	if m.Project != nil {
+		// no validation rules for Project
+	}
+
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
 	}
 
 	if len(errors) > 0 {
