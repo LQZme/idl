@@ -404,7 +404,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
         },
         "applicationTime": {
           "type": "string",
@@ -444,7 +444,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
         },
         "clinicCode": {
           "type": "string",
@@ -546,7 +546,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
         }
       },
       "title": "外部his,素问检查创建实体"
@@ -583,7 +583,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
         },
         "startTime": {
           "type": "string",
