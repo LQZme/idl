@@ -1389,6 +1389,8 @@ func (m *ExternalTreat) validate(all bool) error {
 
 	// no validation rules for Desc
 
+	// no validation rules for DiseaseCode
+
 	// no validation rules for Disease
 
 	// no validation rules for DialecticalClassification
@@ -1420,6 +1422,8 @@ func (m *ExternalTreat) validate(all bool) error {
 	// no validation rules for MechanismCode
 
 	// no validation rules for Attribute
+
+	// no validation rules for TherapeuticMethod
 
 	if len(errors) > 0 {
 		return ExternalTreatMultiError(errors)
