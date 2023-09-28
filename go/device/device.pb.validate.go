@@ -57,19 +57,29 @@ func (m *DeviceInfoQueryDto) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Sn
-
-	// no validation rules for DeviceName
-
-	// no validation rules for BindClinicCode
-
-	// no validation rules for ActivateStatus
-
-	// no validation rules for DeviceStatus
-
 	// no validation rules for Current
 
 	// no validation rules for Size
+
+	if m.Sn != nil {
+		// no validation rules for Sn
+	}
+
+	if m.DeviceName != nil {
+		// no validation rules for DeviceName
+	}
+
+	if m.BindClinicCode != nil {
+		// no validation rules for BindClinicCode
+	}
+
+	if m.ActivateStatus != nil {
+		// no validation rules for ActivateStatus
+	}
+
+	if m.DeviceStatus != nil {
+		// no validation rules for DeviceStatus
+	}
 
 	if len(errors) > 0 {
 		return DeviceInfoQueryDtoMultiError(errors)
@@ -1231,11 +1241,17 @@ func (m *DeviceLogQueryDtoRequest) validate(all bool) error {
 
 	// no validation rules for Sn
 
-	// no validation rules for EventType
+	if m.EventType != nil {
+		// no validation rules for EventType
+	}
 
-	// no validation rules for StartTime
+	if m.StartTime != nil {
+		// no validation rules for StartTime
+	}
 
-	// no validation rules for EndTime
+	if m.EndTime != nil {
+		// no validation rules for EndTime
+	}
 
 	if len(errors) > 0 {
 		return DeviceLogQueryDtoRequestMultiError(errors)
@@ -2485,40 +2501,6 @@ func (m *BindDeviceRequest) validate(all bool) error {
 
 	// no validation rules for ClinicCode
 
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, BindDeviceRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, BindDeviceRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return BindDeviceRequestValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
 	if len(errors) > 0 {
 		return BindDeviceRequestMultiError(errors)
 	}
@@ -2598,108 +2580,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = BindDeviceRequestValidationError{}
-
-// Validate checks the field values on DeviceSnCodes with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *DeviceSnCodes) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on DeviceSnCodes with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in DeviceSnCodesMultiError, or
-// nil if none found.
-func (m *DeviceSnCodes) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *DeviceSnCodes) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Sn
-
-	if len(errors) > 0 {
-		return DeviceSnCodesMultiError(errors)
-	}
-
-	return nil
-}
-
-// DeviceSnCodesMultiError is an error wrapping multiple validation errors
-// returned by DeviceSnCodes.ValidateAll() if the designated constraints
-// aren't met.
-type DeviceSnCodesMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m DeviceSnCodesMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m DeviceSnCodesMultiError) AllErrors() []error { return m }
-
-// DeviceSnCodesValidationError is the validation error returned by
-// DeviceSnCodes.Validate if the designated constraints aren't met.
-type DeviceSnCodesValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e DeviceSnCodesValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e DeviceSnCodesValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e DeviceSnCodesValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e DeviceSnCodesValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e DeviceSnCodesValidationError) ErrorName() string { return "DeviceSnCodesValidationError" }
-
-// Error satisfies the builtin error interface
-func (e DeviceSnCodesValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sDeviceSnCodes.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = DeviceSnCodesValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = DeviceSnCodesValidationError{}
 
 // Validate checks the field values on BindDeviceResponse with the rules
 // defined in the proto definition for this message. If any rules are
@@ -2831,9 +2711,13 @@ func (m *HeartbeatRequest) validate(all bool) error {
 
 	// no validation rules for SoftwareVersion
 
-	// no validation rules for HardwareVersion
+	if m.HardwareVersion != nil {
+		// no validation rules for HardwareVersion
+	}
 
-	// no validation rules for ClinicCode
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
 
 	if len(errors) > 0 {
 		return HeartbeatRequestMultiError(errors)
@@ -3039,40 +2923,6 @@ func (m *SnCodesQueryRequest) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, SnCodesQueryRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, SnCodesQueryRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return SnCodesQueryRequestValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
 	if len(errors) > 0 {
 		return SnCodesQueryRequestMultiError(errors)
 	}
@@ -3152,106 +3002,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = SnCodesQueryRequestValidationError{}
-
-// Validate checks the field values on Sn with the rules defined in the proto
-// definition for this message. If any rules are violated, the first error
-// encountered is returned, or nil if there are no violations.
-func (m *Sn) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on Sn with the rules defined in the
-// proto definition for this message. If any rules are violated, the result is
-// a list of violation errors wrapped in SnMultiError, or nil if none found.
-func (m *Sn) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *Sn) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Sn
-
-	if len(errors) > 0 {
-		return SnMultiError(errors)
-	}
-
-	return nil
-}
-
-// SnMultiError is an error wrapping multiple validation errors returned by
-// Sn.ValidateAll() if the designated constraints aren't met.
-type SnMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m SnMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m SnMultiError) AllErrors() []error { return m }
-
-// SnValidationError is the validation error returned by Sn.Validate if the
-// designated constraints aren't met.
-type SnValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e SnValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e SnValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e SnValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e SnValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e SnValidationError) ErrorName() string { return "SnValidationError" }
-
-// Error satisfies the builtin error interface
-func (e SnValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sSn.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = SnValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = SnValidationError{}
 
 // Validate checks the field values on DeviceInfoListResponse with the rules
 // defined in the proto definition for this message. If any rules are
