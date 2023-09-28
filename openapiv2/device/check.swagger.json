@@ -488,7 +488,7 @@
           "title": "创建实体"
         }
       },
-      "title": "外部his,素问检查创建实体"
+      "title": "设备检查创建实体"
     },
     "deviceCreateCheckRecordRequest": {
       "type": "object",
@@ -547,22 +547,6 @@
           "type": "string",
           "format": "int64",
           "title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消"
-        },
-        "applicationTime": {
-          "type": "string",
-          "title": "申请时间"
-        },
-        "checkTime": {
-          "type": "string",
-          "title": "检查时间"
-        },
-        "createTime": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "updateTime": {
-          "type": "string",
-          "title": "修改时间"
         }
       },
       "title": "外部his,素问检查创建实体"
