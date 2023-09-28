@@ -14,8 +14,12 @@ service ExternalTreatmentExecutionPlanService {
   rpc Get(GetRequest) returns(OrderDetail) {};
   // 获取列表
   rpc List(ListRequest) returns(ListResponse) {};
+  // 获取各项目执行情况列表
+  rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {};
   // 执行某项目
   rpc Exec(ExecRequest) returns(google.protobuf.Empty) {};
+  // 开始/结束某项目服务
+  rpc PlanService(PlanServiceRequest) returns(google.protobuf.Empty) {};
   // 获取打印时项目执行情况
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {};
 }
@@ -28,35 +32,29 @@ message ExternalTreatmentOrder {
   int64 gender = 4; // 1男 2女
   int64 age = 5; // 年龄
   string phone = 6; // 手机号
-  string diagnosis = 7; // 诊断（取自病历的中医诊断）
+  string diagnosis = 7; // 诊断（取自问诊病历的中医诊断）
   string create_time = 8; // 创建时间
   int64 status = 9; // 状态 1正常 2已退费
   string doctor = 10; // 开方医生
-}
-
-// 外治订单项目表
-message ExternalTreatmentOrderProject {
-  int64 id = 1;
-  int64 order_id = 2; // 外治订单id
-  string name = 3; // 项目名称
-  int64 duration = 4; // 时长(分钟)
-  int64 price = 5; // 价格(分)
-  int64 total_times = 6; // 总次数
-  int64 surplus_times = 7; // 剩余次数
+  string medical_advice_time = 11; // 医嘱开立时间
+  string remark = 12; // 备注（取自问诊病历外治医嘱）
 }
 
 // 外治订单项目执行记录表
-message ExternalTreatmentOrderRecord {
+message ExternalTreatmentOrderExecRecord {
   int64 id = 1;
   int64 order_id = 10; // 订单id
-  string name = 2; // 项目名称
+  string plan_code = 11; // 项目编码
+  string plan_name = 2; // 项目名称
   string treatment_room = 3; // 治疗室
-  string doctor = 4; // 医生
+  string doctor = 4; // 医生（开方医生）
   string physiotherapist = 5; // 理疗师
   int64 duration = 6; // 时长(分钟)
-  int64 price = 7; // 价格(分)
-  int64 status = 8; // 状态 1已完成 2已开始
+  int64 status = 8; // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
   string create_time = 9; // 执行时间
+  string start_time = 12; // 服务开始时间
+  string end_time = 13; // 服务结束时间
+  string step = 14; // 操作步骤详情
 }
 
 message CreateRequest {
@@ -65,13 +63,11 @@ message CreateRequest {
   int64 age = 5; // 年龄
   string phone = 6; // 手机号
   string diagnosis = 7; // 诊断（取自病历的中医诊断）
-  string doctor = 9; // 医生
-  repeated CreateRequestProjectItem items = 8; // 该订单下的项目列表
-}
-
-message CreateRequestProjectItem {
-  string name = 1; // 项目名称
-  int64 total_times = 2; // 总次数
+  repeated int64 implement_ids = 8; // 该订单下的项目列表
+  string doctor = 9; // 开方医生
+  string order_no = 10; // 订单编号（his）
+  string medical_advice_time = 11; // 医嘱开立时间
+  string remark = 12; // 备注（取自问诊病历外治医嘱）
 }
 
 message GetRequest {
@@ -80,14 +76,20 @@ message GetRequest {
 
 message OrderDetail {
   ExternalTreatmentOrder basic = 1; // 基本信息
-  repeated ExternalTreatmentOrderProject projects = 2; // 该订单下的项目列表
+  repeated ExternalTreatmentOrderProjectDetail projects = 2; // 该订单下的项目详情
+}
+
+message ExternalTreatmentOrderProjectDetail {
+  string plan_code = 1; // 项目编码
+  string plan_name = 2; // 项目名称
+  int64 total_times = 3; // 总次数
+  int64 surplus_times = 4; // 剩余次数
 }
 
 message ListRequest {
   int64 page = 1;
   int64 page_size = 2;
   string order_no = 3; // 订单编号
-  string project_name = 4; // 治疗项目
   string name = 5; // 姓名
   string phone = 6; // 手机号
   string start_time = 7; // 开始时间（下单时间）
@@ -99,29 +101,29 @@ message ListResponse {
   repeated OrderDetail items = 2; // 外治订单详情列表
 }
 
+message ListExecRecordRequest {
+  int64 id = 1; // 订单id
+  int64 status = 2; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
+}
+
+message ListExecRecordResponse {
+  repeated ExternalTreatmentOrderExecRecord records = 1; // 执行记录列表
+}
+
 message ExecRequest {
-  int64 project_id = 1; // 外治订单项目id
-  string treatment_room = 2; // 治疗室
-  string physiotherapist = 3; // 理疗师
+  int64 id = 1; // 外治订单项目执行记录id
+  int64 operation = 2; // 操作选项， 1执行 -1取消 -2撤回
+}
+
+message PlanServiceRequest {
+  int64 id = 1; // 外治订单项目执行记录id
+  int64 operation = 2; // 操作选项， 1开始 2结束
 }
 
 message PrintSituationRequest {
-  int64 record_id = 1; // 记录id
+  int64 id = 1; // 外治订单项目执行记录id
 }
 
 message PrintSituationResponse {
-  repeated ProjectExecDetail items = 1; // 项目执行情况列表
-}
-
-message ProjectExecDetail {
-  string name = 1; // 项目名称
-  int64 total_times = 2; // 总次数
-  int64 surplus_times = 3; // 当前剩余次数
-}
-
-// 执行单信息表
-message ExternalExecPrintInfo {
-  int64 id = 1;
-  int64 record_id = 2; // 记录id
-  string project_exec_detail = 3; // 项目执行详情
+  repeated ExternalTreatmentOrderProjectDetail projects = 1; // 各项目剩余次数详情
 }
