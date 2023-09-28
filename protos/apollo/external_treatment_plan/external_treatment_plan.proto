@@ -41,7 +41,7 @@ message ExternalTreatmentPlanAllocation {
   int64 id = 1;
   string plan_name = 2; // 项目名称
   string plan_code = 3; // 项目编码
-  int64 type = 4; // 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+  int64 type = 4; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
   int64 duration = 5; // 时长(分钟)
   string operator = 6; // 操作人
   string operation_time = 7; // 操作时间
@@ -89,7 +89,7 @@ message ListPlanRequest {
   int64 page = 1;
   int64 page_size = 2;
   string name = 3; // 项目名称
-  int64 type = 4; // 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+  int64 type = 4; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
   int64 status = 5; // 状态， 1启用 -1停用
   string creator = 6; // 创建人
   string mechanism_code = 7; // 机构code
@@ -119,6 +119,7 @@ message ExternalTreat {
   string code = 2; // 编码
   string name = 3; // 项目名称
   string desc = 4; // 项目介绍(方法)
+  string disease_code = 23; // 病症编码
   string disease = 13; // 病名
   string dialectical_classification = 14; // 辩证分型
   string main_acupoint = 15; // 主穴
@@ -127,14 +128,15 @@ message ExternalTreat {
   string syndrome = 18; // 证候
   int64 total_duration = 6; // 总时长（分钟）
   string classic_original = 7; // 经典原文
-  int64 type = 8; // 项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义
+  int64 type = 8; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
   string creator = 9; // 创建人
   string create_time = 10; // 创建时间
   int64 status = 11; // 状态， 1启用 -1停用
   string pictures = 12; // 配图
   string remark = 19; // 备注
   string mechanism_code = 20; // 机构code
-  int64 attribute = 21; // 项目属性， 1官方 2机构自定义
+  int64 attribute = 21; // 项目属性， 1官方 2机构自定义 3知识库
+  string therapeutic_method = 22; // 治法
 }
 
 // 推拿操作步骤表

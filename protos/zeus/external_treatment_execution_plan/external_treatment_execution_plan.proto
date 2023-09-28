@@ -32,14 +32,20 @@ service ExternalTreatmentExecutionPlanService {
   // 执行某项目
   rpc Exec(apollo.external_treatment_execution_plan.ExecRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/external_treatment_execution_plan/project/{project_id}"
+      put: "/v1/external_treatment_execution_plan/record/{id}"
       body: "*"
     };
   };
   // 获取打印时项目执行情况
   rpc PrintSituation(apollo.external_treatment_execution_plan.PrintSituationRequest) returns(apollo.external_treatment_execution_plan.PrintSituationResponse) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_execution_plan/record/{record_id}"
+      get: "/v1/external_treatment_execution_plan/record/{id}"
+    };
+  };
+  // 获取各项目执行情况列表
+  rpc ListExecRecord(apollo.external_treatment_execution_plan.ListExecRecordRequest) returns (apollo.external_treatment_execution_plan.ListExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record"
     };
   };
 }

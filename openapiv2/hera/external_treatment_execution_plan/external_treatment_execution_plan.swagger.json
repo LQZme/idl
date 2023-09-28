@@ -57,13 +57,6 @@
             "type": "string"
           },
           {
-            "name": "project_name",
-            "description": "治疗项目",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
             "name": "name",
             "description": "姓名",
             "in": "query",
@@ -162,7 +155,7 @@
         },
         "diagnosis": {
           "type": "string",
-          "title": "诊断（取自病历的中医诊断）"
+          "title": "诊断（取自问诊病历的中医诊断）"
         },
         "create_time": {
           "type": "string",
@@ -176,35 +169,28 @@
         "doctor": {
           "type": "string",
           "title": "开方医生"
+        },
+        "medical_advice_time": {
+          "type": "string",
+          "title": "医嘱开立时间"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注（取自问诊病历外治医嘱）"
         }
       },
       "title": "外治订单表"
     },
-    "external_treatment_execution_planExternalTreatmentOrderProject": {
+    "external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
       "type": "object",
       "properties": {
-        "id": {
+        "plan_code": {
           "type": "string",
-          "format": "int64"
+          "title": "项目编码"
         },
-        "order_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治订单id"
-        },
-        "name": {
+        "plan_name": {
           "type": "string",
           "title": "项目名称"
-        },
-        "duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "时长(分钟)"
-        },
-        "price": {
-          "type": "string",
-          "format": "int64",
-          "title": "价格(分)"
         },
         "total_times": {
           "type": "string",
@@ -216,8 +202,7 @@
           "format": "int64",
           "title": "剩余次数"
         }
-      },
-      "title": "外治订单项目表"
+      }
     },
     "external_treatment_execution_planListResponse": {
       "type": "object",
@@ -248,9 +233,9 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProject"
+            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail"
           },
-          "title": "该订单下的项目列表"
+          "title": "该订单下的项目详情"
         }
       }
     },

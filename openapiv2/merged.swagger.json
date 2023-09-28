@@ -1008,13 +1008,6 @@
 						"type": "string"
 					},
 					{
-						"description": "治疗项目",
-						"in": "query",
-						"name": "project_name",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "姓名",
 						"in": "query",
 						"name": "name",
@@ -1118,6 +1111,127 @@
 								},
 								"treatment_room": {
 									"title": "治疗室",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "执行某项目",
+				"tags": [
+					"ExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_execution_plan/record": {
+			"get": {
+				"operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
+				"parameters": [
+					{
+						"description": "订单id",
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planListExecRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取各项目执行情况列表",
+				"tags": [
+					"ExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_execution_plan/record/{id}": {
+			"get": {
+				"operationId": "ExternalTreatmentExecutionPlanService_PrintSituation",
+				"parameters": [
+					{
+						"description": "外治订单项目执行记录id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planPrintSituationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取打印时项目执行情况",
+				"tags": [
+					"ExternalTreatmentExecutionPlanService"
+				]
+			},
+			"put": {
+				"operationId": "ExternalTreatmentExecutionPlanService_Exec",
+				"parameters": [
+					{
+						"description": "外治订单项目执行记录id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"operation": {
+									"format": "int64",
+									"title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束",
 									"type": "string"
 								}
 							},
@@ -1303,7 +1417,7 @@
 						"type": "string"
 					},
 					{
-						"description": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
+						"description": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
 						"format": "int64",
 						"in": "query",
 						"name": "type",
@@ -6206,7 +6320,7 @@
 					"type": "string"
 				},
 				"doctor": {
-					"title": "医生",
+					"title": "开方医生",
 					"type": "string"
 				},
 				"gender": {
@@ -6214,20 +6328,32 @@
 					"title": "1男 2女",
 					"type": "string"
 				},
-				"items": {
+				"implement_ids": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planCreateRequestProjectItem",
-						"type": "object"
+						"format": "int64",
+						"type": "string"
 					},
 					"title": "该订单下的项目列表",
 					"type": "array"
+				},
+				"medical_advice_time": {
+					"title": "医嘱开立时间",
+					"type": "string"
 				},
 				"name": {
 					"title": "姓名",
 					"type": "string"
 				},
+				"order_no": {
+					"title": "订单编号（his）",
+					"type": "string"
+				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注（取自问诊病历外治医嘱）",
 					"type": "string"
 				}
 			},
@@ -6259,7 +6385,7 @@
 					"type": "string"
 				},
 				"diagnosis": {
-					"title": "诊断（取自病历的中医诊断）",
+					"title": "诊断（取自问诊病历的中医诊断）",
 					"type": "string"
 				},
 				"doctor": {
@@ -6275,6 +6401,10 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"medical_advice_time": {
+					"title": "医嘱开立时间",
+					"type": "string"
+				},
 				"name": {
 					"title": "姓名",
 					"type": "string"
@@ -6287,6 +6417,10 @@
 					"title": "手机号",
 					"type": "string"
 				},
+				"remark": {
+					"title": "备注（取自问诊病历外治医嘱）",
+					"type": "string"
+				},
 				"status": {
 					"format": "int64",
 					"title": "状态 1正常 2已退费",
@@ -6294,6 +6428,67 @@
 				}
 			},
 			"title": "外治订单表",
+			"type": "object"
+		},
+		"external_treatment_execution_planExternalTreatmentOrderExecRecord": {
+			"properties": {
+				"create_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（开方医生）",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"order_id": {
+					"format": "int64",
+					"title": "订单id",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
+					"type": "string"
+				},
+				"step": {
+					"title": "操作步骤详情",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"title": "外治订单项目执行记录表",
 			"type": "object"
 		},
 		"external_treatment_execution_planExternalTreatmentOrderProject": {
@@ -6335,6 +6530,42 @@
 			"title": "外治订单项目表",
 			"type": "object"
 		},
+		"external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
+			"properties": {
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"surplus_times": {
+					"format": "int64",
+					"title": "剩余次数",
+					"type": "string"
+				},
+				"total_times": {
+					"format": "int64",
+					"title": "总次数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_execution_planListExecRecordResponse": {
+			"properties": {
+				"records": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderExecRecord",
+						"type": "object"
+					},
+					"title": "执行记录列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_execution_planListResponse": {
 			"properties": {
 				"items": {
@@ -6361,10 +6592,10 @@
 				},
 				"projects": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProject",
+						"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail",
 						"type": "object"
 					},
-					"title": "该订单下的项目列表",
+					"title": "该订单下的项目详情",
 					"type": "array"
 				}
 			},
@@ -6372,12 +6603,12 @@
 		},
 		"external_treatment_execution_planPrintSituationResponse": {
 			"properties": {
-				"items": {
+				"projects": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_execution_planProjectExecDetail",
+						"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail",
 						"type": "object"
 					},
-					"title": "项目执行情况列表",
+					"title": "各项目剩余次数详情",
 					"type": "array"
 				}
 			},
@@ -6544,7 +6775,7 @@
 			"properties": {
 				"attribute": {
 					"format": "int64",
-					"title": "项目属性， 1官方 2机构自定义",
+					"title": "项目属性， 1官方 2机构自定义 3知识库",
 					"type": "string"
 				},
 				"classic_original": {
@@ -6573,6 +6804,10 @@
 				},
 				"disease": {
 					"title": "病名",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "病症编码",
 					"type": "string"
 				},
 				"id": {
@@ -6616,6 +6851,10 @@
 					"title": "证候",
 					"type": "string"
 				},
+				"therapeutic_method": {
+					"title": "治法",
+					"type": "string"
+				},
 				"total_duration": {
 					"format": "int64",
 					"title": "总时长（分钟）",
@@ -6623,7 +6862,7 @@
 				},
 				"type": {
 					"format": "int64",
-					"title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
+					"title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
 					"type": "string"
 				}
 			},
@@ -6677,7 +6916,7 @@
 				},
 				"type": {
 					"format": "int64",
-					"title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
+					"title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
 					"type": "string"
 				}
 			},
