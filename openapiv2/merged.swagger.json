@@ -1087,58 +1087,6 @@
 				]
 			}
 		},
-		"/v1/external_treatment_execution_plan/project/{project_id}": {
-			"post": {
-				"operationId": "ExternalTreatmentExecutionPlanService_Exec",
-				"parameters": [
-					{
-						"description": "外治订单项目id",
-						"format": "int64",
-						"in": "path",
-						"name": "project_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"physiotherapist": {
-									"title": "理疗师",
-									"type": "string"
-								},
-								"treatment_room": {
-									"title": "治疗室",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "执行某项目",
-				"tags": [
-					"ExternalTreatmentExecutionPlanService"
-				]
-			}
-		},
 		"/v1/external_treatment_execution_plan/record": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
@@ -1255,39 +1203,6 @@
 					}
 				},
 				"summary": "执行某项目",
-				"tags": [
-					"ExternalTreatmentExecutionPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_execution_plan/record/{record_id}": {
-			"get": {
-				"operationId": "ExternalTreatmentExecutionPlanService_PrintSituation",
-				"parameters": [
-					{
-						"description": "记录id",
-						"format": "int64",
-						"in": "path",
-						"name": "record_id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planPrintSituationResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取打印时项目执行情况",
 				"tags": [
 					"ExternalTreatmentExecutionPlanService"
 				]
@@ -1870,7 +1785,7 @@
 						"type": "string"
 					},
 					{
-						"description": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
+						"description": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
 						"format": "int64",
 						"in": "query",
 						"name": "type",
@@ -1889,6 +1804,21 @@
 						"description": "创建人",
 						"in": "query",
 						"name": "creator",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "来源，1运营后台 2机构自定义",
+						"format": "int64",
+						"in": "query",
+						"name": "source",
 						"required": false,
 						"type": "string"
 					}
@@ -2205,7 +2135,7 @@
 						"type": "string"
 					},
 					{
-						"description": "来源，1机构 2运营后台",
+						"description": "来源，1运营后台 2机构自定义",
 						"format": "int64",
 						"in": "query",
 						"name": "source",
@@ -4108,13 +4038,6 @@
 						"type": "string"
 					},
 					{
-						"description": "治疗项目",
-						"in": "query",
-						"name": "project_name",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "姓名",
 						"in": "query",
 						"name": "name",
@@ -4811,178 +4734,6 @@
 			},
 			"type": "object"
 		},
-		"apollomedical_recordMedicalRecord": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"allergy_history": {
-					"title": "过敏史",
-					"type": "string"
-				},
-				"auxiliary_examination": {
-					"title": "辅助检查",
-					"type": "string"
-				},
-				"birthday": {
-					"title": "生日（出生日期）",
-					"type": "string"
-				},
-				"blood_sugar": {
-					"format": "float",
-					"title": "血糖(mmo/L)",
-					"type": "number"
-				},
-				"breath": {
-					"format": "int64",
-					"title": "呼吸(次)",
-					"type": "string"
-				},
-				"chief_complaint": {
-					"title": "主诉",
-					"type": "string"
-				},
-				"chinese_medicine_diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
-				"chinese_medicine_main_diagnosis": {
-					"title": "中医主要诊断",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"current_medical_history": {
-					"title": "现病史",
-					"type": "string"
-				},
-				"diagnosis_treatment_sign": {
-					"format": "int64",
-					"title": "诊疗标识 1初诊 2复诊",
-					"type": "string"
-				},
-				"diastolic_pressure": {
-					"format": "float",
-					"title": "舒张压(mmHg)",
-					"type": "number"
-				},
-				"doctor": {
-					"title": "医生",
-					"type": "string"
-				},
-				"family_history": {
-					"title": "家族史",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "性别, 1男 2女",
-					"type": "string"
-				},
-				"heart_rate": {
-					"format": "int64",
-					"title": "心率(次/分)",
-					"type": "string"
-				},
-				"height": {
-					"format": "int64",
-					"title": "身高(cm)",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键",
-					"type": "string"
-				},
-				"marital_reproductive_history": {
-					"title": "婚育史",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"onset_solar_term": {
-					"title": "发病节气",
-					"type": "string"
-				},
-				"past_history": {
-					"title": "既往史",
-					"type": "string"
-				},
-				"patient_id": {
-					"format": "int64",
-					"title": "患者id",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"physical_examination": {
-					"title": "体格检查",
-					"type": "string"
-				},
-				"pulse_condition": {
-					"title": "脉象",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态, 1待诊 2接诊中 3已完成",
-					"type": "string"
-				},
-				"syndrome_type": {
-					"title": "证型",
-					"type": "string"
-				},
-				"systolic_pressure": {
-					"format": "float",
-					"title": "收缩压(mmHg)",
-					"type": "number"
-				},
-				"temperature": {
-					"format": "float",
-					"title": "体温(°C)",
-					"type": "number"
-				},
-				"therapeutic_method": {
-					"title": "治法",
-					"type": "string"
-				},
-				"tongue_image": {
-					"title": "舌象",
-					"type": "string"
-				},
-				"treatment_recommendations": {
-					"title": "治疗建议",
-					"type": "string"
-				},
-				"visit_time": {
-					"title": "就诊时间",
-					"type": "string"
-				},
-				"weight": {
-					"format": "float",
-					"title": "体重(kg)",
-					"type": "number"
-				},
-				"western_medicine_diagnosis": {
-					"title": "西医诊断",
-					"type": "string"
-				},
-				"western_medicine_main_diagnosis": {
-					"title": "西医主要诊断",
-					"type": "string"
-				}
-			},
-			"title": "病历",
-			"type": "object"
-		},
 		"assisted_consultationConsultationListResponse": {
 			"properties": {
 				"disease_code": {
@@ -5286,10 +5037,9 @@
 					"title": "机构编号",
 					"type": "string"
 				},
-				"items": {
+				"snCodes": {
 					"items": {
-						"$ref": "#/definitions/deviceDeviceSnCodes",
-						"type": "object"
+						"type": "string"
 					},
 					"title": "设备编号-数组",
 					"type": "array"
@@ -5427,7 +5177,7 @@
 				},
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消",
+					"title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消",
 					"type": "string"
 				},
 				"checkTime": {
@@ -5491,7 +5241,7 @@
 				},
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消",
+					"title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消",
 					"type": "string"
 				},
 				"checkType": {
@@ -5510,6 +5260,11 @@
 				},
 				"endTime": {
 					"title": "结束时间  2023-09-11 19:33",
+					"type": "string"
+				},
+				"patientId": {
+					"format": "int64",
+					"title": "患者id",
 					"type": "string"
 				},
 				"search": {
@@ -5566,7 +5321,7 @@
 					"type": "string"
 				}
 			},
-			"title": "外部his,素问检查创建实体",
+			"title": "设备检查创建实体",
 			"type": "object"
 		},
 		"deviceCreateCheckRecordRequest": {
@@ -5576,21 +5331,13 @@
 					"title": "年龄",
 					"type": "string"
 				},
-				"applicationTime": {
-					"title": "申请时间",
-					"type": "string"
-				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
 				},
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消",
-					"type": "string"
-				},
-				"checkTime": {
-					"title": "检查时间",
+					"title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消",
 					"type": "string"
 				},
 				"checkType": {
@@ -5600,10 +5347,6 @@
 				},
 				"clinicCode": {
 					"title": "诊所code",
-					"type": "string"
-				},
-				"createTime": {
-					"title": "创建时间",
 					"type": "string"
 				},
 				"gender": {
@@ -5628,10 +5371,6 @@
 				"project": {
 					"format": "int64",
 					"title": "检查项目 1.全身红外检查 2.头面红外检查",
-					"type": "string"
-				},
-				"updateTime": {
-					"title": "修改时间",
 					"type": "string"
 				},
 				"username": {
@@ -5677,7 +5416,7 @@
 			"properties": {
 				"checkStatus": {
 					"format": "int64",
-					"title": "检查状态 0 待检查 10 已检查 20 已出报告 30 已取消",
+					"title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消",
 					"type": "string"
 				},
 				"checkType": {
@@ -5813,7 +5552,7 @@
 					"type": "string"
 				},
 				"activateStatusStr": {
-					"title": "激活状态",
+					"title": "激活状态-汉字",
 					"type": "string"
 				},
 				"clinicName": {
@@ -5824,8 +5563,13 @@
 					"title": "设备名称",
 					"type": "string"
 				},
+				"deviceStatus": {
+					"format": "int32",
+					"title": "设备状态 1:在线；2:离线;3:停用",
+					"type": "integer"
+				},
 				"deviceStatusStr": {
-					"title": "设备状态",
+					"title": "设备状态-汉字",
 					"type": "string"
 				},
 				"lastUploadTime": {
@@ -5949,8 +5693,13 @@
 					"title": "所属机构名称",
 					"type": "string"
 				},
+				"deviceStatus": {
+					"format": "int32",
+					"title": "设备状态 1:在线；2:离线;3:停用",
+					"type": "integer"
+				},
 				"deviceStatusStr": {
-					"title": "设备状态",
+					"title": "设备状态-汉字",
 					"type": "string"
 				},
 				"hardwareVersion": {
@@ -6062,15 +5811,6 @@
 					},
 					"title": "数组",
 					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"deviceDeviceSnCodes": {
-			"properties": {
-				"sn": {
-					"title": "设备编码",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -6262,22 +6002,13 @@
 			"title": "查询设备信息",
 			"type": "object"
 		},
-		"deviceSn": {
-			"properties": {
-				"sn": {
-					"title": "设备编码",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"deviceSnCodesQueryRequest": {
 			"properties": {
-				"items": {
+				"snCodes": {
 					"items": {
-						"$ref": "#/definitions/deviceSn",
-						"type": "object"
+						"type": "string"
 					},
+					"title": "设备编码集合",
 					"type": "array"
 				}
 			},
@@ -6354,20 +6085,6 @@
 				},
 				"remark": {
 					"title": "备注（取自问诊病历外治医嘱）",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_execution_planCreateRequestProjectItem": {
-			"properties": {
-				"name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"total_times": {
-					"format": "int64",
-					"title": "总次数",
 					"type": "string"
 				}
 			},
@@ -6491,45 +6208,6 @@
 			"title": "外治订单项目执行记录表",
 			"type": "object"
 		},
-		"external_treatment_execution_planExternalTreatmentOrderProject": {
-			"properties": {
-				"duration": {
-					"format": "int64",
-					"title": "时长(分钟)",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"order_id": {
-					"format": "int64",
-					"title": "外治订单id",
-					"type": "string"
-				},
-				"price": {
-					"format": "int64",
-					"title": "价格(分)",
-					"type": "string"
-				},
-				"surplus_times": {
-					"format": "int64",
-					"title": "剩余次数",
-					"type": "string"
-				},
-				"total_times": {
-					"format": "int64",
-					"title": "总次数",
-					"type": "string"
-				}
-			},
-			"title": "外治订单项目表",
-			"type": "object"
-		},
 		"external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
 			"properties": {
 				"plan_code": {
@@ -6610,25 +6288,6 @@
 					},
 					"title": "各项目剩余次数详情",
 					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"external_treatment_execution_planProjectExecDetail": {
-			"properties": {
-				"name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"surplus_times": {
-					"format": "int64",
-					"title": "当前剩余次数",
-					"type": "string"
-				},
-				"total_times": {
-					"format": "int64",
-					"title": "总次数",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -7133,29 +6792,6 @@
 			},
 			"type": "object"
 		},
-		"external_treatment_planPlanInfo": {
-			"properties": {
-				"duration": {
-					"format": "int64",
-					"title": "时长(分钟)",
-					"type": "string"
-				},
-				"plan_code": {
-					"title": "项目编码",
-					"type": "string"
-				},
-				"plan_name": {
-					"title": "项目名称",
-					"type": "string"
-				},
-				"type": {
-					"format": "int64",
-					"title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"external_treatment_planPotStep": {
 			"properties": {
 				"acupoint_extraction": {
@@ -7259,10 +6895,10 @@
 					},
 					"type": "array"
 				},
-				"plans": {
+				"plan_ids": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planPlanInfo",
-						"type": "object"
+						"format": "int64",
+						"type": "string"
 					},
 					"type": "array"
 				}
@@ -17071,220 +16707,6 @@
 					"type": "string"
 				}
 			},
-			"type": "object"
-		},
-		"zeusmedical_recordMedicalRecord": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"allergy_history": {
-					"items": {
-						"type": "string"
-					},
-					"title": "过敏史",
-					"type": "array"
-				},
-				"auxiliary_examination": {
-					"items": {
-						"type": "string"
-					},
-					"title": "辅助检查",
-					"type": "array"
-				},
-				"birthday": {
-					"title": "生日（出生日期）",
-					"type": "string"
-				},
-				"blood_sugar": {
-					"format": "float",
-					"title": "血糖(mmo/L)",
-					"type": "number"
-				},
-				"breath": {
-					"format": "int64",
-					"title": "呼吸(次)",
-					"type": "string"
-				},
-				"chief_complaint": {
-					"items": {
-						"type": "string"
-					},
-					"title": "主诉",
-					"type": "array"
-				},
-				"chinese_medicine_diagnosis": {
-					"items": {
-						"type": "string"
-					},
-					"title": "中医诊断",
-					"type": "array"
-				},
-				"chinese_medicine_main_diagnosis": {
-					"title": "中医主要诊断",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"current_medical_history": {
-					"items": {
-						"type": "string"
-					},
-					"title": "现病史",
-					"type": "array"
-				},
-				"diagnosis_treatment_sign": {
-					"format": "int64",
-					"title": "诊疗标识 1初诊 2复诊",
-					"type": "string"
-				},
-				"diastolic_pressure": {
-					"format": "float",
-					"title": "舒张压(mmHg)",
-					"type": "number"
-				},
-				"doctor": {
-					"title": "医生",
-					"type": "string"
-				},
-				"family_history": {
-					"items": {
-						"type": "string"
-					},
-					"title": "家族史",
-					"type": "array"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "性别, 1男 2女",
-					"type": "string"
-				},
-				"heart_rate": {
-					"format": "int64",
-					"title": "心率(次/分)",
-					"type": "string"
-				},
-				"height": {
-					"format": "int64",
-					"title": "身高(cm)",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键",
-					"type": "string"
-				},
-				"marital_reproductive_history": {
-					"items": {
-						"type": "string"
-					},
-					"title": "婚育史",
-					"type": "array"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"onset_solar_term": {
-					"title": "发病节气",
-					"type": "string"
-				},
-				"past_history": {
-					"items": {
-						"type": "string"
-					},
-					"title": "既往史",
-					"type": "array"
-				},
-				"patient_id": {
-					"format": "int64",
-					"title": "患者id",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"physical_examination": {
-					"items": {
-						"type": "string"
-					},
-					"title": "体格检查",
-					"type": "array"
-				},
-				"pulse_condition": {
-					"items": {
-						"type": "string"
-					},
-					"title": "脉象",
-					"type": "array"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态, 1待诊 2接诊中 3已完成",
-					"type": "string"
-				},
-				"syndrome_type": {
-					"title": "证型",
-					"type": "string"
-				},
-				"systolic_pressure": {
-					"format": "float",
-					"title": "收缩压(mmHg)",
-					"type": "number"
-				},
-				"temperature": {
-					"format": "float",
-					"title": "体温(°C)",
-					"type": "number"
-				},
-				"therapeutic_method": {
-					"items": {
-						"type": "string"
-					},
-					"title": "治法",
-					"type": "array"
-				},
-				"tongue_image": {
-					"items": {
-						"type": "string"
-					},
-					"title": "舌象",
-					"type": "array"
-				},
-				"treatment_recommendations": {
-					"items": {
-						"type": "string"
-					},
-					"title": "治疗建议",
-					"type": "array"
-				},
-				"visit_time": {
-					"title": "就诊时间",
-					"type": "string"
-				},
-				"weight": {
-					"format": "float",
-					"title": "体重(kg)",
-					"type": "number"
-				},
-				"western_medicine_diagnosis": {
-					"items": {
-						"type": "string"
-					},
-					"title": "西医诊断",
-					"type": "array"
-				},
-				"western_medicine_main_diagnosis": {
-					"title": "西医主要诊断",
-					"type": "string"
-				}
-			},
-			"title": "病历",
 			"type": "object"
 		}
 	}
