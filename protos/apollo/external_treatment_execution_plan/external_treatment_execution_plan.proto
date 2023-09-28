@@ -18,8 +18,6 @@ service ExternalTreatmentExecutionPlanService {
   rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {};
   // 执行某项目
   rpc Exec(ExecRequest) returns(google.protobuf.Empty) {};
-  // 开始/结束某项目服务
-  rpc PlanService(PlanServiceRequest) returns(google.protobuf.Empty) {};
   // 获取打印时项目执行情况
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {};
 }
@@ -112,12 +110,7 @@ message ListExecRecordResponse {
 
 message ExecRequest {
   int64 id = 1; // 外治订单项目执行记录id
-  int64 operation = 2; // 操作选项， 1执行 -1取消 -2撤回
-}
-
-message PlanServiceRequest {
-  int64 id = 1; // 外治订单项目执行记录id
-  int64 operation = 2; // 操作选项， 1开始 2结束
+  int64 operation = 2; // 操作选项， 1执行 -1取消 -2撤回 3开始 4结束
 }
 
 message PrintSituationRequest {
