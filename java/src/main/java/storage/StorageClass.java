@@ -19,34 +19,58 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
      */
-    java.lang.String getBucket();
+    java.lang.String getBucketName();
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bytes for bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
      */
     com.google.protobuf.ByteString
-        getBucketBytes();
+        getBucketNameBytes();
 
     /**
-     * <code>string key = 2;</code>
-     * @return The key.
+     * <code>string objectName = 2;</code>
+     * @return The objectName.
      */
-    java.lang.String getKey();
+    java.lang.String getObjectName();
     /**
-     * <code>string key = 2;</code>
-     * @return The bytes for key.
+     * <code>string objectName = 2;</code>
+     * @return The bytes for objectName.
      */
     com.google.protobuf.ByteString
-        getKeyBytes();
+        getObjectNameBytes();
 
     /**
-     * <code>bytes content = 3;</code>
-     * @return The content.
+     * <code>bytes body = 3;</code>
+     * @return The body.
      */
-    com.google.protobuf.ByteString getContent();
+    com.google.protobuf.ByteString getBody();
+
+    /**
+     * <code>string content_type = 4;</code>
+     * @return The contentType.
+     */
+    java.lang.String getContentType();
+    /**
+     * <code>string content_type = 4;</code>
+     * @return The bytes for contentType.
+     */
+    com.google.protobuf.ByteString
+        getContentTypeBytes();
+
+    /**
+     * <code>string content_encoding = 5;</code>
+     * @return The contentEncoding.
+     */
+    java.lang.String getContentEncoding();
+    /**
+     * <code>string content_encoding = 5;</code>
+     * @return The bytes for contentEncoding.
+     */
+    com.google.protobuf.ByteString
+        getContentEncodingBytes();
   }
   /**
    * Protobuf type {@code storage.assisted_consultation.PutObjectRequest}
@@ -61,9 +85,11 @@ public final class StorageClass {
       super(builder);
     }
     private PutObjectRequest() {
-      bucket_ = "";
-      key_ = "";
-      content_ = com.google.protobuf.ByteString.EMPTY;
+      bucketName_ = "";
+      objectName_ = "";
+      body_ = com.google.protobuf.ByteString.EMPTY;
+      contentType_ = "";
+      contentEncoding_ = "";
     }
 
     @java.lang.Override
@@ -86,93 +112,171 @@ public final class StorageClass {
               storage.StorageClass.PutObjectRequest.class, storage.StorageClass.PutObjectRequest.Builder.class);
     }
 
-    public static final int BUCKET_FIELD_NUMBER = 1;
+    public static final int BUCKETNAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object bucket_ = "";
+    private volatile java.lang.Object bucketName_ = "";
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
      */
     @java.lang.Override
-    public java.lang.String getBucket() {
-      java.lang.Object ref = bucket_;
+    public java.lang.String getBucketName() {
+      java.lang.Object ref = bucketName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        bucket_ = s;
+        bucketName_ = s;
         return s;
       }
     }
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bytes for bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getBucketBytes() {
-      java.lang.Object ref = bucket_;
+        getBucketNameBytes() {
+      java.lang.Object ref = bucketName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        bucket_ = b;
+        bucketName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int KEY_FIELD_NUMBER = 2;
+    public static final int OBJECTNAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object key_ = "";
+    private volatile java.lang.Object objectName_ = "";
     /**
-     * <code>string key = 2;</code>
-     * @return The key.
+     * <code>string objectName = 2;</code>
+     * @return The objectName.
      */
     @java.lang.Override
-    public java.lang.String getKey() {
-      java.lang.Object ref = key_;
+    public java.lang.String getObjectName() {
+      java.lang.Object ref = objectName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        key_ = s;
+        objectName_ = s;
         return s;
       }
     }
     /**
-     * <code>string key = 2;</code>
-     * @return The bytes for key.
+     * <code>string objectName = 2;</code>
+     * @return The bytes for objectName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getKeyBytes() {
-      java.lang.Object ref = key_;
+        getObjectNameBytes() {
+      java.lang.Object ref = objectName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        key_ = b;
+        objectName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CONTENT_FIELD_NUMBER = 3;
-    private com.google.protobuf.ByteString content_ = com.google.protobuf.ByteString.EMPTY;
+    public static final int BODY_FIELD_NUMBER = 3;
+    private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes content = 3;</code>
-     * @return The content.
+     * <code>bytes body = 3;</code>
+     * @return The body.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString getContent() {
-      return content_;
+    public com.google.protobuf.ByteString getBody() {
+      return body_;
+    }
+
+    public static final int CONTENT_TYPE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object contentType_ = "";
+    /**
+     * <code>string content_type = 4;</code>
+     * @return The contentType.
+     */
+    @java.lang.Override
+    public java.lang.String getContentType() {
+      java.lang.Object ref = contentType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        contentType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string content_type = 4;</code>
+     * @return The bytes for contentType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getContentTypeBytes() {
+      java.lang.Object ref = contentType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        contentType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CONTENT_ENCODING_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object contentEncoding_ = "";
+    /**
+     * <code>string content_encoding = 5;</code>
+     * @return The contentEncoding.
+     */
+    @java.lang.Override
+    public java.lang.String getContentEncoding() {
+      java.lang.Object ref = contentEncoding_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        contentEncoding_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string content_encoding = 5;</code>
+     * @return The bytes for contentEncoding.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getContentEncodingBytes() {
+      java.lang.Object ref = contentEncoding_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        contentEncoding_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -189,14 +293,20 @@ public final class StorageClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucket_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucket_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucketName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(key_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, key_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, objectName_);
       }
-      if (!content_.isEmpty()) {
-        output.writeBytes(3, content_);
+      if (!body_.isEmpty()) {
+        output.writeBytes(3, body_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, contentType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentEncoding_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, contentEncoding_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -207,15 +317,21 @@ public final class StorageClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucket_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucket_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucketName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(key_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, key_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, objectName_);
       }
-      if (!content_.isEmpty()) {
+      if (!body_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(3, content_);
+          .computeBytesSize(3, body_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, contentType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentEncoding_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, contentEncoding_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -232,12 +348,16 @@ public final class StorageClass {
       }
       storage.StorageClass.PutObjectRequest other = (storage.StorageClass.PutObjectRequest) obj;
 
-      if (!getBucket()
-          .equals(other.getBucket())) return false;
-      if (!getKey()
-          .equals(other.getKey())) return false;
-      if (!getContent()
-          .equals(other.getContent())) return false;
+      if (!getBucketName()
+          .equals(other.getBucketName())) return false;
+      if (!getObjectName()
+          .equals(other.getObjectName())) return false;
+      if (!getBody()
+          .equals(other.getBody())) return false;
+      if (!getContentType()
+          .equals(other.getContentType())) return false;
+      if (!getContentEncoding()
+          .equals(other.getContentEncoding())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -249,12 +369,16 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKET_FIELD_NUMBER;
-      hash = (53 * hash) + getBucket().hashCode();
-      hash = (37 * hash) + KEY_FIELD_NUMBER;
-      hash = (53 * hash) + getKey().hashCode();
-      hash = (37 * hash) + CONTENT_FIELD_NUMBER;
-      hash = (53 * hash) + getContent().hashCode();
+      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getBucketName().hashCode();
+      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getObjectName().hashCode();
+      hash = (37 * hash) + BODY_FIELD_NUMBER;
+      hash = (53 * hash) + getBody().hashCode();
+      hash = (37 * hash) + CONTENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getContentType().hashCode();
+      hash = (37 * hash) + CONTENT_ENCODING_FIELD_NUMBER;
+      hash = (53 * hash) + getContentEncoding().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -386,9 +510,11 @@ public final class StorageClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bucket_ = "";
-        key_ = "";
-        content_ = com.google.protobuf.ByteString.EMPTY;
+        bucketName_ = "";
+        objectName_ = "";
+        body_ = com.google.protobuf.ByteString.EMPTY;
+        contentType_ = "";
+        contentEncoding_ = "";
         return this;
       }
 
@@ -423,13 +549,19 @@ public final class StorageClass {
       private void buildPartial0(storage.StorageClass.PutObjectRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bucket_ = bucket_;
+          result.bucketName_ = bucketName_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.key_ = key_;
+          result.objectName_ = objectName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.content_ = content_;
+          result.body_ = body_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.contentType_ = contentType_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.contentEncoding_ = contentEncoding_;
         }
       }
 
@@ -477,18 +609,28 @@ public final class StorageClass {
 
       public Builder mergeFrom(storage.StorageClass.PutObjectRequest other) {
         if (other == storage.StorageClass.PutObjectRequest.getDefaultInstance()) return this;
-        if (!other.getBucket().isEmpty()) {
-          bucket_ = other.bucket_;
+        if (!other.getBucketName().isEmpty()) {
+          bucketName_ = other.bucketName_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getKey().isEmpty()) {
-          key_ = other.key_;
+        if (!other.getObjectName().isEmpty()) {
+          objectName_ = other.objectName_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getContent() != com.google.protobuf.ByteString.EMPTY) {
-          setContent(other.getContent());
+        if (other.getBody() != com.google.protobuf.ByteString.EMPTY) {
+          setBody(other.getBody());
+        }
+        if (!other.getContentType().isEmpty()) {
+          contentType_ = other.contentType_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getContentEncoding().isEmpty()) {
+          contentEncoding_ = other.contentEncoding_;
+          bitField0_ |= 0x00000010;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -517,20 +659,30 @@ public final class StorageClass {
                 done = true;
                 break;
               case 10: {
-                bucket_ = input.readStringRequireUtf8();
+                bucketName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                key_ = input.readStringRequireUtf8();
+                objectName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                content_ = input.readBytes();
+                body_ = input.readBytes();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                contentType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                contentEncoding_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -548,178 +700,322 @@ public final class StorageClass {
       }
       private int bitField0_;
 
-      private java.lang.Object bucket_ = "";
+      private java.lang.Object bucketName_ = "";
       /**
-       * <code>string bucket = 1;</code>
-       * @return The bucket.
+       * <code>string bucketName = 1;</code>
+       * @return The bucketName.
        */
-      public java.lang.String getBucket() {
-        java.lang.Object ref = bucket_;
+      public java.lang.String getBucketName() {
+        java.lang.Object ref = bucketName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          bucket_ = s;
+          bucketName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @return The bytes for bucket.
+       * <code>string bucketName = 1;</code>
+       * @return The bytes for bucketName.
        */
       public com.google.protobuf.ByteString
-          getBucketBytes() {
-        java.lang.Object ref = bucket_;
+          getBucketNameBytes() {
+        java.lang.Object ref = bucketName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          bucket_ = b;
+          bucketName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @param value The bucket to set.
+       * <code>string bucketName = 1;</code>
+       * @param value The bucketName to set.
        * @return This builder for chaining.
        */
-      public Builder setBucket(
+      public Builder setBucketName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        bucket_ = value;
+        bucketName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string bucket = 1;</code>
+       * <code>string bucketName = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBucket() {
-        bucket_ = getDefaultInstance().getBucket();
+      public Builder clearBucketName() {
+        bucketName_ = getDefaultInstance().getBucketName();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @param value The bytes for bucket to set.
+       * <code>string bucketName = 1;</code>
+       * @param value The bytes for bucketName to set.
        * @return This builder for chaining.
        */
-      public Builder setBucketBytes(
+      public Builder setBucketNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        bucket_ = value;
+        bucketName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object key_ = "";
+      private java.lang.Object objectName_ = "";
       /**
-       * <code>string key = 2;</code>
-       * @return The key.
+       * <code>string objectName = 2;</code>
+       * @return The objectName.
        */
-      public java.lang.String getKey() {
-        java.lang.Object ref = key_;
+      public java.lang.String getObjectName() {
+        java.lang.Object ref = objectName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          key_ = s;
+          objectName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string key = 2;</code>
-       * @return The bytes for key.
+       * <code>string objectName = 2;</code>
+       * @return The bytes for objectName.
        */
       public com.google.protobuf.ByteString
-          getKeyBytes() {
-        java.lang.Object ref = key_;
+          getObjectNameBytes() {
+        java.lang.Object ref = objectName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          key_ = b;
+          objectName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string key = 2;</code>
-       * @param value The key to set.
+       * <code>string objectName = 2;</code>
+       * @param value The objectName to set.
        * @return This builder for chaining.
        */
-      public Builder setKey(
+      public Builder setObjectName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        key_ = value;
+        objectName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string key = 2;</code>
+       * <code>string objectName = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKey() {
-        key_ = getDefaultInstance().getKey();
+      public Builder clearObjectName() {
+        objectName_ = getDefaultInstance().getObjectName();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string key = 2;</code>
-       * @param value The bytes for key to set.
+       * <code>string objectName = 2;</code>
+       * @param value The bytes for objectName to set.
        * @return This builder for chaining.
        */
-      public Builder setKeyBytes(
+      public Builder setObjectNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        key_ = value;
+        objectName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.ByteString content_ = com.google.protobuf.ByteString.EMPTY;
+      private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes content = 3;</code>
-       * @return The content.
+       * <code>bytes body = 3;</code>
+       * @return The body.
        */
       @java.lang.Override
-      public com.google.protobuf.ByteString getContent() {
-        return content_;
+      public com.google.protobuf.ByteString getBody() {
+        return body_;
       }
       /**
-       * <code>bytes content = 3;</code>
-       * @param value The content to set.
+       * <code>bytes body = 3;</code>
+       * @param value The body to set.
        * @return This builder for chaining.
        */
-      public Builder setContent(com.google.protobuf.ByteString value) {
+      public Builder setBody(com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
-        content_ = value;
+        body_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bytes content = 3;</code>
+       * <code>bytes body = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearContent() {
+      public Builder clearBody() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        content_ = getDefaultInstance().getContent();
+        body_ = getDefaultInstance().getBody();
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object contentType_ = "";
+      /**
+       * <code>string content_type = 4;</code>
+       * @return The contentType.
+       */
+      public java.lang.String getContentType() {
+        java.lang.Object ref = contentType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          contentType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string content_type = 4;</code>
+       * @return The bytes for contentType.
+       */
+      public com.google.protobuf.ByteString
+          getContentTypeBytes() {
+        java.lang.Object ref = contentType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          contentType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string content_type = 4;</code>
+       * @param value The contentType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        contentType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string content_type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentType() {
+        contentType_ = getDefaultInstance().getContentType();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string content_type = 4;</code>
+       * @param value The bytes for contentType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        contentType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object contentEncoding_ = "";
+      /**
+       * <code>string content_encoding = 5;</code>
+       * @return The contentEncoding.
+       */
+      public java.lang.String getContentEncoding() {
+        java.lang.Object ref = contentEncoding_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          contentEncoding_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string content_encoding = 5;</code>
+       * @return The bytes for contentEncoding.
+       */
+      public com.google.protobuf.ByteString
+          getContentEncodingBytes() {
+        java.lang.Object ref = contentEncoding_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          contentEncoding_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string content_encoding = 5;</code>
+       * @param value The contentEncoding to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentEncoding(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        contentEncoding_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string content_encoding = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentEncoding() {
+        contentEncoding_ = getDefaultInstance().getContentEncoding();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string content_encoding = 5;</code>
+       * @param value The bytes for contentEncoding to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentEncodingBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        contentEncoding_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -792,12 +1088,12 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string url = 2;</code>
+     * <code>string url = 1;</code>
      * @return The url.
      */
     java.lang.String getUrl();
     /**
-     * <code>string url = 2;</code>
+     * <code>string url = 1;</code>
      * @return The bytes for url.
      */
     com.google.protobuf.ByteString
@@ -839,11 +1135,11 @@ public final class StorageClass {
               storage.StorageClass.PutObjectResponse.class, storage.StorageClass.PutObjectResponse.Builder.class);
     }
 
-    public static final int URL_FIELD_NUMBER = 2;
+    public static final int URL_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object url_ = "";
     /**
-     * <code>string url = 2;</code>
+     * <code>string url = 1;</code>
      * @return The url.
      */
     @java.lang.Override
@@ -860,7 +1156,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string url = 2;</code>
+     * <code>string url = 1;</code>
      * @return The bytes for url.
      */
     @java.lang.Override
@@ -893,7 +1189,7 @@ public final class StorageClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, url_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, url_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -905,7 +1201,7 @@ public final class StorageClass {
 
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, url_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, url_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1182,11 +1478,11 @@ public final class StorageClass {
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 10: {
                 url_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1206,7 +1502,7 @@ public final class StorageClass {
 
       private java.lang.Object url_ = "";
       /**
-       * <code>string url = 2;</code>
+       * <code>string url = 1;</code>
        * @return The url.
        */
       public java.lang.String getUrl() {
@@ -1222,7 +1518,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string url = 2;</code>
+       * <code>string url = 1;</code>
        * @return The bytes for url.
        */
       public com.google.protobuf.ByteString
@@ -1239,7 +1535,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string url = 2;</code>
+       * <code>string url = 1;</code>
        * @param value The url to set.
        * @return This builder for chaining.
        */
@@ -1252,7 +1548,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string url = 2;</code>
+       * <code>string url = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUrl() {
@@ -1262,7 +1558,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string url = 2;</code>
+       * <code>string url = 1;</code>
        * @param value The bytes for url to set.
        * @return This builder for chaining.
        */
@@ -1344,28 +1640,28 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
      */
-    java.lang.String getBucket();
+    java.lang.String getBucketName();
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bytes for bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
      */
     com.google.protobuf.ByteString
-        getBucketBytes();
+        getBucketNameBytes();
 
     /**
-     * <code>string key = 2;</code>
-     * @return The key.
+     * <code>string objectName = 2;</code>
+     * @return The objectName.
      */
-    java.lang.String getKey();
+    java.lang.String getObjectName();
     /**
-     * <code>string key = 2;</code>
-     * @return The bytes for key.
+     * <code>string objectName = 2;</code>
+     * @return The bytes for objectName.
      */
     com.google.protobuf.ByteString
-        getKeyBytes();
+        getObjectNameBytes();
   }
   /**
    * Protobuf type {@code storage.assisted_consultation.GetObjectRequest}
@@ -1380,8 +1676,8 @@ public final class StorageClass {
       super(builder);
     }
     private GetObjectRequest() {
-      bucket_ = "";
-      key_ = "";
+      bucketName_ = "";
+      objectName_ = "";
     }
 
     @java.lang.Override
@@ -1404,78 +1700,78 @@ public final class StorageClass {
               storage.StorageClass.GetObjectRequest.class, storage.StorageClass.GetObjectRequest.Builder.class);
     }
 
-    public static final int BUCKET_FIELD_NUMBER = 1;
+    public static final int BUCKETNAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object bucket_ = "";
+    private volatile java.lang.Object bucketName_ = "";
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
      */
     @java.lang.Override
-    public java.lang.String getBucket() {
-      java.lang.Object ref = bucket_;
+    public java.lang.String getBucketName() {
+      java.lang.Object ref = bucketName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        bucket_ = s;
+        bucketName_ = s;
         return s;
       }
     }
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bytes for bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getBucketBytes() {
-      java.lang.Object ref = bucket_;
+        getBucketNameBytes() {
+      java.lang.Object ref = bucketName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        bucket_ = b;
+        bucketName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int KEY_FIELD_NUMBER = 2;
+    public static final int OBJECTNAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object key_ = "";
+    private volatile java.lang.Object objectName_ = "";
     /**
-     * <code>string key = 2;</code>
-     * @return The key.
+     * <code>string objectName = 2;</code>
+     * @return The objectName.
      */
     @java.lang.Override
-    public java.lang.String getKey() {
-      java.lang.Object ref = key_;
+    public java.lang.String getObjectName() {
+      java.lang.Object ref = objectName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        key_ = s;
+        objectName_ = s;
         return s;
       }
     }
     /**
-     * <code>string key = 2;</code>
-     * @return The bytes for key.
+     * <code>string objectName = 2;</code>
+     * @return The bytes for objectName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getKeyBytes() {
-      java.lang.Object ref = key_;
+        getObjectNameBytes() {
+      java.lang.Object ref = objectName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        key_ = b;
+        objectName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1496,11 +1792,11 @@ public final class StorageClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucket_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucket_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucketName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(key_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, key_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, objectName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1511,11 +1807,11 @@ public final class StorageClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucket_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucket_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucketName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(key_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, key_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, objectName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1532,10 +1828,10 @@ public final class StorageClass {
       }
       storage.StorageClass.GetObjectRequest other = (storage.StorageClass.GetObjectRequest) obj;
 
-      if (!getBucket()
-          .equals(other.getBucket())) return false;
-      if (!getKey()
-          .equals(other.getKey())) return false;
+      if (!getBucketName()
+          .equals(other.getBucketName())) return false;
+      if (!getObjectName()
+          .equals(other.getObjectName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1547,10 +1843,10 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKET_FIELD_NUMBER;
-      hash = (53 * hash) + getBucket().hashCode();
-      hash = (37 * hash) + KEY_FIELD_NUMBER;
-      hash = (53 * hash) + getKey().hashCode();
+      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getBucketName().hashCode();
+      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getObjectName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1682,8 +1978,8 @@ public final class StorageClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bucket_ = "";
-        key_ = "";
+        bucketName_ = "";
+        objectName_ = "";
         return this;
       }
 
@@ -1718,10 +2014,10 @@ public final class StorageClass {
       private void buildPartial0(storage.StorageClass.GetObjectRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bucket_ = bucket_;
+          result.bucketName_ = bucketName_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.key_ = key_;
+          result.objectName_ = objectName_;
         }
       }
 
@@ -1769,13 +2065,13 @@ public final class StorageClass {
 
       public Builder mergeFrom(storage.StorageClass.GetObjectRequest other) {
         if (other == storage.StorageClass.GetObjectRequest.getDefaultInstance()) return this;
-        if (!other.getBucket().isEmpty()) {
-          bucket_ = other.bucket_;
+        if (!other.getBucketName().isEmpty()) {
+          bucketName_ = other.bucketName_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getKey().isEmpty()) {
-          key_ = other.key_;
+        if (!other.getObjectName().isEmpty()) {
+          objectName_ = other.objectName_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -1806,12 +2102,12 @@ public final class StorageClass {
                 done = true;
                 break;
               case 10: {
-                bucket_ = input.readStringRequireUtf8();
+                bucketName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                key_ = input.readStringRequireUtf8();
+                objectName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -1832,145 +2128,145 @@ public final class StorageClass {
       }
       private int bitField0_;
 
-      private java.lang.Object bucket_ = "";
+      private java.lang.Object bucketName_ = "";
       /**
-       * <code>string bucket = 1;</code>
-       * @return The bucket.
+       * <code>string bucketName = 1;</code>
+       * @return The bucketName.
        */
-      public java.lang.String getBucket() {
-        java.lang.Object ref = bucket_;
+      public java.lang.String getBucketName() {
+        java.lang.Object ref = bucketName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          bucket_ = s;
+          bucketName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @return The bytes for bucket.
+       * <code>string bucketName = 1;</code>
+       * @return The bytes for bucketName.
        */
       public com.google.protobuf.ByteString
-          getBucketBytes() {
-        java.lang.Object ref = bucket_;
+          getBucketNameBytes() {
+        java.lang.Object ref = bucketName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          bucket_ = b;
+          bucketName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @param value The bucket to set.
+       * <code>string bucketName = 1;</code>
+       * @param value The bucketName to set.
        * @return This builder for chaining.
        */
-      public Builder setBucket(
+      public Builder setBucketName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        bucket_ = value;
+        bucketName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string bucket = 1;</code>
+       * <code>string bucketName = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBucket() {
-        bucket_ = getDefaultInstance().getBucket();
+      public Builder clearBucketName() {
+        bucketName_ = getDefaultInstance().getBucketName();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @param value The bytes for bucket to set.
+       * <code>string bucketName = 1;</code>
+       * @param value The bytes for bucketName to set.
        * @return This builder for chaining.
        */
-      public Builder setBucketBytes(
+      public Builder setBucketNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        bucket_ = value;
+        bucketName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object key_ = "";
+      private java.lang.Object objectName_ = "";
       /**
-       * <code>string key = 2;</code>
-       * @return The key.
+       * <code>string objectName = 2;</code>
+       * @return The objectName.
        */
-      public java.lang.String getKey() {
-        java.lang.Object ref = key_;
+      public java.lang.String getObjectName() {
+        java.lang.Object ref = objectName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          key_ = s;
+          objectName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string key = 2;</code>
-       * @return The bytes for key.
+       * <code>string objectName = 2;</code>
+       * @return The bytes for objectName.
        */
       public com.google.protobuf.ByteString
-          getKeyBytes() {
-        java.lang.Object ref = key_;
+          getObjectNameBytes() {
+        java.lang.Object ref = objectName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          key_ = b;
+          objectName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string key = 2;</code>
-       * @param value The key to set.
+       * <code>string objectName = 2;</code>
+       * @param value The objectName to set.
        * @return This builder for chaining.
        */
-      public Builder setKey(
+      public Builder setObjectName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        key_ = value;
+        objectName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string key = 2;</code>
+       * <code>string objectName = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKey() {
-        key_ = getDefaultInstance().getKey();
+      public Builder clearObjectName() {
+        objectName_ = getDefaultInstance().getObjectName();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string key = 2;</code>
-       * @param value The bytes for key to set.
+       * <code>string objectName = 2;</code>
+       * @param value The bytes for objectName to set.
        * @return This builder for chaining.
        */
-      public Builder setKeyBytes(
+      public Builder setObjectNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        key_ = value;
+        objectName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2044,10 +2340,10 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes content = 1;</code>
-     * @return The content.
+     * <code>bytes body = 1;</code>
+     * @return The body.
      */
-    com.google.protobuf.ByteString getContent();
+    com.google.protobuf.ByteString getBody();
   }
   /**
    * Protobuf type {@code storage.assisted_consultation.GetObjectResponse}
@@ -2062,7 +2358,7 @@ public final class StorageClass {
       super(builder);
     }
     private GetObjectResponse() {
-      content_ = com.google.protobuf.ByteString.EMPTY;
+      body_ = com.google.protobuf.ByteString.EMPTY;
     }
 
     @java.lang.Override
@@ -2085,15 +2381,15 @@ public final class StorageClass {
               storage.StorageClass.GetObjectResponse.class, storage.StorageClass.GetObjectResponse.Builder.class);
     }
 
-    public static final int CONTENT_FIELD_NUMBER = 1;
-    private com.google.protobuf.ByteString content_ = com.google.protobuf.ByteString.EMPTY;
+    public static final int BODY_FIELD_NUMBER = 1;
+    private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes content = 1;</code>
-     * @return The content.
+     * <code>bytes body = 1;</code>
+     * @return The body.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString getContent() {
-      return content_;
+    public com.google.protobuf.ByteString getBody() {
+      return body_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2110,8 +2406,8 @@ public final class StorageClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!content_.isEmpty()) {
-        output.writeBytes(1, content_);
+      if (!body_.isEmpty()) {
+        output.writeBytes(1, body_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2122,9 +2418,9 @@ public final class StorageClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!content_.isEmpty()) {
+      if (!body_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(1, content_);
+          .computeBytesSize(1, body_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2141,8 +2437,8 @@ public final class StorageClass {
       }
       storage.StorageClass.GetObjectResponse other = (storage.StorageClass.GetObjectResponse) obj;
 
-      if (!getContent()
-          .equals(other.getContent())) return false;
+      if (!getBody()
+          .equals(other.getBody())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2154,8 +2450,8 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CONTENT_FIELD_NUMBER;
-      hash = (53 * hash) + getContent().hashCode();
+      hash = (37 * hash) + BODY_FIELD_NUMBER;
+      hash = (53 * hash) + getBody().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2287,7 +2583,7 @@ public final class StorageClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        content_ = com.google.protobuf.ByteString.EMPTY;
+        body_ = com.google.protobuf.ByteString.EMPTY;
         return this;
       }
 
@@ -2322,7 +2618,7 @@ public final class StorageClass {
       private void buildPartial0(storage.StorageClass.GetObjectResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.content_ = content_;
+          result.body_ = body_;
         }
       }
 
@@ -2370,8 +2666,8 @@ public final class StorageClass {
 
       public Builder mergeFrom(storage.StorageClass.GetObjectResponse other) {
         if (other == storage.StorageClass.GetObjectResponse.getDefaultInstance()) return this;
-        if (other.getContent() != com.google.protobuf.ByteString.EMPTY) {
-          setContent(other.getContent());
+        if (other.getBody() != com.google.protobuf.ByteString.EMPTY) {
+          setBody(other.getBody());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2400,7 +2696,7 @@ public final class StorageClass {
                 done = true;
                 break;
               case 10: {
-                content_ = input.readBytes();
+                body_ = input.readBytes();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -2421,34 +2717,34 @@ public final class StorageClass {
       }
       private int bitField0_;
 
-      private com.google.protobuf.ByteString content_ = com.google.protobuf.ByteString.EMPTY;
+      private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes content = 1;</code>
-       * @return The content.
+       * <code>bytes body = 1;</code>
+       * @return The body.
        */
       @java.lang.Override
-      public com.google.protobuf.ByteString getContent() {
-        return content_;
+      public com.google.protobuf.ByteString getBody() {
+        return body_;
       }
       /**
-       * <code>bytes content = 1;</code>
-       * @param value The content to set.
+       * <code>bytes body = 1;</code>
+       * @param value The body to set.
        * @return This builder for chaining.
        */
-      public Builder setContent(com.google.protobuf.ByteString value) {
+      public Builder setBody(com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
-        content_ = value;
+        body_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bytes content = 1;</code>
+       * <code>bytes body = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearContent() {
+      public Builder clearBody() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        content_ = getDefaultInstance().getContent();
+        body_ = getDefaultInstance().getBody();
         onChanged();
         return this;
       }
@@ -2521,16 +2817,16 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
      */
-    java.lang.String getBucket();
+    java.lang.String getBucketName();
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bytes for bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
      */
     com.google.protobuf.ByteString
-        getBucketBytes();
+        getBucketNameBytes();
 
     /**
      * <code>string prefix = 2;</code>
@@ -2545,10 +2841,10 @@ public final class StorageClass {
         getPrefixBytes();
 
     /**
-     * <code>int32 max_keys = 3;</code>
+     * <code>int64 max_keys = 3;</code>
      * @return The maxKeys.
      */
-    int getMaxKeys();
+    long getMaxKeys();
   }
   /**
    * Protobuf type {@code storage.assisted_consultation.ListObjectsRequest}
@@ -2563,7 +2859,7 @@ public final class StorageClass {
       super(builder);
     }
     private ListObjectsRequest() {
-      bucket_ = "";
+      bucketName_ = "";
       prefix_ = "";
     }
 
@@ -2587,39 +2883,39 @@ public final class StorageClass {
               storage.StorageClass.ListObjectsRequest.class, storage.StorageClass.ListObjectsRequest.Builder.class);
     }
 
-    public static final int BUCKET_FIELD_NUMBER = 1;
+    public static final int BUCKETNAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object bucket_ = "";
+    private volatile java.lang.Object bucketName_ = "";
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
      */
     @java.lang.Override
-    public java.lang.String getBucket() {
-      java.lang.Object ref = bucket_;
+    public java.lang.String getBucketName() {
+      java.lang.Object ref = bucketName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        bucket_ = s;
+        bucketName_ = s;
         return s;
       }
     }
     /**
-     * <code>string bucket = 1;</code>
-     * @return The bytes for bucket.
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getBucketBytes() {
-      java.lang.Object ref = bucket_;
+        getBucketNameBytes() {
+      java.lang.Object ref = bucketName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        bucket_ = b;
+        bucketName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -2666,13 +2962,13 @@ public final class StorageClass {
     }
 
     public static final int MAX_KEYS_FIELD_NUMBER = 3;
-    private int maxKeys_ = 0;
+    private long maxKeys_ = 0L;
     /**
-     * <code>int32 max_keys = 3;</code>
+     * <code>int64 max_keys = 3;</code>
      * @return The maxKeys.
      */
     @java.lang.Override
-    public int getMaxKeys() {
+    public long getMaxKeys() {
       return maxKeys_;
     }
 
@@ -2690,14 +2986,14 @@ public final class StorageClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucket_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucket_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucketName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prefix_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, prefix_);
       }
-      if (maxKeys_ != 0) {
-        output.writeInt32(3, maxKeys_);
+      if (maxKeys_ != 0L) {
+        output.writeInt64(3, maxKeys_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2708,15 +3004,15 @@ public final class StorageClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucket_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucket_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucketName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prefix_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, prefix_);
       }
-      if (maxKeys_ != 0) {
+      if (maxKeys_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, maxKeys_);
+          .computeInt64Size(3, maxKeys_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2733,8 +3029,8 @@ public final class StorageClass {
       }
       storage.StorageClass.ListObjectsRequest other = (storage.StorageClass.ListObjectsRequest) obj;
 
-      if (!getBucket()
-          .equals(other.getBucket())) return false;
+      if (!getBucketName()
+          .equals(other.getBucketName())) return false;
       if (!getPrefix()
           .equals(other.getPrefix())) return false;
       if (getMaxKeys()
@@ -2750,12 +3046,13 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKET_FIELD_NUMBER;
-      hash = (53 * hash) + getBucket().hashCode();
+      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getBucketName().hashCode();
       hash = (37 * hash) + PREFIX_FIELD_NUMBER;
       hash = (53 * hash) + getPrefix().hashCode();
       hash = (37 * hash) + MAX_KEYS_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxKeys();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMaxKeys());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2887,9 +3184,9 @@ public final class StorageClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bucket_ = "";
+        bucketName_ = "";
         prefix_ = "";
-        maxKeys_ = 0;
+        maxKeys_ = 0L;
         return this;
       }
 
@@ -2924,7 +3221,7 @@ public final class StorageClass {
       private void buildPartial0(storage.StorageClass.ListObjectsRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bucket_ = bucket_;
+          result.bucketName_ = bucketName_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.prefix_ = prefix_;
@@ -2978,8 +3275,8 @@ public final class StorageClass {
 
       public Builder mergeFrom(storage.StorageClass.ListObjectsRequest other) {
         if (other == storage.StorageClass.ListObjectsRequest.getDefaultInstance()) return this;
-        if (!other.getBucket().isEmpty()) {
-          bucket_ = other.bucket_;
+        if (!other.getBucketName().isEmpty()) {
+          bucketName_ = other.bucketName_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -2988,7 +3285,7 @@ public final class StorageClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getMaxKeys() != 0) {
+        if (other.getMaxKeys() != 0L) {
           setMaxKeys(other.getMaxKeys());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3018,7 +3315,7 @@ public final class StorageClass {
                 done = true;
                 break;
               case 10: {
-                bucket_ = input.readStringRequireUtf8();
+                bucketName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -3028,7 +3325,7 @@ public final class StorageClass {
                 break;
               } // case 18
               case 24: {
-                maxKeys_ = input.readInt32();
+                maxKeys_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
@@ -3049,73 +3346,73 @@ public final class StorageClass {
       }
       private int bitField0_;
 
-      private java.lang.Object bucket_ = "";
+      private java.lang.Object bucketName_ = "";
       /**
-       * <code>string bucket = 1;</code>
-       * @return The bucket.
+       * <code>string bucketName = 1;</code>
+       * @return The bucketName.
        */
-      public java.lang.String getBucket() {
-        java.lang.Object ref = bucket_;
+      public java.lang.String getBucketName() {
+        java.lang.Object ref = bucketName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          bucket_ = s;
+          bucketName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @return The bytes for bucket.
+       * <code>string bucketName = 1;</code>
+       * @return The bytes for bucketName.
        */
       public com.google.protobuf.ByteString
-          getBucketBytes() {
-        java.lang.Object ref = bucket_;
+          getBucketNameBytes() {
+        java.lang.Object ref = bucketName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          bucket_ = b;
+          bucketName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @param value The bucket to set.
+       * <code>string bucketName = 1;</code>
+       * @param value The bucketName to set.
        * @return This builder for chaining.
        */
-      public Builder setBucket(
+      public Builder setBucketName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        bucket_ = value;
+        bucketName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string bucket = 1;</code>
+       * <code>string bucketName = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBucket() {
-        bucket_ = getDefaultInstance().getBucket();
+      public Builder clearBucketName() {
+        bucketName_ = getDefaultInstance().getBucketName();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string bucket = 1;</code>
-       * @param value The bytes for bucket to set.
+       * <code>string bucketName = 1;</code>
+       * @param value The bytes for bucketName to set.
        * @return This builder for chaining.
        */
-      public Builder setBucketBytes(
+      public Builder setBucketNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        bucket_ = value;
+        bucketName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -3193,21 +3490,21 @@ public final class StorageClass {
         return this;
       }
 
-      private int maxKeys_ ;
+      private long maxKeys_ ;
       /**
-       * <code>int32 max_keys = 3;</code>
+       * <code>int64 max_keys = 3;</code>
        * @return The maxKeys.
        */
       @java.lang.Override
-      public int getMaxKeys() {
+      public long getMaxKeys() {
         return maxKeys_;
       }
       /**
-       * <code>int32 max_keys = 3;</code>
+       * <code>int64 max_keys = 3;</code>
        * @param value The maxKeys to set.
        * @return This builder for chaining.
        */
-      public Builder setMaxKeys(int value) {
+      public Builder setMaxKeys(long value) {
 
         maxKeys_ = value;
         bitField0_ |= 0x00000004;
@@ -3215,12 +3512,12 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>int32 max_keys = 3;</code>
+       * <code>int64 max_keys = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxKeys() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        maxKeys_ = 0;
+        maxKeys_ = 0L;
         onChanged();
         return this;
       }
@@ -5036,28 +5333,30 @@ public final class StorageClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025storage/storage.proto\022\035storage.assiste" +
-      "d_consultation\"@\n\020PutObjectRequest\022\016\n\006bu" +
-      "cket\030\001 \001(\t\022\013\n\003key\030\002 \001(\t\022\017\n\007content\030\003 \001(\014" +
-      "\" \n\021PutObjectResponse\022\013\n\003url\030\002 \001(\t\"/\n\020Ge" +
-      "tObjectRequest\022\016\n\006bucket\030\001 \001(\t\022\013\n\003key\030\002 " +
-      "\001(\t\"$\n\021GetObjectResponse\022\017\n\007content\030\001 \001(" +
-      "\014\"F\n\022ListObjectsRequest\022\016\n\006bucket\030\001 \001(\t\022" +
-      "\016\n\006prefix\030\002 \001(\t\022\020\n\010max_keys\030\003 \001(\005\"M\n\023Lis" +
-      "tObjectsResponse\0226\n\007objects\030\001 \003(\0132%.stor" +
-      "age.assisted_consultation.Object\"H\n\006Obje" +
-      "ct\022\013\n\003key\030\001 \001(\t\022\014\n\004size\030\002 \001(\003\022\014\n\004etag\030\003 " +
-      "\001(\t\022\025\n\rstorage_class\030\004 \001(\t2\346\002\n\016StorageSe" +
-      "rvice\022n\n\tPutObject\022/.storage.assisted_co" +
-      "nsultation.PutObjectRequest\0320.storage.as" +
-      "sisted_consultation.PutObjectResponse\022n\n" +
-      "\tGetObject\022/.storage.assisted_consultati" +
-      "on.GetObjectRequest\0320.storage.assisted_c" +
-      "onsultation.GetObjectResponse\022t\n\013ListObj" +
-      "ects\0221.storage.assisted_consultation.Lis" +
-      "tObjectsRequest\0322.storage.assisted_consu" +
-      "ltation.ListObjectsResponseBB\n\007storageB\014" +
-      "StorageClassZ)gitlab.yzygs.com/physician" +
-      "/idl/go/storageb\006proto3"
+      "d_consultation\"x\n\020PutObjectRequest\022\022\n\nbu" +
+      "cketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\022\014\n\004bo" +
+      "dy\030\003 \001(\014\022\024\n\014content_type\030\004 \001(\t\022\030\n\020conten" +
+      "t_encoding\030\005 \001(\t\" \n\021PutObjectResponse\022\013\n" +
+      "\003url\030\001 \001(\t\":\n\020GetObjectRequest\022\022\n\nbucket" +
+      "Name\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\"!\n\021GetObj" +
+      "ectResponse\022\014\n\004body\030\001 \001(\014\"J\n\022ListObjects" +
+      "Request\022\022\n\nbucketName\030\001 \001(\t\022\016\n\006prefix\030\002 " +
+      "\001(\t\022\020\n\010max_keys\030\003 \001(\003\"M\n\023ListObjectsResp" +
+      "onse\0226\n\007objects\030\001 \003(\0132%.storage.assisted" +
+      "_consultation.Object\"H\n\006Object\022\013\n\003key\030\001 " +
+      "\001(\t\022\014\n\004size\030\002 \001(\003\022\014\n\004etag\030\003 \001(\t\022\025\n\rstora" +
+      "ge_class\030\004 \001(\t2\346\002\n\016StorageService\022n\n\tPut" +
+      "Object\022/.storage.assisted_consultation.P" +
+      "utObjectRequest\0320.storage.assisted_consu" +
+      "ltation.PutObjectResponse\022n\n\tGetObject\022/" +
+      ".storage.assisted_consultation.GetObject" +
+      "Request\0320.storage.assisted_consultation." +
+      "GetObjectResponse\022t\n\013ListObjects\0221.stora" +
+      "ge.assisted_consultation.ListObjectsRequ" +
+      "est\0322.storage.assisted_consultation.List" +
+      "ObjectsResponseBB\n\007storageB\014StorageClass" +
+      "Z)gitlab.yzygs.com/physician/idl/go/stor" +
+      "ageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5068,7 +5367,7 @@ public final class StorageClass {
     internal_static_storage_assisted_consultation_PutObjectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_PutObjectRequest_descriptor,
-        new java.lang.String[] { "Bucket", "Key", "Content", });
+        new java.lang.String[] { "BucketName", "ObjectName", "Body", "ContentType", "ContentEncoding", });
     internal_static_storage_assisted_consultation_PutObjectResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_storage_assisted_consultation_PutObjectResponse_fieldAccessorTable = new
@@ -5080,19 +5379,19 @@ public final class StorageClass {
     internal_static_storage_assisted_consultation_GetObjectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_GetObjectRequest_descriptor,
-        new java.lang.String[] { "Bucket", "Key", });
+        new java.lang.String[] { "BucketName", "ObjectName", });
     internal_static_storage_assisted_consultation_GetObjectResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_storage_assisted_consultation_GetObjectResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_GetObjectResponse_descriptor,
-        new java.lang.String[] { "Content", });
+        new java.lang.String[] { "Body", });
     internal_static_storage_assisted_consultation_ListObjectsRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_storage_assisted_consultation_ListObjectsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_ListObjectsRequest_descriptor,
-        new java.lang.String[] { "Bucket", "Prefix", "MaxKeys", });
+        new java.lang.String[] { "BucketName", "Prefix", "MaxKeys", });
     internal_static_storage_assisted_consultation_ListObjectsResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_storage_assisted_consultation_ListObjectsResponse_fieldAccessorTable = new
