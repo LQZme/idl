@@ -41,6 +41,16 @@ public final class StorageClass {
      */
     com.google.protobuf.ByteString
         getObjectNameBytes();
+
+    /**
+     * <pre>
+     *生成的访问链接签名有效时间/秒
+     * </pre>
+     *
+     * <code>int64 expireSeconds = 3;</code>
+     * @return The expireSeconds.
+     */
+    long getExpireSeconds();
   }
   /**
    * Protobuf type {@code storage.assisted_consultation.SignObjectRequest}
@@ -157,6 +167,21 @@ public final class StorageClass {
       }
     }
 
+    public static final int EXPIRESECONDS_FIELD_NUMBER = 3;
+    private long expireSeconds_ = 0L;
+    /**
+     * <pre>
+     *生成的访问链接签名有效时间/秒
+     * </pre>
+     *
+     * <code>int64 expireSeconds = 3;</code>
+     * @return The expireSeconds.
+     */
+    @java.lang.Override
+    public long getExpireSeconds() {
+      return expireSeconds_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -177,6 +202,9 @@ public final class StorageClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, objectName_);
       }
+      if (expireSeconds_ != 0L) {
+        output.writeInt64(3, expireSeconds_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -191,6 +219,10 @@ public final class StorageClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, objectName_);
+      }
+      if (expireSeconds_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, expireSeconds_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -211,6 +243,8 @@ public final class StorageClass {
           .equals(other.getBucketName())) return false;
       if (!getObjectName()
           .equals(other.getObjectName())) return false;
+      if (getExpireSeconds()
+          != other.getExpireSeconds()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -226,6 +260,9 @@ public final class StorageClass {
       hash = (53 * hash) + getBucketName().hashCode();
       hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getObjectName().hashCode();
+      hash = (37 * hash) + EXPIRESECONDS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getExpireSeconds());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -359,6 +396,7 @@ public final class StorageClass {
         bitField0_ = 0;
         bucketName_ = "";
         objectName_ = "";
+        expireSeconds_ = 0L;
         return this;
       }
 
@@ -397,6 +435,9 @@ public final class StorageClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.objectName_ = objectName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.expireSeconds_ = expireSeconds_;
         }
       }
 
@@ -454,6 +495,9 @@ public final class StorageClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.getExpireSeconds() != 0L) {
+          setExpireSeconds(other.getExpireSeconds());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -490,6 +534,11 @@ public final class StorageClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 24: {
+                expireSeconds_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -647,6 +696,50 @@ public final class StorageClass {
         checkByteStringIsUtf8(value);
         objectName_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long expireSeconds_ ;
+      /**
+       * <pre>
+       *生成的访问链接签名有效时间/秒
+       * </pre>
+       *
+       * <code>int64 expireSeconds = 3;</code>
+       * @return The expireSeconds.
+       */
+      @java.lang.Override
+      public long getExpireSeconds() {
+        return expireSeconds_;
+      }
+      /**
+       * <pre>
+       *生成的访问链接签名有效时间/秒
+       * </pre>
+       *
+       * <code>int64 expireSeconds = 3;</code>
+       * @param value The expireSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpireSeconds(long value) {
+
+        expireSeconds_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生成的访问链接签名有效时间/秒
+       * </pre>
+       *
+       * <code>int64 expireSeconds = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpireSeconds() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        expireSeconds_ = 0L;
         onChanged();
         return this;
       }
@@ -1323,6 +1416,16 @@ public final class StorageClass {
      */
     com.google.protobuf.ByteString
         getContentEncodingBytes();
+
+    /**
+     * <pre>
+     *生成的访问链接签名有效时间/秒
+     * </pre>
+     *
+     * <code>int64 expireSeconds = 6;</code>
+     * @return The expireSeconds.
+     */
+    long getExpireSeconds();
   }
   /**
    * Protobuf type {@code storage.assisted_consultation.PutObjectRequest}
@@ -1531,6 +1634,21 @@ public final class StorageClass {
       }
     }
 
+    public static final int EXPIRESECONDS_FIELD_NUMBER = 6;
+    private long expireSeconds_ = 0L;
+    /**
+     * <pre>
+     *生成的访问链接签名有效时间/秒
+     * </pre>
+     *
+     * <code>int64 expireSeconds = 6;</code>
+     * @return The expireSeconds.
+     */
+    @java.lang.Override
+    public long getExpireSeconds() {
+      return expireSeconds_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1560,6 +1678,9 @@ public final class StorageClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentEncoding_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, contentEncoding_);
       }
+      if (expireSeconds_ != 0L) {
+        output.writeInt64(6, expireSeconds_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1584,6 +1705,10 @@ public final class StorageClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentEncoding_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, contentEncoding_);
+      }
+      if (expireSeconds_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, expireSeconds_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1610,6 +1735,8 @@ public final class StorageClass {
           .equals(other.getContentType())) return false;
       if (!getContentEncoding()
           .equals(other.getContentEncoding())) return false;
+      if (getExpireSeconds()
+          != other.getExpireSeconds()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1631,6 +1758,9 @@ public final class StorageClass {
       hash = (53 * hash) + getContentType().hashCode();
       hash = (37 * hash) + CONTENT_ENCODING_FIELD_NUMBER;
       hash = (53 * hash) + getContentEncoding().hashCode();
+      hash = (37 * hash) + EXPIRESECONDS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getExpireSeconds());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1767,6 +1897,7 @@ public final class StorageClass {
         body_ = com.google.protobuf.ByteString.EMPTY;
         contentType_ = "";
         contentEncoding_ = "";
+        expireSeconds_ = 0L;
         return this;
       }
 
@@ -1814,6 +1945,9 @@ public final class StorageClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.contentEncoding_ = contentEncoding_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.expireSeconds_ = expireSeconds_;
         }
       }
 
@@ -1884,6 +2018,9 @@ public final class StorageClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (other.getExpireSeconds() != 0L) {
+          setExpireSeconds(other.getExpireSeconds());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1935,6 +2072,11 @@ public final class StorageClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 48: {
+                expireSeconds_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2268,6 +2410,50 @@ public final class StorageClass {
         checkByteStringIsUtf8(value);
         contentEncoding_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private long expireSeconds_ ;
+      /**
+       * <pre>
+       *生成的访问链接签名有效时间/秒
+       * </pre>
+       *
+       * <code>int64 expireSeconds = 6;</code>
+       * @return The expireSeconds.
+       */
+      @java.lang.Override
+      public long getExpireSeconds() {
+        return expireSeconds_;
+      }
+      /**
+       * <pre>
+       *生成的访问链接签名有效时间/秒
+       * </pre>
+       *
+       * <code>int64 expireSeconds = 6;</code>
+       * @param value The expireSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpireSeconds(long value) {
+
+        expireSeconds_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生成的访问链接签名有效时间/秒
+       * </pre>
+       *
+       * <code>int64 expireSeconds = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpireSeconds() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        expireSeconds_ = 0L;
         onChanged();
         return this;
       }
@@ -6595,35 +6781,36 @@ public final class StorageClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025storage/storage.proto\022\035storage.assiste" +
-      "d_consultation\";\n\021SignObjectRequest\022\022\n\nb" +
-      "ucketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\"!\n\022S" +
-      "ignObjectResponse\022\013\n\003url\030\001 \001(\t\"x\n\020PutObj" +
-      "ectRequest\022\022\n\nbucketName\030\001 \001(\t\022\022\n\nobject" +
-      "Name\030\002 \001(\t\022\014\n\004body\030\003 \001(\014\022\024\n\014content_type" +
-      "\030\004 \001(\t\022\030\n\020content_encoding\030\005 \001(\t\" \n\021PutO" +
-      "bjectResponse\022\013\n\003url\030\001 \001(\t\":\n\020GetObjectR" +
-      "equest\022\022\n\nbucketName\030\001 \001(\t\022\022\n\nobjectName" +
-      "\030\002 \001(\t\"!\n\021GetObjectResponse\022\014\n\004body\030\001 \001(" +
-      "\014\"J\n\022ListObjectsRequest\022\022\n\nbucketName\030\001 " +
-      "\001(\t\022\016\n\006prefix\030\002 \001(\t\022\020\n\010max_keys\030\003 \001(\003\"M\n" +
-      "\023ListObjectsResponse\0226\n\007objects\030\001 \003(\0132%." +
-      "storage.assisted_consultation.Object\"H\n\006" +
-      "Object\022\013\n\003key\030\001 \001(\t\022\014\n\004size\030\002 \001(\003\022\014\n\004eta" +
-      "g\030\003 \001(\t\022\025\n\rstorage_class\030\004 \001(\t2\331\003\n\016Stora" +
-      "geService\022n\n\tPutObject\022/.storage.assiste" +
-      "d_consultation.PutObjectRequest\0320.storag" +
-      "e.assisted_consultation.PutObjectRespons" +
-      "e\022n\n\tGetObject\022/.storage.assisted_consul" +
-      "tation.GetObjectRequest\0320.storage.assist" +
-      "ed_consultation.GetObjectResponse\022q\n\nSig" +
-      "nObject\0220.storage.assisted_consultation." +
-      "SignObjectRequest\0321.storage.assisted_con" +
-      "sultation.SignObjectResponse\022t\n\013ListObje" +
-      "cts\0221.storage.assisted_consultation.List" +
-      "ObjectsRequest\0322.storage.assisted_consul" +
-      "tation.ListObjectsResponseBB\n\007storageB\014S" +
-      "torageClassZ)gitlab.yzygs.com/physician/" +
-      "idl/go/storageb\006proto3"
+      "d_consultation\"R\n\021SignObjectRequest\022\022\n\nb" +
+      "ucketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\022\025\n\re" +
+      "xpireSeconds\030\003 \001(\003\"!\n\022SignObjectResponse" +
+      "\022\013\n\003url\030\001 \001(\t\"\217\001\n\020PutObjectRequest\022\022\n\nbu" +
+      "cketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\022\014\n\004bo" +
+      "dy\030\003 \001(\014\022\024\n\014content_type\030\004 \001(\t\022\030\n\020conten" +
+      "t_encoding\030\005 \001(\t\022\025\n\rexpireSeconds\030\006 \001(\003\"" +
+      " \n\021PutObjectResponse\022\013\n\003url\030\001 \001(\t\":\n\020Get" +
+      "ObjectRequest\022\022\n\nbucketName\030\001 \001(\t\022\022\n\nobj" +
+      "ectName\030\002 \001(\t\"!\n\021GetObjectResponse\022\014\n\004bo" +
+      "dy\030\001 \001(\014\"J\n\022ListObjectsRequest\022\022\n\nbucket" +
+      "Name\030\001 \001(\t\022\016\n\006prefix\030\002 \001(\t\022\020\n\010max_keys\030\003" +
+      " \001(\003\"M\n\023ListObjectsResponse\0226\n\007objects\030\001" +
+      " \003(\0132%.storage.assisted_consultation.Obj" +
+      "ect\"H\n\006Object\022\013\n\003key\030\001 \001(\t\022\014\n\004size\030\002 \001(\003" +
+      "\022\014\n\004etag\030\003 \001(\t\022\025\n\rstorage_class\030\004 \001(\t2\331\003" +
+      "\n\016StorageService\022n\n\tPutObject\022/.storage." +
+      "assisted_consultation.PutObjectRequest\0320" +
+      ".storage.assisted_consultation.PutObject" +
+      "Response\022n\n\tGetObject\022/.storage.assisted" +
+      "_consultation.GetObjectRequest\0320.storage" +
+      ".assisted_consultation.GetObjectResponse" +
+      "\022q\n\nSignObject\0220.storage.assisted_consul" +
+      "tation.SignObjectRequest\0321.storage.assis" +
+      "ted_consultation.SignObjectResponse\022t\n\013L" +
+      "istObjects\0221.storage.assisted_consultati" +
+      "on.ListObjectsRequest\0322.storage.assisted" +
+      "_consultation.ListObjectsResponseBB\n\007sto" +
+      "rageB\014StorageClassZ)gitlab.yzygs.com/phy" +
+      "sician/idl/go/storageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6634,7 +6821,7 @@ public final class StorageClass {
     internal_static_storage_assisted_consultation_SignObjectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_SignObjectRequest_descriptor,
-        new java.lang.String[] { "BucketName", "ObjectName", });
+        new java.lang.String[] { "BucketName", "ObjectName", "ExpireSeconds", });
     internal_static_storage_assisted_consultation_SignObjectResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_storage_assisted_consultation_SignObjectResponse_fieldAccessorTable = new
@@ -6646,7 +6833,7 @@ public final class StorageClass {
     internal_static_storage_assisted_consultation_PutObjectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_PutObjectRequest_descriptor,
-        new java.lang.String[] { "BucketName", "ObjectName", "Body", "ContentType", "ContentEncoding", });
+        new java.lang.String[] { "BucketName", "ObjectName", "Body", "ContentType", "ContentEncoding", "ExpireSeconds", });
     internal_static_storage_assisted_consultation_PutObjectResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_storage_assisted_consultation_PutObjectResponse_fieldAccessorTable = new

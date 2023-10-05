@@ -61,6 +61,8 @@ func (m *SignObjectRequest) validate(all bool) error {
 
 	// no validation rules for ObjectName
 
+	// no validation rules for ExpireSeconds
+
 	if len(errors) > 0 {
 		return SignObjectRequestMultiError(errors)
 	}
@@ -276,6 +278,8 @@ func (m *PutObjectRequest) validate(all bool) error {
 	// no validation rules for ContentType
 
 	// no validation rules for ContentEncoding
+
+	// no validation rules for ExpireSeconds
 
 	if len(errors) > 0 {
 		return PutObjectRequestMultiError(errors)
