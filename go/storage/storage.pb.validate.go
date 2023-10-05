@@ -57,11 +57,15 @@ func (m *PutObjectRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Bucket
+	// no validation rules for BucketName
 
-	// no validation rules for Key
+	// no validation rules for ObjectName
 
-	// no validation rules for Content
+	// no validation rules for Body
+
+	// no validation rules for ContentType
+
+	// no validation rules for ContentEncoding
 
 	if len(errors) > 0 {
 		return PutObjectRequestMultiError(errors)
@@ -267,9 +271,9 @@ func (m *GetObjectRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Bucket
+	// no validation rules for BucketName
 
-	// no validation rules for Key
+	// no validation rules for ObjectName
 
 	if len(errors) > 0 {
 		return GetObjectRequestMultiError(errors)
@@ -371,7 +375,7 @@ func (m *GetObjectResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Content
+	// no validation rules for Body
 
 	if len(errors) > 0 {
 		return GetObjectResponseMultiError(errors)
@@ -475,7 +479,7 @@ func (m *ListObjectsRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Bucket
+	// no validation rules for BucketName
 
 	// no validation rules for Prefix
 

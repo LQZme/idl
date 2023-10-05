@@ -20,7 +20,7 @@
     "assisted_consultationGetObjectResponse": {
       "type": "object",
       "properties": {
-        "content": {
+        "body": {
           "type": "string",
           "format": "byte"
         }
