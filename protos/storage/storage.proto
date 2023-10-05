@@ -16,28 +16,30 @@ service StorageService {
 }
 
 message PutObjectRequest {
-  string bucket = 1;
-  string key = 2;
-  bytes content = 3;
+  string bucketName = 1;
+  string objectName = 2;
+  bytes body = 3;
+  string content_type= 4;
+  string content_encoding = 5;
 }
 
 message PutObjectResponse {
-  string url = 2;
+  string url = 1;
 }
 
 message GetObjectRequest {
-  string bucket = 1;
-  string key = 2;
+  string bucketName = 1;
+  string objectName = 2;
 }
 
 message GetObjectResponse {
-  bytes content = 1;
+  bytes body = 1;
 }
 
 message ListObjectsRequest {
-  string bucket = 1;
+  string bucketName = 1;
   string prefix = 2;
-  int32 max_keys = 3;
+  int64 max_keys = 3;
 }
 
 message ListObjectsResponse {
