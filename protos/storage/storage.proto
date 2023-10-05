@@ -12,7 +12,16 @@ option java_outer_classname = "StorageClass";
 service StorageService {
   rpc PutObject(PutObjectRequest) returns (PutObjectResponse);
   rpc GetObject(GetObjectRequest) returns (GetObjectResponse);
+  rpc SignObject(SignObjectRequest)returns (SignObjectResponse);
   rpc ListObjects(ListObjectsRequest) returns (ListObjectsResponse);
+}
+message SignObjectRequest{
+  string bucketName = 1;
+  string objectName = 2;
+}
+
+message SignObjectResponse{
+  string url = 1;
 }
 
 message PutObjectRequest {
