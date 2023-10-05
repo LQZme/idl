@@ -72,21 +72,21 @@ service CheckService {
 // 素问前台红外检查请求参数
 message ClinicCheckQueryDtoRequest {
     //搜索条件 姓名，手机号或就诊号
-    string search = 1;
+    optional string search = 1;
     //检查id
-    string checkId = 2;
+    optional string checkId = 2;
     //患者id
-    int64 patientId = 3;
-    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
-    int64 checkStatus = 4;
+    optional int64 patientId = 3;
+    //检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+    optional int64 checkStatus = 4;
     //机构code
-    string clinicCode = 5;
+    optional string clinicCode = 5;
     //检查类别 0.全部  1.红外检查  2.舌面检查
-    int64 checkType = 6;
+    optional int64 checkType = 6;
     //开始时间  2023-09-11 15:33
-    string startTime = 7;
+    optional string startTime = 7;
     // 结束时间  2023-09-11 19:33
-    string endTime = 8;
+    optional string endTime = 8;
     // 当前页
     int32 current = 9;
     // 每页显示条数
@@ -98,17 +98,17 @@ message DeviceCheckQueryDtoRequest {
     //设备sn号
     string sn = 1;
     //用户名
-    string username = 2;
+    optional string username = 2;
     //电话号
-    string phone = 3;
+    optional string phone = 3;
     //检查类别 1.红外检查 2.舌面检查
-    int64 checkType = 4;
-    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
-    int64 checkStatus = 5;
+    optional int64 checkType = 4;
+    //检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+    optional  int64 checkStatus = 5;
     //开始时间  2023-09-11 15:33
-    string startTime = 6;
+    optional string startTime = 6;
     // 结束时间  2023-09-11 19:33
-    string endTime = 7;
+    optional string endTime = 7;
     // 当前页
     int32 current = 8;
     // 每页显示条数
@@ -131,7 +131,7 @@ message CheckInfoListVoPageResponse {
 // 红外图像上传参数
 message InfraredDataRequest {
     // 消息id，不能为空
-    string msgId = 1;
+    optional string msgId = 1;
     // 图像温度数组不能为空,List<int64>
     repeated int64 temperatures = 2;
     //温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
@@ -141,9 +141,9 @@ message InfraredDataRequest {
     // 图像高度，不能为空，单位为像素
     int64 imageHeight = 5;
     //体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
-    string positionType = 6;
+    optional string positionType = 6;
     // 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
-    string acquisitionTime = 7;
+    optional string acquisitionTime = 7;
     //环境参数类
     repeated EnvironParamRequest environParams = 8;
     //设备sn号
@@ -226,7 +226,7 @@ message CheckRecordVo {
     int64 project = 11;
     //检查项目名称 1.全身红外检查 2.头面红外检查
     string projectName = 12;
-    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+    //检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
     int64 checkStatus = 13;
     //申请时间
     string applicationTime = 14;
@@ -237,7 +237,7 @@ message CheckRecordVo {
     //前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)
     string aliasName = 17;
 }
-// 外部his,素问检查创建实体
+// 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {
     //设备sn号
     string sn = 1;
@@ -249,37 +249,29 @@ message CreateCheckRecordInsertDtoRequest {
 // 外部his,素问检查创建实体
 message CreateCheckRecordRequest {
     // id
-    int64 id = 1;
+    optional int64 id = 1;
     // 诊所code
     string clinicCode = 2;
     //患者id
     int64 patientId = 3;
     // 检查id
-    string checkId = 4;
+    optional string checkId = 4;
     //就诊单号
-    string visitNo = 5;
+    optional string visitNo = 5;
     //用户名
-    string username = 6;
+    optional string username = 6;
     //电话号
-    string phone = 7;
+    optional string phone = 7;
     //性别 1.男 2.女
-    int64 gender = 8;
+    optional int64 gender = 8;
     //年龄
-    int64 age = 9;
+    optional int64 age = 9;
     //检查类别 1.红外检查 2.舌面检查
-    int64 checkType = 10;
+    optional int64 checkType = 10;
     //检查项目 1.全身红外检查 2.头面红外检查
-    int64 project = 11;
-    //检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
-    int64 checkStatus = 12;
-    //申请时间
-    string applicationTime = 13;
-    //检查时间
-    string checkTime = 14;
-    //创建时间
-    string createTime = 15;
-    //修改时间
-    string updateTime = 16;
+    optional int64 project = 11;
+    //检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+    optional int64 checkStatus = 12;
 }
 
 message CreateCheckResponse {

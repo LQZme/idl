@@ -383,11 +383,10 @@
           "type": "string",
           "title": "机构编号"
         },
-        "items": {
+        "snCodes": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/deviceDeviceSnCodes"
+            "type": "string"
           },
           "title": "设备编号-数组"
         }
@@ -803,15 +802,6 @@
         }
       }
     },
-    "deviceDeviceSnCodes": {
-      "type": "object",
-      "properties": {
-        "sn": {
-          "type": "string",
-          "title": "设备编码"
-        }
-      }
-    },
     "deviceHeartbeatRequest": {
       "type": "object",
       "properties": {
@@ -841,24 +831,15 @@
         }
       }
     },
-    "deviceSn": {
-      "type": "object",
-      "properties": {
-        "sn": {
-          "type": "string",
-          "title": "设备编码"
-        }
-      }
-    },
     "deviceSnCodesQueryRequest": {
       "type": "object",
       "properties": {
-        "items": {
+        "snCodes": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/deviceSn"
-          }
+            "type": "string"
+          },
+          "title": "设备编码集合"
         }
       }
     },

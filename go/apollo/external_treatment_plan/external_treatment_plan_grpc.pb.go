@@ -346,6 +346,8 @@ type ExternalTreatmentPlanAllocationServiceClient interface {
 	List(ctx context.Context, in *ListPlanAllocationRequest, opts ...grpc.CallOption) (*ListPlanAllocationResponse, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新授权配置
+	UpdatePlanAllocation(ctx context.Context, in *UpdatePlanAllocationRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalTreatmentPlanAllocationServiceClient struct {
@@ -383,6 +385,15 @@ func (c *externalTreatmentPlanAllocationServiceClient) ChangeStatus(ctx context.
 	return out, nil
 }
 
+func (c *externalTreatmentPlanAllocationServiceClient) UpdatePlanAllocation(ctx context.Context, in *UpdatePlanAllocationRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/UpdatePlanAllocation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentPlanAllocationServiceServer is the server API for ExternalTreatmentPlanAllocationService service.
 // All implementations must embed UnimplementedExternalTreatmentPlanAllocationServiceServer
 // for forward compatibility
@@ -393,6 +404,8 @@ type ExternalTreatmentPlanAllocationServiceServer interface {
 	List(context.Context, *ListPlanAllocationRequest) (*ListPlanAllocationResponse, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
+	// 更新授权配置
+	UpdatePlanAllocation(context.Context, *UpdatePlanAllocationRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentPlanAllocationServiceServer()
 }
 
@@ -408,6 +421,9 @@ func (UnimplementedExternalTreatmentPlanAllocationServiceServer) List(context.Co
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedExternalTreatmentPlanAllocationServiceServer) UpdatePlanAllocation(context.Context, *UpdatePlanAllocationRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdatePlanAllocation not implemented")
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) mustEmbedUnimplementedExternalTreatmentPlanAllocationServiceServer() {
 }
@@ -477,6 +493,24 @@ func _ExternalTreatmentPlanAllocationService_ChangeStatus_Handler(srv interface{
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentPlanAllocationService_UpdatePlanAllocation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdatePlanAllocationRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).UpdatePlanAllocation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/UpdatePlanAllocation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).UpdatePlanAllocation(ctx, req.(*UpdatePlanAllocationRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentPlanAllocationService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentPlanAllocationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -495,6 +529,10 @@ var ExternalTreatmentPlanAllocationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ChangeStatus",
 			Handler:    _ExternalTreatmentPlanAllocationService_ChangeStatus_Handler,
+		},
+		{
+			MethodName: "UpdatePlanAllocation",
+			Handler:    _ExternalTreatmentPlanAllocationService_UpdatePlanAllocation_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -29,7 +29,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
       "i/annotations.proto\032Papollo/external_tre" +
       "atment_execution_plan/external_treatment" +
-      "_execution_plan.proto2\246\007\n%ExternalTreatm" +
+      "_execution_plan.proto2\342\010\n%ExternalTreatm" +
       "entExecutionPlanService\022\265\001\n\006Create\0227.apo" +
       "llo.external_treatment_execution_plan.Cr" +
       "eateRequest\032@.apollo.external_treatment_" +
@@ -43,21 +43,25 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "nal_treatment_execution_plan.ListRequest" +
       "\0326.apollo.external_treatment_execution_p" +
       "lan.ListResponse\"-\202\323\344\223\002\'\022%/v1/external_t" +
-      "reatment_execution_plan\022\234\001\n\004Exec\0225.apoll" +
+      "reatment_execution_plan\022\223\001\n\004Exec\0225.apoll" +
       "o.external_treatment_execution_plan.Exec" +
-      "Request\032\026.google.protobuf.Empty\"E\202\323\344\223\002?\"" +
-      ":/v1/external_treatment_execution_plan/p" +
-      "roject/{project_id}:\001*\022\325\001\n\016PrintSituatio" +
-      "n\022?.apollo.external_treatment_execution_" +
-      "plan.PrintSituationRequest\032@.apollo.exte" +
-      "rnal_treatment_execution_plan.PrintSitua" +
-      "tionResponse\"@\202\323\344\223\002:\0228/v1/external_treat" +
-      "ment_execution_plan/record/{record_id}B\234" +
-      "\001\n&zeus.external_treatment_execution_pla" +
-      "nB(ExternalTreatmentExecutionPlanOuterCl" +
-      "assZHgitlab.yzygs.com/physician/idl/go/z" +
-      "eus/external_treatment_execution_planb\006p" +
-      "roto3"
+      "Request\032\026.google.protobuf.Empty\"<\202\323\344\223\0026\032" +
+      "1/v1/external_treatment_execution_plan/r" +
+      "ecord/{id}:\001*\022\316\001\n\016PrintSituation\022?.apoll" +
+      "o.external_treatment_execution_plan.Prin" +
+      "tSituationRequest\032@.apollo.external_trea" +
+      "tment_execution_plan.PrintSituationRespo" +
+      "nse\"9\202\323\344\223\0023\0221/v1/external_treatment_exec" +
+      "ution_plan/record/{id}\022\311\001\n\016ListExecRecor" +
+      "d\022?.apollo.external_treatment_execution_" +
+      "plan.ListExecRecordRequest\032@.apollo.exte" +
+      "rnal_treatment_execution_plan.ListExecRe" +
+      "cordResponse\"4\202\323\344\223\002.\022,/v1/external_treat" +
+      "ment_execution_plan/recordB\234\001\n&zeus.exte" +
+      "rnal_treatment_execution_planB(ExternalT" +
+      "reatmentExecutionPlanOuterClassZHgitlab." +
+      "yzygs.com/physician/idl/go/zeus/external" +
+      "_treatment_execution_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
