@@ -35,6 +35,216 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on SignObjectRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *SignObjectRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SignObjectRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SignObjectRequestMultiError, or nil if none found.
+func (m *SignObjectRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SignObjectRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for BucketName
+
+	// no validation rules for ObjectName
+
+	if len(errors) > 0 {
+		return SignObjectRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// SignObjectRequestMultiError is an error wrapping multiple validation errors
+// returned by SignObjectRequest.ValidateAll() if the designated constraints
+// aren't met.
+type SignObjectRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SignObjectRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SignObjectRequestMultiError) AllErrors() []error { return m }
+
+// SignObjectRequestValidationError is the validation error returned by
+// SignObjectRequest.Validate if the designated constraints aren't met.
+type SignObjectRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SignObjectRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SignObjectRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SignObjectRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SignObjectRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SignObjectRequestValidationError) ErrorName() string {
+	return "SignObjectRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SignObjectRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSignObjectRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SignObjectRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SignObjectRequestValidationError{}
+
+// Validate checks the field values on SignObjectResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SignObjectResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SignObjectResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SignObjectResponseMultiError, or nil if none found.
+func (m *SignObjectResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SignObjectResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Url
+
+	if len(errors) > 0 {
+		return SignObjectResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// SignObjectResponseMultiError is an error wrapping multiple validation errors
+// returned by SignObjectResponse.ValidateAll() if the designated constraints
+// aren't met.
+type SignObjectResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SignObjectResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SignObjectResponseMultiError) AllErrors() []error { return m }
+
+// SignObjectResponseValidationError is the validation error returned by
+// SignObjectResponse.Validate if the designated constraints aren't met.
+type SignObjectResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SignObjectResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SignObjectResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SignObjectResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SignObjectResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SignObjectResponseValidationError) ErrorName() string {
+	return "SignObjectResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SignObjectResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSignObjectResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SignObjectResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SignObjectResponseValidationError{}
+
 // Validate checks the field values on PutObjectRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.

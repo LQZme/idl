@@ -24,6 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 type StorageServiceClient interface {
 	PutObject(ctx context.Context, in *PutObjectRequest, opts ...grpc.CallOption) (*PutObjectResponse, error)
 	GetObject(ctx context.Context, in *GetObjectRequest, opts ...grpc.CallOption) (*GetObjectResponse, error)
+	SignObject(ctx context.Context, in *SignObjectRequest, opts ...grpc.CallOption) (*SignObjectResponse, error)
 	ListObjects(ctx context.Context, in *ListObjectsRequest, opts ...grpc.CallOption) (*ListObjectsResponse, error)
 }
 
@@ -53,6 +54,15 @@ func (c *storageServiceClient) GetObject(ctx context.Context, in *GetObjectReque
 	return out, nil
 }
 
+func (c *storageServiceClient) SignObject(ctx context.Context, in *SignObjectRequest, opts ...grpc.CallOption) (*SignObjectResponse, error) {
+	out := new(SignObjectResponse)
+	err := c.cc.Invoke(ctx, "/storage.assisted_consultation.StorageService/SignObject", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *storageServiceClient) ListObjects(ctx context.Context, in *ListObjectsRequest, opts ...grpc.CallOption) (*ListObjectsResponse, error) {
 	out := new(ListObjectsResponse)
 	err := c.cc.Invoke(ctx, "/storage.assisted_consultation.StorageService/ListObjects", in, out, opts...)
@@ -68,6 +78,7 @@ func (c *storageServiceClient) ListObjects(ctx context.Context, in *ListObjectsR
 type StorageServiceServer interface {
 	PutObject(context.Context, *PutObjectRequest) (*PutObjectResponse, error)
 	GetObject(context.Context, *GetObjectRequest) (*GetObjectResponse, error)
+	SignObject(context.Context, *SignObjectRequest) (*SignObjectResponse, error)
 	ListObjects(context.Context, *ListObjectsRequest) (*ListObjectsResponse, error)
 	mustEmbedUnimplementedStorageServiceServer()
 }
@@ -81,6 +92,9 @@ func (UnimplementedStorageServiceServer) PutObject(context.Context, *PutObjectRe
 }
 func (UnimplementedStorageServiceServer) GetObject(context.Context, *GetObjectRequest) (*GetObjectResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetObject not implemented")
+}
+func (UnimplementedStorageServiceServer) SignObject(context.Context, *SignObjectRequest) (*SignObjectResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SignObject not implemented")
 }
 func (UnimplementedStorageServiceServer) ListObjects(context.Context, *ListObjectsRequest) (*ListObjectsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListObjects not implemented")
@@ -134,6 +148,24 @@ func _StorageService_GetObject_Handler(srv interface{}, ctx context.Context, dec
 	return interceptor(ctx, in, info, handler)
 }
 
+func _StorageService_SignObject_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SignObjectRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(StorageServiceServer).SignObject(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/storage.assisted_consultation.StorageService/SignObject",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(StorageServiceServer).SignObject(ctx, req.(*SignObjectRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _StorageService_ListObjects_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ListObjectsRequest)
 	if err := dec(in); err != nil {
@@ -166,6 +198,10 @@ var StorageService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetObject",
 			Handler:    _StorageService_GetObject_Handler,
+		},
+		{
+			MethodName: "SignObject",
+			Handler:    _StorageService_SignObject_Handler,
 		},
 		{
 			MethodName: "ListObjects",

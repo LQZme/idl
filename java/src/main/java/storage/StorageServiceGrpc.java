@@ -77,6 +77,37 @@ public final class StorageServiceGrpc {
     return getGetObjectMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<storage.StorageClass.SignObjectRequest,
+      storage.StorageClass.SignObjectResponse> getSignObjectMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SignObject",
+      requestType = storage.StorageClass.SignObjectRequest.class,
+      responseType = storage.StorageClass.SignObjectResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<storage.StorageClass.SignObjectRequest,
+      storage.StorageClass.SignObjectResponse> getSignObjectMethod() {
+    io.grpc.MethodDescriptor<storage.StorageClass.SignObjectRequest, storage.StorageClass.SignObjectResponse> getSignObjectMethod;
+    if ((getSignObjectMethod = StorageServiceGrpc.getSignObjectMethod) == null) {
+      synchronized (StorageServiceGrpc.class) {
+        if ((getSignObjectMethod = StorageServiceGrpc.getSignObjectMethod) == null) {
+          StorageServiceGrpc.getSignObjectMethod = getSignObjectMethod =
+              io.grpc.MethodDescriptor.<storage.StorageClass.SignObjectRequest, storage.StorageClass.SignObjectResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SignObject"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  storage.StorageClass.SignObjectRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  storage.StorageClass.SignObjectResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new StorageServiceMethodDescriptorSupplier("SignObject"))
+              .build();
+        }
+      }
+    }
+    return getSignObjectMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<storage.StorageClass.ListObjectsRequest,
       storage.StorageClass.ListObjectsResponse> getListObjectsMethod;
 
@@ -172,6 +203,13 @@ public final class StorageServiceGrpc {
 
     /**
      */
+    public void signObject(storage.StorageClass.SignObjectRequest request,
+        io.grpc.stub.StreamObserver<storage.StorageClass.SignObjectResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSignObjectMethod(), responseObserver);
+    }
+
+    /**
+     */
     public void listObjects(storage.StorageClass.ListObjectsRequest request,
         io.grpc.stub.StreamObserver<storage.StorageClass.ListObjectsResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListObjectsMethod(), responseObserver);
@@ -193,6 +231,13 @@ public final class StorageServiceGrpc {
                 storage.StorageClass.GetObjectRequest,
                 storage.StorageClass.GetObjectResponse>(
                   this, METHODID_GET_OBJECT)))
+          .addMethod(
+            getSignObjectMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                storage.StorageClass.SignObjectRequest,
+                storage.StorageClass.SignObjectResponse>(
+                  this, METHODID_SIGN_OBJECT)))
           .addMethod(
             getListObjectsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -236,6 +281,14 @@ public final class StorageServiceGrpc {
 
     /**
      */
+    public void signObject(storage.StorageClass.SignObjectRequest request,
+        io.grpc.stub.StreamObserver<storage.StorageClass.SignObjectResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSignObjectMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
     public void listObjects(storage.StorageClass.ListObjectsRequest request,
         io.grpc.stub.StreamObserver<storage.StorageClass.ListObjectsResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
@@ -269,6 +322,13 @@ public final class StorageServiceGrpc {
     public storage.StorageClass.GetObjectResponse getObject(storage.StorageClass.GetObjectRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetObjectMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public storage.StorageClass.SignObjectResponse signObject(storage.StorageClass.SignObjectRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSignObjectMethod(), getCallOptions(), request);
     }
 
     /**
@@ -311,6 +371,14 @@ public final class StorageServiceGrpc {
 
     /**
      */
+    public com.google.common.util.concurrent.ListenableFuture<storage.StorageClass.SignObjectResponse> signObject(
+        storage.StorageClass.SignObjectRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSignObjectMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
     public com.google.common.util.concurrent.ListenableFuture<storage.StorageClass.ListObjectsResponse> listObjects(
         storage.StorageClass.ListObjectsRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
@@ -320,7 +388,8 @@ public final class StorageServiceGrpc {
 
   private static final int METHODID_PUT_OBJECT = 0;
   private static final int METHODID_GET_OBJECT = 1;
-  private static final int METHODID_LIST_OBJECTS = 2;
+  private static final int METHODID_SIGN_OBJECT = 2;
+  private static final int METHODID_LIST_OBJECTS = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -346,6 +415,10 @@ public final class StorageServiceGrpc {
         case METHODID_GET_OBJECT:
           serviceImpl.getObject((storage.StorageClass.GetObjectRequest) request,
               (io.grpc.stub.StreamObserver<storage.StorageClass.GetObjectResponse>) responseObserver);
+          break;
+        case METHODID_SIGN_OBJECT:
+          serviceImpl.signObject((storage.StorageClass.SignObjectRequest) request,
+              (io.grpc.stub.StreamObserver<storage.StorageClass.SignObjectResponse>) responseObserver);
           break;
         case METHODID_LIST_OBJECTS:
           serviceImpl.listObjects((storage.StorageClass.ListObjectsRequest) request,
@@ -414,6 +487,7 @@ public final class StorageServiceGrpc {
               .setSchemaDescriptor(new StorageServiceFileDescriptorSupplier())
               .addMethod(getPutObjectMethod())
               .addMethod(getGetObjectMethod())
+              .addMethod(getSignObjectMethod())
               .addMethod(getListObjectsMethod())
               .build();
         }

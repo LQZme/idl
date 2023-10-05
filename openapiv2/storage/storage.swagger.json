@@ -64,6 +64,14 @@
         }
       }
     },
+    "assisted_consultationSignObjectResponse": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {

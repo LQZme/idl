@@ -14,6 +14,1258 @@ public final class StorageClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface SignObjectRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:storage.assisted_consultation.SignObjectRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
+     */
+    java.lang.String getBucketName();
+    /**
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
+     */
+    com.google.protobuf.ByteString
+        getBucketNameBytes();
+
+    /**
+     * <code>string objectName = 2;</code>
+     * @return The objectName.
+     */
+    java.lang.String getObjectName();
+    /**
+     * <code>string objectName = 2;</code>
+     * @return The bytes for objectName.
+     */
+    com.google.protobuf.ByteString
+        getObjectNameBytes();
+  }
+  /**
+   * Protobuf type {@code storage.assisted_consultation.SignObjectRequest}
+   */
+  public static final class SignObjectRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:storage.assisted_consultation.SignObjectRequest)
+      SignObjectRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SignObjectRequest.newBuilder() to construct.
+    private SignObjectRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SignObjectRequest() {
+      bucketName_ = "";
+      objectName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SignObjectRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              storage.StorageClass.SignObjectRequest.class, storage.StorageClass.SignObjectRequest.Builder.class);
+    }
+
+    public static final int BUCKETNAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object bucketName_ = "";
+    /**
+     * <code>string bucketName = 1;</code>
+     * @return The bucketName.
+     */
+    @java.lang.Override
+    public java.lang.String getBucketName() {
+      java.lang.Object ref = bucketName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        bucketName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string bucketName = 1;</code>
+     * @return The bytes for bucketName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBucketNameBytes() {
+      java.lang.Object ref = bucketName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        bucketName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OBJECTNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object objectName_ = "";
+    /**
+     * <code>string objectName = 2;</code>
+     * @return The objectName.
+     */
+    @java.lang.Override
+    public java.lang.String getObjectName() {
+      java.lang.Object ref = objectName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        objectName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string objectName = 2;</code>
+     * @return The bytes for objectName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getObjectNameBytes() {
+      java.lang.Object ref = objectName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        objectName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucketName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, objectName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucketName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, objectName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof storage.StorageClass.SignObjectRequest)) {
+        return super.equals(obj);
+      }
+      storage.StorageClass.SignObjectRequest other = (storage.StorageClass.SignObjectRequest) obj;
+
+      if (!getBucketName()
+          .equals(other.getBucketName())) return false;
+      if (!getObjectName()
+          .equals(other.getObjectName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getBucketName().hashCode();
+      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getObjectName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static storage.StorageClass.SignObjectRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static storage.StorageClass.SignObjectRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static storage.StorageClass.SignObjectRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(storage.StorageClass.SignObjectRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code storage.assisted_consultation.SignObjectRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:storage.assisted_consultation.SignObjectRequest)
+        storage.StorageClass.SignObjectRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                storage.StorageClass.SignObjectRequest.class, storage.StorageClass.SignObjectRequest.Builder.class);
+      }
+
+      // Construct using storage.StorageClass.SignObjectRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        bucketName_ = "";
+        objectName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public storage.StorageClass.SignObjectRequest getDefaultInstanceForType() {
+        return storage.StorageClass.SignObjectRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public storage.StorageClass.SignObjectRequest build() {
+        storage.StorageClass.SignObjectRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public storage.StorageClass.SignObjectRequest buildPartial() {
+        storage.StorageClass.SignObjectRequest result = new storage.StorageClass.SignObjectRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(storage.StorageClass.SignObjectRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.bucketName_ = bucketName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.objectName_ = objectName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof storage.StorageClass.SignObjectRequest) {
+          return mergeFrom((storage.StorageClass.SignObjectRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(storage.StorageClass.SignObjectRequest other) {
+        if (other == storage.StorageClass.SignObjectRequest.getDefaultInstance()) return this;
+        if (!other.getBucketName().isEmpty()) {
+          bucketName_ = other.bucketName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getObjectName().isEmpty()) {
+          objectName_ = other.objectName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                bucketName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                objectName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object bucketName_ = "";
+      /**
+       * <code>string bucketName = 1;</code>
+       * @return The bucketName.
+       */
+      public java.lang.String getBucketName() {
+        java.lang.Object ref = bucketName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          bucketName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string bucketName = 1;</code>
+       * @return The bytes for bucketName.
+       */
+      public com.google.protobuf.ByteString
+          getBucketNameBytes() {
+        java.lang.Object ref = bucketName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          bucketName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string bucketName = 1;</code>
+       * @param value The bucketName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBucketName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        bucketName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string bucketName = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBucketName() {
+        bucketName_ = getDefaultInstance().getBucketName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string bucketName = 1;</code>
+       * @param value The bytes for bucketName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBucketNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        bucketName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object objectName_ = "";
+      /**
+       * <code>string objectName = 2;</code>
+       * @return The objectName.
+       */
+      public java.lang.String getObjectName() {
+        java.lang.Object ref = objectName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          objectName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string objectName = 2;</code>
+       * @return The bytes for objectName.
+       */
+      public com.google.protobuf.ByteString
+          getObjectNameBytes() {
+        java.lang.Object ref = objectName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          objectName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string objectName = 2;</code>
+       * @param value The objectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjectName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        objectName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string objectName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearObjectName() {
+        objectName_ = getDefaultInstance().getObjectName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string objectName = 2;</code>
+       * @param value The bytes for objectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjectNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        objectName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:storage.assisted_consultation.SignObjectRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:storage.assisted_consultation.SignObjectRequest)
+    private static final storage.StorageClass.SignObjectRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new storage.StorageClass.SignObjectRequest();
+    }
+
+    public static storage.StorageClass.SignObjectRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SignObjectRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SignObjectRequest>() {
+      @java.lang.Override
+      public SignObjectRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SignObjectRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SignObjectRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public storage.StorageClass.SignObjectRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SignObjectResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:storage.assisted_consultation.SignObjectResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string url = 1;</code>
+     * @return The url.
+     */
+    java.lang.String getUrl();
+    /**
+     * <code>string url = 1;</code>
+     * @return The bytes for url.
+     */
+    com.google.protobuf.ByteString
+        getUrlBytes();
+  }
+  /**
+   * Protobuf type {@code storage.assisted_consultation.SignObjectResponse}
+   */
+  public static final class SignObjectResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:storage.assisted_consultation.SignObjectResponse)
+      SignObjectResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SignObjectResponse.newBuilder() to construct.
+    private SignObjectResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SignObjectResponse() {
+      url_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SignObjectResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              storage.StorageClass.SignObjectResponse.class, storage.StorageClass.SignObjectResponse.Builder.class);
+    }
+
+    public static final int URL_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object url_ = "";
+    /**
+     * <code>string url = 1;</code>
+     * @return The url.
+     */
+    @java.lang.Override
+    public java.lang.String getUrl() {
+      java.lang.Object ref = url_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        url_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string url = 1;</code>
+     * @return The bytes for url.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUrlBytes() {
+      java.lang.Object ref = url_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        url_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, url_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, url_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof storage.StorageClass.SignObjectResponse)) {
+        return super.equals(obj);
+      }
+      storage.StorageClass.SignObjectResponse other = (storage.StorageClass.SignObjectResponse) obj;
+
+      if (!getUrl()
+          .equals(other.getUrl())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + URL_FIELD_NUMBER;
+      hash = (53 * hash) + getUrl().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static storage.StorageClass.SignObjectResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static storage.StorageClass.SignObjectResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static storage.StorageClass.SignObjectResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(storage.StorageClass.SignObjectResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code storage.assisted_consultation.SignObjectResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:storage.assisted_consultation.SignObjectResponse)
+        storage.StorageClass.SignObjectResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                storage.StorageClass.SignObjectResponse.class, storage.StorageClass.SignObjectResponse.Builder.class);
+      }
+
+      // Construct using storage.StorageClass.SignObjectResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        url_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return storage.StorageClass.internal_static_storage_assisted_consultation_SignObjectResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public storage.StorageClass.SignObjectResponse getDefaultInstanceForType() {
+        return storage.StorageClass.SignObjectResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public storage.StorageClass.SignObjectResponse build() {
+        storage.StorageClass.SignObjectResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public storage.StorageClass.SignObjectResponse buildPartial() {
+        storage.StorageClass.SignObjectResponse result = new storage.StorageClass.SignObjectResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(storage.StorageClass.SignObjectResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.url_ = url_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof storage.StorageClass.SignObjectResponse) {
+          return mergeFrom((storage.StorageClass.SignObjectResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(storage.StorageClass.SignObjectResponse other) {
+        if (other == storage.StorageClass.SignObjectResponse.getDefaultInstance()) return this;
+        if (!other.getUrl().isEmpty()) {
+          url_ = other.url_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                url_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object url_ = "";
+      /**
+       * <code>string url = 1;</code>
+       * @return The url.
+       */
+      public java.lang.String getUrl() {
+        java.lang.Object ref = url_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          url_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @return The bytes for url.
+       */
+      public com.google.protobuf.ByteString
+          getUrlBytes() {
+        java.lang.Object ref = url_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          url_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @param value The url to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        url_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUrl() {
+        url_ = getDefaultInstance().getUrl();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @param value The bytes for url to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        url_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:storage.assisted_consultation.SignObjectResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:storage.assisted_consultation.SignObjectResponse)
+    private static final storage.StorageClass.SignObjectResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new storage.StorageClass.SignObjectResponse();
+    }
+
+    public static storage.StorageClass.SignObjectResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SignObjectResponse>
+        PARSER = new com.google.protobuf.AbstractParser<SignObjectResponse>() {
+      @java.lang.Override
+      public SignObjectResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SignObjectResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SignObjectResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public storage.StorageClass.SignObjectResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface PutObjectRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:storage.assisted_consultation.PutObjectRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -5289,6 +6541,16 @@ public final class StorageClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_storage_assisted_consultation_SignObjectRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_storage_assisted_consultation_SignObjectRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_storage_assisted_consultation_SignObjectResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_storage_assisted_consultation_SignObjectResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_storage_assisted_consultation_PutObjectRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -5333,73 +6595,90 @@ public final class StorageClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025storage/storage.proto\022\035storage.assiste" +
-      "d_consultation\"x\n\020PutObjectRequest\022\022\n\nbu" +
-      "cketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\022\014\n\004bo" +
-      "dy\030\003 \001(\014\022\024\n\014content_type\030\004 \001(\t\022\030\n\020conten" +
-      "t_encoding\030\005 \001(\t\" \n\021PutObjectResponse\022\013\n" +
-      "\003url\030\001 \001(\t\":\n\020GetObjectRequest\022\022\n\nbucket" +
-      "Name\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\"!\n\021GetObj" +
-      "ectResponse\022\014\n\004body\030\001 \001(\014\"J\n\022ListObjects" +
-      "Request\022\022\n\nbucketName\030\001 \001(\t\022\016\n\006prefix\030\002 " +
-      "\001(\t\022\020\n\010max_keys\030\003 \001(\003\"M\n\023ListObjectsResp" +
-      "onse\0226\n\007objects\030\001 \003(\0132%.storage.assisted" +
-      "_consultation.Object\"H\n\006Object\022\013\n\003key\030\001 " +
-      "\001(\t\022\014\n\004size\030\002 \001(\003\022\014\n\004etag\030\003 \001(\t\022\025\n\rstora" +
-      "ge_class\030\004 \001(\t2\346\002\n\016StorageService\022n\n\tPut" +
-      "Object\022/.storage.assisted_consultation.P" +
-      "utObjectRequest\0320.storage.assisted_consu" +
-      "ltation.PutObjectResponse\022n\n\tGetObject\022/" +
-      ".storage.assisted_consultation.GetObject" +
-      "Request\0320.storage.assisted_consultation." +
-      "GetObjectResponse\022t\n\013ListObjects\0221.stora" +
-      "ge.assisted_consultation.ListObjectsRequ" +
-      "est\0322.storage.assisted_consultation.List" +
-      "ObjectsResponseBB\n\007storageB\014StorageClass" +
-      "Z)gitlab.yzygs.com/physician/idl/go/stor" +
-      "ageb\006proto3"
+      "d_consultation\";\n\021SignObjectRequest\022\022\n\nb" +
+      "ucketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\"!\n\022S" +
+      "ignObjectResponse\022\013\n\003url\030\001 \001(\t\"x\n\020PutObj" +
+      "ectRequest\022\022\n\nbucketName\030\001 \001(\t\022\022\n\nobject" +
+      "Name\030\002 \001(\t\022\014\n\004body\030\003 \001(\014\022\024\n\014content_type" +
+      "\030\004 \001(\t\022\030\n\020content_encoding\030\005 \001(\t\" \n\021PutO" +
+      "bjectResponse\022\013\n\003url\030\001 \001(\t\":\n\020GetObjectR" +
+      "equest\022\022\n\nbucketName\030\001 \001(\t\022\022\n\nobjectName" +
+      "\030\002 \001(\t\"!\n\021GetObjectResponse\022\014\n\004body\030\001 \001(" +
+      "\014\"J\n\022ListObjectsRequest\022\022\n\nbucketName\030\001 " +
+      "\001(\t\022\016\n\006prefix\030\002 \001(\t\022\020\n\010max_keys\030\003 \001(\003\"M\n" +
+      "\023ListObjectsResponse\0226\n\007objects\030\001 \003(\0132%." +
+      "storage.assisted_consultation.Object\"H\n\006" +
+      "Object\022\013\n\003key\030\001 \001(\t\022\014\n\004size\030\002 \001(\003\022\014\n\004eta" +
+      "g\030\003 \001(\t\022\025\n\rstorage_class\030\004 \001(\t2\331\003\n\016Stora" +
+      "geService\022n\n\tPutObject\022/.storage.assiste" +
+      "d_consultation.PutObjectRequest\0320.storag" +
+      "e.assisted_consultation.PutObjectRespons" +
+      "e\022n\n\tGetObject\022/.storage.assisted_consul" +
+      "tation.GetObjectRequest\0320.storage.assist" +
+      "ed_consultation.GetObjectResponse\022q\n\nSig" +
+      "nObject\0220.storage.assisted_consultation." +
+      "SignObjectRequest\0321.storage.assisted_con" +
+      "sultation.SignObjectResponse\022t\n\013ListObje" +
+      "cts\0221.storage.assisted_consultation.List" +
+      "ObjectsRequest\0322.storage.assisted_consul" +
+      "tation.ListObjectsResponseBB\n\007storageB\014S" +
+      "torageClassZ)gitlab.yzygs.com/physician/" +
+      "idl/go/storageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         });
-    internal_static_storage_assisted_consultation_PutObjectRequest_descriptor =
+    internal_static_storage_assisted_consultation_SignObjectRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_storage_assisted_consultation_SignObjectRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_storage_assisted_consultation_SignObjectRequest_descriptor,
+        new java.lang.String[] { "BucketName", "ObjectName", });
+    internal_static_storage_assisted_consultation_SignObjectResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_storage_assisted_consultation_SignObjectResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_storage_assisted_consultation_SignObjectResponse_descriptor,
+        new java.lang.String[] { "Url", });
+    internal_static_storage_assisted_consultation_PutObjectRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_storage_assisted_consultation_PutObjectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_PutObjectRequest_descriptor,
         new java.lang.String[] { "BucketName", "ObjectName", "Body", "ContentType", "ContentEncoding", });
     internal_static_storage_assisted_consultation_PutObjectResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_storage_assisted_consultation_PutObjectResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_PutObjectResponse_descriptor,
         new java.lang.String[] { "Url", });
     internal_static_storage_assisted_consultation_GetObjectRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_storage_assisted_consultation_GetObjectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_GetObjectRequest_descriptor,
         new java.lang.String[] { "BucketName", "ObjectName", });
     internal_static_storage_assisted_consultation_GetObjectResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_storage_assisted_consultation_GetObjectResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_GetObjectResponse_descriptor,
         new java.lang.String[] { "Body", });
     internal_static_storage_assisted_consultation_ListObjectsRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_storage_assisted_consultation_ListObjectsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_ListObjectsRequest_descriptor,
         new java.lang.String[] { "BucketName", "Prefix", "MaxKeys", });
     internal_static_storage_assisted_consultation_ListObjectsResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_storage_assisted_consultation_ListObjectsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_ListObjectsResponse_descriptor,
         new java.lang.String[] { "Objects", });
     internal_static_storage_assisted_consultation_Object_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_storage_assisted_consultation_Object_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_storage_assisted_consultation_Object_descriptor,
