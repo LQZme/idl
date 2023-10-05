@@ -18,6 +18,7 @@ service StorageService {
 message SignObjectRequest{
   string bucketName = 1;
   string objectName = 2;
+  int64 expireSeconds = 3;//生成的访问链接签名有效时间/秒
 }
 
 message SignObjectResponse{
@@ -30,6 +31,7 @@ message PutObjectRequest {
   bytes body = 3;
   string content_type= 4;
   string content_encoding = 5;
+  int64 expireSeconds = 6;//生成的访问链接签名有效时间/秒
 }
 
 message PutObjectResponse {
