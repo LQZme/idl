@@ -6150,7 +6150,7 @@
 		"external_treatment_execution_planExternalTreatmentOrderExecRecord": {
 			"properties": {
 				"create_time": {
-					"title": "执行时间",
+					"title": "创建时间",
 					"type": "string"
 				},
 				"doctor": {
@@ -6164,6 +6164,10 @@
 				},
 				"end_time": {
 					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
 					"type": "string"
 				},
 				"id": {
