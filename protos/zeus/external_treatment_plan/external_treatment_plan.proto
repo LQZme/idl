@@ -84,7 +84,7 @@ service ExternalTreatmentAllocationService {
 
 service ExternalTreatmentExecPlanService {
   // 增加执行计划
-  rpc AddExecPlan(apollo.external_treatment_plan.ExecPlan) returns(google.protobuf.Empty) {
+  rpc AddExecPlan(apollo.external_treatment_plan.ExternalTreatExecPlan) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/exec_plan"
       body: "*"

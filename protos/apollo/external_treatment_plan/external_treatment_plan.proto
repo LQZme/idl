@@ -38,7 +38,7 @@ service ExternalTreatmentPlanAllocationService {
 
 service ExternalTreatmentExecPlanService {
   //增加执行计划
-  rpc AddExecPlan(ExecPlan) returns(google.protobuf.Empty);
+  rpc AddExecPlan(ExternalTreatExecPlan) returns(google.protobuf.Empty);
   //删除执行计划
   rpc RemoveExecPlan(DeletePlanRequest) returns(google.protobuf.Empty);
 }
@@ -206,7 +206,7 @@ message DeletePlanRequest {
   int64 id = 1;
 }
 
-message ExecPlan {
+message ExternalTreatExecPlan {
   int64 id =1;
   string code =2;
   string name =3;
