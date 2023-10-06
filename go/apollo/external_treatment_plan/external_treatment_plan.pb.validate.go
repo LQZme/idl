@@ -2446,3 +2446,114 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DeletePlanRequestValidationError{}
+
+// Validate checks the field values on ExecPlan with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ExecPlan) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExecPlan with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ExecPlanMultiError, or nil
+// if none found.
+func (m *ExecPlan) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExecPlan) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for ExecInfo
+
+	// no validation rules for TotalDuration
+
+	// no validation rules for Disease
+
+	if len(errors) > 0 {
+		return ExecPlanMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExecPlanMultiError is an error wrapping multiple validation errors returned
+// by ExecPlan.ValidateAll() if the designated constraints aren't met.
+type ExecPlanMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExecPlanMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExecPlanMultiError) AllErrors() []error { return m }
+
+// ExecPlanValidationError is the validation error returned by
+// ExecPlan.Validate if the designated constraints aren't met.
+type ExecPlanValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExecPlanValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExecPlanValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExecPlanValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExecPlanValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExecPlanValidationError) ErrorName() string { return "ExecPlanValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ExecPlanValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExecPlan.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExecPlanValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExecPlanValidationError{}

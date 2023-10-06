@@ -982,6 +982,73 @@
 				]
 			}
 		},
+		"/v1/exec_plan": {
+			"post": {
+				"operationId": "ExternalTreatmentExecPlanService_AddExecPlan",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExecPlan"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "增加执行计划",
+				"tags": [
+					"ExternalTreatmentExecPlanService"
+				]
+			}
+		},
+		"/v1/exec_plan/{id}": {
+			"delete": {
+				"operationId": "ExternalTreatmentExecPlanService_RemoveExecPlan",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除执行计划",
+				"tags": [
+					"ExternalTreatmentExecPlanService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_List",
@@ -6426,6 +6493,31 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_planExecPlan": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"disease": {
+					"type": "string"
+				},
+				"exec_info": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"total_duration": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"
