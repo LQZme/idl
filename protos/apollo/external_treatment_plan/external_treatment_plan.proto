@@ -197,3 +197,12 @@ message MoxibustionTreat {
 message DeletePlanRequest {
   int64 id = 1;
 }
+
+message ExecPlan {
+  int64 id =1;
+  string code =2;
+  string name =3;
+  string exec_info = 4;
+  int64 total_duration =5;
+  string disease =6;
+}

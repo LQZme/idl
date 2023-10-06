@@ -82,6 +82,23 @@ service ExternalTreatmentAllocationService {
   };
 }
 
+service ExternalTreatmentExecPlanService {
+  // 增加执行计划
+  rpc AddExecPlan(apollo.external_treatment_plan.ExecPlan) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/exec_plan"
+      body: "*"
+    };
+  };
+
+  // 删除执行计划
+  rpc RemoveExecPlan(apollo.external_treatment_plan.DeletePlanRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/exec_plan/{id}"
+    };
+  };
+}
+
 
 message ListPlanAllocationRequest {
   int64 page = 1;
