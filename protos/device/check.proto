@@ -36,7 +36,7 @@ service CheckService {
 
 
     // 外部his,素问检查创建接口
-    rpc CreateClinicCheckRecord(CreateCheckRecordRequest) returns (CreateCheckResponse) {
+    rpc CreateClinicCheckRecord(CheckRecord) returns (CreateCheckResponse) {
         option (google.api.http) = {
             post: "/infrared-check/clinicCheck/createRecord"
             body: "*"
@@ -242,12 +242,12 @@ message CreateCheckRecordInsertDtoRequest {
     //设备sn号
     string sn = 1;
     //创建实体
-    CreateCheckRecordRequest request = 2;
+    CheckRecord checkRecord = 2;
 
 }
 
 // 外部his,素问检查创建实体
-message CreateCheckRecordRequest {
+message CheckRecord {
     // id
     optional int64 id = 1;
     // 诊所code

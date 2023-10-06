@@ -111,27 +111,27 @@ public final class CheckServiceGrpc {
     return getQueryDeviceCheckListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<device.Check.CreateCheckRecordRequest,
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckRecord,
       device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateClinicCheckRecord",
-      requestType = device.Check.CreateCheckRecordRequest.class,
+      requestType = device.Check.CheckRecord.class,
       responseType = device.Check.CreateCheckResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<device.Check.CreateCheckRecordRequest,
+  public static io.grpc.MethodDescriptor<device.Check.CheckRecord,
       device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod() {
-    io.grpc.MethodDescriptor<device.Check.CreateCheckRecordRequest, device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod;
+    io.grpc.MethodDescriptor<device.Check.CheckRecord, device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod;
     if ((getCreateClinicCheckRecordMethod = CheckServiceGrpc.getCreateClinicCheckRecordMethod) == null) {
       synchronized (CheckServiceGrpc.class) {
         if ((getCreateClinicCheckRecordMethod = CheckServiceGrpc.getCreateClinicCheckRecordMethod) == null) {
           CheckServiceGrpc.getCreateClinicCheckRecordMethod = getCreateClinicCheckRecordMethod =
-              io.grpc.MethodDescriptor.<device.Check.CreateCheckRecordRequest, device.Check.CreateCheckResponse>newBuilder()
+              io.grpc.MethodDescriptor.<device.Check.CheckRecord, device.Check.CreateCheckResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateClinicCheckRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.CreateCheckRecordRequest.getDefaultInstance()))
+                  device.Check.CheckRecord.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   device.Check.CreateCheckResponse.getDefaultInstance()))
               .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("CreateClinicCheckRecord"))
@@ -321,7 +321,7 @@ public final class CheckServiceGrpc {
      * 外部his,素问检查创建接口
      * </pre>
      */
-    public void createClinicCheckRecord(device.Check.CreateCheckRecordRequest request,
+    public void createClinicCheckRecord(device.Check.CheckRecord request,
         io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateClinicCheckRecordMethod(), responseObserver);
     }
@@ -383,7 +383,7 @@ public final class CheckServiceGrpc {
             getCreateClinicCheckRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                device.Check.CreateCheckRecordRequest,
+                device.Check.CheckRecord,
                 device.Check.CreateCheckResponse>(
                   this, METHODID_CREATE_CLINIC_CHECK_RECORD)))
           .addMethod(
@@ -466,7 +466,7 @@ public final class CheckServiceGrpc {
      * 外部his,素问检查创建接口
      * </pre>
      */
-    public void createClinicCheckRecord(device.Check.CreateCheckRecordRequest request,
+    public void createClinicCheckRecord(device.Check.CheckRecord request,
         io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateClinicCheckRecordMethod(), getCallOptions()), request, responseObserver);
@@ -558,7 +558,7 @@ public final class CheckServiceGrpc {
      * 外部his,素问检查创建接口
      * </pre>
      */
-    public device.Check.CreateCheckResponse createClinicCheckRecord(device.Check.CreateCheckRecordRequest request) {
+    public device.Check.CreateCheckResponse createClinicCheckRecord(device.Check.CheckRecord request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateClinicCheckRecordMethod(), getCallOptions(), request);
     }
@@ -650,7 +650,7 @@ public final class CheckServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<device.Check.CreateCheckResponse> createClinicCheckRecord(
-        device.Check.CreateCheckRecordRequest request) {
+        device.Check.CheckRecord request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateClinicCheckRecordMethod(), getCallOptions()), request);
     }
@@ -727,7 +727,7 @@ public final class CheckServiceGrpc {
               (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
           break;
         case METHODID_CREATE_CLINIC_CHECK_RECORD:
-          serviceImpl.createClinicCheckRecord((device.Check.CreateCheckRecordRequest) request,
+          serviceImpl.createClinicCheckRecord((device.Check.CheckRecord) request,
               (io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse>) responseObserver);
           break;
         case METHODID_CREATE_DEVICE_CHECK_RECORD:
