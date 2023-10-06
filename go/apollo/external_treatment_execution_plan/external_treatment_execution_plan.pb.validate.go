@@ -204,6 +204,8 @@ func (m *ExternalTreatmentOrderExecRecord) validate(all bool) error {
 
 	// no validation rules for CreateTime
 
+	// no validation rules for ExecTime
+
 	// no validation rules for StartTime
 
 	// no validation rules for EndTime

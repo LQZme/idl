@@ -428,6 +428,10 @@
         },
         "create_time": {
           "type": "string",
+          "title": "创建时间"
+        },
+        "exec_time": {
+          "type": "string",
           "title": "执行时间"
         },
         "start_time": {
