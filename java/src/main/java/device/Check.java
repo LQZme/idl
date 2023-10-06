@@ -14961,27 +14961,27 @@ public final class Check {
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return Whether the request field is set.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return Whether the checkRecord field is set.
      */
-    boolean hasRequest();
+    boolean hasCheckRecord();
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return The request.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return The checkRecord.
      */
-    device.Check.CreateCheckRecordRequest getRequest();
+    device.Check.CheckRecord getCheckRecord();
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
+     * <code>.device.CheckRecord checkRecord = 2;</code>
      */
-    device.Check.CreateCheckRecordRequestOrBuilder getRequestOrBuilder();
+    device.Check.CheckRecordOrBuilder getCheckRecordOrBuilder();
   }
   /**
    * <pre>
@@ -15070,42 +15070,42 @@ public final class Check {
       }
     }
 
-    public static final int REQUEST_FIELD_NUMBER = 2;
-    private device.Check.CreateCheckRecordRequest request_;
+    public static final int CHECKRECORD_FIELD_NUMBER = 2;
+    private device.Check.CheckRecord checkRecord_;
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return Whether the request field is set.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return Whether the checkRecord field is set.
      */
     @java.lang.Override
-    public boolean hasRequest() {
-      return request_ != null;
+    public boolean hasCheckRecord() {
+      return checkRecord_ != null;
     }
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return The request.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return The checkRecord.
      */
     @java.lang.Override
-    public device.Check.CreateCheckRecordRequest getRequest() {
-      return request_ == null ? device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+    public device.Check.CheckRecord getCheckRecord() {
+      return checkRecord_ == null ? device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
     }
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
+     * <code>.device.CheckRecord checkRecord = 2;</code>
      */
     @java.lang.Override
-    public device.Check.CreateCheckRecordRequestOrBuilder getRequestOrBuilder() {
-      return request_ == null ? device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+    public device.Check.CheckRecordOrBuilder getCheckRecordOrBuilder() {
+      return checkRecord_ == null ? device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -15125,8 +15125,8 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sn_);
       }
-      if (request_ != null) {
-        output.writeMessage(2, getRequest());
+      if (checkRecord_ != null) {
+        output.writeMessage(2, getCheckRecord());
       }
       getUnknownFields().writeTo(output);
     }
@@ -15140,9 +15140,9 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sn_);
       }
-      if (request_ != null) {
+      if (checkRecord_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getRequest());
+          .computeMessageSize(2, getCheckRecord());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15161,10 +15161,10 @@ public final class Check {
 
       if (!getSn()
           .equals(other.getSn())) return false;
-      if (hasRequest() != other.hasRequest()) return false;
-      if (hasRequest()) {
-        if (!getRequest()
-            .equals(other.getRequest())) return false;
+      if (hasCheckRecord() != other.hasCheckRecord()) return false;
+      if (hasCheckRecord()) {
+        if (!getCheckRecord()
+            .equals(other.getCheckRecord())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -15179,9 +15179,9 @@ public final class Check {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SN_FIELD_NUMBER;
       hash = (53 * hash) + getSn().hashCode();
-      if (hasRequest()) {
-        hash = (37 * hash) + REQUEST_FIELD_NUMBER;
-        hash = (53 * hash) + getRequest().hashCode();
+      if (hasCheckRecord()) {
+        hash = (37 * hash) + CHECKRECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckRecord().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -15319,10 +15319,10 @@ public final class Check {
         super.clear();
         bitField0_ = 0;
         sn_ = "";
-        request_ = null;
-        if (requestBuilder_ != null) {
-          requestBuilder_.dispose();
-          requestBuilder_ = null;
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
         }
         return this;
       }
@@ -15361,9 +15361,9 @@ public final class Check {
           result.sn_ = sn_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.request_ = requestBuilder_ == null
-              ? request_
-              : requestBuilder_.build();
+          result.checkRecord_ = checkRecordBuilder_ == null
+              ? checkRecord_
+              : checkRecordBuilder_.build();
         }
       }
 
@@ -15416,8 +15416,8 @@ public final class Check {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.hasRequest()) {
-          mergeRequest(other.getRequest());
+        if (other.hasCheckRecord()) {
+          mergeCheckRecord(other.getCheckRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -15452,7 +15452,7 @@ public final class Check {
               } // case 10
               case 18: {
                 input.readMessage(
-                    getRequestFieldBuilder().getBuilder(),
+                    getCheckRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
@@ -15566,18 +15566,18 @@ public final class Check {
         return this;
       }
 
-      private device.Check.CreateCheckRecordRequest request_;
+      private device.Check.CheckRecord checkRecord_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          device.Check.CreateCheckRecordRequest, device.Check.CreateCheckRecordRequest.Builder, device.Check.CreateCheckRecordRequestOrBuilder> requestBuilder_;
+          device.Check.CheckRecord, device.Check.CheckRecord.Builder, device.Check.CheckRecordOrBuilder> checkRecordBuilder_;
       /**
        * <pre>
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
-       * @return Whether the request field is set.
+       * <code>.device.CheckRecord checkRecord = 2;</code>
+       * @return Whether the checkRecord field is set.
        */
-      public boolean hasRequest() {
+      public boolean hasCheckRecord() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
@@ -15585,14 +15585,14 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
-       * @return The request.
+       * <code>.device.CheckRecord checkRecord = 2;</code>
+       * @return The checkRecord.
        */
-      public device.Check.CreateCheckRecordRequest getRequest() {
-        if (requestBuilder_ == null) {
-          return request_ == null ? device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+      public device.Check.CheckRecord getCheckRecord() {
+        if (checkRecordBuilder_ == null) {
+          return checkRecord_ == null ? device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
         } else {
-          return requestBuilder_.getMessage();
+          return checkRecordBuilder_.getMessage();
         }
       }
       /**
@@ -15600,16 +15600,16 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder setRequest(device.Check.CreateCheckRecordRequest value) {
-        if (requestBuilder_ == null) {
+      public Builder setCheckRecord(device.Check.CheckRecord value) {
+        if (checkRecordBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          request_ = value;
+          checkRecord_ = value;
         } else {
-          requestBuilder_.setMessage(value);
+          checkRecordBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
@@ -15620,14 +15620,14 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder setRequest(
-          device.Check.CreateCheckRecordRequest.Builder builderForValue) {
-        if (requestBuilder_ == null) {
-          request_ = builderForValue.build();
+      public Builder setCheckRecord(
+          device.Check.CheckRecord.Builder builderForValue) {
+        if (checkRecordBuilder_ == null) {
+          checkRecord_ = builderForValue.build();
         } else {
-          requestBuilder_.setMessage(builderForValue.build());
+          checkRecordBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000002;
         onChanged();
@@ -15638,19 +15638,19 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder mergeRequest(device.Check.CreateCheckRecordRequest value) {
-        if (requestBuilder_ == null) {
+      public Builder mergeCheckRecord(device.Check.CheckRecord value) {
+        if (checkRecordBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
-            request_ != null &&
-            request_ != device.Check.CreateCheckRecordRequest.getDefaultInstance()) {
-            getRequestBuilder().mergeFrom(value);
+            checkRecord_ != null &&
+            checkRecord_ != device.Check.CheckRecord.getDefaultInstance()) {
+            getCheckRecordBuilder().mergeFrom(value);
           } else {
-            request_ = value;
+            checkRecord_ = value;
           }
         } else {
-          requestBuilder_.mergeFrom(value);
+          checkRecordBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
@@ -15661,14 +15661,14 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder clearRequest() {
+      public Builder clearCheckRecord() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        request_ = null;
-        if (requestBuilder_ != null) {
-          requestBuilder_.dispose();
-          requestBuilder_ = null;
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
         }
         onChanged();
         return this;
@@ -15678,26 +15678,26 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public device.Check.CreateCheckRecordRequest.Builder getRequestBuilder() {
+      public device.Check.CheckRecord.Builder getCheckRecordBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
-        return getRequestFieldBuilder().getBuilder();
+        return getCheckRecordFieldBuilder().getBuilder();
       }
       /**
        * <pre>
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public device.Check.CreateCheckRecordRequestOrBuilder getRequestOrBuilder() {
-        if (requestBuilder_ != null) {
-          return requestBuilder_.getMessageOrBuilder();
+      public device.Check.CheckRecordOrBuilder getCheckRecordOrBuilder() {
+        if (checkRecordBuilder_ != null) {
+          return checkRecordBuilder_.getMessageOrBuilder();
         } else {
-          return request_ == null ?
-              device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+          return checkRecord_ == null ?
+              device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
         }
       }
       /**
@@ -15705,20 +15705,20 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          device.Check.CreateCheckRecordRequest, device.Check.CreateCheckRecordRequest.Builder, device.Check.CreateCheckRecordRequestOrBuilder> 
-          getRequestFieldBuilder() {
-        if (requestBuilder_ == null) {
-          requestBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              device.Check.CreateCheckRecordRequest, device.Check.CreateCheckRecordRequest.Builder, device.Check.CreateCheckRecordRequestOrBuilder>(
-                  getRequest(),
+          device.Check.CheckRecord, device.Check.CheckRecord.Builder, device.Check.CheckRecordOrBuilder> 
+          getCheckRecordFieldBuilder() {
+        if (checkRecordBuilder_ == null) {
+          checkRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              device.Check.CheckRecord, device.Check.CheckRecord.Builder, device.Check.CheckRecordOrBuilder>(
+                  getCheckRecord(),
                   getParentForChildren(),
                   isClean());
-          request_ = null;
+          checkRecord_ = null;
         }
-        return requestBuilder_;
+        return checkRecordBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -15784,8 +15784,8 @@ public final class Check {
 
   }
 
-  public interface CreateCheckRecordRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:device.CreateCheckRecordRequest)
+  public interface CheckRecordOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:device.CheckRecord)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -16053,18 +16053,18 @@ public final class Check {
    * 外部his,素问检查创建实体
    * </pre>
    *
-   * Protobuf type {@code device.CreateCheckRecordRequest}
+   * Protobuf type {@code device.CheckRecord}
    */
-  public static final class CreateCheckRecordRequest extends
+  public static final class CheckRecord extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:device.CreateCheckRecordRequest)
-      CreateCheckRecordRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:device.CheckRecord)
+      CheckRecordOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use CreateCheckRecordRequest.newBuilder() to construct.
-    private CreateCheckRecordRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use CheckRecord.newBuilder() to construct.
+    private CheckRecord(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private CreateCheckRecordRequest() {
+    private CheckRecord() {
       clinicCode_ = "";
       checkId_ = "";
       visitNo_ = "";
@@ -16076,20 +16076,20 @@ public final class Check {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new CreateCheckRecordRequest();
+      return new CheckRecord();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return device.Check.internal_static_device_CreateCheckRecordRequest_descriptor;
+      return device.Check.internal_static_device_CheckRecord_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return device.Check.internal_static_device_CreateCheckRecordRequest_fieldAccessorTable
+      return device.Check.internal_static_device_CheckRecord_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              device.Check.CreateCheckRecordRequest.class, device.Check.CreateCheckRecordRequest.Builder.class);
+              device.Check.CheckRecord.class, device.Check.CheckRecord.Builder.class);
     }
 
     private int bitField0_;
@@ -16665,10 +16665,10 @@ public final class Check {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof device.Check.CreateCheckRecordRequest)) {
+      if (!(obj instanceof device.Check.CheckRecord)) {
         return super.equals(obj);
       }
-      device.Check.CreateCheckRecordRequest other = (device.Check.CreateCheckRecordRequest) obj;
+      device.Check.CheckRecord other = (device.Check.CheckRecord) obj;
 
       if (hasId() != other.hasId()) return false;
       if (hasId()) {
@@ -16791,44 +16791,44 @@ public final class Check {
       return hash;
     }
 
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(byte[] data)
+    public static device.Check.CheckRecord parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(java.io.InputStream input)
+    public static device.Check.CheckRecord parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -16836,26 +16836,26 @@ public final class Check {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static device.Check.CreateCheckRecordRequest parseDelimitedFrom(java.io.InputStream input)
+    public static device.Check.CheckRecord parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static device.Check.CreateCheckRecordRequest parseDelimitedFrom(
+    public static device.Check.CheckRecord parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -16868,7 +16868,7 @@ public final class Check {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(device.Check.CreateCheckRecordRequest prototype) {
+    public static Builder newBuilder(device.Check.CheckRecord prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -16888,26 +16888,26 @@ public final class Check {
      * 外部his,素问检查创建实体
      * </pre>
      *
-     * Protobuf type {@code device.CreateCheckRecordRequest}
+     * Protobuf type {@code device.CheckRecord}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:device.CreateCheckRecordRequest)
-        device.Check.CreateCheckRecordRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:device.CheckRecord)
+        device.Check.CheckRecordOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return device.Check.internal_static_device_CreateCheckRecordRequest_descriptor;
+        return device.Check.internal_static_device_CheckRecord_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return device.Check.internal_static_device_CreateCheckRecordRequest_fieldAccessorTable
+        return device.Check.internal_static_device_CheckRecord_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                device.Check.CreateCheckRecordRequest.class, device.Check.CreateCheckRecordRequest.Builder.class);
+                device.Check.CheckRecord.class, device.Check.CheckRecord.Builder.class);
       }
 
-      // Construct using device.Check.CreateCheckRecordRequest.newBuilder()
+      // Construct using device.Check.CheckRecord.newBuilder()
       private Builder() {
 
       }
@@ -16939,17 +16939,17 @@ public final class Check {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return device.Check.internal_static_device_CreateCheckRecordRequest_descriptor;
+        return device.Check.internal_static_device_CheckRecord_descriptor;
       }
 
       @java.lang.Override
-      public device.Check.CreateCheckRecordRequest getDefaultInstanceForType() {
-        return device.Check.CreateCheckRecordRequest.getDefaultInstance();
+      public device.Check.CheckRecord getDefaultInstanceForType() {
+        return device.Check.CheckRecord.getDefaultInstance();
       }
 
       @java.lang.Override
-      public device.Check.CreateCheckRecordRequest build() {
-        device.Check.CreateCheckRecordRequest result = buildPartial();
+      public device.Check.CheckRecord build() {
+        device.Check.CheckRecord result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -16957,14 +16957,14 @@ public final class Check {
       }
 
       @java.lang.Override
-      public device.Check.CreateCheckRecordRequest buildPartial() {
-        device.Check.CreateCheckRecordRequest result = new device.Check.CreateCheckRecordRequest(this);
+      public device.Check.CheckRecord buildPartial() {
+        device.Check.CheckRecord result = new device.Check.CheckRecord(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(device.Check.CreateCheckRecordRequest result) {
+      private void buildPartial0(device.Check.CheckRecord result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
@@ -17050,16 +17050,16 @@ public final class Check {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof device.Check.CreateCheckRecordRequest) {
-          return mergeFrom((device.Check.CreateCheckRecordRequest)other);
+        if (other instanceof device.Check.CheckRecord) {
+          return mergeFrom((device.Check.CheckRecord)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(device.Check.CreateCheckRecordRequest other) {
-        if (other == device.Check.CreateCheckRecordRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(device.Check.CheckRecord other) {
+        if (other == device.Check.CheckRecord.getDefaultInstance()) return this;
         if (other.hasId()) {
           setId(other.getId());
         }
@@ -18105,23 +18105,23 @@ public final class Check {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:device.CreateCheckRecordRequest)
+      // @@protoc_insertion_point(builder_scope:device.CheckRecord)
     }
 
-    // @@protoc_insertion_point(class_scope:device.CreateCheckRecordRequest)
-    private static final device.Check.CreateCheckRecordRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:device.CheckRecord)
+    private static final device.Check.CheckRecord DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new device.Check.CreateCheckRecordRequest();
+      DEFAULT_INSTANCE = new device.Check.CheckRecord();
     }
 
-    public static device.Check.CreateCheckRecordRequest getDefaultInstance() {
+    public static device.Check.CheckRecord getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<CreateCheckRecordRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreateCheckRecordRequest>() {
+    private static final com.google.protobuf.Parser<CheckRecord>
+        PARSER = new com.google.protobuf.AbstractParser<CheckRecord>() {
       @java.lang.Override
-      public CreateCheckRecordRequest parsePartialFrom(
+      public CheckRecord parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -18140,17 +18140,17 @@ public final class Check {
       }
     };
 
-    public static com.google.protobuf.Parser<CreateCheckRecordRequest> parser() {
+    public static com.google.protobuf.Parser<CheckRecord> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<CreateCheckRecordRequest> getParserForType() {
+    public com.google.protobuf.Parser<CheckRecord> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public device.Check.CreateCheckRecordRequest getDefaultInstanceForType() {
+    public device.Check.CheckRecord getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -22679,10 +22679,10 @@ public final class Check {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_device_CreateCheckRecordInsertDtoRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_device_CreateCheckRecordRequest_descriptor;
+    internal_static_device_CheckRecord_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_device_CreateCheckRecordRequest_fieldAccessorTable;
+      internal_static_device_CheckRecord_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_device_CreateCheckResponse_descriptor;
   private static final 
@@ -22771,55 +22771,54 @@ public final class Check {
       "\007project\030\013 \001(\003\022\023\n\013projectName\030\014 \001(\t\022\023\n\013c" +
       "heckStatus\030\r \001(\003\022\027\n\017applicationTime\030\016 \001(" +
       "\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode\030\020 \001(\t\022" +
-      "\021\n\taliasName\030\021 \001(\t\"b\n!CreateCheckRecordI" +
-      "nsertDtoRequest\022\n\n\002sn\030\001 \001(\t\0221\n\007request\030\002" +
-      " \001(\0132 .device.CreateCheckRecordRequest\"\213" +
-      "\003\n\030CreateCheckRecordRequest\022\017\n\002id\030\001 \001(\003H" +
-      "\000\210\001\001\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientId\030\003 " +
-      "\001(\003\022\024\n\007checkId\030\004 \001(\tH\001\210\001\001\022\024\n\007visitNo\030\005 \001" +
-      "(\tH\002\210\001\001\022\025\n\010username\030\006 \001(\tH\003\210\001\001\022\022\n\005phone\030" +
-      "\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t" +
-      " \001(\003H\006\210\001\001\022\026\n\tcheckType\030\n \001(\003H\007\210\001\001\022\024\n\007pro" +
-      "ject\030\013 \001(\003H\010\210\001\001\022\030\n\013checkStatus\030\014 \001(\003H\t\210\001" +
-      "\001B\005\n\003_idB\n\n\010_checkIdB\n\n\010_visitNoB\013\n\t_use" +
-      "rnameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB\014\n\n_c" +
-      "heckTypeB\n\n\010_projectB\016\n\014_checkStatus\"#\n\023" +
-      "CreateCheckResponse\022\014\n\004flag\030\001 \001(\010\"\035\n\017Dev" +
-      "iceSnRequest\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAliasVo" +
-      "Response\022*\n\014checkAliasVo\030\001 \003(\0132\024.device." +
-      "CheckAliasVo\"z\n\014CheckAliasVo\022\n\n\002id\030\001 \001(\005" +
-      "\022\022\n\nclinicCode\030\002 \001(\t\022\017\n\007project\030\003 \001(\003\022\023\n" +
-      "\013projectName\030\004 \001(\t\022\021\n\taliasCode\030\005 \001(\t\022\021\n" +
-      "\taliasName\030\006 \001(\t\"<\n\024CheckIdStatusRequest" +
-      "\022\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatus\030\002 \001(\003\"%" +
-      "\n\025CheckIdStatusResponse\022\014\n\004flag\030\001 \001(\0102\326\007" +
-      "\n\014CheckService\022u\n\016UploadInfrared\022\033.devic" +
-      "e.InfraredDataRequest\032\032.device.InfraredV" +
-      "oResponse\"*\202\323\344\223\002$\"\037/infrared-check/infra" +
-      "red/upload:\001*\022\214\001\n\024QueryClinicCheckList\022\"" +
-      ".device.ClinicCheckQueryDtoRequest\032#.dev" +
-      "ice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%\"" +
-      " /infrared-check/clinicCheck/list:\001*\022\214\001\n" +
-      "\024QueryDeviceCheckList\022\".device.DeviceChe" +
-      "ckQueryDtoRequest\032#.device.CheckInfoList" +
-      "VoPageResponse\"+\202\323\344\223\002%\" /infrared-check/" +
-      "deviceCheck/list:\001*\022\215\001\n\027CreateClinicChec" +
-      "kRecord\022 .device.CreateCheckRecordReques" +
-      "t\032\033.device.CreateCheckResponse\"3\202\323\344\223\002-\"(" +
-      "/infrared-check/clinicCheck/createRecord" +
-      ":\001*\022\226\001\n\027CreateDeviceCheckRecord\022).device" +
-      ".CreateCheckRecordInsertDtoRequest\032\033.dev" +
-      "ice.CreateCheckResponse\"3\202\323\344\223\002-\"(/infrar" +
-      "ed-check/deviceCheck/createRecord:\001*\022\177\n\023" +
-      "GetDeviceCheckAlias\022\027.device.DeviceSnReq" +
-      "uest\032\034.device.CheckAliasVoResponse\"1\202\323\344\223" +
-      "\002+\022)/infrared-check/deviceCheck/getCheck" +
-      "Alias\022\206\001\n\025UpdateStatusByCheckId\022\034.device" +
-      ".CheckIdStatusRequest\032\035.device.CheckIdSt" +
-      "atusResponse\"0\202\323\344\223\002*\"%/infrared-check/up" +
-      "dateStatusByCheckId:\001*B9\n\006deviceB\005CheckZ" +
-      "(gitlab.yzygs.com/physician/idl/go/devic" +
-      "eb\006proto3"
+      "\021\n\taliasName\030\021 \001(\t\"Y\n!CreateCheckRecordI" +
+      "nsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013checkReco" +
+      "rd\030\002 \001(\0132\023.device.CheckRecord\"\376\002\n\013CheckR" +
+      "ecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001" +
+      "(\t\022\021\n\tpatientId\030\003 \001(\003\022\024\n\007checkId\030\004 \001(\tH\001" +
+      "\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 " +
+      "\001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010" +
+      " \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\026\n\tcheckType" +
+      "\030\n \001(\003H\007\210\001\001\022\024\n\007project\030\013 \001(\003H\010\210\001\001\022\030\n\013che" +
+      "ckStatus\030\014 \001(\003H\t\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n" +
+      "\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_ge" +
+      "nderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_projectB\016" +
+      "\n\014_checkStatus\"#\n\023CreateCheckResponse\022\014\n" +
+      "\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002sn\030\001 \001" +
+      "(\t\"B\n\024CheckAliasVoResponse\022*\n\014checkAlias" +
+      "Vo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014CheckA" +
+      "liasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 \001(\t\022\017" +
+      "\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(\t\022\021\n\t" +
+      "aliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024Ch" +
+      "eckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013c" +
+      "heckStatus\030\002 \001(\003\"%\n\025CheckIdStatusRespons" +
+      "e\022\014\n\004flag\030\001 \001(\0102\311\007\n\014CheckService\022u\n\016Uplo" +
+      "adInfrared\022\033.device.InfraredDataRequest\032" +
+      "\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037/in" +
+      "frared-check/infrared/upload:\001*\022\214\001\n\024Quer" +
+      "yClinicCheckList\022\".device.ClinicCheckQue" +
+      "ryDtoRequest\032#.device.CheckInfoListVoPag" +
+      "eResponse\"+\202\323\344\223\002%\" /infrared-check/clini" +
+      "cCheck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022" +
+      "\".device.DeviceCheckQueryDtoRequest\032#.de" +
+      "vice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%" +
+      "\" /infrared-check/deviceCheck/list:\001*\022\200\001" +
+      "\n\027CreateClinicCheckRecord\022\023.device.Check" +
+      "Record\032\033.device.CreateCheckResponse\"3\202\323\344" +
+      "\223\002-\"(/infrared-check/clinicCheck/createR" +
+      "ecord:\001*\022\226\001\n\027CreateDeviceCheckRecord\022).d" +
+      "evice.CreateCheckRecordInsertDtoRequest\032" +
+      "\033.device.CreateCheckResponse\"3\202\323\344\223\002-\"(/i" +
+      "nfrared-check/deviceCheck/createRecord:\001" +
+      "*\022\177\n\023GetDeviceCheckAlias\022\027.device.Device" +
+      "SnRequest\032\034.device.CheckAliasVoResponse\"" +
+      "1\202\323\344\223\002+\022)/infrared-check/deviceCheck/get" +
+      "CheckAlias\022\206\001\n\025UpdateStatusByCheckId\022\034.d" +
+      "evice.CheckIdStatusRequest\032\035.device.Chec" +
+      "kIdStatusResponse\"0\202\323\344\223\002*\"%/infrared-che" +
+      "ck/updateStatusByCheckId:\001*B9\n\006deviceB\005C" +
+      "heckZ(gitlab.yzygs.com/physician/idl/go/" +
+      "deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22873,12 +22872,12 @@ public final class Check {
     internal_static_device_CreateCheckRecordInsertDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateCheckRecordInsertDtoRequest_descriptor,
-        new java.lang.String[] { "Sn", "Request", });
-    internal_static_device_CreateCheckRecordRequest_descriptor =
+        new java.lang.String[] { "Sn", "CheckRecord", });
+    internal_static_device_CheckRecord_descriptor =
       getDescriptor().getMessageTypes().get(8);
-    internal_static_device_CreateCheckRecordRequest_fieldAccessorTable = new
+    internal_static_device_CheckRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_device_CreateCheckRecordRequest_descriptor,
+        internal_static_device_CheckRecord_descriptor,
         new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "CheckStatus", "Id", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "CheckStatus", });
     internal_static_device_CreateCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
