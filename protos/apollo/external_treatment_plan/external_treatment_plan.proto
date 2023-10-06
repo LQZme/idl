@@ -36,6 +36,14 @@ service ExternalTreatmentPlanAllocationService {
   rpc UpdatePlanAllocation(UpdatePlanAllocationRequest) returns(google.protobuf.Empty){};
 }
 
+service ExternalTreatmentExecPlanService {
+  //增加执行计划
+  rpc AddExecPlan(ExecPlan) returns(google.protobuf.Empty);
+  //删除执行计划
+  rpc RemoveExecPlan(DeletePlanRequest) returns(google.protobuf.Empty);
+}
+
+
 // 外治方案机构授权表
 message ExternalTreatmentPlanAllocation {
   int64 id = 1;
