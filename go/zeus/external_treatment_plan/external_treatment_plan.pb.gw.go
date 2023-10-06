@@ -481,7 +481,7 @@ func local_request_ExternalTreatmentAllocationService_ChangeStatus_0(ctx context
 }
 
 func request_ExternalTreatmentExecPlanService_AddExecPlan_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentExecPlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.ExecPlan
+	var protoReq external_treatment_plan.ExternalTreatExecPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -498,7 +498,7 @@ func request_ExternalTreatmentExecPlanService_AddExecPlan_0(ctx context.Context,
 }
 
 func local_request_ExternalTreatmentExecPlanService_AddExecPlan_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentExecPlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.ExecPlan
+	var protoReq external_treatment_plan.ExternalTreatExecPlan
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

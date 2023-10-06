@@ -47,7 +47,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatment_planExecPlan"
+              "$ref": "#/definitions/external_treatment_planExternalTreatExecPlan"
             }
           }
         ],
@@ -556,31 +556,6 @@
         }
       }
     },
-    "external_treatment_planExecPlan": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "code": {
-          "type": "string"
-        },
-        "name": {
-          "type": "string"
-        },
-        "exec_info": {
-          "type": "string"
-        },
-        "total_duration": {
-          "type": "string",
-          "format": "int64"
-        },
-        "disease": {
-          "type": "string"
-        }
-      }
-    },
     "external_treatment_planExternalTreat": {
       "type": "object",
       "properties": {
@@ -678,6 +653,31 @@
         }
       },
       "title": "外治方案表"
+    },
+    "external_treatment_planExternalTreatExecPlan": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "exec_info": {
+          "type": "string"
+        },
+        "total_duration": {
+          "type": "string",
+          "format": "int64"
+        },
+        "disease": {
+          "type": "string"
+        }
+      }
     },
     "external_treatment_planExternalTreatmentPlanAllocation": {
       "type": "object",

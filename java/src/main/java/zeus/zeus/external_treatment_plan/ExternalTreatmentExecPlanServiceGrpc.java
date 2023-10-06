@@ -15,27 +15,27 @@ public final class ExternalTreatmentExecPlanServiceGrpc {
   public static final String SERVICE_NAME = "zeus.external_treatment_plan.ExternalTreatmentExecPlanService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan,
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan,
       com.google.protobuf.Empty> getAddExecPlanMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "AddExecPlan",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan.class,
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan,
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan,
       com.google.protobuf.Empty> getAddExecPlanMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan, com.google.protobuf.Empty> getAddExecPlanMethod;
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan, com.google.protobuf.Empty> getAddExecPlanMethod;
     if ((getAddExecPlanMethod = ExternalTreatmentExecPlanServiceGrpc.getAddExecPlanMethod) == null) {
       synchronized (ExternalTreatmentExecPlanServiceGrpc.class) {
         if ((getAddExecPlanMethod = ExternalTreatmentExecPlanServiceGrpc.getAddExecPlanMethod) == null) {
           ExternalTreatmentExecPlanServiceGrpc.getAddExecPlanMethod = getAddExecPlanMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AddExecPlan"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan.getDefaultInstance()))
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentExecPlanServiceMethodDescriptorSupplier("AddExecPlan"))
@@ -130,7 +130,7 @@ public final class ExternalTreatmentExecPlanServiceGrpc {
      * 增加执行计划
      * </pre>
      */
-    public void addExecPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan request,
+    public void addExecPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAddExecPlanMethod(), responseObserver);
     }
@@ -151,7 +151,7 @@ public final class ExternalTreatmentExecPlanServiceGrpc {
             getAddExecPlanMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan,
                 com.google.protobuf.Empty>(
                   this, METHODID_ADD_EXEC_PLAN)))
           .addMethod(
@@ -184,7 +184,7 @@ public final class ExternalTreatmentExecPlanServiceGrpc {
      * 增加执行计划
      * </pre>
      */
-    public void addExecPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan request,
+    public void addExecPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAddExecPlanMethod(), getCallOptions()), request, responseObserver);
@@ -221,7 +221,7 @@ public final class ExternalTreatmentExecPlanServiceGrpc {
      * 增加执行计划
      * </pre>
      */
-    public com.google.protobuf.Empty addExecPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan request) {
+    public com.google.protobuf.Empty addExecPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAddExecPlanMethod(), getCallOptions(), request);
     }
@@ -257,7 +257,7 @@ public final class ExternalTreatmentExecPlanServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> addExecPlan(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan request) {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAddExecPlanMethod(), getCallOptions()), request);
     }
@@ -295,7 +295,7 @@ public final class ExternalTreatmentExecPlanServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_ADD_EXEC_PLAN:
-          serviceImpl.addExecPlan((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExecPlan) request,
+          serviceImpl.addExecPlan((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_REMOVE_EXEC_PLAN:

@@ -2447,22 +2447,22 @@ var _ interface {
 	ErrorName() string
 } = DeletePlanRequestValidationError{}
 
-// Validate checks the field values on ExecPlan with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *ExecPlan) Validate() error {
+// Validate checks the field values on ExternalTreatExecPlan with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatExecPlan) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ExecPlan with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ExecPlanMultiError, or nil
-// if none found.
-func (m *ExecPlan) ValidateAll() error {
+// ValidateAll checks the field values on ExternalTreatExecPlan with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatExecPlanMultiError, or nil if none found.
+func (m *ExternalTreatExecPlan) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ExecPlan) validate(all bool) error {
+func (m *ExternalTreatExecPlan) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -2482,18 +2482,19 @@ func (m *ExecPlan) validate(all bool) error {
 	// no validation rules for Disease
 
 	if len(errors) > 0 {
-		return ExecPlanMultiError(errors)
+		return ExternalTreatExecPlanMultiError(errors)
 	}
 
 	return nil
 }
 
-// ExecPlanMultiError is an error wrapping multiple validation errors returned
-// by ExecPlan.ValidateAll() if the designated constraints aren't met.
-type ExecPlanMultiError []error
+// ExternalTreatExecPlanMultiError is an error wrapping multiple validation
+// errors returned by ExternalTreatExecPlan.ValidateAll() if the designated
+// constraints aren't met.
+type ExternalTreatExecPlanMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ExecPlanMultiError) Error() string {
+func (m ExternalTreatExecPlanMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2502,11 +2503,11 @@ func (m ExecPlanMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ExecPlanMultiError) AllErrors() []error { return m }
+func (m ExternalTreatExecPlanMultiError) AllErrors() []error { return m }
 
-// ExecPlanValidationError is the validation error returned by
-// ExecPlan.Validate if the designated constraints aren't met.
-type ExecPlanValidationError struct {
+// ExternalTreatExecPlanValidationError is the validation error returned by
+// ExternalTreatExecPlan.Validate if the designated constraints aren't met.
+type ExternalTreatExecPlanValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2514,22 +2515,24 @@ type ExecPlanValidationError struct {
 }
 
 // Field function returns field value.
-func (e ExecPlanValidationError) Field() string { return e.field }
+func (e ExternalTreatExecPlanValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ExecPlanValidationError) Reason() string { return e.reason }
+func (e ExternalTreatExecPlanValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ExecPlanValidationError) Cause() error { return e.cause }
+func (e ExternalTreatExecPlanValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ExecPlanValidationError) Key() bool { return e.key }
+func (e ExternalTreatExecPlanValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ExecPlanValidationError) ErrorName() string { return "ExecPlanValidationError" }
+func (e ExternalTreatExecPlanValidationError) ErrorName() string {
+	return "ExternalTreatExecPlanValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e ExecPlanValidationError) Error() string {
+func (e ExternalTreatExecPlanValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2541,14 +2544,14 @@ func (e ExecPlanValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sExecPlan.%s: %s%s",
+		"invalid %sExternalTreatExecPlan.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ExecPlanValidationError{}
+var _ error = ExternalTreatExecPlanValidationError{}
 
 var _ interface {
 	Field() string
@@ -2556,4 +2559,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ExecPlanValidationError{}
+} = ExternalTreatExecPlanValidationError{}

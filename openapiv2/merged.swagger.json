@@ -991,7 +991,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planExecPlan"
+							"$ref": "#/definitions/external_treatment_planExternalTreatExecPlan"
 						}
 					}
 				],
@@ -6683,6 +6683,31 @@
 				}
 			},
 			"title": "外治方案表",
+			"type": "object"
+		},
+		"external_treatment_planExternalTreatExecPlan": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"disease": {
+					"type": "string"
+				},
+				"exec_info": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"total_duration": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"external_treatment_planExternalTreatmentPlanAllocation": {
