@@ -10,6 +10,9 @@
     },
     {
       "name": "ExternalTreatmentPlanAllocationService"
+    },
+    {
+      "name": "ExternalTreatmentExecPlanService"
     }
   ],
   "consumes": [

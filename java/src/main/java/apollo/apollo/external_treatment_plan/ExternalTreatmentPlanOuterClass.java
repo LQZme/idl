@@ -26682,11 +26682,16 @@ public final class ExternalTreatmentPlanOuterClass {
       "ngeStatusRequest\032\026.google.protobuf.Empty" +
       "\"\000\022m\n\024UpdatePlanAllocation\022;.apollo.exte" +
       "rnal_treatment_plan.UpdatePlanAllocation" +
-      "Request\032\026.google.protobuf.Empty\"\000B\203\001\n\036ap" +
-      "ollo.external_treatment_planB\037ExternalTr" +
-      "eatmentPlanOuterClassZ@gitlab.yzygs.com/" +
-      "physician/idl/go/apollo/external_treatme" +
-      "nt_planb\006proto3"
+      "Request\032\026.google.protobuf.Empty\"\0002\320\001\n Ex" +
+      "ternalTreatmentExecPlanService\022O\n\013AddExe" +
+      "cPlan\022(.apollo.external_treatment_plan.E" +
+      "xecPlan\032\026.google.protobuf.Empty\022[\n\016Remov" +
+      "eExecPlan\0221.apollo.external_treatment_pl" +
+      "an.DeletePlanRequest\032\026.google.protobuf.E" +
+      "mptyB\203\001\n\036apollo.external_treatment_planB" +
+      "\037ExternalTreatmentPlanOuterClassZ@gitlab" +
+      ".yzygs.com/physician/idl/go/apollo/exter" +
+      "nal_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
