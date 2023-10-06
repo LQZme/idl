@@ -1069,11 +1069,11 @@ func (m *CreateCheckRecordInsertDtoRequest) validate(all bool) error {
 	// no validation rules for Sn
 
 	if all {
-		switch v := interface{}(m.GetRequest()).(type) {
+		switch v := interface{}(m.GetCheckRecord()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, CreateCheckRecordInsertDtoRequestValidationError{
-					field:  "Request",
+					field:  "CheckRecord",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -1081,16 +1081,16 @@ func (m *CreateCheckRecordInsertDtoRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, CreateCheckRecordInsertDtoRequestValidationError{
-					field:  "Request",
+					field:  "CheckRecord",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetRequest()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetCheckRecord()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return CreateCheckRecordInsertDtoRequestValidationError{
-				field:  "Request",
+				field:  "CheckRecord",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -1179,22 +1179,22 @@ var _ interface {
 	ErrorName() string
 } = CreateCheckRecordInsertDtoRequestValidationError{}
 
-// Validate checks the field values on CreateCheckRecordRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateCheckRecordRequest) Validate() error {
+// Validate checks the field values on CheckRecord with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CheckRecord) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on CreateCheckRecordRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateCheckRecordRequestMultiError, or nil if none found.
-func (m *CreateCheckRecordRequest) ValidateAll() error {
+// ValidateAll checks the field values on CheckRecord with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CheckRecordMultiError, or
+// nil if none found.
+func (m *CheckRecord) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *CreateCheckRecordRequest) validate(all bool) error {
+func (m *CheckRecord) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1246,19 +1246,18 @@ func (m *CreateCheckRecordRequest) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return CreateCheckRecordRequestMultiError(errors)
+		return CheckRecordMultiError(errors)
 	}
 
 	return nil
 }
 
-// CreateCheckRecordRequestMultiError is an error wrapping multiple validation
-// errors returned by CreateCheckRecordRequest.ValidateAll() if the designated
-// constraints aren't met.
-type CreateCheckRecordRequestMultiError []error
+// CheckRecordMultiError is an error wrapping multiple validation errors
+// returned by CheckRecord.ValidateAll() if the designated constraints aren't met.
+type CheckRecordMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m CreateCheckRecordRequestMultiError) Error() string {
+func (m CheckRecordMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1267,11 +1266,11 @@ func (m CreateCheckRecordRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m CreateCheckRecordRequestMultiError) AllErrors() []error { return m }
+func (m CheckRecordMultiError) AllErrors() []error { return m }
 
-// CreateCheckRecordRequestValidationError is the validation error returned by
-// CreateCheckRecordRequest.Validate if the designated constraints aren't met.
-type CreateCheckRecordRequestValidationError struct {
+// CheckRecordValidationError is the validation error returned by
+// CheckRecord.Validate if the designated constraints aren't met.
+type CheckRecordValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1279,24 +1278,22 @@ type CreateCheckRecordRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e CreateCheckRecordRequestValidationError) Field() string { return e.field }
+func (e CheckRecordValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e CreateCheckRecordRequestValidationError) Reason() string { return e.reason }
+func (e CheckRecordValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e CreateCheckRecordRequestValidationError) Cause() error { return e.cause }
+func (e CheckRecordValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e CreateCheckRecordRequestValidationError) Key() bool { return e.key }
+func (e CheckRecordValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e CreateCheckRecordRequestValidationError) ErrorName() string {
-	return "CreateCheckRecordRequestValidationError"
-}
+func (e CheckRecordValidationError) ErrorName() string { return "CheckRecordValidationError" }
 
 // Error satisfies the builtin error interface
-func (e CreateCheckRecordRequestValidationError) Error() string {
+func (e CheckRecordValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1308,14 +1305,14 @@ func (e CreateCheckRecordRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sCreateCheckRecordRequest.%s: %s%s",
+		"invalid %sCheckRecord.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = CreateCheckRecordRequestValidationError{}
+var _ error = CheckRecordValidationError{}
 
 var _ interface {
 	Field() string
@@ -1323,7 +1320,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = CreateCheckRecordRequestValidationError{}
+} = CheckRecordValidationError{}
 
 // Validate checks the field values on CreateCheckResponse with the rules
 // defined in the proto definition for this message. If any rules are
