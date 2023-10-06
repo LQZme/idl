@@ -1545,6 +1545,93 @@ func (x *DeletePlanRequest) GetId() int64 {
 	return 0
 }
 
+type ExternalTreatExecPlan struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	Id            int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	Code          string `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"`
+	Name          string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`
+	ExecInfo      string `protobuf:"bytes,4,opt,name=exec_info,json=execInfo,proto3" json:"exec_info,omitempty"`
+	TotalDuration int64  `protobuf:"varint,5,opt,name=total_duration,json=totalDuration,proto3" json:"total_duration,omitempty"`
+	Disease       string `protobuf:"bytes,6,opt,name=disease,proto3" json:"disease,omitempty"`
+}
+
+func (x *ExternalTreatExecPlan) Reset() {
+	*x = ExternalTreatExecPlan{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *ExternalTreatExecPlan) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ExternalTreatExecPlan) ProtoMessage() {}
+
+func (x *ExternalTreatExecPlan) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ExternalTreatExecPlan.ProtoReflect.Descriptor instead.
+func (*ExternalTreatExecPlan) Descriptor() ([]byte, []int) {
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{18}
+}
+
+func (x *ExternalTreatExecPlan) GetId() int64 {
+	if x != nil {
+		return x.Id
+	}
+	return 0
+}
+
+func (x *ExternalTreatExecPlan) GetCode() string {
+	if x != nil {
+		return x.Code
+	}
+	return ""
+}
+
+func (x *ExternalTreatExecPlan) GetName() string {
+	if x != nil {
+		return x.Name
+	}
+	return ""
+}
+
+func (x *ExternalTreatExecPlan) GetExecInfo() string {
+	if x != nil {
+		return x.ExecInfo
+	}
+	return ""
+}
+
+func (x *ExternalTreatExecPlan) GetTotalDuration() int64 {
+	if x != nil {
+		return x.TotalDuration
+	}
+	return 0
+}
+
+func (x *ExternalTreatExecPlan) GetDisease() string {
+	if x != nil {
+		return x.Disease
+	}
+	return ""
+}
+
 var File_apollo_external_treatment_plan_external_treatment_plan_proto protoreflect.FileDescriptor
 
 var file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc = []byte{
@@ -1798,7 +1885,18 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc = 
 	0x61, 0x6e, 0x2e, 0x4d, 0x6f, 0x78, 0x69, 0x62, 0x75, 0x73, 0x74, 0x69, 0x6f, 0x6e, 0x53, 0x74,
 	0x65, 0x70, 0x52, 0x05, 0x73, 0x74, 0x65, 0x70, 0x73, 0x22, 0x23, 0x0a, 0x11, 0x44, 0x65, 0x6c,
 	0x65, 0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x0e,
-	0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x32, 0x9b,
+	0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x22, 0xad,
+	0x01, 0x0a, 0x15, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74,
+	0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01,
+	0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x12, 0x12, 0x0a, 0x04, 0x63, 0x6f, 0x64, 0x65,
+	0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x63, 0x6f, 0x64, 0x65, 0x12, 0x12, 0x0a, 0x04,
+	0x6e, 0x61, 0x6d, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6e, 0x61, 0x6d, 0x65,
+	0x12, 0x1b, 0x0a, 0x09, 0x65, 0x78, 0x65, 0x63, 0x5f, 0x69, 0x6e, 0x66, 0x6f, 0x18, 0x04, 0x20,
+	0x01, 0x28, 0x09, 0x52, 0x08, 0x65, 0x78, 0x65, 0x63, 0x49, 0x6e, 0x66, 0x6f, 0x12, 0x25, 0x0a,
+	0x0e, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x5f, 0x64, 0x75, 0x72, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x18,
+	0x05, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0d, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x44, 0x75, 0x72, 0x61,
+	0x74, 0x69, 0x6f, 0x6e, 0x12, 0x18, 0x0a, 0x07, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x18,
+	0x06, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x32, 0x9b,
 	0x06, 0x0a, 0x1c, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74,
 	0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12,
 	0x77, 0x0a, 0x17, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x4d,
@@ -1880,7 +1978,21 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc = 
 	0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x50, 0x6c,
 	0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52, 0x65, 0x71, 0x75,
 	0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f,
-	0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22, 0x00, 0x42, 0x83, 0x01,
+	0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22, 0x00, 0x32, 0xdd, 0x01,
+	0x0a, 0x20, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d,
+	0x65, 0x6e, 0x74, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x53, 0x65, 0x72, 0x76, 0x69,
+	0x63, 0x65, 0x12, 0x5c, 0x0a, 0x0b, 0x41, 0x64, 0x64, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61,
+	0x6e, 0x12, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72,
+	0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c,
+	0x61, 0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74,
+	0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c,
+	0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79,
+	0x12, 0x5b, 0x0a, 0x0e, 0x52, 0x65, 0x6d, 0x6f, 0x76, 0x65, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c,
+	0x61, 0x6e, 0x12, 0x31, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65,
+	0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70,
+	0x6c, 0x61, 0x6e, 0x2e, 0x44, 0x65, 0x6c, 0x65, 0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65,
+	0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70,
+	0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x42, 0x83, 0x01,
 	0x0a, 0x1e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61,
 	0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e,
 	0x42, 0x1f, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d,
@@ -1904,7 +2016,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZ
 	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescData
 }
 
-var file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes = make([]protoimpl.MessageInfo, 18)
+var file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes = make([]protoimpl.MessageInfo, 19)
 var file_apollo_external_treatment_plan_external_treatment_plan_proto_goTypes = []interface{}{
 	(*ExternalTreatmentPlanAllocation)(nil), // 0: apollo.external_treatment_plan.ExternalTreatmentPlanAllocation
 	(*UpdatePlanAllocationRequest)(nil),     // 1: apollo.external_treatment_plan.UpdatePlanAllocationRequest
@@ -1924,7 +2036,8 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_goTypes = 
 	(*PotTreat)(nil),                        // 15: apollo.external_treatment_plan.PotTreat
 	(*MoxibustionTreat)(nil),                // 16: apollo.external_treatment_plan.MoxibustionTreat
 	(*DeletePlanRequest)(nil),               // 17: apollo.external_treatment_plan.DeletePlanRequest
-	(*emptypb.Empty)(nil),                   // 18: google.protobuf.Empty
+	(*ExternalTreatExecPlan)(nil),           // 18: apollo.external_treatment_plan.ExternalTreatExecPlan
+	(*emptypb.Empty)(nil),                   // 19: google.protobuf.Empty
 }
 var file_apollo_external_treatment_plan_external_treatment_plan_proto_depIdxs = []int32{
 	0,  // 0: apollo.external_treatment_plan.CreatePlanAllocationRequest.items:type_name -> apollo.external_treatment_plan.ExternalTreatmentPlanAllocation
@@ -1951,19 +2064,23 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_depIdxs = 
 	4,  // 21: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.List:input_type -> apollo.external_treatment_plan.ListPlanAllocationRequest
 	3,  // 22: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangeStatusRequest
 	1,  // 23: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.UpdatePlanAllocation:input_type -> apollo.external_treatment_plan.UpdatePlanAllocationRequest
-	14, // 24: apollo.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMassagePlan:output_type -> apollo.external_treatment_plan.MassageTreat
-	15, // 25: apollo.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdatePotPlan:output_type -> apollo.external_treatment_plan.PotTreat
-	16, // 26: apollo.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMoxibustionPlan:output_type -> apollo.external_treatment_plan.MoxibustionTreat
-	9,  // 27: apollo.external_treatment_plan.ExternalTreatmentPlanService.Get:output_type -> apollo.external_treatment_plan.GetPlanResponse
-	7,  // 28: apollo.external_treatment_plan.ExternalTreatmentPlanService.List:output_type -> apollo.external_treatment_plan.ListPlanResponse
-	18, // 29: apollo.external_treatment_plan.ExternalTreatmentPlanService.DeletePlan:output_type -> google.protobuf.Empty
-	18, // 30: apollo.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:output_type -> google.protobuf.Empty
-	2,  // 31: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.Create:output_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
-	5,  // 32: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.List:output_type -> apollo.external_treatment_plan.ListPlanAllocationResponse
-	18, // 33: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.ChangeStatus:output_type -> google.protobuf.Empty
-	18, // 34: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.UpdatePlanAllocation:output_type -> google.protobuf.Empty
-	24, // [24:35] is the sub-list for method output_type
-	13, // [13:24] is the sub-list for method input_type
+	18, // 24: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:input_type -> apollo.external_treatment_plan.ExternalTreatExecPlan
+	17, // 25: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:input_type -> apollo.external_treatment_plan.DeletePlanRequest
+	14, // 26: apollo.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMassagePlan:output_type -> apollo.external_treatment_plan.MassageTreat
+	15, // 27: apollo.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdatePotPlan:output_type -> apollo.external_treatment_plan.PotTreat
+	16, // 28: apollo.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMoxibustionPlan:output_type -> apollo.external_treatment_plan.MoxibustionTreat
+	9,  // 29: apollo.external_treatment_plan.ExternalTreatmentPlanService.Get:output_type -> apollo.external_treatment_plan.GetPlanResponse
+	7,  // 30: apollo.external_treatment_plan.ExternalTreatmentPlanService.List:output_type -> apollo.external_treatment_plan.ListPlanResponse
+	19, // 31: apollo.external_treatment_plan.ExternalTreatmentPlanService.DeletePlan:output_type -> google.protobuf.Empty
+	19, // 32: apollo.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:output_type -> google.protobuf.Empty
+	2,  // 33: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.Create:output_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
+	5,  // 34: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.List:output_type -> apollo.external_treatment_plan.ListPlanAllocationResponse
+	19, // 35: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.ChangeStatus:output_type -> google.protobuf.Empty
+	19, // 36: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.UpdatePlanAllocation:output_type -> google.protobuf.Empty
+	19, // 37: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:output_type -> google.protobuf.Empty
+	19, // 38: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:output_type -> google.protobuf.Empty
+	26, // [26:39] is the sub-list for method output_type
+	13, // [13:26] is the sub-list for method input_type
 	13, // [13:13] is the sub-list for extension type_name
 	13, // [13:13] is the sub-list for extension extendee
 	0,  // [0:13] is the sub-list for field type_name
@@ -2191,6 +2308,18 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 				return nil
 			}
 		}
+		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*ExternalTreatExecPlan); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
@@ -2198,9 +2327,9 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   18,
+			NumMessages:   19,
 			NumExtensions: 0,
-			NumServices:   2,
+			NumServices:   3,
 		},
 		GoTypes:           file_apollo_external_treatment_plan_external_treatment_plan_proto_goTypes,
 		DependencyIndexes: file_apollo_external_treatment_plan_external_treatment_plan_proto_depIdxs,

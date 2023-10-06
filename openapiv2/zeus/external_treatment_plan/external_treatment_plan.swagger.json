@@ -10,6 +10,9 @@
     },
     {
       "name": "ExternalTreatmentAllocationService"
+    },
+    {
+      "name": "ExternalTreatmentExecPlanService"
     }
   ],
   "consumes": [
@@ -19,6 +22,73 @@
     "application/json"
   ],
   "paths": {
+    "/v1/exec_plan": {
+      "post": {
+        "summary": "增加执行计划",
+        "operationId": "ExternalTreatmentExecPlanService_AddExecPlan",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatExecPlan"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecPlanService"
+        ]
+      }
+    },
+    "/v1/exec_plan/{id}": {
+      "delete": {
+        "summary": "删除执行计划",
+        "operationId": "ExternalTreatmentExecPlanService_RemoveExecPlan",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecPlanService"
+        ]
+      }
+    },
     "/v1/external_treatment_plan": {
       "get": {
         "summary": "获取方案列表",
@@ -583,6 +653,31 @@
         }
       },
       "title": "外治方案表"
+    },
+    "external_treatment_planExternalTreatExecPlan": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "exec_info": {
+          "type": "string"
+        },
+        "total_duration": {
+          "type": "string",
+          "format": "int64"
+        },
+        "disease": {
+          "type": "string"
+        }
+      }
     },
     "external_treatment_planExternalTreatmentPlanAllocation": {
       "type": "object",

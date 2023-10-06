@@ -36,6 +36,14 @@ service ExternalTreatmentPlanAllocationService {
   rpc UpdatePlanAllocation(UpdatePlanAllocationRequest) returns(google.protobuf.Empty){};
 }
 
+service ExternalTreatmentExecPlanService {
+  //增加执行计划
+  rpc AddExecPlan(ExternalTreatExecPlan) returns(google.protobuf.Empty);
+  //删除执行计划
+  rpc RemoveExecPlan(DeletePlanRequest) returns(google.protobuf.Empty);
+}
+
+
 // 外治方案机构授权表
 message ExternalTreatmentPlanAllocation {
   int64 id = 1;
@@ -196,4 +204,13 @@ message MoxibustionTreat {
 
 message DeletePlanRequest {
   int64 id = 1;
+}
+
+message ExternalTreatExecPlan {
+  int64 id =1;
+  string code =2;
+  string name =3;
+  string exec_info = 4;
+  int64 total_duration =5;
+  string disease =6;
 }
