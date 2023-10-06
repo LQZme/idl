@@ -49,7 +49,8 @@ message ExternalTreatmentOrderExecRecord {
   string physiotherapist = 5; // 理疗师
   int64 duration = 6; // 时长(分钟)
   int64 status = 8; // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
-  string create_time = 9; // 执行时间
+  string create_time = 9; // 创建时间
+  string exec_time = 15; // 执行时间
   string start_time = 12; // 服务开始时间
   string end_time = 13; // 服务结束时间
   string step = 14; // 操作步骤详情
