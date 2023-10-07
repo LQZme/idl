@@ -676,6 +676,19 @@
         },
         "disease": {
           "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "frequency": {
+          "type": "string",
+          "format": "int64"
+        },
+        "his_code": {
+          "type": "string"
         }
       }
     },

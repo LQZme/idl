@@ -6690,10 +6690,23 @@
 				"code": {
 					"type": "string"
 				},
+				"create_time": {
+					"type": "string"
+				},
+				"creator": {
+					"type": "string"
+				},
 				"disease": {
 					"type": "string"
 				},
 				"exec_info": {
+					"type": "string"
+				},
+				"frequency": {
+					"format": "int64",
+					"type": "string"
+				},
+				"his_code": {
 					"type": "string"
 				},
 				"id": {
