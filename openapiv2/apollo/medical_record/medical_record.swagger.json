@@ -203,6 +203,10 @@
         "create_time": {
           "type": "string",
           "title": "创建时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       },
       "title": "病历"

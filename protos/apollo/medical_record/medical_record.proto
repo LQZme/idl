@@ -91,4 +91,5 @@ message MedicalRecord {
   int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
   int64 age = 22; // 年龄
   string create_time = 43; // 创建时间
+  string mechanism_code = 44; // 机构code
 }

@@ -36,6 +36,7 @@ message ExternalTreatmentOrder {
   string doctor = 10; // 开方医生
   string medical_advice_time = 11; // 医嘱开立时间
   string remark = 12; // 备注（取自问诊病历外治医嘱）
+  string mechanism_code = 13; // 机构code
 }
 
 // 外治订单项目执行记录表
@@ -54,6 +55,8 @@ message ExternalTreatmentOrderExecRecord {
   string start_time = 12; // 服务开始时间
   string end_time = 13; // 服务结束时间
   string step = 14; // 操作步骤详情
+  string mechanism_code = 16; // 机构code
+  string patient_name = 17; // 患者姓名
 }
 
 message CreateRequest {
@@ -93,6 +96,7 @@ message ListRequest {
   string phone = 6; // 手机号
   string start_time = 7; // 开始时间（下单时间）
   string end_time = 8; // 结束时间（下单时间）
+  string mechanism_code = 9; // 机构code
 }
 
 message ListResponse {
@@ -103,6 +107,10 @@ message ListResponse {
 message ListExecRecordRequest {
   int64 id = 1; // 订单id
   int64 status = 2; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
+  string mechanism_code = 3; // 机构code
+  string patient_name = 4; // 患者姓名
+  string plan_name = 5; // 项目名称
+  int64 mine = 6; // 是否仅看我的，1是 2否
 }
 
 message ListExecRecordResponse {

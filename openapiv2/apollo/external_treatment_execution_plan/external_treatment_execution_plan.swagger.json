@@ -70,6 +70,10 @@
         "remark": {
           "type": "string",
           "title": "备注（取自问诊病历外治医嘱）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       },
       "title": "外治订单表"
@@ -135,6 +139,14 @@
         "step": {
           "type": "string",
           "title": "操作步骤详情"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
         }
       },
       "title": "外治订单项目执行记录表"

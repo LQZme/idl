@@ -1101,6 +1101,13 @@
 						"name": "end_time",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -1171,6 +1178,35 @@
 						"format": "int64",
 						"in": "query",
 						"name": "status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者姓名",
+						"in": "query",
+						"name": "patient_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "项目名称",
+						"in": "query",
+						"name": "plan_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "是否仅看我的，1是 2否",
+						"format": "int64",
+						"in": "query",
+						"name": "mine",
 						"required": false,
 						"type": "string"
 					}
@@ -6246,6 +6282,10 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
 				"medical_advice_time": {
 					"title": "医嘱开立时间",
 					"type": "string"
@@ -6302,9 +6342,17 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
 				"order_id": {
 					"format": "int64",
 					"title": "订单id",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
 					"type": "string"
 				},
 				"physiotherapist": {
@@ -16306,6 +16354,10 @@
 				},
 				"marital_reproductive_history": {
 					"title": "婚育史",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
 					"type": "string"
 				},
 				"name": {
