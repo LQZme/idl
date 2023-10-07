@@ -758,7 +758,7 @@ type CheckRecordVo struct {
 	Username string `protobuf:"bytes,6,opt,name=username,proto3" json:"username,omitempty"`
 	// 电话号
 	Phone string `protobuf:"bytes,7,opt,name=phone,proto3" json:"phone,omitempty"`
-	// 性别 1.男 2.女
+	// 性别 0.未知性别 1.男性 2.女性 9.未说明的性别
 	Gender int64 `protobuf:"varint,8,opt,name=gender,proto3" json:"gender,omitempty"`
 	// 年龄
 	Age int64 `protobuf:"varint,9,opt,name=age,proto3" json:"age,omitempty"`
@@ -1009,7 +1009,7 @@ type CheckRecord struct {
 	Username *string `protobuf:"bytes,6,opt,name=username,proto3,oneof" json:"username,omitempty"`
 	// 电话号
 	Phone *string `protobuf:"bytes,7,opt,name=phone,proto3,oneof" json:"phone,omitempty"`
-	// 性别 1.男 2.女
+	// 性别 0.未知性别 1.男性 2.女性 9.未说明的性别
 	Gender *int64 `protobuf:"varint,8,opt,name=gender,proto3,oneof" json:"gender,omitempty"`
 	// 年龄
 	Age *int64 `protobuf:"varint,9,opt,name=age,proto3,oneof" json:"age,omitempty"`
