@@ -83,6 +83,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -151,6 +158,35 @@
           {
             "name": "status",
             "description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_name",
+            "description": "患者姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "plan_name",
+            "description": "项目名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mine",
+            "description": "是否仅看我的，1是 2否",
             "in": "query",
             "required": false,
             "type": "string",
@@ -380,6 +416,10 @@
         "remark": {
           "type": "string",
           "title": "备注（取自问诊病历外治医嘱）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       },
       "title": "外治订单表"
@@ -445,6 +485,14 @@
         "step": {
           "type": "string",
           "title": "操作步骤详情"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
         }
       },
       "title": "外治订单项目执行记录表"

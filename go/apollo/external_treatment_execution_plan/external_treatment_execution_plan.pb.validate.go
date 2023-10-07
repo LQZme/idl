@@ -81,6 +81,8 @@ func (m *ExternalTreatmentOrder) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return ExternalTreatmentOrderMultiError(errors)
 	}
@@ -211,6 +213,10 @@ func (m *ExternalTreatmentOrderExecRecord) validate(all bool) error {
 	// no validation rules for EndTime
 
 	// no validation rules for Step
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PatientName
 
 	if len(errors) > 0 {
 		return ExternalTreatmentOrderExecRecordMultiError(errors)
@@ -824,6 +830,8 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for EndTime
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
@@ -1061,6 +1069,14 @@ func (m *ListExecRecordRequest) validate(all bool) error {
 	// no validation rules for Id
 
 	// no validation rules for Status
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PatientName
+
+	// no validation rules for PlanName
+
+	// no validation rules for Mine
 
 	if len(errors) > 0 {
 		return ListExecRecordRequestMultiError(errors)

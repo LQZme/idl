@@ -5119,6 +5119,26 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getCreateTimeBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 44;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 44;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
    * <pre>
@@ -5161,6 +5181,7 @@ public final class MedicalRecordOuterClass {
       therapeuticMethod_ = "";
       visitTime_ = "";
       createTime_ = "";
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -6521,6 +6542,53 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 44;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 44;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 44;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6648,6 +6716,9 @@ public final class MedicalRecordOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 43, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 44, mechanismCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6786,6 +6857,9 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(43, createTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(44, mechanismCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6882,6 +6956,8 @@ public final class MedicalRecordOuterClass {
           != other.getAge()) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6983,6 +7059,8 @@ public final class MedicalRecordOuterClass {
           getAge());
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7157,6 +7235,7 @@ public final class MedicalRecordOuterClass {
         status_ = 0L;
         age_ = 0L;
         createTime_ = "";
+        mechanismCode_ = "";
         return this;
       }
 
@@ -7308,6 +7387,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField1_ & 0x00000020) != 0)) {
           result.createTime_ = createTime_;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
         }
       }
 
@@ -7515,6 +7597,11 @@ public final class MedicalRecordOuterClass {
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
           bitField1_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField1_ |= 0x00000040;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -7733,6 +7820,11 @@ public final class MedicalRecordOuterClass {
                 bitField1_ |= 0x00000020;
                 break;
               } // case 346
+              case 354: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 354
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10574,6 +10666,98 @@ public final class MedicalRecordOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 44;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 44;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 44;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 44;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField1_ = (bitField1_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 44;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -10690,7 +10874,7 @@ public final class MedicalRecordOuterClass {
       "b\n\034GetMedicalRecordListResponse\022\r\n\005total" +
       "\030\001 \001(\003\0223\n\005items\030\002 \003(\0132$.apollo.medical_r" +
       "ecord.MedicalRecord\"(\n\032DeleteMedicalReco" +
-      "rdRequest\022\n\n\002id\030\001 \001(\003\"\250\007\n\rMedicalRecord\022" +
+      "rdRequest\022\n\n\002id\030\001 \001(\003\"\300\007\n\rMedicalRecord\022" +
       "\n\n\002id\030\025 \001(\003\022\022\n\npatient_id\030\002 \001(\003\022\014\n\004name\030" +
       "\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010" +
       "birthday\030\006 \001(\t\022\016\n\006height\030\033 \001(\003\022\016\n\006weight" +
@@ -10714,24 +10898,24 @@ public final class MedicalRecordOuterClass {
       "\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022therapeutic_me" +
       "thod\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status" +
       "\030\024 \001(\003\022\013\n\003age\030\026 \001(\003\022\023\n\013create_time\030+ \001(\t" +
-      "2\301\004\n\024MedicalRecordService\022p\n\023CreateMedic" +
-      "alRecord\0221.apollo.medical_record.CreateM" +
-      "edicalRecordRequest\032$.apollo.medical_rec" +
-      "ord.MedicalRecord\"\000\022\201\001\n\024GetMedicalRecord" +
-      "List\0222.apollo.medical_record.GetMedicalR" +
-      "ecordListRequest\0323.apollo.medical_record" +
-      ".GetMedicalRecordListResponse\"\000\022c\n\023Updat" +
-      "eMedicalRecord\022$.apollo.medical_record.M" +
-      "edicalRecord\032$.apollo.medical_record.Med" +
-      "icalRecord\"\000\022b\n\023DeleteMedicalRecord\0221.ap" +
-      "ollo.medical_record.DeleteMedicalRecordR" +
-      "equest\032\026.google.protobuf.Empty\"\000\022j\n\020GetM" +
-      "edicalRecord\022..apollo.medical_record.Get" +
-      "MedicalRecordRequest\032$.apollo.medical_re" +
-      "cord.MedicalRecord\"\000Bi\n\025apollo.medical_r" +
-      "ecordB\027MedicalRecordOuterClassZ7gitlab.y" +
-      "zygs.com/physician/idl/go/apollo/medical" +
-      "_recordb\006proto3"
+      "\022\026\n\016mechanism_code\030, \001(\t2\301\004\n\024MedicalReco" +
+      "rdService\022p\n\023CreateMedicalRecord\0221.apoll" +
+      "o.medical_record.CreateMedicalRecordRequ" +
+      "est\032$.apollo.medical_record.MedicalRecor" +
+      "d\"\000\022\201\001\n\024GetMedicalRecordList\0222.apollo.me" +
+      "dical_record.GetMedicalRecordListRequest" +
+      "\0323.apollo.medical_record.GetMedicalRecor" +
+      "dListResponse\"\000\022c\n\023UpdateMedicalRecord\022$" +
+      ".apollo.medical_record.MedicalRecord\032$.a" +
+      "pollo.medical_record.MedicalRecord\"\000\022b\n\023" +
+      "DeleteMedicalRecord\0221.apollo.medical_rec" +
+      "ord.DeleteMedicalRecordRequest\032\026.google." +
+      "protobuf.Empty\"\000\022j\n\020GetMedicalRecord\022..a" +
+      "pollo.medical_record.GetMedicalRecordReq" +
+      "uest\032$.apollo.medical_record.MedicalReco" +
+      "rd\"\000Bi\n\025apollo.medical_recordB\027MedicalRe" +
+      "cordOuterClassZ7gitlab.yzygs.com/physici" +
+      "an/idl/go/apollo/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10773,7 +10957,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", });
+        new java.lang.String[] { "Id", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 

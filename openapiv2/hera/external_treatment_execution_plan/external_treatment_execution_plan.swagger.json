@@ -83,6 +83,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -177,6 +184,10 @@
         "remark": {
           "type": "string",
           "title": "备注（取自问诊病历外治医嘱）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       },
       "title": "外治订单表"
