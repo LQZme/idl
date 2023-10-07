@@ -216,7 +216,7 @@ message CheckRecordVo {
     string username = 6;
     //电话号
     string phone = 7;
-    //性别 1.男 2.女
+    //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
     int64 gender = 8;
     //年龄
     int64 age = 9;
@@ -262,7 +262,7 @@ message CheckRecord {
     optional string username = 6;
     //电话号
     optional string phone = 7;
-    //性别 1.男 2.女
+    //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
     optional int64 gender = 8;
     //年龄
     optional int64 age = 9;
