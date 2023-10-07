@@ -1161,18 +1161,10 @@
 				]
 			}
 		},
-		"/v1/external_treatment_execution_plan/record": {
+		"/v1/external_treatment_execution_plan/all_record": {
 			"get": {
-				"operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
+				"operationId": "ExternalTreatmentExecutionPlanService_ListAllExecRecord",
 				"parameters": [
-					{
-						"description": "订单id",
-						"format": "int64",
-						"in": "query",
-						"name": "id",
-						"required": false,
-						"type": "string"
-					},
 					{
 						"description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
 						"format": "int64",
@@ -1225,7 +1217,40 @@
 						}
 					}
 				},
-				"summary": "获取各项目执行情况列表",
+				"summary": "获取该机构所有已开始的执行列表",
+				"tags": [
+					"ExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_execution_plan/record": {
+			"get": {
+				"operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
+				"parameters": [
+					{
+						"description": "订单id",
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planListExecRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取订单下各项目执行情况列表",
 				"tags": [
 					"ExternalTreatmentExecutionPlanService"
 				]

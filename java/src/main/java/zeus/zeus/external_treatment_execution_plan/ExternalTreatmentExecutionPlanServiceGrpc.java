@@ -170,27 +170,27 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     return getPrintSituationMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest,
+  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest,
       apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListExecRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ListExecRecord",
-      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest.class,
+      requestType = zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest.class,
       responseType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest,
+  public static io.grpc.MethodDescriptor<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest,
       apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListExecRecordMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListExecRecordMethod;
+    io.grpc.MethodDescriptor<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListExecRecordMethod;
     if ((getListExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListExecRecordMethod) == null) {
       synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
         if ((getListExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListExecRecordMethod) == null) {
           ExternalTreatmentExecutionPlanServiceGrpc.getListExecRecordMethod = getListExecRecordMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListExecRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest.getDefaultInstance()))
+                  zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("ListExecRecord"))
@@ -199,6 +199,37 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       }
     }
     return getListExecRecordMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListAllExecRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListAllExecRecord",
+      requestType = zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest.class,
+      responseType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListAllExecRecordMethod() {
+    io.grpc.MethodDescriptor<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> getListAllExecRecordMethod;
+    if ((getListAllExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListAllExecRecordMethod) == null) {
+      synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
+        if ((getListAllExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getListAllExecRecordMethod) == null) {
+          ExternalTreatmentExecutionPlanServiceGrpc.getListAllExecRecordMethod = getListAllExecRecordMethod =
+              io.grpc.MethodDescriptor.<zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListAllExecRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("ListAllExecRecord"))
+              .build();
+        }
+      }
+    }
+    return getListAllExecRecordMethod;
   }
 
   /**
@@ -301,12 +332,22 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
-     * 获取各项目执行情况列表
+     * 获取订单下各项目执行情况列表
      * </pre>
      */
-    public void listExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest request,
+    public void listExecRecord(zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListExecRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public void listAllExecRecord(zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListAllExecRecordMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -350,9 +391,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
             getListExecRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest,
+                zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest,
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>(
                   this, METHODID_LIST_EXEC_RECORD)))
+          .addMethod(
+            getListAllExecRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest,
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>(
+                  this, METHODID_LIST_ALL_EXEC_RECORD)))
           .build();
     }
   }
@@ -428,13 +476,24 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
-     * 获取各项目执行情况列表
+     * 获取订单下各项目执行情况列表
      * </pre>
      */
-    public void listExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest request,
+    public void listExecRecord(zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListExecRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public void listAllExecRecord(zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListAllExecRecordMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -504,12 +563,22 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
-     * 获取各项目执行情况列表
+     * 获取订单下各项目执行情况列表
      * </pre>
      */
-    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse listExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest request) {
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse listExecRecord(zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListExecRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse listAllExecRecord(zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListAllExecRecordMethod(), getCallOptions(), request);
     }
   }
 
@@ -584,13 +653,24 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
 
     /**
      * <pre>
-     * 获取各项目执行情况列表
+     * 获取订单下各项目执行情况列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> listExecRecord(
-        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest request) {
+        zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListExecRecordMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 获取该机构所有已开始的执行列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse> listAllExecRecord(
+        zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListAllExecRecordMethod(), getCallOptions()), request);
     }
   }
 
@@ -600,6 +680,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
   private static final int METHODID_EXEC = 3;
   private static final int METHODID_PRINT_SITUATION = 4;
   private static final int METHODID_LIST_EXEC_RECORD = 5;
+  private static final int METHODID_LIST_ALL_EXEC_RECORD = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -639,7 +720,11 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.PrintSituationResponse>) responseObserver);
           break;
         case METHODID_LIST_EXEC_RECORD:
-          serviceImpl.listExecRecord((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordRequest) request,
+          serviceImpl.listExecRecord((zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListOrderExecRecordRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>) responseObserver);
+          break;
+        case METHODID_LIST_ALL_EXEC_RECORD:
+          serviceImpl.listAllExecRecord((zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListAllRecordRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse>) responseObserver);
           break;
         default:
@@ -709,6 +794,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
               .addMethod(getExecMethod())
               .addMethod(getPrintSituationMethod())
               .addMethod(getListExecRecordMethod())
+              .addMethod(getListAllExecRecordMethod())
               .build();
         }
       }
