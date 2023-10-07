@@ -110,7 +110,8 @@ message ListExecRecordRequest {
   string mechanism_code = 3; // 机构code
   string patient_name = 4; // 患者姓名
   string plan_name = 5; // 项目名称
-  int64 mine = 6; // 是否仅看我的，1是 2否
+  string physiotherapist = 6; // 理疗师
+  int64 source = 7; // 来源 1订单管理 2外治屏
 }
 
 message ListExecRecordResponse {
