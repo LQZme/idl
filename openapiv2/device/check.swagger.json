@@ -380,7 +380,7 @@
         "gender": {
           "type": "string",
           "format": "int64",
-          "title": "性别 1.男 2.女"
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
         },
         "age": {
           "type": "string",
@@ -441,7 +441,7 @@
         "gender": {
           "type": "string",
           "format": "int64",
-          "title": "性别 1.男 2.女"
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
         },
         "age": {
           "type": "string",

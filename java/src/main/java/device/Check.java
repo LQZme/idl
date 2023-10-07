@@ -12155,7 +12155,7 @@ public final class Check {
 
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>int64 gender = 8;</code>
@@ -12621,7 +12621,7 @@ public final class Check {
     private long gender_ = 0L;
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>int64 gender = 8;</code>
@@ -14192,7 +14192,7 @@ public final class Check {
       private long gender_ ;
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>int64 gender = 8;</code>
@@ -14204,7 +14204,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>int64 gender = 8;</code>
@@ -14220,7 +14220,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>int64 gender = 8;</code>
@@ -15955,7 +15955,7 @@ public final class Check {
 
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>optional int64 gender = 8;</code>
@@ -15964,7 +15964,7 @@ public final class Check {
     boolean hasGender();
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>optional int64 gender = 8;</code>
@@ -16422,7 +16422,7 @@ public final class Check {
     private long gender_ = 0L;
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>optional int64 gender = 8;</code>
@@ -16434,7 +16434,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>optional int64 gender = 8;</code>
@@ -17816,7 +17816,7 @@ public final class Check {
       private long gender_ ;
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>optional int64 gender = 8;</code>
@@ -17828,7 +17828,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>optional int64 gender = 8;</code>
@@ -17840,7 +17840,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>optional int64 gender = 8;</code>
@@ -17856,7 +17856,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>optional int64 gender = 8;</code>
