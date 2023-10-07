@@ -2481,6 +2481,14 @@ func (m *ExternalTreatExecPlan) validate(all bool) error {
 
 	// no validation rules for Disease
 
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Frequency
+
+	// no validation rules for HisCode
+
 	if len(errors) > 0 {
 		return ExternalTreatExecPlanMultiError(errors)
 	}
