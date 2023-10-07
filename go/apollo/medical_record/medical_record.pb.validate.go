@@ -709,6 +709,8 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for CreateTime
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)
 	}
