@@ -1076,7 +1076,9 @@ func (m *ListExecRecordRequest) validate(all bool) error {
 
 	// no validation rules for PlanName
 
-	// no validation rules for Mine
+	// no validation rules for Physiotherapist
+
+	// no validation rules for Source
 
 	if len(errors) > 0 {
 		return ListExecRecordRequestMultiError(errors)

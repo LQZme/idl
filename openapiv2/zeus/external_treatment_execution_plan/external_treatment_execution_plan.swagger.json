@@ -128,10 +128,10 @@
         ]
       }
     },
-    "/v1/external_treatment_execution_plan/record": {
+    "/v1/external_treatment_execution_plan/all_record": {
       "get": {
-        "summary": "获取各项目执行情况列表",
-        "operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
+        "summary": "获取该机构所有已开始的执行列表",
+        "operationId": "ExternalTreatmentExecutionPlanService_ListAllExecRecord",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -147,14 +147,6 @@
           }
         },
         "parameters": [
-          {
-            "name": "id",
-            "description": "订单id",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
           {
             "name": "status",
             "description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
@@ -187,6 +179,39 @@
           {
             "name": "mine",
             "description": "是否仅看我的，1是 2否",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record": {
+      "get": {
+        "summary": "获取订单下各项目执行情况列表",
+        "operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planListExecRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "订单id",
             "in": "query",
             "required": false,
             "type": "string",

@@ -12840,13 +12840,33 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
     /**
      * <pre>
-     * 是否仅看我的，1是 2否
+     * 理疗师
      * </pre>
      *
-     * <code>int64 mine = 6;</code>
-     * @return The mine.
+     * <code>string physiotherapist = 6;</code>
+     * @return The physiotherapist.
      */
-    long getMine();
+    java.lang.String getPhysiotherapist();
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 6;</code>
+     * @return The bytes for physiotherapist.
+     */
+    com.google.protobuf.ByteString
+        getPhysiotherapistBytes();
+
+    /**
+     * <pre>
+     * 来源 1订单管理 2外治屏
+     * </pre>
+     *
+     * <code>int64 source = 7;</code>
+     * @return The source.
+     */
+    long getSource();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_execution_plan.ListExecRecordRequest}
@@ -12864,6 +12884,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       mechanismCode_ = "";
       patientName_ = "";
       planName_ = "";
+      physiotherapist_ = "";
     }
 
     @java.lang.Override
@@ -13057,19 +13078,66 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
     }
 
-    public static final int MINE_FIELD_NUMBER = 6;
-    private long mine_ = 0L;
+    public static final int PHYSIOTHERAPIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object physiotherapist_ = "";
     /**
      * <pre>
-     * 是否仅看我的，1是 2否
+     * 理疗师
      * </pre>
      *
-     * <code>int64 mine = 6;</code>
-     * @return The mine.
+     * <code>string physiotherapist = 6;</code>
+     * @return The physiotherapist.
      */
     @java.lang.Override
-    public long getMine() {
-      return mine_;
+    public java.lang.String getPhysiotherapist() {
+      java.lang.Object ref = physiotherapist_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        physiotherapist_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 6;</code>
+     * @return The bytes for physiotherapist.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhysiotherapistBytes() {
+      java.lang.Object ref = physiotherapist_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        physiotherapist_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SOURCE_FIELD_NUMBER = 7;
+    private long source_ = 0L;
+    /**
+     * <pre>
+     * 来源 1订单管理 2外治屏
+     * </pre>
+     *
+     * <code>int64 source = 7;</code>
+     * @return The source.
+     */
+    @java.lang.Override
+    public long getSource() {
+      return source_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -13101,8 +13169,11 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, planName_);
       }
-      if (mine_ != 0L) {
-        output.writeInt64(6, mine_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, physiotherapist_);
+      }
+      if (source_ != 0L) {
+        output.writeInt64(7, source_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -13130,9 +13201,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, planName_);
       }
-      if (mine_ != 0L) {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, physiotherapist_);
+      }
+      if (source_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(6, mine_);
+          .computeInt64Size(7, source_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -13159,8 +13233,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           .equals(other.getPatientName())) return false;
       if (!getPlanName()
           .equals(other.getPlanName())) return false;
-      if (getMine()
-          != other.getMine()) return false;
+      if (!getPhysiotherapist()
+          .equals(other.getPhysiotherapist())) return false;
+      if (getSource()
+          != other.getSource()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13184,9 +13260,11 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       hash = (53 * hash) + getPatientName().hashCode();
       hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPlanName().hashCode();
-      hash = (37 * hash) + MINE_FIELD_NUMBER;
+      hash = (37 * hash) + PHYSIOTHERAPIST_FIELD_NUMBER;
+      hash = (53 * hash) + getPhysiotherapist().hashCode();
+      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMine());
+          getSource());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13323,7 +13401,8 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         mechanismCode_ = "";
         patientName_ = "";
         planName_ = "";
-        mine_ = 0L;
+        physiotherapist_ = "";
+        source_ = 0L;
         return this;
       }
 
@@ -13373,7 +13452,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           result.planName_ = planName_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.mine_ = mine_;
+          result.physiotherapist_ = physiotherapist_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.source_ = source_;
         }
       }
 
@@ -13442,8 +13524,13 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (other.getMine() != 0L) {
-          setMine(other.getMine());
+        if (!other.getPhysiotherapist().isEmpty()) {
+          physiotherapist_ = other.physiotherapist_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (other.getSource() != 0L) {
+          setSource(other.getSource());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -13496,11 +13583,16 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
-              case 48: {
-                mine_ = input.readInt64();
+              case 50: {
+                physiotherapist_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 48
+              } // case 50
+              case 56: {
+                source_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13882,46 +13974,138 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         return this;
       }
 
-      private long mine_ ;
+      private java.lang.Object physiotherapist_ = "";
       /**
        * <pre>
-       * 是否仅看我的，1是 2否
+       * 理疗师
        * </pre>
        *
-       * <code>int64 mine = 6;</code>
-       * @return The mine.
+       * <code>string physiotherapist = 6;</code>
+       * @return The physiotherapist.
        */
-      @java.lang.Override
-      public long getMine() {
-        return mine_;
+      public java.lang.String getPhysiotherapist() {
+        java.lang.Object ref = physiotherapist_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          physiotherapist_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 是否仅看我的，1是 2否
+       * 理疗师
        * </pre>
        *
-       * <code>int64 mine = 6;</code>
-       * @param value The mine to set.
+       * <code>string physiotherapist = 6;</code>
+       * @return The bytes for physiotherapist.
+       */
+      public com.google.protobuf.ByteString
+          getPhysiotherapistBytes() {
+        java.lang.Object ref = physiotherapist_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          physiotherapist_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 6;</code>
+       * @param value The physiotherapist to set.
        * @return This builder for chaining.
        */
-      public Builder setMine(long value) {
-
-        mine_ = value;
+      public Builder setPhysiotherapist(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        physiotherapist_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 是否仅看我的，1是 2否
+       * 理疗师
        * </pre>
        *
-       * <code>int64 mine = 6;</code>
+       * <code>string physiotherapist = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMine() {
+      public Builder clearPhysiotherapist() {
+        physiotherapist_ = getDefaultInstance().getPhysiotherapist();
         bitField0_ = (bitField0_ & ~0x00000020);
-        mine_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 6;</code>
+       * @param value The bytes for physiotherapist to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysiotherapistBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        physiotherapist_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private long source_ ;
+      /**
+       * <pre>
+       * 来源 1订单管理 2外治屏
+       * </pre>
+       *
+       * <code>int64 source = 7;</code>
+       * @return The source.
+       */
+      @java.lang.Override
+      public long getSource() {
+        return source_;
+      }
+      /**
+       * <pre>
+       * 来源 1订单管理 2外治屏
+       * </pre>
+       *
+       * <code>int64 source = 7;</code>
+       * @param value The source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(long value) {
+
+        source_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 来源 1订单管理 2外治屏
+       * </pre>
+       *
+       * <code>int64 source = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        source_ = 0L;
         onChanged();
         return this;
       }
@@ -16976,43 +17160,44 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\007 \001(\t\022\020\n\010end_time\030\010 \001(\t\022\026\n\016mechanism_cod" +
       "e\030\t \001(\t\"c\n\014ListResponse\022\r\n\005total\030\001 \001(\003\022D" +
       "\n\005items\030\002 \003(\01325.apollo.external_treatmen" +
-      "t_execution_plan.OrderDetail\"\202\001\n\025ListExe" +
+      "t_execution_plan.OrderDetail\"\235\001\n\025ListExe" +
       "cRecordRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001" +
       "(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014patient_na" +
-      "me\030\004 \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\014\n\004mine\030\006 \001(" +
-      "\003\"u\n\026ListExecRecordResponse\022[\n\007records\030\001" +
-      " \003(\0132J.apollo.external_treatment_executi" +
-      "on_plan.ExternalTreatmentOrderExecRecord" +
-      "\",\n\013ExecRequest\022\n\n\002id\030\001 \001(\003\022\021\n\toperation" +
-      "\030\002 \001(\003\"#\n\025PrintSituationRequest\022\n\n\002id\030\001 " +
-      "\001(\003\"y\n\026PrintSituationResponse\022_\n\010project" +
-      "s\030\001 \003(\0132M.apollo.external_treatment_exec" +
-      "ution_plan.ExternalTreatmentOrderProject" +
-      "Detail2\247\006\n%ExternalTreatmentExecutionPla" +
-      "nService\022\205\001\n\006Create\0227.apollo.external_tr" +
-      "eatment_execution_plan.CreateRequest\032@.a" +
-      "pollo.external_treatment_execution_plan." +
-      "ExternalTreatmentOrder\"\000\022t\n\003Get\0224.apollo" +
-      ".external_treatment_execution_plan.GetRe" +
-      "quest\0325.apollo.external_treatment_execut" +
-      "ion_plan.OrderDetail\"\000\022w\n\004List\0225.apollo." +
-      "external_treatment_execution_plan.ListRe" +
-      "quest\0326.apollo.external_treatment_execut" +
-      "ion_plan.ListResponse\"\000\022\225\001\n\016ListExecReco" +
-      "rd\022?.apollo.external_treatment_execution" +
-      "_plan.ListExecRecordRequest\032@.apollo.ext" +
-      "ernal_treatment_execution_plan.ListExecR" +
-      "ecordResponse\"\000\022W\n\004Exec\0225.apollo.externa" +
-      "l_treatment_execution_plan.ExecRequest\032\026" +
-      ".google.protobuf.Empty\"\000\022\225\001\n\016PrintSituat" +
-      "ion\022?.apollo.external_treatment_executio" +
-      "n_plan.PrintSituationRequest\032@.apollo.ex" +
-      "ternal_treatment_execution_plan.PrintSit" +
-      "uationResponse\"\000B\240\001\n(apollo.external_tre" +
-      "atment_execution_planB(ExternalTreatment" +
-      "ExecutionPlanOuterClassZJgitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/external_treat" +
-      "ment_execution_planb\006proto3"
+      "me\030\004 \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\027\n\017physiothe" +
+      "rapist\030\006 \001(\t\022\016\n\006source\030\007 \001(\003\"u\n\026ListExec" +
+      "RecordResponse\022[\n\007records\030\001 \003(\0132J.apollo" +
+      ".external_treatment_execution_plan.Exter" +
+      "nalTreatmentOrderExecRecord\",\n\013ExecReque" +
+      "st\022\n\n\002id\030\001 \001(\003\022\021\n\toperation\030\002 \001(\003\"#\n\025Pri" +
+      "ntSituationRequest\022\n\n\002id\030\001 \001(\003\"y\n\026PrintS" +
+      "ituationResponse\022_\n\010projects\030\001 \003(\0132M.apo" +
+      "llo.external_treatment_execution_plan.Ex" +
+      "ternalTreatmentOrderProjectDetail2\247\006\n%Ex" +
+      "ternalTreatmentExecutionPlanService\022\205\001\n\006" +
+      "Create\0227.apollo.external_treatment_execu" +
+      "tion_plan.CreateRequest\032@.apollo.externa" +
+      "l_treatment_execution_plan.ExternalTreat" +
+      "mentOrder\"\000\022t\n\003Get\0224.apollo.external_tre" +
+      "atment_execution_plan.GetRequest\0325.apoll" +
+      "o.external_treatment_execution_plan.Orde" +
+      "rDetail\"\000\022w\n\004List\0225.apollo.external_trea" +
+      "tment_execution_plan.ListRequest\0326.apoll" +
+      "o.external_treatment_execution_plan.List" +
+      "Response\"\000\022\225\001\n\016ListExecRecord\022?.apollo.e" +
+      "xternal_treatment_execution_plan.ListExe" +
+      "cRecordRequest\032@.apollo.external_treatme" +
+      "nt_execution_plan.ListExecRecordResponse" +
+      "\"\000\022W\n\004Exec\0225.apollo.external_treatment_e" +
+      "xecution_plan.ExecRequest\032\026.google.proto" +
+      "buf.Empty\"\000\022\225\001\n\016PrintSituation\022?.apollo." +
+      "external_treatment_execution_plan.PrintS" +
+      "ituationRequest\032@.apollo.external_treatm" +
+      "ent_execution_plan.PrintSituationRespons" +
+      "e\"\000B\240\001\n(apollo.external_treatment_execut" +
+      "ion_planB(ExternalTreatmentExecutionPlan" +
+      "OuterClassZJgitlab.yzygs.com/physician/i" +
+      "dl/go/apollo/external_treatment_executio" +
+      "n_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17072,7 +17257,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_apollo_external_treatment_execution_plan_ListExecRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_ListExecRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", "MechanismCode", "PatientName", "PlanName", "Mine", });
+        new java.lang.String[] { "Id", "Status", "MechanismCode", "PatientName", "PlanName", "Physiotherapist", "Source", });
     internal_static_apollo_external_treatment_execution_plan_ListExecRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_external_treatment_execution_plan_ListExecRecordResponse_fieldAccessorTable = new
