@@ -16,28 +16,28 @@ public final class PrescriptionServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo,
-      apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getCreateUpdatePrescriptionMethod;
+      apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> getCreateUpdatePrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePrescription",
       requestType = apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.class,
-      responseType = apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.class,
+      responseType = apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo,
-      apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getCreateUpdatePrescriptionMethod() {
-    io.grpc.MethodDescriptor<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getCreateUpdatePrescriptionMethod;
+      apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> getCreateUpdatePrescriptionMethod() {
+    io.grpc.MethodDescriptor<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> getCreateUpdatePrescriptionMethod;
     if ((getCreateUpdatePrescriptionMethod = PrescriptionServiceGrpc.getCreateUpdatePrescriptionMethod) == null) {
       synchronized (PrescriptionServiceGrpc.class) {
         if ((getCreateUpdatePrescriptionMethod = PrescriptionServiceGrpc.getCreateUpdatePrescriptionMethod) == null) {
           PrescriptionServiceGrpc.getCreateUpdatePrescriptionMethod = getCreateUpdatePrescriptionMethod =
-              io.grpc.MethodDescriptor.<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance()))
+                  apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.getDefaultInstance()))
               .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("CreateUpdatePrescription"))
               .build();
         }
@@ -193,7 +193,7 @@ public final class PrescriptionServiceGrpc {
      * </pre>
      */
     public void createUpdatePrescription(apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request,
-        io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePrescriptionMethod(), responseObserver);
     }
 
@@ -234,7 +234,7 @@ public final class PrescriptionServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo,
-                apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>(
+                apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse>(
                   this, METHODID_CREATE_UPDATE_PRESCRIPTION)))
           .addMethod(
             getDeletePrescriptionMethod(),
@@ -281,7 +281,7 @@ public final class PrescriptionServiceGrpc {
      * </pre>
      */
     public void createUpdatePrescription(apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request,
-        io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdatePrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
@@ -339,7 +339,7 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo createUpdatePrescription(apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request) {
+    public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse createUpdatePrescription(apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdatePrescriptionMethod(), getCallOptions(), request);
     }
@@ -394,7 +394,7 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> createUpdatePrescription(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> createUpdatePrescription(
         apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdatePrescriptionMethod(), getCallOptions()), request);
@@ -458,7 +458,7 @@ public final class PrescriptionServiceGrpc {
       switch (methodId) {
         case METHODID_CREATE_UPDATE_PRESCRIPTION:
           serviceImpl.createUpdatePrescription((apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo) request,
-              (io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse>) responseObserver);
           break;
         case METHODID_DELETE_PRESCRIPTION:
           serviceImpl.deletePrescription((apollo.prescription.PrescriptionOuterClass.DeletePrescriptionRequest) request,

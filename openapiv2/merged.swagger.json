@@ -1418,7 +1418,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail"
+							"$ref": "#/definitions/external_treatment_medical_adviceCreateUpdateResponse"
 						}
 					},
 					"default": {
@@ -4453,7 +4453,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+							"$ref": "#/definitions/prescriptionCreateUpdateResponse"
 						}
 					},
 					"default": {
@@ -6666,6 +6666,23 @@
 					},
 					"title": "各项目剩余次数详情",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_medical_adviceCreateUpdateResponse": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"detail": {
+					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+					"title": "外治医嘱详情信息"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -16949,6 +16966,27 @@
 			},
 			"type": "object"
 		},
+		"prescriptionCreateUpdateResponse": {
+			"properties": {
+				"basic": {
+					"$ref": "#/definitions/prescriptionPrescription",
+					"title": "处方基础信息"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"detail": {
+					"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+					"title": "处方和药材信息"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"prescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -17007,6 +17045,57 @@
 			},
 			"type": "object"
 		},
+		"prescriptionPrescription": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machining_type": {
+					"format": "int64",
+					"title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "处方表",
+			"type": "object"
+		},
 		"prescriptionPrescriptionBasicAndDrugInfo": {
 			"properties": {
 				"daily_dosage": {
@@ -17042,7 +17131,7 @@
 				},
 				"machining_type": {
 					"format": "int64",
-					"title": "加工类型, 1无 2代煎 3打粉",
+					"title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备",
 					"type": "string"
 				},
 				"medical_record_id": {

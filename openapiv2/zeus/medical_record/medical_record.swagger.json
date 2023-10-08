@@ -750,7 +750,7 @@
         "machining_type": {
           "type": "string",
           "format": "int64",
-          "title": "加工类型, 1无 2代煎 3打粉"
+          "title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备"
         },
         "dosage_total": {
           "type": "string",
