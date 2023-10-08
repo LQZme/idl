@@ -2570,6 +2570,26 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
      */
     com.google.protobuf.ByteString
         getCreateTimeBytes();
+
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 6;</code>
+     * @return The updateTime.
+     */
+    java.lang.String getUpdateTime();
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 6;</code>
+     * @return The bytes for updateTime.
+     */
+    com.google.protobuf.ByteString
+        getUpdateTimeBytes();
   }
   /**
    * <pre>
@@ -2590,6 +2610,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     private ExternalTreatmentMedicalAdvice() {
       medicalAdvice_ = "";
       createTime_ = "";
+      updateTime_ = "";
     }
 
     @java.lang.Override
@@ -2747,6 +2768,53 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       }
     }
 
+    public static final int UPDATE_TIME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updateTime_ = "";
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 6;</code>
+     * @return The updateTime.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdateTime() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updateTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 6;</code>
+     * @return The bytes for updateTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdateTimeBytes() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updateTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2776,6 +2844,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, createTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, updateTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2803,6 +2874,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, createTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, updateTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2828,6 +2902,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           != other.getPrice()) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
+      if (!getUpdateTime()
+          .equals(other.getUpdateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2852,6 +2928,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           getPrice());
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2992,6 +3070,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         medicalAdvice_ = "";
         price_ = 0L;
         createTime_ = "";
+        updateTime_ = "";
         return this;
       }
 
@@ -3039,6 +3118,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.updateTime_ = updateTime_;
         }
       }
 
@@ -3105,6 +3187,11 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getUpdateTime().isEmpty()) {
+          updateTime_ = other.updateTime_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3156,6 +3243,11 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3473,6 +3565,98 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         checkByteStringIsUtf8(value);
         createTime_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updateTime_ = "";
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 6;</code>
+       * @return The updateTime.
+       */
+      public java.lang.String getUpdateTime() {
+        java.lang.Object ref = updateTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updateTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 6;</code>
+       * @return The bytes for updateTime.
+       */
+      public com.google.protobuf.ByteString
+          getUpdateTimeBytes() {
+        java.lang.Object ref = updateTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updateTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 6;</code>
+       * @param value The updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updateTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdateTime() {
+        updateTime_ = getDefaultInstance().getUpdateTime();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 6;</code>
+       * @param value The bytes for updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updateTime_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -7388,36 +7572,36 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "ternal_treatment_medical_advice.External" +
       "TreatmentProject\022L\n\tmaterials\030\002 \003(\01329.ap" +
       "ollo.external_treatment_medical_advice.P" +
-      "rojectMaterial\"\203\001\n\036ExternalTreatmentMedi" +
+      "rojectMaterial\"\230\001\n\036ExternalTreatmentMedi" +
       "calAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_" +
       "id\030\002 \001(\003\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005pric" +
-      "e\030\004 \001(\003\022\023\n\013create_time\030\005 \001(\t\"\264\001\n\030Externa" +
-      "lTreatmentProject\022\n\n\002id\030\001 \001(\003\022,\n$externa" +
-      "l_treatment_medical_advice_id\030\002 \001(\003\022\022\n\np" +
-      "roject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 " +
-      "\001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005" +
-      "total\030\010 \001(\003\"\215\001\n\017ProjectMaterial\022\n\n\002id\030\001 " +
-      "\001(\003\022%\n\035external_treatment_project_id\030\002 \001" +
-      "(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage" +
-      "\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rD" +
-      "eleteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031" +
-      "\n\021medical_record_id\030\001 \001(\0032\307\003\n%ExternalTr" +
-      "eatmentMedicalAdviceService\022\260\001\n\014CreateUp" +
-      "date\022N.apollo.external_treatment_medical" +
-      "_advice.ExternalTreatmentMedicalAdviceDe" +
-      "tail\032N.apollo.external_treatment_medical" +
-      "_advice.ExternalTreatmentMedicalAdviceDe" +
-      "tail\"\000\022[\n\006Delete\0227.apollo.external_treat" +
-      "ment_medical_advice.DeleteRequest\032\026.goog" +
-      "le.protobuf.Empty\"\000\022\215\001\n\003Get\0224.apollo.ext" +
-      "ernal_treatment_medical_advice.GetReques" +
-      "t\032N.apollo.external_treatment_medical_ad" +
-      "vice.ExternalTreatmentMedicalAdviceDetai" +
-      "l\"\000B\240\001\n(apollo.external_treatment_medica" +
-      "l_adviceB(ExternalTreatmentMedicalAdvice" +
-      "OuterClassZJgitlab.yzygs.com/physician/i" +
-      "dl/go/apollo/external_treatment_medical_" +
-      "adviceb\006proto3"
+      "e\030\004 \001(\003\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_t" +
+      "ime\030\006 \001(\t\"\264\001\n\030ExternalTreatmentProject\022\n" +
+      "\n\002id\030\001 \001(\003\022,\n$external_treatment_medical" +
+      "_advice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004" +
+      "name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 " +
+      "\001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\"\215\001\n\017Pro" +
+      "jectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_tre" +
+      "atment_project_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\014\n" +
+      "\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001" +
+      "(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030" +
+      "\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical_record_id" +
+      "\030\001 \001(\0032\307\003\n%ExternalTreatmentMedicalAdvic" +
+      "eService\022\260\001\n\014CreateUpdate\022N.apollo.exter" +
+      "nal_treatment_medical_advice.ExternalTre" +
+      "atmentMedicalAdviceDetail\032N.apollo.exter" +
+      "nal_treatment_medical_advice.ExternalTre" +
+      "atmentMedicalAdviceDetail\"\000\022[\n\006Delete\0227." +
+      "apollo.external_treatment_medical_advice" +
+      ".DeleteRequest\032\026.google.protobuf.Empty\"\000" +
+      "\022\215\001\n\003Get\0224.apollo.external_treatment_med" +
+      "ical_advice.GetRequest\032N.apollo.external" +
+      "_treatment_medical_advice.ExternalTreatm" +
+      "entMedicalAdviceDetail\"\000B\240\001\n(apollo.exte" +
+      "rnal_treatment_medical_adviceB(ExternalT" +
+      "reatmentMedicalAdviceOuterClassZJgitlab." +
+      "yzygs.com/physician/idl/go/apollo/extern" +
+      "al_treatment_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7441,7 +7625,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdvice_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", "CreateTime", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", "CreateTime", "UpdateTime", });
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentProject_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentProject_fieldAccessorTable = new
