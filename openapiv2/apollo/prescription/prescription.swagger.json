@@ -66,6 +66,23 @@
         }
       }
     },
+    "prescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+          "title": "处方和药材信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "prescriptionDrugInfo": {
       "type": "object",
       "properties": {
@@ -161,7 +178,7 @@
         "machining_type": {
           "type": "string",
           "format": "int64",
-          "title": "加工类型, 1无 2代煎 3打粉"
+          "title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备"
         },
         "dosage_total": {
           "type": "string",

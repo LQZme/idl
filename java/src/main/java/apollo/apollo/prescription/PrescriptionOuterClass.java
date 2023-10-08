@@ -14,6 +14,1034 @@ public final class PrescriptionOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface CreateUpdateResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.prescription.CreateUpdateResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 处方和药材信息
+     * </pre>
+     *
+     * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+     * @return Whether the detail field is set.
+     */
+    boolean hasDetail();
+    /**
+     * <pre>
+     * 处方和药材信息
+     * </pre>
+     *
+     * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+     * @return The detail.
+     */
+    apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getDetail();
+    /**
+     * <pre>
+     * 处方和药材信息
+     * </pre>
+     *
+     * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+     */
+    apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getDetailOrBuilder();
+
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 3;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 3;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 4;</code>
+     * @return The updateTime.
+     */
+    java.lang.String getUpdateTime();
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 4;</code>
+     * @return The bytes for updateTime.
+     */
+    com.google.protobuf.ByteString
+        getUpdateTimeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.prescription.CreateUpdateResponse}
+   */
+  public static final class CreateUpdateResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.prescription.CreateUpdateResponse)
+      CreateUpdateResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreateUpdateResponse.newBuilder() to construct.
+    private CreateUpdateResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreateUpdateResponse() {
+      createTime_ = "";
+      updateTime_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreateUpdateResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CreateUpdateResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CreateUpdateResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.class, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder.class);
+    }
+
+    public static final int DETAIL_FIELD_NUMBER = 1;
+    private apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo detail_;
+    /**
+     * <pre>
+     * 处方和药材信息
+     * </pre>
+     *
+     * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+     * @return Whether the detail field is set.
+     */
+    @java.lang.Override
+    public boolean hasDetail() {
+      return detail_ != null;
+    }
+    /**
+     * <pre>
+     * 处方和药材信息
+     * </pre>
+     *
+     * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+     * @return The detail.
+     */
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getDetail() {
+      return detail_ == null ? apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance() : detail_;
+    }
+    /**
+     * <pre>
+     * 处方和药材信息
+     * </pre>
+     *
+     * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getDetailOrBuilder() {
+      return detail_ == null ? apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance() : detail_;
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 3;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 3;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATE_TIME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updateTime_ = "";
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 4;</code>
+     * @return The updateTime.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdateTime() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updateTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 4;</code>
+     * @return The bytes for updateTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdateTimeBytes() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updateTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (detail_ != null) {
+        output.writeMessage(1, getDetail());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, updateTime_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (detail_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getDetail());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, updateTime_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse)) {
+        return super.equals(obj);
+      }
+      apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse other = (apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse) obj;
+
+      if (hasDetail() != other.hasDetail()) return false;
+      if (hasDetail()) {
+        if (!getDetail()
+            .equals(other.getDetail())) return false;
+      }
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (!getUpdateTime()
+          .equals(other.getUpdateTime())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasDetail()) {
+        hash = (37 * hash) + DETAIL_FIELD_NUMBER;
+        hash = (53 * hash) + getDetail().hashCode();
+      }
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.prescription.CreateUpdateResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.prescription.CreateUpdateResponse)
+        apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CreateUpdateResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CreateUpdateResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.class, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder.class);
+      }
+
+      // Construct using apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        detail_ = null;
+        if (detailBuilder_ != null) {
+          detailBuilder_.dispose();
+          detailBuilder_ = null;
+        }
+        createTime_ = "";
+        updateTime_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CreateUpdateResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getDefaultInstanceForType() {
+        return apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse build() {
+        apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse buildPartial() {
+        apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse result = new apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.detail_ = detailBuilder_ == null
+              ? detail_
+              : detailBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.updateTime_ = updateTime_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse) {
+          return mergeFrom((apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse other) {
+        if (other == apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.getDefaultInstance()) return this;
+        if (other.hasDetail()) {
+          mergeDetail(other.getDetail());
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getUpdateTime().isEmpty()) {
+          updateTime_ = other.updateTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getDetailFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 26: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              case 34: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo detail_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> detailBuilder_;
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       * @return Whether the detail field is set.
+       */
+      public boolean hasDetail() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       * @return The detail.
+       */
+      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getDetail() {
+        if (detailBuilder_ == null) {
+          return detail_ == null ? apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance() : detail_;
+        } else {
+          return detailBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       */
+      public Builder setDetail(apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
+        if (detailBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          detail_ = value;
+        } else {
+          detailBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       */
+      public Builder setDetail(
+          apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
+        if (detailBuilder_ == null) {
+          detail_ = builderForValue.build();
+        } else {
+          detailBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       */
+      public Builder mergeDetail(apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
+        if (detailBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            detail_ != null &&
+            detail_ != apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance()) {
+            getDetailBuilder().mergeFrom(value);
+          } else {
+            detail_ = value;
+          }
+        } else {
+          detailBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       */
+      public Builder clearDetail() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        detail_ = null;
+        if (detailBuilder_ != null) {
+          detailBuilder_.dispose();
+          detailBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder getDetailBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getDetailFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getDetailOrBuilder() {
+        if (detailBuilder_ != null) {
+          return detailBuilder_.getMessageOrBuilder();
+        } else {
+          return detail_ == null ?
+              apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance() : detail_;
+        }
+      }
+      /**
+       * <pre>
+       * 处方和药材信息
+       * </pre>
+       *
+       * <code>.apollo.prescription.PrescriptionBasicAndDrugInfo detail = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
+          getDetailFieldBuilder() {
+        if (detailBuilder_ == null) {
+          detailBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder>(
+                  getDetail(),
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        return detailBuilder_;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 3;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 3;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 3;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 3;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updateTime_ = "";
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 4;</code>
+       * @return The updateTime.
+       */
+      public java.lang.String getUpdateTime() {
+        java.lang.Object ref = updateTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updateTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 4;</code>
+       * @return The bytes for updateTime.
+       */
+      public com.google.protobuf.ByteString
+          getUpdateTimeBytes() {
+        java.lang.Object ref = updateTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updateTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 4;</code>
+       * @param value The updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updateTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdateTime() {
+        updateTime_ = getDefaultInstance().getUpdateTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 4;</code>
+       * @param value The bytes for updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updateTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.prescription.CreateUpdateResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.prescription.CreateUpdateResponse)
+    private static final apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse();
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreateUpdateResponse>
+        PARSER = new com.google.protobuf.AbstractParser<CreateUpdateResponse>() {
+      @java.lang.Override
+      public CreateUpdateResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreateUpdateResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreateUpdateResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface PrescriptionBasicAndDrugInfoOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.prescription.PrescriptionBasicAndDrugInfo)
       com.google.protobuf.MessageOrBuilder {
@@ -56,7 +1084,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
      * </pre>
      *
      * <code>int64 machining_type = 4;</code>
@@ -273,7 +1301,7 @@ public final class PrescriptionOuterClass {
     private long machiningType_ = 0L;
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
      * </pre>
      *
      * <code>int64 machining_type = 4;</code>
@@ -1174,7 +2202,7 @@ public final class PrescriptionOuterClass {
       private long machiningType_ ;
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -1186,7 +2214,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -1202,7 +2230,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -15466,6 +16494,11 @@ public final class PrescriptionOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_prescription_CreateUpdateResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_prescription_CreateUpdateResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_prescription_PrescriptionBasicAndDrugInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -15536,144 +16569,153 @@ public final class PrescriptionOuterClass {
     java.lang.String[] descriptorData = {
       "\n&apollo/prescription/prescription.proto" +
       "\022\023apollo.prescription\032\033google/protobuf/e" +
-      "mpty.proto\"\371\001\n\034PrescriptionBasicAndDrugI" +
-      "nfo\022\n\n\002id\030\n \001(\003\022\031\n\021medical_record_id\030\001 \001" +
-      "(\003\022\031\n\021prescription_name\030\002 \001(\t\022\026\n\016machini" +
-      "ng_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014d" +
-      "aily_dosage\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001" +
-      "(\003\022\014\n\004desc\030\010 \001(\t\022,\n\005drugs\030\t \003(\0132\035.apollo" +
-      ".prescription.DrugInfo\"\305\001\n\010DrugInfo\022\n\n\002i" +
-      "d\030\001 \001(\003\022\027\n\017prescription_id\030\010 \001(\003\022\023\n\013his_" +
-      "drug_id\030\002 \001(\t\022\025\n\rhis_drug_name\030\003 \001(\t\022\026\n\016" +
-      "center_drug_id\030\006 \001(\t\022\030\n\020center_drug_name" +
-      "\030\007 \001(\t\022\014\n\004unit\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\003\022\026" +
-      "\n\016machining_type\030\t \001(\003\"3\n\026GetPrescriptio" +
-      "nRequest\022\031\n\021medical_record_id\030\001 \001(\003\"v\n\027G" +
-      "etPrescriptionResponse\022\031\n\021medical_record" +
-      "_id\030\001 \001(\003\022@\n\005items\030\002 \003(\01321.apollo.prescr" +
-      "iption.PrescriptionBasicAndDrugInfo\"\'\n\031D" +
-      "eletePrescriptionRequest\022\n\n\002id\030\001 \001(\003\"p\n\004" +
-      "Herb\022\n\n\002id\030\005 \001(\003\022\026\n\016center_drug_id\030\001 \001(\t" +
-      "\022\030\n\020center_drug_name\030\002 \001(\t\022\023\n\013his_drug_i" +
-      "d\030\003 \001(\t\022\025\n\rhis_drug_name\030\004 \001(\t\"\330\001\n\014Presc" +
-      "ription\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id" +
-      "\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004" +
-      " \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosa" +
-      "ge\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004des" +
-      "c\030\010 \001(\t\022\023\n\013create_time\030\t \001(\t\022\023\n\013update_t" +
-      "ime\030\n \001(\t\"\325\001\n\023PrescriptionCollect\022\n\n\002id\030" +
-      "\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026" +
-      "\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_total\030\005" +
-      " \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_freq" +
-      "uency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\021\n\tdrug_info\030\t" +
-      " \001(\t\022\023\n\013create_time\030\n \001(\t\"\326\001\n\032CollectPre" +
-      "scriptionRequest\022\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004n" +
-      "ame\030\002 \001(\t\022\026\n\016machining_type\030\003 \001(\003\022\024\n\014dos" +
-      "age_total\030\004 \001(\003\022\024\n\014daily_dosage\030\005 \001(\003\022\027\n" +
-      "\017daily_frequency\030\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005" +
-      "drugs\030\010 \003(\0132\035.apollo.prescription.DrugIn" +
-      "fo\"4\n\037GetCollectedPrescriptionRequest\022\021\n" +
-      "\tdoctor_id\030\001 \001(\t\"a\n GetCollectedPrescrip" +
-      "tionResponse\022=\n\005items\030\001 \003(\0132..apollo.pre" +
-      "scription.CollectedPrescriptionInfo\"\352\001\n\031" +
-      "CollectedPrescriptionInfo\022\021\n\tdoctor_id\030\001" +
-      " \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016machining_type\030\003 \001" +
-      "(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_dosage" +
-      "\030\005 \001(\003\022\027\n\017daily_frequency\030\006 \001(\003\022\014\n\004desc\030" +
-      "\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apollo.prescripti" +
-      "on.DrugInfo\022\023\n\013create_time\030\n \001(\t2\330\004\n\023Pre" +
-      "scriptionService\022\202\001\n\030CreateUpdatePrescri" +
-      "ption\0221.apollo.prescription.Prescription" +
-      "BasicAndDrugInfo\0321.apollo.prescription.P" +
-      "rescriptionBasicAndDrugInfo\"\000\022n\n\017GetPres" +
-      "cription\022+.apollo.prescription.GetPrescr" +
-      "iptionRequest\032,.apollo.prescription.GetP" +
-      "rescriptionResponse\"\000\022^\n\022DeletePrescript" +
-      "ion\022..apollo.prescription.DeletePrescrip" +
-      "tionRequest\032\026.google.protobuf.Empty\"\000\022`\n" +
-      "\023CollectPrescription\022/.apollo.prescripti" +
-      "on.CollectPrescriptionRequest\032\026.google.p" +
-      "rotobuf.Empty\"\000\022\211\001\n\030GetCollectedPrescrip" +
-      "tion\0224.apollo.prescription.GetCollectedP" +
-      "rescriptionRequest\0325.apollo.prescription" +
-      ".GetCollectedPrescriptionResponse\"\000Bd\n\023a" +
-      "pollo.prescriptionB\026PrescriptionOuterCla" +
-      "ssZ5gitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/prescriptionb\006proto3"
+      "mpty.proto\"\203\001\n\024CreateUpdateResponse\022A\n\006d" +
+      "etail\030\001 \001(\01321.apollo.prescription.Prescr" +
+      "iptionBasicAndDrugInfo\022\023\n\013create_time\030\003 " +
+      "\001(\t\022\023\n\013update_time\030\004 \001(\t\"\371\001\n\034Prescriptio" +
+      "nBasicAndDrugInfo\022\n\n\002id\030\n \001(\003\022\031\n\021medical" +
+      "_record_id\030\001 \001(\003\022\031\n\021prescription_name\030\002 " +
+      "\001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_to" +
+      "tal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily" +
+      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022,\n\005drugs\030" +
+      "\t \003(\0132\035.apollo.prescription.DrugInfo\"\305\001\n" +
+      "\010DrugInfo\022\n\n\002id\030\001 \001(\003\022\027\n\017prescription_id" +
+      "\030\010 \001(\003\022\023\n\013his_drug_id\030\002 \001(\t\022\025\n\rhis_drug_" +
+      "name\030\003 \001(\t\022\026\n\016center_drug_id\030\006 \001(\t\022\030\n\020ce" +
+      "nter_drug_name\030\007 \001(\t\022\014\n\004unit\030\004 \001(\t\022\020\n\010qu" +
+      "antity\030\005 \001(\003\022\026\n\016machining_type\030\t \001(\003\"3\n\026" +
+      "GetPrescriptionRequest\022\031\n\021medical_record" +
+      "_id\030\001 \001(\003\"v\n\027GetPrescriptionResponse\022\031\n\021" +
+      "medical_record_id\030\001 \001(\003\022@\n\005items\030\002 \003(\01321" +
+      ".apollo.prescription.PrescriptionBasicAn" +
+      "dDrugInfo\"\'\n\031DeletePrescriptionRequest\022\n" +
+      "\n\002id\030\001 \001(\003\"p\n\004Herb\022\n\n\002id\030\005 \001(\003\022\026\n\016center" +
+      "_drug_id\030\001 \001(\t\022\030\n\020center_drug_name\030\002 \001(\t" +
+      "\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\rhis_drug_name\030\004" +
+      " \001(\t\"\330\001\n\014Prescription\022\n\n\002id\030\001 \001(\003\022\031\n\021med" +
+      "ical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016ma" +
+      "chining_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003" +
+      "\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequenc" +
+      "y\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\023\n\013create_time\030\t \001" +
+      "(\t\022\023\n\013update_time\030\n \001(\t\"\325\001\n\023Prescription" +
+      "Collect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014" +
+      "dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003" +
+      "\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022" +
+      "\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\"" +
+      "\326\001\n\032CollectPrescriptionRequest\022\021\n\tdoctor" +
+      "_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016machining_typ" +
+      "e\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_d" +
+      "osage\030\005 \001(\003\022\027\n\017daily_frequency\030\006 \001(\003\022\014\n\004" +
+      "desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apollo.presc" +
+      "ription.DrugInfo\"4\n\037GetCollectedPrescrip" +
+      "tionRequest\022\021\n\tdoctor_id\030\001 \001(\t\"a\n GetCol" +
+      "lectedPrescriptionResponse\022=\n\005items\030\001 \003(" +
+      "\0132..apollo.prescription.CollectedPrescri" +
+      "ptionInfo\"\352\001\n\031CollectedPrescriptionInfo\022" +
+      "\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016mach" +
+      "ining_type\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024" +
+      "\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_frequency\030" +
+      "\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apo" +
+      "llo.prescription.DrugInfo\022\023\n\013create_time" +
+      "\030\n \001(\t2\317\004\n\023PrescriptionService\022z\n\030Create" +
+      "UpdatePrescription\0221.apollo.prescription" +
+      ".PrescriptionBasicAndDrugInfo\032).apollo.p" +
+      "rescription.CreateUpdateResponse\"\000\022n\n\017Ge" +
+      "tPrescription\022+.apollo.prescription.GetP" +
+      "rescriptionRequest\032,.apollo.prescription" +
+      ".GetPrescriptionResponse\"\000\022^\n\022DeletePres" +
+      "cription\022..apollo.prescription.DeletePre" +
+      "scriptionRequest\032\026.google.protobuf.Empty" +
+      "\"\000\022`\n\023CollectPrescription\022/.apollo.presc" +
+      "ription.CollectPrescriptionRequest\032\026.goo" +
+      "gle.protobuf.Empty\"\000\022\211\001\n\030GetCollectedPre" +
+      "scription\0224.apollo.prescription.GetColle" +
+      "ctedPrescriptionRequest\0325.apollo.prescri" +
+      "ption.GetCollectedPrescriptionResponse\"\000" +
+      "Bd\n\023apollo.prescriptionB\026PrescriptionOut" +
+      "erClassZ5gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
         });
-    internal_static_apollo_prescription_PrescriptionBasicAndDrugInfo_descriptor =
+    internal_static_apollo_prescription_CreateUpdateResponse_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_apollo_prescription_CreateUpdateResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_prescription_CreateUpdateResponse_descriptor,
+        new java.lang.String[] { "Detail", "CreateTime", "UpdateTime", });
+    internal_static_apollo_prescription_PrescriptionBasicAndDrugInfo_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_prescription_PrescriptionBasicAndDrugInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_PrescriptionBasicAndDrugInfo_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "PrescriptionName", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "Drugs", });
     internal_static_apollo_prescription_DrugInfo_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_prescription_DrugInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_DrugInfo_descriptor,
         new java.lang.String[] { "Id", "PrescriptionId", "HisDrugId", "HisDrugName", "CenterDrugId", "CenterDrugName", "Unit", "Quantity", "MachiningType", });
     internal_static_apollo_prescription_GetPrescriptionRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_prescription_GetPrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_GetPrescriptionRequest_descriptor,
         new java.lang.String[] { "MedicalRecordId", });
     internal_static_apollo_prescription_GetPrescriptionResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_prescription_GetPrescriptionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_GetPrescriptionResponse_descriptor,
         new java.lang.String[] { "MedicalRecordId", "Items", });
     internal_static_apollo_prescription_DeletePrescriptionRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_prescription_DeletePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_DeletePrescriptionRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_apollo_prescription_Herb_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_prescription_Herb_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_Herb_descriptor,
         new java.lang.String[] { "Id", "CenterDrugId", "CenterDrugName", "HisDrugId", "HisDrugName", });
     internal_static_apollo_prescription_Prescription_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_prescription_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_Prescription_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "CreateTime", "UpdateTime", });
     internal_static_apollo_prescription_PrescriptionCollect_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_prescription_PrescriptionCollect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_PrescriptionCollect_descriptor,
         new java.lang.String[] { "Id", "DoctorId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "DrugInfo", "CreateTime", });
     internal_static_apollo_prescription_CollectPrescriptionRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_prescription_CollectPrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_CollectPrescriptionRequest_descriptor,
         new java.lang.String[] { "DoctorId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "Drugs", });
     internal_static_apollo_prescription_GetCollectedPrescriptionRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_prescription_GetCollectedPrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_GetCollectedPrescriptionRequest_descriptor,
         new java.lang.String[] { "DoctorId", });
     internal_static_apollo_prescription_GetCollectedPrescriptionResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_prescription_GetCollectedPrescriptionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_GetCollectedPrescriptionResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_prescription_CollectedPrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_prescription_CollectedPrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_CollectedPrescriptionInfo_descriptor,
