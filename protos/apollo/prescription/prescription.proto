@@ -23,7 +23,6 @@ service PrescriptionService {
 
 message CreateUpdateResponse {
   PrescriptionBasicAndDrugInfo detail = 1; // 处方和药材信息
-  Prescription basic = 2; // 处方基础信息
   string create_time = 3; // 创建时间
   string update_time = 4; // 更新时间
 }
