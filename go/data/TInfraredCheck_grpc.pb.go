@@ -26,6 +26,8 @@ type InfraredCheckServiceClient interface {
 	GetTInfraredCheck(ctx context.Context, in *GetTInfraredCheckRequest, opts ...grpc.CallOption) (*ListInfraredCheckResponse, error)
 	// 接收红外检查数据
 	CreateTInfraredCheck(ctx context.Context, in *CreateTInfraredCheckRequest, opts ...grpc.CallOption) (*CreateTInfraredCheckResponse, error)
+	// 接收红外检查数据
+	NotifyInfraredCheckFinish(ctx context.Context, in *InfraredCheckFinishRequest, opts ...grpc.CallOption) (*InfraredCheckFinishResponse, error)
 }
 
 type infraredCheckServiceClient struct {
@@ -54,6 +56,15 @@ func (c *infraredCheckServiceClient) CreateTInfraredCheck(ctx context.Context, i
 	return out, nil
 }
 
+func (c *infraredCheckServiceClient) NotifyInfraredCheckFinish(ctx context.Context, in *InfraredCheckFinishRequest, opts ...grpc.CallOption) (*InfraredCheckFinishResponse, error) {
+	out := new(InfraredCheckFinishResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredCheckService/NotifyInfraredCheckFinish", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // InfraredCheckServiceServer is the server API for InfraredCheckService service.
 // All implementations must embed UnimplementedInfraredCheckServiceServer
 // for forward compatibility
@@ -62,6 +73,8 @@ type InfraredCheckServiceServer interface {
 	GetTInfraredCheck(context.Context, *GetTInfraredCheckRequest) (*ListInfraredCheckResponse, error)
 	// 接收红外检查数据
 	CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error)
+	// 接收红外检查数据
+	NotifyInfraredCheckFinish(context.Context, *InfraredCheckFinishRequest) (*InfraredCheckFinishResponse, error)
 	mustEmbedUnimplementedInfraredCheckServiceServer()
 }
 
@@ -74,6 +87,9 @@ func (UnimplementedInfraredCheckServiceServer) GetTInfraredCheck(context.Context
 }
 func (UnimplementedInfraredCheckServiceServer) CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTInfraredCheck not implemented")
+}
+func (UnimplementedInfraredCheckServiceServer) NotifyInfraredCheckFinish(context.Context, *InfraredCheckFinishRequest) (*InfraredCheckFinishResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method NotifyInfraredCheckFinish not implemented")
 }
 func (UnimplementedInfraredCheckServiceServer) mustEmbedUnimplementedInfraredCheckServiceServer() {}
 
@@ -124,6 +140,24 @@ func _InfraredCheckService_CreateTInfraredCheck_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InfraredCheckService_NotifyInfraredCheckFinish_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(InfraredCheckFinishRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredCheckServiceServer).NotifyInfraredCheckFinish(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredCheckService/NotifyInfraredCheckFinish",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredCheckServiceServer).NotifyInfraredCheckFinish(ctx, req.(*InfraredCheckFinishRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // InfraredCheckService_ServiceDesc is the grpc.ServiceDesc for InfraredCheckService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -138,6 +172,10 @@ var InfraredCheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateTInfraredCheck",
 			Handler:    _InfraredCheckService_CreateTInfraredCheck_Handler,
+		},
+		{
+			MethodName: "NotifyInfraredCheckFinish",
+			Handler:    _InfraredCheckService_NotifyInfraredCheckFinish_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
