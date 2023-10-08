@@ -1256,6 +1256,39 @@
 				]
 			}
 		},
+		"/v1/external_treatment_execution_plan/record/detail/{id}": {
+			"get": {
+				"operationId": "ExternalTreatmentExecutionPlanService_GetExecRecord",
+				"parameters": [
+					{
+						"description": "执行记录id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_execution_planGetExecRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取执行详情",
+				"tags": [
+					"ExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan/record/{id}": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_PrintSituation",
@@ -6228,6 +6261,17 @@
 			},
 			"type": "object"
 		},
+		"external_treatment_execution_planAcupoint": {
+			"properties": {
+				"acupoint_code": {
+					"type": "string"
+				},
+				"acupoint_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_execution_planCreateRequest": {
 			"properties": {
 				"age": {
@@ -6431,6 +6475,135 @@
 				"total_times": {
 					"format": "int64",
 					"title": "总次数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_execution_planGetExecRecordResponse": {
+			"properties": {
+				"acupoints": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_execution_planAcupoint",
+						"type": "object"
+					},
+					"title": "穴位对照信息",
+					"type": "array"
+				},
+				"classic_original": {
+					"title": "经典原文",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"desc": {
+					"title": "项目介绍(方法)",
+					"type": "string"
+				},
+				"dialectical_classification": {
+					"title": "辩证分型",
+					"type": "string"
+				},
+				"disease": {
+					"title": "病名",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "病症编码",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生（开方医生）",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长(分钟)",
+					"type": "string"
+				},
+				"end_time": {
+					"title": "服务结束时间",
+					"type": "string"
+				},
+				"exec_time": {
+					"title": "执行时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"main_acupoint": {
+					"title": "主穴",
+					"type": "string"
+				},
+				"matching_acupoint": {
+					"title": "配穴",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"order_id": {
+					"format": "int64",
+					"title": "订单id",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"physiotherapist": {
+					"title": "理疗师",
+					"type": "string"
+				},
+				"physique": {
+					"title": "体质",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"plan_code": {
+					"title": "项目编码",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "服务开始时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回",
+					"type": "string"
+				},
+				"syndrome": {
+					"title": "证候",
+					"type": "string"
+				},
+				"therapeutic_method": {
+					"title": "治法",
+					"type": "string"
+				},
+				"treatment_room": {
+					"title": "治疗室",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
 					"type": "string"
 				}
 			},

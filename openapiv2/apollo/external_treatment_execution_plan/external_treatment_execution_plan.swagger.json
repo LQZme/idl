@@ -17,6 +17,17 @@
   ],
   "paths": {},
   "definitions": {
+    "external_treatment_execution_planAcupoint": {
+      "type": "object",
+      "properties": {
+        "acupoint_code": {
+          "type": "string"
+        },
+        "acupoint_name": {
+          "type": "string"
+        }
+      }
+    },
     "external_treatment_execution_planExternalTreatmentOrder": {
       "type": "object",
       "properties": {
@@ -171,6 +182,135 @@
           "type": "string",
           "format": "int64",
           "title": "剩余次数"
+        }
+      }
+    },
+    "external_treatment_execution_planGetExecRecordResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "order_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "订单id"
+        },
+        "plan_code": {
+          "type": "string",
+          "title": "项目编码"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生（开方医生）"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "exec_time": {
+          "type": "string",
+          "title": "执行时间"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "服务开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "服务结束时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "desc": {
+          "type": "string",
+          "title": "项目介绍(方法)"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "disease": {
+          "type": "string",
+          "title": "病名"
+        },
+        "dialectical_classification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "main_acupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matching_acupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "classic_original": {
+          "type": "string",
+          "title": "经典原文"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "acupoints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_execution_planAcupoint"
+          },
+          "title": "穴位对照信息"
         }
       }
     },

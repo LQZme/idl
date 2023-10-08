@@ -20,6 +20,8 @@ service ExternalTreatmentExecutionPlanService {
   rpc Exec(ExecRequest) returns(google.protobuf.Empty) {};
   // 获取打印时项目执行情况
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {};
+  // 获取执行详情
+  rpc GetExecRecord(GetExecRecordRequest) returns(GetExecRecordResponse) {};
 }
 
 // 外治订单表
@@ -129,4 +131,45 @@ message PrintSituationRequest {
 
 message PrintSituationResponse {
   repeated ExternalTreatmentOrderProjectDetail projects = 1; // 各项目剩余次数详情
+}
+
+message GetExecRecordRequest {
+  int64 id = 1; // 执行记录id
+}
+
+message GetExecRecordResponse {
+  int64 id = 1;
+  int64 order_id = 10; // 订单id
+  string plan_code = 11; // 项目编码
+  string plan_name = 2; // 项目名称
+  string treatment_room = 3; // 治疗室
+  string doctor = 4; // 医生（开方医生）
+  string physiotherapist = 5; // 理疗师
+  int64 duration = 6; // 时长(分钟)
+  int64 status = 8; // 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+  string create_time = 9; // 创建时间
+  string exec_time = 15; // 执行时间
+  string start_time = 12; // 服务开始时间
+  string end_time = 13; // 服务结束时间
+  string mechanism_code = 16; // 机构code
+  string patient_name = 17; // 患者姓名
+  string desc = 18; // 项目介绍(方法)
+  string disease_code = 23; // 病症编码
+  string disease = 19; // 病名
+  string dialectical_classification = 14; // 辩证分型
+  string main_acupoint = 20; // 主穴
+  string matching_acupoint = 21; // 配穴
+  string physique = 22; // 体质
+  string syndrome = 29; // 证候
+  string classic_original = 24; // 经典原文
+  int64 type = 25; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+  string pictures = 26; // 配图
+  string remark = 27; // 备注
+  string therapeutic_method = 28; // 治法
+  repeated Acupoint acupoints = 39; // 穴位对照信息
+}
+
+message Acupoint {
+  string acupoint_code = 1;
+  string acupoint_name = 2;
 }
