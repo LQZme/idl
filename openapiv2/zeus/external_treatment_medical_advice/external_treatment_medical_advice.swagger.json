@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail"
+              "$ref": "#/definitions/external_treatment_medical_adviceCreateUpdateResponse"
             }
           },
           "default": {
@@ -84,6 +84,23 @@
     }
   },
   "definitions": {
+    "external_treatment_medical_adviceCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "title": "外治医嘱详情信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
       "properties": {

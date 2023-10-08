@@ -25,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentMedicalAdviceServiceClient interface {
 	// 创建/更新外治方案
-	CreateUpdate(ctx context.Context, in *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, error)
+	CreateUpdate(ctx context.Context, in *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*external_treatment_medical_advice.CreateUpdateResponse, error)
 	// 删除外治方案
 	Delete(ctx context.Context, in *external_treatment_medical_advice.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -38,8 +38,8 @@ func NewExternalTreatmentMedicalAdviceServiceClient(cc grpc.ClientConnInterface)
 	return &externalTreatmentMedicalAdviceServiceClient{cc}
 }
 
-func (c *externalTreatmentMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, error) {
-	out := new(external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail)
+func (c *externalTreatmentMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*external_treatment_medical_advice.CreateUpdateResponse, error) {
+	out := new(external_treatment_medical_advice.CreateUpdateResponse)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -61,7 +61,7 @@ func (c *externalTreatmentMedicalAdviceServiceClient) Delete(ctx context.Context
 // for forward compatibility
 type ExternalTreatmentMedicalAdviceServiceServer interface {
 	// 创建/更新外治方案
-	CreateUpdate(context.Context, *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) (*external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, error)
+	CreateUpdate(context.Context, *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) (*external_treatment_medical_advice.CreateUpdateResponse, error)
 	// 删除外治方案
 	Delete(context.Context, *external_treatment_medical_advice.DeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentMedicalAdviceServiceServer()
@@ -71,7 +71,7 @@ type ExternalTreatmentMedicalAdviceServiceServer interface {
 type UnimplementedExternalTreatmentMedicalAdviceServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) CreateUpdate(context.Context, *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) (*external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail, error) {
+func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) CreateUpdate(context.Context, *external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) (*external_treatment_medical_advice.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
 func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) Delete(context.Context, *external_treatment_medical_advice.DeleteRequest) (*emptypb.Empty, error) {

@@ -29,22 +29,21 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
       "i/annotations.proto\032Papollo/external_tre" +
       "atment_medical_advice/external_treatment" +
-      "_medical_advice.proto2\232\003\n%ExternalTreatm" +
-      "entMedicalAdviceService\022\340\001\n\014CreateUpdate" +
+      "_medical_advice.proto2\212\003\n%ExternalTreatm" +
+      "entMedicalAdviceService\022\320\001\n\014CreateUpdate" +
       "\022N.apollo.external_treatment_medical_adv" +
       "ice.ExternalTreatmentMedicalAdviceDetail" +
-      "\032N.apollo.external_treatment_medical_adv" +
-      "ice.ExternalTreatmentMedicalAdviceDetail" +
-      "\"0\202\323\344\223\002*\"%/v1/external_treatment_medical" +
-      "_advice:\001*\022\215\001\n\006Delete\0227.apollo.external_" +
-      "treatment_medical_advice.DeleteRequest\032\026" +
-      ".google.protobuf.Empty\"2\202\323\344\223\002,**/v1/exte" +
-      "rnal_treatment_medical_advice/{id}B\234\001\n&z" +
-      "eus.external_treatment_medical_adviceB(E" +
-      "xternalTreatmentMedicalAdviceOuterClassZ" +
-      "Hgitlab.yzygs.com/physician/idl/go/zeus/" +
-      "external_treatment_medical_adviceb\006proto" +
-      "3"
+      "\032>.apollo.external_treatment_medical_adv" +
+      "ice.CreateUpdateResponse\"0\202\323\344\223\002*\"%/v1/ex" +
+      "ternal_treatment_medical_advice:\001*\022\215\001\n\006D" +
+      "elete\0227.apollo.external_treatment_medica" +
+      "l_advice.DeleteRequest\032\026.google.protobuf" +
+      ".Empty\"2\202\323\344\223\002,**/v1/external_treatment_m" +
+      "edical_advice/{id}B\234\001\n&zeus.external_tre" +
+      "atment_medical_adviceB(ExternalTreatment" +
+      "MedicalAdviceOuterClassZHgitlab.yzygs.co" +
+      "m/physician/idl/go/zeus/external_treatme" +
+      "nt_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

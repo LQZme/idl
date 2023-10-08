@@ -25,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PrescriptionServiceClient interface {
 	// 新建或更新处方
-	CreateUpdatePrescription(ctx context.Context, in *prescription.PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*prescription.PrescriptionBasicAndDrugInfo, error)
+	CreateUpdatePrescription(ctx context.Context, in *prescription.PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*prescription.CreateUpdateResponse, error)
 	// 删除处方
 	DeletePrescription(ctx context.Context, in *prescription.DeletePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 收藏处方
@@ -42,8 +42,8 @@ func NewPrescriptionServiceClient(cc grpc.ClientConnInterface) PrescriptionServi
 	return &prescriptionServiceClient{cc}
 }
 
-func (c *prescriptionServiceClient) CreateUpdatePrescription(ctx context.Context, in *prescription.PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*prescription.PrescriptionBasicAndDrugInfo, error) {
-	out := new(prescription.PrescriptionBasicAndDrugInfo)
+func (c *prescriptionServiceClient) CreateUpdatePrescription(ctx context.Context, in *prescription.PrescriptionBasicAndDrugInfo, opts ...grpc.CallOption) (*prescription.CreateUpdateResponse, error) {
+	out := new(prescription.CreateUpdateResponse)
 	err := c.cc.Invoke(ctx, "/zeus.prescription.PrescriptionService/CreateUpdatePrescription", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -83,7 +83,7 @@ func (c *prescriptionServiceClient) GetCollectedPrescription(ctx context.Context
 // for forward compatibility
 type PrescriptionServiceServer interface {
 	// 新建或更新处方
-	CreateUpdatePrescription(context.Context, *prescription.PrescriptionBasicAndDrugInfo) (*prescription.PrescriptionBasicAndDrugInfo, error)
+	CreateUpdatePrescription(context.Context, *prescription.PrescriptionBasicAndDrugInfo) (*prescription.CreateUpdateResponse, error)
 	// 删除处方
 	DeletePrescription(context.Context, *prescription.DeletePrescriptionRequest) (*emptypb.Empty, error)
 	// 收藏处方
@@ -97,7 +97,7 @@ type PrescriptionServiceServer interface {
 type UnimplementedPrescriptionServiceServer struct {
 }
 
-func (UnimplementedPrescriptionServiceServer) CreateUpdatePrescription(context.Context, *prescription.PrescriptionBasicAndDrugInfo) (*prescription.PrescriptionBasicAndDrugInfo, error) {
+func (UnimplementedPrescriptionServiceServer) CreateUpdatePrescription(context.Context, *prescription.PrescriptionBasicAndDrugInfo) (*prescription.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePrescription not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) DeletePrescription(context.Context, *prescription.DeletePrescriptionRequest) (*emptypb.Empty, error) {
