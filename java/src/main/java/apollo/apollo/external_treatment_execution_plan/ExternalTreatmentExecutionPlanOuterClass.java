@@ -17048,6 +17048,6774 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
   }
 
+  public interface GetExecRecordRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_execution_plan.GetExecRecordRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 执行记录id
+     * </pre>
+     *
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_execution_plan.GetExecRecordRequest}
+   */
+  public static final class GetExecRecordRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_execution_plan.GetExecRecordRequest)
+      GetExecRecordRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetExecRecordRequest.newBuilder() to construct.
+    private GetExecRecordRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetExecRecordRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetExecRecordRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.class, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <pre>
+     * 执行记录id
+     * </pre>
+     *
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest other = (apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_execution_plan.GetExecRecordRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_execution_plan.GetExecRecordRequest)
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.class, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest getDefaultInstanceForType() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest build() {
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest buildPartial() {
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest result = new apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest) {
+          return mergeFrom((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest other) {
+        if (other == apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <pre>
+       * 执行记录id
+       * </pre>
+       *
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <pre>
+       * 执行记录id
+       * </pre>
+       *
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行记录id
+       * </pre>
+       *
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_execution_plan.GetExecRecordRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_execution_plan.GetExecRecordRequest)
+    private static final apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest();
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetExecRecordRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetExecRecordRequest>() {
+      @java.lang.Override
+      public GetExecRecordRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetExecRecordRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetExecRecordRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetExecRecordResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_execution_plan.GetExecRecordResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 订单id
+     * </pre>
+     *
+     * <code>int64 order_id = 10;</code>
+     * @return The orderId.
+     */
+    long getOrderId();
+
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 11;</code>
+     * @return The planCode.
+     */
+    java.lang.String getPlanCode();
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 11;</code>
+     * @return The bytes for planCode.
+     */
+    com.google.protobuf.ByteString
+        getPlanCodeBytes();
+
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 2;</code>
+     * @return The planName.
+     */
+    java.lang.String getPlanName();
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 2;</code>
+     * @return The bytes for planName.
+     */
+    com.google.protobuf.ByteString
+        getPlanNameBytes();
+
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 3;</code>
+     * @return The treatmentRoom.
+     */
+    java.lang.String getTreatmentRoom();
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 3;</code>
+     * @return The bytes for treatmentRoom.
+     */
+    com.google.protobuf.ByteString
+        getTreatmentRoomBytes();
+
+    /**
+     * <pre>
+     * 医生（开方医生）
+     * </pre>
+     *
+     * <code>string doctor = 4;</code>
+     * @return The doctor.
+     */
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 医生（开方医生）
+     * </pre>
+     *
+     * <code>string doctor = 4;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
+
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 5;</code>
+     * @return The physiotherapist.
+     */
+    java.lang.String getPhysiotherapist();
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 5;</code>
+     * @return The bytes for physiotherapist.
+     */
+    com.google.protobuf.ByteString
+        getPhysiotherapistBytes();
+
+    /**
+     * <pre>
+     * 时长(分钟)
+     * </pre>
+     *
+     * <code>int64 duration = 6;</code>
+     * @return The duration.
+     */
+    long getDuration();
+
+    /**
+     * <pre>
+     * 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+     * </pre>
+     *
+     * <code>int64 status = 8;</code>
+     * @return The status.
+     */
+    long getStatus();
+
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     * 执行时间
+     * </pre>
+     *
+     * <code>string exec_time = 15;</code>
+     * @return The execTime.
+     */
+    java.lang.String getExecTime();
+    /**
+     * <pre>
+     * 执行时间
+     * </pre>
+     *
+     * <code>string exec_time = 15;</code>
+     * @return The bytes for execTime.
+     */
+    com.google.protobuf.ByteString
+        getExecTimeBytes();
+
+    /**
+     * <pre>
+     * 服务开始时间
+     * </pre>
+     *
+     * <code>string start_time = 12;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     * 服务开始时间
+     * </pre>
+     *
+     * <code>string start_time = 12;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     * 服务结束时间
+     * </pre>
+     *
+     * <code>string end_time = 13;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     * 服务结束时间
+     * </pre>
+     *
+     * <code>string end_time = 13;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 16;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 16;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 17;</code>
+     * @return The patientName.
+     */
+    java.lang.String getPatientName();
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 17;</code>
+     * @return The bytes for patientName.
+     */
+    com.google.protobuf.ByteString
+        getPatientNameBytes();
+
+    /**
+     * <pre>
+     * 项目介绍(方法)
+     * </pre>
+     *
+     * <code>string desc = 18;</code>
+     * @return The desc.
+     */
+    java.lang.String getDesc();
+    /**
+     * <pre>
+     * 项目介绍(方法)
+     * </pre>
+     *
+     * <code>string desc = 18;</code>
+     * @return The bytes for desc.
+     */
+    com.google.protobuf.ByteString
+        getDescBytes();
+
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string disease_code = 23;</code>
+     * @return The diseaseCode.
+     */
+    java.lang.String getDiseaseCode();
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string disease_code = 23;</code>
+     * @return The bytes for diseaseCode.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseCodeBytes();
+
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 19;</code>
+     * @return The disease.
+     */
+    java.lang.String getDisease();
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 19;</code>
+     * @return The bytes for disease.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseBytes();
+
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The dialecticalClassification.
+     */
+    java.lang.String getDialecticalClassification();
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The bytes for dialecticalClassification.
+     */
+    com.google.protobuf.ByteString
+        getDialecticalClassificationBytes();
+
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 20;</code>
+     * @return The mainAcupoint.
+     */
+    java.lang.String getMainAcupoint();
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 20;</code>
+     * @return The bytes for mainAcupoint.
+     */
+    com.google.protobuf.ByteString
+        getMainAcupointBytes();
+
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 21;</code>
+     * @return The matchingAcupoint.
+     */
+    java.lang.String getMatchingAcupoint();
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 21;</code>
+     * @return The bytes for matchingAcupoint.
+     */
+    com.google.protobuf.ByteString
+        getMatchingAcupointBytes();
+
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 22;</code>
+     * @return The physique.
+     */
+    java.lang.String getPhysique();
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 22;</code>
+     * @return The bytes for physique.
+     */
+    com.google.protobuf.ByteString
+        getPhysiqueBytes();
+
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 29;</code>
+     * @return The syndrome.
+     */
+    java.lang.String getSyndrome();
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 29;</code>
+     * @return The bytes for syndrome.
+     */
+    com.google.protobuf.ByteString
+        getSyndromeBytes();
+
+    /**
+     * <pre>
+     * 经典原文
+     * </pre>
+     *
+     * <code>string classic_original = 24;</code>
+     * @return The classicOriginal.
+     */
+    java.lang.String getClassicOriginal();
+    /**
+     * <pre>
+     * 经典原文
+     * </pre>
+     *
+     * <code>string classic_original = 24;</code>
+     * @return The bytes for classicOriginal.
+     */
+    com.google.protobuf.ByteString
+        getClassicOriginalBytes();
+
+    /**
+     * <pre>
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+     * </pre>
+     *
+     * <code>int64 type = 25;</code>
+     * @return The type.
+     */
+    long getType();
+
+    /**
+     * <pre>
+     * 配图
+     * </pre>
+     *
+     * <code>string pictures = 26;</code>
+     * @return The pictures.
+     */
+    java.lang.String getPictures();
+    /**
+     * <pre>
+     * 配图
+     * </pre>
+     *
+     * <code>string pictures = 26;</code>
+     * @return The bytes for pictures.
+     */
+    com.google.protobuf.ByteString
+        getPicturesBytes();
+
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 27;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 27;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
+
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 28;</code>
+     * @return The therapeuticMethod.
+     */
+    java.lang.String getTherapeuticMethod();
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 28;</code>
+     * @return The bytes for therapeuticMethod.
+     */
+    com.google.protobuf.ByteString
+        getTherapeuticMethodBytes();
+
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    java.util.List<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint> 
+        getAcupointsList();
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint getAcupoints(int index);
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    int getAcupointsCount();
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder> 
+        getAcupointsOrBuilderList();
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder getAcupointsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_execution_plan.GetExecRecordResponse}
+   */
+  public static final class GetExecRecordResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_execution_plan.GetExecRecordResponse)
+      GetExecRecordResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetExecRecordResponse.newBuilder() to construct.
+    private GetExecRecordResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetExecRecordResponse() {
+      planCode_ = "";
+      planName_ = "";
+      treatmentRoom_ = "";
+      doctor_ = "";
+      physiotherapist_ = "";
+      createTime_ = "";
+      execTime_ = "";
+      startTime_ = "";
+      endTime_ = "";
+      mechanismCode_ = "";
+      patientName_ = "";
+      desc_ = "";
+      diseaseCode_ = "";
+      disease_ = "";
+      dialecticalClassification_ = "";
+      mainAcupoint_ = "";
+      matchingAcupoint_ = "";
+      physique_ = "";
+      syndrome_ = "";
+      classicOriginal_ = "";
+      pictures_ = "";
+      remark_ = "";
+      therapeuticMethod_ = "";
+      acupoints_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetExecRecordResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.class, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int ORDER_ID_FIELD_NUMBER = 10;
+    private long orderId_ = 0L;
+    /**
+     * <pre>
+     * 订单id
+     * </pre>
+     *
+     * <code>int64 order_id = 10;</code>
+     * @return The orderId.
+     */
+    @java.lang.Override
+    public long getOrderId() {
+      return orderId_;
+    }
+
+    public static final int PLAN_CODE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planCode_ = "";
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 11;</code>
+     * @return The planCode.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanCode() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 11;</code>
+     * @return The bytes for planCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanCodeBytes() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLAN_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planName_ = "";
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 2;</code>
+     * @return The planName.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanName() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 2;</code>
+     * @return The bytes for planName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanNameBytes() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TREATMENT_ROOM_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object treatmentRoom_ = "";
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 3;</code>
+     * @return The treatmentRoom.
+     */
+    @java.lang.Override
+    public java.lang.String getTreatmentRoom() {
+      java.lang.Object ref = treatmentRoom_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        treatmentRoom_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 3;</code>
+     * @return The bytes for treatmentRoom.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTreatmentRoomBytes() {
+      java.lang.Object ref = treatmentRoom_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        treatmentRoom_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOCTOR_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
+    /**
+     * <pre>
+     * 医生（开方医生）
+     * </pre>
+     *
+     * <code>string doctor = 4;</code>
+     * @return The doctor.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生（开方医生）
+     * </pre>
+     *
+     * <code>string doctor = 4;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHYSIOTHERAPIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object physiotherapist_ = "";
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 5;</code>
+     * @return The physiotherapist.
+     */
+    @java.lang.Override
+    public java.lang.String getPhysiotherapist() {
+      java.lang.Object ref = physiotherapist_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        physiotherapist_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 5;</code>
+     * @return The bytes for physiotherapist.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhysiotherapistBytes() {
+      java.lang.Object ref = physiotherapist_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        physiotherapist_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DURATION_FIELD_NUMBER = 6;
+    private long duration_ = 0L;
+    /**
+     * <pre>
+     * 时长(分钟)
+     * </pre>
+     *
+     * <code>int64 duration = 6;</code>
+     * @return The duration.
+     */
+    @java.lang.Override
+    public long getDuration() {
+      return duration_;
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 8;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+     * </pre>
+     *
+     * <code>int64 status = 8;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 9;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXEC_TIME_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object execTime_ = "";
+    /**
+     * <pre>
+     * 执行时间
+     * </pre>
+     *
+     * <code>string exec_time = 15;</code>
+     * @return The execTime.
+     */
+    @java.lang.Override
+    public java.lang.String getExecTime() {
+      java.lang.Object ref = execTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        execTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 执行时间
+     * </pre>
+     *
+     * <code>string exec_time = 15;</code>
+     * @return The bytes for execTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExecTimeBytes() {
+      java.lang.Object ref = execTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        execTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int START_TIME_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     * 服务开始时间
+     * </pre>
+     *
+     * <code>string start_time = 12;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 服务开始时间
+     * </pre>
+     *
+     * <code>string start_time = 12;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     * 服务结束时间
+     * </pre>
+     *
+     * <code>string end_time = 13;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 服务结束时间
+     * </pre>
+     *
+     * <code>string end_time = 13;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 16;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 16;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_NAME_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientName_ = "";
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 17;</code>
+     * @return The patientName.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientName() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 17;</code>
+     * @return The bytes for patientName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientNameBytes() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DESC_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object desc_ = "";
+    /**
+     * <pre>
+     * 项目介绍(方法)
+     * </pre>
+     *
+     * <code>string desc = 18;</code>
+     * @return The desc.
+     */
+    @java.lang.Override
+    public java.lang.String getDesc() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        desc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目介绍(方法)
+     * </pre>
+     *
+     * <code>string desc = 18;</code>
+     * @return The bytes for desc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDescBytes() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        desc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASE_CODE_FIELD_NUMBER = 23;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseCode_ = "";
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string disease_code = 23;</code>
+     * @return The diseaseCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseCode() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病症编码
+     * </pre>
+     *
+     * <code>string disease_code = 23;</code>
+     * @return The bytes for diseaseCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseCodeBytes() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASE_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object disease_ = "";
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 19;</code>
+     * @return The disease.
+     */
+    @java.lang.Override
+    public java.lang.String getDisease() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        disease_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 19;</code>
+     * @return The bytes for disease.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseBytes() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        disease_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIALECTICAL_CLASSIFICATION_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dialecticalClassification_ = "";
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The dialecticalClassification.
+     */
+    @java.lang.Override
+    public java.lang.String getDialecticalClassification() {
+      java.lang.Object ref = dialecticalClassification_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dialecticalClassification_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The bytes for dialecticalClassification.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDialecticalClassificationBytes() {
+      java.lang.Object ref = dialecticalClassification_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dialecticalClassification_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MAIN_ACUPOINT_FIELD_NUMBER = 20;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mainAcupoint_ = "";
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 20;</code>
+     * @return The mainAcupoint.
+     */
+    @java.lang.Override
+    public java.lang.String getMainAcupoint() {
+      java.lang.Object ref = mainAcupoint_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mainAcupoint_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 20;</code>
+     * @return The bytes for mainAcupoint.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMainAcupointBytes() {
+      java.lang.Object ref = mainAcupoint_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mainAcupoint_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MATCHING_ACUPOINT_FIELD_NUMBER = 21;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object matchingAcupoint_ = "";
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 21;</code>
+     * @return The matchingAcupoint.
+     */
+    @java.lang.Override
+    public java.lang.String getMatchingAcupoint() {
+      java.lang.Object ref = matchingAcupoint_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        matchingAcupoint_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 21;</code>
+     * @return The bytes for matchingAcupoint.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMatchingAcupointBytes() {
+      java.lang.Object ref = matchingAcupoint_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        matchingAcupoint_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHYSIQUE_FIELD_NUMBER = 22;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object physique_ = "";
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 22;</code>
+     * @return The physique.
+     */
+    @java.lang.Override
+    public java.lang.String getPhysique() {
+      java.lang.Object ref = physique_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        physique_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 22;</code>
+     * @return The bytes for physique.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhysiqueBytes() {
+      java.lang.Object ref = physique_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        physique_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SYNDROME_FIELD_NUMBER = 29;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object syndrome_ = "";
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 29;</code>
+     * @return The syndrome.
+     */
+    @java.lang.Override
+    public java.lang.String getSyndrome() {
+      java.lang.Object ref = syndrome_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        syndrome_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 29;</code>
+     * @return The bytes for syndrome.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSyndromeBytes() {
+      java.lang.Object ref = syndrome_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        syndrome_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CLASSIC_ORIGINAL_FIELD_NUMBER = 24;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object classicOriginal_ = "";
+    /**
+     * <pre>
+     * 经典原文
+     * </pre>
+     *
+     * <code>string classic_original = 24;</code>
+     * @return The classicOriginal.
+     */
+    @java.lang.Override
+    public java.lang.String getClassicOriginal() {
+      java.lang.Object ref = classicOriginal_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        classicOriginal_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 经典原文
+     * </pre>
+     *
+     * <code>string classic_original = 24;</code>
+     * @return The bytes for classicOriginal.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClassicOriginalBytes() {
+      java.lang.Object ref = classicOriginal_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        classicOriginal_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 25;
+    private long type_ = 0L;
+    /**
+     * <pre>
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+     * </pre>
+     *
+     * <code>int64 type = 25;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public long getType() {
+      return type_;
+    }
+
+    public static final int PICTURES_FIELD_NUMBER = 26;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pictures_ = "";
+    /**
+     * <pre>
+     * 配图
+     * </pre>
+     *
+     * <code>string pictures = 26;</code>
+     * @return The pictures.
+     */
+    @java.lang.Override
+    public java.lang.String getPictures() {
+      java.lang.Object ref = pictures_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pictures_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 配图
+     * </pre>
+     *
+     * <code>string pictures = 26;</code>
+     * @return The bytes for pictures.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPicturesBytes() {
+      java.lang.Object ref = pictures_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pictures_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REMARK_FIELD_NUMBER = 27;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 27;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 27;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int THERAPEUTIC_METHOD_FIELD_NUMBER = 28;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object therapeuticMethod_ = "";
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 28;</code>
+     * @return The therapeuticMethod.
+     */
+    @java.lang.Override
+    public java.lang.String getTherapeuticMethod() {
+      java.lang.Object ref = therapeuticMethod_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        therapeuticMethod_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 28;</code>
+     * @return The bytes for therapeuticMethod.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTherapeuticMethodBytes() {
+      java.lang.Object ref = therapeuticMethod_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        therapeuticMethod_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ACUPOINTS_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint> acupoints_;
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint> getAcupointsList() {
+      return acupoints_;
+    }
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder> 
+        getAcupointsOrBuilderList() {
+      return acupoints_;
+    }
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    @java.lang.Override
+    public int getAcupointsCount() {
+      return acupoints_.size();
+    }
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint getAcupoints(int index) {
+      return acupoints_.get(index);
+    }
+    /**
+     * <pre>
+     * 穴位对照信息
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder getAcupointsOrBuilder(
+        int index) {
+      return acupoints_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, planName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatmentRoom_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, treatmentRoom_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, physiotherapist_);
+      }
+      if (duration_ != 0L) {
+        output.writeInt64(6, duration_);
+      }
+      if (status_ != 0L) {
+        output.writeInt64(8, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, createTime_);
+      }
+      if (orderId_ != 0L) {
+        output.writeInt64(10, orderId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, planCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, endTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassification_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, dialecticalClassification_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(execTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, execTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, patientName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 20, mainAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 21, matchingAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physique_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 22, physique_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 23, diseaseCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classicOriginal_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 24, classicOriginal_);
+      }
+      if (type_ != 0L) {
+        output.writeInt64(25, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pictures_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, pictures_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 27, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(therapeuticMethod_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 28, therapeuticMethod_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 29, syndrome_);
+      }
+      for (int i = 0; i < acupoints_.size(); i++) {
+        output.writeMessage(39, acupoints_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, planName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatmentRoom_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, treatmentRoom_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, physiotherapist_);
+      }
+      if (duration_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, duration_);
+      }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, createTime_);
+      }
+      if (orderId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(10, orderId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, planCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, endTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassification_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, dialecticalClassification_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(execTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, execTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, patientName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(20, mainAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(21, matchingAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physique_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, physique_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(23, diseaseCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classicOriginal_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(24, classicOriginal_);
+      }
+      if (type_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(25, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pictures_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, pictures_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(27, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(therapeuticMethod_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(28, therapeuticMethod_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(29, syndrome_);
+      }
+      for (int i = 0; i < acupoints_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(39, acupoints_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse other = (apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (getOrderId()
+          != other.getOrderId()) return false;
+      if (!getPlanCode()
+          .equals(other.getPlanCode())) return false;
+      if (!getPlanName()
+          .equals(other.getPlanName())) return false;
+      if (!getTreatmentRoom()
+          .equals(other.getTreatmentRoom())) return false;
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
+      if (!getPhysiotherapist()
+          .equals(other.getPhysiotherapist())) return false;
+      if (getDuration()
+          != other.getDuration()) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (!getExecTime()
+          .equals(other.getExecTime())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getPatientName()
+          .equals(other.getPatientName())) return false;
+      if (!getDesc()
+          .equals(other.getDesc())) return false;
+      if (!getDiseaseCode()
+          .equals(other.getDiseaseCode())) return false;
+      if (!getDisease()
+          .equals(other.getDisease())) return false;
+      if (!getDialecticalClassification()
+          .equals(other.getDialecticalClassification())) return false;
+      if (!getMainAcupoint()
+          .equals(other.getMainAcupoint())) return false;
+      if (!getMatchingAcupoint()
+          .equals(other.getMatchingAcupoint())) return false;
+      if (!getPhysique()
+          .equals(other.getPhysique())) return false;
+      if (!getSyndrome()
+          .equals(other.getSyndrome())) return false;
+      if (!getClassicOriginal()
+          .equals(other.getClassicOriginal())) return false;
+      if (getType()
+          != other.getType()) return false;
+      if (!getPictures()
+          .equals(other.getPictures())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
+      if (!getTherapeuticMethod()
+          .equals(other.getTherapeuticMethod())) return false;
+      if (!getAcupointsList()
+          .equals(other.getAcupointsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + ORDER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getOrderId());
+      hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanCode().hashCode();
+      hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanName().hashCode();
+      hash = (37 * hash) + TREATMENT_ROOM_FIELD_NUMBER;
+      hash = (53 * hash) + getTreatmentRoom().hashCode();
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
+      hash = (37 * hash) + PHYSIOTHERAPIST_FIELD_NUMBER;
+      hash = (53 * hash) + getPhysiotherapist().hashCode();
+      hash = (37 * hash) + DURATION_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDuration());
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + EXEC_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getExecTime().hashCode();
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientName().hashCode();
+      hash = (37 * hash) + DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getDesc().hashCode();
+      hash = (37 * hash) + DISEASE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseCode().hashCode();
+      hash = (37 * hash) + DISEASE_FIELD_NUMBER;
+      hash = (53 * hash) + getDisease().hashCode();
+      hash = (37 * hash) + DIALECTICAL_CLASSIFICATION_FIELD_NUMBER;
+      hash = (53 * hash) + getDialecticalClassification().hashCode();
+      hash = (37 * hash) + MAIN_ACUPOINT_FIELD_NUMBER;
+      hash = (53 * hash) + getMainAcupoint().hashCode();
+      hash = (37 * hash) + MATCHING_ACUPOINT_FIELD_NUMBER;
+      hash = (53 * hash) + getMatchingAcupoint().hashCode();
+      hash = (37 * hash) + PHYSIQUE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhysique().hashCode();
+      hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
+      hash = (53 * hash) + getSyndrome().hashCode();
+      hash = (37 * hash) + CLASSIC_ORIGINAL_FIELD_NUMBER;
+      hash = (53 * hash) + getClassicOriginal().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getType());
+      hash = (37 * hash) + PICTURES_FIELD_NUMBER;
+      hash = (53 * hash) + getPictures().hashCode();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + THERAPEUTIC_METHOD_FIELD_NUMBER;
+      hash = (53 * hash) + getTherapeuticMethod().hashCode();
+      if (getAcupointsCount() > 0) {
+        hash = (37 * hash) + ACUPOINTS_FIELD_NUMBER;
+        hash = (53 * hash) + getAcupointsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_execution_plan.GetExecRecordResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_execution_plan.GetExecRecordResponse)
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.class, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        orderId_ = 0L;
+        planCode_ = "";
+        planName_ = "";
+        treatmentRoom_ = "";
+        doctor_ = "";
+        physiotherapist_ = "";
+        duration_ = 0L;
+        status_ = 0L;
+        createTime_ = "";
+        execTime_ = "";
+        startTime_ = "";
+        endTime_ = "";
+        mechanismCode_ = "";
+        patientName_ = "";
+        desc_ = "";
+        diseaseCode_ = "";
+        disease_ = "";
+        dialecticalClassification_ = "";
+        mainAcupoint_ = "";
+        matchingAcupoint_ = "";
+        physique_ = "";
+        syndrome_ = "";
+        classicOriginal_ = "";
+        type_ = 0L;
+        pictures_ = "";
+        remark_ = "";
+        therapeuticMethod_ = "";
+        if (acupointsBuilder_ == null) {
+          acupoints_ = java.util.Collections.emptyList();
+        } else {
+          acupoints_ = null;
+          acupointsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x10000000);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse getDefaultInstanceForType() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse build() {
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse buildPartial() {
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse result = new apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse result) {
+        if (acupointsBuilder_ == null) {
+          if (((bitField0_ & 0x10000000) != 0)) {
+            acupoints_ = java.util.Collections.unmodifiableList(acupoints_);
+            bitField0_ = (bitField0_ & ~0x10000000);
+          }
+          result.acupoints_ = acupoints_;
+        } else {
+          result.acupoints_ = acupointsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.orderId_ = orderId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.planCode_ = planCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.planName_ = planName_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.treatmentRoom_ = treatmentRoom_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.doctor_ = doctor_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.physiotherapist_ = physiotherapist_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.duration_ = duration_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.execTime_ = execTime_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.patientName_ = patientName_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.desc_ = desc_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.diseaseCode_ = diseaseCode_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.disease_ = disease_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.dialecticalClassification_ = dialecticalClassification_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.mainAcupoint_ = mainAcupoint_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          result.matchingAcupoint_ = matchingAcupoint_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.physique_ = physique_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          result.syndrome_ = syndrome_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          result.classicOriginal_ = classicOriginal_;
+        }
+        if (((from_bitField0_ & 0x01000000) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x02000000) != 0)) {
+          result.pictures_ = pictures_;
+        }
+        if (((from_bitField0_ & 0x04000000) != 0)) {
+          result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          result.therapeuticMethod_ = therapeuticMethod_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse) {
+          return mergeFrom((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse other) {
+        if (other == apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (other.getOrderId() != 0L) {
+          setOrderId(other.getOrderId());
+        }
+        if (!other.getPlanCode().isEmpty()) {
+          planCode_ = other.planCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getPlanName().isEmpty()) {
+          planName_ = other.planName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getTreatmentRoom().isEmpty()) {
+          treatmentRoom_ = other.treatmentRoom_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getPhysiotherapist().isEmpty()) {
+          physiotherapist_ = other.physiotherapist_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (other.getDuration() != 0L) {
+          setDuration(other.getDuration());
+        }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getExecTime().isEmpty()) {
+          execTime_ = other.execTime_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getPatientName().isEmpty()) {
+          patientName_ = other.patientName_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        if (!other.getDesc().isEmpty()) {
+          desc_ = other.desc_;
+          bitField0_ |= 0x00008000;
+          onChanged();
+        }
+        if (!other.getDiseaseCode().isEmpty()) {
+          diseaseCode_ = other.diseaseCode_;
+          bitField0_ |= 0x00010000;
+          onChanged();
+        }
+        if (!other.getDisease().isEmpty()) {
+          disease_ = other.disease_;
+          bitField0_ |= 0x00020000;
+          onChanged();
+        }
+        if (!other.getDialecticalClassification().isEmpty()) {
+          dialecticalClassification_ = other.dialecticalClassification_;
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
+        if (!other.getMainAcupoint().isEmpty()) {
+          mainAcupoint_ = other.mainAcupoint_;
+          bitField0_ |= 0x00080000;
+          onChanged();
+        }
+        if (!other.getMatchingAcupoint().isEmpty()) {
+          matchingAcupoint_ = other.matchingAcupoint_;
+          bitField0_ |= 0x00100000;
+          onChanged();
+        }
+        if (!other.getPhysique().isEmpty()) {
+          physique_ = other.physique_;
+          bitField0_ |= 0x00200000;
+          onChanged();
+        }
+        if (!other.getSyndrome().isEmpty()) {
+          syndrome_ = other.syndrome_;
+          bitField0_ |= 0x00400000;
+          onChanged();
+        }
+        if (!other.getClassicOriginal().isEmpty()) {
+          classicOriginal_ = other.classicOriginal_;
+          bitField0_ |= 0x00800000;
+          onChanged();
+        }
+        if (other.getType() != 0L) {
+          setType(other.getType());
+        }
+        if (!other.getPictures().isEmpty()) {
+          pictures_ = other.pictures_;
+          bitField0_ |= 0x02000000;
+          onChanged();
+        }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField0_ |= 0x04000000;
+          onChanged();
+        }
+        if (!other.getTherapeuticMethod().isEmpty()) {
+          therapeuticMethod_ = other.therapeuticMethod_;
+          bitField0_ |= 0x08000000;
+          onChanged();
+        }
+        if (acupointsBuilder_ == null) {
+          if (!other.acupoints_.isEmpty()) {
+            if (acupoints_.isEmpty()) {
+              acupoints_ = other.acupoints_;
+              bitField0_ = (bitField0_ & ~0x10000000);
+            } else {
+              ensureAcupointsIsMutable();
+              acupoints_.addAll(other.acupoints_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.acupoints_.isEmpty()) {
+            if (acupointsBuilder_.isEmpty()) {
+              acupointsBuilder_.dispose();
+              acupointsBuilder_ = null;
+              acupoints_ = other.acupoints_;
+              bitField0_ = (bitField0_ & ~0x10000000);
+              acupointsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getAcupointsFieldBuilder() : null;
+            } else {
+              acupointsBuilder_.addAllMessages(other.acupoints_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                planName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 18
+              case 26: {
+                treatmentRoom_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 26
+              case 34: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 34
+              case 42: {
+                physiotherapist_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 42
+              case 48: {
+                duration_ = input.readInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 48
+              case 64: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 64
+              case 74: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 74
+              case 80: {
+                orderId_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 90: {
+                planCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 90
+              case 98: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 106: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
+              case 114: {
+                dialecticalClassification_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 114
+              case 122: {
+                execTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 122
+              case 130: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 130
+              case 138: {
+                patientName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 138
+              case 146: {
+                desc_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 146
+              case 154: {
+                disease_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 154
+              case 162: {
+                mainAcupoint_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 162
+              case 170: {
+                matchingAcupoint_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 170
+              case 178: {
+                physique_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 178
+              case 186: {
+                diseaseCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 186
+              case 194: {
+                classicOriginal_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 194
+              case 200: {
+                type_ = input.readInt64();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 200
+              case 210: {
+                pictures_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 210
+              case 218: {
+                remark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 218
+              case 226: {
+                therapeuticMethod_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x08000000;
+                break;
+              } // case 226
+              case 234: {
+                syndrome_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 234
+              case 314: {
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint m =
+                    input.readMessage(
+                        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.parser(),
+                        extensionRegistry);
+                if (acupointsBuilder_ == null) {
+                  ensureAcupointsIsMutable();
+                  acupoints_.add(m);
+                } else {
+                  acupointsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 314
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long orderId_ ;
+      /**
+       * <pre>
+       * 订单id
+       * </pre>
+       *
+       * <code>int64 order_id = 10;</code>
+       * @return The orderId.
+       */
+      @java.lang.Override
+      public long getOrderId() {
+        return orderId_;
+      }
+      /**
+       * <pre>
+       * 订单id
+       * </pre>
+       *
+       * <code>int64 order_id = 10;</code>
+       * @param value The orderId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrderId(long value) {
+
+        orderId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 订单id
+       * </pre>
+       *
+       * <code>int64 order_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrderId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        orderId_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object planCode_ = "";
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 11;</code>
+       * @return The planCode.
+       */
+      public java.lang.String getPlanCode() {
+        java.lang.Object ref = planCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 11;</code>
+       * @return The bytes for planCode.
+       */
+      public com.google.protobuf.ByteString
+          getPlanCodeBytes() {
+        java.lang.Object ref = planCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 11;</code>
+       * @param value The planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanCode() {
+        planCode_ = getDefaultInstance().getPlanCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 11;</code>
+       * @param value The bytes for planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object planName_ = "";
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 2;</code>
+       * @return The planName.
+       */
+      public java.lang.String getPlanName() {
+        java.lang.Object ref = planName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 2;</code>
+       * @return The bytes for planName.
+       */
+      public com.google.protobuf.ByteString
+          getPlanNameBytes() {
+        java.lang.Object ref = planName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 2;</code>
+       * @param value The planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanName() {
+        planName_ = getDefaultInstance().getPlanName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目名称
+       * </pre>
+       *
+       * <code>string plan_name = 2;</code>
+       * @param value The bytes for planName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object treatmentRoom_ = "";
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 3;</code>
+       * @return The treatmentRoom.
+       */
+      public java.lang.String getTreatmentRoom() {
+        java.lang.Object ref = treatmentRoom_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          treatmentRoom_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 3;</code>
+       * @return The bytes for treatmentRoom.
+       */
+      public com.google.protobuf.ByteString
+          getTreatmentRoomBytes() {
+        java.lang.Object ref = treatmentRoom_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          treatmentRoom_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 3;</code>
+       * @param value The treatmentRoom to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTreatmentRoom(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        treatmentRoom_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTreatmentRoom() {
+        treatmentRoom_ = getDefaultInstance().getTreatmentRoom();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 3;</code>
+       * @param value The bytes for treatmentRoom to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTreatmentRoomBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        treatmentRoom_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctor_ = "";
+      /**
+       * <pre>
+       * 医生（开方医生）
+       * </pre>
+       *
+       * <code>string doctor = 4;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（开方医生）
+       * </pre>
+       *
+       * <code>string doctor = 4;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生（开方医生）
+       * </pre>
+       *
+       * <code>string doctor = 4;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（开方医生）
+       * </pre>
+       *
+       * <code>string doctor = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生（开方医生）
+       * </pre>
+       *
+       * <code>string doctor = 4;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object physiotherapist_ = "";
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 5;</code>
+       * @return The physiotherapist.
+       */
+      public java.lang.String getPhysiotherapist() {
+        java.lang.Object ref = physiotherapist_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          physiotherapist_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 5;</code>
+       * @return The bytes for physiotherapist.
+       */
+      public com.google.protobuf.ByteString
+          getPhysiotherapistBytes() {
+        java.lang.Object ref = physiotherapist_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          physiotherapist_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 5;</code>
+       * @param value The physiotherapist to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysiotherapist(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        physiotherapist_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhysiotherapist() {
+        physiotherapist_ = getDefaultInstance().getPhysiotherapist();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 5;</code>
+       * @param value The bytes for physiotherapist to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysiotherapistBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        physiotherapist_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private long duration_ ;
+      /**
+       * <pre>
+       * 时长(分钟)
+       * </pre>
+       *
+       * <code>int64 duration = 6;</code>
+       * @return The duration.
+       */
+      @java.lang.Override
+      public long getDuration() {
+        return duration_;
+      }
+      /**
+       * <pre>
+       * 时长(分钟)
+       * </pre>
+       *
+       * <code>int64 duration = 6;</code>
+       * @param value The duration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDuration(long value) {
+
+        duration_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 时长(分钟)
+       * </pre>
+       *
+       * <code>int64 duration = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDuration() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        duration_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+       * </pre>
+       *
+       * <code>int64 status = 8;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+       * </pre>
+       *
+       * <code>int64 status = 8;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态 1未开始 2待执行 3执行中 4已完成 5已撤回
+       * </pre>
+       *
+       * <code>int64 status = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 9;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object execTime_ = "";
+      /**
+       * <pre>
+       * 执行时间
+       * </pre>
+       *
+       * <code>string exec_time = 15;</code>
+       * @return The execTime.
+       */
+      public java.lang.String getExecTime() {
+        java.lang.Object ref = execTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          execTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 执行时间
+       * </pre>
+       *
+       * <code>string exec_time = 15;</code>
+       * @return The bytes for execTime.
+       */
+      public com.google.protobuf.ByteString
+          getExecTimeBytes() {
+        java.lang.Object ref = execTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          execTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 执行时间
+       * </pre>
+       *
+       * <code>string exec_time = 15;</code>
+       * @param value The execTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExecTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        execTime_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行时间
+       * </pre>
+       *
+       * <code>string exec_time = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExecTime() {
+        execTime_ = getDefaultInstance().getExecTime();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 执行时间
+       * </pre>
+       *
+       * <code>string exec_time = 15;</code>
+       * @param value The bytes for execTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExecTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        execTime_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       * 服务开始时间
+       * </pre>
+       *
+       * <code>string start_time = 12;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务开始时间
+       * </pre>
+       *
+       * <code>string start_time = 12;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务开始时间
+       * </pre>
+       *
+       * <code>string start_time = 12;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务开始时间
+       * </pre>
+       *
+       * <code>string start_time = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务开始时间
+       * </pre>
+       *
+       * <code>string start_time = 12;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       * 服务结束时间
+       * </pre>
+       *
+       * <code>string end_time = 13;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务结束时间
+       * </pre>
+       *
+       * <code>string end_time = 13;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务结束时间
+       * </pre>
+       *
+       * <code>string end_time = 13;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务结束时间
+       * </pre>
+       *
+       * <code>string end_time = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务结束时间
+       * </pre>
+       *
+       * <code>string end_time = 13;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 16;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 16;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 16;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 16;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientName_ = "";
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 17;</code>
+       * @return The patientName.
+       */
+      public java.lang.String getPatientName() {
+        java.lang.Object ref = patientName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 17;</code>
+       * @return The bytes for patientName.
+       */
+      public com.google.protobuf.ByteString
+          getPatientNameBytes() {
+        java.lang.Object ref = patientName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 17;</code>
+       * @param value The patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientName_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientName() {
+        patientName_ = getDefaultInstance().getPatientName();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 17;</code>
+       * @param value The bytes for patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientName_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object desc_ = "";
+      /**
+       * <pre>
+       * 项目介绍(方法)
+       * </pre>
+       *
+       * <code>string desc = 18;</code>
+       * @return The desc.
+       */
+      public java.lang.String getDesc() {
+        java.lang.Object ref = desc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          desc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目介绍(方法)
+       * </pre>
+       *
+       * <code>string desc = 18;</code>
+       * @return The bytes for desc.
+       */
+      public com.google.protobuf.ByteString
+          getDescBytes() {
+        java.lang.Object ref = desc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          desc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目介绍(方法)
+       * </pre>
+       *
+       * <code>string desc = 18;</code>
+       * @param value The desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        desc_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目介绍(方法)
+       * </pre>
+       *
+       * <code>string desc = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDesc() {
+        desc_ = getDefaultInstance().getDesc();
+        bitField0_ = (bitField0_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目介绍(方法)
+       * </pre>
+       *
+       * <code>string desc = 18;</code>
+       * @param value The bytes for desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        desc_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseCode_ = "";
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string disease_code = 23;</code>
+       * @return The diseaseCode.
+       */
+      public java.lang.String getDiseaseCode() {
+        java.lang.Object ref = diseaseCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string disease_code = 23;</code>
+       * @return The bytes for diseaseCode.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseCodeBytes() {
+        java.lang.Object ref = diseaseCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string disease_code = 23;</code>
+       * @param value The diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseCode_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string disease_code = 23;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseCode() {
+        diseaseCode_ = getDefaultInstance().getDiseaseCode();
+        bitField0_ = (bitField0_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病症编码
+       * </pre>
+       *
+       * <code>string disease_code = 23;</code>
+       * @param value The bytes for diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseCode_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object disease_ = "";
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 19;</code>
+       * @return The disease.
+       */
+      public java.lang.String getDisease() {
+        java.lang.Object ref = disease_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          disease_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 19;</code>
+       * @return The bytes for disease.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseBytes() {
+        java.lang.Object ref = disease_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          disease_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 19;</code>
+       * @param value The disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDisease(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        disease_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDisease() {
+        disease_ = getDefaultInstance().getDisease();
+        bitField0_ = (bitField0_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 19;</code>
+       * @param value The bytes for disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        disease_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dialecticalClassification_ = "";
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @return The dialecticalClassification.
+       */
+      public java.lang.String getDialecticalClassification() {
+        java.lang.Object ref = dialecticalClassification_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dialecticalClassification_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @return The bytes for dialecticalClassification.
+       */
+      public com.google.protobuf.ByteString
+          getDialecticalClassificationBytes() {
+        java.lang.Object ref = dialecticalClassification_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dialecticalClassification_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @param value The dialecticalClassification to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassification(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dialecticalClassification_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDialecticalClassification() {
+        dialecticalClassification_ = getDefaultInstance().getDialecticalClassification();
+        bitField0_ = (bitField0_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @param value The bytes for dialecticalClassification to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassificationBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dialecticalClassification_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mainAcupoint_ = "";
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 20;</code>
+       * @return The mainAcupoint.
+       */
+      public java.lang.String getMainAcupoint() {
+        java.lang.Object ref = mainAcupoint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mainAcupoint_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 20;</code>
+       * @return The bytes for mainAcupoint.
+       */
+      public com.google.protobuf.ByteString
+          getMainAcupointBytes() {
+        java.lang.Object ref = mainAcupoint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mainAcupoint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 20;</code>
+       * @param value The mainAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainAcupoint(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mainAcupoint_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMainAcupoint() {
+        mainAcupoint_ = getDefaultInstance().getMainAcupoint();
+        bitField0_ = (bitField0_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 20;</code>
+       * @param value The bytes for mainAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainAcupointBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mainAcupoint_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object matchingAcupoint_ = "";
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 21;</code>
+       * @return The matchingAcupoint.
+       */
+      public java.lang.String getMatchingAcupoint() {
+        java.lang.Object ref = matchingAcupoint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          matchingAcupoint_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 21;</code>
+       * @return The bytes for matchingAcupoint.
+       */
+      public com.google.protobuf.ByteString
+          getMatchingAcupointBytes() {
+        java.lang.Object ref = matchingAcupoint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          matchingAcupoint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 21;</code>
+       * @param value The matchingAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMatchingAcupoint(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        matchingAcupoint_ = value;
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 21;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMatchingAcupoint() {
+        matchingAcupoint_ = getDefaultInstance().getMatchingAcupoint();
+        bitField0_ = (bitField0_ & ~0x00100000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 21;</code>
+       * @param value The bytes for matchingAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMatchingAcupointBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        matchingAcupoint_ = value;
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object physique_ = "";
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 22;</code>
+       * @return The physique.
+       */
+      public java.lang.String getPhysique() {
+        java.lang.Object ref = physique_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          physique_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 22;</code>
+       * @return The bytes for physique.
+       */
+      public com.google.protobuf.ByteString
+          getPhysiqueBytes() {
+        java.lang.Object ref = physique_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          physique_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 22;</code>
+       * @param value The physique to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysique(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        physique_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhysique() {
+        physique_ = getDefaultInstance().getPhysique();
+        bitField0_ = (bitField0_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 22;</code>
+       * @param value The bytes for physique to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysiqueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        physique_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object syndrome_ = "";
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 29;</code>
+       * @return The syndrome.
+       */
+      public java.lang.String getSyndrome() {
+        java.lang.Object ref = syndrome_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          syndrome_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 29;</code>
+       * @return The bytes for syndrome.
+       */
+      public com.google.protobuf.ByteString
+          getSyndromeBytes() {
+        java.lang.Object ref = syndrome_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          syndrome_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 29;</code>
+       * @param value The syndrome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndrome(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        syndrome_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 29;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSyndrome() {
+        syndrome_ = getDefaultInstance().getSyndrome();
+        bitField0_ = (bitField0_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 29;</code>
+       * @param value The bytes for syndrome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndromeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        syndrome_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object classicOriginal_ = "";
+      /**
+       * <pre>
+       * 经典原文
+       * </pre>
+       *
+       * <code>string classic_original = 24;</code>
+       * @return The classicOriginal.
+       */
+      public java.lang.String getClassicOriginal() {
+        java.lang.Object ref = classicOriginal_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          classicOriginal_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 经典原文
+       * </pre>
+       *
+       * <code>string classic_original = 24;</code>
+       * @return The bytes for classicOriginal.
+       */
+      public com.google.protobuf.ByteString
+          getClassicOriginalBytes() {
+        java.lang.Object ref = classicOriginal_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          classicOriginal_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 经典原文
+       * </pre>
+       *
+       * <code>string classic_original = 24;</code>
+       * @param value The classicOriginal to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClassicOriginal(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        classicOriginal_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 经典原文
+       * </pre>
+       *
+       * <code>string classic_original = 24;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClassicOriginal() {
+        classicOriginal_ = getDefaultInstance().getClassicOriginal();
+        bitField0_ = (bitField0_ & ~0x00800000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 经典原文
+       * </pre>
+       *
+       * <code>string classic_original = 24;</code>
+       * @param value The bytes for classicOriginal to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClassicOriginalBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        classicOriginal_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+
+      private long type_ ;
+      /**
+       * <pre>
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+       * </pre>
+       *
+       * <code>int64 type = 25;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public long getType() {
+        return type_;
+      }
+      /**
+       * <pre>
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+       * </pre>
+       *
+       * <code>int64 type = 25;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(long value) {
+
+        type_ = value;
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+       * </pre>
+       *
+       * <code>int64 type = 25;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x01000000);
+        type_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pictures_ = "";
+      /**
+       * <pre>
+       * 配图
+       * </pre>
+       *
+       * <code>string pictures = 26;</code>
+       * @return The pictures.
+       */
+      public java.lang.String getPictures() {
+        java.lang.Object ref = pictures_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pictures_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配图
+       * </pre>
+       *
+       * <code>string pictures = 26;</code>
+       * @return The bytes for pictures.
+       */
+      public com.google.protobuf.ByteString
+          getPicturesBytes() {
+        java.lang.Object ref = pictures_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pictures_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配图
+       * </pre>
+       *
+       * <code>string pictures = 26;</code>
+       * @param value The pictures to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPictures(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pictures_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配图
+       * </pre>
+       *
+       * <code>string pictures = 26;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPictures() {
+        pictures_ = getDefaultInstance().getPictures();
+        bitField0_ = (bitField0_ & ~0x02000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配图
+       * </pre>
+       *
+       * <code>string pictures = 26;</code>
+       * @param value The bytes for pictures to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPicturesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pictures_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 27;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 27;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 27;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 27;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField0_ = (bitField0_ & ~0x04000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 27;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object therapeuticMethod_ = "";
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 28;</code>
+       * @return The therapeuticMethod.
+       */
+      public java.lang.String getTherapeuticMethod() {
+        java.lang.Object ref = therapeuticMethod_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          therapeuticMethod_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 28;</code>
+       * @return The bytes for therapeuticMethod.
+       */
+      public com.google.protobuf.ByteString
+          getTherapeuticMethodBytes() {
+        java.lang.Object ref = therapeuticMethod_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          therapeuticMethod_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 28;</code>
+       * @param value The therapeuticMethod to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTherapeuticMethod(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        therapeuticMethod_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 28;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTherapeuticMethod() {
+        therapeuticMethod_ = getDefaultInstance().getTherapeuticMethod();
+        bitField0_ = (bitField0_ & ~0x08000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 28;</code>
+       * @param value The bytes for therapeuticMethod to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTherapeuticMethodBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        therapeuticMethod_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint> acupoints_ =
+        java.util.Collections.emptyList();
+      private void ensureAcupointsIsMutable() {
+        if (!((bitField0_ & 0x10000000) != 0)) {
+          acupoints_ = new java.util.ArrayList<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint>(acupoints_);
+          bitField0_ |= 0x10000000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder> acupointsBuilder_;
+
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public java.util.List<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint> getAcupointsList() {
+        if (acupointsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(acupoints_);
+        } else {
+          return acupointsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public int getAcupointsCount() {
+        if (acupointsBuilder_ == null) {
+          return acupoints_.size();
+        } else {
+          return acupointsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint getAcupoints(int index) {
+        if (acupointsBuilder_ == null) {
+          return acupoints_.get(index);
+        } else {
+          return acupointsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder setAcupoints(
+          int index, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint value) {
+        if (acupointsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAcupointsIsMutable();
+          acupoints_.set(index, value);
+          onChanged();
+        } else {
+          acupointsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder setAcupoints(
+          int index, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder builderForValue) {
+        if (acupointsBuilder_ == null) {
+          ensureAcupointsIsMutable();
+          acupoints_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          acupointsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder addAcupoints(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint value) {
+        if (acupointsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAcupointsIsMutable();
+          acupoints_.add(value);
+          onChanged();
+        } else {
+          acupointsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder addAcupoints(
+          int index, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint value) {
+        if (acupointsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAcupointsIsMutable();
+          acupoints_.add(index, value);
+          onChanged();
+        } else {
+          acupointsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder addAcupoints(
+          apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder builderForValue) {
+        if (acupointsBuilder_ == null) {
+          ensureAcupointsIsMutable();
+          acupoints_.add(builderForValue.build());
+          onChanged();
+        } else {
+          acupointsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder addAcupoints(
+          int index, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder builderForValue) {
+        if (acupointsBuilder_ == null) {
+          ensureAcupointsIsMutable();
+          acupoints_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          acupointsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder addAllAcupoints(
+          java.lang.Iterable<? extends apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint> values) {
+        if (acupointsBuilder_ == null) {
+          ensureAcupointsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, acupoints_);
+          onChanged();
+        } else {
+          acupointsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder clearAcupoints() {
+        if (acupointsBuilder_ == null) {
+          acupoints_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x10000000);
+          onChanged();
+        } else {
+          acupointsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public Builder removeAcupoints(int index) {
+        if (acupointsBuilder_ == null) {
+          ensureAcupointsIsMutable();
+          acupoints_.remove(index);
+          onChanged();
+        } else {
+          acupointsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder getAcupointsBuilder(
+          int index) {
+        return getAcupointsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder getAcupointsOrBuilder(
+          int index) {
+        if (acupointsBuilder_ == null) {
+          return acupoints_.get(index);  } else {
+          return acupointsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder> 
+           getAcupointsOrBuilderList() {
+        if (acupointsBuilder_ != null) {
+          return acupointsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(acupoints_);
+        }
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder addAcupointsBuilder() {
+        return getAcupointsFieldBuilder().addBuilder(
+            apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder addAcupointsBuilder(
+          int index) {
+        return getAcupointsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 穴位对照信息
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_execution_plan.Acupoint acupoints = 39;</code>
+       */
+      public java.util.List<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder> 
+           getAcupointsBuilderList() {
+        return getAcupointsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder> 
+          getAcupointsFieldBuilder() {
+        if (acupointsBuilder_ == null) {
+          acupointsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder>(
+                  acupoints_,
+                  ((bitField0_ & 0x10000000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          acupoints_ = null;
+        }
+        return acupointsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_execution_plan.GetExecRecordResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_execution_plan.GetExecRecordResponse)
+    private static final apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse();
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetExecRecordResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetExecRecordResponse>() {
+      @java.lang.Override
+      public GetExecRecordResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetExecRecordResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetExecRecordResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface AcupointOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_execution_plan.Acupoint)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string acupoint_code = 1;</code>
+     * @return The acupointCode.
+     */
+    java.lang.String getAcupointCode();
+    /**
+     * <code>string acupoint_code = 1;</code>
+     * @return The bytes for acupointCode.
+     */
+    com.google.protobuf.ByteString
+        getAcupointCodeBytes();
+
+    /**
+     * <code>string acupoint_name = 2;</code>
+     * @return The acupointName.
+     */
+    java.lang.String getAcupointName();
+    /**
+     * <code>string acupoint_name = 2;</code>
+     * @return The bytes for acupointName.
+     */
+    com.google.protobuf.ByteString
+        getAcupointNameBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_execution_plan.Acupoint}
+   */
+  public static final class Acupoint extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_execution_plan.Acupoint)
+      AcupointOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Acupoint.newBuilder() to construct.
+    private Acupoint(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Acupoint() {
+      acupointCode_ = "";
+      acupointName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Acupoint();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_Acupoint_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.class, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder.class);
+    }
+
+    public static final int ACUPOINT_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object acupointCode_ = "";
+    /**
+     * <code>string acupoint_code = 1;</code>
+     * @return The acupointCode.
+     */
+    @java.lang.Override
+    public java.lang.String getAcupointCode() {
+      java.lang.Object ref = acupointCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        acupointCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string acupoint_code = 1;</code>
+     * @return The bytes for acupointCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAcupointCodeBytes() {
+      java.lang.Object ref = acupointCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        acupointCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ACUPOINT_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object acupointName_ = "";
+    /**
+     * <code>string acupoint_name = 2;</code>
+     * @return The acupointName.
+     */
+    @java.lang.Override
+    public java.lang.String getAcupointName() {
+      java.lang.Object ref = acupointName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        acupointName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string acupoint_name = 2;</code>
+     * @return The bytes for acupointName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAcupointNameBytes() {
+      java.lang.Object ref = acupointName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        acupointName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acupointCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, acupointCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acupointName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, acupointName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acupointCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, acupointCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acupointName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, acupointName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint other = (apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint) obj;
+
+      if (!getAcupointCode()
+          .equals(other.getAcupointCode())) return false;
+      if (!getAcupointName()
+          .equals(other.getAcupointName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ACUPOINT_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getAcupointCode().hashCode();
+      hash = (37 * hash) + ACUPOINT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getAcupointName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_execution_plan.Acupoint}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_execution_plan.Acupoint)
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_Acupoint_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.class, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        acupointCode_ = "";
+        acupointName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint getDefaultInstanceForType() {
+        return apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint build() {
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint buildPartial() {
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint result = new apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.acupointCode_ = acupointCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.acupointName_ = acupointName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint) {
+          return mergeFrom((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint other) {
+        if (other == apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint.getDefaultInstance()) return this;
+        if (!other.getAcupointCode().isEmpty()) {
+          acupointCode_ = other.acupointCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getAcupointName().isEmpty()) {
+          acupointName_ = other.acupointName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                acupointCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                acupointName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object acupointCode_ = "";
+      /**
+       * <code>string acupoint_code = 1;</code>
+       * @return The acupointCode.
+       */
+      public java.lang.String getAcupointCode() {
+        java.lang.Object ref = acupointCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          acupointCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string acupoint_code = 1;</code>
+       * @return The bytes for acupointCode.
+       */
+      public com.google.protobuf.ByteString
+          getAcupointCodeBytes() {
+        java.lang.Object ref = acupointCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          acupointCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string acupoint_code = 1;</code>
+       * @param value The acupointCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcupointCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        acupointCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string acupoint_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAcupointCode() {
+        acupointCode_ = getDefaultInstance().getAcupointCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string acupoint_code = 1;</code>
+       * @param value The bytes for acupointCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcupointCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        acupointCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object acupointName_ = "";
+      /**
+       * <code>string acupoint_name = 2;</code>
+       * @return The acupointName.
+       */
+      public java.lang.String getAcupointName() {
+        java.lang.Object ref = acupointName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          acupointName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string acupoint_name = 2;</code>
+       * @return The bytes for acupointName.
+       */
+      public com.google.protobuf.ByteString
+          getAcupointNameBytes() {
+        java.lang.Object ref = acupointName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          acupointName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string acupoint_name = 2;</code>
+       * @param value The acupointName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcupointName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        acupointName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string acupoint_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAcupointName() {
+        acupointName_ = getDefaultInstance().getAcupointName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string acupoint_name = 2;</code>
+       * @param value The bytes for acupointName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcupointNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        acupointName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_execution_plan.Acupoint)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_execution_plan.Acupoint)
+    private static final apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint();
+    }
+
+    public static apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Acupoint>
+        PARSER = new com.google.protobuf.AbstractParser<Acupoint>() {
+      @java.lang.Override
+      public Acupoint parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Acupoint> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Acupoint> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.Acupoint getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_external_treatment_execution_plan_ExternalTreatmentOrder_descriptor;
   private static final 
@@ -17113,6 +23881,21 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_external_treatment_execution_plan_PrintSituationResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_execution_plan_Acupoint_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -17172,32 +23955,55 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "ntSituationRequest\022\n\n\002id\030\001 \001(\003\"y\n\026PrintS" +
       "ituationResponse\022_\n\010projects\030\001 \003(\0132M.apo" +
       "llo.external_treatment_execution_plan.Ex" +
-      "ternalTreatmentOrderProjectDetail2\247\006\n%Ex" +
-      "ternalTreatmentExecutionPlanService\022\205\001\n\006" +
-      "Create\0227.apollo.external_treatment_execu" +
-      "tion_plan.CreateRequest\032@.apollo.externa" +
-      "l_treatment_execution_plan.ExternalTreat" +
-      "mentOrder\"\000\022t\n\003Get\0224.apollo.external_tre" +
-      "atment_execution_plan.GetRequest\0325.apoll" +
-      "o.external_treatment_execution_plan.Orde" +
-      "rDetail\"\000\022w\n\004List\0225.apollo.external_trea" +
-      "tment_execution_plan.ListRequest\0326.apoll" +
-      "o.external_treatment_execution_plan.List" +
-      "Response\"\000\022\225\001\n\016ListExecRecord\022?.apollo.e" +
-      "xternal_treatment_execution_plan.ListExe" +
-      "cRecordRequest\032@.apollo.external_treatme" +
-      "nt_execution_plan.ListExecRecordResponse" +
-      "\"\000\022W\n\004Exec\0225.apollo.external_treatment_e" +
-      "xecution_plan.ExecRequest\032\026.google.proto" +
-      "buf.Empty\"\000\022\225\001\n\016PrintSituation\022?.apollo." +
-      "external_treatment_execution_plan.PrintS" +
-      "ituationRequest\032@.apollo.external_treatm" +
-      "ent_execution_plan.PrintSituationRespons" +
-      "e\"\000B\240\001\n(apollo.external_treatment_execut" +
-      "ion_planB(ExternalTreatmentExecutionPlan" +
-      "OuterClassZJgitlab.yzygs.com/physician/i" +
-      "dl/go/apollo/external_treatment_executio" +
-      "n_planb\006proto3"
+      "ternalTreatmentOrderProjectDetail\"\"\n\024Get" +
+      "ExecRecordRequest\022\n\n\002id\030\001 \001(\003\"\226\005\n\025GetExe" +
+      "cRecordResponse\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030" +
+      "\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 " +
+      "\001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 " +
+      "\001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration" +
+      "\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013create_time\030\t " +
+      "\001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001" +
+      "(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechanism_code\030\020" +
+      " \001(\t\022\024\n\014patient_name\030\021 \001(\t\022\014\n\004desc\030\022 \001(\t" +
+      "\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disease\030\023 \001(\t\022" +
+      "\"\n\032dialectical_classification\030\016 \001(\t\022\025\n\rm" +
+      "ain_acupoint\030\024 \001(\t\022\031\n\021matching_acupoint\030" +
+      "\025 \001(\t\022\020\n\010physique\030\026 \001(\t\022\020\n\010syndrome\030\035 \001(" +
+      "\t\022\030\n\020classic_original\030\030 \001(\t\022\014\n\004type\030\031 \001(" +
+      "\003\022\020\n\010pictures\030\032 \001(\t\022\016\n\006remark\030\033 \001(\t\022\032\n\022t" +
+      "herapeutic_method\030\034 \001(\t\022E\n\tacupoints\030\' \003" +
+      "(\01322.apollo.external_treatment_execution" +
+      "_plan.Acupoint\"8\n\010Acupoint\022\025\n\racupoint_c" +
+      "ode\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t2\274\007\n%Ext" +
+      "ernalTreatmentExecutionPlanService\022\205\001\n\006C" +
+      "reate\0227.apollo.external_treatment_execut" +
+      "ion_plan.CreateRequest\032@.apollo.external" +
+      "_treatment_execution_plan.ExternalTreatm" +
+      "entOrder\"\000\022t\n\003Get\0224.apollo.external_trea" +
+      "tment_execution_plan.GetRequest\0325.apollo" +
+      ".external_treatment_execution_plan.Order" +
+      "Detail\"\000\022w\n\004List\0225.apollo.external_treat" +
+      "ment_execution_plan.ListRequest\0326.apollo" +
+      ".external_treatment_execution_plan.ListR" +
+      "esponse\"\000\022\225\001\n\016ListExecRecord\022?.apollo.ex" +
+      "ternal_treatment_execution_plan.ListExec" +
+      "RecordRequest\032@.apollo.external_treatmen" +
+      "t_execution_plan.ListExecRecordResponse\"" +
+      "\000\022W\n\004Exec\0225.apollo.external_treatment_ex" +
+      "ecution_plan.ExecRequest\032\026.google.protob" +
+      "uf.Empty\"\000\022\225\001\n\016PrintSituation\022?.apollo.e" +
+      "xternal_treatment_execution_plan.PrintSi" +
+      "tuationRequest\032@.apollo.external_treatme" +
+      "nt_execution_plan.PrintSituationResponse" +
+      "\"\000\022\222\001\n\rGetExecRecord\022>.apollo.external_t" +
+      "reatment_execution_plan.GetExecRecordReq" +
+      "uest\032?.apollo.external_treatment_executi" +
+      "on_plan.GetExecRecordResponse\"\000B\240\001\n(apol" +
+      "lo.external_treatment_execution_planB(Ex" +
+      "ternalTreatmentExecutionPlanOuterClassZJ" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/external_treatment_execution_planb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17282,6 +24088,24 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_PrintSituationResponse_descriptor,
         new java.lang.String[] { "Projects", });
+    internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_descriptor =
+      getDescriptor().getMessageTypes().get(13);
+    internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_execution_plan_GetExecRecordRequest_descriptor,
+        new java.lang.String[] { "Id", });
+    internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor,
+        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "ClassicOriginal", "Type", "Pictures", "Remark", "TherapeuticMethod", "Acupoints", });
+    internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor =
+      getDescriptor().getMessageTypes().get(15);
+    internal_static_apollo_external_treatment_execution_plan_Acupoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor,
+        new java.lang.String[] { "AcupointCode", "AcupointName", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 

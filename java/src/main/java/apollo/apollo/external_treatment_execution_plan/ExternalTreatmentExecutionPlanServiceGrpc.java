@@ -201,6 +201,37 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     return getPrintSituationMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse> getGetExecRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetExecRecord",
+      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.class,
+      responseType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse> getGetExecRecordMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse> getGetExecRecordMethod;
+    if ((getGetExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getGetExecRecordMethod) == null) {
+      synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
+        if ((getGetExecRecordMethod = ExternalTreatmentExecutionPlanServiceGrpc.getGetExecRecordMethod) == null) {
+          ExternalTreatmentExecutionPlanServiceGrpc.getGetExecRecordMethod = getGetExecRecordMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetExecRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("GetExecRecord"))
+              .build();
+        }
+      }
+    }
+    return getGetExecRecordMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -309,6 +340,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPrintSituationMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取执行详情
+     * </pre>
+     */
+    public void getExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetExecRecordMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -353,6 +394,13 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.PrintSituationRequest,
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.PrintSituationResponse>(
                   this, METHODID_PRINT_SITUATION)))
+          .addMethod(
+            getGetExecRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest,
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse>(
+                  this, METHODID_GET_EXEC_RECORD)))
           .build();
     }
   }
@@ -436,6 +484,17 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPrintSituationMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取执行详情
+     * </pre>
+     */
+    public void getExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetExecRecordMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -510,6 +569,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.PrintSituationResponse printSituation(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.PrintSituationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPrintSituationMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取执行详情
+     * </pre>
+     */
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse getExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetExecRecordMethod(), getCallOptions(), request);
     }
   }
 
@@ -592,6 +661,17 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPrintSituationMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取执行详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse> getExecRecord(
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetExecRecordMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
@@ -600,6 +680,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
   private static final int METHODID_LIST_EXEC_RECORD = 3;
   private static final int METHODID_EXEC = 4;
   private static final int METHODID_PRINT_SITUATION = 5;
+  private static final int METHODID_GET_EXEC_RECORD = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -641,6 +722,10 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
         case METHODID_PRINT_SITUATION:
           serviceImpl.printSituation((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.PrintSituationRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.PrintSituationResponse>) responseObserver);
+          break;
+        case METHODID_GET_EXEC_RECORD:
+          serviceImpl.getExecRecord((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -709,6 +794,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
               .addMethod(getListExecRecordMethod())
               .addMethod(getExecMethod())
               .addMethod(getPrintSituationMethod())
+              .addMethod(getGetExecRecordMethod())
               .build();
         }
       }

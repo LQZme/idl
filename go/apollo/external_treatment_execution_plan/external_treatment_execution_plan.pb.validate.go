@@ -1638,3 +1638,402 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PrintSituationResponseValidationError{}
+
+// Validate checks the field values on GetExecRecordRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetExecRecordRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetExecRecordRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetExecRecordRequestMultiError, or nil if none found.
+func (m *GetExecRecordRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetExecRecordRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	if len(errors) > 0 {
+		return GetExecRecordRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetExecRecordRequestMultiError is an error wrapping multiple validation
+// errors returned by GetExecRecordRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetExecRecordRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetExecRecordRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetExecRecordRequestMultiError) AllErrors() []error { return m }
+
+// GetExecRecordRequestValidationError is the validation error returned by
+// GetExecRecordRequest.Validate if the designated constraints aren't met.
+type GetExecRecordRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetExecRecordRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetExecRecordRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetExecRecordRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetExecRecordRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetExecRecordRequestValidationError) ErrorName() string {
+	return "GetExecRecordRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetExecRecordRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetExecRecordRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetExecRecordRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetExecRecordRequestValidationError{}
+
+// Validate checks the field values on GetExecRecordResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetExecRecordResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetExecRecordResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetExecRecordResponseMultiError, or nil if none found.
+func (m *GetExecRecordResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetExecRecordResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for OrderId
+
+	// no validation rules for PlanCode
+
+	// no validation rules for PlanName
+
+	// no validation rules for TreatmentRoom
+
+	// no validation rules for Doctor
+
+	// no validation rules for Physiotherapist
+
+	// no validation rules for Duration
+
+	// no validation rules for Status
+
+	// no validation rules for CreateTime
+
+	// no validation rules for ExecTime
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PatientName
+
+	// no validation rules for Desc
+
+	// no validation rules for DiseaseCode
+
+	// no validation rules for Disease
+
+	// no validation rules for DialecticalClassification
+
+	// no validation rules for MainAcupoint
+
+	// no validation rules for MatchingAcupoint
+
+	// no validation rules for Physique
+
+	// no validation rules for Syndrome
+
+	// no validation rules for ClassicOriginal
+
+	// no validation rules for Type
+
+	// no validation rules for Pictures
+
+	// no validation rules for Remark
+
+	// no validation rules for TherapeuticMethod
+
+	for idx, item := range m.GetAcupoints() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetExecRecordResponseValidationError{
+						field:  fmt.Sprintf("Acupoints[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetExecRecordResponseValidationError{
+						field:  fmt.Sprintf("Acupoints[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetExecRecordResponseValidationError{
+					field:  fmt.Sprintf("Acupoints[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetExecRecordResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetExecRecordResponseMultiError is an error wrapping multiple validation
+// errors returned by GetExecRecordResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetExecRecordResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetExecRecordResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetExecRecordResponseMultiError) AllErrors() []error { return m }
+
+// GetExecRecordResponseValidationError is the validation error returned by
+// GetExecRecordResponse.Validate if the designated constraints aren't met.
+type GetExecRecordResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetExecRecordResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetExecRecordResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetExecRecordResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetExecRecordResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetExecRecordResponseValidationError) ErrorName() string {
+	return "GetExecRecordResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetExecRecordResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetExecRecordResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetExecRecordResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetExecRecordResponseValidationError{}
+
+// Validate checks the field values on Acupoint with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Acupoint) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Acupoint with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in AcupointMultiError, or nil
+// if none found.
+func (m *Acupoint) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Acupoint) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AcupointCode
+
+	// no validation rules for AcupointName
+
+	if len(errors) > 0 {
+		return AcupointMultiError(errors)
+	}
+
+	return nil
+}
+
+// AcupointMultiError is an error wrapping multiple validation errors returned
+// by Acupoint.ValidateAll() if the designated constraints aren't met.
+type AcupointMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AcupointMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AcupointMultiError) AllErrors() []error { return m }
+
+// AcupointValidationError is the validation error returned by
+// Acupoint.Validate if the designated constraints aren't met.
+type AcupointValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AcupointValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AcupointValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AcupointValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AcupointValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AcupointValidationError) ErrorName() string { return "AcupointValidationError" }
+
+// Error satisfies the builtin error interface
+func (e AcupointValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAcupoint.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AcupointValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AcupointValidationError{}
