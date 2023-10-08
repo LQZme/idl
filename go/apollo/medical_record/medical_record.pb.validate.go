@@ -635,6 +635,12 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for OutpatientId
+
+	// no validation rules for InpatientId
+
+	// no validation rules for OutpatientNo
+
 	// no validation rules for PatientId
 
 	// no validation rules for Name
