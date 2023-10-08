@@ -16445,6 +16445,10 @@
 					"title": "治疗建议",
 					"type": "string"
 				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
 				"visit_time": {
 					"title": "就诊时间",
 					"type": "string"
