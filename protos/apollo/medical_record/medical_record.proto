@@ -92,4 +92,5 @@ message MedicalRecord {
   int64 age = 22; // 年龄
   string create_time = 43; // 创建时间
   string mechanism_code = 44; // 机构code
+  string update_time = 45; // 更新时间
 }

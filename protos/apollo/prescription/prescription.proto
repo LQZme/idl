@@ -78,6 +78,7 @@ message Prescription {
   int64 daily_frequency = 7; // 分几次服用
   string desc = 8; // 处方说明
   string create_time = 9; // 创建时间
+  string update_time = 10; // 更新时间
 }
 
 // 处方收藏表

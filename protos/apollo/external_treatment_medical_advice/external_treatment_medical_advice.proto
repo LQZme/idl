@@ -36,6 +36,7 @@ message ExternalTreatmentMedicalAdvice {
   string medical_advice = 3; // 医嘱事项
   int64 price = 4; // 总价(分)
   string create_time = 5; // 创建时间
+  string update_time = 6; // 更新时间
 }
 
 // 外治项目表
