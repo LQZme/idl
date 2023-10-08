@@ -54,6 +54,12 @@ service ExternalTreatmentExecutionPlanService {
       get: "/v1/external_treatment_execution_plan/all_record"
     };
   };
+  // 获取执行详情
+  rpc GetExecRecord(apollo.external_treatment_execution_plan.GetExecRecordRequest) returns(apollo.external_treatment_execution_plan.GetExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record/{id}"
+    };
+  };
 }
 
 message ListOrderExecRecordRequest {
