@@ -250,10 +250,6 @@
           "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
           "title": "处方和药材信息"
         },
-        "basic": {
-          "$ref": "#/definitions/prescriptionPrescription",
-          "title": "处方基础信息"
-        },
         "create_time": {
           "type": "string",
           "title": "创建时间"
@@ -321,57 +317,6 @@
           "title": "收藏处方列表"
         }
       }
-    },
-    "prescriptionPrescription": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medical_record_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "name": {
-          "type": "string",
-          "title": "处方名称"
-        },
-        "machining_type": {
-          "type": "string",
-          "format": "int64",
-          "title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备"
-        },
-        "dosage_total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总剂数"
-        },
-        "daily_dosage": {
-          "type": "string",
-          "format": "int64",
-          "title": "每日剂数"
-        },
-        "daily_frequency": {
-          "type": "string",
-          "format": "int64",
-          "title": "分几次服用"
-        },
-        "desc": {
-          "type": "string",
-          "title": "处方说明"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        }
-      },
-      "title": "处方表"
     },
     "prescriptionPrescriptionBasicAndDrugInfo": {
       "type": "object",

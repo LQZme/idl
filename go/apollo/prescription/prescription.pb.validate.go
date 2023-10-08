@@ -86,35 +86,6 @@ func (m *CreateUpdateResponse) validate(all bool) error {
 		}
 	}
 
-	if all {
-		switch v := interface{}(m.GetBasic()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, CreateUpdateResponseValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, CreateUpdateResponseValidationError{
-					field:  "Basic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return CreateUpdateResponseValidationError{
-				field:  "Basic",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime

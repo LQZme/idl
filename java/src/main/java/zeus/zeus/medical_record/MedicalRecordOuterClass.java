@@ -4700,24 +4700,24 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
-    java.util.List<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> 
+    java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> 
         getPrescriptionsList();
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
-    apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index);
+    apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getPrescriptions(int index);
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
     int getPrescriptionsCount();
     /**
@@ -4725,18 +4725,18 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
-    java.util.List<? extends apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
+    java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
         getPrescriptionsOrBuilderList();
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
-    apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
+    apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
         int index);
 
     /**
@@ -4744,7 +4744,7 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     boolean hasExternalTreatmentMedicalAdvice();
@@ -4753,18 +4753,18 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice();
+    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse getExternalTreatmentMedicalAdvice();
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      */
-    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
+    apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder();
 
     /**
      * <pre>
@@ -4869,16 +4869,16 @@ public final class MedicalRecordOuterClass {
 
     public static final int PRESCRIPTIONS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_;
+    private java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> prescriptions_;
     /**
      * <pre>
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
+    public java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> getPrescriptionsList() {
       return prescriptions_;
     }
     /**
@@ -4886,10 +4886,10 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
+    public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
         getPrescriptionsOrBuilderList() {
       return prescriptions_;
     }
@@ -4898,7 +4898,7 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
     public int getPrescriptionsCount() {
@@ -4909,10 +4909,10 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
+    public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getPrescriptions(int index) {
       return prescriptions_.get(index);
     }
     /**
@@ -4920,22 +4920,22 @@ public final class MedicalRecordOuterClass {
      * 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
+    public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
         int index) {
       return prescriptions_.get(index);
     }
 
     public static final int EXTERNAL_TREATMENT_MEDICAL_ADVICE_FIELD_NUMBER = 3;
-    private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
+    private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse externalTreatmentMedicalAdvice_;
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return Whether the externalTreatmentMedicalAdvice field is set.
      */
     @java.lang.Override
@@ -4947,23 +4947,23 @@ public final class MedicalRecordOuterClass {
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      * @return The externalTreatmentMedicalAdvice.
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse getExternalTreatmentMedicalAdvice() {
+      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
     /**
      * <pre>
      * 外治方案
      * </pre>
      *
-     * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+     * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
-      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
     }
 
     public static final int PATIENT_FIELD_NUMBER = 4;
@@ -5443,9 +5443,9 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 10
               case 18: {
-                apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo m =
+                apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse m =
                     input.readMessage(
-                        apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.parser(),
+                        apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.parser(),
                         extensionRegistry);
                 if (prescriptionsBuilder_ == null) {
                   ensurePrescriptionsIsMutable();
@@ -5641,26 +5641,26 @@ public final class MedicalRecordOuterClass {
         return medicalRecordBuilder_;
       }
 
-      private java.util.List<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> prescriptions_ =
+      private java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> prescriptions_ =
         java.util.Collections.emptyList();
       private void ensurePrescriptionsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          prescriptions_ = new java.util.ArrayList<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo>(prescriptions_);
+          prescriptions_ = new java.util.ArrayList<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse>(prescriptions_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> prescriptionsBuilder_;
+          apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> prescriptionsBuilder_;
 
       /**
        * <pre>
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public java.util.List<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> getPrescriptionsList() {
+      public java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> getPrescriptionsList() {
         if (prescriptionsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(prescriptions_);
         } else {
@@ -5672,7 +5672,7 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public int getPrescriptionsCount() {
         if (prescriptionsBuilder_ == null) {
@@ -5686,9 +5686,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo getPrescriptions(int index) {
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getPrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);
         } else {
@@ -5700,10 +5700,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
+          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5721,10 +5721,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
+          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.set(index, builderForValue.build());
@@ -5739,9 +5739,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public Builder addPrescriptions(apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
+      public Builder addPrescriptions(apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5759,10 +5759,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo value) {
+          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5780,10 +5780,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
+          apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(builderForValue.build());
@@ -5798,10 +5798,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder builderForValue) {
+          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(index, builderForValue.build());
@@ -5816,10 +5816,10 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addAllPrescriptions(
-          java.lang.Iterable<? extends apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo> values) {
+          java.lang.Iterable<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> values) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -5835,7 +5835,7 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder clearPrescriptions() {
         if (prescriptionsBuilder_ == null) {
@@ -5852,7 +5852,7 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder removePrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
@@ -5869,9 +5869,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder getPrescriptionsBuilder(
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder getPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().getBuilder(index);
       }
@@ -5880,9 +5880,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder getPrescriptionsOrBuilder(
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
           int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);  } else {
@@ -5894,9 +5894,9 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
+      public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
            getPrescriptionsOrBuilderList() {
         if (prescriptionsBuilder_ != null) {
           return prescriptionsBuilder_.getMessageOrBuilderList();
@@ -5909,41 +5909,41 @@ public final class MedicalRecordOuterClass {
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder() {
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder addPrescriptionsBuilder() {
         return getPrescriptionsFieldBuilder().addBuilder(
-            apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
+            apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder addPrescriptionsBuilder(
+      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder addPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().addBuilder(
-            index, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance());
+            index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2;</code>
+       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
        */
-      public java.util.List<apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder> 
+      public java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder> 
            getPrescriptionsBuilderList() {
         return getPrescriptionsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder> 
+          apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
           getPrescriptionsFieldBuilder() {
         if (prescriptionsBuilder_ == null) {
           prescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfoOrBuilder>(
+              apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder>(
                   prescriptions_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -5953,15 +5953,15 @@ public final class MedicalRecordOuterClass {
         return prescriptionsBuilder_;
       }
 
-      private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail externalTreatmentMedicalAdvice_;
+      private apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse externalTreatmentMedicalAdvice_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder> externalTreatmentMedicalAdviceBuilder_;
+          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder> externalTreatmentMedicalAdviceBuilder_;
       /**
        * <pre>
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        * @return Whether the externalTreatmentMedicalAdvice field is set.
        */
       public boolean hasExternalTreatmentMedicalAdvice() {
@@ -5972,12 +5972,12 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        * @return The externalTreatmentMedicalAdvice.
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail getExternalTreatmentMedicalAdvice() {
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse getExternalTreatmentMedicalAdvice() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
-          return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+          return externalTreatmentMedicalAdvice_ == null ? apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         } else {
           return externalTreatmentMedicalAdviceBuilder_.getMessage();
         }
@@ -5987,9 +5987,9 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public Builder setExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail value) {
+      public Builder setExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6007,10 +6007,10 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
       public Builder setExternalTreatmentMedicalAdvice(
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder builderForValue) {
+          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder builderForValue) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdvice_ = builderForValue.build();
         } else {
@@ -6025,13 +6025,13 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public Builder mergeExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail value) {
+      public Builder mergeExternalTreatmentMedicalAdvice(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse value) {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
             externalTreatmentMedicalAdvice_ != null &&
-            externalTreatmentMedicalAdvice_ != apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()) {
+            externalTreatmentMedicalAdvice_ != apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance()) {
             getExternalTreatmentMedicalAdviceBuilder().mergeFrom(value);
           } else {
             externalTreatmentMedicalAdvice_ = value;
@@ -6048,7 +6048,7 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
       public Builder clearExternalTreatmentMedicalAdvice() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -6065,9 +6065,9 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder getExternalTreatmentMedicalAdviceBuilder() {
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder getExternalTreatmentMedicalAdviceBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
         return getExternalTreatmentMedicalAdviceFieldBuilder().getBuilder();
@@ -6077,14 +6077,14 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
-      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder getExternalTreatmentMedicalAdviceOrBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ != null) {
           return externalTreatmentMedicalAdviceBuilder_.getMessageOrBuilder();
         } else {
           return externalTreatmentMedicalAdvice_ == null ?
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance() : externalTreatmentMedicalAdvice_;
+              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance() : externalTreatmentMedicalAdvice_;
         }
       }
       /**
@@ -6092,14 +6092,14 @@ public final class MedicalRecordOuterClass {
        * 外治方案
        * </pre>
        *
-       * <code>.apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3;</code>
+       * <code>.apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder> 
+          apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder> 
           getExternalTreatmentMedicalAdviceFieldBuilder() {
         if (externalTreatmentMedicalAdviceBuilder_ == null) {
           externalTreatmentMedicalAdviceBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetail.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.ExternalTreatmentMedicalAdviceDetailOrBuilder>(
+              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponse.Builder, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.CreateUpdateResponseOrBuilder>(
                   getExternalTreatmentMedicalAdvice(),
                   getParentForChildren(),
                   isClean());
@@ -6382,37 +6382,37 @@ public final class MedicalRecordOuterClass {
       "edical_advice\030\004 \001(\0132N.apollo.external_tr" +
       "eatment_medical_advice.ExternalTreatment" +
       "MedicalAdviceDetail\022(\n\007patient\030\005 \001(\0132\027.a" +
-      "pollo.patient.Patient\"\312\002\n\033UpdateMedicalR" +
+      "pollo.patient.Patient\"\262\002\n\033UpdateMedicalR" +
       "ecordResponse\022<\n\016medical_record\030\001 \001(\0132$." +
-      "apollo.medical_record.MedicalRecord\022H\n\rp" +
-      "rescriptions\030\002 \003(\01321.apollo.prescription" +
-      ".PrescriptionBasicAndDrugInfo\022y\n!externa" +
-      "l_treatment_medical_advice\030\003 \001(\0132N.apoll" +
-      "o.external_treatment_medical_advice.Exte" +
-      "rnalTreatmentMedicalAdviceDetail\022(\n\007pati" +
-      "ent\030\004 \001(\0132\027.apollo.patient.Patient2\372\005\n\024M" +
-      "edicalRecordService\022\213\001\n\023CreateMedicalRec" +
-      "ord\022/.zeus.medical_record.CreateMedicalR" +
-      "ecordRequest\032$.apollo.medical_record.Med" +
-      "icalRecord\"\035\202\323\344\223\002\027\"\022/v1/medical_record:\001" +
-      "*\022\233\001\n\024GetMedicalRecordList\0222.apollo.medi" +
-      "cal_record.GetMedicalRecordListRequest\0323" +
-      ".apollo.medical_record.GetMedicalRecordL" +
-      "istResponse\"\032\202\323\344\223\002\024\022\022/v1/medical_record\022" +
-      "\234\001\n\023UpdateMedicalRecord\022/.zeus.medical_r" +
-      "ecord.UpdateMedicalRecordRequest\0320.zeus." +
-      "medical_record.UpdateMedicalRecordRespon" +
-      "se\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{id}:\001*\022\201" +
-      "\001\n\023DeleteMedicalRecord\0221.apollo.medical_" +
-      "record.DeleteMedicalRecordRequest\032\026.goog" +
-      "le.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_r" +
-      "ecord/{id}\022\222\001\n\020GetMedicalRecord\022..apollo" +
-      ".medical_record.GetMedicalRecordRequest\032" +
-      "-.zeus.medical_record.GetMedicalRecordRe" +
-      "sponse\"\037\202\323\344\223\002\031\022\027/v1/medical_record/{id}B" +
-      "e\n\023zeus.medical_recordB\027MedicalRecordOut" +
-      "erClassZ5gitlab.yzygs.com/physician/idl/" +
-      "go/zeus/medical_recordb\006proto3"
+      "apollo.medical_record.MedicalRecord\022@\n\rp" +
+      "rescriptions\030\002 \003(\0132).apollo.prescription" +
+      ".CreateUpdateResponse\022i\n!external_treatm" +
+      "ent_medical_advice\030\003 \001(\0132>.apollo.extern" +
+      "al_treatment_medical_advice.CreateUpdate" +
+      "Response\022(\n\007patient\030\004 \001(\0132\027.apollo.patie" +
+      "nt.Patient2\372\005\n\024MedicalRecordService\022\213\001\n\023" +
+      "CreateMedicalRecord\022/.zeus.medical_recor" +
+      "d.CreateMedicalRecordRequest\032$.apollo.me" +
+      "dical_record.MedicalRecord\"\035\202\323\344\223\002\027\"\022/v1/" +
+      "medical_record:\001*\022\233\001\n\024GetMedicalRecordLi" +
+      "st\0222.apollo.medical_record.GetMedicalRec" +
+      "ordListRequest\0323.apollo.medical_record.G" +
+      "etMedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/v1" +
+      "/medical_record\022\234\001\n\023UpdateMedicalRecord\022" +
+      "/.zeus.medical_record.UpdateMedicalRecor" +
+      "dRequest\0320.zeus.medical_record.UpdateMed" +
+      "icalRecordResponse\"\"\202\323\344\223\002\034\032\027/v1/medical_" +
+      "record/{id}:\001*\022\201\001\n\023DeleteMedicalRecord\0221" +
+      ".apollo.medical_record.DeleteMedicalReco" +
+      "rdRequest\032\026.google.protobuf.Empty\"\037\202\323\344\223\002" +
+      "\031*\027/v1/medical_record/{id}\022\222\001\n\020GetMedica" +
+      "lRecord\022..apollo.medical_record.GetMedic" +
+      "alRecordRequest\032-.zeus.medical_record.Ge" +
+      "tMedicalRecordResponse\"\037\202\323\344\223\002\031\022\027/v1/medi" +
+      "cal_record/{id}Be\n\023zeus.medical_recordB\027" +
+      "MedicalRecordOuterClassZ5gitlab.yzygs.co" +
+      "m/physician/idl/go/zeus/medical_recordb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -4883,6 +4883,23 @@
 		}
 	},
 	"definitions": {
+		"apolloexternal_treatment_medical_adviceCreateUpdateResponse": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"detail": {
+					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+					"title": "外治医嘱详情信息"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloexternal_treatment_planCreatePlanAllocationRequest": {
 			"properties": {
 				"items": {
@@ -4891,6 +4908,23 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apolloprescriptionCreateUpdateResponse": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"detail": {
+					"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+					"title": "处方和药材信息"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -16663,7 +16697,7 @@
 		"medical_recordUpdateMedicalRecordResponse": {
 			"properties": {
 				"external_treatment_medical_advice": {
-					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+					"$ref": "#/definitions/apolloexternal_treatment_medical_adviceCreateUpdateResponse",
 					"title": "外治方案"
 				},
 				"medical_record": {
@@ -16676,7 +16710,7 @@
 				},
 				"prescriptions": {
 					"items": {
-						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+						"$ref": "#/definitions/apolloprescriptionCreateUpdateResponse",
 						"type": "object"
 					},
 					"title": "处理后的处方列表(展示用)",
@@ -16968,10 +17002,6 @@
 		},
 		"prescriptionCreateUpdateResponse": {
 			"properties": {
-				"basic": {
-					"$ref": "#/definitions/prescriptionPrescription",
-					"title": "处方基础信息"
-				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"

@@ -47,33 +47,6 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 处方基础信息
-     * </pre>
-     *
-     * <code>.apollo.prescription.Prescription basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    boolean hasBasic();
-    /**
-     * <pre>
-     * 处方基础信息
-     * </pre>
-     *
-     * <code>.apollo.prescription.Prescription basic = 2;</code>
-     * @return The basic.
-     */
-    apollo.prescription.PrescriptionOuterClass.Prescription getBasic();
-    /**
-     * <pre>
-     * 处方基础信息
-     * </pre>
-     *
-     * <code>.apollo.prescription.Prescription basic = 2;</code>
-     */
-    apollo.prescription.PrescriptionOuterClass.PrescriptionOrBuilder getBasicOrBuilder();
-
-    /**
-     * <pre>
      * 创建时间
      * </pre>
      *
@@ -187,44 +160,6 @@ public final class PrescriptionOuterClass {
       return detail_ == null ? apollo.prescription.PrescriptionOuterClass.PrescriptionBasicAndDrugInfo.getDefaultInstance() : detail_;
     }
 
-    public static final int BASIC_FIELD_NUMBER = 2;
-    private apollo.prescription.PrescriptionOuterClass.Prescription basic_;
-    /**
-     * <pre>
-     * 处方基础信息
-     * </pre>
-     *
-     * <code>.apollo.prescription.Prescription basic = 2;</code>
-     * @return Whether the basic field is set.
-     */
-    @java.lang.Override
-    public boolean hasBasic() {
-      return basic_ != null;
-    }
-    /**
-     * <pre>
-     * 处方基础信息
-     * </pre>
-     *
-     * <code>.apollo.prescription.Prescription basic = 2;</code>
-     * @return The basic.
-     */
-    @java.lang.Override
-    public apollo.prescription.PrescriptionOuterClass.Prescription getBasic() {
-      return basic_ == null ? apollo.prescription.PrescriptionOuterClass.Prescription.getDefaultInstance() : basic_;
-    }
-    /**
-     * <pre>
-     * 处方基础信息
-     * </pre>
-     *
-     * <code>.apollo.prescription.Prescription basic = 2;</code>
-     */
-    @java.lang.Override
-    public apollo.prescription.PrescriptionOuterClass.PrescriptionOrBuilder getBasicOrBuilder() {
-      return basic_ == null ? apollo.prescription.PrescriptionOuterClass.Prescription.getDefaultInstance() : basic_;
-    }
-
     public static final int CREATE_TIME_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
@@ -336,9 +271,6 @@ public final class PrescriptionOuterClass {
       if (detail_ != null) {
         output.writeMessage(1, getDetail());
       }
-      if (basic_ != null) {
-        output.writeMessage(2, getBasic());
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, createTime_);
       }
@@ -357,10 +289,6 @@ public final class PrescriptionOuterClass {
       if (detail_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getDetail());
-      }
-      if (basic_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBasic());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, createTime_);
@@ -388,11 +316,6 @@ public final class PrescriptionOuterClass {
         if (!getDetail()
             .equals(other.getDetail())) return false;
       }
-      if (hasBasic() != other.hasBasic()) return false;
-      if (hasBasic()) {
-        if (!getBasic()
-            .equals(other.getBasic())) return false;
-      }
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
@@ -411,10 +334,6 @@ public final class PrescriptionOuterClass {
       if (hasDetail()) {
         hash = (37 * hash) + DETAIL_FIELD_NUMBER;
         hash = (53 * hash) + getDetail().hashCode();
-      }
-      if (hasBasic()) {
-        hash = (37 * hash) + BASIC_FIELD_NUMBER;
-        hash = (53 * hash) + getBasic().hashCode();
       }
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
@@ -556,11 +475,6 @@ public final class PrescriptionOuterClass {
           detailBuilder_.dispose();
           detailBuilder_ = null;
         }
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
         createTime_ = "";
         updateTime_ = "";
         return this;
@@ -602,14 +516,9 @@ public final class PrescriptionOuterClass {
               : detailBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.basic_ = basicBuilder_ == null
-              ? basic_
-              : basicBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.createTime_ = createTime_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -661,17 +570,14 @@ public final class PrescriptionOuterClass {
         if (other.hasDetail()) {
           mergeDetail(other.getDetail());
         }
-        if (other.hasBasic()) {
-          mergeBasic(other.getBasic());
-        }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -707,21 +613,14 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                input.readMessage(
-                    getBasicFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
               case 26: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 26
               case 34: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 34
               default: {
@@ -896,161 +795,6 @@ public final class PrescriptionOuterClass {
         return detailBuilder_;
       }
 
-      private apollo.prescription.PrescriptionOuterClass.Prescription basic_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.prescription.PrescriptionOuterClass.Prescription, apollo.prescription.PrescriptionOuterClass.Prescription.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionOrBuilder> basicBuilder_;
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       * @return Whether the basic field is set.
-       */
-      public boolean hasBasic() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       * @return The basic.
-       */
-      public apollo.prescription.PrescriptionOuterClass.Prescription getBasic() {
-        if (basicBuilder_ == null) {
-          return basic_ == null ? apollo.prescription.PrescriptionOuterClass.Prescription.getDefaultInstance() : basic_;
-        } else {
-          return basicBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       */
-      public Builder setBasic(apollo.prescription.PrescriptionOuterClass.Prescription value) {
-        if (basicBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          basic_ = value;
-        } else {
-          basicBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       */
-      public Builder setBasic(
-          apollo.prescription.PrescriptionOuterClass.Prescription.Builder builderForValue) {
-        if (basicBuilder_ == null) {
-          basic_ = builderForValue.build();
-        } else {
-          basicBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       */
-      public Builder mergeBasic(apollo.prescription.PrescriptionOuterClass.Prescription value) {
-        if (basicBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            basic_ != null &&
-            basic_ != apollo.prescription.PrescriptionOuterClass.Prescription.getDefaultInstance()) {
-            getBasicBuilder().mergeFrom(value);
-          } else {
-            basic_ = value;
-          }
-        } else {
-          basicBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       */
-      public Builder clearBasic() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        basic_ = null;
-        if (basicBuilder_ != null) {
-          basicBuilder_.dispose();
-          basicBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       */
-      public apollo.prescription.PrescriptionOuterClass.Prescription.Builder getBasicBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return getBasicFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       */
-      public apollo.prescription.PrescriptionOuterClass.PrescriptionOrBuilder getBasicOrBuilder() {
-        if (basicBuilder_ != null) {
-          return basicBuilder_.getMessageOrBuilder();
-        } else {
-          return basic_ == null ?
-              apollo.prescription.PrescriptionOuterClass.Prescription.getDefaultInstance() : basic_;
-        }
-      }
-      /**
-       * <pre>
-       * 处方基础信息
-       * </pre>
-       *
-       * <code>.apollo.prescription.Prescription basic = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.prescription.PrescriptionOuterClass.Prescription, apollo.prescription.PrescriptionOuterClass.Prescription.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionOrBuilder> 
-          getBasicFieldBuilder() {
-        if (basicBuilder_ == null) {
-          basicBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.prescription.PrescriptionOuterClass.Prescription, apollo.prescription.PrescriptionOuterClass.Prescription.Builder, apollo.prescription.PrescriptionOuterClass.PrescriptionOrBuilder>(
-                  getBasic(),
-                  getParentForChildren(),
-                  isClean());
-          basic_ = null;
-        }
-        return basicBuilder_;
-      }
-
       private java.lang.Object createTime_ = "";
       /**
        * <pre>
@@ -1106,7 +850,7 @@ public final class PrescriptionOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1120,7 +864,7 @@ public final class PrescriptionOuterClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -1138,7 +882,7 @@ public final class PrescriptionOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1198,7 +942,7 @@ public final class PrescriptionOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1212,7 +956,7 @@ public final class PrescriptionOuterClass {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -1230,7 +974,7 @@ public final class PrescriptionOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -16825,74 +16569,73 @@ public final class PrescriptionOuterClass {
     java.lang.String[] descriptorData = {
       "\n&apollo/prescription/prescription.proto" +
       "\022\023apollo.prescription\032\033google/protobuf/e" +
-      "mpty.proto\"\265\001\n\024CreateUpdateResponse\022A\n\006d" +
+      "mpty.proto\"\203\001\n\024CreateUpdateResponse\022A\n\006d" +
       "etail\030\001 \001(\01321.apollo.prescription.Prescr" +
-      "iptionBasicAndDrugInfo\0220\n\005basic\030\002 \001(\0132!." +
-      "apollo.prescription.Prescription\022\023\n\013crea" +
-      "te_time\030\003 \001(\t\022\023\n\013update_time\030\004 \001(\t\"\371\001\n\034P" +
-      "rescriptionBasicAndDrugInfo\022\n\n\002id\030\n \001(\003\022" +
-      "\031\n\021medical_record_id\030\001 \001(\003\022\031\n\021prescripti" +
-      "on_name\030\002 \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n" +
-      "\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(" +
-      "\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t" +
-      "\022,\n\005drugs\030\t \003(\0132\035.apollo.prescription.Dr" +
-      "ugInfo\"\305\001\n\010DrugInfo\022\n\n\002id\030\001 \001(\003\022\027\n\017presc" +
-      "ription_id\030\010 \001(\003\022\023\n\013his_drug_id\030\002 \001(\t\022\025\n" +
-      "\rhis_drug_name\030\003 \001(\t\022\026\n\016center_drug_id\030\006" +
-      " \001(\t\022\030\n\020center_drug_name\030\007 \001(\t\022\014\n\004unit\030\004" +
-      " \001(\t\022\020\n\010quantity\030\005 \001(\003\022\026\n\016machining_type" +
-      "\030\t \001(\003\"3\n\026GetPrescriptionRequest\022\031\n\021medi" +
-      "cal_record_id\030\001 \001(\003\"v\n\027GetPrescriptionRe" +
-      "sponse\022\031\n\021medical_record_id\030\001 \001(\003\022@\n\005ite" +
-      "ms\030\002 \003(\01321.apollo.prescription.Prescript" +
-      "ionBasicAndDrugInfo\"\'\n\031DeletePrescriptio" +
-      "nRequest\022\n\n\002id\030\001 \001(\003\"p\n\004Herb\022\n\n\002id\030\005 \001(\003" +
-      "\022\026\n\016center_drug_id\030\001 \001(\t\022\030\n\020center_drug_" +
-      "name\030\002 \001(\t\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\rhis_d" +
-      "rug_name\030\004 \001(\t\"\330\001\n\014Prescription\022\n\n\002id\030\001 " +
-      "\001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003" +
-      " \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_t" +
-      "otal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017dail" +
-      "y_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\023\n\013creat" +
-      "e_time\030\t \001(\t\022\023\n\013update_time\030\n \001(\t\"\325\001\n\023Pr" +
-      "escriptionCollect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_" +
-      "id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type" +
-      "\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_do" +
-      "sage\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004d" +
-      "esc\030\010 \001(\t\022\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_t" +
-      "ime\030\n \001(\t\"\326\001\n\032CollectPrescriptionRequest" +
-      "\022\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016mac" +
-      "hining_type\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022" +
-      "\024\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_frequency" +
-      "\030\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.ap" +
-      "ollo.prescription.DrugInfo\"4\n\037GetCollect" +
-      "edPrescriptionRequest\022\021\n\tdoctor_id\030\001 \001(\t" +
-      "\"a\n GetCollectedPrescriptionResponse\022=\n\005" +
-      "items\030\001 \003(\0132..apollo.prescription.Collec" +
-      "tedPrescriptionInfo\"\352\001\n\031CollectedPrescri" +
-      "ptionInfo\022\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001" +
-      "(\t\022\026\n\016machining_type\030\003 \001(\003\022\024\n\014dosage_tot" +
-      "al\030\004 \001(\003\022\024\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_" +
-      "frequency\030\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010" +
-      " \003(\0132\035.apollo.prescription.DrugInfo\022\023\n\013c" +
-      "reate_time\030\n \001(\t2\317\004\n\023PrescriptionService" +
-      "\022z\n\030CreateUpdatePrescription\0221.apollo.pr" +
-      "escription.PrescriptionBasicAndDrugInfo\032" +
-      ").apollo.prescription.CreateUpdateRespon" +
-      "se\"\000\022n\n\017GetPrescription\022+.apollo.prescri" +
-      "ption.GetPrescriptionRequest\032,.apollo.pr" +
-      "escription.GetPrescriptionResponse\"\000\022^\n\022" +
-      "DeletePrescription\022..apollo.prescription" +
-      ".DeletePrescriptionRequest\032\026.google.prot" +
-      "obuf.Empty\"\000\022`\n\023CollectPrescription\022/.ap" +
-      "ollo.prescription.CollectPrescriptionReq" +
-      "uest\032\026.google.protobuf.Empty\"\000\022\211\001\n\030GetCo" +
-      "llectedPrescription\0224.apollo.prescriptio" +
-      "n.GetCollectedPrescriptionRequest\0325.apol" +
-      "lo.prescription.GetCollectedPrescription" +
-      "Response\"\000Bd\n\023apollo.prescriptionB\026Presc" +
-      "riptionOuterClassZ5gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/prescriptionb\006proto3"
+      "iptionBasicAndDrugInfo\022\023\n\013create_time\030\003 " +
+      "\001(\t\022\023\n\013update_time\030\004 \001(\t\"\371\001\n\034Prescriptio" +
+      "nBasicAndDrugInfo\022\n\n\002id\030\n \001(\003\022\031\n\021medical" +
+      "_record_id\030\001 \001(\003\022\031\n\021prescription_name\030\002 " +
+      "\001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_to" +
+      "tal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily" +
+      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022,\n\005drugs\030" +
+      "\t \003(\0132\035.apollo.prescription.DrugInfo\"\305\001\n" +
+      "\010DrugInfo\022\n\n\002id\030\001 \001(\003\022\027\n\017prescription_id" +
+      "\030\010 \001(\003\022\023\n\013his_drug_id\030\002 \001(\t\022\025\n\rhis_drug_" +
+      "name\030\003 \001(\t\022\026\n\016center_drug_id\030\006 \001(\t\022\030\n\020ce" +
+      "nter_drug_name\030\007 \001(\t\022\014\n\004unit\030\004 \001(\t\022\020\n\010qu" +
+      "antity\030\005 \001(\003\022\026\n\016machining_type\030\t \001(\003\"3\n\026" +
+      "GetPrescriptionRequest\022\031\n\021medical_record" +
+      "_id\030\001 \001(\003\"v\n\027GetPrescriptionResponse\022\031\n\021" +
+      "medical_record_id\030\001 \001(\003\022@\n\005items\030\002 \003(\01321" +
+      ".apollo.prescription.PrescriptionBasicAn" +
+      "dDrugInfo\"\'\n\031DeletePrescriptionRequest\022\n" +
+      "\n\002id\030\001 \001(\003\"p\n\004Herb\022\n\n\002id\030\005 \001(\003\022\026\n\016center" +
+      "_drug_id\030\001 \001(\t\022\030\n\020center_drug_name\030\002 \001(\t" +
+      "\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\rhis_drug_name\030\004" +
+      " \001(\t\"\330\001\n\014Prescription\022\n\n\002id\030\001 \001(\003\022\031\n\021med" +
+      "ical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016ma" +
+      "chining_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003" +
+      "\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequenc" +
+      "y\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\023\n\013create_time\030\t \001" +
+      "(\t\022\023\n\013update_time\030\n \001(\t\"\325\001\n\023Prescription" +
+      "Collect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014" +
+      "dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003" +
+      "\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022" +
+      "\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\"" +
+      "\326\001\n\032CollectPrescriptionRequest\022\021\n\tdoctor" +
+      "_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016machining_typ" +
+      "e\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_d" +
+      "osage\030\005 \001(\003\022\027\n\017daily_frequency\030\006 \001(\003\022\014\n\004" +
+      "desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apollo.presc" +
+      "ription.DrugInfo\"4\n\037GetCollectedPrescrip" +
+      "tionRequest\022\021\n\tdoctor_id\030\001 \001(\t\"a\n GetCol" +
+      "lectedPrescriptionResponse\022=\n\005items\030\001 \003(" +
+      "\0132..apollo.prescription.CollectedPrescri" +
+      "ptionInfo\"\352\001\n\031CollectedPrescriptionInfo\022" +
+      "\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016mach" +
+      "ining_type\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024" +
+      "\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_frequency\030" +
+      "\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apo" +
+      "llo.prescription.DrugInfo\022\023\n\013create_time" +
+      "\030\n \001(\t2\317\004\n\023PrescriptionService\022z\n\030Create" +
+      "UpdatePrescription\0221.apollo.prescription" +
+      ".PrescriptionBasicAndDrugInfo\032).apollo.p" +
+      "rescription.CreateUpdateResponse\"\000\022n\n\017Ge" +
+      "tPrescription\022+.apollo.prescription.GetP" +
+      "rescriptionRequest\032,.apollo.prescription" +
+      ".GetPrescriptionResponse\"\000\022^\n\022DeletePres" +
+      "cription\022..apollo.prescription.DeletePre" +
+      "scriptionRequest\032\026.google.protobuf.Empty" +
+      "\"\000\022`\n\023CollectPrescription\022/.apollo.presc" +
+      "ription.CollectPrescriptionRequest\032\026.goo" +
+      "gle.protobuf.Empty\"\000\022\211\001\n\030GetCollectedPre" +
+      "scription\0224.apollo.prescription.GetColle" +
+      "ctedPrescriptionRequest\0325.apollo.prescri" +
+      "ption.GetCollectedPrescriptionResponse\"\000" +
+      "Bd\n\023apollo.prescriptionB\026PrescriptionOut" +
+      "erClassZ5gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16904,7 +16647,7 @@ public final class PrescriptionOuterClass {
     internal_static_apollo_prescription_CreateUpdateResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_CreateUpdateResponse_descriptor,
-        new java.lang.String[] { "Detail", "Basic", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Detail", "CreateTime", "UpdateTime", });
     internal_static_apollo_prescription_PrescriptionBasicAndDrugInfo_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_prescription_PrescriptionBasicAndDrugInfo_fieldAccessorTable = new
