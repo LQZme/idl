@@ -9,7 +9,7 @@ import "google/protobuf/empty.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(PrescriptionBasicAndDrugInfo) {};
+  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(CreateUpdateResponse) {};
   // 获取病历下的处方列表
   rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {};
   // 删除处方
@@ -20,11 +20,19 @@ service PrescriptionService {
   rpc GetCollectedPrescription(GetCollectedPrescriptionRequest) returns(GetCollectedPrescriptionResponse) {};
 }
 
+
+message CreateUpdateResponse {
+  PrescriptionBasicAndDrugInfo detail = 1; // 处方和药材信息
+  Prescription basic = 2; // 处方基础信息
+  string create_time = 3; // 创建时间
+  string update_time = 4; // 更新时间
+}
+
 message PrescriptionBasicAndDrugInfo {
   int64 id = 10;
   int64 medical_record_id = 1; // 病历id
   string prescription_name = 2; // 处方名称
-  int64 machining_type = 4; // 加工类型, 1无 2代煎 3打粉
+  int64 machining_type = 4; // 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
   int64 dosage_total = 5; // 总剂数
   int64 daily_dosage = 6; // 每日剂数
   int64 daily_frequency = 7; // 分几次服用

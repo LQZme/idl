@@ -9,11 +9,17 @@ import "google/protobuf/empty.proto";
 
 service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
-  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(ExternalTreatmentMedicalAdviceDetail) {};
+  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(CreateUpdateResponse) {};
   // 删除外治方案
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
   // 获取外治方案
   rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {};
+}
+
+message CreateUpdateResponse {
+  ExternalTreatmentMedicalAdviceDetail detail = 1; // 外治医嘱详情信息
+  string create_time = 2; // 创建时间
+  string update_time = 3; // 更新时间
 }
 
 message ExternalTreatmentMedicalAdviceDetail {

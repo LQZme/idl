@@ -11,7 +11,7 @@ import "apollo/prescription/prescription.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdatePrescription(apollo.prescription.PrescriptionBasicAndDrugInfo) returns(apollo.prescription.PrescriptionBasicAndDrugInfo) {
+  rpc CreateUpdatePrescription(apollo.prescription.PrescriptionBasicAndDrugInfo) returns(apollo.prescription.CreateUpdateResponse) {
     option (google.api.http) = {
       post: "/v1/prescription"
       body: "*"
