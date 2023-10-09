@@ -33,7 +33,7 @@ type ClinicCheckQueryDtoRequest struct {
 	CheckId *string `protobuf:"bytes,2,opt,name=checkId,proto3,oneof" json:"checkId,omitempty"`
 	// 患者id
 	PatientId *int64 `protobuf:"varint,3,opt,name=patientId,proto3,oneof" json:"patientId,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,4,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
 	// 机构code
 	ClinicCode *string `protobuf:"bytes,5,opt,name=clinicCode,proto3,oneof" json:"clinicCode,omitempty"`
@@ -165,7 +165,7 @@ type DeviceCheckQueryDtoRequest struct {
 	Phone *string `protobuf:"bytes,3,opt,name=phone,proto3,oneof" json:"phone,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int64 `protobuf:"varint,4,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,5,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
 	// 开始时间  2023-09-11 15:33
 	StartTime *string `protobuf:"bytes,6,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
@@ -642,7 +642,7 @@ type CheckRecordVo struct {
 	Project int64 `protobuf:"varint,11,opt,name=project,proto3" json:"project,omitempty"`
 	// 检查项目名称 1.全身红外检查 2.头面红外检查
 	ProjectName string `protobuf:"bytes,12,opt,name=projectName,proto3" json:"projectName,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus int64 `protobuf:"varint,13,opt,name=checkStatus,proto3" json:"checkStatus,omitempty"`
 	// 申请时间
 	ApplicationTime string `protobuf:"bytes,14,opt,name=applicationTime,proto3" json:"applicationTime,omitempty"`
@@ -891,7 +891,7 @@ type CheckRecord struct {
 	CheckType *int64 `protobuf:"varint,10,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
 	// 检查项目 1.全身红外检查 2.头面红外检查
 	Project *int64 `protobuf:"varint,11,opt,name=project,proto3,oneof" json:"project,omitempty"`
-	// 检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,12,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
 }
 
@@ -1255,7 +1255,7 @@ type CheckIdStatusRequest struct {
 
 	// 检查id
 	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty"`
-	// 检查状态
+	// 检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus int64 `protobuf:"varint,2,opt,name=checkStatus,proto3" json:"checkStatus,omitempty"`
 }
 
