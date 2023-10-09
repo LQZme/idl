@@ -1,0 +1,303 @@
+package apollo.qibo_consultation;
+
+import static io.grpc.MethodDescriptor.generateFullMethodName;
+
+/**
+ * <pre>
+ * 岐伯问诊服务
+ * </pre>
+ */
+@javax.annotation.Generated(
+    value = "by gRPC proto compiler (version 1.50.1)",
+    comments = "Source: apollo/qibo_consultation/qibo_consultation.proto")
+@io.grpc.stub.annotations.GrpcGenerated
+public final class QiboConsultationServiceGrpc {
+
+  private QiboConsultationServiceGrpc() {}
+
+  public static final String SERVICE_NAME = "apollo.qibo_consultation.QiboConsultationService";
+
+  // Static method descriptors that strictly reflect the proto.
+  private static volatile io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest,
+      apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse> getConsultationMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Consultation",
+      requestType = apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest.class,
+      responseType = apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest,
+      apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse> getConsultationMethod() {
+    io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest, apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse> getConsultationMethod;
+    if ((getConsultationMethod = QiboConsultationServiceGrpc.getConsultationMethod) == null) {
+      synchronized (QiboConsultationServiceGrpc.class) {
+        if ((getConsultationMethod = QiboConsultationServiceGrpc.getConsultationMethod) == null) {
+          QiboConsultationServiceGrpc.getConsultationMethod = getConsultationMethod =
+              io.grpc.MethodDescriptor.<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest, apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Consultation"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new QiboConsultationServiceMethodDescriptorSupplier("Consultation"))
+              .build();
+        }
+      }
+    }
+    return getConsultationMethod;
+  }
+
+  /**
+   * Creates a new async stub that supports all call types for the service
+   */
+  public static QiboConsultationServiceStub newStub(io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<QiboConsultationServiceStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<QiboConsultationServiceStub>() {
+        @java.lang.Override
+        public QiboConsultationServiceStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new QiboConsultationServiceStub(channel, callOptions);
+        }
+      };
+    return QiboConsultationServiceStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new blocking-style stub that supports unary and streaming output calls on the service
+   */
+  public static QiboConsultationServiceBlockingStub newBlockingStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<QiboConsultationServiceBlockingStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<QiboConsultationServiceBlockingStub>() {
+        @java.lang.Override
+        public QiboConsultationServiceBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new QiboConsultationServiceBlockingStub(channel, callOptions);
+        }
+      };
+    return QiboConsultationServiceBlockingStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new ListenableFuture-style stub that supports unary calls on the service
+   */
+  public static QiboConsultationServiceFutureStub newFutureStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<QiboConsultationServiceFutureStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<QiboConsultationServiceFutureStub>() {
+        @java.lang.Override
+        public QiboConsultationServiceFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new QiboConsultationServiceFutureStub(channel, callOptions);
+        }
+      };
+    return QiboConsultationServiceFutureStub.newStub(factory, channel);
+  }
+
+  /**
+   * <pre>
+   * 岐伯问诊服务
+   * </pre>
+   */
+  public static abstract class QiboConsultationServiceImplBase implements io.grpc.BindableService {
+
+    /**
+     * <pre>
+     * 问诊
+     * </pre>
+     */
+    public void consultation(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getConsultationMethod(), responseObserver);
+    }
+
+    @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
+      return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+          .addMethod(
+            getConsultationMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest,
+                apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse>(
+                  this, METHODID_CONSULTATION)))
+          .build();
+    }
+  }
+
+  /**
+   * <pre>
+   * 岐伯问诊服务
+   * </pre>
+   */
+  public static final class QiboConsultationServiceStub extends io.grpc.stub.AbstractAsyncStub<QiboConsultationServiceStub> {
+    private QiboConsultationServiceStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected QiboConsultationServiceStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new QiboConsultationServiceStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 问诊
+     * </pre>
+     */
+    public void consultation(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getConsultationMethod(), getCallOptions()), request, responseObserver);
+    }
+  }
+
+  /**
+   * <pre>
+   * 岐伯问诊服务
+   * </pre>
+   */
+  public static final class QiboConsultationServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<QiboConsultationServiceBlockingStub> {
+    private QiboConsultationServiceBlockingStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected QiboConsultationServiceBlockingStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new QiboConsultationServiceBlockingStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 问诊
+     * </pre>
+     */
+    public apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse consultation(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getConsultationMethod(), getCallOptions(), request);
+    }
+  }
+
+  /**
+   * <pre>
+   * 岐伯问诊服务
+   * </pre>
+   */
+  public static final class QiboConsultationServiceFutureStub extends io.grpc.stub.AbstractFutureStub<QiboConsultationServiceFutureStub> {
+    private QiboConsultationServiceFutureStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected QiboConsultationServiceFutureStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new QiboConsultationServiceFutureStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 问诊
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse> consultation(
+        apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getConsultationMethod(), getCallOptions()), request);
+    }
+  }
+
+  private static final int METHODID_CONSULTATION = 0;
+
+  private static final class MethodHandlers<Req, Resp> implements
+      io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ServerStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ClientStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.BidiStreamingMethod<Req, Resp> {
+    private final QiboConsultationServiceImplBase serviceImpl;
+    private final int methodId;
+
+    MethodHandlers(QiboConsultationServiceImplBase serviceImpl, int methodId) {
+      this.serviceImpl = serviceImpl;
+      this.methodId = methodId;
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        case METHODID_CONSULTATION:
+          serviceImpl.consultation((apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.ConsultationResponse>) responseObserver);
+          break;
+        default:
+          throw new AssertionError();
+      }
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public io.grpc.stub.StreamObserver<Req> invoke(
+        io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        default:
+          throw new AssertionError();
+      }
+    }
+  }
+
+  private static abstract class QiboConsultationServiceBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoFileDescriptorSupplier, io.grpc.protobuf.ProtoServiceDescriptorSupplier {
+    QiboConsultationServiceBaseDescriptorSupplier() {}
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
+      return apollo.qibo_consultation.QiboConsultationClass.getDescriptor();
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.ServiceDescriptor getServiceDescriptor() {
+      return getFileDescriptor().findServiceByName("QiboConsultationService");
+    }
+  }
+
+  private static final class QiboConsultationServiceFileDescriptorSupplier
+      extends QiboConsultationServiceBaseDescriptorSupplier {
+    QiboConsultationServiceFileDescriptorSupplier() {}
+  }
+
+  private static final class QiboConsultationServiceMethodDescriptorSupplier
+      extends QiboConsultationServiceBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoMethodDescriptorSupplier {
+    private final String methodName;
+
+    QiboConsultationServiceMethodDescriptorSupplier(String methodName) {
+      this.methodName = methodName;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.MethodDescriptor getMethodDescriptor() {
+      return getServiceDescriptor().findMethodByName(methodName);
+    }
+  }
+
+  private static volatile io.grpc.ServiceDescriptor serviceDescriptor;
+
+  public static io.grpc.ServiceDescriptor getServiceDescriptor() {
+    io.grpc.ServiceDescriptor result = serviceDescriptor;
+    if (result == null) {
+      synchronized (QiboConsultationServiceGrpc.class) {
+        result = serviceDescriptor;
+        if (result == null) {
+          serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
+              .setSchemaDescriptor(new QiboConsultationServiceFileDescriptorSupplier())
+              .addMethod(getConsultationMethod())
+              .build();
+        }
+      }
+    }
+    return result;
+  }
+}
