@@ -36,6 +36,23 @@ service AlgoRecordService {
       body: "*"
     };
   };
+
+
+  // 接收头面2.0算法推送数据
+  rpc ReceiveFaceV2TAlgoRecord(ReceiveTAlgoRecordRequest) returns (ReceiveTAlgoRecordResponse) {
+    option (google.api.http) = {
+      post: "/v1/algo/record/receive/face/v2"
+      body: "*"
+    };
+  };
+
+  // 接收全身2.0算法推送数据
+  rpc ReceiveBodyV2TAlgoRecord(ReceiveTAlgoRecordRequest) returns (ReceiveTAlgoRecordResponse) {
+    option (google.api.http) = {
+      post: "/v1/algo/record/receive/body/v2"
+      body: "*"
+    };
+  };
 }
 
 message TAlgoRecord {
@@ -64,7 +81,9 @@ message TAlgoRecord {
 
 message GetTAlgoRecordRequest {
   string checkId = 1;
+  string algoVersion = 2;
 }
+
 
 message CreateTAlgoRecordRequest {
   // 算法id
@@ -83,7 +102,6 @@ message CreateTAlgoRecordResponse {
   //添加结果
   int32 result = 1;
 }
-
 
 message UpdateTAlgoRecordRequest {
   //主键id
@@ -127,4 +145,40 @@ message QueryTAlgoRecordRequest {
 message ListAlgoRecordResponse {
   //list
  repeated TAlgoRecord items =1 ;
+}
+
+message ReceiveTAlgoRecordResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+message ReceiveTAlgoRecordRequest {
+  int64 code = 1;
+  string msg = 2;
+  string msgId = 3;
+  AlgoRecordData data = 4;
+}
+
+message AlgoRecordData {
+  string request_id = 1;
+  string check_id = 2;
+  string algo_version = 3;
+  AlgoRecordResult result = 4;
+}
+
+message AlgoRecordResult {
+  repeated Constitution constitution = 1;
+  repeated Syndrome syndrome = 2;
+
+}
+
+message Constitution {
+  string name = 1;
+  string GB_code = 2;
+  string score = 3;
+}
+
+message Syndrome {
+  string name = 1;
+  string GB_code = 2;
 }
