@@ -90,7 +90,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/deviceCreateCheckResponse"
+              "$ref": "#/definitions/deviceCheckRecordVo"
             }
           },
           "default": {
@@ -302,7 +302,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态"
+          "title": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         }
       }
     },
@@ -400,7 +400,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         }
       },
       "title": "外部his,素问检查创建实体"
@@ -465,7 +465,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "applicationTime": {
           "type": "string",
@@ -505,7 +505,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "clinicCode": {
           "type": "string",
@@ -583,7 +583,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消"
+          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "startTime": {
           "type": "string",
@@ -693,10 +693,73 @@
     "deviceInfraredVoResponse": {
       "type": "object",
       "properties": {
-        "result": {
-          "type": "integer",
-          "format": "int32",
-          "title": "添加结果 1成功  0失败"
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id  返回为空"
+        },
+        "msgId": {
+          "type": "string",
+          "title": "消息id"
+        },
+        "temperaturesUrl": {
+          "type": "string",
+          "title": "温度数组文件路径"
+        },
+        "grayscaleUrl": {
+          "type": "string",
+          "title": "灰度数组文件路径"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "灰度生成图像"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "positionName": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceEnvironParamRequest"
+          },
+          "title": "环境参数数据"
+        },
+        "checkRecordVo": {
+          "$ref": "#/definitions/deviceCheckRecordVo",
+          "title": "检查记录信息"
         }
       },
       "title": "查询设备信息"

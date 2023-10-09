@@ -143,28 +143,28 @@ public final class CheckServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest,
-      device.Check.CreateCheckResponse> getCreateDeviceCheckRecordMethod;
+      device.Check.CheckRecordVo> getCreateDeviceCheckRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateDeviceCheckRecord",
       requestType = device.Check.CreateCheckRecordInsertDtoRequest.class,
-      responseType = device.Check.CreateCheckResponse.class,
+      responseType = device.Check.CheckRecordVo.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest,
-      device.Check.CreateCheckResponse> getCreateDeviceCheckRecordMethod() {
-    io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest, device.Check.CreateCheckResponse> getCreateDeviceCheckRecordMethod;
+      device.Check.CheckRecordVo> getCreateDeviceCheckRecordMethod() {
+    io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest, device.Check.CheckRecordVo> getCreateDeviceCheckRecordMethod;
     if ((getCreateDeviceCheckRecordMethod = CheckServiceGrpc.getCreateDeviceCheckRecordMethod) == null) {
       synchronized (CheckServiceGrpc.class) {
         if ((getCreateDeviceCheckRecordMethod = CheckServiceGrpc.getCreateDeviceCheckRecordMethod) == null) {
           CheckServiceGrpc.getCreateDeviceCheckRecordMethod = getCreateDeviceCheckRecordMethod =
-              io.grpc.MethodDescriptor.<device.Check.CreateCheckRecordInsertDtoRequest, device.Check.CreateCheckResponse>newBuilder()
+              io.grpc.MethodDescriptor.<device.Check.CreateCheckRecordInsertDtoRequest, device.Check.CheckRecordVo>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateDeviceCheckRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   device.Check.CreateCheckRecordInsertDtoRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.CreateCheckResponse.getDefaultInstance()))
+                  device.Check.CheckRecordVo.getDefaultInstance()))
               .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("CreateDeviceCheckRecord"))
               .build();
         }
@@ -332,7 +332,7 @@ public final class CheckServiceGrpc {
      * </pre>
      */
     public void createDeviceCheckRecord(device.Check.CreateCheckRecordInsertDtoRequest request,
-        io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateDeviceCheckRecordMethod(), responseObserver);
     }
 
@@ -391,7 +391,7 @@ public final class CheckServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 device.Check.CreateCheckRecordInsertDtoRequest,
-                device.Check.CreateCheckResponse>(
+                device.Check.CheckRecordVo>(
                   this, METHODID_CREATE_DEVICE_CHECK_RECORD)))
           .addMethod(
             getGetDeviceCheckAliasMethod(),
@@ -478,7 +478,7 @@ public final class CheckServiceGrpc {
      * </pre>
      */
     public void createDeviceCheckRecord(device.Check.CreateCheckRecordInsertDtoRequest request,
-        io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateDeviceCheckRecordMethod(), getCallOptions()), request, responseObserver);
     }
@@ -568,7 +568,7 @@ public final class CheckServiceGrpc {
      * 设备检查创建接口
      * </pre>
      */
-    public device.Check.CreateCheckResponse createDeviceCheckRecord(device.Check.CreateCheckRecordInsertDtoRequest request) {
+    public device.Check.CheckRecordVo createDeviceCheckRecord(device.Check.CreateCheckRecordInsertDtoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateDeviceCheckRecordMethod(), getCallOptions(), request);
     }
@@ -660,7 +660,7 @@ public final class CheckServiceGrpc {
      * 设备检查创建接口
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<device.Check.CreateCheckResponse> createDeviceCheckRecord(
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckRecordVo> createDeviceCheckRecord(
         device.Check.CreateCheckRecordInsertDtoRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateDeviceCheckRecordMethod(), getCallOptions()), request);
@@ -732,7 +732,7 @@ public final class CheckServiceGrpc {
           break;
         case METHODID_CREATE_DEVICE_CHECK_RECORD:
           serviceImpl.createDeviceCheckRecord((device.Check.CreateCheckRecordInsertDtoRequest) request,
-              (io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
           break;
         case METHODID_GET_DEVICE_CHECK_ALIAS:
           serviceImpl.getDeviceCheckAlias((device.Check.DeviceSnRequest) request,
