@@ -1247,6 +1247,86 @@ public final class MedicalRecordInspect {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 67;</code>
+     * @return The quantityUnit.
+     */
+    java.lang.String getQuantityUnit();
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 67;</code>
+     * @return The bytes for quantityUnit.
+     */
+    com.google.protobuf.ByteString
+        getQuantityUnitBytes();
+
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 68;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 68;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
+
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 69;</code>
+     * @return The diseaseAbstract.
+     */
+    java.lang.String getDiseaseAbstract();
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 69;</code>
+     * @return The bytes for diseaseAbstract.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseAbstractBytes();
+
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 70;</code>
+     * @return The objective.
+     */
+    java.lang.String getObjective();
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 70;</code>
+     * @return The bytes for objective.
+     */
+    com.google.protobuf.ByteString
+        getObjectiveBytes();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordInspect}
@@ -1318,6 +1398,10 @@ public final class MedicalRecordInspect {
       description_ = "";
       createTime_ = "";
       updateTime_ = "";
+      quantityUnit_ = "";
+      remark_ = "";
+      diseaseAbstract_ = "";
+      objective_ = "";
     }
 
     @java.lang.Override
@@ -4154,6 +4238,194 @@ public final class MedicalRecordInspect {
       }
     }
 
+    public static final int QUANTITY_UNIT_FIELD_NUMBER = 67;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object quantityUnit_ = "";
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 67;</code>
+     * @return The quantityUnit.
+     */
+    @java.lang.Override
+    public java.lang.String getQuantityUnit() {
+      java.lang.Object ref = quantityUnit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        quantityUnit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 67;</code>
+     * @return The bytes for quantityUnit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQuantityUnitBytes() {
+      java.lang.Object ref = quantityUnit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        quantityUnit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REMARK_FIELD_NUMBER = 68;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 68;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 68;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASE_ABSTRACT_FIELD_NUMBER = 69;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseAbstract_ = "";
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 69;</code>
+     * @return The diseaseAbstract.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseAbstract() {
+      java.lang.Object ref = diseaseAbstract_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseAbstract_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 69;</code>
+     * @return The bytes for diseaseAbstract.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseAbstractBytes() {
+      java.lang.Object ref = diseaseAbstract_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseAbstract_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OBJECTIVE_FIELD_NUMBER = 70;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object objective_ = "";
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 70;</code>
+     * @return The objective.
+     */
+    @java.lang.Override
+    public java.lang.String getObjective() {
+      java.lang.Object ref = objective_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        objective_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 70;</code>
+     * @return The bytes for objective.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getObjectiveBytes() {
+      java.lang.Object ref = objective_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        objective_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4365,6 +4637,18 @@ public final class MedicalRecordInspect {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 66, updateTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantityUnit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 67, quantityUnit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 68, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseAbstract_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 69, diseaseAbstract_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objective_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 70, objective_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4582,6 +4866,18 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(66, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantityUnit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(67, quantityUnit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(68, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseAbstract_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(69, diseaseAbstract_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objective_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(70, objective_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4729,6 +5025,14 @@ public final class MedicalRecordInspect {
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getQuantityUnit()
+          .equals(other.getQuantityUnit())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
+      if (!getDiseaseAbstract()
+          .equals(other.getDiseaseAbstract())) return false;
+      if (!getObjective()
+          .equals(other.getObjective())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4873,6 +5177,14 @@ public final class MedicalRecordInspect {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + QUANTITY_UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getQuantityUnit().hashCode();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + DISEASE_ABSTRACT_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseAbstract().hashCode();
+      hash = (37 * hash) + OBJECTIVE_FIELD_NUMBER;
+      hash = (53 * hash) + getObjective().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5072,6 +5384,10 @@ public final class MedicalRecordInspect {
         description_ = "";
         createTime_ = "";
         updateTime_ = "";
+        quantityUnit_ = "";
+        remark_ = "";
+        diseaseAbstract_ = "";
+        objective_ = "";
         return this;
       }
 
@@ -5312,6 +5628,18 @@ public final class MedicalRecordInspect {
         }
         if (((from_bitField2_ & 0x00000002) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField2_ & 0x00000004) != 0)) {
+          result.quantityUnit_ = quantityUnit_;
+        }
+        if (((from_bitField2_ & 0x00000008) != 0)) {
+          result.remark_ = remark_;
+        }
+        if (((from_bitField2_ & 0x00000010) != 0)) {
+          result.diseaseAbstract_ = diseaseAbstract_;
+        }
+        if (((from_bitField2_ & 0x00000020) != 0)) {
+          result.objective_ = objective_;
         }
       }
 
@@ -5671,6 +5999,26 @@ public final class MedicalRecordInspect {
           bitField2_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getQuantityUnit().isEmpty()) {
+          quantityUnit_ = other.quantityUnit_;
+          bitField2_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField2_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getDiseaseAbstract().isEmpty()) {
+          diseaseAbstract_ = other.diseaseAbstract_;
+          bitField2_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getObjective().isEmpty()) {
+          objective_ = other.objective_;
+          bitField2_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6027,6 +6375,26 @@ public final class MedicalRecordInspect {
                 bitField2_ |= 0x00000002;
                 break;
               } // case 530
+              case 538: {
+                quantityUnit_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000004;
+                break;
+              } // case 538
+              case 546: {
+                remark_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000008;
+                break;
+              } // case 546
+              case 554: {
+                diseaseAbstract_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000010;
+                break;
+              } // case 554
+              case 562: {
+                objective_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000020;
+                break;
+              } // case 562
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11685,6 +12053,374 @@ public final class MedicalRecordInspect {
         onChanged();
         return this;
       }
+
+      private java.lang.Object quantityUnit_ = "";
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 67;</code>
+       * @return The quantityUnit.
+       */
+      public java.lang.String getQuantityUnit() {
+        java.lang.Object ref = quantityUnit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          quantityUnit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 67;</code>
+       * @return The bytes for quantityUnit.
+       */
+      public com.google.protobuf.ByteString
+          getQuantityUnitBytes() {
+        java.lang.Object ref = quantityUnit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          quantityUnit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 67;</code>
+       * @param value The quantityUnit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantityUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        quantityUnit_ = value;
+        bitField2_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 67;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuantityUnit() {
+        quantityUnit_ = getDefaultInstance().getQuantityUnit();
+        bitField2_ = (bitField2_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 67;</code>
+       * @param value The bytes for quantityUnit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantityUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        quantityUnit_ = value;
+        bitField2_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 68;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 68;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 68;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField2_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 68;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField2_ = (bitField2_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 68;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField2_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseAbstract_ = "";
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 69;</code>
+       * @return The diseaseAbstract.
+       */
+      public java.lang.String getDiseaseAbstract() {
+        java.lang.Object ref = diseaseAbstract_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseAbstract_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 69;</code>
+       * @return The bytes for diseaseAbstract.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseAbstractBytes() {
+        java.lang.Object ref = diseaseAbstract_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseAbstract_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 69;</code>
+       * @param value The diseaseAbstract to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseAbstract(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseAbstract_ = value;
+        bitField2_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 69;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseAbstract() {
+        diseaseAbstract_ = getDefaultInstance().getDiseaseAbstract();
+        bitField2_ = (bitField2_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 69;</code>
+       * @param value The bytes for diseaseAbstract to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseAbstractBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseAbstract_ = value;
+        bitField2_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object objective_ = "";
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 70;</code>
+       * @return The objective.
+       */
+      public java.lang.String getObjective() {
+        java.lang.Object ref = objective_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          objective_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 70;</code>
+       * @return The bytes for objective.
+       */
+      public com.google.protobuf.ByteString
+          getObjectiveBytes() {
+        java.lang.Object ref = objective_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          objective_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 70;</code>
+       * @param value The objective to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjective(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        objective_ = value;
+        bitField2_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 70;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearObjective() {
+        objective_ = getDefaultInstance().getObjective();
+        bitField2_ = (bitField2_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 70;</code>
+       * @param value The bytes for objective to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjectiveBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        objective_ = value;
+        bitField2_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -13409,6 +14145,86 @@ public final class MedicalRecordInspect {
      */
     com.google.protobuf.ByteString
         getDescriptionBytes();
+
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 64;</code>
+     * @return The quantityUnit.
+     */
+    java.lang.String getQuantityUnit();
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 64;</code>
+     * @return The bytes for quantityUnit.
+     */
+    com.google.protobuf.ByteString
+        getQuantityUnitBytes();
+
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 65;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 65;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
+
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 66;</code>
+     * @return The diseaseAbstract.
+     */
+    java.lang.String getDiseaseAbstract();
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 66;</code>
+     * @return The bytes for diseaseAbstract.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseAbstractBytes();
+
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 67;</code>
+     * @return The objective.
+     */
+    java.lang.String getObjective();
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 67;</code>
+     * @return The bytes for objective.
+     */
+    com.google.protobuf.ByteString
+        getObjectiveBytes();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordInspectRequest}
@@ -13478,6 +14294,10 @@ public final class MedicalRecordInspect {
       operationMethod_ = "";
       narcotismResult_ = "";
       description_ = "";
+      quantityUnit_ = "";
+      remark_ = "";
+      diseaseAbstract_ = "";
+      objective_ = "";
     }
 
     @java.lang.Override
@@ -16205,6 +17025,194 @@ public final class MedicalRecordInspect {
       }
     }
 
+    public static final int QUANTITY_UNIT_FIELD_NUMBER = 64;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object quantityUnit_ = "";
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 64;</code>
+     * @return The quantityUnit.
+     */
+    @java.lang.Override
+    public java.lang.String getQuantityUnit() {
+      java.lang.Object ref = quantityUnit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        quantityUnit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 64;</code>
+     * @return The bytes for quantityUnit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQuantityUnitBytes() {
+      java.lang.Object ref = quantityUnit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        quantityUnit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REMARK_FIELD_NUMBER = 65;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 65;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 65;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASE_ABSTRACT_FIELD_NUMBER = 66;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseAbstract_ = "";
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 66;</code>
+     * @return The diseaseAbstract.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseAbstract() {
+      java.lang.Object ref = diseaseAbstract_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseAbstract_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 66;</code>
+     * @return The bytes for diseaseAbstract.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseAbstractBytes() {
+      java.lang.Object ref = diseaseAbstract_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseAbstract_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OBJECTIVE_FIELD_NUMBER = 67;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object objective_ = "";
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 67;</code>
+     * @return The objective.
+     */
+    @java.lang.Override
+    public java.lang.String getObjective() {
+      java.lang.Object ref = objective_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        objective_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 67;</code>
+     * @return The bytes for objective.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getObjectiveBytes() {
+      java.lang.Object ref = objective_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        objective_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -16407,6 +17415,18 @@ public final class MedicalRecordInspect {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(description_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 63, description_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantityUnit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 64, quantityUnit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 65, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseAbstract_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 66, diseaseAbstract_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objective_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 67, objective_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -16614,6 +17634,18 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(description_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(63, description_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantityUnit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(64, quantityUnit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(65, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseAbstract_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(66, diseaseAbstract_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objective_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(67, objective_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -16755,6 +17787,14 @@ public final class MedicalRecordInspect {
           .equals(other.getNarcotismResult())) return false;
       if (!getDescription()
           .equals(other.getDescription())) return false;
+      if (!getQuantityUnit()
+          .equals(other.getQuantityUnit())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
+      if (!getDiseaseAbstract()
+          .equals(other.getDiseaseAbstract())) return false;
+      if (!getObjective()
+          .equals(other.getObjective())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16892,6 +17932,14 @@ public final class MedicalRecordInspect {
       hash = (53 * hash) + getNarcotismResult().hashCode();
       hash = (37 * hash) + DESCRIPTION_FIELD_NUMBER;
       hash = (53 * hash) + getDescription().hashCode();
+      hash = (37 * hash) + QUANTITY_UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getQuantityUnit().hashCode();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + DISEASE_ABSTRACT_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseAbstract().hashCode();
+      hash = (37 * hash) + OBJECTIVE_FIELD_NUMBER;
+      hash = (53 * hash) + getObjective().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17024,6 +18072,7 @@ public final class MedicalRecordInspect {
         super.clear();
         bitField0_ = 0;
         bitField1_ = 0;
+        bitField2_ = 0;
         medicalOrganizationCode_ = "";
         patientId_ = "";
         groupId_ = 0;
@@ -17087,6 +18136,10 @@ public final class MedicalRecordInspect {
         operationMethod_ = "";
         narcotismResult_ = "";
         description_ = "";
+        quantityUnit_ = "";
+        remark_ = "";
+        diseaseAbstract_ = "";
+        objective_ = "";
         return this;
       }
 
@@ -17115,6 +18168,7 @@ public final class MedicalRecordInspect {
         data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest result = new data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         if (bitField1_ != 0) { buildPartial1(result); }
+        if (bitField2_ != 0) { buildPartial2(result); }
         onBuilt();
         return result;
       }
@@ -17313,6 +18367,22 @@ public final class MedicalRecordInspect {
         }
         if (((from_bitField1_ & 0x40000000) != 0)) {
           result.description_ = description_;
+        }
+        if (((from_bitField1_ & 0x80000000) != 0)) {
+          result.quantityUnit_ = quantityUnit_;
+        }
+      }
+
+      private void buildPartial2(data.medical.MedicalRecordInspect.CreateTMedicalRecordInspectRequest result) {
+        int from_bitField2_ = bitField2_;
+        if (((from_bitField2_ & 0x00000001) != 0)) {
+          result.remark_ = remark_;
+        }
+        if (((from_bitField2_ & 0x00000002) != 0)) {
+          result.diseaseAbstract_ = diseaseAbstract_;
+        }
+        if (((from_bitField2_ & 0x00000004) != 0)) {
+          result.objective_ = objective_;
         }
       }
 
@@ -17659,6 +18729,26 @@ public final class MedicalRecordInspect {
           bitField1_ |= 0x40000000;
           onChanged();
         }
+        if (!other.getQuantityUnit().isEmpty()) {
+          quantityUnit_ = other.quantityUnit_;
+          bitField1_ |= 0x80000000;
+          onChanged();
+        }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField2_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getDiseaseAbstract().isEmpty()) {
+          diseaseAbstract_ = other.diseaseAbstract_;
+          bitField2_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getObjective().isEmpty()) {
+          objective_ = other.objective_;
+          bitField2_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -18000,6 +19090,26 @@ public final class MedicalRecordInspect {
                 bitField1_ |= 0x40000000;
                 break;
               } // case 506
+              case 514: {
+                quantityUnit_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x80000000;
+                break;
+              } // case 514
+              case 522: {
+                remark_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000001;
+                break;
+              } // case 522
+              case 530: {
+                diseaseAbstract_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000002;
+                break;
+              } // case 530
+              case 538: {
+                objective_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000004;
+                break;
+              } // case 538
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18017,6 +19127,7 @@ public final class MedicalRecordInspect {
       }
       private int bitField0_;
       private int bitField1_;
+      private int bitField2_;
 
       private java.lang.Object medicalOrganizationCode_ = "";
       /**
@@ -23429,6 +24540,374 @@ public final class MedicalRecordInspect {
         onChanged();
         return this;
       }
+
+      private java.lang.Object quantityUnit_ = "";
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 64;</code>
+       * @return The quantityUnit.
+       */
+      public java.lang.String getQuantityUnit() {
+        java.lang.Object ref = quantityUnit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          quantityUnit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 64;</code>
+       * @return The bytes for quantityUnit.
+       */
+      public com.google.protobuf.ByteString
+          getQuantityUnitBytes() {
+        java.lang.Object ref = quantityUnit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          quantityUnit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 64;</code>
+       * @param value The quantityUnit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantityUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        quantityUnit_ = value;
+        bitField1_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 64;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuantityUnit() {
+        quantityUnit_ = getDefaultInstance().getQuantityUnit();
+        bitField1_ = (bitField1_ & ~0x80000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 64;</code>
+       * @param value The bytes for quantityUnit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantityUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        quantityUnit_ = value;
+        bitField1_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 65;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 65;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 65;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField2_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 65;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField2_ = (bitField2_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 65;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField2_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseAbstract_ = "";
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 66;</code>
+       * @return The diseaseAbstract.
+       */
+      public java.lang.String getDiseaseAbstract() {
+        java.lang.Object ref = diseaseAbstract_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseAbstract_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 66;</code>
+       * @return The bytes for diseaseAbstract.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseAbstractBytes() {
+        java.lang.Object ref = diseaseAbstract_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseAbstract_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 66;</code>
+       * @param value The diseaseAbstract to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseAbstract(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseAbstract_ = value;
+        bitField2_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 66;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseAbstract() {
+        diseaseAbstract_ = getDefaultInstance().getDiseaseAbstract();
+        bitField2_ = (bitField2_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 66;</code>
+       * @param value The bytes for diseaseAbstract to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseAbstractBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseAbstract_ = value;
+        bitField2_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object objective_ = "";
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 67;</code>
+       * @return The objective.
+       */
+      public java.lang.String getObjective() {
+        java.lang.Object ref = objective_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          objective_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 67;</code>
+       * @return The bytes for objective.
+       */
+      public com.google.protobuf.ByteString
+          getObjectiveBytes() {
+        java.lang.Object ref = objective_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          objective_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 67;</code>
+       * @param value The objective to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjective(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        objective_ = value;
+        bitField2_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 67;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearObjective() {
+        objective_ = getDefaultInstance().getObjective();
+        bitField2_ = (bitField2_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 67;</code>
+       * @param value The bytes for objective to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjectiveBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        objective_ = value;
+        bitField2_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -25182,6 +26661,86 @@ public final class MedicalRecordInspect {
      */
     com.google.protobuf.ByteString
         getDescriptionBytes();
+
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 65;</code>
+     * @return The quantityUnit.
+     */
+    java.lang.String getQuantityUnit();
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 65;</code>
+     * @return The bytes for quantityUnit.
+     */
+    com.google.protobuf.ByteString
+        getQuantityUnitBytes();
+
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 66;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 66;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
+
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 67;</code>
+     * @return The diseaseAbstract.
+     */
+    java.lang.String getDiseaseAbstract();
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 67;</code>
+     * @return The bytes for diseaseAbstract.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseAbstractBytes();
+
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 68;</code>
+     * @return The objective.
+     */
+    java.lang.String getObjective();
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 68;</code>
+     * @return The bytes for objective.
+     */
+    com.google.protobuf.ByteString
+        getObjectiveBytes();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTMedicalRecordInspectRequest}
@@ -25251,6 +26810,10 @@ public final class MedicalRecordInspect {
       operationMethod_ = "";
       narcotismResult_ = "";
       description_ = "";
+      quantityUnit_ = "";
+      remark_ = "";
+      diseaseAbstract_ = "";
+      objective_ = "";
     }
 
     @java.lang.Override
@@ -27993,6 +29556,194 @@ public final class MedicalRecordInspect {
       }
     }
 
+    public static final int QUANTITY_UNIT_FIELD_NUMBER = 65;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object quantityUnit_ = "";
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 65;</code>
+     * @return The quantityUnit.
+     */
+    @java.lang.Override
+    public java.lang.String getQuantityUnit() {
+      java.lang.Object ref = quantityUnit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        quantityUnit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *数量单位
+     * </pre>
+     *
+     * <code>string quantity_unit = 65;</code>
+     * @return The bytes for quantityUnit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQuantityUnitBytes() {
+      java.lang.Object ref = quantityUnit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        quantityUnit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REMARK_FIELD_NUMBER = 66;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 66;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查部位备注
+     * </pre>
+     *
+     * <code>string remark = 66;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASE_ABSTRACT_FIELD_NUMBER = 67;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseAbstract_ = "";
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 67;</code>
+     * @return The diseaseAbstract.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseAbstract() {
+      java.lang.Object ref = diseaseAbstract_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseAbstract_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *病情摘要
+     * </pre>
+     *
+     * <code>string disease_abstract = 67;</code>
+     * @return The bytes for diseaseAbstract.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseAbstractBytes() {
+      java.lang.Object ref = diseaseAbstract_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseAbstract_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OBJECTIVE_FIELD_NUMBER = 68;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object objective_ = "";
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 68;</code>
+     * @return The objective.
+     */
+    @java.lang.Override
+    public java.lang.String getObjective() {
+      java.lang.Object ref = objective_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        objective_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查目的
+     * </pre>
+     *
+     * <code>string objective = 68;</code>
+     * @return The bytes for objective.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getObjectiveBytes() {
+      java.lang.Object ref = objective_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        objective_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -28198,6 +29949,18 @@ public final class MedicalRecordInspect {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(description_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 64, description_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantityUnit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 65, quantityUnit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 66, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseAbstract_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 67, diseaseAbstract_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objective_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 68, objective_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -28409,6 +30172,18 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(description_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(64, description_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantityUnit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(65, quantityUnit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(66, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseAbstract_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(67, diseaseAbstract_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objective_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(68, objective_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -28552,6 +30327,14 @@ public final class MedicalRecordInspect {
           .equals(other.getNarcotismResult())) return false;
       if (!getDescription()
           .equals(other.getDescription())) return false;
+      if (!getQuantityUnit()
+          .equals(other.getQuantityUnit())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
+      if (!getDiseaseAbstract()
+          .equals(other.getDiseaseAbstract())) return false;
+      if (!getObjective()
+          .equals(other.getObjective())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -28692,6 +30475,14 @@ public final class MedicalRecordInspect {
       hash = (53 * hash) + getNarcotismResult().hashCode();
       hash = (37 * hash) + DESCRIPTION_FIELD_NUMBER;
       hash = (53 * hash) + getDescription().hashCode();
+      hash = (37 * hash) + QUANTITY_UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getQuantityUnit().hashCode();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + DISEASE_ABSTRACT_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseAbstract().hashCode();
+      hash = (37 * hash) + OBJECTIVE_FIELD_NUMBER;
+      hash = (53 * hash) + getObjective().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -28824,6 +30615,7 @@ public final class MedicalRecordInspect {
         super.clear();
         bitField0_ = 0;
         bitField1_ = 0;
+        bitField2_ = 0;
         id_ = 0L;
         medicalOrganizationCode_ = "";
         patientId_ = "";
@@ -28888,6 +30680,10 @@ public final class MedicalRecordInspect {
         operationMethod_ = "";
         narcotismResult_ = "";
         description_ = "";
+        quantityUnit_ = "";
+        remark_ = "";
+        diseaseAbstract_ = "";
+        objective_ = "";
         return this;
       }
 
@@ -28916,6 +30712,7 @@ public final class MedicalRecordInspect {
         data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectRequest result = new data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         if (bitField1_ != 0) { buildPartial1(result); }
+        if (bitField2_ != 0) { buildPartial2(result); }
         onBuilt();
         return result;
       }
@@ -29117,6 +30914,22 @@ public final class MedicalRecordInspect {
         }
         if (((from_bitField1_ & 0x80000000) != 0)) {
           result.description_ = description_;
+        }
+      }
+
+      private void buildPartial2(data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectRequest result) {
+        int from_bitField2_ = bitField2_;
+        if (((from_bitField2_ & 0x00000001) != 0)) {
+          result.quantityUnit_ = quantityUnit_;
+        }
+        if (((from_bitField2_ & 0x00000002) != 0)) {
+          result.remark_ = remark_;
+        }
+        if (((from_bitField2_ & 0x00000004) != 0)) {
+          result.diseaseAbstract_ = diseaseAbstract_;
+        }
+        if (((from_bitField2_ & 0x00000008) != 0)) {
+          result.objective_ = objective_;
         }
       }
 
@@ -29466,6 +31279,26 @@ public final class MedicalRecordInspect {
           bitField1_ |= 0x80000000;
           onChanged();
         }
+        if (!other.getQuantityUnit().isEmpty()) {
+          quantityUnit_ = other.quantityUnit_;
+          bitField2_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField2_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getDiseaseAbstract().isEmpty()) {
+          diseaseAbstract_ = other.diseaseAbstract_;
+          bitField2_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getObjective().isEmpty()) {
+          objective_ = other.objective_;
+          bitField2_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -29812,6 +31645,26 @@ public final class MedicalRecordInspect {
                 bitField1_ |= 0x80000000;
                 break;
               } // case 514
+              case 522: {
+                quantityUnit_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000001;
+                break;
+              } // case 522
+              case 530: {
+                remark_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000002;
+                break;
+              } // case 530
+              case 538: {
+                diseaseAbstract_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000004;
+                break;
+              } // case 538
+              case 546: {
+                objective_ = input.readStringRequireUtf8();
+                bitField2_ |= 0x00000008;
+                break;
+              } // case 546
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -29829,6 +31682,7 @@ public final class MedicalRecordInspect {
       }
       private int bitField0_;
       private int bitField1_;
+      private int bitField2_;
 
       private long id_ ;
       /**
@@ -35285,6 +37139,374 @@ public final class MedicalRecordInspect {
         onChanged();
         return this;
       }
+
+      private java.lang.Object quantityUnit_ = "";
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 65;</code>
+       * @return The quantityUnit.
+       */
+      public java.lang.String getQuantityUnit() {
+        java.lang.Object ref = quantityUnit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          quantityUnit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 65;</code>
+       * @return The bytes for quantityUnit.
+       */
+      public com.google.protobuf.ByteString
+          getQuantityUnitBytes() {
+        java.lang.Object ref = quantityUnit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          quantityUnit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 65;</code>
+       * @param value The quantityUnit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantityUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        quantityUnit_ = value;
+        bitField2_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 65;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuantityUnit() {
+        quantityUnit_ = getDefaultInstance().getQuantityUnit();
+        bitField2_ = (bitField2_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *数量单位
+       * </pre>
+       *
+       * <code>string quantity_unit = 65;</code>
+       * @param value The bytes for quantityUnit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantityUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        quantityUnit_ = value;
+        bitField2_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 66;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 66;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 66;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField2_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 66;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField2_ = (bitField2_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查部位备注
+       * </pre>
+       *
+       * <code>string remark = 66;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField2_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseAbstract_ = "";
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 67;</code>
+       * @return The diseaseAbstract.
+       */
+      public java.lang.String getDiseaseAbstract() {
+        java.lang.Object ref = diseaseAbstract_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseAbstract_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 67;</code>
+       * @return The bytes for diseaseAbstract.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseAbstractBytes() {
+        java.lang.Object ref = diseaseAbstract_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseAbstract_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 67;</code>
+       * @param value The diseaseAbstract to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseAbstract(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseAbstract_ = value;
+        bitField2_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 67;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseAbstract() {
+        diseaseAbstract_ = getDefaultInstance().getDiseaseAbstract();
+        bitField2_ = (bitField2_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病情摘要
+       * </pre>
+       *
+       * <code>string disease_abstract = 67;</code>
+       * @param value The bytes for diseaseAbstract to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseAbstractBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseAbstract_ = value;
+        bitField2_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object objective_ = "";
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 68;</code>
+       * @return The objective.
+       */
+      public java.lang.String getObjective() {
+        java.lang.Object ref = objective_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          objective_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 68;</code>
+       * @return The bytes for objective.
+       */
+      public com.google.protobuf.ByteString
+          getObjectiveBytes() {
+        java.lang.Object ref = objective_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          objective_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 68;</code>
+       * @param value The objective to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjective(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        objective_ = value;
+        bitField2_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 68;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearObjective() {
+        objective_ = getDefaultInstance().getObjective();
+        bitField2_ = (bitField2_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查目的
+       * </pre>
+       *
+       * <code>string objective = 68;</code>
+       * @param value The bytes for objective to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjectiveBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        objective_ = value;
+        bitField2_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -38095,7 +40317,7 @@ public final class MedicalRecordInspect {
   static {
     java.lang.String[] descriptorData = {
       "\n data/TMedicalRecordInspect.proto\022\014data" +
-      ".medical\032\034google/api/annotations.proto\"\220" +
+      ".medical\032\034google/api/annotations.proto\"\344" +
       "\r\n\025TMedicalRecordInspect\022\n\n\002id\030\001 \001(\003\022\037\n\027" +
       "medicalOrganizationCode\030\002 \001(\t\022\021\n\tpatient" +
       "Id\030\003 \001(\t\022\017\n\007groupId\030\004 \001(\005\022\030\n\020outpatientN" +
@@ -38138,119 +40360,125 @@ public final class MedicalRecordInspect {
       "ribe\030= \001(\t\022\027\n\017operationMethod\030> \001(\t\022\027\n\017n" +
       "arcotismResult\030? \001(\t\022\023\n\013description\030@ \001(" +
       "\t\022\022\n\ncreateTime\030A \001(\t\022\022\n\nupdateTime\030B \001(" +
-      "\t\"-\n\037GetTMedicalRecordInspectRequest\022\n\n\002" +
-      "id\030\001 \001(\003\"\351\014\n\"CreateTMedicalRecordInspect" +
-      "Request\022\037\n\027medicalOrganizationCode\030\001 \001(\t" +
-      "\022\021\n\tpatientId\030\002 \001(\t\022\017\n\007groupId\030\003 \001(\005\022\030\n\020" +
-      "outpatientNumber\030\004 \001(\t\022\027\n\017inpatientNumbe" +
-      "r\030\005 \001(\t\022\020\n\010userType\030\006 \001(\t\022\020\n\010userName\030\007 " +
-      "\001(\t\022\013\n\003sex\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010age" +
-      "Month\030\n \001(\t\022\r\n\005phone\030\013 \001(\t\022\035\n\025medicalDep" +
-      "artmentName\030\014 \001(\t\022\033\n\023medicalDepartmentId" +
-      "\030\r \001(\005\022\030\n\020hospitalAreaName\030\016 \001(\t\022\022\n\nward" +
-      "Number\030\017 \001(\t\022\021\n\tbedNumber\030\020 \001(\005\022\030\n\020elect" +
-      "ronicNumber\030\021 \001(\005\022\036\n\026inspectInstitutionN" +
-      "ame\030\022 \001(\t\022$\n\034inspectMedicalDepartmentNam" +
-      "e\030\023 \001(\t\022\025\n\rdiseaseCoding\030\024 \001(\t\022 \n\030diagno" +
-      "sisInstitutionName\030\025 \001(\t\022\025\n\rdiagnosisDat" +
-      "e\030\026 \001(\t\022\016\n\006appeal\030\027 \001(\t\022\030\n\020symptomStartD" +
-      "ate\030\030 \001(\t\022\026\n\016symptomEndDate\030\031 \001(\t\022\021\n\tche" +
-      "ckMark\030\032 \001(\005\022\025\n\roperationCode\030\033 \001(\t\022\025\n\ro" +
-      "perationName\030\034 \001(\t\022\035\n\025operationPositionC" +
-      "ode\030\035 \001(\t\022#\n\033interventionalMaterialsName" +
-      "\030\036 \001(\t\022\026\n\016operationCount\030\037 \001(\t\022\025\n\roperat" +
-      "ionDate\030  \001(\t\022\025\n\rnarcotismCode\030! \001(\t\022\031\n\021" +
-      "narcotismMarkCode\030\" \001(\005\022\033\n\023narcotismDoct" +
-      "orName\030# \001(\t\022\020\n\010specimen\030$ \001(\t\022\024\n\014specim" +
-      "enCode\030% \001(\t\022\026\n\016specimenStatus\030& \001(\t\022\032\n\022" +
-      "specimenLiquidName\030\' \001(\t\022\024\n\014specimenDate" +
-      "\030( \001(\t\022\032\n\022acceptSpecimenDate\030) \001(\t\022\031\n\021in" +
-      "spectMethodName\030* \001(\t\022\023\n\013inspectType\030+ \001" +
-      "(\t\022\032\n\022inspectProjectCode\030, \001(\t\022\031\n\021inspec" +
-      "tResultCode\030- \001(\005\022\025\n\rinspectResult\030. \001(\t" +
-      "\022\031\n\021inspectResultUnit\030/ \001(\t\022\035\n\025inspectTe" +
-      "chnicianName\0300 \001(\t\022\031\n\021inspectDoctorName\030" +
-      "1 \001(\t\022\023\n\013inspectDate\0302 \001(\t\022\033\n\023inspectRep" +
-      "ortNumber\0303 \001(\005\022$\n\034inspectReportInstitut" +
-      "ionName\0304 \001(\t\022#\n\033inspectReportDepartment" +
-      "Name\0305 \001(\t\022$\n\034inspectReportObjectiveResu" +
-      "lt\0306 \001(\t\022\'\n\037inspectReportSubjectivityRes" +
-      "ult\0307 \001(\t\022\031\n\021inspectReportNote\0308 \001(\t\022\031\n\021" +
-      "inspectReportDate\0309 \001(\t\022\030\n\020reportDoctorN" +
-      "ame\030: \001(\t\022\031\n\021examineDoctorName\030; \001(\t\022\027\n\017" +
-      "symptomDescribe\030< \001(\t\022\027\n\017operationMethod" +
-      "\030= \001(\t\022\027\n\017narcotismResult\030> \001(\t\022\023\n\013descr" +
-      "iption\030? \001(\t\"5\n#CreateTMedicalRecordInsp" +
-      "ectResponse\022\016\n\006result\030\001 \001(\005\"\365\014\n\"UpdateTM" +
-      "edicalRecordInspectRequest\022\n\n\002id\030\001 \001(\003\022\037" +
-      "\n\027medicalOrganizationCode\030\002 \001(\t\022\021\n\tpatie" +
-      "ntId\030\003 \001(\t\022\017\n\007groupId\030\004 \001(\005\022\030\n\020outpatien" +
-      "tNumber\030\005 \001(\t\022\027\n\017inpatientNumber\030\006 \001(\t\022\020" +
-      "\n\010userType\030\007 \001(\t\022\020\n\010userName\030\010 \001(\t\022\013\n\003se" +
-      "x\030\t \001(\t\022\017\n\007ageYear\030\n \001(\t\022\020\n\010ageMonth\030\013 \001" +
-      "(\t\022\r\n\005phone\030\014 \001(\t\022\035\n\025medicalDepartmentNa" +
-      "me\030\r \001(\t\022\033\n\023medicalDepartmentId\030\016 \001(\005\022\030\n" +
-      "\020hospitalAreaName\030\017 \001(\t\022\022\n\nwardNumber\030\020 " +
-      "\001(\t\022\021\n\tbedNumber\030\021 \001(\005\022\030\n\020electronicNumb" +
-      "er\030\022 \001(\005\022\036\n\026inspectInstitutionName\030\023 \001(\t" +
-      "\022$\n\034inspectMedicalDepartmentName\030\024 \001(\t\022\025" +
-      "\n\rdiseaseCoding\030\025 \001(\t\022 \n\030diagnosisInstit" +
-      "utionName\030\026 \001(\t\022\025\n\rdiagnosisDate\030\027 \001(\t\022\016" +
-      "\n\006appeal\030\030 \001(\t\022\030\n\020symptomStartDate\030\031 \001(\t" +
-      "\022\026\n\016symptomEndDate\030\032 \001(\t\022\021\n\tcheckMark\030\033 " +
-      "\001(\005\022\025\n\roperationCode\030\034 \001(\t\022\025\n\roperationN" +
-      "ame\030\035 \001(\t\022\035\n\025operationPositionCode\030\036 \001(\t" +
-      "\022#\n\033interventionalMaterialsName\030\037 \001(\t\022\026\n" +
-      "\016operationCount\030  \001(\t\022\025\n\roperationDate\030!" +
-      " \001(\t\022\025\n\rnarcotismCode\030\" \001(\t\022\031\n\021narcotism" +
-      "MarkCode\030# \001(\005\022\033\n\023narcotismDoctorName\030$ " +
-      "\001(\t\022\020\n\010specimen\030% \001(\t\022\024\n\014specimenCode\030& " +
-      "\001(\t\022\026\n\016specimenStatus\030\' \001(\t\022\032\n\022specimenL" +
-      "iquidName\030( \001(\t\022\024\n\014specimenDate\030) \001(\t\022\032\n" +
-      "\022acceptSpecimenDate\030* \001(\t\022\031\n\021inspectMeth" +
-      "odName\030+ \001(\t\022\023\n\013inspectType\030, \001(\t\022\032\n\022ins" +
-      "pectProjectCode\030- \001(\t\022\031\n\021inspectResultCo" +
-      "de\030. \001(\005\022\025\n\rinspectResult\030/ \001(\t\022\031\n\021inspe" +
-      "ctResultUnit\0300 \001(\t\022\035\n\025inspectTechnicianN" +
-      "ame\0301 \001(\t\022\031\n\021inspectDoctorName\0302 \001(\t\022\023\n\013" +
-      "inspectDate\0303 \001(\t\022\033\n\023inspectReportNumber" +
-      "\0304 \001(\005\022$\n\034inspectReportInstitutionName\0305" +
-      " \001(\t\022#\n\033inspectReportDepartmentName\0306 \001(" +
-      "\t\022$\n\034inspectReportObjectiveResult\0307 \001(\t\022" +
-      "\'\n\037inspectReportSubjectivityResult\0308 \001(\t" +
-      "\022\031\n\021inspectReportNote\0309 \001(\t\022\031\n\021inspectRe" +
-      "portDate\030: \001(\t\022\030\n\020reportDoctorName\030; \001(\t" +
-      "\022\031\n\021examineDoctorName\030< \001(\t\022\027\n\017symptomDe" +
-      "scribe\030= \001(\t\022\027\n\017operationMethod\030> \001(\t\022\027\n" +
-      "\017narcotismResult\030? \001(\t\022\023\n\013description\030@ " +
-      "\001(\t\"5\n#UpdateTMedicalRecordInspectRespon" +
-      "se\022\016\n\006result\030\001 \001(\005\"\211\001\n!QueryTMedicalReco" +
-      "rdInspectRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientI" +
-      "d\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 " +
-      "\001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"e" +
-      "\n ListMedicalRecordInspectResponse\0222\n\005it" +
-      "ems\030\001 \003(\0132#.data.medical.TMedicalRecordI" +
-      "nspect\022\r\n\005count\030\002 \001(\0032\305\005\n\033MedicalRecordI" +
-      "nspectService\022\227\001\n\030GetTMedicalRecordInspe" +
-      "ct\022-.data.medical.GetTMedicalRecordInspe" +
-      "ctRequest\032#.data.medical.TMedicalRecordI" +
-      "nspect\"\'\202\323\344\223\002!\022\037/v1/medical/record/inspe" +
-      "ct/{id}\022\256\001\n\033CreateTMedicalRecordInspect\022" +
-      "0.data.medical.CreateTMedicalRecordInspe" +
-      "ctRequest\0321.data.medical.CreateTMedicalR" +
-      "ecordInspectResponse\"*\202\323\344\223\002$\"\037/v1/medica" +
-      "l/record/inspect/info:\001*\022\256\001\n\033UpdateTMedi" +
-      "calRecordInspect\0220.data.medical.UpdateTM" +
-      "edicalRecordInspectRequest\0321.data.medica" +
-      "l.UpdateTMedicalRecordInspectResponse\"*\202" +
-      "\323\344\223\002$\032\037/v1/medical/record/inspect/info:\001" +
-      "*\022\251\001\n\032QueryTMedicalRecordInspect\022/.data." +
-      "medical.QueryTMedicalRecordInspectReques" +
-      "t\032..data.medical.ListMedicalRecordInspec" +
-      "tResponse\"*\202\323\344\223\002$\"\037/v1/medical/record/in" +
-      "spect/list:\001*BL\n\014data.medicalB\024MedicalRe" +
-      "cordInspectZ&gitlab.yzygs.com/physician/" +
-      "idl/go/datab\006proto3"
+      "\t\022\025\n\rquantity_unit\030C \001(\t\022\016\n\006remark\030D \001(\t" +
+      "\022\030\n\020disease_abstract\030E \001(\t\022\021\n\tobjective\030" +
+      "F \001(\t\"-\n\037GetTMedicalRecordInspectRequest" +
+      "\022\n\n\002id\030\001 \001(\003\"\275\r\n\"CreateTMedicalRecordIns" +
+      "pectRequest\022\037\n\027medicalOrganizationCode\030\001" +
+      " \001(\t\022\021\n\tpatientId\030\002 \001(\t\022\017\n\007groupId\030\003 \001(\005" +
+      "\022\030\n\020outpatientNumber\030\004 \001(\t\022\027\n\017inpatientN" +
+      "umber\030\005 \001(\t\022\020\n\010userType\030\006 \001(\t\022\020\n\010userNam" +
+      "e\030\007 \001(\t\022\013\n\003sex\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n" +
+      "\010ageMonth\030\n \001(\t\022\r\n\005phone\030\013 \001(\t\022\035\n\025medica" +
+      "lDepartmentName\030\014 \001(\t\022\033\n\023medicalDepartme" +
+      "ntId\030\r \001(\005\022\030\n\020hospitalAreaName\030\016 \001(\t\022\022\n\n" +
+      "wardNumber\030\017 \001(\t\022\021\n\tbedNumber\030\020 \001(\005\022\030\n\020e" +
+      "lectronicNumber\030\021 \001(\005\022\036\n\026inspectInstitut" +
+      "ionName\030\022 \001(\t\022$\n\034inspectMedicalDepartmen" +
+      "tName\030\023 \001(\t\022\025\n\rdiseaseCoding\030\024 \001(\t\022 \n\030di" +
+      "agnosisInstitutionName\030\025 \001(\t\022\025\n\rdiagnosi" +
+      "sDate\030\026 \001(\t\022\016\n\006appeal\030\027 \001(\t\022\030\n\020symptomSt" +
+      "artDate\030\030 \001(\t\022\026\n\016symptomEndDate\030\031 \001(\t\022\021\n" +
+      "\tcheckMark\030\032 \001(\005\022\025\n\roperationCode\030\033 \001(\t\022" +
+      "\025\n\roperationName\030\034 \001(\t\022\035\n\025operationPosit" +
+      "ionCode\030\035 \001(\t\022#\n\033interventionalMaterials" +
+      "Name\030\036 \001(\t\022\026\n\016operationCount\030\037 \001(\t\022\025\n\rop" +
+      "erationDate\030  \001(\t\022\025\n\rnarcotismCode\030! \001(\t" +
+      "\022\031\n\021narcotismMarkCode\030\" \001(\005\022\033\n\023narcotism" +
+      "DoctorName\030# \001(\t\022\020\n\010specimen\030$ \001(\t\022\024\n\014sp" +
+      "ecimenCode\030% \001(\t\022\026\n\016specimenStatus\030& \001(\t" +
+      "\022\032\n\022specimenLiquidName\030\' \001(\t\022\024\n\014specimen" +
+      "Date\030( \001(\t\022\032\n\022acceptSpecimenDate\030) \001(\t\022\031" +
+      "\n\021inspectMethodName\030* \001(\t\022\023\n\013inspectType" +
+      "\030+ \001(\t\022\032\n\022inspectProjectCode\030, \001(\t\022\031\n\021in" +
+      "spectResultCode\030- \001(\005\022\025\n\rinspectResult\030." +
+      " \001(\t\022\031\n\021inspectResultUnit\030/ \001(\t\022\035\n\025inspe" +
+      "ctTechnicianName\0300 \001(\t\022\031\n\021inspectDoctorN" +
+      "ame\0301 \001(\t\022\023\n\013inspectDate\0302 \001(\t\022\033\n\023inspec" +
+      "tReportNumber\0303 \001(\005\022$\n\034inspectReportInst" +
+      "itutionName\0304 \001(\t\022#\n\033inspectReportDepart" +
+      "mentName\0305 \001(\t\022$\n\034inspectReportObjective" +
+      "Result\0306 \001(\t\022\'\n\037inspectReportSubjectivit" +
+      "yResult\0307 \001(\t\022\031\n\021inspectReportNote\0308 \001(\t" +
+      "\022\031\n\021inspectReportDate\0309 \001(\t\022\030\n\020reportDoc" +
+      "torName\030: \001(\t\022\031\n\021examineDoctorName\030; \001(\t" +
+      "\022\027\n\017symptomDescribe\030< \001(\t\022\027\n\017operationMe" +
+      "thod\030= \001(\t\022\027\n\017narcotismResult\030> \001(\t\022\023\n\013d" +
+      "escription\030? \001(\t\022\025\n\rquantity_unit\030@ \001(\t\022" +
+      "\016\n\006remark\030A \001(\t\022\030\n\020disease_abstract\030B \001(" +
+      "\t\022\021\n\tobjective\030C \001(\t\"5\n#CreateTMedicalRe" +
+      "cordInspectResponse\022\016\n\006result\030\001 \001(\005\"\311\r\n\"" +
+      "UpdateTMedicalRecordInspectRequest\022\n\n\002id" +
+      "\030\001 \001(\003\022\037\n\027medicalOrganizationCode\030\002 \001(\t\022" +
+      "\021\n\tpatientId\030\003 \001(\t\022\017\n\007groupId\030\004 \001(\005\022\030\n\020o" +
+      "utpatientNumber\030\005 \001(\t\022\027\n\017inpatientNumber" +
+      "\030\006 \001(\t\022\020\n\010userType\030\007 \001(\t\022\020\n\010userName\030\010 \001" +
+      "(\t\022\013\n\003sex\030\t \001(\t\022\017\n\007ageYear\030\n \001(\t\022\020\n\010ageM" +
+      "onth\030\013 \001(\t\022\r\n\005phone\030\014 \001(\t\022\035\n\025medicalDepa" +
+      "rtmentName\030\r \001(\t\022\033\n\023medicalDepartmentId\030" +
+      "\016 \001(\005\022\030\n\020hospitalAreaName\030\017 \001(\t\022\022\n\nwardN" +
+      "umber\030\020 \001(\t\022\021\n\tbedNumber\030\021 \001(\005\022\030\n\020electr" +
+      "onicNumber\030\022 \001(\005\022\036\n\026inspectInstitutionNa" +
+      "me\030\023 \001(\t\022$\n\034inspectMedicalDepartmentName" +
+      "\030\024 \001(\t\022\025\n\rdiseaseCoding\030\025 \001(\t\022 \n\030diagnos" +
+      "isInstitutionName\030\026 \001(\t\022\025\n\rdiagnosisDate" +
+      "\030\027 \001(\t\022\016\n\006appeal\030\030 \001(\t\022\030\n\020symptomStartDa" +
+      "te\030\031 \001(\t\022\026\n\016symptomEndDate\030\032 \001(\t\022\021\n\tchec" +
+      "kMark\030\033 \001(\005\022\025\n\roperationCode\030\034 \001(\t\022\025\n\rop" +
+      "erationName\030\035 \001(\t\022\035\n\025operationPositionCo" +
+      "de\030\036 \001(\t\022#\n\033interventionalMaterialsName\030" +
+      "\037 \001(\t\022\026\n\016operationCount\030  \001(\t\022\025\n\roperati" +
+      "onDate\030! \001(\t\022\025\n\rnarcotismCode\030\" \001(\t\022\031\n\021n" +
+      "arcotismMarkCode\030# \001(\005\022\033\n\023narcotismDocto" +
+      "rName\030$ \001(\t\022\020\n\010specimen\030% \001(\t\022\024\n\014specime" +
+      "nCode\030& \001(\t\022\026\n\016specimenStatus\030\' \001(\t\022\032\n\022s" +
+      "pecimenLiquidName\030( \001(\t\022\024\n\014specimenDate\030" +
+      ") \001(\t\022\032\n\022acceptSpecimenDate\030* \001(\t\022\031\n\021ins" +
+      "pectMethodName\030+ \001(\t\022\023\n\013inspectType\030, \001(" +
+      "\t\022\032\n\022inspectProjectCode\030- \001(\t\022\031\n\021inspect" +
+      "ResultCode\030. \001(\005\022\025\n\rinspectResult\030/ \001(\t\022" +
+      "\031\n\021inspectResultUnit\0300 \001(\t\022\035\n\025inspectTec" +
+      "hnicianName\0301 \001(\t\022\031\n\021inspectDoctorName\0302" +
+      " \001(\t\022\023\n\013inspectDate\0303 \001(\t\022\033\n\023inspectRepo" +
+      "rtNumber\0304 \001(\005\022$\n\034inspectReportInstituti" +
+      "onName\0305 \001(\t\022#\n\033inspectReportDepartmentN" +
+      "ame\0306 \001(\t\022$\n\034inspectReportObjectiveResul" +
+      "t\0307 \001(\t\022\'\n\037inspectReportSubjectivityResu" +
+      "lt\0308 \001(\t\022\031\n\021inspectReportNote\0309 \001(\t\022\031\n\021i" +
+      "nspectReportDate\030: \001(\t\022\030\n\020reportDoctorNa" +
+      "me\030; \001(\t\022\031\n\021examineDoctorName\030< \001(\t\022\027\n\017s" +
+      "ymptomDescribe\030= \001(\t\022\027\n\017operationMethod\030" +
+      "> \001(\t\022\027\n\017narcotismResult\030? \001(\t\022\023\n\013descri" +
+      "ption\030@ \001(\t\022\025\n\rquantity_unit\030A \001(\t\022\016\n\006re" +
+      "mark\030B \001(\t\022\030\n\020disease_abstract\030C \001(\t\022\021\n\t" +
+      "objective\030D \001(\t\"5\n#UpdateTMedicalRecordI" +
+      "nspectResponse\022\016\n\006result\030\001 \001(\005\"\211\001\n!Query" +
+      "TMedicalRecordInspectRequest\022\n\n\002id\030\001 \001(\003" +
+      "\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017" +
+      "\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010page" +
+      "Size\030\006 \001(\005\"e\n ListMedicalRecordInspectRe" +
+      "sponse\0222\n\005items\030\001 \003(\0132#.data.medical.TMe" +
+      "dicalRecordInspect\022\r\n\005count\030\002 \001(\0032\305\005\n\033Me" +
+      "dicalRecordInspectService\022\227\001\n\030GetTMedica" +
+      "lRecordInspect\022-.data.medical.GetTMedica" +
+      "lRecordInspectRequest\032#.data.medical.TMe" +
+      "dicalRecordInspect\"\'\202\323\344\223\002!\022\037/v1/medical/" +
+      "record/inspect/{id}\022\256\001\n\033CreateTMedicalRe" +
+      "cordInspect\0220.data.medical.CreateTMedica" +
+      "lRecordInspectRequest\0321.data.medical.Cre" +
+      "ateTMedicalRecordInspectResponse\"*\202\323\344\223\002$" +
+      "\"\037/v1/medical/record/inspect/info:\001*\022\256\001\n" +
+      "\033UpdateTMedicalRecordInspect\0220.data.medi" +
+      "cal.UpdateTMedicalRecordInspectRequest\0321" +
+      ".data.medical.UpdateTMedicalRecordInspec" +
+      "tResponse\"*\202\323\344\223\002$\032\037/v1/medical/record/in" +
+      "spect/info:\001*\022\251\001\n\032QueryTMedicalRecordIns" +
+      "pect\022/.data.medical.QueryTMedicalRecordI" +
+      "nspectRequest\032..data.medical.ListMedical" +
+      "RecordInspectResponse\"*\202\323\344\223\002$\"\037/v1/medic" +
+      "al/record/inspect/list:\001*BL\n\014data.medica" +
+      "lB\024MedicalRecordInspectZ&gitlab.yzygs.co" +
+      "m/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -38262,7 +40490,7 @@ public final class MedicalRecordInspect {
     internal_static_data_medical_TMedicalRecordInspect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordInspect_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "UserType", "UserName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "UserType", "UserName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "CreateTime", "UpdateTime", "QuantityUnit", "Remark", "DiseaseAbstract", "Objective", });
     internal_static_data_medical_GetTMedicalRecordInspectRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTMedicalRecordInspectRequest_fieldAccessorTable = new
@@ -38274,7 +40502,7 @@ public final class MedicalRecordInspect {
     internal_static_data_medical_CreateTMedicalRecordInspectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordInspectRequest_descriptor,
-        new java.lang.String[] { "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "UserType", "UserName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", });
+        new java.lang.String[] { "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "UserType", "UserName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "QuantityUnit", "Remark", "DiseaseAbstract", "Objective", });
     internal_static_data_medical_CreateTMedicalRecordInspectResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_CreateTMedicalRecordInspectResponse_fieldAccessorTable = new
@@ -38286,7 +40514,7 @@ public final class MedicalRecordInspect {
     internal_static_data_medical_UpdateTMedicalRecordInspectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordInspectRequest_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "UserType", "UserName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "UserType", "UserName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "QuantityUnit", "Remark", "DiseaseAbstract", "Objective", });
     internal_static_data_medical_UpdateTMedicalRecordInspectResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_UpdateTMedicalRecordInspectResponse_fieldAccessorTable = new

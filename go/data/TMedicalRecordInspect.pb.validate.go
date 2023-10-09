@@ -189,6 +189,14 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for QuantityUnit
+
+	// no validation rules for Remark
+
+	// no validation rules for DiseaseAbstract
+
+	// no validation rules for Objective
+
 	if len(errors) > 0 {
 		return TMedicalRecordInspectMultiError(errors)
 	}
@@ -522,6 +530,14 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for NarcotismResult
 
 	// no validation rules for Description
+
+	// no validation rules for QuantityUnit
+
+	// no validation rules for Remark
+
+	// no validation rules for DiseaseAbstract
+
+	// no validation rules for Objective
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordInspectRequestMultiError(errors)
@@ -862,6 +878,14 @@ func (m *UpdateTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for NarcotismResult
 
 	// no validation rules for Description
+
+	// no validation rules for QuantityUnit
+
+	// no validation rules for Remark
+
+	// no validation rules for DiseaseAbstract
+
+	// no validation rules for Objective
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordInspectRequestMultiError(errors)
