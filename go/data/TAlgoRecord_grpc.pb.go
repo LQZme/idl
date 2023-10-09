@@ -30,6 +30,10 @@ type AlgoRecordServiceClient interface {
 	UpdateTAlgoRecord(ctx context.Context, in *UpdateTAlgoRecordRequest, opts ...grpc.CallOption) (*UpdateTAlgoRecordResponse, error)
 	// 分页时间维度查询医疗机构信息数据
 	QueryTAlgoRecordInfo(ctx context.Context, in *QueryTAlgoRecordRequest, opts ...grpc.CallOption) (*ListAlgoRecordResponse, error)
+	// 接收头面2.0算法推送数据
+	ReceiveFaceV2TAlgoRecord(ctx context.Context, in *ReceiveTAlgoRecordRequest, opts ...grpc.CallOption) (*ReceiveTAlgoRecordResponse, error)
+	// 接收全身2.0算法推送数据
+	ReceiveBodyV2TAlgoRecord(ctx context.Context, in *ReceiveTAlgoRecordRequest, opts ...grpc.CallOption) (*ReceiveTAlgoRecordResponse, error)
 }
 
 type algoRecordServiceClient struct {
@@ -76,6 +80,24 @@ func (c *algoRecordServiceClient) QueryTAlgoRecordInfo(ctx context.Context, in *
 	return out, nil
 }
 
+func (c *algoRecordServiceClient) ReceiveFaceV2TAlgoRecord(ctx context.Context, in *ReceiveTAlgoRecordRequest, opts ...grpc.CallOption) (*ReceiveTAlgoRecordResponse, error) {
+	out := new(ReceiveTAlgoRecordResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.AlgoRecordService/ReceiveFaceV2TAlgoRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *algoRecordServiceClient) ReceiveBodyV2TAlgoRecord(ctx context.Context, in *ReceiveTAlgoRecordRequest, opts ...grpc.CallOption) (*ReceiveTAlgoRecordResponse, error) {
+	out := new(ReceiveTAlgoRecordResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.AlgoRecordService/ReceiveBodyV2TAlgoRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // AlgoRecordServiceServer is the server API for AlgoRecordService service.
 // All implementations must embed UnimplementedAlgoRecordServiceServer
 // for forward compatibility
@@ -88,6 +110,10 @@ type AlgoRecordServiceServer interface {
 	UpdateTAlgoRecord(context.Context, *UpdateTAlgoRecordRequest) (*UpdateTAlgoRecordResponse, error)
 	// 分页时间维度查询医疗机构信息数据
 	QueryTAlgoRecordInfo(context.Context, *QueryTAlgoRecordRequest) (*ListAlgoRecordResponse, error)
+	// 接收头面2.0算法推送数据
+	ReceiveFaceV2TAlgoRecord(context.Context, *ReceiveTAlgoRecordRequest) (*ReceiveTAlgoRecordResponse, error)
+	// 接收全身2.0算法推送数据
+	ReceiveBodyV2TAlgoRecord(context.Context, *ReceiveTAlgoRecordRequest) (*ReceiveTAlgoRecordResponse, error)
 	mustEmbedUnimplementedAlgoRecordServiceServer()
 }
 
@@ -106,6 +132,12 @@ func (UnimplementedAlgoRecordServiceServer) UpdateTAlgoRecord(context.Context, *
 }
 func (UnimplementedAlgoRecordServiceServer) QueryTAlgoRecordInfo(context.Context, *QueryTAlgoRecordRequest) (*ListAlgoRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTAlgoRecordInfo not implemented")
+}
+func (UnimplementedAlgoRecordServiceServer) ReceiveFaceV2TAlgoRecord(context.Context, *ReceiveTAlgoRecordRequest) (*ReceiveTAlgoRecordResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ReceiveFaceV2TAlgoRecord not implemented")
+}
+func (UnimplementedAlgoRecordServiceServer) ReceiveBodyV2TAlgoRecord(context.Context, *ReceiveTAlgoRecordRequest) (*ReceiveTAlgoRecordResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ReceiveBodyV2TAlgoRecord not implemented")
 }
 func (UnimplementedAlgoRecordServiceServer) mustEmbedUnimplementedAlgoRecordServiceServer() {}
 
@@ -192,6 +224,42 @@ func _AlgoRecordService_QueryTAlgoRecordInfo_Handler(srv interface{}, ctx contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AlgoRecordService_ReceiveFaceV2TAlgoRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ReceiveTAlgoRecordRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AlgoRecordServiceServer).ReceiveFaceV2TAlgoRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.AlgoRecordService/ReceiveFaceV2TAlgoRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AlgoRecordServiceServer).ReceiveFaceV2TAlgoRecord(ctx, req.(*ReceiveTAlgoRecordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _AlgoRecordService_ReceiveBodyV2TAlgoRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ReceiveTAlgoRecordRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AlgoRecordServiceServer).ReceiveBodyV2TAlgoRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.AlgoRecordService/ReceiveBodyV2TAlgoRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AlgoRecordServiceServer).ReceiveBodyV2TAlgoRecord(ctx, req.(*ReceiveTAlgoRecordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // AlgoRecordService_ServiceDesc is the grpc.ServiceDesc for AlgoRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -214,6 +282,14 @@ var AlgoRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "QueryTAlgoRecordInfo",
 			Handler:    _AlgoRecordService_QueryTAlgoRecordInfo_Handler,
+		},
+		{
+			MethodName: "ReceiveFaceV2TAlgoRecord",
+			Handler:    _AlgoRecordService_ReceiveFaceV2TAlgoRecord_Handler,
+		},
+		{
+			MethodName: "ReceiveBodyV2TAlgoRecord",
+			Handler:    _AlgoRecordService_ReceiveBodyV2TAlgoRecord_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

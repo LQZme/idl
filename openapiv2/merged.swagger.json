@@ -636,6 +636,72 @@
 				]
 			}
 		},
+		"/v1/algo/record/receive/body/v2": {
+			"post": {
+				"operationId": "AlgoRecordService_ReceiveBodyV2TAlgoRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "接收全身2.0算法推送数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
+		"/v1/algo/record/receive/face/v2": {
+			"post": {
+				"operationId": "AlgoRecordService_ReceiveFaceV2TAlgoRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "接收头面2.0算法推送数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
 		"/v1/algo/record/{checkId}": {
 			"get": {
 				"operationId": "AlgoRecordService_GetTAlgoRecord",
@@ -6546,6 +6612,42 @@
 			},
 			"type": "object"
 		},
+		"medicalAlgoRecordData": {
+			"properties": {
+				"algoVersion": {
+					"type": "string"
+				},
+				"checkId": {
+					"type": "string"
+				},
+				"requestId": {
+					"type": "string"
+				},
+				"result": {
+					"$ref": "#/definitions/medicalAlgoRecordResult"
+				}
+			},
+			"type": "object"
+		},
+		"medicalAlgoRecordResult": {
+			"properties": {
+				"constitution": {
+					"items": {
+						"$ref": "#/definitions/medicalConstitution",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"syndrome": {
+					"items": {
+						"$ref": "#/definitions/medicalSyndrome",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalCheckRecordVo": {
 			"properties": {
 				"age": {
@@ -6651,6 +6753,20 @@
 				},
 				"remark": {
 					"title": "备注",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalConstitution": {
+			"properties": {
+				"GBCode": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"score": {
 					"type": "string"
 				}
 			},
@@ -10126,6 +10242,45 @@
 				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalReceiveTAlgoRecordRequest": {
+			"properties": {
+				"code": {
+					"format": "int64",
+					"type": "string"
+				},
+				"data": {
+					"$ref": "#/definitions/medicalAlgoRecordData"
+				},
+				"msg": {
+					"type": "string"
+				},
+				"msgId": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalReceiveTAlgoRecordResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"title": "添加结果",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalSyndrome": {
+			"properties": {
+				"GBCode": {
+					"type": "string"
+				},
+				"name": {
 					"type": "string"
 				}
 			},
