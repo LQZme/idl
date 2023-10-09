@@ -1049,6 +1049,124 @@
 				]
 			}
 		},
+		"/v1/external_consumable": {
+			"get": {
+				"operationId": "ExternalConsumableService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_consumableListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"ExternalConsumableService"
+				]
+			},
+			"post": {
+				"operationId": "ExternalConsumableService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_consumableExternalConsumable"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_consumableExternalConsumable"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"ExternalConsumableService"
+				]
+			},
+			"put": {
+				"operationId": "ExternalConsumableService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_consumableExternalConsumable"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_consumableExternalConsumable"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"ExternalConsumableService"
+				]
+			}
+		},
+		"/v1/external_consumable/{id}": {
+			"delete": {
+				"operationId": "ExternalConsumableService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"ExternalConsumableService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_List",
@@ -4127,6 +4245,242 @@
 				]
 			}
 		},
+		"/v1/occupation": {
+			"get": {
+				"operationId": "occupationService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/occupationListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"occupationService"
+				]
+			},
+			"post": {
+				"operationId": "occupationService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/occupationOccupation"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/occupationOccupation"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"occupationService"
+				]
+			},
+			"put": {
+				"operationId": "occupationService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/occupationOccupation"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/occupationOccupation"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"occupationService"
+				]
+			}
+		},
+		"/v1/occupation/{id}": {
+			"delete": {
+				"operationId": "occupationService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"occupationService"
+				]
+			}
+		},
+		"/v1/onset_season": {
+			"get": {
+				"operationId": "OnsetSeasonService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/onset_seasonListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"OnsetSeasonService"
+				]
+			},
+			"post": {
+				"operationId": "OnsetSeasonService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/onset_seasonOnsetSeason"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/onset_seasonOnsetSeason"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"OnsetSeasonService"
+				]
+			},
+			"put": {
+				"operationId": "OnsetSeasonService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/onset_seasonOnsetSeason"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/onset_seasonOnsetSeason"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"OnsetSeasonService"
+				]
+			}
+		},
+		"/v1/onset_season/{id}": {
+			"delete": {
+				"operationId": "OnsetSeasonService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"OnsetSeasonService"
+				]
+			}
+		},
 		"/v1/outpatient/list": {
 			"get": {
 				"operationId": "PatientService_OutpatientList",
@@ -6290,6 +6644,53 @@
 						"$ref": "#/definitions/deviceDeviceInfo",
 						"type": "object"
 					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_consumableExternalConsumable": {
+			"properties": {
+				"code": {
+					"title": "耗材编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "耗材名称",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "外治耗材表",
+			"type": "object"
+		},
+		"external_consumableListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_consumableExternalConsumable",
+						"type": "object"
+					},
+					"title": "耗材列表",
 					"type": "array"
 				}
 			},
@@ -16778,6 +17179,82 @@
 					"$ref": "#/definitions/multiple_symptomsDiseaseNode"
 				}
 			},
+			"type": "object"
+		},
+		"occupationListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/occupationOccupation",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"occupationOccupation": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "职业表",
+			"type": "object"
+		},
+		"onset_seasonListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/onset_seasonOnsetSeason",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"onset_seasonOnsetSeason": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "发病节气表",
 			"type": "object"
 		},
 		"patientListResp": {
