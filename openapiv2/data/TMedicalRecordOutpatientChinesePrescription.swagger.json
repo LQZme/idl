@@ -190,8 +190,7 @@
           "title": "患者姓名"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -302,6 +301,10 @@
         "tmcDecoctionPrescription": {
           "type": "string",
           "title": "中药饮片处方"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -361,6 +364,10 @@
           "type": "integer",
           "format": "int32",
           "title": "条数"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -411,8 +418,7 @@
           "title": "患者姓名"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -531,6 +537,10 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -581,8 +591,7 @@
           "title": "患者姓名"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -693,6 +702,10 @@
         "tmcDecoctionPrescription": {
           "type": "string",
           "title": "中药饮片处方"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },

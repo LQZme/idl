@@ -164,8 +164,7 @@
           "title": "患者名称"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -355,6 +354,14 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "病历id"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗结构名称"
         }
       }
     },
