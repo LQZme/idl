@@ -10,6 +10,7 @@ import "google/api/annotations.proto";
 import "apollo/prescription/prescription.proto";
 import "apollo/medical_record/medical_record.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
+import "apollo/examination_medical_advice/examination_medical_advice.proto";
 import "apollo/patient/patient.proto";
 
 service MedicalRecordService {
@@ -60,6 +61,7 @@ message GetMedicalRecordResponse {
   repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
   apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息
+  repeated apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5; // 检查项目列表
 }
 
 message UpdateMedicalRecordRequest {
