@@ -1410,6 +1410,148 @@ func (m *AlgoRecordResult) validate(all bool) error {
 
 	}
 
+	// no validation rules for SyndromeStatus
+
+	// no validation rules for YinYangStatus
+
+	// no validation rules for StatusScore
+
+	for idx, item := range m.GetHbTemps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("HbTemps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("HbTemps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AlgoRecordResultValidationError{
+					field:  fmt.Sprintf("HbTemps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetMaskArray() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("MaskArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("MaskArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AlgoRecordResultValidationError{
+					field:  fmt.Sprintf("MaskArray[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPointArray() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("PointArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("PointArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AlgoRecordResultValidationError{
+					field:  fmt.Sprintf("PointArray[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetJingluoArray() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("JingluoArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AlgoRecordResultValidationError{
+						field:  fmt.Sprintf("JingluoArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AlgoRecordResultValidationError{
+					field:  fmt.Sprintf("JingluoArray[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return AlgoRecordResultMultiError(errors)
 	}
@@ -1619,6 +1761,42 @@ func (m *Syndrome) validate(all bool) error {
 
 	// no validation rules for GBCode
 
+	// no validation rules for SeverityScore
+
+	for idx, item := range m.GetContent() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SyndromeValidationError{
+						field:  fmt.Sprintf("Content[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SyndromeValidationError{
+						field:  fmt.Sprintf("Content[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SyndromeValidationError{
+					field:  fmt.Sprintf("Content[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return SyndromeMultiError(errors)
 	}
@@ -1695,3 +1873,1099 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = SyndromeValidationError{}
+
+// Validate checks the field values on SyndromeContent with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *SyndromeContent) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SyndromeContent with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SyndromeContentMultiError, or nil if none found.
+func (m *SyndromeContent) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SyndromeContent) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ImgType
+
+	// no validation rules for MaskCode
+
+	if all {
+		switch v := interface{}(m.GetLocation()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, SyndromeContentValidationError{
+					field:  "Location",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, SyndromeContentValidationError{
+					field:  "Location",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetLocation()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return SyndromeContentValidationError{
+				field:  "Location",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return SyndromeContentMultiError(errors)
+	}
+
+	return nil
+}
+
+// SyndromeContentMultiError is an error wrapping multiple validation errors
+// returned by SyndromeContent.ValidateAll() if the designated constraints
+// aren't met.
+type SyndromeContentMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SyndromeContentMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SyndromeContentMultiError) AllErrors() []error { return m }
+
+// SyndromeContentValidationError is the validation error returned by
+// SyndromeContent.Validate if the designated constraints aren't met.
+type SyndromeContentValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SyndromeContentValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SyndromeContentValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SyndromeContentValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SyndromeContentValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SyndromeContentValidationError) ErrorName() string { return "SyndromeContentValidationError" }
+
+// Error satisfies the builtin error interface
+func (e SyndromeContentValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSyndromeContent.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SyndromeContentValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SyndromeContentValidationError{}
+
+// Validate checks the field values on SyndromeContentLocation with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SyndromeContentLocation) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SyndromeContentLocation with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SyndromeContentLocationMultiError, or nil if none found.
+func (m *SyndromeContentLocation) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SyndromeContentLocation) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for RegionLabel
+
+	// no validation rules for RegionName
+
+	// no validation rules for RegionLocation
+
+	// no validation rules for Res
+
+	if len(errors) > 0 {
+		return SyndromeContentLocationMultiError(errors)
+	}
+
+	return nil
+}
+
+// SyndromeContentLocationMultiError is an error wrapping multiple validation
+// errors returned by SyndromeContentLocation.ValidateAll() if the designated
+// constraints aren't met.
+type SyndromeContentLocationMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SyndromeContentLocationMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SyndromeContentLocationMultiError) AllErrors() []error { return m }
+
+// SyndromeContentLocationValidationError is the validation error returned by
+// SyndromeContentLocation.Validate if the designated constraints aren't met.
+type SyndromeContentLocationValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SyndromeContentLocationValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SyndromeContentLocationValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SyndromeContentLocationValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SyndromeContentLocationValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SyndromeContentLocationValidationError) ErrorName() string {
+	return "SyndromeContentLocationValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SyndromeContentLocationValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSyndromeContentLocation.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SyndromeContentLocationValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SyndromeContentLocationValidationError{}
+
+// Validate checks the field values on HbTemps with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *HbTemps) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on HbTemps with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in HbTempsMultiError, or nil if none found.
+func (m *HbTemps) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *HbTemps) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	if all {
+		switch v := interface{}(m.GetTemp()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, HbTempsValidationError{
+					field:  "Temp",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, HbTempsValidationError{
+					field:  "Temp",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetTemp()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return HbTempsValidationError{
+				field:  "Temp",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return HbTempsMultiError(errors)
+	}
+
+	return nil
+}
+
+// HbTempsMultiError is an error wrapping multiple validation errors returned
+// by HbTemps.ValidateAll() if the designated constraints aren't met.
+type HbTempsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m HbTempsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m HbTempsMultiError) AllErrors() []error { return m }
+
+// HbTempsValidationError is the validation error returned by HbTemps.Validate
+// if the designated constraints aren't met.
+type HbTempsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e HbTempsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e HbTempsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e HbTempsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e HbTempsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e HbTempsValidationError) ErrorName() string { return "HbTempsValidationError" }
+
+// Error satisfies the builtin error interface
+func (e HbTempsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sHbTemps.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = HbTempsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = HbTempsValidationError{}
+
+// Validate checks the field values on HbTempsTemp with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *HbTempsTemp) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on HbTempsTemp with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in HbTempsTempMultiError, or
+// nil if none found.
+func (m *HbTempsTemp) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *HbTempsTemp) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Max
+
+	// no validation rules for Min
+
+	// no validation rules for Avg
+
+	// no validation rules for Delta
+
+	if len(errors) > 0 {
+		return HbTempsTempMultiError(errors)
+	}
+
+	return nil
+}
+
+// HbTempsTempMultiError is an error wrapping multiple validation errors
+// returned by HbTempsTemp.ValidateAll() if the designated constraints aren't met.
+type HbTempsTempMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m HbTempsTempMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m HbTempsTempMultiError) AllErrors() []error { return m }
+
+// HbTempsTempValidationError is the validation error returned by
+// HbTempsTemp.Validate if the designated constraints aren't met.
+type HbTempsTempValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e HbTempsTempValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e HbTempsTempValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e HbTempsTempValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e HbTempsTempValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e HbTempsTempValidationError) ErrorName() string { return "HbTempsTempValidationError" }
+
+// Error satisfies the builtin error interface
+func (e HbTempsTempValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sHbTempsTemp.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = HbTempsTempValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = HbTempsTempValidationError{}
+
+// Validate checks the field values on MaskArray with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MaskArray) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MaskArray with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MaskArrayMultiError, or nil
+// if none found.
+func (m *MaskArray) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MaskArray) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ImgType
+
+	// no validation rules for MaskCode
+
+	// no validation rules for MaskImg
+
+	for idx, item := range m.GetRegions() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MaskArrayValidationError{
+						field:  fmt.Sprintf("Regions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MaskArrayValidationError{
+						field:  fmt.Sprintf("Regions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MaskArrayValidationError{
+					field:  fmt.Sprintf("Regions[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return MaskArrayMultiError(errors)
+	}
+
+	return nil
+}
+
+// MaskArrayMultiError is an error wrapping multiple validation errors returned
+// by MaskArray.ValidateAll() if the designated constraints aren't met.
+type MaskArrayMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MaskArrayMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MaskArrayMultiError) AllErrors() []error { return m }
+
+// MaskArrayValidationError is the validation error returned by
+// MaskArray.Validate if the designated constraints aren't met.
+type MaskArrayValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MaskArrayValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MaskArrayValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MaskArrayValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MaskArrayValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MaskArrayValidationError) ErrorName() string { return "MaskArrayValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MaskArrayValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMaskArray.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MaskArrayValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MaskArrayValidationError{}
+
+// Validate checks the field values on MaskArrayRegions with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MaskArrayRegions) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MaskArrayRegions with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MaskArrayRegionsMultiError, or nil if none found.
+func (m *MaskArrayRegions) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MaskArrayRegions) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for LabelNumber
+
+	// no validation rules for LabelName
+
+	// no validation rules for Max
+
+	// no validation rules for Min
+
+	// no validation rules for Avg
+
+	// no validation rules for Deltat
+
+	// no validation rules for Ratio
+
+	if len(errors) > 0 {
+		return MaskArrayRegionsMultiError(errors)
+	}
+
+	return nil
+}
+
+// MaskArrayRegionsMultiError is an error wrapping multiple validation errors
+// returned by MaskArrayRegions.ValidateAll() if the designated constraints
+// aren't met.
+type MaskArrayRegionsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MaskArrayRegionsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MaskArrayRegionsMultiError) AllErrors() []error { return m }
+
+// MaskArrayRegionsValidationError is the validation error returned by
+// MaskArrayRegions.Validate if the designated constraints aren't met.
+type MaskArrayRegionsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MaskArrayRegionsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MaskArrayRegionsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MaskArrayRegionsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MaskArrayRegionsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MaskArrayRegionsValidationError) ErrorName() string { return "MaskArrayRegionsValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MaskArrayRegionsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMaskArrayRegions.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MaskArrayRegionsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MaskArrayRegionsValidationError{}
+
+// Validate checks the field values on PointArray with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PointArray) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PointArray with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PointArrayMultiError, or
+// nil if none found.
+func (m *PointArray) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PointArray) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ImgType
+
+	for idx, item := range m.GetPoints() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PointArrayValidationError{
+						field:  fmt.Sprintf("Points[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PointArrayValidationError{
+						field:  fmt.Sprintf("Points[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PointArrayValidationError{
+					field:  fmt.Sprintf("Points[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PointArrayMultiError(errors)
+	}
+
+	return nil
+}
+
+// PointArrayMultiError is an error wrapping multiple validation errors
+// returned by PointArray.ValidateAll() if the designated constraints aren't met.
+type PointArrayMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PointArrayMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PointArrayMultiError) AllErrors() []error { return m }
+
+// PointArrayValidationError is the validation error returned by
+// PointArray.Validate if the designated constraints aren't met.
+type PointArrayValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PointArrayValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PointArrayValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PointArrayValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PointArrayValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PointArrayValidationError) ErrorName() string { return "PointArrayValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PointArrayValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPointArray.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PointArrayValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PointArrayValidationError{}
+
+// Validate checks the field values on PointArrayPoints with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *PointArrayPoints) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PointArrayPoints with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PointArrayPointsMultiError, or nil if none found.
+func (m *PointArrayPoints) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PointArrayPoints) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Location
+
+	// no validation rules for Temp
+
+	// no validation rules for Deltat
+
+	// no validation rules for Code
+
+	// no validation rules for Status
+
+	// no validation rules for Deviation
+
+	// no validation rules for Difference
+
+	// no validation rules for CurrentTemperature
+
+	if len(errors) > 0 {
+		return PointArrayPointsMultiError(errors)
+	}
+
+	return nil
+}
+
+// PointArrayPointsMultiError is an error wrapping multiple validation errors
+// returned by PointArrayPoints.ValidateAll() if the designated constraints
+// aren't met.
+type PointArrayPointsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PointArrayPointsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PointArrayPointsMultiError) AllErrors() []error { return m }
+
+// PointArrayPointsValidationError is the validation error returned by
+// PointArrayPoints.Validate if the designated constraints aren't met.
+type PointArrayPointsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PointArrayPointsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PointArrayPointsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PointArrayPointsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PointArrayPointsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PointArrayPointsValidationError) ErrorName() string { return "PointArrayPointsValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PointArrayPointsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPointArrayPoints.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PointArrayPointsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PointArrayPointsValidationError{}
+
+// Validate checks the field values on JingluoArray with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *JingluoArray) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on JingluoArray with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in JingluoArrayMultiError, or
+// nil if none found.
+func (m *JingluoArray) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *JingluoArray) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Code
+
+	// no validation rules for JingluoStatus
+
+	// no validation rules for JingluoDeviation
+
+	// no validation rules for CircleStatus
+
+	// no validation rules for CircleDeviation
+
+	if len(errors) > 0 {
+		return JingluoArrayMultiError(errors)
+	}
+
+	return nil
+}
+
+// JingluoArrayMultiError is an error wrapping multiple validation errors
+// returned by JingluoArray.ValidateAll() if the designated constraints aren't met.
+type JingluoArrayMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m JingluoArrayMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m JingluoArrayMultiError) AllErrors() []error { return m }
+
+// JingluoArrayValidationError is the validation error returned by
+// JingluoArray.Validate if the designated constraints aren't met.
+type JingluoArrayValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e JingluoArrayValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e JingluoArrayValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e JingluoArrayValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e JingluoArrayValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e JingluoArrayValidationError) ErrorName() string { return "JingluoArrayValidationError" }
+
+// Error satisfies the builtin error interface
+func (e JingluoArrayValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sJingluoArray.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = JingluoArrayValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = JingluoArrayValidationError{}

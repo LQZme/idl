@@ -243,14 +243,61 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/medicalConstitution"
-          }
+          },
+          "title": "体质信息集合"
         },
         "syndrome": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/medicalSyndrome"
-          }
+          },
+          "title": "证候对象集合"
+        },
+        "syndromeStatus": {
+          "type": "string",
+          "title": "证候状态"
+        },
+        "yinYangStatus": {
+          "type": "string",
+          "title": "阴阳状态"
+        },
+        "statusScore": {
+          "type": "number",
+          "format": "double",
+          "title": "全身状态得分"
+        },
+        "hbTemps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalHbTemps"
+          },
+          "title": "脏腑区域温度数组"
+        },
+        "maskArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalMaskArray"
+          },
+          "title": "标注信息集合"
+        },
+        "pointArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalPointArray"
+          },
+          "title": "穴位信息集合"
+        },
+        "jingluoArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalJingluoArray"
+          },
+          "title": "经络数组"
         }
       }
     },
@@ -304,6 +351,57 @@
         }
       }
     },
+    "medicalHbTemps": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "temp": {
+          "$ref": "#/definitions/medicalHbTempsTemp"
+        }
+      }
+    },
+    "medicalHbTempsTemp": {
+      "type": "object",
+      "properties": {
+        "max": {
+          "type": "string"
+        },
+        "min": {
+          "type": "string"
+        },
+        "avg": {
+          "type": "string"
+        },
+        "delta": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalJingluoArray": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "jingluoStatus": {
+          "type": "string"
+        },
+        "jingluoDeviation": {
+          "type": "string"
+        },
+        "circleStatus": {
+          "type": "string"
+        },
+        "circleDeviation": {
+          "type": "string"
+        }
+      }
+    },
     "medicalListAlgoRecordResponse": {
       "type": "object",
       "properties": {
@@ -314,6 +412,100 @@
             "$ref": "#/definitions/medicalTAlgoRecord"
           },
           "title": "list"
+        }
+      }
+    },
+    "medicalMaskArray": {
+      "type": "object",
+      "properties": {
+        "imgType": {
+          "type": "string"
+        },
+        "maskCode": {
+          "type": "string"
+        },
+        "maskImg": {
+          "type": "string"
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalMaskArrayRegions"
+          }
+        }
+      }
+    },
+    "medicalMaskArrayRegions": {
+      "type": "object",
+      "properties": {
+        "labelNumber": {
+          "type": "string"
+        },
+        "labelName": {
+          "type": "string"
+        },
+        "max": {
+          "type": "string"
+        },
+        "min": {
+          "type": "string"
+        },
+        "avg": {
+          "type": "string"
+        },
+        "deltat": {
+          "type": "string"
+        },
+        "ratio": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalPointArray": {
+      "type": "object",
+      "properties": {
+        "imgType": {
+          "type": "string"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalPointArrayPoints"
+          }
+        }
+      }
+    },
+    "medicalPointArrayPoints": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "temp": {
+          "type": "string"
+        },
+        "deltat": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "deviation": {
+          "type": "string"
+        },
+        "difference": {
+          "type": "string"
+        },
+        "currentTemperature": {
+          "type": "string"
         }
       }
     },
@@ -384,6 +576,48 @@
           "type": "string"
         },
         "GBCode": {
+          "type": "string"
+        },
+        "severityScore": {
+          "type": "number",
+          "format": "double"
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalSyndromeContent"
+          }
+        }
+      }
+    },
+    "medicalSyndromeContent": {
+      "type": "object",
+      "properties": {
+        "imgType": {
+          "type": "string"
+        },
+        "maskCode": {
+          "type": "string"
+        },
+        "location": {
+          "$ref": "#/definitions/medicalSyndromeContentLocation"
+        }
+      }
+    },
+    "medicalSyndromeContentLocation": {
+      "type": "object",
+      "properties": {
+        "regionLabel": {
+          "type": "string"
+        },
+        "regionName": {
+          "type": "string"
+        },
+        "regionLocation": {
+          "type": "string"
+        },
+        "res": {
           "type": "string"
         }
       }

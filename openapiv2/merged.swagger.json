@@ -9517,6 +9517,34 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"medicalHbTemps": {
+			"properties": {
+				"name": {
+					"type": "string"
+				},
+				"temp": {
+					"$ref": "#/definitions/medicalHbTempsTemp"
+				}
+			},
+			"type": "object"
+		},
+		"medicalHbTempsTemp": {
+			"properties": {
+				"avg": {
+					"type": "string"
+				},
+				"delta": {
+					"type": "string"
+				},
+				"max": {
+					"type": "string"
+				},
+				"min": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalInfraredCheckFinishRequest": {
 			"properties": {
 				"checkId": {
@@ -9530,6 +9558,29 @@
 				"result": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalJingluoArray": {
+			"properties": {
+				"circleDeviation": {
+					"type": "string"
+				},
+				"circleStatus": {
+					"type": "string"
+				},
+				"code": {
+					"type": "string"
+				},
+				"jingluoDeviation": {
+					"type": "string"
+				},
+				"jingluoStatus": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -9746,6 +9797,53 @@
 			},
 			"type": "object"
 		},
+		"medicalMaskArray": {
+			"properties": {
+				"imgType": {
+					"type": "string"
+				},
+				"maskCode": {
+					"type": "string"
+				},
+				"maskImg": {
+					"type": "string"
+				},
+				"regions": {
+					"items": {
+						"$ref": "#/definitions/medicalMaskArrayRegions",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalMaskArrayRegions": {
+			"properties": {
+				"avg": {
+					"type": "string"
+				},
+				"deltat": {
+					"type": "string"
+				},
+				"labelName": {
+					"type": "string"
+				},
+				"labelNumber": {
+					"type": "string"
+				},
+				"max": {
+					"type": "string"
+				},
+				"min": {
+					"type": "string"
+				},
+				"ratio": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalPatientTongueImgAiResultJoinVo": {
 			"properties": {
 				"tongueNature": {
@@ -9758,6 +9856,53 @@
 				},
 				"tongueNatureNameStr": {
 					"title": "识别出的舌质集合 名字集合，如：淡白,胖舌,裂纹",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalPointArray": {
+			"properties": {
+				"imgType": {
+					"type": "string"
+				},
+				"points": {
+					"items": {
+						"$ref": "#/definitions/medicalPointArrayPoints",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalPointArrayPoints": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"currentTemperature": {
+					"type": "string"
+				},
+				"deltat": {
+					"type": "string"
+				},
+				"deviation": {
+					"type": "string"
+				},
+				"difference": {
+					"type": "string"
+				},
+				"location": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"status": {
+					"type": "string"
+				},
+				"temp": {
 					"type": "string"
 				}
 			},
@@ -10281,6 +10426,37 @@
 					"type": "string"
 				},
 				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalSyndromeContent": {
+			"properties": {
+				"imgType": {
+					"type": "string"
+				},
+				"location": {
+					"$ref": "#/definitions/medicalSyndromeContentLocation"
+				},
+				"maskCode": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalSyndromeContentLocation": {
+			"properties": {
+				"regionLabel": {
+					"type": "string"
+				},
+				"regionLocation": {
+					"type": "string"
+				},
+				"regionName": {
+					"type": "string"
+				},
+				"res": {
 					"type": "string"
 				}
 			},
