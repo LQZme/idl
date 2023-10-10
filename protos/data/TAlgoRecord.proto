@@ -172,7 +172,7 @@ message AlgoRecordResult {
   // 证候对象集合
   repeated Syndrome syndrome = 2;
   // 证候状态
-  string syndrome_status = 3;
+  string syndromeStatus = 3;
   // 阴阳状态
   string yin_yang_status = 4;
   // 全身状态得分
@@ -196,8 +196,8 @@ message Constitution {
 
 message Syndrome {
   string name = 1;
-  string GB_code = 2;
-  double severity_score = 3;
+  string GBCode = 2;
+  double severityScore = 3;
   repeated SyndromeContent content = 4;
 
 }
