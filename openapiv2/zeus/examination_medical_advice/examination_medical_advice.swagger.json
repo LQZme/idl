@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceList"
+              "$ref": "#/definitions/examination_medical_adviceCreateUpdateResponse"
             }
           },
           "default": {
@@ -40,7 +40,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceList"
+              "$ref": "#/definitions/examination_medical_adviceCreateUpdateRequest"
             }
           }
         ],
@@ -84,6 +84,39 @@
     }
   },
   "definitions": {
+    "examination_medical_adviceCreateUpdateRequest": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
+        }
+      }
+    },
+    "examination_medical_adviceCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "examination_medical_adviceExaminationMedicalAdvice": {
       "type": "object",
       "properties": {
@@ -157,18 +190,6 @@
         }
       },
       "title": "检查项目医嘱表"
-    },
-    "examination_medical_adviceExaminationMedicalAdviceList": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
-          }
-        }
-      }
     },
     "protobufAny": {
       "type": "object",

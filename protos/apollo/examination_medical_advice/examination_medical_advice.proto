@@ -10,11 +10,21 @@ import "google/protobuf/empty.proto";
 
 service ExaminationMedicalAdviceService {
   // 创建/更新检查项目
-  rpc CreateUpdate(ExaminationMedicalAdviceList) returns(ExaminationMedicalAdviceList) {};
+  rpc CreateUpdate(CreateUpdateRequest) returns(CreateUpdateResponse) {};
   // 删除
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
   // 获取
-  rpc Get(GetRequest) returns(ExaminationMedicalAdviceList) {};
+  rpc Get(GetRequest) returns(GetResponse) {};
+}
+
+message CreateUpdateRequest {
+  int64 medical_record_id = 1; // 病历id
+  repeated ExaminationMedicalAdvice items = 2;
+}
+
+message CreateUpdateResponse {
+  repeated ExaminationMedicalAdvice items = 1;
+  string update_time = 2; // 更新时间
 }
 
 // 检查项目医嘱表
@@ -37,8 +47,9 @@ message ExaminationMedicalAdvice {
   string creator = 16; // 创建人
 }
 
-message ExaminationMedicalAdviceList {
+message GetResponse {
   repeated ExaminationMedicalAdvice items = 1;
+  string update_time = 2; // 更新时间
 }
 
 message DeleteRequest {

@@ -11,7 +11,7 @@ import "apollo/examination_medical_advice/examination_medical_advice.proto";
 
 service ExaminationMedicalAdviceService {
   // 创建/更新
-  rpc CreateUpdate(apollo.examination_medical_advice.ExaminationMedicalAdviceList) returns(apollo.examination_medical_advice.ExaminationMedicalAdviceList) {
+  rpc CreateUpdate(apollo.examination_medical_advice.CreateUpdateRequest) returns(apollo.examination_medical_advice.CreateUpdateResponse) {
     option (google.api.http) = {
       post: "/v1/examination_medical_advice"
       body: "*"

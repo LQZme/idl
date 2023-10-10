@@ -1381,44 +1381,27 @@ public final class MedicalRecordOuterClass {
      * 检查项目列表
      * </pre>
      *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+     * @return Whether the examinations field is set.
      */
-    java.util.List<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice> 
-        getExaminationsList();
+    boolean hasExaminations();
     /**
      * <pre>
      * 检查项目列表
      * </pre>
      *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+     * @return The examinations.
      */
-    apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice getExaminations(int index);
+    apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse getExaminations();
     /**
      * <pre>
      * 检查项目列表
      * </pre>
      *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
      */
-    int getExaminationsCount();
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-     */
-    java.util.List<? extends apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder> 
-        getExaminationsOrBuilderList();
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-     */
-    apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder getExaminationsOrBuilder(
-        int index);
+    apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder getExaminationsOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.medical_record.GetMedicalRecordResponse}
@@ -1434,7 +1417,6 @@ public final class MedicalRecordOuterClass {
     }
     private GetMedicalRecordResponse() {
       prescriptions_ = java.util.Collections.emptyList();
-      examinations_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -1633,64 +1615,41 @@ public final class MedicalRecordOuterClass {
     }
 
     public static final int EXAMINATIONS_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private java.util.List<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice> examinations_;
+    private apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse examinations_;
     /**
      * <pre>
      * 检查项目列表
      * </pre>
      *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+     * @return Whether the examinations field is set.
      */
     @java.lang.Override
-    public java.util.List<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice> getExaminationsList() {
-      return examinations_;
+    public boolean hasExaminations() {
+      return examinations_ != null;
     }
     /**
      * <pre>
      * 检查项目列表
      * </pre>
      *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+     * @return The examinations.
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder> 
-        getExaminationsOrBuilderList() {
-      return examinations_;
+    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse getExaminations() {
+      return examinations_ == null ? apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
     }
     /**
      * <pre>
      * 检查项目列表
      * </pre>
      *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
      */
     @java.lang.Override
-    public int getExaminationsCount() {
-      return examinations_.size();
-    }
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-     */
-    @java.lang.Override
-    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice getExaminations(int index) {
-      return examinations_.get(index);
-    }
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-     */
-    @java.lang.Override
-    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder getExaminationsOrBuilder(
-        int index) {
-      return examinations_.get(index);
+    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder getExaminationsOrBuilder() {
+      return examinations_ == null ? apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1719,8 +1678,8 @@ public final class MedicalRecordOuterClass {
       if (patient_ != null) {
         output.writeMessage(4, getPatient());
       }
-      for (int i = 0; i < examinations_.size(); i++) {
-        output.writeMessage(5, examinations_.get(i));
+      if (examinations_ != null) {
+        output.writeMessage(5, getExaminations());
       }
       getUnknownFields().writeTo(output);
     }
@@ -1747,9 +1706,9 @@ public final class MedicalRecordOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getPatient());
       }
-      for (int i = 0; i < examinations_.size(); i++) {
+      if (examinations_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, examinations_.get(i));
+          .computeMessageSize(5, getExaminations());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1783,8 +1742,11 @@ public final class MedicalRecordOuterClass {
         if (!getPatient()
             .equals(other.getPatient())) return false;
       }
-      if (!getExaminationsList()
-          .equals(other.getExaminationsList())) return false;
+      if (hasExaminations() != other.hasExaminations()) return false;
+      if (hasExaminations()) {
+        if (!getExaminations()
+            .equals(other.getExaminations())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1812,9 +1774,9 @@ public final class MedicalRecordOuterClass {
         hash = (37 * hash) + PATIENT_FIELD_NUMBER;
         hash = (53 * hash) + getPatient().hashCode();
       }
-      if (getExaminationsCount() > 0) {
+      if (hasExaminations()) {
         hash = (37 * hash) + EXAMINATIONS_FIELD_NUMBER;
-        hash = (53 * hash) + getExaminationsList().hashCode();
+        hash = (53 * hash) + getExaminations().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1969,13 +1931,11 @@ public final class MedicalRecordOuterClass {
           patientBuilder_.dispose();
           patientBuilder_ = null;
         }
-        if (examinationsBuilder_ == null) {
-          examinations_ = java.util.Collections.emptyList();
-        } else {
-          examinations_ = null;
-          examinationsBuilder_.clear();
+        examinations_ = null;
+        if (examinationsBuilder_ != null) {
+          examinationsBuilder_.dispose();
+          examinationsBuilder_ = null;
         }
-        bitField0_ = (bitField0_ & ~0x00000010);
         return this;
       }
 
@@ -2018,15 +1978,6 @@ public final class MedicalRecordOuterClass {
         } else {
           result.prescriptions_ = prescriptionsBuilder_.build();
         }
-        if (examinationsBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
-            examinations_ = java.util.Collections.unmodifiableList(examinations_);
-            bitField0_ = (bitField0_ & ~0x00000010);
-          }
-          result.examinations_ = examinations_;
-        } else {
-          result.examinations_ = examinationsBuilder_.build();
-        }
       }
 
       private void buildPartial0(zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse result) {
@@ -2045,6 +1996,11 @@ public final class MedicalRecordOuterClass {
           result.patient_ = patientBuilder_ == null
               ? patient_
               : patientBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.examinations_ = examinationsBuilder_ == null
+              ? examinations_
+              : examinationsBuilder_.build();
         }
       }
 
@@ -2127,31 +2083,8 @@ public final class MedicalRecordOuterClass {
         if (other.hasPatient()) {
           mergePatient(other.getPatient());
         }
-        if (examinationsBuilder_ == null) {
-          if (!other.examinations_.isEmpty()) {
-            if (examinations_.isEmpty()) {
-              examinations_ = other.examinations_;
-              bitField0_ = (bitField0_ & ~0x00000010);
-            } else {
-              ensureExaminationsIsMutable();
-              examinations_.addAll(other.examinations_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.examinations_.isEmpty()) {
-            if (examinationsBuilder_.isEmpty()) {
-              examinationsBuilder_.dispose();
-              examinationsBuilder_ = null;
-              examinations_ = other.examinations_;
-              bitField0_ = (bitField0_ & ~0x00000010);
-              examinationsBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getExaminationsFieldBuilder() : null;
-            } else {
-              examinationsBuilder_.addAllMessages(other.examinations_);
-            }
-          }
+        if (other.hasExaminations()) {
+          mergeExaminations(other.getExaminations());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2214,16 +2147,10 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 34
               case 42: {
-                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice m =
-                    input.readMessage(
-                        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.parser(),
-                        extensionRegistry);
-                if (examinationsBuilder_ == null) {
-                  ensureExaminationsIsMutable();
-                  examinations_.add(m);
-                } else {
-                  examinationsBuilder_.addMessage(m);
-                }
+                input.readMessage(
+                    getExaminationsFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               default: {
@@ -3020,30 +2947,33 @@ public final class MedicalRecordOuterClass {
         return patientBuilder_;
       }
 
-      private java.util.List<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice> examinations_ =
-        java.util.Collections.emptyList();
-      private void ensureExaminationsIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
-          examinations_ = new java.util.ArrayList<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice>(examinations_);
-          bitField0_ |= 0x00000010;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder> examinationsBuilder_;
-
+      private apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse examinations_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder> examinationsBuilder_;
       /**
        * <pre>
        * 检查项目列表
        * </pre>
        *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+       * @return Whether the examinations field is set.
        */
-      public java.util.List<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice> getExaminationsList() {
+      public boolean hasExaminations() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 检查项目列表
+       * </pre>
+       *
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+       * @return The examinations.
+       */
+      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse getExaminations() {
         if (examinationsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(examinations_);
+          return examinations_ == null ? apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
         } else {
-          return examinationsBuilder_.getMessageList();
+          return examinationsBuilder_.getMessage();
         }
       }
       /**
@@ -3051,48 +2981,60 @@ public final class MedicalRecordOuterClass {
        * 检查项目列表
        * </pre>
        *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
        */
-      public int getExaminationsCount() {
+      public Builder setExaminations(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse value) {
         if (examinationsBuilder_ == null) {
-          return examinations_.size();
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          examinations_ = value;
         } else {
-          return examinationsBuilder_.getCount();
+          examinationsBuilder_.setMessage(value);
         }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
       }
       /**
        * <pre>
        * 检查项目列表
        * </pre>
        *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice getExaminations(int index) {
-        if (examinationsBuilder_ == null) {
-          return examinations_.get(index);
-        } else {
-          return examinationsBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
        */
       public Builder setExaminations(
-          int index, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice value) {
+          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder builderForValue) {
         if (examinationsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
+          examinations_ = builderForValue.build();
+        } else {
+          examinationsBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目列表
+       * </pre>
+       *
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+       */
+      public Builder mergeExaminations(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse value) {
+        if (examinationsBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            examinations_ != null &&
+            examinations_ != apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance()) {
+            getExaminationsBuilder().mergeFrom(value);
+          } else {
+            examinations_ = value;
           }
-          ensureExaminationsIsMutable();
-          examinations_.set(index, value);
-          onChanged();
         } else {
-          examinationsBuilder_.setMessage(index, value);
+          examinationsBuilder_.mergeFrom(value);
         }
+        bitField0_ |= 0x00000010;
+        onChanged();
         return this;
       }
       /**
@@ -3100,187 +3042,43 @@ public final class MedicalRecordOuterClass {
        * 检查项目列表
        * </pre>
        *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public Builder setExaminations(
-          int index, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder builderForValue) {
-        if (examinationsBuilder_ == null) {
-          ensureExaminationsIsMutable();
-          examinations_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          examinationsBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public Builder addExaminations(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice value) {
-        if (examinationsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureExaminationsIsMutable();
-          examinations_.add(value);
-          onChanged();
-        } else {
-          examinationsBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public Builder addExaminations(
-          int index, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice value) {
-        if (examinationsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureExaminationsIsMutable();
-          examinations_.add(index, value);
-          onChanged();
-        } else {
-          examinationsBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public Builder addExaminations(
-          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder builderForValue) {
-        if (examinationsBuilder_ == null) {
-          ensureExaminationsIsMutable();
-          examinations_.add(builderForValue.build());
-          onChanged();
-        } else {
-          examinationsBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public Builder addExaminations(
-          int index, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder builderForValue) {
-        if (examinationsBuilder_ == null) {
-          ensureExaminationsIsMutable();
-          examinations_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          examinationsBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public Builder addAllExaminations(
-          java.lang.Iterable<? extends apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice> values) {
-        if (examinationsBuilder_ == null) {
-          ensureExaminationsIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, examinations_);
-          onChanged();
-        } else {
-          examinationsBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
        */
       public Builder clearExaminations() {
-        if (examinationsBuilder_ == null) {
-          examinations_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
-          onChanged();
-        } else {
-          examinationsBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public Builder removeExaminations(int index) {
-        if (examinationsBuilder_ == null) {
-          ensureExaminationsIsMutable();
-          examinations_.remove(index);
-          onChanged();
-        } else {
-          examinationsBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder getExaminationsBuilder(
-          int index) {
-        return getExaminationsFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder getExaminationsOrBuilder(
-          int index) {
-        if (examinationsBuilder_ == null) {
-          return examinations_.get(index);  } else {
-          return examinationsBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public java.util.List<? extends apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder> 
-           getExaminationsOrBuilderList() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        examinations_ = null;
         if (examinationsBuilder_ != null) {
-          return examinationsBuilder_.getMessageOrBuilderList();
+          examinationsBuilder_.dispose();
+          examinationsBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目列表
+       * </pre>
+       *
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+       */
+      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder getExaminationsBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return getExaminationsFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 检查项目列表
+       * </pre>
+       *
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
+       */
+      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder getExaminationsOrBuilder() {
+        if (examinationsBuilder_ != null) {
+          return examinationsBuilder_.getMessageOrBuilder();
         } else {
-          return java.util.Collections.unmodifiableList(examinations_);
+          return examinations_ == null ?
+              apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
         }
       }
       /**
@@ -3288,43 +3086,15 @@ public final class MedicalRecordOuterClass {
        * 检查项目列表
        * </pre>
        *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
+       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
        */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder addExaminationsBuilder() {
-        return getExaminationsFieldBuilder().addBuilder(
-            apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder addExaminationsBuilder(
-          int index) {
-        return getExaminationsFieldBuilder().addBuilder(
-            index, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>repeated .apollo.examination_medical_advice.ExaminationMedicalAdvice examinations = 5;</code>
-       */
-      public java.util.List<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder> 
-           getExaminationsBuilderList() {
-        return getExaminationsFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder> 
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder> 
           getExaminationsFieldBuilder() {
         if (examinationsBuilder_ == null) {
-          examinationsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdvice.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.ExaminationMedicalAdviceOrBuilder>(
-                  examinations_,
-                  ((bitField0_ & 0x00000010) != 0),
+          examinationsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder>(
+                  getExaminations(),
                   getParentForChildren(),
                   isClean());
           examinations_ = null;
@@ -6853,7 +6623,7 @@ public final class MedicalRecordOuterClass {
       "ollo/patient/patient.proto\"k\n\032CreateMedi" +
       "calRecordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender" +
       "\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022" +
-      "\016\n\006doctor\030\005 \001(\t\"\232\003\n\030GetMedicalRecordResp" +
+      "\016\n\006doctor\030\005 \001(\t\"\215\003\n\030GetMedicalRecordResp" +
       "onse\022<\n\016medical_record\030\001 \001(\0132$.apollo.me" +
       "dical_record.MedicalRecord\022H\n\rprescripti" +
       "ons\030\002 \003(\01321.apollo.prescription.Prescrip" +
@@ -6861,47 +6631,47 @@ public final class MedicalRecordOuterClass {
       "nt_medical_advice\030\003 \001(\0132N.apollo.externa" +
       "l_treatment_medical_advice.ExternalTreat" +
       "mentMedicalAdviceDetail\022(\n\007patient\030\004 \001(\013" +
-      "2\027.apollo.patient.Patient\022Q\n\014examination" +
-      "s\030\005 \003(\0132;.apollo.examination_medical_adv" +
-      "ice.ExaminationMedicalAdvice\"\325\002\n\032UpdateM" +
-      "edicalRecordRequest\022\n\n\002id\030\003 \001(\003\022<\n\016medic" +
+      "2\027.apollo.patient.Patient\022D\n\014examination" +
+      "s\030\005 \001(\0132..apollo.examination_medical_adv" +
+      "ice.GetResponse\"\325\002\n\032UpdateMedicalRecordR" +
+      "equest\022\n\n\002id\030\003 \001(\003\022<\n\016medical_record\030\001 \001" +
+      "(\0132$.apollo.medical_record.MedicalRecord" +
+      "\022H\n\rprescriptions\030\002 \003(\01321.apollo.prescri" +
+      "ption.PrescriptionBasicAndDrugInfo\022y\n!ex" +
+      "ternal_treatment_medical_advice\030\004 \001(\0132N." +
+      "apollo.external_treatment_medical_advice" +
+      ".ExternalTreatmentMedicalAdviceDetail\022(\n" +
+      "\007patient\030\005 \001(\0132\027.apollo.patient.Patient\"" +
+      "\262\002\n\033UpdateMedicalRecordResponse\022<\n\016medic" +
       "al_record\030\001 \001(\0132$.apollo.medical_record." +
-      "MedicalRecord\022H\n\rprescriptions\030\002 \003(\01321.a" +
-      "pollo.prescription.PrescriptionBasicAndD" +
-      "rugInfo\022y\n!external_treatment_medical_ad" +
-      "vice\030\004 \001(\0132N.apollo.external_treatment_m" +
-      "edical_advice.ExternalTreatmentMedicalAd" +
-      "viceDetail\022(\n\007patient\030\005 \001(\0132\027.apollo.pat" +
-      "ient.Patient\"\262\002\n\033UpdateMedicalRecordResp" +
-      "onse\022<\n\016medical_record\030\001 \001(\0132$.apollo.me" +
-      "dical_record.MedicalRecord\022@\n\rprescripti" +
-      "ons\030\002 \003(\0132).apollo.prescription.CreateUp" +
-      "dateResponse\022i\n!external_treatment_medic" +
-      "al_advice\030\003 \001(\0132>.apollo.external_treatm" +
-      "ent_medical_advice.CreateUpdateResponse\022" +
-      "(\n\007patient\030\004 \001(\0132\027.apollo.patient.Patien" +
-      "t2\372\005\n\024MedicalRecordService\022\213\001\n\023CreateMed" +
-      "icalRecord\022/.zeus.medical_record.CreateM" +
-      "edicalRecordRequest\032$.apollo.medical_rec" +
-      "ord.MedicalRecord\"\035\202\323\344\223\002\027\"\022/v1/medical_r" +
-      "ecord:\001*\022\233\001\n\024GetMedicalRecordList\0222.apol" +
-      "lo.medical_record.GetMedicalRecordListRe" +
-      "quest\0323.apollo.medical_record.GetMedical" +
-      "RecordListResponse\"\032\202\323\344\223\002\024\022\022/v1/medical_" +
-      "record\022\234\001\n\023UpdateMedicalRecord\022/.zeus.me" +
-      "dical_record.UpdateMedicalRecordRequest\032" +
-      "0.zeus.medical_record.UpdateMedicalRecor" +
-      "dResponse\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{i" +
-      "d}:\001*\022\201\001\n\023DeleteMedicalRecord\0221.apollo.m" +
-      "edical_record.DeleteMedicalRecordRequest" +
-      "\032\026.google.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/me" +
-      "dical_record/{id}\022\222\001\n\020GetMedicalRecord\022." +
-      ".apollo.medical_record.GetMedicalRecordR" +
-      "equest\032-.zeus.medical_record.GetMedicalR" +
-      "ecordResponse\"\037\202\323\344\223\002\031\022\027/v1/medical_recor" +
-      "d/{id}Be\n\023zeus.medical_recordB\027MedicalRe" +
-      "cordOuterClassZ5gitlab.yzygs.com/physici" +
-      "an/idl/go/zeus/medical_recordb\006proto3"
+      "MedicalRecord\022@\n\rprescriptions\030\002 \003(\0132).a" +
+      "pollo.prescription.CreateUpdateResponse\022" +
+      "i\n!external_treatment_medical_advice\030\003 \001" +
+      "(\0132>.apollo.external_treatment_medical_a" +
+      "dvice.CreateUpdateResponse\022(\n\007patient\030\004 " +
+      "\001(\0132\027.apollo.patient.Patient2\372\005\n\024Medical" +
+      "RecordService\022\213\001\n\023CreateMedicalRecord\022/." +
+      "zeus.medical_record.CreateMedicalRecordR" +
+      "equest\032$.apollo.medical_record.MedicalRe" +
+      "cord\"\035\202\323\344\223\002\027\"\022/v1/medical_record:\001*\022\233\001\n\024" +
+      "GetMedicalRecordList\0222.apollo.medical_re" +
+      "cord.GetMedicalRecordListRequest\0323.apoll" +
+      "o.medical_record.GetMedicalRecordListRes" +
+      "ponse\"\032\202\323\344\223\002\024\022\022/v1/medical_record\022\234\001\n\023Up" +
+      "dateMedicalRecord\022/.zeus.medical_record." +
+      "UpdateMedicalRecordRequest\0320.zeus.medica" +
+      "l_record.UpdateMedicalRecordResponse\"\"\202\323" +
+      "\344\223\002\034\032\027/v1/medical_record/{id}:\001*\022\201\001\n\023Del" +
+      "eteMedicalRecord\0221.apollo.medical_record" +
+      ".DeleteMedicalRecordRequest\032\026.google.pro" +
+      "tobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_record/" +
+      "{id}\022\222\001\n\020GetMedicalRecord\022..apollo.medic" +
+      "al_record.GetMedicalRecordRequest\032-.zeus" +
+      ".medical_record.GetMedicalRecordResponse" +
+      "\"\037\202\323\344\223\002\031\022\027/v1/medical_record/{id}Be\n\023zeu" +
+      "s.medical_recordB\027MedicalRecordOuterClas" +
+      "sZ5gitlab.yzygs.com/physician/idl/go/zeu" +
+      "s/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
