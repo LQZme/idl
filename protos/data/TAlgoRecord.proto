@@ -197,7 +197,7 @@ message Constitution {
 
 message Syndrome {
   string name = 1;
-  string GBCode = 2;
+  string GB_Code = 2;
   double severity_score = 3;
   repeated SyndromeContent content = 4;
 
