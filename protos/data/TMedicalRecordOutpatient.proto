@@ -50,7 +50,7 @@ message TMedicalRecordOutpatient {
   //患者名称
   string userName = 5;
   //患者id
-  int32 userId = 6;
+  string userId = 6;
   //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
@@ -143,11 +143,15 @@ message TMedicalRecordOutpatient {
   string createTime = 51;
   //更新时间
   string updateTime = 52;
+  //病历id
+  string outpatientId = 53;
+  //医疗结构名称
+  string medicalOrganizationName = 54;
 }
 
 message GetTMedicalRecordOutpatientRequest {
   int64 id = 1;
-  int32 userId = 2;
+  string userId = 2;
 }
 
 message CreateTMedicalRecordOutpatientRequest {
@@ -160,7 +164,7 @@ message CreateTMedicalRecordOutpatientRequest {
   //患者名称
   string userName = 4;
   //患者id
-  int32 userId = 5;
+  string userId = 5;
   //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 6;
   //出生日期
@@ -249,6 +253,10 @@ message CreateTMedicalRecordOutpatientRequest {
   string auxiliaryInspectionResult = 48;
   //手机号
   string phone = 49;
+  //病历id
+  string outpatientId = 50;
+  //医疗结构名称
+  string medicalOrganizationName = 51;
 }
 
 message CreateTMedicalRecordOutpatientResponse {
@@ -269,7 +277,7 @@ message UpdateTMedicalRecordOutpatientRequest {
   //患者名称
   string userName = 5;
   //患者id
-  int32 userId = 6;
+  string userId = 6;
   //性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
@@ -358,6 +366,12 @@ message UpdateTMedicalRecordOutpatientRequest {
   string auxiliaryInspectionResult = 49;
   //手机号
   string phone = 50;
+  //病历id
+  string outpatientId = 51;
+  //医疗结构名称
+  string medicalOrganizationName = 52;
+  //门诊流水号
+  string outpatientNo = 53;
 }
 
 message UpdateTMedicalRecordOutpatientResponse {
@@ -370,7 +384,7 @@ message QueryTMedicalRecordOutpatientRequest {
   //主键
   int64 id = 1;
   //患者id
-  int32 userId = 2;
+  string userId = 2;
   //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
   string startTime = 3;
   //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
@@ -393,6 +407,8 @@ message QueryTMedicalRecordOutpatientRequest {
   string diagnosisStartTime = 12;
   //就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
   string diagnosisEndTime = 13;
+  //门诊流水号
+  string outpatientNo = 14;
 
 }
 
