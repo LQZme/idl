@@ -1855,6 +1855,12 @@ func (m *GetExecRecordResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
+	// no validation rules for Phone
+
 	if len(errors) > 0 {
 		return GetExecRecordResponseMultiError(errors)
 	}

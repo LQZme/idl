@@ -142,6 +142,68 @@ public final class AlgoRecordServiceGrpc {
     return getQueryTAlgoRecordInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest,
+      data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> getReceiveFaceV2TAlgoRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ReceiveFaceV2TAlgoRecord",
+      requestType = data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.class,
+      responseType = data.medical.AlgoRecord.ReceiveTAlgoRecordResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest,
+      data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> getReceiveFaceV2TAlgoRecordMethod() {
+    io.grpc.MethodDescriptor<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest, data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> getReceiveFaceV2TAlgoRecordMethod;
+    if ((getReceiveFaceV2TAlgoRecordMethod = AlgoRecordServiceGrpc.getReceiveFaceV2TAlgoRecordMethod) == null) {
+      synchronized (AlgoRecordServiceGrpc.class) {
+        if ((getReceiveFaceV2TAlgoRecordMethod = AlgoRecordServiceGrpc.getReceiveFaceV2TAlgoRecordMethod) == null) {
+          AlgoRecordServiceGrpc.getReceiveFaceV2TAlgoRecordMethod = getReceiveFaceV2TAlgoRecordMethod =
+              io.grpc.MethodDescriptor.<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest, data.medical.AlgoRecord.ReceiveTAlgoRecordResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ReceiveFaceV2TAlgoRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.ReceiveTAlgoRecordResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AlgoRecordServiceMethodDescriptorSupplier("ReceiveFaceV2TAlgoRecord"))
+              .build();
+        }
+      }
+    }
+    return getReceiveFaceV2TAlgoRecordMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest,
+      data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> getReceiveBodyV2TAlgoRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ReceiveBodyV2TAlgoRecord",
+      requestType = data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.class,
+      responseType = data.medical.AlgoRecord.ReceiveTAlgoRecordResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest,
+      data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> getReceiveBodyV2TAlgoRecordMethod() {
+    io.grpc.MethodDescriptor<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest, data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> getReceiveBodyV2TAlgoRecordMethod;
+    if ((getReceiveBodyV2TAlgoRecordMethod = AlgoRecordServiceGrpc.getReceiveBodyV2TAlgoRecordMethod) == null) {
+      synchronized (AlgoRecordServiceGrpc.class) {
+        if ((getReceiveBodyV2TAlgoRecordMethod = AlgoRecordServiceGrpc.getReceiveBodyV2TAlgoRecordMethod) == null) {
+          AlgoRecordServiceGrpc.getReceiveBodyV2TAlgoRecordMethod = getReceiveBodyV2TAlgoRecordMethod =
+              io.grpc.MethodDescriptor.<data.medical.AlgoRecord.ReceiveTAlgoRecordRequest, data.medical.AlgoRecord.ReceiveTAlgoRecordResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ReceiveBodyV2TAlgoRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.ReceiveTAlgoRecordResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AlgoRecordServiceMethodDescriptorSupplier("ReceiveBodyV2TAlgoRecord"))
+              .build();
+        }
+      }
+    }
+    return getReceiveBodyV2TAlgoRecordMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -233,6 +295,26 @@ public final class AlgoRecordServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryTAlgoRecordInfoMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 接收头面2.0算法推送数据
+     * </pre>
+     */
+    public void receiveFaceV2TAlgoRecord(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getReceiveFaceV2TAlgoRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 接收全身2.0算法推送数据
+     * </pre>
+     */
+    public void receiveBodyV2TAlgoRecord(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getReceiveBodyV2TAlgoRecordMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -263,6 +345,20 @@ public final class AlgoRecordServiceGrpc {
                 data.medical.AlgoRecord.QueryTAlgoRecordRequest,
                 data.medical.AlgoRecord.ListAlgoRecordResponse>(
                   this, METHODID_QUERY_TALGO_RECORD_INFO)))
+          .addMethod(
+            getReceiveFaceV2TAlgoRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.AlgoRecord.ReceiveTAlgoRecordRequest,
+                data.medical.AlgoRecord.ReceiveTAlgoRecordResponse>(
+                  this, METHODID_RECEIVE_FACE_V2TALGO_RECORD)))
+          .addMethod(
+            getReceiveBodyV2TAlgoRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.AlgoRecord.ReceiveTAlgoRecordRequest,
+                data.medical.AlgoRecord.ReceiveTAlgoRecordResponse>(
+                  this, METHODID_RECEIVE_BODY_V2TALGO_RECORD)))
           .build();
     }
   }
@@ -327,6 +423,28 @@ public final class AlgoRecordServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryTAlgoRecordInfoMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 接收头面2.0算法推送数据
+     * </pre>
+     */
+    public void receiveFaceV2TAlgoRecord(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getReceiveFaceV2TAlgoRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 接收全身2.0算法推送数据
+     * </pre>
+     */
+    public void receiveBodyV2TAlgoRecord(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getReceiveBodyV2TAlgoRecordMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -384,6 +502,26 @@ public final class AlgoRecordServiceGrpc {
     public data.medical.AlgoRecord.ListAlgoRecordResponse queryTAlgoRecordInfo(data.medical.AlgoRecord.QueryTAlgoRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryTAlgoRecordInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 接收头面2.0算法推送数据
+     * </pre>
+     */
+    public data.medical.AlgoRecord.ReceiveTAlgoRecordResponse receiveFaceV2TAlgoRecord(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getReceiveFaceV2TAlgoRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 接收全身2.0算法推送数据
+     * </pre>
+     */
+    public data.medical.AlgoRecord.ReceiveTAlgoRecordResponse receiveBodyV2TAlgoRecord(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getReceiveBodyV2TAlgoRecordMethod(), getCallOptions(), request);
     }
   }
 
@@ -447,12 +585,36 @@ public final class AlgoRecordServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getQueryTAlgoRecordInfoMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 接收头面2.0算法推送数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> receiveFaceV2TAlgoRecord(
+        data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getReceiveFaceV2TAlgoRecordMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 接收全身2.0算法推送数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse> receiveBodyV2TAlgoRecord(
+        data.medical.AlgoRecord.ReceiveTAlgoRecordRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getReceiveBodyV2TAlgoRecordMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_TALGO_RECORD = 0;
   private static final int METHODID_CREATE_TALGO_RECORD = 1;
   private static final int METHODID_UPDATE_TALGO_RECORD = 2;
   private static final int METHODID_QUERY_TALGO_RECORD_INFO = 3;
+  private static final int METHODID_RECEIVE_FACE_V2TALGO_RECORD = 4;
+  private static final int METHODID_RECEIVE_BODY_V2TALGO_RECORD = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -486,6 +648,14 @@ public final class AlgoRecordServiceGrpc {
         case METHODID_QUERY_TALGO_RECORD_INFO:
           serviceImpl.queryTAlgoRecordInfo((data.medical.AlgoRecord.QueryTAlgoRecordRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ListAlgoRecordResponse>) responseObserver);
+          break;
+        case METHODID_RECEIVE_FACE_V2TALGO_RECORD:
+          serviceImpl.receiveFaceV2TAlgoRecord((data.medical.AlgoRecord.ReceiveTAlgoRecordRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse>) responseObserver);
+          break;
+        case METHODID_RECEIVE_BODY_V2TALGO_RECORD:
+          serviceImpl.receiveBodyV2TAlgoRecord((data.medical.AlgoRecord.ReceiveTAlgoRecordRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ReceiveTAlgoRecordResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -552,6 +722,8 @@ public final class AlgoRecordServiceGrpc {
               .addMethod(getCreateTAlgoRecordMethod())
               .addMethod(getUpdateTAlgoRecordMethod())
               .addMethod(getQueryTAlgoRecordInfoMethod())
+              .addMethod(getReceiveFaceV2TAlgoRecordMethod())
+              .addMethod(getReceiveBodyV2TAlgoRecordMethod())
               .build();
         }
       }

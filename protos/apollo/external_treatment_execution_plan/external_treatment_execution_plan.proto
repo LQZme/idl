@@ -167,6 +167,9 @@ message GetExecRecordResponse {
   string remark = 27; // 备注
   string therapeutic_method = 28; // 治法
   repeated Acupoint acupoints = 39; // 穴位对照信息
+  int64 gender = 40; // 1男 2女
+  int64 age = 41; // 年龄
+  string phone = 42; // 手机号
 }
 
 message Acupoint {

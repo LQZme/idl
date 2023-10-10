@@ -30,6 +30,8 @@ type MedicalRecordInspectServiceClient interface {
 	UpdateTMedicalRecordInspect(ctx context.Context, in *UpdateTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordInspectResponse, error)
 	// 分页时间维度查询检查记录数据
 	QueryTMedicalRecordInspect(ctx context.Context, in *QueryTMedicalRecordInspectRequest, opts ...grpc.CallOption) (*ListMedicalRecordInspectResponse, error)
+	// 订阅三方数据服务
+	SubInspect(ctx context.Context, in *InspectSubRequest, opts ...grpc.CallOption) (MedicalRecordInspectService_SubInspectClient, error)
 }
 
 type medicalRecordInspectServiceClient struct {
@@ -76,6 +78,38 @@ func (c *medicalRecordInspectServiceClient) QueryTMedicalRecordInspect(ctx conte
 	return out, nil
 }
 
+func (c *medicalRecordInspectServiceClient) SubInspect(ctx context.Context, in *InspectSubRequest, opts ...grpc.CallOption) (MedicalRecordInspectService_SubInspectClient, error) {
+	stream, err := c.cc.NewStream(ctx, &MedicalRecordInspectService_ServiceDesc.Streams[0], "/data.medical.MedicalRecordInspectService/subInspect", opts...)
+	if err != nil {
+		return nil, err
+	}
+	x := &medicalRecordInspectServiceSubInspectClient{stream}
+	if err := x.ClientStream.SendMsg(in); err != nil {
+		return nil, err
+	}
+	if err := x.ClientStream.CloseSend(); err != nil {
+		return nil, err
+	}
+	return x, nil
+}
+
+type MedicalRecordInspectService_SubInspectClient interface {
+	Recv() (*InspectSubResponse, error)
+	grpc.ClientStream
+}
+
+type medicalRecordInspectServiceSubInspectClient struct {
+	grpc.ClientStream
+}
+
+func (x *medicalRecordInspectServiceSubInspectClient) Recv() (*InspectSubResponse, error) {
+	m := new(InspectSubResponse)
+	if err := x.ClientStream.RecvMsg(m); err != nil {
+		return nil, err
+	}
+	return m, nil
+}
+
 // MedicalRecordInspectServiceServer is the server API for MedicalRecordInspectService service.
 // All implementations must embed UnimplementedMedicalRecordInspectServiceServer
 // for forward compatibility
@@ -88,6 +122,8 @@ type MedicalRecordInspectServiceServer interface {
 	UpdateTMedicalRecordInspect(context.Context, *UpdateTMedicalRecordInspectRequest) (*UpdateTMedicalRecordInspectResponse, error)
 	// 分页时间维度查询检查记录数据
 	QueryTMedicalRecordInspect(context.Context, *QueryTMedicalRecordInspectRequest) (*ListMedicalRecordInspectResponse, error)
+	// 订阅三方数据服务
+	SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error
 	mustEmbedUnimplementedMedicalRecordInspectServiceServer()
 }
 
@@ -106,6 +142,9 @@ func (UnimplementedMedicalRecordInspectServiceServer) UpdateTMedicalRecordInspec
 }
 func (UnimplementedMedicalRecordInspectServiceServer) QueryTMedicalRecordInspect(context.Context, *QueryTMedicalRecordInspectRequest) (*ListMedicalRecordInspectResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTMedicalRecordInspect not implemented")
+}
+func (UnimplementedMedicalRecordInspectServiceServer) SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error {
+	return status.Errorf(codes.Unimplemented, "method SubInspect not implemented")
 }
 func (UnimplementedMedicalRecordInspectServiceServer) mustEmbedUnimplementedMedicalRecordInspectServiceServer() {
 }
@@ -193,6 +232,27 @@ func _MedicalRecordInspectService_QueryTMedicalRecordInspect_Handler(srv interfa
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordInspectService_SubInspect_Handler(srv interface{}, stream grpc.ServerStream) error {
+	m := new(InspectSubRequest)
+	if err := stream.RecvMsg(m); err != nil {
+		return err
+	}
+	return srv.(MedicalRecordInspectServiceServer).SubInspect(m, &medicalRecordInspectServiceSubInspectServer{stream})
+}
+
+type MedicalRecordInspectService_SubInspectServer interface {
+	Send(*InspectSubResponse) error
+	grpc.ServerStream
+}
+
+type medicalRecordInspectServiceSubInspectServer struct {
+	grpc.ServerStream
+}
+
+func (x *medicalRecordInspectServiceSubInspectServer) Send(m *InspectSubResponse) error {
+	return x.ServerStream.SendMsg(m)
+}
+
 // MedicalRecordInspectService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordInspectService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -217,6 +277,12 @@ var MedicalRecordInspectService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _MedicalRecordInspectService_QueryTMedicalRecordInspect_Handler,
 		},
 	},
-	Streams:  []grpc.StreamDesc{},
+	Streams: []grpc.StreamDesc{
+		{
+			StreamName:    "subInspect",
+			Handler:       _MedicalRecordInspectService_SubInspect_Handler,
+			ServerStreams: true,
+		},
+	},
 	Metadata: "data/TMedicalRecordInspect.proto",
 }

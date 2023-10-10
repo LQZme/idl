@@ -715,6 +715,20 @@
             "$ref": "#/definitions/external_treatment_execution_planAcupoint"
           },
           "title": "穴位对照信息"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
         }
       }
     },

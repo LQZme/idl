@@ -36,6 +36,17 @@ service MedicalRecordInspectService {
       body: "*"
     };
   };
+
+  //订阅三方数据服务
+  rpc subInspect (inspectSubRequest) returns (stream inspectSubResponse) {};
+}
+
+message inspectSubRequest {
+  string requestId = 1;
+}
+
+message inspectSubResponse{
+  string data = 1;
 }
 
 message TMedicalRecordInspect {
@@ -171,6 +182,14 @@ message TMedicalRecordInspect {
   string createTime = 65;
   //更新时间
   string updateTime = 66;
+  //数量单位
+  string quantity_unit = 67;
+  //检查部位备注
+  string remark = 68;
+  //病情摘要
+  string disease_abstract = 69;
+  //检查目的
+  string objective = 70;
 }
 
 
@@ -305,6 +324,14 @@ message CreateTMedicalRecordInspectRequest {
   string narcotismResult = 62;
   //诊疗过程描述
   string description = 63;
+  //数量单位
+  string quantity_unit = 64;
+  //检查部位备注
+  string remark = 65;
+  //病情摘要
+  string disease_abstract = 66;
+  //检查目的
+  string objective = 67;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -442,6 +469,14 @@ message UpdateTMedicalRecordInspectRequest {
   string narcotismResult = 63;
   //诊疗过程描述
   string description = 64;
+  //数量单位
+  string quantity_unit = 65;
+  //检查部位备注
+  string remark = 66;
+  //病情摘要
+  string disease_abstract = 67;
+  //检查目的
+  string objective = 68;
 }
 
 message UpdateTMedicalRecordInspectResponse {
