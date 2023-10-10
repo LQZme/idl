@@ -80,6 +80,14 @@ service ExternalTreatmentAllocationService {
       body: "*"
     };
   };
+
+  rpc UploadImage(apollo.external_treatment_plan.UploadImageParam) returns (apollo.external_treatment_plan.UploadImageResp){
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan_allocation/upload"
+      body: "*"
+    };
+  };
+
 }
 
 service ExternalTreatmentExecPlanService {
