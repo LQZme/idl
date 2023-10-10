@@ -1,0 +1,825 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/external_treatment_execution_plan/external_treatment_execution_plan.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ExternalTreatmentExecutionPlanService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/external_treatment_execution_plan": {
+      "get": {
+        "summary": "获取列表",
+        "operationId": "ExternalTreatmentExecutionPlanService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "order_no",
+            "description": "订单编号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "description": "姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "start_time",
+            "description": "开始时间（下单时间）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间（下单时间）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      },
+      "post": {
+        "summary": "创建外治订单",
+        "operationId": "ExternalTreatmentExecutionPlanService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planCreateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/all_record": {
+      "get": {
+        "summary": "获取该机构所有已开始的执行列表",
+        "operationId": "ExternalTreatmentExecutionPlanService_ListAllExecRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planListExecRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "status",
+            "description": "执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_name",
+            "description": "患者姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "plan_name",
+            "description": "项目名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mine",
+            "description": "是否仅看我的，1是 2否",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record": {
+      "get": {
+        "summary": "获取订单下各项目执行情况列表",
+        "operationId": "ExternalTreatmentExecutionPlanService_ListExecRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planListExecRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "订单id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record/detail/{id}": {
+      "get": {
+        "summary": "获取执行详情",
+        "operationId": "ExternalTreatmentExecutionPlanService_GetExecRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planGetExecRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "执行记录id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record/{id}": {
+      "get": {
+        "summary": "获取打印时项目执行情况",
+        "operationId": "ExternalTreatmentExecutionPlanService_PrintSituation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planPrintSituationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "外治订单项目执行记录id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      },
+      "put": {
+        "summary": "执行某项目",
+        "operationId": "ExternalTreatmentExecutionPlanService_Exec",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "外治订单项目执行记录id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "operation": {
+                  "type": "string",
+                  "format": "int64",
+                  "title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束"
+                }
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/{id}": {
+      "get": {
+        "summary": "获取详情",
+        "operationId": "ExternalTreatmentExecutionPlanService_Get",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "external_treatment_execution_planAcupoint": {
+      "type": "object",
+      "properties": {
+        "acupoint_code": {
+          "type": "string"
+        },
+        "acupoint_name": {
+          "type": "string"
+        }
+      }
+    },
+    "external_treatment_execution_planCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "diagnosis": {
+          "type": "string",
+          "title": "诊断（取自病历的中医诊断）"
+        },
+        "implement_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          },
+          "title": "该订单下的项目列表"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "开方医生"
+        },
+        "order_no": {
+          "type": "string",
+          "title": "订单编号（his）"
+        },
+        "medical_advice_time": {
+          "type": "string",
+          "title": "医嘱开立时间"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注（取自问诊病历外治医嘱）"
+        }
+      }
+    },
+    "external_treatment_execution_planExternalTreatmentOrder": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "order_no": {
+          "type": "string",
+          "title": "订单编号（his接入）"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "diagnosis": {
+          "type": "string",
+          "title": "诊断（取自问诊病历的中医诊断）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1正常 2已退费"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "开方医生"
+        },
+        "medical_advice_time": {
+          "type": "string",
+          "title": "医嘱开立时间"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注（取自问诊病历外治医嘱）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      },
+      "title": "外治订单表"
+    },
+    "external_treatment_execution_planExternalTreatmentOrderExecRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "order_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "订单id"
+        },
+        "plan_code": {
+          "type": "string",
+          "title": "项目编码"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生（开方医生）"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "exec_time": {
+          "type": "string",
+          "title": "执行时间"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "服务开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "服务结束时间"
+        },
+        "step": {
+          "type": "string",
+          "title": "操作步骤详情"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        }
+      },
+      "title": "外治订单项目执行记录表"
+    },
+    "external_treatment_execution_planExternalTreatmentOrderProjectDetail": {
+      "type": "object",
+      "properties": {
+        "plan_code": {
+          "type": "string",
+          "title": "项目编码"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "total_times": {
+          "type": "string",
+          "format": "int64",
+          "title": "总次数"
+        },
+        "surplus_times": {
+          "type": "string",
+          "format": "int64",
+          "title": "剩余次数"
+        }
+      }
+    },
+    "external_treatment_execution_planGetExecRecordResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "order_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "订单id"
+        },
+        "plan_code": {
+          "type": "string",
+          "title": "项目编码"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "treatment_room": {
+          "type": "string",
+          "title": "治疗室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生（开方医生）"
+        },
+        "physiotherapist": {
+          "type": "string",
+          "title": "理疗师"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长(分钟)"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1未开始 2待执行 3执行中 4已完成 5已撤回"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "exec_time": {
+          "type": "string",
+          "title": "执行时间"
+        },
+        "start_time": {
+          "type": "string",
+          "title": "服务开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "服务结束时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "desc": {
+          "type": "string",
+          "title": "项目介绍(方法)"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "disease": {
+          "type": "string",
+          "title": "病名"
+        },
+        "dialectical_classification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "main_acupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matching_acupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "classic_original": {
+          "type": "string",
+          "title": "经典原文"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "acupoints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_execution_planAcupoint"
+          },
+          "title": "穴位对照信息"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        }
+      }
+    },
+    "external_treatment_execution_planListExecRecordResponse": {
+      "type": "object",
+      "properties": {
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderExecRecord"
+          },
+          "title": "执行记录列表"
+        }
+      }
+    },
+    "external_treatment_execution_planListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+          },
+          "title": "外治订单详情列表"
+        }
+      }
+    },
+    "external_treatment_execution_planOrderDetail": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder",
+          "title": "基本信息"
+        },
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail"
+          },
+          "title": "该订单下的项目详情"
+        }
+      }
+    },
+    "external_treatment_execution_planPrintSituationResponse": {
+      "type": "object",
+      "properties": {
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail"
+          },
+          "title": "各项目剩余次数详情"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
