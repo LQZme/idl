@@ -9973,6 +9973,138 @@ public final class AlgoRecord {
      * <code>.data.medical.AlgoRecordResult result = 4;</code>
      */
     data.medical.AlgoRecord.AlgoRecordResultOrBuilder getResultOrBuilder();
+
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    java.util.List<data.medical.AlgoRecord.MaskArray> 
+        getMaskArrayList();
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    data.medical.AlgoRecord.MaskArray getMaskArray(int index);
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    int getMaskArrayCount();
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
+        getMaskArrayOrBuilderList();
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    java.util.List<data.medical.AlgoRecord.PointArray> 
+        getPointArrayList();
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    data.medical.AlgoRecord.PointArray getPointArray(int index);
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    int getPointArrayCount();
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
+        getPointArrayOrBuilderList();
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    java.util.List<data.medical.AlgoRecord.JingluoArray> 
+        getJingluoArrayList();
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    data.medical.AlgoRecord.JingluoArray getJingluoArray(int index);
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    int getJingluoArrayCount();
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
+        getJingluoArrayOrBuilderList();
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code data.medical.AlgoRecordData}
@@ -9990,6 +10122,9 @@ public final class AlgoRecord {
       requestId_ = "";
       checkId_ = "";
       algoVersion_ = "";
+      maskArray_ = java.util.Collections.emptyList();
+      pointArray_ = java.util.Collections.emptyList();
+      jingluoArray_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -10155,6 +10290,189 @@ public final class AlgoRecord {
       return result_ == null ? data.medical.AlgoRecord.AlgoRecordResult.getDefaultInstance() : result_;
     }
 
+    public static final int MASK_ARRAY_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.AlgoRecord.MaskArray> maskArray_;
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.AlgoRecord.MaskArray> getMaskArrayList() {
+      return maskArray_;
+    }
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
+        getMaskArrayOrBuilderList() {
+      return maskArray_;
+    }
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    @java.lang.Override
+    public int getMaskArrayCount() {
+      return maskArray_.size();
+    }
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    @java.lang.Override
+    public data.medical.AlgoRecord.MaskArray getMaskArray(int index) {
+      return maskArray_.get(index);
+    }
+    /**
+     * <pre>
+     * 标注信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+     */
+    @java.lang.Override
+    public data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
+        int index) {
+      return maskArray_.get(index);
+    }
+
+    public static final int POINT_ARRAY_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.AlgoRecord.PointArray> pointArray_;
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.AlgoRecord.PointArray> getPointArrayList() {
+      return pointArray_;
+    }
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
+        getPointArrayOrBuilderList() {
+      return pointArray_;
+    }
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    @java.lang.Override
+    public int getPointArrayCount() {
+      return pointArray_.size();
+    }
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    @java.lang.Override
+    public data.medical.AlgoRecord.PointArray getPointArray(int index) {
+      return pointArray_.get(index);
+    }
+    /**
+     * <pre>
+     * 穴位信息集合
+     * </pre>
+     *
+     * <code>repeated .data.medical.PointArray point_array = 6;</code>
+     */
+    @java.lang.Override
+    public data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
+        int index) {
+      return pointArray_.get(index);
+    }
+
+    public static final int JINGLUO_ARRAY_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.AlgoRecord.JingluoArray> jingluoArray_;
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.AlgoRecord.JingluoArray> getJingluoArrayList() {
+      return jingluoArray_;
+    }
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
+        getJingluoArrayOrBuilderList() {
+      return jingluoArray_;
+    }
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    @java.lang.Override
+    public int getJingluoArrayCount() {
+      return jingluoArray_.size();
+    }
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    @java.lang.Override
+    public data.medical.AlgoRecord.JingluoArray getJingluoArray(int index) {
+      return jingluoArray_.get(index);
+    }
+    /**
+     * <pre>
+     * 经络数组
+     * </pre>
+     *
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+     */
+    @java.lang.Override
+    public data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
+        int index) {
+      return jingluoArray_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10181,6 +10499,15 @@ public final class AlgoRecord {
       if (result_ != null) {
         output.writeMessage(4, getResult());
       }
+      for (int i = 0; i < maskArray_.size(); i++) {
+        output.writeMessage(5, maskArray_.get(i));
+      }
+      for (int i = 0; i < pointArray_.size(); i++) {
+        output.writeMessage(6, pointArray_.get(i));
+      }
+      for (int i = 0; i < jingluoArray_.size(); i++) {
+        output.writeMessage(7, jingluoArray_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10202,6 +10529,18 @@ public final class AlgoRecord {
       if (result_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getResult());
+      }
+      for (int i = 0; i < maskArray_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, maskArray_.get(i));
+      }
+      for (int i = 0; i < pointArray_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, pointArray_.get(i));
+      }
+      for (int i = 0; i < jingluoArray_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, jingluoArray_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10229,6 +10568,12 @@ public final class AlgoRecord {
         if (!getResult()
             .equals(other.getResult())) return false;
       }
+      if (!getMaskArrayList()
+          .equals(other.getMaskArrayList())) return false;
+      if (!getPointArrayList()
+          .equals(other.getPointArrayList())) return false;
+      if (!getJingluoArrayList()
+          .equals(other.getJingluoArrayList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10249,6 +10594,18 @@ public final class AlgoRecord {
       if (hasResult()) {
         hash = (37 * hash) + RESULT_FIELD_NUMBER;
         hash = (53 * hash) + getResult().hashCode();
+      }
+      if (getMaskArrayCount() > 0) {
+        hash = (37 * hash) + MASK_ARRAY_FIELD_NUMBER;
+        hash = (53 * hash) + getMaskArrayList().hashCode();
+      }
+      if (getPointArrayCount() > 0) {
+        hash = (37 * hash) + POINT_ARRAY_FIELD_NUMBER;
+        hash = (53 * hash) + getPointArrayList().hashCode();
+      }
+      if (getJingluoArrayCount() > 0) {
+        hash = (37 * hash) + JINGLUO_ARRAY_FIELD_NUMBER;
+        hash = (53 * hash) + getJingluoArrayList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -10389,6 +10746,27 @@ public final class AlgoRecord {
           resultBuilder_.dispose();
           resultBuilder_ = null;
         }
+        if (maskArrayBuilder_ == null) {
+          maskArray_ = java.util.Collections.emptyList();
+        } else {
+          maskArray_ = null;
+          maskArrayBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000010);
+        if (pointArrayBuilder_ == null) {
+          pointArray_ = java.util.Collections.emptyList();
+        } else {
+          pointArray_ = null;
+          pointArrayBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000020);
+        if (jingluoArrayBuilder_ == null) {
+          jingluoArray_ = java.util.Collections.emptyList();
+        } else {
+          jingluoArray_ = null;
+          jingluoArrayBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
         return this;
       }
 
@@ -10415,9 +10793,40 @@ public final class AlgoRecord {
       @java.lang.Override
       public data.medical.AlgoRecord.AlgoRecordData buildPartial() {
         data.medical.AlgoRecord.AlgoRecordData result = new data.medical.AlgoRecord.AlgoRecordData(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(data.medical.AlgoRecord.AlgoRecordData result) {
+        if (maskArrayBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            maskArray_ = java.util.Collections.unmodifiableList(maskArray_);
+            bitField0_ = (bitField0_ & ~0x00000010);
+          }
+          result.maskArray_ = maskArray_;
+        } else {
+          result.maskArray_ = maskArrayBuilder_.build();
+        }
+        if (pointArrayBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0)) {
+            pointArray_ = java.util.Collections.unmodifiableList(pointArray_);
+            bitField0_ = (bitField0_ & ~0x00000020);
+          }
+          result.pointArray_ = pointArray_;
+        } else {
+          result.pointArray_ = pointArrayBuilder_.build();
+        }
+        if (jingluoArrayBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            jingluoArray_ = java.util.Collections.unmodifiableList(jingluoArray_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.jingluoArray_ = jingluoArray_;
+        } else {
+          result.jingluoArray_ = jingluoArrayBuilder_.build();
+        }
       }
 
       private void buildPartial0(data.medical.AlgoRecord.AlgoRecordData result) {
@@ -10500,6 +10909,84 @@ public final class AlgoRecord {
         if (other.hasResult()) {
           mergeResult(other.getResult());
         }
+        if (maskArrayBuilder_ == null) {
+          if (!other.maskArray_.isEmpty()) {
+            if (maskArray_.isEmpty()) {
+              maskArray_ = other.maskArray_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+            } else {
+              ensureMaskArrayIsMutable();
+              maskArray_.addAll(other.maskArray_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.maskArray_.isEmpty()) {
+            if (maskArrayBuilder_.isEmpty()) {
+              maskArrayBuilder_.dispose();
+              maskArrayBuilder_ = null;
+              maskArray_ = other.maskArray_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+              maskArrayBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMaskArrayFieldBuilder() : null;
+            } else {
+              maskArrayBuilder_.addAllMessages(other.maskArray_);
+            }
+          }
+        }
+        if (pointArrayBuilder_ == null) {
+          if (!other.pointArray_.isEmpty()) {
+            if (pointArray_.isEmpty()) {
+              pointArray_ = other.pointArray_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensurePointArrayIsMutable();
+              pointArray_.addAll(other.pointArray_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.pointArray_.isEmpty()) {
+            if (pointArrayBuilder_.isEmpty()) {
+              pointArrayBuilder_.dispose();
+              pointArrayBuilder_ = null;
+              pointArray_ = other.pointArray_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              pointArrayBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPointArrayFieldBuilder() : null;
+            } else {
+              pointArrayBuilder_.addAllMessages(other.pointArray_);
+            }
+          }
+        }
+        if (jingluoArrayBuilder_ == null) {
+          if (!other.jingluoArray_.isEmpty()) {
+            if (jingluoArray_.isEmpty()) {
+              jingluoArray_ = other.jingluoArray_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureJingluoArrayIsMutable();
+              jingluoArray_.addAll(other.jingluoArray_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.jingluoArray_.isEmpty()) {
+            if (jingluoArrayBuilder_.isEmpty()) {
+              jingluoArrayBuilder_.dispose();
+              jingluoArrayBuilder_ = null;
+              jingluoArray_ = other.jingluoArray_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              jingluoArrayBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getJingluoArrayFieldBuilder() : null;
+            } else {
+              jingluoArrayBuilder_.addAllMessages(other.jingluoArray_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10548,6 +11035,45 @@ public final class AlgoRecord {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                data.medical.AlgoRecord.MaskArray m =
+                    input.readMessage(
+                        data.medical.AlgoRecord.MaskArray.parser(),
+                        extensionRegistry);
+                if (maskArrayBuilder_ == null) {
+                  ensureMaskArrayIsMutable();
+                  maskArray_.add(m);
+                } else {
+                  maskArrayBuilder_.addMessage(m);
+                }
+                break;
+              } // case 42
+              case 50: {
+                data.medical.AlgoRecord.PointArray m =
+                    input.readMessage(
+                        data.medical.AlgoRecord.PointArray.parser(),
+                        extensionRegistry);
+                if (pointArrayBuilder_ == null) {
+                  ensurePointArrayIsMutable();
+                  pointArray_.add(m);
+                } else {
+                  pointArrayBuilder_.addMessage(m);
+                }
+                break;
+              } // case 50
+              case 58: {
+                data.medical.AlgoRecord.JingluoArray m =
+                    input.readMessage(
+                        data.medical.AlgoRecord.JingluoArray.parser(),
+                        extensionRegistry);
+                if (jingluoArrayBuilder_ == null) {
+                  ensureJingluoArrayIsMutable();
+                  jingluoArray_.add(m);
+                } else {
+                  jingluoArrayBuilder_.addMessage(m);
+                }
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10899,6 +11425,942 @@ public final class AlgoRecord {
         }
         return resultBuilder_;
       }
+
+      private java.util.List<data.medical.AlgoRecord.MaskArray> maskArray_ =
+        java.util.Collections.emptyList();
+      private void ensureMaskArrayIsMutable() {
+        if (!((bitField0_ & 0x00000010) != 0)) {
+          maskArray_ = new java.util.ArrayList<data.medical.AlgoRecord.MaskArray>(maskArray_);
+          bitField0_ |= 0x00000010;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.AlgoRecord.MaskArray, data.medical.AlgoRecord.MaskArray.Builder, data.medical.AlgoRecord.MaskArrayOrBuilder> maskArrayBuilder_;
+
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public java.util.List<data.medical.AlgoRecord.MaskArray> getMaskArrayList() {
+        if (maskArrayBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(maskArray_);
+        } else {
+          return maskArrayBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public int getMaskArrayCount() {
+        if (maskArrayBuilder_ == null) {
+          return maskArray_.size();
+        } else {
+          return maskArrayBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public data.medical.AlgoRecord.MaskArray getMaskArray(int index) {
+        if (maskArrayBuilder_ == null) {
+          return maskArray_.get(index);
+        } else {
+          return maskArrayBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder setMaskArray(
+          int index, data.medical.AlgoRecord.MaskArray value) {
+        if (maskArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMaskArrayIsMutable();
+          maskArray_.set(index, value);
+          onChanged();
+        } else {
+          maskArrayBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder setMaskArray(
+          int index, data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
+        if (maskArrayBuilder_ == null) {
+          ensureMaskArrayIsMutable();
+          maskArray_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          maskArrayBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder addMaskArray(data.medical.AlgoRecord.MaskArray value) {
+        if (maskArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMaskArrayIsMutable();
+          maskArray_.add(value);
+          onChanged();
+        } else {
+          maskArrayBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder addMaskArray(
+          int index, data.medical.AlgoRecord.MaskArray value) {
+        if (maskArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMaskArrayIsMutable();
+          maskArray_.add(index, value);
+          onChanged();
+        } else {
+          maskArrayBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder addMaskArray(
+          data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
+        if (maskArrayBuilder_ == null) {
+          ensureMaskArrayIsMutable();
+          maskArray_.add(builderForValue.build());
+          onChanged();
+        } else {
+          maskArrayBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder addMaskArray(
+          int index, data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
+        if (maskArrayBuilder_ == null) {
+          ensureMaskArrayIsMutable();
+          maskArray_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          maskArrayBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder addAllMaskArray(
+          java.lang.Iterable<? extends data.medical.AlgoRecord.MaskArray> values) {
+        if (maskArrayBuilder_ == null) {
+          ensureMaskArrayIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, maskArray_);
+          onChanged();
+        } else {
+          maskArrayBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder clearMaskArray() {
+        if (maskArrayBuilder_ == null) {
+          maskArray_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000010);
+          onChanged();
+        } else {
+          maskArrayBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public Builder removeMaskArray(int index) {
+        if (maskArrayBuilder_ == null) {
+          ensureMaskArrayIsMutable();
+          maskArray_.remove(index);
+          onChanged();
+        } else {
+          maskArrayBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public data.medical.AlgoRecord.MaskArray.Builder getMaskArrayBuilder(
+          int index) {
+        return getMaskArrayFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
+          int index) {
+        if (maskArrayBuilder_ == null) {
+          return maskArray_.get(index);  } else {
+          return maskArrayBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
+           getMaskArrayOrBuilderList() {
+        if (maskArrayBuilder_ != null) {
+          return maskArrayBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(maskArray_);
+        }
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public data.medical.AlgoRecord.MaskArray.Builder addMaskArrayBuilder() {
+        return getMaskArrayFieldBuilder().addBuilder(
+            data.medical.AlgoRecord.MaskArray.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public data.medical.AlgoRecord.MaskArray.Builder addMaskArrayBuilder(
+          int index) {
+        return getMaskArrayFieldBuilder().addBuilder(
+            index, data.medical.AlgoRecord.MaskArray.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 标注信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.MaskArray mask_array = 5;</code>
+       */
+      public java.util.List<data.medical.AlgoRecord.MaskArray.Builder> 
+           getMaskArrayBuilderList() {
+        return getMaskArrayFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.AlgoRecord.MaskArray, data.medical.AlgoRecord.MaskArray.Builder, data.medical.AlgoRecord.MaskArrayOrBuilder> 
+          getMaskArrayFieldBuilder() {
+        if (maskArrayBuilder_ == null) {
+          maskArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.AlgoRecord.MaskArray, data.medical.AlgoRecord.MaskArray.Builder, data.medical.AlgoRecord.MaskArrayOrBuilder>(
+                  maskArray_,
+                  ((bitField0_ & 0x00000010) != 0),
+                  getParentForChildren(),
+                  isClean());
+          maskArray_ = null;
+        }
+        return maskArrayBuilder_;
+      }
+
+      private java.util.List<data.medical.AlgoRecord.PointArray> pointArray_ =
+        java.util.Collections.emptyList();
+      private void ensurePointArrayIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          pointArray_ = new java.util.ArrayList<data.medical.AlgoRecord.PointArray>(pointArray_);
+          bitField0_ |= 0x00000020;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.AlgoRecord.PointArray, data.medical.AlgoRecord.PointArray.Builder, data.medical.AlgoRecord.PointArrayOrBuilder> pointArrayBuilder_;
+
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public java.util.List<data.medical.AlgoRecord.PointArray> getPointArrayList() {
+        if (pointArrayBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(pointArray_);
+        } else {
+          return pointArrayBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public int getPointArrayCount() {
+        if (pointArrayBuilder_ == null) {
+          return pointArray_.size();
+        } else {
+          return pointArrayBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public data.medical.AlgoRecord.PointArray getPointArray(int index) {
+        if (pointArrayBuilder_ == null) {
+          return pointArray_.get(index);
+        } else {
+          return pointArrayBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder setPointArray(
+          int index, data.medical.AlgoRecord.PointArray value) {
+        if (pointArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePointArrayIsMutable();
+          pointArray_.set(index, value);
+          onChanged();
+        } else {
+          pointArrayBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder setPointArray(
+          int index, data.medical.AlgoRecord.PointArray.Builder builderForValue) {
+        if (pointArrayBuilder_ == null) {
+          ensurePointArrayIsMutable();
+          pointArray_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          pointArrayBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder addPointArray(data.medical.AlgoRecord.PointArray value) {
+        if (pointArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePointArrayIsMutable();
+          pointArray_.add(value);
+          onChanged();
+        } else {
+          pointArrayBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder addPointArray(
+          int index, data.medical.AlgoRecord.PointArray value) {
+        if (pointArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePointArrayIsMutable();
+          pointArray_.add(index, value);
+          onChanged();
+        } else {
+          pointArrayBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder addPointArray(
+          data.medical.AlgoRecord.PointArray.Builder builderForValue) {
+        if (pointArrayBuilder_ == null) {
+          ensurePointArrayIsMutable();
+          pointArray_.add(builderForValue.build());
+          onChanged();
+        } else {
+          pointArrayBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder addPointArray(
+          int index, data.medical.AlgoRecord.PointArray.Builder builderForValue) {
+        if (pointArrayBuilder_ == null) {
+          ensurePointArrayIsMutable();
+          pointArray_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          pointArrayBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder addAllPointArray(
+          java.lang.Iterable<? extends data.medical.AlgoRecord.PointArray> values) {
+        if (pointArrayBuilder_ == null) {
+          ensurePointArrayIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, pointArray_);
+          onChanged();
+        } else {
+          pointArrayBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder clearPointArray() {
+        if (pointArrayBuilder_ == null) {
+          pointArray_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          pointArrayBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public Builder removePointArray(int index) {
+        if (pointArrayBuilder_ == null) {
+          ensurePointArrayIsMutable();
+          pointArray_.remove(index);
+          onChanged();
+        } else {
+          pointArrayBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public data.medical.AlgoRecord.PointArray.Builder getPointArrayBuilder(
+          int index) {
+        return getPointArrayFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
+          int index) {
+        if (pointArrayBuilder_ == null) {
+          return pointArray_.get(index);  } else {
+          return pointArrayBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
+           getPointArrayOrBuilderList() {
+        if (pointArrayBuilder_ != null) {
+          return pointArrayBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(pointArray_);
+        }
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public data.medical.AlgoRecord.PointArray.Builder addPointArrayBuilder() {
+        return getPointArrayFieldBuilder().addBuilder(
+            data.medical.AlgoRecord.PointArray.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public data.medical.AlgoRecord.PointArray.Builder addPointArrayBuilder(
+          int index) {
+        return getPointArrayFieldBuilder().addBuilder(
+            index, data.medical.AlgoRecord.PointArray.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 穴位信息集合
+       * </pre>
+       *
+       * <code>repeated .data.medical.PointArray point_array = 6;</code>
+       */
+      public java.util.List<data.medical.AlgoRecord.PointArray.Builder> 
+           getPointArrayBuilderList() {
+        return getPointArrayFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.AlgoRecord.PointArray, data.medical.AlgoRecord.PointArray.Builder, data.medical.AlgoRecord.PointArrayOrBuilder> 
+          getPointArrayFieldBuilder() {
+        if (pointArrayBuilder_ == null) {
+          pointArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.AlgoRecord.PointArray, data.medical.AlgoRecord.PointArray.Builder, data.medical.AlgoRecord.PointArrayOrBuilder>(
+                  pointArray_,
+                  ((bitField0_ & 0x00000020) != 0),
+                  getParentForChildren(),
+                  isClean());
+          pointArray_ = null;
+        }
+        return pointArrayBuilder_;
+      }
+
+      private java.util.List<data.medical.AlgoRecord.JingluoArray> jingluoArray_ =
+        java.util.Collections.emptyList();
+      private void ensureJingluoArrayIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          jingluoArray_ = new java.util.ArrayList<data.medical.AlgoRecord.JingluoArray>(jingluoArray_);
+          bitField0_ |= 0x00000040;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.AlgoRecord.JingluoArray, data.medical.AlgoRecord.JingluoArray.Builder, data.medical.AlgoRecord.JingluoArrayOrBuilder> jingluoArrayBuilder_;
+
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public java.util.List<data.medical.AlgoRecord.JingluoArray> getJingluoArrayList() {
+        if (jingluoArrayBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(jingluoArray_);
+        } else {
+          return jingluoArrayBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public int getJingluoArrayCount() {
+        if (jingluoArrayBuilder_ == null) {
+          return jingluoArray_.size();
+        } else {
+          return jingluoArrayBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public data.medical.AlgoRecord.JingluoArray getJingluoArray(int index) {
+        if (jingluoArrayBuilder_ == null) {
+          return jingluoArray_.get(index);
+        } else {
+          return jingluoArrayBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder setJingluoArray(
+          int index, data.medical.AlgoRecord.JingluoArray value) {
+        if (jingluoArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureJingluoArrayIsMutable();
+          jingluoArray_.set(index, value);
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder setJingluoArray(
+          int index, data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
+        if (jingluoArrayBuilder_ == null) {
+          ensureJingluoArrayIsMutable();
+          jingluoArray_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder addJingluoArray(data.medical.AlgoRecord.JingluoArray value) {
+        if (jingluoArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureJingluoArrayIsMutable();
+          jingluoArray_.add(value);
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder addJingluoArray(
+          int index, data.medical.AlgoRecord.JingluoArray value) {
+        if (jingluoArrayBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureJingluoArrayIsMutable();
+          jingluoArray_.add(index, value);
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder addJingluoArray(
+          data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
+        if (jingluoArrayBuilder_ == null) {
+          ensureJingluoArrayIsMutable();
+          jingluoArray_.add(builderForValue.build());
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder addJingluoArray(
+          int index, data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
+        if (jingluoArrayBuilder_ == null) {
+          ensureJingluoArrayIsMutable();
+          jingluoArray_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder addAllJingluoArray(
+          java.lang.Iterable<? extends data.medical.AlgoRecord.JingluoArray> values) {
+        if (jingluoArrayBuilder_ == null) {
+          ensureJingluoArrayIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, jingluoArray_);
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder clearJingluoArray() {
+        if (jingluoArrayBuilder_ == null) {
+          jingluoArray_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public Builder removeJingluoArray(int index) {
+        if (jingluoArrayBuilder_ == null) {
+          ensureJingluoArrayIsMutable();
+          jingluoArray_.remove(index);
+          onChanged();
+        } else {
+          jingluoArrayBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public data.medical.AlgoRecord.JingluoArray.Builder getJingluoArrayBuilder(
+          int index) {
+        return getJingluoArrayFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
+          int index) {
+        if (jingluoArrayBuilder_ == null) {
+          return jingluoArray_.get(index);  } else {
+          return jingluoArrayBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
+           getJingluoArrayOrBuilderList() {
+        if (jingluoArrayBuilder_ != null) {
+          return jingluoArrayBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(jingluoArray_);
+        }
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public data.medical.AlgoRecord.JingluoArray.Builder addJingluoArrayBuilder() {
+        return getJingluoArrayFieldBuilder().addBuilder(
+            data.medical.AlgoRecord.JingluoArray.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public data.medical.AlgoRecord.JingluoArray.Builder addJingluoArrayBuilder(
+          int index) {
+        return getJingluoArrayFieldBuilder().addBuilder(
+            index, data.medical.AlgoRecord.JingluoArray.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 经络数组
+       * </pre>
+       *
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 7;</code>
+       */
+      public java.util.List<data.medical.AlgoRecord.JingluoArray.Builder> 
+           getJingluoArrayBuilderList() {
+        return getJingluoArrayFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.AlgoRecord.JingluoArray, data.medical.AlgoRecord.JingluoArray.Builder, data.medical.AlgoRecord.JingluoArrayOrBuilder> 
+          getJingluoArrayFieldBuilder() {
+        if (jingluoArrayBuilder_ == null) {
+          jingluoArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.AlgoRecord.JingluoArray, data.medical.AlgoRecord.JingluoArray.Builder, data.medical.AlgoRecord.JingluoArrayOrBuilder>(
+                  jingluoArray_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          jingluoArray_ = null;
+        }
+        return jingluoArrayBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -11190,138 +12652,6 @@ public final class AlgoRecord {
      */
     data.medical.AlgoRecord.HbTempsOrBuilder getHbTempsOrBuilder(
         int index);
-
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    java.util.List<data.medical.AlgoRecord.MaskArray> 
-        getMaskArrayList();
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    data.medical.AlgoRecord.MaskArray getMaskArray(int index);
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    int getMaskArrayCount();
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
-        getMaskArrayOrBuilderList();
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
-        int index);
-
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    java.util.List<data.medical.AlgoRecord.PointArray> 
-        getPointArrayList();
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    data.medical.AlgoRecord.PointArray getPointArray(int index);
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    int getPointArrayCount();
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
-        getPointArrayOrBuilderList();
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
-        int index);
-
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    java.util.List<data.medical.AlgoRecord.JingluoArray> 
-        getJingluoArrayList();
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    data.medical.AlgoRecord.JingluoArray getJingluoArray(int index);
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    int getJingluoArrayCount();
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
-        getJingluoArrayOrBuilderList();
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
-        int index);
   }
   /**
    * Protobuf type {@code data.medical.AlgoRecordResult}
@@ -11343,9 +12673,6 @@ public final class AlgoRecord {
       yinYangStatus_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       hbTemps_ = java.util.Collections.emptyList();
-      maskArray_ = java.util.Collections.emptyList();
-      pointArray_ = java.util.Collections.emptyList();
-      jingluoArray_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -11672,189 +12999,6 @@ public final class AlgoRecord {
       return hbTemps_.get(index);
     }
 
-    public static final int MASK_ARRAY_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private java.util.List<data.medical.AlgoRecord.MaskArray> maskArray_;
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<data.medical.AlgoRecord.MaskArray> getMaskArrayList() {
-      return maskArray_;
-    }
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
-        getMaskArrayOrBuilderList() {
-      return maskArray_;
-    }
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    @java.lang.Override
-    public int getMaskArrayCount() {
-      return maskArray_.size();
-    }
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    @java.lang.Override
-    public data.medical.AlgoRecord.MaskArray getMaskArray(int index) {
-      return maskArray_.get(index);
-    }
-    /**
-     * <pre>
-     * 标注信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-     */
-    @java.lang.Override
-    public data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
-        int index) {
-      return maskArray_.get(index);
-    }
-
-    public static final int POINT_ARRAY_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private java.util.List<data.medical.AlgoRecord.PointArray> pointArray_;
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    @java.lang.Override
-    public java.util.List<data.medical.AlgoRecord.PointArray> getPointArrayList() {
-      return pointArray_;
-    }
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
-        getPointArrayOrBuilderList() {
-      return pointArray_;
-    }
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    @java.lang.Override
-    public int getPointArrayCount() {
-      return pointArray_.size();
-    }
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    @java.lang.Override
-    public data.medical.AlgoRecord.PointArray getPointArray(int index) {
-      return pointArray_.get(index);
-    }
-    /**
-     * <pre>
-     * 穴位信息集合
-     * </pre>
-     *
-     * <code>repeated .data.medical.PointArray point_array = 8;</code>
-     */
-    @java.lang.Override
-    public data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
-        int index) {
-      return pointArray_.get(index);
-    }
-
-    public static final int JINGLUO_ARRAY_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private java.util.List<data.medical.AlgoRecord.JingluoArray> jingluoArray_;
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    @java.lang.Override
-    public java.util.List<data.medical.AlgoRecord.JingluoArray> getJingluoArrayList() {
-      return jingluoArray_;
-    }
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
-        getJingluoArrayOrBuilderList() {
-      return jingluoArray_;
-    }
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    @java.lang.Override
-    public int getJingluoArrayCount() {
-      return jingluoArray_.size();
-    }
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    @java.lang.Override
-    public data.medical.AlgoRecord.JingluoArray getJingluoArray(int index) {
-      return jingluoArray_.get(index);
-    }
-    /**
-     * <pre>
-     * 经络数组
-     * </pre>
-     *
-     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-     */
-    @java.lang.Override
-    public data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
-        int index) {
-      return jingluoArray_.get(index);
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11886,15 +13030,6 @@ public final class AlgoRecord {
       }
       for (int i = 0; i < hbTemps_.size(); i++) {
         output.writeMessage(6, hbTemps_.get(i));
-      }
-      for (int i = 0; i < maskArray_.size(); i++) {
-        output.writeMessage(7, maskArray_.get(i));
-      }
-      for (int i = 0; i < pointArray_.size(); i++) {
-        output.writeMessage(8, pointArray_.get(i));
-      }
-      for (int i = 0; i < jingluoArray_.size(); i++) {
-        output.writeMessage(9, jingluoArray_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -11937,18 +13072,6 @@ public final class AlgoRecord {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, hbTemps_.get(i));
       }
-      for (int i = 0; i < maskArray_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, maskArray_.get(i));
-      }
-      for (int i = 0; i < pointArray_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, pointArray_.get(i));
-      }
-      for (int i = 0; i < jingluoArray_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, jingluoArray_.get(i));
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -11977,12 +13100,6 @@ public final class AlgoRecord {
               other.getStatusScore())) return false;
       if (!getHbTempsList()
           .equals(other.getHbTempsList())) return false;
-      if (!getMaskArrayList()
-          .equals(other.getMaskArrayList())) return false;
-      if (!getPointArrayList()
-          .equals(other.getPointArrayList())) return false;
-      if (!getJingluoArrayList()
-          .equals(other.getJingluoArrayList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12016,18 +13133,6 @@ public final class AlgoRecord {
       if (getHbTempsCount() > 0) {
         hash = (37 * hash) + HB_TEMPS_FIELD_NUMBER;
         hash = (53 * hash) + getHbTempsList().hashCode();
-      }
-      if (getMaskArrayCount() > 0) {
-        hash = (37 * hash) + MASK_ARRAY_FIELD_NUMBER;
-        hash = (53 * hash) + getMaskArrayList().hashCode();
-      }
-      if (getPointArrayCount() > 0) {
-        hash = (37 * hash) + POINT_ARRAY_FIELD_NUMBER;
-        hash = (53 * hash) + getPointArrayList().hashCode();
-      }
-      if (getJingluoArrayCount() > 0) {
-        hash = (37 * hash) + JINGLUO_ARRAY_FIELD_NUMBER;
-        hash = (53 * hash) + getJingluoArrayList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -12186,27 +13291,6 @@ public final class AlgoRecord {
           hbTempsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);
-        if (maskArrayBuilder_ == null) {
-          maskArray_ = java.util.Collections.emptyList();
-        } else {
-          maskArray_ = null;
-          maskArrayBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000040);
-        if (pointArrayBuilder_ == null) {
-          pointArray_ = java.util.Collections.emptyList();
-        } else {
-          pointArray_ = null;
-          pointArrayBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000080);
-        if (jingluoArrayBuilder_ == null) {
-          jingluoArray_ = java.util.Collections.emptyList();
-        } else {
-          jingluoArray_ = null;
-          jingluoArrayBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000100);
         return this;
       }
 
@@ -12266,33 +13350,6 @@ public final class AlgoRecord {
           result.hbTemps_ = hbTemps_;
         } else {
           result.hbTemps_ = hbTempsBuilder_.build();
-        }
-        if (maskArrayBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0)) {
-            maskArray_ = java.util.Collections.unmodifiableList(maskArray_);
-            bitField0_ = (bitField0_ & ~0x00000040);
-          }
-          result.maskArray_ = maskArray_;
-        } else {
-          result.maskArray_ = maskArrayBuilder_.build();
-        }
-        if (pointArrayBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0)) {
-            pointArray_ = java.util.Collections.unmodifiableList(pointArray_);
-            bitField0_ = (bitField0_ & ~0x00000080);
-          }
-          result.pointArray_ = pointArray_;
-        } else {
-          result.pointArray_ = pointArrayBuilder_.build();
-        }
-        if (jingluoArrayBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0)) {
-            jingluoArray_ = java.util.Collections.unmodifiableList(jingluoArray_);
-            bitField0_ = (bitField0_ & ~0x00000100);
-          }
-          result.jingluoArray_ = jingluoArray_;
-        } else {
-          result.jingluoArray_ = jingluoArrayBuilder_.build();
         }
       }
 
@@ -12456,84 +13513,6 @@ public final class AlgoRecord {
             }
           }
         }
-        if (maskArrayBuilder_ == null) {
-          if (!other.maskArray_.isEmpty()) {
-            if (maskArray_.isEmpty()) {
-              maskArray_ = other.maskArray_;
-              bitField0_ = (bitField0_ & ~0x00000040);
-            } else {
-              ensureMaskArrayIsMutable();
-              maskArray_.addAll(other.maskArray_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.maskArray_.isEmpty()) {
-            if (maskArrayBuilder_.isEmpty()) {
-              maskArrayBuilder_.dispose();
-              maskArrayBuilder_ = null;
-              maskArray_ = other.maskArray_;
-              bitField0_ = (bitField0_ & ~0x00000040);
-              maskArrayBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getMaskArrayFieldBuilder() : null;
-            } else {
-              maskArrayBuilder_.addAllMessages(other.maskArray_);
-            }
-          }
-        }
-        if (pointArrayBuilder_ == null) {
-          if (!other.pointArray_.isEmpty()) {
-            if (pointArray_.isEmpty()) {
-              pointArray_ = other.pointArray_;
-              bitField0_ = (bitField0_ & ~0x00000080);
-            } else {
-              ensurePointArrayIsMutable();
-              pointArray_.addAll(other.pointArray_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.pointArray_.isEmpty()) {
-            if (pointArrayBuilder_.isEmpty()) {
-              pointArrayBuilder_.dispose();
-              pointArrayBuilder_ = null;
-              pointArray_ = other.pointArray_;
-              bitField0_ = (bitField0_ & ~0x00000080);
-              pointArrayBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getPointArrayFieldBuilder() : null;
-            } else {
-              pointArrayBuilder_.addAllMessages(other.pointArray_);
-            }
-          }
-        }
-        if (jingluoArrayBuilder_ == null) {
-          if (!other.jingluoArray_.isEmpty()) {
-            if (jingluoArray_.isEmpty()) {
-              jingluoArray_ = other.jingluoArray_;
-              bitField0_ = (bitField0_ & ~0x00000100);
-            } else {
-              ensureJingluoArrayIsMutable();
-              jingluoArray_.addAll(other.jingluoArray_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.jingluoArray_.isEmpty()) {
-            if (jingluoArrayBuilder_.isEmpty()) {
-              jingluoArrayBuilder_.dispose();
-              jingluoArrayBuilder_ = null;
-              jingluoArray_ = other.jingluoArray_;
-              bitField0_ = (bitField0_ & ~0x00000100);
-              jingluoArrayBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getJingluoArrayFieldBuilder() : null;
-            } else {
-              jingluoArrayBuilder_.addAllMessages(other.jingluoArray_);
-            }
-          }
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12616,45 +13595,6 @@ public final class AlgoRecord {
                 }
                 break;
               } // case 50
-              case 58: {
-                data.medical.AlgoRecord.MaskArray m =
-                    input.readMessage(
-                        data.medical.AlgoRecord.MaskArray.parser(),
-                        extensionRegistry);
-                if (maskArrayBuilder_ == null) {
-                  ensureMaskArrayIsMutable();
-                  maskArray_.add(m);
-                } else {
-                  maskArrayBuilder_.addMessage(m);
-                }
-                break;
-              } // case 58
-              case 66: {
-                data.medical.AlgoRecord.PointArray m =
-                    input.readMessage(
-                        data.medical.AlgoRecord.PointArray.parser(),
-                        extensionRegistry);
-                if (pointArrayBuilder_ == null) {
-                  ensurePointArrayIsMutable();
-                  pointArray_.add(m);
-                } else {
-                  pointArrayBuilder_.addMessage(m);
-                }
-                break;
-              } // case 66
-              case 74: {
-                data.medical.AlgoRecord.JingluoArray m =
-                    input.readMessage(
-                        data.medical.AlgoRecord.JingluoArray.parser(),
-                        extensionRegistry);
-                if (jingluoArrayBuilder_ == null) {
-                  ensureJingluoArrayIsMutable();
-                  jingluoArray_.add(m);
-                } else {
-                  jingluoArrayBuilder_.addMessage(m);
-                }
-                break;
-              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13944,942 +14884,6 @@ public final class AlgoRecord {
           hbTemps_ = null;
         }
         return hbTempsBuilder_;
-      }
-
-      private java.util.List<data.medical.AlgoRecord.MaskArray> maskArray_ =
-        java.util.Collections.emptyList();
-      private void ensureMaskArrayIsMutable() {
-        if (!((bitField0_ & 0x00000040) != 0)) {
-          maskArray_ = new java.util.ArrayList<data.medical.AlgoRecord.MaskArray>(maskArray_);
-          bitField0_ |= 0x00000040;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.AlgoRecord.MaskArray, data.medical.AlgoRecord.MaskArray.Builder, data.medical.AlgoRecord.MaskArrayOrBuilder> maskArrayBuilder_;
-
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public java.util.List<data.medical.AlgoRecord.MaskArray> getMaskArrayList() {
-        if (maskArrayBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(maskArray_);
-        } else {
-          return maskArrayBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public int getMaskArrayCount() {
-        if (maskArrayBuilder_ == null) {
-          return maskArray_.size();
-        } else {
-          return maskArrayBuilder_.getCount();
-        }
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public data.medical.AlgoRecord.MaskArray getMaskArray(int index) {
-        if (maskArrayBuilder_ == null) {
-          return maskArray_.get(index);
-        } else {
-          return maskArrayBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder setMaskArray(
-          int index, data.medical.AlgoRecord.MaskArray value) {
-        if (maskArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureMaskArrayIsMutable();
-          maskArray_.set(index, value);
-          onChanged();
-        } else {
-          maskArrayBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder setMaskArray(
-          int index, data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
-        if (maskArrayBuilder_ == null) {
-          ensureMaskArrayIsMutable();
-          maskArray_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          maskArrayBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder addMaskArray(data.medical.AlgoRecord.MaskArray value) {
-        if (maskArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureMaskArrayIsMutable();
-          maskArray_.add(value);
-          onChanged();
-        } else {
-          maskArrayBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder addMaskArray(
-          int index, data.medical.AlgoRecord.MaskArray value) {
-        if (maskArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureMaskArrayIsMutable();
-          maskArray_.add(index, value);
-          onChanged();
-        } else {
-          maskArrayBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder addMaskArray(
-          data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
-        if (maskArrayBuilder_ == null) {
-          ensureMaskArrayIsMutable();
-          maskArray_.add(builderForValue.build());
-          onChanged();
-        } else {
-          maskArrayBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder addMaskArray(
-          int index, data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
-        if (maskArrayBuilder_ == null) {
-          ensureMaskArrayIsMutable();
-          maskArray_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          maskArrayBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder addAllMaskArray(
-          java.lang.Iterable<? extends data.medical.AlgoRecord.MaskArray> values) {
-        if (maskArrayBuilder_ == null) {
-          ensureMaskArrayIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, maskArray_);
-          onChanged();
-        } else {
-          maskArrayBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder clearMaskArray() {
-        if (maskArrayBuilder_ == null) {
-          maskArray_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000040);
-          onChanged();
-        } else {
-          maskArrayBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public Builder removeMaskArray(int index) {
-        if (maskArrayBuilder_ == null) {
-          ensureMaskArrayIsMutable();
-          maskArray_.remove(index);
-          onChanged();
-        } else {
-          maskArrayBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public data.medical.AlgoRecord.MaskArray.Builder getMaskArrayBuilder(
-          int index) {
-        return getMaskArrayFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
-          int index) {
-        if (maskArrayBuilder_ == null) {
-          return maskArray_.get(index);  } else {
-          return maskArrayBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
-           getMaskArrayOrBuilderList() {
-        if (maskArrayBuilder_ != null) {
-          return maskArrayBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(maskArray_);
-        }
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public data.medical.AlgoRecord.MaskArray.Builder addMaskArrayBuilder() {
-        return getMaskArrayFieldBuilder().addBuilder(
-            data.medical.AlgoRecord.MaskArray.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public data.medical.AlgoRecord.MaskArray.Builder addMaskArrayBuilder(
-          int index) {
-        return getMaskArrayFieldBuilder().addBuilder(
-            index, data.medical.AlgoRecord.MaskArray.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 标注信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
-       */
-      public java.util.List<data.medical.AlgoRecord.MaskArray.Builder> 
-           getMaskArrayBuilderList() {
-        return getMaskArrayFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.AlgoRecord.MaskArray, data.medical.AlgoRecord.MaskArray.Builder, data.medical.AlgoRecord.MaskArrayOrBuilder> 
-          getMaskArrayFieldBuilder() {
-        if (maskArrayBuilder_ == null) {
-          maskArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              data.medical.AlgoRecord.MaskArray, data.medical.AlgoRecord.MaskArray.Builder, data.medical.AlgoRecord.MaskArrayOrBuilder>(
-                  maskArray_,
-                  ((bitField0_ & 0x00000040) != 0),
-                  getParentForChildren(),
-                  isClean());
-          maskArray_ = null;
-        }
-        return maskArrayBuilder_;
-      }
-
-      private java.util.List<data.medical.AlgoRecord.PointArray> pointArray_ =
-        java.util.Collections.emptyList();
-      private void ensurePointArrayIsMutable() {
-        if (!((bitField0_ & 0x00000080) != 0)) {
-          pointArray_ = new java.util.ArrayList<data.medical.AlgoRecord.PointArray>(pointArray_);
-          bitField0_ |= 0x00000080;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.AlgoRecord.PointArray, data.medical.AlgoRecord.PointArray.Builder, data.medical.AlgoRecord.PointArrayOrBuilder> pointArrayBuilder_;
-
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public java.util.List<data.medical.AlgoRecord.PointArray> getPointArrayList() {
-        if (pointArrayBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(pointArray_);
-        } else {
-          return pointArrayBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public int getPointArrayCount() {
-        if (pointArrayBuilder_ == null) {
-          return pointArray_.size();
-        } else {
-          return pointArrayBuilder_.getCount();
-        }
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public data.medical.AlgoRecord.PointArray getPointArray(int index) {
-        if (pointArrayBuilder_ == null) {
-          return pointArray_.get(index);
-        } else {
-          return pointArrayBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder setPointArray(
-          int index, data.medical.AlgoRecord.PointArray value) {
-        if (pointArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensurePointArrayIsMutable();
-          pointArray_.set(index, value);
-          onChanged();
-        } else {
-          pointArrayBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder setPointArray(
-          int index, data.medical.AlgoRecord.PointArray.Builder builderForValue) {
-        if (pointArrayBuilder_ == null) {
-          ensurePointArrayIsMutable();
-          pointArray_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          pointArrayBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder addPointArray(data.medical.AlgoRecord.PointArray value) {
-        if (pointArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensurePointArrayIsMutable();
-          pointArray_.add(value);
-          onChanged();
-        } else {
-          pointArrayBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder addPointArray(
-          int index, data.medical.AlgoRecord.PointArray value) {
-        if (pointArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensurePointArrayIsMutable();
-          pointArray_.add(index, value);
-          onChanged();
-        } else {
-          pointArrayBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder addPointArray(
-          data.medical.AlgoRecord.PointArray.Builder builderForValue) {
-        if (pointArrayBuilder_ == null) {
-          ensurePointArrayIsMutable();
-          pointArray_.add(builderForValue.build());
-          onChanged();
-        } else {
-          pointArrayBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder addPointArray(
-          int index, data.medical.AlgoRecord.PointArray.Builder builderForValue) {
-        if (pointArrayBuilder_ == null) {
-          ensurePointArrayIsMutable();
-          pointArray_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          pointArrayBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder addAllPointArray(
-          java.lang.Iterable<? extends data.medical.AlgoRecord.PointArray> values) {
-        if (pointArrayBuilder_ == null) {
-          ensurePointArrayIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, pointArray_);
-          onChanged();
-        } else {
-          pointArrayBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder clearPointArray() {
-        if (pointArrayBuilder_ == null) {
-          pointArray_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000080);
-          onChanged();
-        } else {
-          pointArrayBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public Builder removePointArray(int index) {
-        if (pointArrayBuilder_ == null) {
-          ensurePointArrayIsMutable();
-          pointArray_.remove(index);
-          onChanged();
-        } else {
-          pointArrayBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public data.medical.AlgoRecord.PointArray.Builder getPointArrayBuilder(
-          int index) {
-        return getPointArrayFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
-          int index) {
-        if (pointArrayBuilder_ == null) {
-          return pointArray_.get(index);  } else {
-          return pointArrayBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
-           getPointArrayOrBuilderList() {
-        if (pointArrayBuilder_ != null) {
-          return pointArrayBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(pointArray_);
-        }
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public data.medical.AlgoRecord.PointArray.Builder addPointArrayBuilder() {
-        return getPointArrayFieldBuilder().addBuilder(
-            data.medical.AlgoRecord.PointArray.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public data.medical.AlgoRecord.PointArray.Builder addPointArrayBuilder(
-          int index) {
-        return getPointArrayFieldBuilder().addBuilder(
-            index, data.medical.AlgoRecord.PointArray.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 穴位信息集合
-       * </pre>
-       *
-       * <code>repeated .data.medical.PointArray point_array = 8;</code>
-       */
-      public java.util.List<data.medical.AlgoRecord.PointArray.Builder> 
-           getPointArrayBuilderList() {
-        return getPointArrayFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.AlgoRecord.PointArray, data.medical.AlgoRecord.PointArray.Builder, data.medical.AlgoRecord.PointArrayOrBuilder> 
-          getPointArrayFieldBuilder() {
-        if (pointArrayBuilder_ == null) {
-          pointArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              data.medical.AlgoRecord.PointArray, data.medical.AlgoRecord.PointArray.Builder, data.medical.AlgoRecord.PointArrayOrBuilder>(
-                  pointArray_,
-                  ((bitField0_ & 0x00000080) != 0),
-                  getParentForChildren(),
-                  isClean());
-          pointArray_ = null;
-        }
-        return pointArrayBuilder_;
-      }
-
-      private java.util.List<data.medical.AlgoRecord.JingluoArray> jingluoArray_ =
-        java.util.Collections.emptyList();
-      private void ensureJingluoArrayIsMutable() {
-        if (!((bitField0_ & 0x00000100) != 0)) {
-          jingluoArray_ = new java.util.ArrayList<data.medical.AlgoRecord.JingluoArray>(jingluoArray_);
-          bitField0_ |= 0x00000100;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.AlgoRecord.JingluoArray, data.medical.AlgoRecord.JingluoArray.Builder, data.medical.AlgoRecord.JingluoArrayOrBuilder> jingluoArrayBuilder_;
-
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public java.util.List<data.medical.AlgoRecord.JingluoArray> getJingluoArrayList() {
-        if (jingluoArrayBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(jingluoArray_);
-        } else {
-          return jingluoArrayBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public int getJingluoArrayCount() {
-        if (jingluoArrayBuilder_ == null) {
-          return jingluoArray_.size();
-        } else {
-          return jingluoArrayBuilder_.getCount();
-        }
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public data.medical.AlgoRecord.JingluoArray getJingluoArray(int index) {
-        if (jingluoArrayBuilder_ == null) {
-          return jingluoArray_.get(index);
-        } else {
-          return jingluoArrayBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder setJingluoArray(
-          int index, data.medical.AlgoRecord.JingluoArray value) {
-        if (jingluoArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureJingluoArrayIsMutable();
-          jingluoArray_.set(index, value);
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder setJingluoArray(
-          int index, data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
-        if (jingluoArrayBuilder_ == null) {
-          ensureJingluoArrayIsMutable();
-          jingluoArray_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder addJingluoArray(data.medical.AlgoRecord.JingluoArray value) {
-        if (jingluoArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureJingluoArrayIsMutable();
-          jingluoArray_.add(value);
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder addJingluoArray(
-          int index, data.medical.AlgoRecord.JingluoArray value) {
-        if (jingluoArrayBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureJingluoArrayIsMutable();
-          jingluoArray_.add(index, value);
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder addJingluoArray(
-          data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
-        if (jingluoArrayBuilder_ == null) {
-          ensureJingluoArrayIsMutable();
-          jingluoArray_.add(builderForValue.build());
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder addJingluoArray(
-          int index, data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
-        if (jingluoArrayBuilder_ == null) {
-          ensureJingluoArrayIsMutable();
-          jingluoArray_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder addAllJingluoArray(
-          java.lang.Iterable<? extends data.medical.AlgoRecord.JingluoArray> values) {
-        if (jingluoArrayBuilder_ == null) {
-          ensureJingluoArrayIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, jingluoArray_);
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder clearJingluoArray() {
-        if (jingluoArrayBuilder_ == null) {
-          jingluoArray_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000100);
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public Builder removeJingluoArray(int index) {
-        if (jingluoArrayBuilder_ == null) {
-          ensureJingluoArrayIsMutable();
-          jingluoArray_.remove(index);
-          onChanged();
-        } else {
-          jingluoArrayBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public data.medical.AlgoRecord.JingluoArray.Builder getJingluoArrayBuilder(
-          int index) {
-        return getJingluoArrayFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
-          int index) {
-        if (jingluoArrayBuilder_ == null) {
-          return jingluoArray_.get(index);  } else {
-          return jingluoArrayBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
-           getJingluoArrayOrBuilderList() {
-        if (jingluoArrayBuilder_ != null) {
-          return jingluoArrayBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(jingluoArray_);
-        }
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public data.medical.AlgoRecord.JingluoArray.Builder addJingluoArrayBuilder() {
-        return getJingluoArrayFieldBuilder().addBuilder(
-            data.medical.AlgoRecord.JingluoArray.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public data.medical.AlgoRecord.JingluoArray.Builder addJingluoArrayBuilder(
-          int index) {
-        return getJingluoArrayFieldBuilder().addBuilder(
-            index, data.medical.AlgoRecord.JingluoArray.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 经络数组
-       * </pre>
-       *
-       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
-       */
-      public java.util.List<data.medical.AlgoRecord.JingluoArray.Builder> 
-           getJingluoArrayBuilderList() {
-        return getJingluoArrayFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.AlgoRecord.JingluoArray, data.medical.AlgoRecord.JingluoArray.Builder, data.medical.AlgoRecord.JingluoArrayOrBuilder> 
-          getJingluoArrayFieldBuilder() {
-        if (jingluoArrayBuilder_ == null) {
-          jingluoArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              data.medical.AlgoRecord.JingluoArray, data.medical.AlgoRecord.JingluoArray.Builder, data.medical.AlgoRecord.JingluoArrayOrBuilder>(
-                  jingluoArray_,
-                  ((bitField0_ & 0x00000100) != 0),
-                  getParentForChildren(),
-                  isClean());
-          jingluoArray_ = null;
-        }
-        return jingluoArrayBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -16913,6 +16917,18 @@ public final class AlgoRecord {
      * <code>.data.medical.SyndromeContentLocation location = 3;</code>
      */
     data.medical.AlgoRecord.SyndromeContentLocationOrBuilder getLocationOrBuilder();
+
+    /**
+     * <code>string res = 4;</code>
+     * @return The res.
+     */
+    java.lang.String getRes();
+    /**
+     * <code>string res = 4;</code>
+     * @return The bytes for res.
+     */
+    com.google.protobuf.ByteString
+        getResBytes();
   }
   /**
    * Protobuf type {@code data.medical.SyndromeContent}
@@ -16929,6 +16945,7 @@ public final class AlgoRecord {
     private SyndromeContent() {
       imgType_ = "";
       maskCode_ = "";
+      res_ = "";
     }
 
     @java.lang.Override
@@ -17055,6 +17072,45 @@ public final class AlgoRecord {
       return location_ == null ? data.medical.AlgoRecord.SyndromeContentLocation.getDefaultInstance() : location_;
     }
 
+    public static final int RES_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object res_ = "";
+    /**
+     * <code>string res = 4;</code>
+     * @return The res.
+     */
+    @java.lang.Override
+    public java.lang.String getRes() {
+      java.lang.Object ref = res_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        res_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string res = 4;</code>
+     * @return The bytes for res.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getResBytes() {
+      java.lang.Object ref = res_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        res_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -17078,6 +17134,9 @@ public final class AlgoRecord {
       if (location_ != null) {
         output.writeMessage(3, getLocation());
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(res_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, res_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17096,6 +17155,9 @@ public final class AlgoRecord {
       if (location_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getLocation());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(res_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, res_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -17121,6 +17183,8 @@ public final class AlgoRecord {
         if (!getLocation()
             .equals(other.getLocation())) return false;
       }
+      if (!getRes()
+          .equals(other.getRes())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17140,6 +17204,8 @@ public final class AlgoRecord {
         hash = (37 * hash) + LOCATION_FIELD_NUMBER;
         hash = (53 * hash) + getLocation().hashCode();
       }
+      hash = (37 * hash) + RES_FIELD_NUMBER;
+      hash = (53 * hash) + getRes().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17278,6 +17344,7 @@ public final class AlgoRecord {
           locationBuilder_.dispose();
           locationBuilder_ = null;
         }
+        res_ = "";
         return this;
       }
 
@@ -17321,6 +17388,9 @@ public final class AlgoRecord {
           result.location_ = locationBuilder_ == null
               ? location_
               : locationBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.res_ = res_;
         }
       }
 
@@ -17381,6 +17451,11 @@ public final class AlgoRecord {
         if (other.hasLocation()) {
           mergeLocation(other.getLocation());
         }
+        if (!other.getRes().isEmpty()) {
+          res_ = other.res_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -17424,6 +17499,11 @@ public final class AlgoRecord {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                res_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17703,6 +17783,78 @@ public final class AlgoRecord {
         }
         return locationBuilder_;
       }
+
+      private java.lang.Object res_ = "";
+      /**
+       * <code>string res = 4;</code>
+       * @return The res.
+       */
+      public java.lang.String getRes() {
+        java.lang.Object ref = res_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          res_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string res = 4;</code>
+       * @return The bytes for res.
+       */
+      public com.google.protobuf.ByteString
+          getResBytes() {
+        java.lang.Object ref = res_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          res_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string res = 4;</code>
+       * @param value The res to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        res_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string res = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRes() {
+        res_ = getDefaultInstance().getRes();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string res = 4;</code>
+       * @param value The bytes for res to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        res_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -17819,18 +17971,6 @@ public final class AlgoRecord {
      */
     com.google.protobuf.ByteString
         getRegionLocationBytes(int index);
-
-    /**
-     * <code>string res = 4;</code>
-     * @return The res.
-     */
-    java.lang.String getRes();
-    /**
-     * <code>string res = 4;</code>
-     * @return The bytes for res.
-     */
-    com.google.protobuf.ByteString
-        getResBytes();
   }
   /**
    * Protobuf type {@code data.medical.SyndromeContentLocation}
@@ -17849,7 +17989,6 @@ public final class AlgoRecord {
       regionName_ = "";
       regionLocation_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      res_ = "";
     }
 
     @java.lang.Override
@@ -17987,45 +18126,6 @@ public final class AlgoRecord {
       return regionLocation_.getByteString(index);
     }
 
-    public static final int RES_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object res_ = "";
-    /**
-     * <code>string res = 4;</code>
-     * @return The res.
-     */
-    @java.lang.Override
-    public java.lang.String getRes() {
-      java.lang.Object ref = res_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        res_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string res = 4;</code>
-     * @return The bytes for res.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getResBytes() {
-      java.lang.Object ref = res_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        res_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -18048,9 +18148,6 @@ public final class AlgoRecord {
       }
       for (int i = 0; i < regionLocation_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, regionLocation_.getRaw(i));
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(res_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, res_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -18075,9 +18172,6 @@ public final class AlgoRecord {
         size += dataSize;
         size += 1 * getRegionLocationList().size();
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(res_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, res_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -18099,8 +18193,6 @@ public final class AlgoRecord {
           .equals(other.getRegionName())) return false;
       if (!getRegionLocationList()
           .equals(other.getRegionLocationList())) return false;
-      if (!getRes()
-          .equals(other.getRes())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -18120,8 +18212,6 @@ public final class AlgoRecord {
         hash = (37 * hash) + REGION_LOCATION_FIELD_NUMBER;
         hash = (53 * hash) + getRegionLocationList().hashCode();
       }
-      hash = (37 * hash) + RES_FIELD_NUMBER;
-      hash = (53 * hash) + getRes().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -18257,7 +18347,6 @@ public final class AlgoRecord {
         regionName_ = "";
         regionLocation_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        res_ = "";
         return this;
       }
 
@@ -18300,9 +18389,6 @@ public final class AlgoRecord {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           regionLocation_.makeImmutable();
           result.regionLocation_ = regionLocation_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.res_ = res_;
         }
       }
 
@@ -18370,11 +18456,6 @@ public final class AlgoRecord {
           }
           onChanged();
         }
-        if (!other.getRes().isEmpty()) {
-          res_ = other.res_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -18417,11 +18498,6 @@ public final class AlgoRecord {
                 regionLocation_.add(s);
                 break;
               } // case 26
-              case 34: {
-                res_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18690,78 +18766,6 @@ public final class AlgoRecord {
         ensureRegionLocationIsMutable();
         regionLocation_.add(value);
         bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object res_ = "";
-      /**
-       * <code>string res = 4;</code>
-       * @return The res.
-       */
-      public java.lang.String getRes() {
-        java.lang.Object ref = res_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          res_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string res = 4;</code>
-       * @return The bytes for res.
-       */
-      public com.google.protobuf.ByteString
-          getResBytes() {
-        java.lang.Object ref = res_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          res_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string res = 4;</code>
-       * @param value The res to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRes(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        res_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string res = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRes() {
-        res_ = getDefaultInstance().getRes();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string res = 4;</code>
-       * @param value The bytes for res to set.
-       * @return This builder for chaining.
-       */
-      public Builder setResBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        res_ = value;
-        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -25907,72 +25911,72 @@ public final class AlgoRecord {
       "nse\022\016\n\006result\030\001 \001(\005\"q\n\031ReceiveTAlgoRecor" +
       "dRequest\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005m" +
       "sgId\030\003 \001(\t\022*\n\004data\030\004 \001(\0132\034.data.medical." +
-      "AlgoRecordData\"|\n\016AlgoRecordData\022\022\n\nrequ" +
-      "est_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_v" +
-      "ersion\030\003 \001(\t\022.\n\006result\030\004 \001(\0132\036.data.medi" +
-      "cal.AlgoRecordResult\"\356\002\n\020AlgoRecordResul" +
-      "t\0220\n\014constitution\030\001 \003(\0132\032.data.medical.C" +
-      "onstitution\022(\n\010syndrome\030\002 \003(\0132\026.data.med" +
-      "ical.Syndrome\022\027\n\017syndrome_status\030\003 \003(\t\022\027" +
-      "\n\017yin_yang_status\030\004 \003(\t\022\024\n\014status_score\030" +
-      "\005 \001(\001\022\'\n\010hb_temps\030\006 \003(\0132\025.data.medical.H" +
-      "bTemps\022+\n\nmask_array\030\007 \003(\0132\027.data.medica" +
-      "l.MaskArray\022-\n\013point_array\030\010 \003(\0132\030.data." +
-      "medical.PointArray\0221\n\rjingluo_array\030\t \003(" +
-      "\0132\032.data.medical.JingluoArray\"<\n\014Constit" +
-      "ution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005" +
-      "score\030\003 \001(\001\"p\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\016\n" +
-      "\006GBCode\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022.\n" +
-      "\007content\030\004 \003(\0132\035.data.medical.SyndromeCo" +
-      "ntent\"o\n\017SyndromeContent\022\020\n\010img_type\030\001 \001" +
-      "(\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\0132" +
-      "%.data.medical.SyndromeContentLocation\"j" +
-      "\n\027SyndromeContentLocation\022\024\n\014region_labe" +
-      "l\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_l" +
-      "ocation\030\003 \003(\t\022\013\n\003res\030\004 \001(\t\"@\n\007HbTemps\022\014\n" +
-      "\004name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medical" +
-      ".HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\001" +
-      "\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 \001(" +
-      "\001\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask" +
-      "_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regions" +
-      "\030\004 \003(\0132\036.data.medical.MaskArrayRegions\"\202" +
-      "\001\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001(" +
-      "\003\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003mi" +
-      "n\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n\005" +
-      "ratio\030\007 \001(\001\"N\n\nPointArray\022\020\n\010img_type\030\001 " +
-      "\001(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.Point" +
-      "ArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004name" +
-      "\030\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001\022\016" +
-      "\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006" +
-      " \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010 " +
-      "\001(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014Jin" +
-      "gluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n" +
-      "\016jingluo_status\030\003 \001(\003\022\031\n\021jingluo_deviati" +
-      "on\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circl" +
-      "e_deviation\030\006 \001(\0012\315\006\n\021AlgoRecordService\022" +
-      "s\n\016GetTAlgoRecord\022#.data.medical.GetTAlg" +
-      "oRecordRequest\032\031.data.medical.TAlgoRecor" +
-      "d\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001\n" +
-      "\021CreateTAlgoRecord\022&.data.medical.Create" +
-      "TAlgoRecordRequest\032\'.data.medical.Create" +
-      "TAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/re" +
-      "cord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.med" +
-      "ical.UpdateTAlgoRecordRequest\032\'.data.med" +
-      "ical.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017" +
-      "/v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordI" +
-      "nfo\022%.data.medical.QueryTAlgoRecordReque" +
-      "st\032$.data.medical.ListAlgoRecordResponse" +
-      "\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030Re" +
-      "ceiveFaceV2TAlgoRecord\022\'.data.medical.Re" +
-      "ceiveTAlgoRecordRequest\032(.data.medical.R" +
-      "eceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/a" +
-      "lgo/record/receive/face/v2:\001*\022\231\001\n\030Receiv" +
-      "eBodyV2TAlgoRecord\022\'.data.medical.Receiv" +
-      "eTAlgoRecordRequest\032(.data.medical.Recei" +
-      "veTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/" +
-      "record/receive/body/v2:\001*BB\n\014data.medica" +
-      "lB\nAlgoRecordZ&gitlab.yzygs.com/physicia" +
-      "n/idl/go/datab\006proto3"
+      "AlgoRecordData\"\213\002\n\016AlgoRecordData\022\022\n\nreq" +
+      "uest_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_" +
+      "version\030\003 \001(\t\022.\n\006result\030\004 \001(\0132\036.data.med" +
+      "ical.AlgoRecordResult\022+\n\nmask_array\030\005 \003(" +
+      "\0132\027.data.medical.MaskArray\022-\n\013point_arra" +
+      "y\030\006 \003(\0132\030.data.medical.PointArray\0221\n\rjin" +
+      "gluo_array\030\007 \003(\0132\032.data.medical.JingluoA" +
+      "rray\"\337\001\n\020AlgoRecordResult\0220\n\014constitutio" +
+      "n\030\001 \003(\0132\032.data.medical.Constitution\022(\n\010s" +
+      "yndrome\030\002 \003(\0132\026.data.medical.Syndrome\022\027\n" +
+      "\017syndrome_status\030\003 \003(\t\022\027\n\017yin_yang_statu" +
+      "s\030\004 \003(\t\022\024\n\014status_score\030\005 \001(\001\022\'\n\010hb_temp" +
+      "s\030\006 \003(\0132\025.data.medical.HbTemps\"<\n\014Consti" +
+      "tution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n" +
+      "\005score\030\003 \001(\001\"p\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\016" +
+      "\n\006GBCode\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022." +
+      "\n\007content\030\004 \003(\0132\035.data.medical.SyndromeC" +
+      "ontent\"|\n\017SyndromeContent\022\020\n\010img_type\030\001 " +
+      "\001(\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\013" +
+      "2%.data.medical.SyndromeContentLocation\022" +
+      "\013\n\003res\030\004 \001(\t\"]\n\027SyndromeContentLocation\022" +
+      "\024\n\014region_label\030\001 \001(\t\022\023\n\013region_name\030\002 \001" +
+      "(\t\022\027\n\017region_location\030\003 \003(\t\"@\n\007HbTemps\022\014" +
+      "\n\004name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medica" +
+      "l.HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(" +
+      "\001\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 \001" +
+      "(\001\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmas" +
+      "k_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007region" +
+      "s\030\004 \003(\0132\036.data.medical.MaskArrayRegions\"" +
+      "\202\001\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001" +
+      "(\003\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003m" +
+      "in\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n" +
+      "\005ratio\030\007 \001(\001\"N\n\nPointArray\022\020\n\010img_type\030\001" +
+      " \001(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.Poin" +
+      "tArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004nam" +
+      "e\030\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001\022" +
+      "\016\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030" +
+      "\006 \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010" +
+      " \001(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014Ji" +
+      "ngluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026" +
+      "\n\016jingluo_status\030\003 \001(\003\022\031\n\021jingluo_deviat" +
+      "ion\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circ" +
+      "le_deviation\030\006 \001(\0012\315\006\n\021AlgoRecordService" +
+      "\022s\n\016GetTAlgoRecord\022#.data.medical.GetTAl" +
+      "goRecordRequest\032\031.data.medical.TAlgoReco" +
+      "rd\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001" +
+      "\n\021CreateTAlgoRecord\022&.data.medical.Creat" +
+      "eTAlgoRecordRequest\032\'.data.medical.Creat" +
+      "eTAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/r" +
+      "ecord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.me" +
+      "dical.UpdateTAlgoRecordRequest\032\'.data.me" +
+      "dical.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032" +
+      "\017/v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecord" +
+      "Info\022%.data.medical.QueryTAlgoRecordRequ" +
+      "est\032$.data.medical.ListAlgoRecordRespons" +
+      "e\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030R" +
+      "eceiveFaceV2TAlgoRecord\022\'.data.medical.R" +
+      "eceiveTAlgoRecordRequest\032(.data.medical." +
+      "ReceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/" +
+      "algo/record/receive/face/v2:\001*\022\231\001\n\030Recei" +
+      "veBodyV2TAlgoRecord\022\'.data.medical.Recei" +
+      "veTAlgoRecordRequest\032(.data.medical.Rece" +
+      "iveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo" +
+      "/record/receive/body/v2:\001*BB\n\014data.medic" +
+      "alB\nAlgoRecordZ&gitlab.yzygs.com/physici" +
+      "an/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26044,13 +26048,13 @@ public final class AlgoRecord {
     internal_static_data_medical_AlgoRecordData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_AlgoRecordData_descriptor,
-        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Result", });
+        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Result", "MaskArray", "PointArray", "JingluoArray", });
     internal_static_data_medical_AlgoRecordResult_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_data_medical_AlgoRecordResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_AlgoRecordResult_descriptor,
-        new java.lang.String[] { "Constitution", "Syndrome", "SyndromeStatus", "YinYangStatus", "StatusScore", "HbTemps", "MaskArray", "PointArray", "JingluoArray", });
+        new java.lang.String[] { "Constitution", "Syndrome", "SyndromeStatus", "YinYangStatus", "StatusScore", "HbTemps", });
     internal_static_data_medical_Constitution_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_data_medical_Constitution_fieldAccessorTable = new
@@ -26068,13 +26072,13 @@ public final class AlgoRecord {
     internal_static_data_medical_SyndromeContent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_SyndromeContent_descriptor,
-        new java.lang.String[] { "ImgType", "MaskCode", "Location", });
+        new java.lang.String[] { "ImgType", "MaskCode", "Location", "Res", });
     internal_static_data_medical_SyndromeContentLocation_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_data_medical_SyndromeContentLocation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_SyndromeContentLocation_descriptor,
-        new java.lang.String[] { "RegionLabel", "RegionName", "RegionLocation", "Res", });
+        new java.lang.String[] { "RegionLabel", "RegionName", "RegionLocation", });
     internal_static_data_medical_HbTemps_descriptor =
       getDescriptor().getMessageTypes().get(16);
     internal_static_data_medical_HbTemps_fieldAccessorTable = new

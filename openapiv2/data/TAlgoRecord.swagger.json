@@ -232,6 +232,30 @@
         },
         "result": {
           "$ref": "#/definitions/medicalAlgoRecordResult"
+        },
+        "maskArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalMaskArray"
+          },
+          "title": "标注信息集合"
+        },
+        "pointArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalPointArray"
+          },
+          "title": "穴位信息集合"
+        },
+        "jingluoArray": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalJingluoArray"
+          },
+          "title": "经络数组"
         }
       }
     },
@@ -280,30 +304,6 @@
             "$ref": "#/definitions/medicalHbTemps"
           },
           "title": "脏腑区域温度数组"
-        },
-        "maskArray": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalMaskArray"
-          },
-          "title": "标注信息集合"
-        },
-        "pointArray": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalPointArray"
-          },
-          "title": "穴位信息集合"
-        },
-        "jingluoArray": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalJingluoArray"
-          },
-          "title": "经络数组"
         }
       }
     },
@@ -633,6 +633,9 @@
         },
         "location": {
           "$ref": "#/definitions/medicalSyndromeContentLocation"
+        },
+        "res": {
+          "type": "string"
         }
       }
     },
@@ -650,9 +653,6 @@
           "items": {
             "type": "string"
           }
-        },
-        "res": {
-          "type": "string"
         }
       }
     },

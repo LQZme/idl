@@ -1242,6 +1242,108 @@ func (m *AlgoRecordData) validate(all bool) error {
 		}
 	}
 
+	for idx, item := range m.GetMaskArray() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AlgoRecordDataValidationError{
+						field:  fmt.Sprintf("MaskArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AlgoRecordDataValidationError{
+						field:  fmt.Sprintf("MaskArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AlgoRecordDataValidationError{
+					field:  fmt.Sprintf("MaskArray[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPointArray() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AlgoRecordDataValidationError{
+						field:  fmt.Sprintf("PointArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AlgoRecordDataValidationError{
+						field:  fmt.Sprintf("PointArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AlgoRecordDataValidationError{
+					field:  fmt.Sprintf("PointArray[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetJingluoArray() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AlgoRecordDataValidationError{
+						field:  fmt.Sprintf("JingluoArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AlgoRecordDataValidationError{
+						field:  fmt.Sprintf("JingluoArray[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AlgoRecordDataValidationError{
+					field:  fmt.Sprintf("JingluoArray[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return AlgoRecordDataMultiError(errors)
 	}
@@ -1438,108 +1540,6 @@ func (m *AlgoRecordResult) validate(all bool) error {
 			if err := v.Validate(); err != nil {
 				return AlgoRecordResultValidationError{
 					field:  fmt.Sprintf("HbTemps[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetMaskArray() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, AlgoRecordResultValidationError{
-						field:  fmt.Sprintf("MaskArray[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, AlgoRecordResultValidationError{
-						field:  fmt.Sprintf("MaskArray[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return AlgoRecordResultValidationError{
-					field:  fmt.Sprintf("MaskArray[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetPointArray() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, AlgoRecordResultValidationError{
-						field:  fmt.Sprintf("PointArray[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, AlgoRecordResultValidationError{
-						field:  fmt.Sprintf("PointArray[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return AlgoRecordResultValidationError{
-					field:  fmt.Sprintf("PointArray[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetJingluoArray() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, AlgoRecordResultValidationError{
-						field:  fmt.Sprintf("JingluoArray[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, AlgoRecordResultValidationError{
-						field:  fmt.Sprintf("JingluoArray[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return AlgoRecordResultValidationError{
-					field:  fmt.Sprintf("JingluoArray[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1925,6 +1925,8 @@ func (m *SyndromeContent) validate(all bool) error {
 		}
 	}
 
+	// no validation rules for Res
+
 	if len(errors) > 0 {
 		return SyndromeContentMultiError(errors)
 	}
@@ -2028,8 +2030,6 @@ func (m *SyndromeContentLocation) validate(all bool) error {
 	// no validation rules for RegionLabel
 
 	// no validation rules for RegionName
-
-	// no validation rules for Res
 
 	if len(errors) > 0 {
 		return SyndromeContentLocationMultiError(errors)
