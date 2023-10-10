@@ -702,6 +702,72 @@
 				]
 			}
 		},
+		"/v1/algo/record/receive/body/v2": {
+			"post": {
+				"operationId": "AlgoRecordService_ReceiveBodyV2TAlgoRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "接收全身2.0算法推送数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
+		"/v1/algo/record/receive/face/v2": {
+			"post": {
+				"operationId": "AlgoRecordService_ReceiveFaceV2TAlgoRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "接收头面2.0算法推送数据",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
 		"/v1/algo/record/{checkId}": {
 			"get": {
 				"operationId": "AlgoRecordService_GetTAlgoRecord",
@@ -1667,6 +1733,37 @@
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
+			},
+			"post": {
+				"operationId": "ExternalTreatmentPlanService_CreateUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreat"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreat"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建/更新自定义/30病30症方案",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
 			}
 		},
 		"/v1/external_treatment_plan/massage": {
@@ -1872,6 +1969,38 @@
 					}
 				},
 				"summary": "启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/{plan_code}": {
+			"get": {
+				"operationId": "ExternalTreatmentPlanService_GetByCode",
+				"parameters": [
+					{
+						"description": "项目编码",
+						"in": "path",
+						"name": "plan_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planGetPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据方案编码获取方案详情",
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
@@ -2539,6 +2668,39 @@
 						"description": "A successful response.",
 						"schema": {
 							"$ref": "#/definitions/medicalCreateTInfraredCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "接收红外检查数据",
+				"tags": [
+					"InfraredCheckService"
+				]
+			}
+		},
+		"/v1/infrared/check/notify/finish": {
+			"post": {
+				"operationId": "InfraredCheckService_NotifyInfraredCheckFinish",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalInfraredCheckFinishRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalInfraredCheckFinishResponse"
 						}
 					},
 					"default": {
@@ -4247,7 +4409,7 @@
 		},
 		"/v1/occupation": {
 			"get": {
-				"operationId": "occupationService_List",
+				"operationId": "OccupationService_List",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -4264,11 +4426,11 @@
 				},
 				"summary": "获取列表",
 				"tags": [
-					"occupationService"
+					"OccupationService"
 				]
 			},
 			"post": {
-				"operationId": "occupationService_Create",
+				"operationId": "OccupationService_Create",
 				"parameters": [
 					{
 						"in": "body",
@@ -4295,11 +4457,11 @@
 				},
 				"summary": "创建",
 				"tags": [
-					"occupationService"
+					"OccupationService"
 				]
 			},
 			"put": {
-				"operationId": "occupationService_Update",
+				"operationId": "OccupationService_Update",
 				"parameters": [
 					{
 						"in": "body",
@@ -4326,13 +4488,13 @@
 				},
 				"summary": "更新",
 				"tags": [
-					"occupationService"
+					"OccupationService"
 				]
 			}
 		},
 		"/v1/occupation/{id}": {
 			"delete": {
-				"operationId": "occupationService_Delete",
+				"operationId": "OccupationService_Delete",
 				"parameters": [
 					{
 						"format": "int64",
@@ -4359,7 +4521,7 @@
 				},
 				"summary": "删除",
 				"tags": [
-					"occupationService"
+					"OccupationService"
 				]
 			}
 		},
@@ -6925,6 +7087,11 @@
 					"title": "穴位对照信息",
 					"type": "array"
 				},
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
 				"classic_original": {
 					"title": "经典原文",
 					"type": "string"
@@ -6966,6 +7133,11 @@
 					"title": "执行时间",
 					"type": "string"
 				},
+				"gender": {
+					"format": "int64",
+					"title": "1男 2女",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -6989,6 +7161,10 @@
 				},
 				"patient_name": {
 					"title": "患者姓名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
 					"type": "string"
 				},
 				"physiotherapist": {
@@ -7798,6 +7974,42 @@
 			},
 			"type": "object"
 		},
+		"medicalAlgoRecordData": {
+			"properties": {
+				"algo_version": {
+					"type": "string"
+				},
+				"check_id": {
+					"type": "string"
+				},
+				"request_id": {
+					"type": "string"
+				},
+				"result": {
+					"$ref": "#/definitions/medicalAlgoRecordResult"
+				}
+			},
+			"type": "object"
+		},
+		"medicalAlgoRecordResult": {
+			"properties": {
+				"constitution": {
+					"items": {
+						"$ref": "#/definitions/medicalConstitution",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"syndrome": {
+					"items": {
+						"$ref": "#/definitions/medicalSyndrome",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalCheckRecordVo": {
 			"properties": {
 				"age": {
@@ -7877,6 +8089,20 @@
 				}
 			},
 			"title": "检查记录信息",
+			"type": "object"
+		},
+		"medicalConstitution": {
+			"properties": {
+				"GB_code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"score": {
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"medicalCreateTAlgoRecordRequest": {
@@ -10628,6 +10854,23 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"medicalInfraredCheckFinishRequest": {
+			"properties": {
+				"checkId": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalInfraredCheckFinishResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"medicalListAlgoRecordResponse": {
 			"properties": {
 				"items": {
@@ -11407,6 +11650,45 @@
 				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalReceiveTAlgoRecordRequest": {
+			"properties": {
+				"code": {
+					"format": "int64",
+					"type": "string"
+				},
+				"data": {
+					"$ref": "#/definitions/medicalAlgoRecordData"
+				},
+				"msg": {
+					"type": "string"
+				},
+				"msgId": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalReceiveTAlgoRecordResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"title": "添加结果",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalSyndrome": {
+			"properties": {
+				"GB_code": {
+					"type": "string"
+				},
+				"name": {
 					"type": "string"
 				}
 			},
@@ -17116,6 +17398,14 @@
 					},
 					"title": "处理后的处方列表(展示用)",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalinspectSubResponse": {
+			"properties": {
+				"data": {
+					"type": "string"
 				}
 			},
 			"type": "object"

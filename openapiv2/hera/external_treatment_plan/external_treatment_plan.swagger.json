@@ -101,6 +101,37 @@
         "tags": [
           "GlobalExternalTreatmentPlanService"
         ]
+      },
+      "post": {
+        "summary": "创建/更新自定义/30病30症方案",
+        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreat"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreat"
+            }
+          }
+        ],
+        "tags": [
+          "GlobalExternalTreatmentPlanService"
+        ]
       }
     },
     "/v1/global/external_treatment_plan/massage": {

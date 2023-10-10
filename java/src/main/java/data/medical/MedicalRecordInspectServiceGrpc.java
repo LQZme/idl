@@ -142,6 +142,37 @@ public final class MedicalRecordInspectServiceGrpc {
     return getQueryTMedicalRecordInspectMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.inspectSubRequest,
+      data.medical.MedicalRecordInspect.inspectSubResponse> getSubInspectMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "subInspect",
+      requestType = data.medical.MedicalRecordInspect.inspectSubRequest.class,
+      responseType = data.medical.MedicalRecordInspect.inspectSubResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.inspectSubRequest,
+      data.medical.MedicalRecordInspect.inspectSubResponse> getSubInspectMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.inspectSubRequest, data.medical.MedicalRecordInspect.inspectSubResponse> getSubInspectMethod;
+    if ((getSubInspectMethod = MedicalRecordInspectServiceGrpc.getSubInspectMethod) == null) {
+      synchronized (MedicalRecordInspectServiceGrpc.class) {
+        if ((getSubInspectMethod = MedicalRecordInspectServiceGrpc.getSubInspectMethod) == null) {
+          MedicalRecordInspectServiceGrpc.getSubInspectMethod = getSubInspectMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordInspect.inspectSubRequest, data.medical.MedicalRecordInspect.inspectSubResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "subInspect"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordInspect.inspectSubRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordInspect.inspectSubResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordInspectServiceMethodDescriptorSupplier("subInspect"))
+              .build();
+        }
+      }
+    }
+    return getSubInspectMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -233,6 +264,16 @@ public final class MedicalRecordInspectServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryTMedicalRecordInspectMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *订阅三方数据服务
+     * </pre>
+     */
+    public void subInspect(data.medical.MedicalRecordInspect.inspectSubRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.inspectSubResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSubInspectMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -263,6 +304,13 @@ public final class MedicalRecordInspectServiceGrpc {
                 data.medical.MedicalRecordInspect.QueryTMedicalRecordInspectRequest,
                 data.medical.MedicalRecordInspect.ListMedicalRecordInspectResponse>(
                   this, METHODID_QUERY_TMEDICAL_RECORD_INSPECT)))
+          .addMethod(
+            getSubInspectMethod(),
+            io.grpc.stub.ServerCalls.asyncServerStreamingCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordInspect.inspectSubRequest,
+                data.medical.MedicalRecordInspect.inspectSubResponse>(
+                  this, METHODID_SUB_INSPECT)))
           .build();
     }
   }
@@ -327,6 +375,17 @@ public final class MedicalRecordInspectServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryTMedicalRecordInspectMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *订阅三方数据服务
+     * </pre>
+     */
+    public void subInspect(data.medical.MedicalRecordInspect.inspectSubRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.inspectSubResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncServerStreamingCall(
+          getChannel().newCall(getSubInspectMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -384,6 +443,17 @@ public final class MedicalRecordInspectServiceGrpc {
     public data.medical.MedicalRecordInspect.ListMedicalRecordInspectResponse queryTMedicalRecordInspect(data.medical.MedicalRecordInspect.QueryTMedicalRecordInspectRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryTMedicalRecordInspectMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *订阅三方数据服务
+     * </pre>
+     */
+    public java.util.Iterator<data.medical.MedicalRecordInspect.inspectSubResponse> subInspect(
+        data.medical.MedicalRecordInspect.inspectSubRequest request) {
+      return io.grpc.stub.ClientCalls.blockingServerStreamingCall(
+          getChannel(), getSubInspectMethod(), getCallOptions(), request);
     }
   }
 
@@ -453,6 +523,7 @@ public final class MedicalRecordInspectServiceGrpc {
   private static final int METHODID_CREATE_TMEDICAL_RECORD_INSPECT = 1;
   private static final int METHODID_UPDATE_TMEDICAL_RECORD_INSPECT = 2;
   private static final int METHODID_QUERY_TMEDICAL_RECORD_INSPECT = 3;
+  private static final int METHODID_SUB_INSPECT = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -486,6 +557,10 @@ public final class MedicalRecordInspectServiceGrpc {
         case METHODID_QUERY_TMEDICAL_RECORD_INSPECT:
           serviceImpl.queryTMedicalRecordInspect((data.medical.MedicalRecordInspect.QueryTMedicalRecordInspectRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.ListMedicalRecordInspectResponse>) responseObserver);
+          break;
+        case METHODID_SUB_INSPECT:
+          serviceImpl.subInspect((data.medical.MedicalRecordInspect.inspectSubRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.inspectSubResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -552,6 +627,7 @@ public final class MedicalRecordInspectServiceGrpc {
               .addMethod(getCreateTMedicalRecordInspectMethod())
               .addMethod(getUpdateTMedicalRecordInspectMethod())
               .addMethod(getQueryTMedicalRecordInspectMethod())
+              .addMethod(getSubInspectMethod())
               .build();
         }
       }

@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "occupationService"
+      "name": "OccupationService"
     }
   ],
   "consumes": [
@@ -19,7 +19,7 @@
     "/v1/occupation": {
       "get": {
         "summary": "获取列表",
-        "operationId": "occupationService_List",
+        "operationId": "OccupationService_List",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -35,12 +35,12 @@
           }
         },
         "tags": [
-          "occupationService"
+          "OccupationService"
         ]
       },
       "post": {
         "summary": "创建",
-        "operationId": "occupationService_Create",
+        "operationId": "OccupationService_Create",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -66,12 +66,12 @@
           }
         ],
         "tags": [
-          "occupationService"
+          "OccupationService"
         ]
       },
       "put": {
         "summary": "更新",
-        "operationId": "occupationService_Update",
+        "operationId": "OccupationService_Update",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -97,14 +97,14 @@
           }
         ],
         "tags": [
-          "occupationService"
+          "OccupationService"
         ]
       }
     },
     "/v1/occupation/{id}": {
       "delete": {
         "summary": "删除",
-        "operationId": "occupationService_Delete",
+        "operationId": "OccupationService_Delete",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -130,7 +130,7 @@
           }
         ],
         "tags": [
-          "occupationService"
+          "OccupationService"
         ]
       }
     }

@@ -26,7 +26,7 @@ public final class OccupationOuterClass {
       "\n zeus/occupation/occupation.proto\022\017zeus" +
       ".occupation\032\033google/protobuf/empty.proto" +
       "\032\"apollo/occupation/occupation.proto\032\034go" +
-      "ogle/api/annotations.proto2\223\003\n\021occupatio" +
+      "ogle/api/annotations.proto2\223\003\n\021Occupatio" +
       "nService\022W\n\004List\022\026.google.protobuf.Empty" +
       "\032\037.apollo.occupation.ListResponse\"\026\202\323\344\223\002" +
       "\020\022\016/v1/occupation\022a\n\006Create\022\035.apollo.occ" +
