@@ -276,6 +276,76 @@
         }
       }
     },
+    "examination_medical_adviceExaminationMedicalAdvice": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "examination_code": {
+          "type": "string",
+          "title": "检查项目编码"
+        },
+        "examination_name": {
+          "type": "string",
+          "title": "检查项目名称"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "次数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "单价（分）"
+        },
+        "total_price": {
+          "type": "string",
+          "format": "int64",
+          "title": "总价（分）"
+        },
+        "part": {
+          "type": "string",
+          "title": "检查部位"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室编码"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "disease_condition_summary": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "purpose": {
+          "type": "string",
+          "title": "目的"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "检查项目医嘱表"
+    },
     "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
       "properties": {
@@ -442,6 +512,14 @@
         "patient": {
           "$ref": "#/definitions/patientPatient",
           "title": "患者信息"
+        },
+        "examinations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          },
+          "title": "检查项目列表"
         }
       }
     },

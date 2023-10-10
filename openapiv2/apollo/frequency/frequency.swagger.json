@@ -1,0 +1,105 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/frequency/frequency.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "FrequencyService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "frequencyFrequency": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string",
+          "title": "助记码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "daily_usage_times": {
+          "type": "string",
+          "format": "int64",
+          "title": "日用次数"
+        },
+        "time": {
+          "type": "string",
+          "title": "时间"
+        },
+        "lx_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "LX类型 0：每天执行 1：隔天执行 2：按周执行  时间：当类型为0，时间为（8,），每天八点执行；当类型为2，时间为（3,），每周三执行"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "频次表"
+    },
+    "frequencyListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/frequencyFrequency"
+          }
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

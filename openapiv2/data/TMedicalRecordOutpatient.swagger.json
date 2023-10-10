@@ -143,8 +143,7 @@
             "name": "userId",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           }
         ],
         "tags": [
@@ -174,8 +173,7 @@
           "title": "患者名称"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -357,6 +355,14 @@
         "phone": {
           "type": "string",
           "title": "手机号"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "病历id"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗结构名称"
         }
       }
     },
@@ -396,8 +402,7 @@
           "title": "主键"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "startTime": {
@@ -446,6 +451,10 @@
         "diagnosisEndTime": {
           "type": "string",
           "title": "就诊日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -474,8 +483,7 @@
           "title": "患者名称"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -665,6 +673,14 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "病历id"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗结构名称"
         }
       }
     },
@@ -693,8 +709,7 @@
           "title": "患者名称"
         },
         "userId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -876,6 +891,18 @@
         "phone": {
           "type": "string",
           "title": "手机号"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "病历id"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗结构名称"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
