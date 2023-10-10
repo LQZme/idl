@@ -494,6 +494,38 @@
         ]
       }
     },
+    "/v1/external_treatment_plan_allocation/upload": {
+      "post": {
+        "operationId": "ExternalTreatmentAllocationService_UploadImage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planUploadImageResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planUploadImageParam"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentAllocationService"
+        ]
+      }
+    },
     "/v1/external_treatment_plan_allocation/{id}": {
       "put": {
         "summary": "启用、停用",
@@ -1002,6 +1034,35 @@
             "$ref": "#/definitions/external_treatment_planPotStep"
           },
           "title": "罐操作步骤"
+        }
+      }
+    },
+    "external_treatment_planUploadImageParam": {
+      "type": "object",
+      "properties": {
+        "object_name": {
+          "type": "string"
+        },
+        "Body": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "byte"
+          }
+        },
+        "content_type": {
+          "type": "string"
+        },
+        "content_encoding": {
+          "type": "string"
+        }
+      }
+    },
+    "external_treatment_planUploadImageResp": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
         }
       }
     },

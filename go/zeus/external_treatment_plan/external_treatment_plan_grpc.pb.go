@@ -347,6 +347,7 @@ type ExternalTreatmentAllocationServiceClient interface {
 	List(ctx context.Context, in *ListPlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanAllocationResponse, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *external_treatment_plan.ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	UploadImage(ctx context.Context, in *external_treatment_plan.UploadImageParam, opts ...grpc.CallOption) (*external_treatment_plan.UploadImageResp, error)
 }
 
 type externalTreatmentAllocationServiceClient struct {
@@ -384,6 +385,15 @@ func (c *externalTreatmentAllocationServiceClient) ChangeStatus(ctx context.Cont
 	return out, nil
 }
 
+func (c *externalTreatmentAllocationServiceClient) UploadImage(ctx context.Context, in *external_treatment_plan.UploadImageParam, opts ...grpc.CallOption) (*external_treatment_plan.UploadImageResp, error) {
+	out := new(external_treatment_plan.UploadImageResp)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/UploadImage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentAllocationServiceServer is the server API for ExternalTreatmentAllocationService service.
 // All implementations must embed UnimplementedExternalTreatmentAllocationServiceServer
 // for forward compatibility
@@ -394,6 +404,7 @@ type ExternalTreatmentAllocationServiceServer interface {
 	List(context.Context, *ListPlanAllocationRequest) (*external_treatment_plan.ListPlanAllocationResponse, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *external_treatment_plan.ChangeStatusRequest) (*emptypb.Empty, error)
+	UploadImage(context.Context, *external_treatment_plan.UploadImageParam) (*external_treatment_plan.UploadImageResp, error)
 	mustEmbedUnimplementedExternalTreatmentAllocationServiceServer()
 }
 
@@ -409,6 +420,9 @@ func (UnimplementedExternalTreatmentAllocationServiceServer) List(context.Contex
 }
 func (UnimplementedExternalTreatmentAllocationServiceServer) ChangeStatus(context.Context, *external_treatment_plan.ChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedExternalTreatmentAllocationServiceServer) UploadImage(context.Context, *external_treatment_plan.UploadImageParam) (*external_treatment_plan.UploadImageResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UploadImage not implemented")
 }
 func (UnimplementedExternalTreatmentAllocationServiceServer) mustEmbedUnimplementedExternalTreatmentAllocationServiceServer() {
 }
@@ -478,6 +492,24 @@ func _ExternalTreatmentAllocationService_ChangeStatus_Handler(srv interface{}, c
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentAllocationService_UploadImage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_plan.UploadImageParam)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentAllocationServiceServer).UploadImage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/UploadImage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentAllocationServiceServer).UploadImage(ctx, req.(*external_treatment_plan.UploadImageParam))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentAllocationService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentAllocationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -496,6 +528,10 @@ var ExternalTreatmentAllocationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ChangeStatus",
 			Handler:    _ExternalTreatmentAllocationService_ChangeStatus_Handler,
+		},
+		{
+			MethodName: "UploadImage",
+			Handler:    _ExternalTreatmentAllocationService_UploadImage_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

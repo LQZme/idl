@@ -348,6 +348,7 @@ type ExternalTreatmentPlanAllocationServiceClient interface {
 	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新授权配置
 	UpdatePlanAllocation(ctx context.Context, in *UpdatePlanAllocationRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	UploadImage(ctx context.Context, in *UploadImageParam, opts ...grpc.CallOption) (*UploadImageResp, error)
 }
 
 type externalTreatmentPlanAllocationServiceClient struct {
@@ -394,6 +395,15 @@ func (c *externalTreatmentPlanAllocationServiceClient) UpdatePlanAllocation(ctx 
 	return out, nil
 }
 
+func (c *externalTreatmentPlanAllocationServiceClient) UploadImage(ctx context.Context, in *UploadImageParam, opts ...grpc.CallOption) (*UploadImageResp, error) {
+	out := new(UploadImageResp)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/UploadImage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentPlanAllocationServiceServer is the server API for ExternalTreatmentPlanAllocationService service.
 // All implementations must embed UnimplementedExternalTreatmentPlanAllocationServiceServer
 // for forward compatibility
@@ -406,6 +416,7 @@ type ExternalTreatmentPlanAllocationServiceServer interface {
 	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
 	// 更新授权配置
 	UpdatePlanAllocation(context.Context, *UpdatePlanAllocationRequest) (*emptypb.Empty, error)
+	UploadImage(context.Context, *UploadImageParam) (*UploadImageResp, error)
 	mustEmbedUnimplementedExternalTreatmentPlanAllocationServiceServer()
 }
 
@@ -424,6 +435,9 @@ func (UnimplementedExternalTreatmentPlanAllocationServiceServer) ChangeStatus(co
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) UpdatePlanAllocation(context.Context, *UpdatePlanAllocationRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdatePlanAllocation not implemented")
+}
+func (UnimplementedExternalTreatmentPlanAllocationServiceServer) UploadImage(context.Context, *UploadImageParam) (*UploadImageResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UploadImage not implemented")
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) mustEmbedUnimplementedExternalTreatmentPlanAllocationServiceServer() {
 }
@@ -511,6 +525,24 @@ func _ExternalTreatmentPlanAllocationService_UpdatePlanAllocation_Handler(srv in
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentPlanAllocationService_UploadImage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UploadImageParam)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).UploadImage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/UploadImage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).UploadImage(ctx, req.(*UploadImageParam))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentPlanAllocationService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentPlanAllocationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -533,6 +565,10 @@ var ExternalTreatmentPlanAllocationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdatePlanAllocation",
 			Handler:    _ExternalTreatmentPlanAllocationService_UpdatePlanAllocation_Handler,
+		},
+		{
+			MethodName: "UploadImage",
+			Handler:    _ExternalTreatmentPlanAllocationService_UploadImage_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
