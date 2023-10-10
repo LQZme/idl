@@ -48,9 +48,9 @@ message TMedicalRecordOutpatient {
   //科室编号代码
   string medicalDepartmentId = 4;
   //患者名称
-  string userName = 5;
+  string patientName = 5;
   //患者id
-  string userId = 6;
+  string patientId = 6;
   //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
@@ -151,7 +151,7 @@ message TMedicalRecordOutpatient {
 
 message GetTMedicalRecordOutpatientRequest {
   int64 id = 1;
-  string userId = 2;
+  string patientId = 2;
 }
 
 message CreateTMedicalRecordOutpatientRequest {
@@ -162,9 +162,9 @@ message CreateTMedicalRecordOutpatientRequest {
   //科室编号代码
   string medicalDepartmentId = 3;
   //患者名称
-  string userName = 4;
+  string patientName = 4;
   //患者id
-  string userId = 5;
+  string patientId = 5;
   //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 6;
   //出生日期
@@ -275,9 +275,9 @@ message UpdateTMedicalRecordOutpatientRequest {
   //科室编号代码
   string medicalDepartmentId = 4;
   //患者名称
-  string userName = 5;
+  string patientName = 5;
   //患者id
-  string userId = 6;
+  string patientId = 6;
   //性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
@@ -384,7 +384,7 @@ message QueryTMedicalRecordOutpatientRequest {
   //主键
   int64 id = 1;
   //患者id
-  string userId = 2;
+  string patientId = 2;
   //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
   string startTime = 3;
   //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
@@ -400,7 +400,7 @@ message QueryTMedicalRecordOutpatientRequest {
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 9;
   //患者名称
-  string userName = 10;
+  string patientName = 10;
   //患者手机号
   string phone = 11;
   //就诊日期-开始时间 yyyy-MM-dd HH:mm:ss

@@ -58,9 +58,9 @@ message TMedicalRecordOutpatientChinesePrescription {
   //处方开立科室id
   int32 prescriptionDepartmentId = 9;
   //患者姓名
-  string userName = 10;
+  string patientName = 10;
   //患者id
-  string userId = 11;
+  string patientId = 11;
   //性别代码 GB/T2261.1
   string sex = 12;
   //年龄(岁)
@@ -150,9 +150,9 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //处方开立科室id
   int32 prescriptionDepartmentId = 8;
   //患者姓名
-  string userName = 9;
+  string patientName = 9;
   //患者id
-  string userId = 10;
+  string patientId = 10;
   //性别代码 GB/T2261.1
   string sex = 11;
   //年龄(岁)
@@ -237,9 +237,9 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //处方开立科室id
   int32 prescriptionDepartmentId = 9;
   //患者姓名
-  string userName = 10;
+  string patientName = 10;
   //患者id
-  string userId = 11;
+  string patientId = 11;
   //性别代码 GB/T2261.1
   string sex = 12;
   //年龄(岁)
@@ -307,7 +307,7 @@ message QueryTMedicalRecordOutpatientChinesePrescriptionRequest {
   //主键
   int64 id = 1;
   //患者id
-  string userId = 2;
+  string patientId = 2;
   //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
   string startTime = 3;
   //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
