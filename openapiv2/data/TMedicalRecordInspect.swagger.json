@@ -1077,6 +1077,14 @@
         }
       }
     },
+    "medicalinspectSubResponse": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "string"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {

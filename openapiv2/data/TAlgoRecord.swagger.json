@@ -221,13 +221,13 @@
     "medicalAlgoRecordData": {
       "type": "object",
       "properties": {
-        "requestId": {
+        "request_id": {
           "type": "string"
         },
-        "checkId": {
+        "check_id": {
           "type": "string"
         },
-        "algoVersion": {
+        "algo_version": {
           "type": "string"
         },
         "result": {
@@ -260,7 +260,7 @@
         "name": {
           "type": "string"
         },
-        "GBCode": {
+        "GB_code": {
           "type": "string"
         },
         "score": {
@@ -383,7 +383,7 @@
         "name": {
           "type": "string"
         },
-        "GBCode": {
+        "GB_code": {
           "type": "string"
         }
       }
