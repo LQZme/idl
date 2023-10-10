@@ -172,7 +172,7 @@ message AlgoRecordResult {
   // 证候对象集合
   repeated Syndrome syndrome = 2;
   // 证候状态
-  string syndromeStatus = 3;
+  string syndrome_status = 3;
   // 阴阳状态
   string yin_yang_status = 4;
   // 全身状态得分
