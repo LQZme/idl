@@ -26,6 +26,7 @@ service ExternalTreatmentPlanService {
   rpc DeletePlan(DeletePlanRequest) returns(google.protobuf.Empty) {};
   // 启用、停用
   rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){};
+
 }
 
 // 外治方案配置
@@ -38,6 +39,7 @@ service ExternalTreatmentPlanAllocationService {
   rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){};
   // 更新授权配置
   rpc UpdatePlanAllocation(UpdatePlanAllocationRequest) returns(google.protobuf.Empty){};
+
 }
 
 service ExternalTreatmentExecPlanService {

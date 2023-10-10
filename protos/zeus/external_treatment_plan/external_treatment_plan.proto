@@ -93,6 +93,14 @@ service ExternalTreatmentAllocationService {
       body: "*"
     };
   };
+
+  //上传方案的图片
+  rpc UploadImage(UploadImageParam) returns(UploadImageResp) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan_allocation/upload"
+      body: "*"
+    };
+  }
 }
 
 service ExternalTreatmentExecPlanService {
@@ -122,4 +130,13 @@ message ListPlanAllocationRequest {
   string creator = 6; // 创建人
   int64 status = 7; // 状态 1启用 -1停用
   string mechanism_code = 9; // 机构code
+}
+
+message UploadImageParam {
+  string objectName = 1;
+  bytes body = 2;
+}
+
+message UploadImageResp {
+  string url = 1;
 }

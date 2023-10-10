@@ -1450,11 +1450,1198 @@ public final class ExternalTreatmentPlanOuterClass {
 
   }
 
+  public interface UploadImageParamOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.external_treatment_plan.UploadImageParam)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string objectName = 1;</code>
+     * @return The objectName.
+     */
+    java.lang.String getObjectName();
+    /**
+     * <code>string objectName = 1;</code>
+     * @return The bytes for objectName.
+     */
+    com.google.protobuf.ByteString
+        getObjectNameBytes();
+
+    /**
+     * <code>bytes body = 2;</code>
+     * @return The body.
+     */
+    com.google.protobuf.ByteString getBody();
+  }
+  /**
+   * Protobuf type {@code zeus.external_treatment_plan.UploadImageParam}
+   */
+  public static final class UploadImageParam extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.external_treatment_plan.UploadImageParam)
+      UploadImageParamOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use UploadImageParam.newBuilder() to construct.
+    private UploadImageParam(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private UploadImageParam() {
+      objectName_ = "";
+      body_ = com.google.protobuf.ByteString.EMPTY;
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new UploadImageParam();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageParam_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageParam_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.Builder.class);
+    }
+
+    public static final int OBJECTNAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object objectName_ = "";
+    /**
+     * <code>string objectName = 1;</code>
+     * @return The objectName.
+     */
+    @java.lang.Override
+    public java.lang.String getObjectName() {
+      java.lang.Object ref = objectName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        objectName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string objectName = 1;</code>
+     * @return The bytes for objectName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getObjectNameBytes() {
+      java.lang.Object ref = objectName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        objectName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BODY_FIELD_NUMBER = 2;
+    private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
+    /**
+     * <code>bytes body = 2;</code>
+     * @return The body.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString getBody() {
+      return body_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, objectName_);
+      }
+      if (!body_.isEmpty()) {
+        output.writeBytes(2, body_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, objectName_);
+      }
+      if (!body_.isEmpty()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(2, body_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam)) {
+        return super.equals(obj);
+      }
+      zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam other = (zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam) obj;
+
+      if (!getObjectName()
+          .equals(other.getObjectName())) return false;
+      if (!getBody()
+          .equals(other.getBody())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getObjectName().hashCode();
+      hash = (37 * hash) + BODY_FIELD_NUMBER;
+      hash = (53 * hash) + getBody().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.external_treatment_plan.UploadImageParam}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.external_treatment_plan.UploadImageParam)
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParamOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageParam_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageParam_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.Builder.class);
+      }
+
+      // Construct using zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        objectName_ = "";
+        body_ = com.google.protobuf.ByteString.EMPTY;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageParam_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam getDefaultInstanceForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam build() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam buildPartial() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam result = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.objectName_ = objectName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.body_ = body_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam) {
+          return mergeFrom((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam other) {
+        if (other == zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.getDefaultInstance()) return this;
+        if (!other.getObjectName().isEmpty()) {
+          objectName_ = other.objectName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getBody() != com.google.protobuf.ByteString.EMPTY) {
+          setBody(other.getBody());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                objectName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                body_ = input.readBytes();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object objectName_ = "";
+      /**
+       * <code>string objectName = 1;</code>
+       * @return The objectName.
+       */
+      public java.lang.String getObjectName() {
+        java.lang.Object ref = objectName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          objectName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string objectName = 1;</code>
+       * @return The bytes for objectName.
+       */
+      public com.google.protobuf.ByteString
+          getObjectNameBytes() {
+        java.lang.Object ref = objectName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          objectName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string objectName = 1;</code>
+       * @param value The objectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjectName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        objectName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string objectName = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearObjectName() {
+        objectName_ = getDefaultInstance().getObjectName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string objectName = 1;</code>
+       * @param value The bytes for objectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setObjectNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        objectName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
+      /**
+       * <code>bytes body = 2;</code>
+       * @return The body.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString getBody() {
+        return body_;
+      }
+      /**
+       * <code>bytes body = 2;</code>
+       * @param value The body to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBody(com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        body_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bytes body = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBody() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        body_ = getDefaultInstance().getBody();
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.external_treatment_plan.UploadImageParam)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.external_treatment_plan.UploadImageParam)
+    private static final zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam();
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<UploadImageParam>
+        PARSER = new com.google.protobuf.AbstractParser<UploadImageParam>() {
+      @java.lang.Override
+      public UploadImageParam parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<UploadImageParam> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<UploadImageParam> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface UploadImageRespOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.external_treatment_plan.UploadImageResp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string url = 1;</code>
+     * @return The url.
+     */
+    java.lang.String getUrl();
+    /**
+     * <code>string url = 1;</code>
+     * @return The bytes for url.
+     */
+    com.google.protobuf.ByteString
+        getUrlBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.external_treatment_plan.UploadImageResp}
+   */
+  public static final class UploadImageResp extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.external_treatment_plan.UploadImageResp)
+      UploadImageRespOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use UploadImageResp.newBuilder() to construct.
+    private UploadImageResp(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private UploadImageResp() {
+      url_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new UploadImageResp();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageResp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.Builder.class);
+    }
+
+    public static final int URL_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object url_ = "";
+    /**
+     * <code>string url = 1;</code>
+     * @return The url.
+     */
+    @java.lang.Override
+    public java.lang.String getUrl() {
+      java.lang.Object ref = url_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        url_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string url = 1;</code>
+     * @return The bytes for url.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUrlBytes() {
+      java.lang.Object ref = url_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        url_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, url_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, url_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp)) {
+        return super.equals(obj);
+      }
+      zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp other = (zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp) obj;
+
+      if (!getUrl()
+          .equals(other.getUrl())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + URL_FIELD_NUMBER;
+      hash = (53 * hash) + getUrl().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.external_treatment_plan.UploadImageResp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.external_treatment_plan.UploadImageResp)
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageRespOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageResp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.Builder.class);
+      }
+
+      // Construct using zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        url_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp getDefaultInstanceForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp build() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp buildPartial() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp result = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.url_ = url_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp) {
+          return mergeFrom((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp other) {
+        if (other == zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.getDefaultInstance()) return this;
+        if (!other.getUrl().isEmpty()) {
+          url_ = other.url_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                url_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object url_ = "";
+      /**
+       * <code>string url = 1;</code>
+       * @return The url.
+       */
+      public java.lang.String getUrl() {
+        java.lang.Object ref = url_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          url_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @return The bytes for url.
+       */
+      public com.google.protobuf.ByteString
+          getUrlBytes() {
+        java.lang.Object ref = url_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          url_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @param value The url to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        url_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUrl() {
+        url_ = getDefaultInstance().getUrl();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string url = 1;</code>
+       * @param value The bytes for url to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        url_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.external_treatment_plan.UploadImageResp)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.external_treatment_plan.UploadImageResp)
+    private static final zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp();
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<UploadImageResp>
+        PARSER = new com.google.protobuf.AbstractParser<UploadImageResp>() {
+      @java.lang.Override
+      public UploadImageResp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<UploadImageResp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<UploadImageResp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_external_treatment_plan_UploadImageParam_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_external_treatment_plan_UploadImageParam_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_external_treatment_plan_UploadImageResp_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1473,67 +2660,73 @@ public final class ExternalTreatmentPlanOuterClass {
       "t\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\021\n\tpl" +
       "an_code\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004type" +
       "\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\016\n\006status\030\007 \001(\003\022" +
-      "\026\n\016mechanism_code\030\t \001(\t2\206\013\n\034ExternalTrea" +
-      "tmentPlanService\022\245\001\n\027CreateUpdateMassage" +
-      "Plan\022,.apollo.external_treatment_plan.Ma" +
-      "ssageTreat\032,.apollo.external_treatment_p" +
-      "lan.MassageTreat\".\202\323\344\223\002(\"#/v1/external_t" +
-      "reatment_plan/massage:\001*\022\225\001\n\023CreateUpdat" +
-      "ePotPlan\022(.apollo.external_treatment_pla" +
-      "n.PotTreat\032(.apollo.external_treatment_p" +
-      "lan.PotTreat\"*\202\323\344\223\002$\"\037/v1/external_treat" +
-      "ment_plan/pot:\001*\022\265\001\n\033CreateUpdateMoxibus" +
-      "tionPlan\0220.apollo.external_treatment_pla" +
-      "n.MoxibustionTreat\0320.apollo.external_tre" +
-      "atment_plan.MoxibustionTreat\"2\202\323\344\223\002,\"\'/v" +
-      "1/external_treatment_plan/moxibustion:\001*" +
-      "\022\224\001\n\014CreateUpdate\022-.apollo.external_trea" +
-      "tment_plan.ExternalTreat\032-.apollo.extern" +
-      "al_treatment_plan.ExternalTreat\"&\202\323\344\223\002 \"" +
-      "\033/v1/external_treatment_plan:\001*\022\220\001\n\003Get\022" +
-      "..apollo.external_treatment_plan.GetPlan" +
-      "Request\032/.apollo.external_treatment_plan" +
-      ".GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/external_t" +
-      "reatment_plan/{id}\022\243\001\n\tGetByCode\0224.apoll" +
-      "o.external_treatment_plan.GetPlanByCodeR" +
-      "equest\032/.apollo.external_treatment_plan." +
-      "GetPlanResponse\"/\202\323\344\223\002)\022\'/v1/external_tr" +
-      "eatment_plan/{plan_code}\022\216\001\n\004List\022/.apol" +
-      "lo.external_treatment_plan.ListPlanReque" +
-      "st\0320.apollo.external_treatment_plan.List" +
-      "PlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_treat" +
-      "ment_plan\022\201\001\n\nDeletePlan\0221.apollo.extern" +
-      "al_treatment_plan.DeletePlanRequest\032\026.go" +
-      "ogle.protobuf.Empty\"(\202\323\344\223\002\"* /v1/externa" +
-      "l_treatment_plan/{id}\022\210\001\n\014ChangeStatus\0223" +
-      ".apollo.external_treatment_plan.ChangeSt" +
-      "atusRequest\032\026.google.protobuf.Empty\"+\202\323\344" +
-      "\223\002%\032 /v1/external_treatment_plan/{id}:\001*" +
-      "2\240\004\n\"ExternalTreatmentAllocationService\022" +
-      "\265\001\n\006Create\022;.apollo.external_treatment_p" +
-      "lan.CreatePlanAllocationRequest\032;.apollo" +
-      ".external_treatment_plan.CreatePlanAlloc" +
-      "ationRequest\"1\202\323\344\223\002+\"&/v1/external_treat" +
-      "ment_plan_allocation:\001*\022\253\001\n\004List\0227.zeus." +
-      "external_treatment_plan.ListPlanAllocati" +
-      "onRequest\032:.apollo.external_treatment_pl" +
-      "an.ListPlanAllocationResponse\".\202\323\344\223\002(\022&/" +
-      "v1/external_treatment_plan_allocation\022\223\001" +
-      "\n\014ChangeStatus\0223.apollo.external_treatme" +
-      "nt_plan.ChangeStatusRequest\032\026.google.pro" +
-      "tobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_treatm" +
-      "ent_plan_allocation/{id}:\001*2\223\002\n External" +
-      "TreatmentExecPlanService\022v\n\013AddExecPlan\022" +
-      "5.apollo.external_treatment_plan.Externa" +
-      "lTreatExecPlan\032\026.google.protobuf.Empty\"\030" +
-      "\202\323\344\223\002\022\"\r/v1/exec_plan:\001*\022w\n\016RemoveExecPl" +
-      "an\0221.apollo.external_treatment_plan.Dele" +
-      "tePlanRequest\032\026.google.protobuf.Empty\"\032\202" +
-      "\323\344\223\002\024*\022/v1/exec_plan/{id}B\177\n\034zeus.extern" +
-      "al_treatment_planB\037ExternalTreatmentPlan" +
-      "OuterClassZ>gitlab.yzygs.com/physician/i" +
-      "dl/go/zeus/external_treatment_planb\006prot" +
-      "o3"
+      "\026\n\016mechanism_code\030\t \001(\t\"4\n\020UploadImagePa" +
+      "ram\022\022\n\nobjectName\030\001 \001(\t\022\014\n\004body\030\002 \001(\014\"\036\n" +
+      "\017UploadImageResp\022\013\n\003url\030\001 \001(\t2\206\013\n\034Extern" +
+      "alTreatmentPlanService\022\245\001\n\027CreateUpdateM" +
+      "assagePlan\022,.apollo.external_treatment_p" +
+      "lan.MassageTreat\032,.apollo.external_treat" +
+      "ment_plan.MassageTreat\".\202\323\344\223\002(\"#/v1/exte" +
+      "rnal_treatment_plan/massage:\001*\022\225\001\n\023Creat" +
+      "eUpdatePotPlan\022(.apollo.external_treatme" +
+      "nt_plan.PotTreat\032(.apollo.external_treat" +
+      "ment_plan.PotTreat\"*\202\323\344\223\002$\"\037/v1/external" +
+      "_treatment_plan/pot:\001*\022\265\001\n\033CreateUpdateM" +
+      "oxibustionPlan\0220.apollo.external_treatme" +
+      "nt_plan.MoxibustionTreat\0320.apollo.extern" +
+      "al_treatment_plan.MoxibustionTreat\"2\202\323\344\223" +
+      "\002,\"\'/v1/external_treatment_plan/moxibust" +
+      "ion:\001*\022\224\001\n\014CreateUpdate\022-.apollo.externa" +
+      "l_treatment_plan.ExternalTreat\032-.apollo." +
+      "external_treatment_plan.ExternalTreat\"&\202" +
+      "\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022\220\001" +
+      "\n\003Get\022..apollo.external_treatment_plan.G" +
+      "etPlanRequest\032/.apollo.external_treatmen" +
+      "t_plan.GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/exte" +
+      "rnal_treatment_plan/{id}\022\243\001\n\tGetByCode\0224" +
+      ".apollo.external_treatment_plan.GetPlanB" +
+      "yCodeRequest\032/.apollo.external_treatment" +
+      "_plan.GetPlanResponse\"/\202\323\344\223\002)\022\'/v1/exter" +
+      "nal_treatment_plan/{plan_code}\022\216\001\n\004List\022" +
+      "/.apollo.external_treatment_plan.ListPla" +
+      "nRequest\0320.apollo.external_treatment_pla" +
+      "n.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external" +
+      "_treatment_plan\022\201\001\n\nDeletePlan\0221.apollo." +
+      "external_treatment_plan.DeletePlanReques" +
+      "t\032\026.google.protobuf.Empty\"(\202\323\344\223\002\"* /v1/e" +
+      "xternal_treatment_plan/{id}\022\210\001\n\014ChangeSt" +
+      "atus\0223.apollo.external_treatment_plan.Ch" +
+      "angeStatusRequest\032\026.google.protobuf.Empt" +
+      "y\"+\202\323\344\223\002%\032 /v1/external_treatment_plan/{" +
+      "id}:\001*2\311\005\n\"ExternalTreatmentAllocationSe" +
+      "rvice\022\265\001\n\006Create\022;.apollo.external_treat" +
+      "ment_plan.CreatePlanAllocationRequest\032;." +
+      "apollo.external_treatment_plan.CreatePla" +
+      "nAllocationRequest\"1\202\323\344\223\002+\"&/v1/external" +
+      "_treatment_plan_allocation:\001*\022\253\001\n\004List\0227" +
+      ".zeus.external_treatment_plan.ListPlanAl" +
+      "locationRequest\032:.apollo.external_treatm" +
+      "ent_plan.ListPlanAllocationResponse\".\202\323\344" +
+      "\223\002(\022&/v1/external_treatment_plan_allocat" +
+      "ion\022\223\001\n\014ChangeStatus\0223.apollo.external_t" +
+      "reatment_plan.ChangeStatusRequest\032\026.goog" +
+      "le.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_" +
+      "treatment_plan_allocation/{id}:\001*\022\246\001\n\013Up" +
+      "loadImage\022..zeus.external_treatment_plan" +
+      ".UploadImageParam\032-.zeus.external_treatm" +
+      "ent_plan.UploadImageResp\"8\202\323\344\223\0022\"-/v1/ex" +
+      "ternal_treatment_plan_allocation/upload:" +
+      "\001*2\223\002\n ExternalTreatmentExecPlanService\022" +
+      "v\n\013AddExecPlan\0225.apollo.external_treatme" +
+      "nt_plan.ExternalTreatExecPlan\032\026.google.p" +
+      "rotobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1/exec_plan:\001*\022" +
+      "w\n\016RemoveExecPlan\0221.apollo.external_trea" +
+      "tment_plan.DeletePlanRequest\032\026.google.pr" +
+      "otobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/exec_plan/{id}" +
+      "B\177\n\034zeus.external_treatment_planB\037Extern" +
+      "alTreatmentPlanOuterClassZ>gitlab.yzygs." +
+      "com/physician/idl/go/zeus/external_treat" +
+      "ment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1548,6 +2741,18 @@ public final class ExternalTreatmentPlanOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "PlanCode", "PlanName", "Type", "Creator", "Status", "MechanismCode", });
+    internal_static_zeus_external_treatment_plan_UploadImageParam_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_zeus_external_treatment_plan_UploadImageParam_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_external_treatment_plan_UploadImageParam_descriptor,
+        new java.lang.String[] { "ObjectName", "Body", });
+    internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_zeus_external_treatment_plan_UploadImageResp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor,
+        new java.lang.String[] { "Url", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
