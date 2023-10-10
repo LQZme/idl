@@ -34,6 +34,7 @@ message ExaminationMedicalAdvice {
   string purpose = 12; // 目的
   string create_time = 13; // 创建时间
   string update_time = 14; // 更新时间
+  string creator = 16; // 创建人
 }
 
 message ExaminationMedicalAdviceList {
