@@ -1755,7 +1755,7 @@ func (m *Syndrome) validate(all bool) error {
 
 	// no validation rules for Name
 
-	// no validation rules for GBCode
+	// no validation rules for GB_Code
 
 	// no validation rules for SeverityScore
 

@@ -15740,12 +15740,12 @@ public final class AlgoRecord {
         getNameBytes();
 
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_Code = 2;</code>
      * @return The gBCode.
      */
     java.lang.String getGBCode();
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_Code = 2;</code>
      * @return The bytes for gBCode.
      */
     com.google.protobuf.ByteString
@@ -15858,11 +15858,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int GBCODE_FIELD_NUMBER = 2;
+    public static final int GB_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gBCode_ = "";
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_Code = 2;</code>
      * @return The gBCode.
      */
     @java.lang.Override
@@ -15879,7 +15879,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_Code = 2;</code>
      * @return The bytes for gBCode.
      */
     @java.lang.Override
@@ -16035,7 +16035,7 @@ public final class AlgoRecord {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + GBCODE_FIELD_NUMBER;
+      hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getGBCode().hashCode();
       hash = (37 * hash) + SEVERITY_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -16470,7 +16470,7 @@ public final class AlgoRecord {
 
       private java.lang.Object gBCode_ = "";
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_Code = 2;</code>
        * @return The gBCode.
        */
       public java.lang.String getGBCode() {
@@ -16486,7 +16486,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_Code = 2;</code>
        * @return The bytes for gBCode.
        */
       public com.google.protobuf.ByteString
@@ -16503,7 +16503,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_Code = 2;</code>
        * @param value The gBCode to set.
        * @return This builder for chaining.
        */
@@ -16516,7 +16516,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_Code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBCode() {
@@ -16526,7 +16526,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_Code = 2;</code>
        * @param value The bytes for gBCode to set.
        * @return This builder for chaining.
        */
@@ -25925,58 +25925,58 @@ public final class AlgoRecord {
       "s\030\004 \003(\t\022\024\n\014status_score\030\005 \001(\001\022\'\n\010hb_temp" +
       "s\030\006 \003(\0132\025.data.medical.HbTemps\"<\n\014Consti" +
       "tution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n" +
-      "\005score\030\003 \001(\001\"p\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\016" +
-      "\n\006GBCode\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022." +
-      "\n\007content\030\004 \003(\0132\035.data.medical.SyndromeC" +
-      "ontent\"|\n\017SyndromeContent\022\020\n\010img_type\030\001 " +
-      "\001(\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\013" +
-      "2%.data.medical.SyndromeContentLocation\022" +
-      "\013\n\003res\030\004 \001(\t\"]\n\027SyndromeContentLocation\022" +
-      "\024\n\014region_label\030\001 \001(\t\022\023\n\013region_name\030\002 \001" +
-      "(\t\022\027\n\017region_location\030\003 \003(\t\"@\n\007HbTemps\022\014" +
-      "\n\004name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medica" +
-      "l.HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(" +
-      "\001\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 \001" +
-      "(\001\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmas" +
-      "k_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007region" +
-      "s\030\004 \003(\0132\036.data.medical.MaskArrayRegions\"" +
-      "\202\001\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001" +
-      "(\003\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003m" +
-      "in\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n" +
-      "\005ratio\030\007 \001(\001\"N\n\nPointArray\022\020\n\010img_type\030\001" +
-      " \001(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.Poin" +
-      "tArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004nam" +
-      "e\030\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001\022" +
-      "\016\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030" +
-      "\006 \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010" +
-      " \001(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014Ji" +
-      "ngluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026" +
-      "\n\016jingluo_status\030\003 \001(\003\022\031\n\021jingluo_deviat" +
-      "ion\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circ" +
-      "le_deviation\030\006 \001(\0012\315\006\n\021AlgoRecordService" +
-      "\022s\n\016GetTAlgoRecord\022#.data.medical.GetTAl" +
-      "goRecordRequest\032\031.data.medical.TAlgoReco" +
-      "rd\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001" +
-      "\n\021CreateTAlgoRecord\022&.data.medical.Creat" +
-      "eTAlgoRecordRequest\032\'.data.medical.Creat" +
-      "eTAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/r" +
-      "ecord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.me" +
-      "dical.UpdateTAlgoRecordRequest\032\'.data.me" +
-      "dical.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032" +
-      "\017/v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecord" +
-      "Info\022%.data.medical.QueryTAlgoRecordRequ" +
-      "est\032$.data.medical.ListAlgoRecordRespons" +
-      "e\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030R" +
-      "eceiveFaceV2TAlgoRecord\022\'.data.medical.R" +
-      "eceiveTAlgoRecordRequest\032(.data.medical." +
-      "ReceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/" +
-      "algo/record/receive/face/v2:\001*\022\231\001\n\030Recei" +
-      "veBodyV2TAlgoRecord\022\'.data.medical.Recei" +
-      "veTAlgoRecordRequest\032(.data.medical.Rece" +
-      "iveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo" +
-      "/record/receive/body/v2:\001*BB\n\014data.medic" +
-      "alB\nAlgoRecordZ&gitlab.yzygs.com/physici" +
-      "an/idl/go/datab\006proto3"
+      "\005score\030\003 \001(\001\"q\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017" +
+      "\n\007GB_Code\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022" +
+      ".\n\007content\030\004 \003(\0132\035.data.medical.Syndrome" +
+      "Content\"|\n\017SyndromeContent\022\020\n\010img_type\030\001" +
+      " \001(\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(" +
+      "\0132%.data.medical.SyndromeContentLocation" +
+      "\022\013\n\003res\030\004 \001(\t\"]\n\027SyndromeContentLocation" +
+      "\022\024\n\014region_label\030\001 \001(\t\022\023\n\013region_name\030\002 " +
+      "\001(\t\022\027\n\017region_location\030\003 \003(\t\"@\n\007HbTemps\022" +
+      "\014\n\004name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medic" +
+      "al.HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001" +
+      "(\001\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 " +
+      "\001(\001\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tma" +
+      "sk_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regio" +
+      "ns\030\004 \003(\0132\036.data.medical.MaskArrayRegions" +
+      "\"\202\001\n\020MaskArrayRegions\022\024\n\014label_number\030\001 " +
+      "\001(\003\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003" +
+      "min\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r" +
+      "\n\005ratio\030\007 \001(\001\"N\n\nPointArray\022\020\n\010img_type\030" +
+      "\001 \001(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.Poi" +
+      "ntArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004na" +
+      "me\030\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001" +
+      "\022\016\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status" +
+      "\030\006 \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030" +
+      "\010 \001(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014J" +
+      "ingluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022" +
+      "\026\n\016jingluo_status\030\003 \001(\003\022\031\n\021jingluo_devia" +
+      "tion\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020cir" +
+      "cle_deviation\030\006 \001(\0012\315\006\n\021AlgoRecordServic" +
+      "e\022s\n\016GetTAlgoRecord\022#.data.medical.GetTA" +
+      "lgoRecordRequest\032\031.data.medical.TAlgoRec" +
+      "ord\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200" +
+      "\001\n\021CreateTAlgoRecord\022&.data.medical.Crea" +
+      "teTAlgoRecordRequest\032\'.data.medical.Crea" +
+      "teTAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/" +
+      "record:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.m" +
+      "edical.UpdateTAlgoRecordRequest\032\'.data.m" +
+      "edical.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024" +
+      "\032\017/v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecor" +
+      "dInfo\022%.data.medical.QueryTAlgoRecordReq" +
+      "uest\032$.data.medical.ListAlgoRecordRespon" +
+      "se\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030" +
+      "ReceiveFaceV2TAlgoRecord\022\'.data.medical." +
+      "ReceiveTAlgoRecordRequest\032(.data.medical" +
+      ".ReceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1" +
+      "/algo/record/receive/face/v2:\001*\022\231\001\n\030Rece" +
+      "iveBodyV2TAlgoRecord\022\'.data.medical.Rece" +
+      "iveTAlgoRecordRequest\032(.data.medical.Rec" +
+      "eiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/alg" +
+      "o/record/receive/body/v2:\001*BB\n\014data.medi" +
+      "calB\nAlgoRecordZ&gitlab.yzygs.com/physic" +
+      "ian/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
