@@ -33,7 +33,7 @@ public final class AlgoRecord {
      * 算法id
      * </pre>
      *
-     * <code>int64 algoId = 2;</code>
+     * <code>int64 algo_id = 2;</code>
      * @return The algoId.
      */
     long getAlgoId();
@@ -214,14 +214,14 @@ public final class AlgoRecord {
       return id_;
     }
 
-    public static final int ALGOID_FIELD_NUMBER = 2;
+    public static final int ALGO_ID_FIELD_NUMBER = 2;
     private long algoId_ = 0L;
     /**
      * <pre>
      * 算法id
      * </pre>
      *
-     * <code>int64 algoId = 2;</code>
+     * <code>int64 algo_id = 2;</code>
      * @return The algoId.
      */
     @java.lang.Override
@@ -629,7 +629,7 @@ public final class AlgoRecord {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + ALGOID_FIELD_NUMBER;
+      hash = (37 * hash) + ALGO_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAlgoId());
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
@@ -1055,7 +1055,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 2;</code>
+       * <code>int64 algo_id = 2;</code>
        * @return The algoId.
        */
       @java.lang.Override
@@ -1067,7 +1067,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 2;</code>
+       * <code>int64 algo_id = 2;</code>
        * @param value The algoId to set.
        * @return This builder for chaining.
        */
@@ -1083,7 +1083,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 2;</code>
+       * <code>int64 algo_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAlgoId() {
@@ -2417,7 +2417,7 @@ public final class AlgoRecord {
      * 算法id
      * </pre>
      *
-     * <code>int64 algoId = 1;</code>
+     * <code>int64 algo_id = 1;</code>
      * @return The algoId.
      */
     long getAlgoId();
@@ -2541,14 +2541,14 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.CreateTAlgoRecordRequest.class, data.medical.AlgoRecord.CreateTAlgoRecordRequest.Builder.class);
     }
 
-    public static final int ALGOID_FIELD_NUMBER = 1;
+    public static final int ALGO_ID_FIELD_NUMBER = 1;
     private long algoId_ = 0L;
     /**
      * <pre>
      * 算法id
      * </pre>
      *
-     * <code>int64 algoId = 1;</code>
+     * <code>int64 algo_id = 1;</code>
      * @return The algoId.
      */
     @java.lang.Override
@@ -2834,7 +2834,7 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ALGOID_FIELD_NUMBER;
+      hash = (37 * hash) + ALGO_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAlgoId());
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
@@ -3172,7 +3172,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 1;</code>
+       * <code>int64 algo_id = 1;</code>
        * @return The algoId.
        */
       @java.lang.Override
@@ -3184,7 +3184,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 1;</code>
+       * <code>int64 algo_id = 1;</code>
        * @param value The algoId to set.
        * @return This builder for chaining.
        */
@@ -3200,7 +3200,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 1;</code>
+       * <code>int64 algo_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAlgoId() {
@@ -4156,7 +4156,7 @@ public final class AlgoRecord {
      * 算法id
      * </pre>
      *
-     * <code>int64 algoId = 2;</code>
+     * <code>int64 algo_id = 2;</code>
      * @return The algoId.
      */
     long getAlgoId();
@@ -4337,14 +4337,14 @@ public final class AlgoRecord {
       return id_;
     }
 
-    public static final int ALGOID_FIELD_NUMBER = 2;
+    public static final int ALGO_ID_FIELD_NUMBER = 2;
     private long algoId_ = 0L;
     /**
      * <pre>
      * 算法id
      * </pre>
      *
-     * <code>int64 algoId = 2;</code>
+     * <code>int64 algo_id = 2;</code>
      * @return The algoId.
      */
     @java.lang.Override
@@ -4752,7 +4752,7 @@ public final class AlgoRecord {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + ALGOID_FIELD_NUMBER;
+      hash = (37 * hash) + ALGO_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAlgoId());
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
@@ -5178,7 +5178,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 2;</code>
+       * <code>int64 algo_id = 2;</code>
        * @return The algoId.
        */
       @java.lang.Override
@@ -5190,7 +5190,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 2;</code>
+       * <code>int64 algo_id = 2;</code>
        * @param value The algoId to set.
        * @return This builder for chaining.
        */
@@ -5206,7 +5206,7 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>int64 algoId = 2;</code>
+       * <code>int64 algo_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAlgoId() {
@@ -9924,36 +9924,36 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string requestId = 1;</code>
+     * <code>string request_id = 1;</code>
      * @return The requestId.
      */
     java.lang.String getRequestId();
     /**
-     * <code>string requestId = 1;</code>
+     * <code>string request_id = 1;</code>
      * @return The bytes for requestId.
      */
     com.google.protobuf.ByteString
         getRequestIdBytes();
 
     /**
-     * <code>string checkId = 2;</code>
+     * <code>string check_id = 2;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
     /**
-     * <code>string checkId = 2;</code>
+     * <code>string check_id = 2;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
         getCheckIdBytes();
 
     /**
-     * <code>string algoVersion = 3;</code>
+     * <code>string algo_version = 3;</code>
      * @return The algoVersion.
      */
     java.lang.String getAlgoVersion();
     /**
-     * <code>string algoVersion = 3;</code>
+     * <code>string algo_version = 3;</code>
      * @return The bytes for algoVersion.
      */
     com.google.protobuf.ByteString
@@ -10012,11 +10012,11 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.AlgoRecordData.class, data.medical.AlgoRecord.AlgoRecordData.Builder.class);
     }
 
-    public static final int REQUESTID_FIELD_NUMBER = 1;
+    public static final int REQUEST_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object requestId_ = "";
     /**
-     * <code>string requestId = 1;</code>
+     * <code>string request_id = 1;</code>
      * @return The requestId.
      */
     @java.lang.Override
@@ -10033,7 +10033,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string requestId = 1;</code>
+     * <code>string request_id = 1;</code>
      * @return The bytes for requestId.
      */
     @java.lang.Override
@@ -10051,11 +10051,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int CHECKID_FIELD_NUMBER = 2;
+    public static final int CHECK_ID_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
     /**
-     * <code>string checkId = 2;</code>
+     * <code>string check_id = 2;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -10072,7 +10072,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string checkId = 2;</code>
+     * <code>string check_id = 2;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -10090,11 +10090,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int ALGOVERSION_FIELD_NUMBER = 3;
+    public static final int ALGO_VERSION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object algoVersion_ = "";
     /**
-     * <code>string algoVersion = 3;</code>
+     * <code>string algo_version = 3;</code>
      * @return The algoVersion.
      */
     @java.lang.Override
@@ -10111,7 +10111,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string algoVersion = 3;</code>
+     * <code>string algo_version = 3;</code>
      * @return The bytes for algoVersion.
      */
     @java.lang.Override
@@ -10240,11 +10240,11 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + REQUESTID_FIELD_NUMBER;
+      hash = (37 * hash) + REQUEST_ID_FIELD_NUMBER;
       hash = (53 * hash) + getRequestId().hashCode();
-      hash = (37 * hash) + CHECKID_FIELD_NUMBER;
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
-      hash = (37 * hash) + ALGOVERSION_FIELD_NUMBER;
+      hash = (37 * hash) + ALGO_VERSION_FIELD_NUMBER;
       hash = (53 * hash) + getAlgoVersion().hashCode();
       if (hasResult()) {
         hash = (37 * hash) + RESULT_FIELD_NUMBER;
@@ -10567,7 +10567,7 @@ public final class AlgoRecord {
 
       private java.lang.Object requestId_ = "";
       /**
-       * <code>string requestId = 1;</code>
+       * <code>string request_id = 1;</code>
        * @return The requestId.
        */
       public java.lang.String getRequestId() {
@@ -10583,7 +10583,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string requestId = 1;</code>
+       * <code>string request_id = 1;</code>
        * @return The bytes for requestId.
        */
       public com.google.protobuf.ByteString
@@ -10600,7 +10600,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string requestId = 1;</code>
+       * <code>string request_id = 1;</code>
        * @param value The requestId to set.
        * @return This builder for chaining.
        */
@@ -10613,7 +10613,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string requestId = 1;</code>
+       * <code>string request_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRequestId() {
@@ -10623,7 +10623,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string requestId = 1;</code>
+       * <code>string request_id = 1;</code>
        * @param value The bytes for requestId to set.
        * @return This builder for chaining.
        */
@@ -10639,7 +10639,7 @@ public final class AlgoRecord {
 
       private java.lang.Object checkId_ = "";
       /**
-       * <code>string checkId = 2;</code>
+       * <code>string check_id = 2;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -10655,7 +10655,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string checkId = 2;</code>
+       * <code>string check_id = 2;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -10672,7 +10672,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string checkId = 2;</code>
+       * <code>string check_id = 2;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -10685,7 +10685,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string checkId = 2;</code>
+       * <code>string check_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
@@ -10695,7 +10695,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string checkId = 2;</code>
+       * <code>string check_id = 2;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -10711,7 +10711,7 @@ public final class AlgoRecord {
 
       private java.lang.Object algoVersion_ = "";
       /**
-       * <code>string algoVersion = 3;</code>
+       * <code>string algo_version = 3;</code>
        * @return The algoVersion.
        */
       public java.lang.String getAlgoVersion() {
@@ -10727,7 +10727,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string algoVersion = 3;</code>
+       * <code>string algo_version = 3;</code>
        * @return The bytes for algoVersion.
        */
       public com.google.protobuf.ByteString
@@ -10744,7 +10744,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string algoVersion = 3;</code>
+       * <code>string algo_version = 3;</code>
        * @param value The algoVersion to set.
        * @return This builder for chaining.
        */
@@ -10757,7 +10757,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string algoVersion = 3;</code>
+       * <code>string algo_version = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAlgoVersion() {
@@ -10767,7 +10767,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string algoVersion = 3;</code>
+       * <code>string algo_version = 3;</code>
        * @param value The bytes for algoVersion to set.
        * @return This builder for chaining.
        */
@@ -11060,7 +11060,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndromeStatus = 3;</code>
+     * <code>string syndrome_status = 3;</code>
      * @return The syndromeStatus.
      */
     java.lang.String getSyndromeStatus();
@@ -11069,7 +11069,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndromeStatus = 3;</code>
+     * <code>string syndrome_status = 3;</code>
      * @return The bytes for syndromeStatus.
      */
     com.google.protobuf.ByteString
@@ -11080,7 +11080,7 @@ public final class AlgoRecord {
      * 阴阳状态
      * </pre>
      *
-     * <code>string yinYangStatus = 4;</code>
+     * <code>string yin_yang_status = 4;</code>
      * @return The yinYangStatus.
      */
     java.lang.String getYinYangStatus();
@@ -11089,7 +11089,7 @@ public final class AlgoRecord {
      * 阴阳状态
      * </pre>
      *
-     * <code>string yinYangStatus = 4;</code>
+     * <code>string yin_yang_status = 4;</code>
      * @return The bytes for yinYangStatus.
      */
     com.google.protobuf.ByteString
@@ -11100,7 +11100,7 @@ public final class AlgoRecord {
      * 全身状态得分
      * </pre>
      *
-     * <code>double statusScore = 5;</code>
+     * <code>double status_score = 5;</code>
      * @return The statusScore.
      */
     double getStatusScore();
@@ -11110,7 +11110,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     java.util.List<data.medical.AlgoRecord.HbTemps> 
         getHbTempsList();
@@ -11119,7 +11119,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     data.medical.AlgoRecord.HbTemps getHbTemps(int index);
     /**
@@ -11127,7 +11127,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     int getHbTempsCount();
     /**
@@ -11135,7 +11135,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     java.util.List<? extends data.medical.AlgoRecord.HbTempsOrBuilder> 
         getHbTempsOrBuilderList();
@@ -11144,7 +11144,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     data.medical.AlgoRecord.HbTempsOrBuilder getHbTempsOrBuilder(
         int index);
@@ -11154,7 +11154,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     java.util.List<data.medical.AlgoRecord.MaskArray> 
         getMaskArrayList();
@@ -11163,7 +11163,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     data.medical.AlgoRecord.MaskArray getMaskArray(int index);
     /**
@@ -11171,7 +11171,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     int getMaskArrayCount();
     /**
@@ -11179,7 +11179,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
         getMaskArrayOrBuilderList();
@@ -11188,7 +11188,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
         int index);
@@ -11198,7 +11198,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     java.util.List<data.medical.AlgoRecord.PointArray> 
         getPointArrayList();
@@ -11207,7 +11207,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     data.medical.AlgoRecord.PointArray getPointArray(int index);
     /**
@@ -11215,7 +11215,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     int getPointArrayCount();
     /**
@@ -11223,7 +11223,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
         getPointArrayOrBuilderList();
@@ -11232,7 +11232,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
         int index);
@@ -11242,7 +11242,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     java.util.List<data.medical.AlgoRecord.JingluoArray> 
         getJingluoArrayList();
@@ -11251,7 +11251,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     data.medical.AlgoRecord.JingluoArray getJingluoArray(int index);
     /**
@@ -11259,7 +11259,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     int getJingluoArrayCount();
     /**
@@ -11267,7 +11267,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
         getJingluoArrayOrBuilderList();
@@ -11276,7 +11276,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
         int index);
@@ -11446,7 +11446,7 @@ public final class AlgoRecord {
       return syndrome_.get(index);
     }
 
-    public static final int SYNDROMESTATUS_FIELD_NUMBER = 3;
+    public static final int SYNDROME_STATUS_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object syndromeStatus_ = "";
     /**
@@ -11454,7 +11454,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndromeStatus = 3;</code>
+     * <code>string syndrome_status = 3;</code>
      * @return The syndromeStatus.
      */
     @java.lang.Override
@@ -11475,7 +11475,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndromeStatus = 3;</code>
+     * <code>string syndrome_status = 3;</code>
      * @return The bytes for syndromeStatus.
      */
     @java.lang.Override
@@ -11493,7 +11493,7 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int YINYANGSTATUS_FIELD_NUMBER = 4;
+    public static final int YIN_YANG_STATUS_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object yinYangStatus_ = "";
     /**
@@ -11501,7 +11501,7 @@ public final class AlgoRecord {
      * 阴阳状态
      * </pre>
      *
-     * <code>string yinYangStatus = 4;</code>
+     * <code>string yin_yang_status = 4;</code>
      * @return The yinYangStatus.
      */
     @java.lang.Override
@@ -11522,7 +11522,7 @@ public final class AlgoRecord {
      * 阴阳状态
      * </pre>
      *
-     * <code>string yinYangStatus = 4;</code>
+     * <code>string yin_yang_status = 4;</code>
      * @return The bytes for yinYangStatus.
      */
     @java.lang.Override
@@ -11540,14 +11540,14 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int STATUSSCORE_FIELD_NUMBER = 5;
+    public static final int STATUS_SCORE_FIELD_NUMBER = 5;
     private double statusScore_ = 0D;
     /**
      * <pre>
      * 全身状态得分
      * </pre>
      *
-     * <code>double statusScore = 5;</code>
+     * <code>double status_score = 5;</code>
      * @return The statusScore.
      */
     @java.lang.Override
@@ -11555,7 +11555,7 @@ public final class AlgoRecord {
       return statusScore_;
     }
 
-    public static final int HBTEMPS_FIELD_NUMBER = 6;
+    public static final int HB_TEMPS_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<data.medical.AlgoRecord.HbTemps> hbTemps_;
     /**
@@ -11563,7 +11563,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     @java.lang.Override
     public java.util.List<data.medical.AlgoRecord.HbTemps> getHbTempsList() {
@@ -11574,7 +11574,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends data.medical.AlgoRecord.HbTempsOrBuilder> 
@@ -11586,7 +11586,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     @java.lang.Override
     public int getHbTempsCount() {
@@ -11597,7 +11597,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.HbTemps getHbTemps(int index) {
@@ -11608,7 +11608,7 @@ public final class AlgoRecord {
      * 脏腑区域温度数组
      * </pre>
      *
-     * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+     * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.HbTempsOrBuilder getHbTempsOrBuilder(
@@ -11616,7 +11616,7 @@ public final class AlgoRecord {
       return hbTemps_.get(index);
     }
 
-    public static final int MASKARRAY_FIELD_NUMBER = 7;
+    public static final int MASK_ARRAY_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<data.medical.AlgoRecord.MaskArray> maskArray_;
     /**
@@ -11624,7 +11624,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     @java.lang.Override
     public java.util.List<data.medical.AlgoRecord.MaskArray> getMaskArrayList() {
@@ -11635,7 +11635,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
@@ -11647,7 +11647,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     @java.lang.Override
     public int getMaskArrayCount() {
@@ -11658,7 +11658,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.MaskArray getMaskArray(int index) {
@@ -11669,7 +11669,7 @@ public final class AlgoRecord {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+     * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
@@ -11677,7 +11677,7 @@ public final class AlgoRecord {
       return maskArray_.get(index);
     }
 
-    public static final int POINTARRAY_FIELD_NUMBER = 8;
+    public static final int POINT_ARRAY_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<data.medical.AlgoRecord.PointArray> pointArray_;
     /**
@@ -11685,7 +11685,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     @java.lang.Override
     public java.util.List<data.medical.AlgoRecord.PointArray> getPointArrayList() {
@@ -11696,7 +11696,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
@@ -11708,7 +11708,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     @java.lang.Override
     public int getPointArrayCount() {
@@ -11719,7 +11719,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.PointArray getPointArray(int index) {
@@ -11730,7 +11730,7 @@ public final class AlgoRecord {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+     * <code>repeated .data.medical.PointArray point_array = 8;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
@@ -11738,7 +11738,7 @@ public final class AlgoRecord {
       return pointArray_.get(index);
     }
 
-    public static final int JINGLUOARRAY_FIELD_NUMBER = 9;
+    public static final int JINGLUO_ARRAY_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<data.medical.AlgoRecord.JingluoArray> jingluoArray_;
     /**
@@ -11746,7 +11746,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     @java.lang.Override
     public java.util.List<data.medical.AlgoRecord.JingluoArray> getJingluoArrayList() {
@@ -11757,7 +11757,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
@@ -11769,7 +11769,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     @java.lang.Override
     public int getJingluoArrayCount() {
@@ -11780,7 +11780,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.JingluoArray getJingluoArray(int index) {
@@ -11791,7 +11791,7 @@ public final class AlgoRecord {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+     * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
      */
     @java.lang.Override
     public data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
@@ -11936,27 +11936,27 @@ public final class AlgoRecord {
         hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
         hash = (53 * hash) + getSyndromeList().hashCode();
       }
-      hash = (37 * hash) + SYNDROMESTATUS_FIELD_NUMBER;
+      hash = (37 * hash) + SYNDROME_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getSyndromeStatus().hashCode();
-      hash = (37 * hash) + YINYANGSTATUS_FIELD_NUMBER;
+      hash = (37 * hash) + YIN_YANG_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getYinYangStatus().hashCode();
-      hash = (37 * hash) + STATUSSCORE_FIELD_NUMBER;
+      hash = (37 * hash) + STATUS_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getStatusScore()));
       if (getHbTempsCount() > 0) {
-        hash = (37 * hash) + HBTEMPS_FIELD_NUMBER;
+        hash = (37 * hash) + HB_TEMPS_FIELD_NUMBER;
         hash = (53 * hash) + getHbTempsList().hashCode();
       }
       if (getMaskArrayCount() > 0) {
-        hash = (37 * hash) + MASKARRAY_FIELD_NUMBER;
+        hash = (37 * hash) + MASK_ARRAY_FIELD_NUMBER;
         hash = (53 * hash) + getMaskArrayList().hashCode();
       }
       if (getPointArrayCount() > 0) {
-        hash = (37 * hash) + POINTARRAY_FIELD_NUMBER;
+        hash = (37 * hash) + POINT_ARRAY_FIELD_NUMBER;
         hash = (53 * hash) + getPointArrayList().hashCode();
       }
       if (getJingluoArrayCount() > 0) {
-        hash = (37 * hash) + JINGLUOARRAY_FIELD_NUMBER;
+        hash = (37 * hash) + JINGLUO_ARRAY_FIELD_NUMBER;
         hash = (53 * hash) + getJingluoArrayList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -13216,7 +13216,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndromeStatus = 3;</code>
+       * <code>string syndrome_status = 3;</code>
        * @return The syndromeStatus.
        */
       public java.lang.String getSyndromeStatus() {
@@ -13236,7 +13236,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndromeStatus = 3;</code>
+       * <code>string syndrome_status = 3;</code>
        * @return The bytes for syndromeStatus.
        */
       public com.google.protobuf.ByteString
@@ -13257,7 +13257,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndromeStatus = 3;</code>
+       * <code>string syndrome_status = 3;</code>
        * @param value The syndromeStatus to set.
        * @return This builder for chaining.
        */
@@ -13274,7 +13274,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndromeStatus = 3;</code>
+       * <code>string syndrome_status = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSyndromeStatus() {
@@ -13288,7 +13288,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndromeStatus = 3;</code>
+       * <code>string syndrome_status = 3;</code>
        * @param value The bytes for syndromeStatus to set.
        * @return This builder for chaining.
        */
@@ -13308,7 +13308,7 @@ public final class AlgoRecord {
        * 阴阳状态
        * </pre>
        *
-       * <code>string yinYangStatus = 4;</code>
+       * <code>string yin_yang_status = 4;</code>
        * @return The yinYangStatus.
        */
       public java.lang.String getYinYangStatus() {
@@ -13328,7 +13328,7 @@ public final class AlgoRecord {
        * 阴阳状态
        * </pre>
        *
-       * <code>string yinYangStatus = 4;</code>
+       * <code>string yin_yang_status = 4;</code>
        * @return The bytes for yinYangStatus.
        */
       public com.google.protobuf.ByteString
@@ -13349,7 +13349,7 @@ public final class AlgoRecord {
        * 阴阳状态
        * </pre>
        *
-       * <code>string yinYangStatus = 4;</code>
+       * <code>string yin_yang_status = 4;</code>
        * @param value The yinYangStatus to set.
        * @return This builder for chaining.
        */
@@ -13366,7 +13366,7 @@ public final class AlgoRecord {
        * 阴阳状态
        * </pre>
        *
-       * <code>string yinYangStatus = 4;</code>
+       * <code>string yin_yang_status = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearYinYangStatus() {
@@ -13380,7 +13380,7 @@ public final class AlgoRecord {
        * 阴阳状态
        * </pre>
        *
-       * <code>string yinYangStatus = 4;</code>
+       * <code>string yin_yang_status = 4;</code>
        * @param value The bytes for yinYangStatus to set.
        * @return This builder for chaining.
        */
@@ -13400,7 +13400,7 @@ public final class AlgoRecord {
        * 全身状态得分
        * </pre>
        *
-       * <code>double statusScore = 5;</code>
+       * <code>double status_score = 5;</code>
        * @return The statusScore.
        */
       @java.lang.Override
@@ -13412,7 +13412,7 @@ public final class AlgoRecord {
        * 全身状态得分
        * </pre>
        *
-       * <code>double statusScore = 5;</code>
+       * <code>double status_score = 5;</code>
        * @param value The statusScore to set.
        * @return This builder for chaining.
        */
@@ -13428,7 +13428,7 @@ public final class AlgoRecord {
        * 全身状态得分
        * </pre>
        *
-       * <code>double statusScore = 5;</code>
+       * <code>double status_score = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatusScore() {
@@ -13455,7 +13455,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public java.util.List<data.medical.AlgoRecord.HbTemps> getHbTempsList() {
         if (hbTempsBuilder_ == null) {
@@ -13469,7 +13469,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public int getHbTempsCount() {
         if (hbTempsBuilder_ == null) {
@@ -13483,7 +13483,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public data.medical.AlgoRecord.HbTemps getHbTemps(int index) {
         if (hbTempsBuilder_ == null) {
@@ -13497,7 +13497,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder setHbTemps(
           int index, data.medical.AlgoRecord.HbTemps value) {
@@ -13518,7 +13518,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder setHbTemps(
           int index, data.medical.AlgoRecord.HbTemps.Builder builderForValue) {
@@ -13536,7 +13536,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder addHbTemps(data.medical.AlgoRecord.HbTemps value) {
         if (hbTempsBuilder_ == null) {
@@ -13556,7 +13556,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder addHbTemps(
           int index, data.medical.AlgoRecord.HbTemps value) {
@@ -13577,7 +13577,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder addHbTemps(
           data.medical.AlgoRecord.HbTemps.Builder builderForValue) {
@@ -13595,7 +13595,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder addHbTemps(
           int index, data.medical.AlgoRecord.HbTemps.Builder builderForValue) {
@@ -13613,7 +13613,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder addAllHbTemps(
           java.lang.Iterable<? extends data.medical.AlgoRecord.HbTemps> values) {
@@ -13632,7 +13632,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder clearHbTemps() {
         if (hbTempsBuilder_ == null) {
@@ -13649,7 +13649,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public Builder removeHbTemps(int index) {
         if (hbTempsBuilder_ == null) {
@@ -13666,7 +13666,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public data.medical.AlgoRecord.HbTemps.Builder getHbTempsBuilder(
           int index) {
@@ -13677,7 +13677,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public data.medical.AlgoRecord.HbTempsOrBuilder getHbTempsOrBuilder(
           int index) {
@@ -13691,7 +13691,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public java.util.List<? extends data.medical.AlgoRecord.HbTempsOrBuilder> 
            getHbTempsOrBuilderList() {
@@ -13706,7 +13706,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public data.medical.AlgoRecord.HbTemps.Builder addHbTempsBuilder() {
         return getHbTempsFieldBuilder().addBuilder(
@@ -13717,7 +13717,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public data.medical.AlgoRecord.HbTemps.Builder addHbTempsBuilder(
           int index) {
@@ -13729,7 +13729,7 @@ public final class AlgoRecord {
        * 脏腑区域温度数组
        * </pre>
        *
-       * <code>repeated .data.medical.HbTemps hbTemps = 6;</code>
+       * <code>repeated .data.medical.HbTemps hb_temps = 6;</code>
        */
       public java.util.List<data.medical.AlgoRecord.HbTemps.Builder> 
            getHbTempsBuilderList() {
@@ -13767,7 +13767,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public java.util.List<data.medical.AlgoRecord.MaskArray> getMaskArrayList() {
         if (maskArrayBuilder_ == null) {
@@ -13781,7 +13781,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public int getMaskArrayCount() {
         if (maskArrayBuilder_ == null) {
@@ -13795,7 +13795,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public data.medical.AlgoRecord.MaskArray getMaskArray(int index) {
         if (maskArrayBuilder_ == null) {
@@ -13809,7 +13809,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder setMaskArray(
           int index, data.medical.AlgoRecord.MaskArray value) {
@@ -13830,7 +13830,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder setMaskArray(
           int index, data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
@@ -13848,7 +13848,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder addMaskArray(data.medical.AlgoRecord.MaskArray value) {
         if (maskArrayBuilder_ == null) {
@@ -13868,7 +13868,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder addMaskArray(
           int index, data.medical.AlgoRecord.MaskArray value) {
@@ -13889,7 +13889,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder addMaskArray(
           data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
@@ -13907,7 +13907,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder addMaskArray(
           int index, data.medical.AlgoRecord.MaskArray.Builder builderForValue) {
@@ -13925,7 +13925,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder addAllMaskArray(
           java.lang.Iterable<? extends data.medical.AlgoRecord.MaskArray> values) {
@@ -13944,7 +13944,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder clearMaskArray() {
         if (maskArrayBuilder_ == null) {
@@ -13961,7 +13961,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public Builder removeMaskArray(int index) {
         if (maskArrayBuilder_ == null) {
@@ -13978,7 +13978,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public data.medical.AlgoRecord.MaskArray.Builder getMaskArrayBuilder(
           int index) {
@@ -13989,7 +13989,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public data.medical.AlgoRecord.MaskArrayOrBuilder getMaskArrayOrBuilder(
           int index) {
@@ -14003,7 +14003,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public java.util.List<? extends data.medical.AlgoRecord.MaskArrayOrBuilder> 
            getMaskArrayOrBuilderList() {
@@ -14018,7 +14018,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public data.medical.AlgoRecord.MaskArray.Builder addMaskArrayBuilder() {
         return getMaskArrayFieldBuilder().addBuilder(
@@ -14029,7 +14029,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public data.medical.AlgoRecord.MaskArray.Builder addMaskArrayBuilder(
           int index) {
@@ -14041,7 +14041,7 @@ public final class AlgoRecord {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.MaskArray maskArray = 7;</code>
+       * <code>repeated .data.medical.MaskArray mask_array = 7;</code>
        */
       public java.util.List<data.medical.AlgoRecord.MaskArray.Builder> 
            getMaskArrayBuilderList() {
@@ -14079,7 +14079,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public java.util.List<data.medical.AlgoRecord.PointArray> getPointArrayList() {
         if (pointArrayBuilder_ == null) {
@@ -14093,7 +14093,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public int getPointArrayCount() {
         if (pointArrayBuilder_ == null) {
@@ -14107,7 +14107,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public data.medical.AlgoRecord.PointArray getPointArray(int index) {
         if (pointArrayBuilder_ == null) {
@@ -14121,7 +14121,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder setPointArray(
           int index, data.medical.AlgoRecord.PointArray value) {
@@ -14142,7 +14142,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder setPointArray(
           int index, data.medical.AlgoRecord.PointArray.Builder builderForValue) {
@@ -14160,7 +14160,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder addPointArray(data.medical.AlgoRecord.PointArray value) {
         if (pointArrayBuilder_ == null) {
@@ -14180,7 +14180,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder addPointArray(
           int index, data.medical.AlgoRecord.PointArray value) {
@@ -14201,7 +14201,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder addPointArray(
           data.medical.AlgoRecord.PointArray.Builder builderForValue) {
@@ -14219,7 +14219,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder addPointArray(
           int index, data.medical.AlgoRecord.PointArray.Builder builderForValue) {
@@ -14237,7 +14237,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder addAllPointArray(
           java.lang.Iterable<? extends data.medical.AlgoRecord.PointArray> values) {
@@ -14256,7 +14256,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder clearPointArray() {
         if (pointArrayBuilder_ == null) {
@@ -14273,7 +14273,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public Builder removePointArray(int index) {
         if (pointArrayBuilder_ == null) {
@@ -14290,7 +14290,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public data.medical.AlgoRecord.PointArray.Builder getPointArrayBuilder(
           int index) {
@@ -14301,7 +14301,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public data.medical.AlgoRecord.PointArrayOrBuilder getPointArrayOrBuilder(
           int index) {
@@ -14315,7 +14315,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public java.util.List<? extends data.medical.AlgoRecord.PointArrayOrBuilder> 
            getPointArrayOrBuilderList() {
@@ -14330,7 +14330,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public data.medical.AlgoRecord.PointArray.Builder addPointArrayBuilder() {
         return getPointArrayFieldBuilder().addBuilder(
@@ -14341,7 +14341,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public data.medical.AlgoRecord.PointArray.Builder addPointArrayBuilder(
           int index) {
@@ -14353,7 +14353,7 @@ public final class AlgoRecord {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .data.medical.PointArray pointArray = 8;</code>
+       * <code>repeated .data.medical.PointArray point_array = 8;</code>
        */
       public java.util.List<data.medical.AlgoRecord.PointArray.Builder> 
            getPointArrayBuilderList() {
@@ -14391,7 +14391,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public java.util.List<data.medical.AlgoRecord.JingluoArray> getJingluoArrayList() {
         if (jingluoArrayBuilder_ == null) {
@@ -14405,7 +14405,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public int getJingluoArrayCount() {
         if (jingluoArrayBuilder_ == null) {
@@ -14419,7 +14419,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public data.medical.AlgoRecord.JingluoArray getJingluoArray(int index) {
         if (jingluoArrayBuilder_ == null) {
@@ -14433,7 +14433,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder setJingluoArray(
           int index, data.medical.AlgoRecord.JingluoArray value) {
@@ -14454,7 +14454,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder setJingluoArray(
           int index, data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
@@ -14472,7 +14472,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder addJingluoArray(data.medical.AlgoRecord.JingluoArray value) {
         if (jingluoArrayBuilder_ == null) {
@@ -14492,7 +14492,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder addJingluoArray(
           int index, data.medical.AlgoRecord.JingluoArray value) {
@@ -14513,7 +14513,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder addJingluoArray(
           data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
@@ -14531,7 +14531,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder addJingluoArray(
           int index, data.medical.AlgoRecord.JingluoArray.Builder builderForValue) {
@@ -14549,7 +14549,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder addAllJingluoArray(
           java.lang.Iterable<? extends data.medical.AlgoRecord.JingluoArray> values) {
@@ -14568,7 +14568,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder clearJingluoArray() {
         if (jingluoArrayBuilder_ == null) {
@@ -14585,7 +14585,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public Builder removeJingluoArray(int index) {
         if (jingluoArrayBuilder_ == null) {
@@ -14602,7 +14602,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public data.medical.AlgoRecord.JingluoArray.Builder getJingluoArrayBuilder(
           int index) {
@@ -14613,7 +14613,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public data.medical.AlgoRecord.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
           int index) {
@@ -14627,7 +14627,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public java.util.List<? extends data.medical.AlgoRecord.JingluoArrayOrBuilder> 
            getJingluoArrayOrBuilderList() {
@@ -14642,7 +14642,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public data.medical.AlgoRecord.JingluoArray.Builder addJingluoArrayBuilder() {
         return getJingluoArrayFieldBuilder().addBuilder(
@@ -14653,7 +14653,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public data.medical.AlgoRecord.JingluoArray.Builder addJingluoArrayBuilder(
           int index) {
@@ -14665,7 +14665,7 @@ public final class AlgoRecord {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .data.medical.JingluoArray jingluoArray = 9;</code>
+       * <code>repeated .data.medical.JingluoArray jingluo_array = 9;</code>
        */
       public java.util.List<data.medical.AlgoRecord.JingluoArray.Builder> 
            getJingluoArrayBuilderList() {
@@ -14766,12 +14766,12 @@ public final class AlgoRecord {
         getNameBytes();
 
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The gBCode.
      */
     java.lang.String getGBCode();
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The bytes for gBCode.
      */
     com.google.protobuf.ByteString
@@ -14866,11 +14866,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int GBCODE_FIELD_NUMBER = 2;
+    public static final int GB_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gBCode_ = "";
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The gBCode.
      */
     @java.lang.Override
@@ -14887,7 +14887,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string GBCode = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The bytes for gBCode.
      */
     @java.lang.Override
@@ -15019,7 +15019,7 @@ public final class AlgoRecord {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + GBCODE_FIELD_NUMBER;
+      hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getGBCode().hashCode();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getScore().hashCode();
@@ -15392,7 +15392,7 @@ public final class AlgoRecord {
 
       private java.lang.Object gBCode_ = "";
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @return The gBCode.
        */
       public java.lang.String getGBCode() {
@@ -15408,7 +15408,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @return The bytes for gBCode.
        */
       public com.google.protobuf.ByteString
@@ -15425,7 +15425,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @param value The gBCode to set.
        * @return This builder for chaining.
        */
@@ -15438,7 +15438,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBCode() {
@@ -15448,7 +15448,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string GBCode = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @param value The bytes for gBCode to set.
        * @return This builder for chaining.
        */
@@ -16754,24 +16754,24 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     java.lang.String getImgType();
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
     com.google.protobuf.ByteString
         getImgTypeBytes();
 
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
     java.lang.String getMaskCode();
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
     com.google.protobuf.ByteString
@@ -16829,11 +16829,11 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.SyndromeContent.class, data.medical.AlgoRecord.SyndromeContent.Builder.class);
     }
 
-    public static final int IMGTYPE_FIELD_NUMBER = 1;
+    public static final int IMG_TYPE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object imgType_ = "";
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     @java.lang.Override
@@ -16850,7 +16850,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
     @java.lang.Override
@@ -16868,11 +16868,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int MASKCODE_FIELD_NUMBER = 2;
+    public static final int MASK_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object maskCode_ = "";
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
     @java.lang.Override
@@ -16889,7 +16889,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
     @java.lang.Override
@@ -17010,9 +17010,9 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IMGTYPE_FIELD_NUMBER;
+      hash = (37 * hash) + IMG_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getImgType().hashCode();
-      hash = (37 * hash) + MASKCODE_FIELD_NUMBER;
+      hash = (37 * hash) + MASK_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMaskCode().hashCode();
       if (hasLocation()) {
         hash = (37 * hash) + LOCATION_FIELD_NUMBER;
@@ -17321,7 +17321,7 @@ public final class AlgoRecord {
 
       private java.lang.Object imgType_ = "";
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return The imgType.
        */
       public java.lang.String getImgType() {
@@ -17337,7 +17337,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return The bytes for imgType.
        */
       public com.google.protobuf.ByteString
@@ -17354,7 +17354,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @param value The imgType to set.
        * @return This builder for chaining.
        */
@@ -17367,7 +17367,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearImgType() {
@@ -17377,7 +17377,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @param value The bytes for imgType to set.
        * @return This builder for chaining.
        */
@@ -17393,7 +17393,7 @@ public final class AlgoRecord {
 
       private java.lang.Object maskCode_ = "";
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @return The maskCode.
        */
       public java.lang.String getMaskCode() {
@@ -17409,7 +17409,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @return The bytes for maskCode.
        */
       public com.google.protobuf.ByteString
@@ -17426,7 +17426,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @param value The maskCode to set.
        * @return This builder for chaining.
        */
@@ -17439,7 +17439,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaskCode() {
@@ -17449,7 +17449,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @param value The bytes for maskCode to set.
        * @return This builder for chaining.
        */
@@ -17650,36 +17650,36 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string regionLabel = 1;</code>
+     * <code>string region_label = 1;</code>
      * @return The regionLabel.
      */
     java.lang.String getRegionLabel();
     /**
-     * <code>string regionLabel = 1;</code>
+     * <code>string region_label = 1;</code>
      * @return The bytes for regionLabel.
      */
     com.google.protobuf.ByteString
         getRegionLabelBytes();
 
     /**
-     * <code>string regionName = 2;</code>
+     * <code>string region_name = 2;</code>
      * @return The regionName.
      */
     java.lang.String getRegionName();
     /**
-     * <code>string regionName = 2;</code>
+     * <code>string region_name = 2;</code>
      * @return The bytes for regionName.
      */
     com.google.protobuf.ByteString
         getRegionNameBytes();
 
     /**
-     * <code>string regionLocation = 3;</code>
+     * <code>string region_location = 3;</code>
      * @return The regionLocation.
      */
     java.lang.String getRegionLocation();
     /**
-     * <code>string regionLocation = 3;</code>
+     * <code>string region_location = 3;</code>
      * @return The bytes for regionLocation.
      */
     com.google.protobuf.ByteString
@@ -17736,11 +17736,11 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.SyndromeContentLocation.class, data.medical.AlgoRecord.SyndromeContentLocation.Builder.class);
     }
 
-    public static final int REGIONLABEL_FIELD_NUMBER = 1;
+    public static final int REGION_LABEL_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object regionLabel_ = "";
     /**
-     * <code>string regionLabel = 1;</code>
+     * <code>string region_label = 1;</code>
      * @return The regionLabel.
      */
     @java.lang.Override
@@ -17757,7 +17757,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string regionLabel = 1;</code>
+     * <code>string region_label = 1;</code>
      * @return The bytes for regionLabel.
      */
     @java.lang.Override
@@ -17775,11 +17775,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int REGIONNAME_FIELD_NUMBER = 2;
+    public static final int REGION_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object regionName_ = "";
     /**
-     * <code>string regionName = 2;</code>
+     * <code>string region_name = 2;</code>
      * @return The regionName.
      */
     @java.lang.Override
@@ -17796,7 +17796,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string regionName = 2;</code>
+     * <code>string region_name = 2;</code>
      * @return The bytes for regionName.
      */
     @java.lang.Override
@@ -17814,11 +17814,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int REGIONLOCATION_FIELD_NUMBER = 3;
+    public static final int REGION_LOCATION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object regionLocation_ = "";
     /**
-     * <code>string regionLocation = 3;</code>
+     * <code>string region_location = 3;</code>
      * @return The regionLocation.
      */
     @java.lang.Override
@@ -17835,7 +17835,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string regionLocation = 3;</code>
+     * <code>string region_location = 3;</code>
      * @return The bytes for regionLocation.
      */
     @java.lang.Override
@@ -17973,11 +17973,11 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + REGIONLABEL_FIELD_NUMBER;
+      hash = (37 * hash) + REGION_LABEL_FIELD_NUMBER;
       hash = (53 * hash) + getRegionLabel().hashCode();
-      hash = (37 * hash) + REGIONNAME_FIELD_NUMBER;
+      hash = (37 * hash) + REGION_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRegionName().hashCode();
-      hash = (37 * hash) + REGIONLOCATION_FIELD_NUMBER;
+      hash = (37 * hash) + REGION_LOCATION_FIELD_NUMBER;
       hash = (53 * hash) + getRegionLocation().hashCode();
       hash = (37 * hash) + RES_FIELD_NUMBER;
       hash = (53 * hash) + getRes().hashCode();
@@ -18292,7 +18292,7 @@ public final class AlgoRecord {
 
       private java.lang.Object regionLabel_ = "";
       /**
-       * <code>string regionLabel = 1;</code>
+       * <code>string region_label = 1;</code>
        * @return The regionLabel.
        */
       public java.lang.String getRegionLabel() {
@@ -18308,7 +18308,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string regionLabel = 1;</code>
+       * <code>string region_label = 1;</code>
        * @return The bytes for regionLabel.
        */
       public com.google.protobuf.ByteString
@@ -18325,7 +18325,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string regionLabel = 1;</code>
+       * <code>string region_label = 1;</code>
        * @param value The regionLabel to set.
        * @return This builder for chaining.
        */
@@ -18338,7 +18338,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string regionLabel = 1;</code>
+       * <code>string region_label = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionLabel() {
@@ -18348,7 +18348,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string regionLabel = 1;</code>
+       * <code>string region_label = 1;</code>
        * @param value The bytes for regionLabel to set.
        * @return This builder for chaining.
        */
@@ -18364,7 +18364,7 @@ public final class AlgoRecord {
 
       private java.lang.Object regionName_ = "";
       /**
-       * <code>string regionName = 2;</code>
+       * <code>string region_name = 2;</code>
        * @return The regionName.
        */
       public java.lang.String getRegionName() {
@@ -18380,7 +18380,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string regionName = 2;</code>
+       * <code>string region_name = 2;</code>
        * @return The bytes for regionName.
        */
       public com.google.protobuf.ByteString
@@ -18397,7 +18397,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string regionName = 2;</code>
+       * <code>string region_name = 2;</code>
        * @param value The regionName to set.
        * @return This builder for chaining.
        */
@@ -18410,7 +18410,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string regionName = 2;</code>
+       * <code>string region_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionName() {
@@ -18420,7 +18420,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string regionName = 2;</code>
+       * <code>string region_name = 2;</code>
        * @param value The bytes for regionName to set.
        * @return This builder for chaining.
        */
@@ -18436,7 +18436,7 @@ public final class AlgoRecord {
 
       private java.lang.Object regionLocation_ = "";
       /**
-       * <code>string regionLocation = 3;</code>
+       * <code>string region_location = 3;</code>
        * @return The regionLocation.
        */
       public java.lang.String getRegionLocation() {
@@ -18452,7 +18452,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string regionLocation = 3;</code>
+       * <code>string region_location = 3;</code>
        * @return The bytes for regionLocation.
        */
       public com.google.protobuf.ByteString
@@ -18469,7 +18469,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string regionLocation = 3;</code>
+       * <code>string region_location = 3;</code>
        * @param value The regionLocation to set.
        * @return This builder for chaining.
        */
@@ -18482,7 +18482,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string regionLocation = 3;</code>
+       * <code>string region_location = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionLocation() {
@@ -18492,7 +18492,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string regionLocation = 3;</code>
+       * <code>string region_location = 3;</code>
        * @param value The bytes for regionLocation to set.
        * @return This builder for chaining.
        */
@@ -20390,36 +20390,36 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     java.lang.String getImgType();
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
     com.google.protobuf.ByteString
         getImgTypeBytes();
 
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
     java.lang.String getMaskCode();
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
     com.google.protobuf.ByteString
         getMaskCodeBytes();
 
     /**
-     * <code>string maskImg = 3;</code>
+     * <code>string mask_img = 3;</code>
      * @return The maskImg.
      */
     java.lang.String getMaskImg();
     /**
-     * <code>string maskImg = 3;</code>
+     * <code>string mask_img = 3;</code>
      * @return The bytes for maskImg.
      */
     com.google.protobuf.ByteString
@@ -20488,11 +20488,11 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.MaskArray.class, data.medical.AlgoRecord.MaskArray.Builder.class);
     }
 
-    public static final int IMGTYPE_FIELD_NUMBER = 1;
+    public static final int IMG_TYPE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object imgType_ = "";
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     @java.lang.Override
@@ -20509,7 +20509,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
     @java.lang.Override
@@ -20527,11 +20527,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int MASKCODE_FIELD_NUMBER = 2;
+    public static final int MASK_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object maskCode_ = "";
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
     @java.lang.Override
@@ -20548,7 +20548,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string maskCode = 2;</code>
+     * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
     @java.lang.Override
@@ -20566,11 +20566,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int MASKIMG_FIELD_NUMBER = 3;
+    public static final int MASK_IMG_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object maskImg_ = "";
     /**
-     * <code>string maskImg = 3;</code>
+     * <code>string mask_img = 3;</code>
      * @return The maskImg.
      */
     @java.lang.Override
@@ -20587,7 +20587,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string maskImg = 3;</code>
+     * <code>string mask_img = 3;</code>
      * @return The bytes for maskImg.
      */
     @java.lang.Override
@@ -20728,11 +20728,11 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IMGTYPE_FIELD_NUMBER;
+      hash = (37 * hash) + IMG_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getImgType().hashCode();
-      hash = (37 * hash) + MASKCODE_FIELD_NUMBER;
+      hash = (37 * hash) + MASK_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMaskCode().hashCode();
-      hash = (37 * hash) + MASKIMG_FIELD_NUMBER;
+      hash = (37 * hash) + MASK_IMG_FIELD_NUMBER;
       hash = (53 * hash) + getMaskImg().hashCode();
       if (getRegionsCount() > 0) {
         hash = (37 * hash) + REGIONS_FIELD_NUMBER;
@@ -21094,7 +21094,7 @@ public final class AlgoRecord {
 
       private java.lang.Object imgType_ = "";
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return The imgType.
        */
       public java.lang.String getImgType() {
@@ -21110,7 +21110,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return The bytes for imgType.
        */
       public com.google.protobuf.ByteString
@@ -21127,7 +21127,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @param value The imgType to set.
        * @return This builder for chaining.
        */
@@ -21140,7 +21140,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearImgType() {
@@ -21150,7 +21150,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @param value The bytes for imgType to set.
        * @return This builder for chaining.
        */
@@ -21166,7 +21166,7 @@ public final class AlgoRecord {
 
       private java.lang.Object maskCode_ = "";
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @return The maskCode.
        */
       public java.lang.String getMaskCode() {
@@ -21182,7 +21182,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @return The bytes for maskCode.
        */
       public com.google.protobuf.ByteString
@@ -21199,7 +21199,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @param value The maskCode to set.
        * @return This builder for chaining.
        */
@@ -21212,7 +21212,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaskCode() {
@@ -21222,7 +21222,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string maskCode = 2;</code>
+       * <code>string mask_code = 2;</code>
        * @param value The bytes for maskCode to set.
        * @return This builder for chaining.
        */
@@ -21238,7 +21238,7 @@ public final class AlgoRecord {
 
       private java.lang.Object maskImg_ = "";
       /**
-       * <code>string maskImg = 3;</code>
+       * <code>string mask_img = 3;</code>
        * @return The maskImg.
        */
       public java.lang.String getMaskImg() {
@@ -21254,7 +21254,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string maskImg = 3;</code>
+       * <code>string mask_img = 3;</code>
        * @return The bytes for maskImg.
        */
       public com.google.protobuf.ByteString
@@ -21271,7 +21271,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string maskImg = 3;</code>
+       * <code>string mask_img = 3;</code>
        * @param value The maskImg to set.
        * @return This builder for chaining.
        */
@@ -21284,7 +21284,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string maskImg = 3;</code>
+       * <code>string mask_img = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaskImg() {
@@ -21294,7 +21294,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string maskImg = 3;</code>
+       * <code>string mask_img = 3;</code>
        * @param value The bytes for maskImg to set.
        * @return This builder for chaining.
        */
@@ -21616,24 +21616,24 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string labelNumber = 1;</code>
+     * <code>string label_number = 1;</code>
      * @return The labelNumber.
      */
     java.lang.String getLabelNumber();
     /**
-     * <code>string labelNumber = 1;</code>
+     * <code>string label_number = 1;</code>
      * @return The bytes for labelNumber.
      */
     com.google.protobuf.ByteString
         getLabelNumberBytes();
 
     /**
-     * <code>string labelName = 2;</code>
+     * <code>string label_name = 2;</code>
      * @return The labelName.
      */
     java.lang.String getLabelName();
     /**
-     * <code>string labelName = 2;</code>
+     * <code>string label_name = 2;</code>
      * @return The bytes for labelName.
      */
     com.google.protobuf.ByteString
@@ -21741,11 +21741,11 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.MaskArrayRegions.class, data.medical.AlgoRecord.MaskArrayRegions.Builder.class);
     }
 
-    public static final int LABELNUMBER_FIELD_NUMBER = 1;
+    public static final int LABEL_NUMBER_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object labelNumber_ = "";
     /**
-     * <code>string labelNumber = 1;</code>
+     * <code>string label_number = 1;</code>
      * @return The labelNumber.
      */
     @java.lang.Override
@@ -21762,7 +21762,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string labelNumber = 1;</code>
+     * <code>string label_number = 1;</code>
      * @return The bytes for labelNumber.
      */
     @java.lang.Override
@@ -21780,11 +21780,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int LABELNAME_FIELD_NUMBER = 2;
+    public static final int LABEL_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object labelName_ = "";
     /**
-     * <code>string labelName = 2;</code>
+     * <code>string label_name = 2;</code>
      * @return The labelName.
      */
     @java.lang.Override
@@ -21801,7 +21801,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string labelName = 2;</code>
+     * <code>string label_name = 2;</code>
      * @return The bytes for labelName.
      */
     @java.lang.Override
@@ -22119,9 +22119,9 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LABELNUMBER_FIELD_NUMBER;
+      hash = (37 * hash) + LABEL_NUMBER_FIELD_NUMBER;
       hash = (53 * hash) + getLabelNumber().hashCode();
-      hash = (37 * hash) + LABELNAME_FIELD_NUMBER;
+      hash = (37 * hash) + LABEL_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getLabelName().hashCode();
       hash = (37 * hash) + MAX_FIELD_NUMBER;
       hash = (53 * hash) + getMax().hashCode();
@@ -22486,7 +22486,7 @@ public final class AlgoRecord {
 
       private java.lang.Object labelNumber_ = "";
       /**
-       * <code>string labelNumber = 1;</code>
+       * <code>string label_number = 1;</code>
        * @return The labelNumber.
        */
       public java.lang.String getLabelNumber() {
@@ -22502,7 +22502,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string labelNumber = 1;</code>
+       * <code>string label_number = 1;</code>
        * @return The bytes for labelNumber.
        */
       public com.google.protobuf.ByteString
@@ -22519,7 +22519,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string labelNumber = 1;</code>
+       * <code>string label_number = 1;</code>
        * @param value The labelNumber to set.
        * @return This builder for chaining.
        */
@@ -22532,7 +22532,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string labelNumber = 1;</code>
+       * <code>string label_number = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearLabelNumber() {
@@ -22542,7 +22542,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string labelNumber = 1;</code>
+       * <code>string label_number = 1;</code>
        * @param value The bytes for labelNumber to set.
        * @return This builder for chaining.
        */
@@ -22558,7 +22558,7 @@ public final class AlgoRecord {
 
       private java.lang.Object labelName_ = "";
       /**
-       * <code>string labelName = 2;</code>
+       * <code>string label_name = 2;</code>
        * @return The labelName.
        */
       public java.lang.String getLabelName() {
@@ -22574,7 +22574,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string labelName = 2;</code>
+       * <code>string label_name = 2;</code>
        * @return The bytes for labelName.
        */
       public com.google.protobuf.ByteString
@@ -22591,7 +22591,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string labelName = 2;</code>
+       * <code>string label_name = 2;</code>
        * @param value The labelName to set.
        * @return This builder for chaining.
        */
@@ -22604,7 +22604,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string labelName = 2;</code>
+       * <code>string label_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLabelName() {
@@ -22614,7 +22614,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string labelName = 2;</code>
+       * <code>string label_name = 2;</code>
        * @param value The bytes for labelName to set.
        * @return This builder for chaining.
        */
@@ -23056,12 +23056,12 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     java.lang.String getImgType();
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
     com.google.protobuf.ByteString
@@ -23128,11 +23128,11 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.PointArray.class, data.medical.AlgoRecord.PointArray.Builder.class);
     }
 
-    public static final int IMGTYPE_FIELD_NUMBER = 1;
+    public static final int IMG_TYPE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object imgType_ = "";
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     @java.lang.Override
@@ -23149,7 +23149,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string imgType = 1;</code>
+     * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
     @java.lang.Override
@@ -23274,7 +23274,7 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IMGTYPE_FIELD_NUMBER;
+      hash = (37 * hash) + IMG_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getImgType().hashCode();
       if (getPointsCount() > 0) {
         hash = (37 * hash) + POINTS_FIELD_NUMBER;
@@ -23608,7 +23608,7 @@ public final class AlgoRecord {
 
       private java.lang.Object imgType_ = "";
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return The imgType.
        */
       public java.lang.String getImgType() {
@@ -23624,7 +23624,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return The bytes for imgType.
        */
       public com.google.protobuf.ByteString
@@ -23641,7 +23641,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @param value The imgType to set.
        * @return This builder for chaining.
        */
@@ -23654,7 +23654,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearImgType() {
@@ -23664,7 +23664,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string imgType = 1;</code>
+       * <code>string img_type = 1;</code>
        * @param value The bytes for imgType to set.
        * @return This builder for chaining.
        */
@@ -24082,12 +24082,12 @@ public final class AlgoRecord {
         getDifferenceBytes();
 
     /**
-     * <code>string currentTemperature = 9;</code>
+     * <code>string current_temperature = 9;</code>
      * @return The currentTemperature.
      */
     java.lang.String getCurrentTemperature();
     /**
-     * <code>string currentTemperature = 9;</code>
+     * <code>string current_temperature = 9;</code>
      * @return The bytes for currentTemperature.
      */
     com.google.protobuf.ByteString
@@ -24449,11 +24449,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int CURRENTTEMPERATURE_FIELD_NUMBER = 9;
+    public static final int CURRENT_TEMPERATURE_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private volatile java.lang.Object currentTemperature_ = "";
     /**
-     * <code>string currentTemperature = 9;</code>
+     * <code>string current_temperature = 9;</code>
      * @return The currentTemperature.
      */
     @java.lang.Override
@@ -24470,7 +24470,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string currentTemperature = 9;</code>
+     * <code>string current_temperature = 9;</code>
      * @return The bytes for currentTemperature.
      */
     @java.lang.Override
@@ -24625,7 +24625,7 @@ public final class AlgoRecord {
       hash = (53 * hash) + getDeviation().hashCode();
       hash = (37 * hash) + DIFFERENCE_FIELD_NUMBER;
       hash = (53 * hash) + getDifference().hashCode();
-      hash = (37 * hash) + CURRENTTEMPERATURE_FIELD_NUMBER;
+      hash = (37 * hash) + CURRENT_TEMPERATURE_FIELD_NUMBER;
       hash = (53 * hash) + getCurrentTemperature().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -25584,7 +25584,7 @@ public final class AlgoRecord {
 
       private java.lang.Object currentTemperature_ = "";
       /**
-       * <code>string currentTemperature = 9;</code>
+       * <code>string current_temperature = 9;</code>
        * @return The currentTemperature.
        */
       public java.lang.String getCurrentTemperature() {
@@ -25600,7 +25600,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string currentTemperature = 9;</code>
+       * <code>string current_temperature = 9;</code>
        * @return The bytes for currentTemperature.
        */
       public com.google.protobuf.ByteString
@@ -25617,7 +25617,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string currentTemperature = 9;</code>
+       * <code>string current_temperature = 9;</code>
        * @param value The currentTemperature to set.
        * @return This builder for chaining.
        */
@@ -25630,7 +25630,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string currentTemperature = 9;</code>
+       * <code>string current_temperature = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurrentTemperature() {
@@ -25640,7 +25640,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string currentTemperature = 9;</code>
+       * <code>string current_temperature = 9;</code>
        * @param value The bytes for currentTemperature to set.
        * @return This builder for chaining.
        */
@@ -25746,48 +25746,48 @@ public final class AlgoRecord {
         getCodeBytes();
 
     /**
-     * <code>string jingluoStatus = 3;</code>
+     * <code>string jingluo_status = 3;</code>
      * @return The jingluoStatus.
      */
     java.lang.String getJingluoStatus();
     /**
-     * <code>string jingluoStatus = 3;</code>
+     * <code>string jingluo_status = 3;</code>
      * @return The bytes for jingluoStatus.
      */
     com.google.protobuf.ByteString
         getJingluoStatusBytes();
 
     /**
-     * <code>string jingluoDeviation = 4;</code>
+     * <code>string jingluo_deviation = 4;</code>
      * @return The jingluoDeviation.
      */
     java.lang.String getJingluoDeviation();
     /**
-     * <code>string jingluoDeviation = 4;</code>
+     * <code>string jingluo_deviation = 4;</code>
      * @return The bytes for jingluoDeviation.
      */
     com.google.protobuf.ByteString
         getJingluoDeviationBytes();
 
     /**
-     * <code>string circleStatus = 5;</code>
+     * <code>string circle_status = 5;</code>
      * @return The circleStatus.
      */
     java.lang.String getCircleStatus();
     /**
-     * <code>string circleStatus = 5;</code>
+     * <code>string circle_status = 5;</code>
      * @return The bytes for circleStatus.
      */
     com.google.protobuf.ByteString
         getCircleStatusBytes();
 
     /**
-     * <code>string circleDeviation = 6;</code>
+     * <code>string circle_deviation = 6;</code>
      * @return The circleDeviation.
      */
     java.lang.String getCircleDeviation();
     /**
-     * <code>string circleDeviation = 6;</code>
+     * <code>string circle_deviation = 6;</code>
      * @return The bytes for circleDeviation.
      */
     com.google.protobuf.ByteString
@@ -25912,11 +25912,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int JINGLUOSTATUS_FIELD_NUMBER = 3;
+    public static final int JINGLUO_STATUS_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object jingluoStatus_ = "";
     /**
-     * <code>string jingluoStatus = 3;</code>
+     * <code>string jingluo_status = 3;</code>
      * @return The jingluoStatus.
      */
     @java.lang.Override
@@ -25933,7 +25933,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string jingluoStatus = 3;</code>
+     * <code>string jingluo_status = 3;</code>
      * @return The bytes for jingluoStatus.
      */
     @java.lang.Override
@@ -25951,11 +25951,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int JINGLUODEVIATION_FIELD_NUMBER = 4;
+    public static final int JINGLUO_DEVIATION_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object jingluoDeviation_ = "";
     /**
-     * <code>string jingluoDeviation = 4;</code>
+     * <code>string jingluo_deviation = 4;</code>
      * @return The jingluoDeviation.
      */
     @java.lang.Override
@@ -25972,7 +25972,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string jingluoDeviation = 4;</code>
+     * <code>string jingluo_deviation = 4;</code>
      * @return The bytes for jingluoDeviation.
      */
     @java.lang.Override
@@ -25990,11 +25990,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int CIRCLESTATUS_FIELD_NUMBER = 5;
+    public static final int CIRCLE_STATUS_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object circleStatus_ = "";
     /**
-     * <code>string circleStatus = 5;</code>
+     * <code>string circle_status = 5;</code>
      * @return The circleStatus.
      */
     @java.lang.Override
@@ -26011,7 +26011,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string circleStatus = 5;</code>
+     * <code>string circle_status = 5;</code>
      * @return The bytes for circleStatus.
      */
     @java.lang.Override
@@ -26029,11 +26029,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int CIRCLEDEVIATION_FIELD_NUMBER = 6;
+    public static final int CIRCLE_DEVIATION_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object circleDeviation_ = "";
     /**
-     * <code>string circleDeviation = 6;</code>
+     * <code>string circle_deviation = 6;</code>
      * @return The circleDeviation.
      */
     @java.lang.Override
@@ -26050,7 +26050,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string circleDeviation = 6;</code>
+     * <code>string circle_deviation = 6;</code>
      * @return The bytes for circleDeviation.
      */
     @java.lang.Override
@@ -26169,13 +26169,13 @@ public final class AlgoRecord {
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
-      hash = (37 * hash) + JINGLUOSTATUS_FIELD_NUMBER;
+      hash = (37 * hash) + JINGLUO_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getJingluoStatus().hashCode();
-      hash = (37 * hash) + JINGLUODEVIATION_FIELD_NUMBER;
+      hash = (37 * hash) + JINGLUO_DEVIATION_FIELD_NUMBER;
       hash = (53 * hash) + getJingluoDeviation().hashCode();
-      hash = (37 * hash) + CIRCLESTATUS_FIELD_NUMBER;
+      hash = (37 * hash) + CIRCLE_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getCircleStatus().hashCode();
-      hash = (37 * hash) + CIRCLEDEVIATION_FIELD_NUMBER;
+      hash = (37 * hash) + CIRCLE_DEVIATION_FIELD_NUMBER;
       hash = (53 * hash) + getCircleDeviation().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -26660,7 +26660,7 @@ public final class AlgoRecord {
 
       private java.lang.Object jingluoStatus_ = "";
       /**
-       * <code>string jingluoStatus = 3;</code>
+       * <code>string jingluo_status = 3;</code>
        * @return The jingluoStatus.
        */
       public java.lang.String getJingluoStatus() {
@@ -26676,7 +26676,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string jingluoStatus = 3;</code>
+       * <code>string jingluo_status = 3;</code>
        * @return The bytes for jingluoStatus.
        */
       public com.google.protobuf.ByteString
@@ -26693,7 +26693,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string jingluoStatus = 3;</code>
+       * <code>string jingluo_status = 3;</code>
        * @param value The jingluoStatus to set.
        * @return This builder for chaining.
        */
@@ -26706,7 +26706,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string jingluoStatus = 3;</code>
+       * <code>string jingluo_status = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearJingluoStatus() {
@@ -26716,7 +26716,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string jingluoStatus = 3;</code>
+       * <code>string jingluo_status = 3;</code>
        * @param value The bytes for jingluoStatus to set.
        * @return This builder for chaining.
        */
@@ -26732,7 +26732,7 @@ public final class AlgoRecord {
 
       private java.lang.Object jingluoDeviation_ = "";
       /**
-       * <code>string jingluoDeviation = 4;</code>
+       * <code>string jingluo_deviation = 4;</code>
        * @return The jingluoDeviation.
        */
       public java.lang.String getJingluoDeviation() {
@@ -26748,7 +26748,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string jingluoDeviation = 4;</code>
+       * <code>string jingluo_deviation = 4;</code>
        * @return The bytes for jingluoDeviation.
        */
       public com.google.protobuf.ByteString
@@ -26765,7 +26765,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string jingluoDeviation = 4;</code>
+       * <code>string jingluo_deviation = 4;</code>
        * @param value The jingluoDeviation to set.
        * @return This builder for chaining.
        */
@@ -26778,7 +26778,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string jingluoDeviation = 4;</code>
+       * <code>string jingluo_deviation = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearJingluoDeviation() {
@@ -26788,7 +26788,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string jingluoDeviation = 4;</code>
+       * <code>string jingluo_deviation = 4;</code>
        * @param value The bytes for jingluoDeviation to set.
        * @return This builder for chaining.
        */
@@ -26804,7 +26804,7 @@ public final class AlgoRecord {
 
       private java.lang.Object circleStatus_ = "";
       /**
-       * <code>string circleStatus = 5;</code>
+       * <code>string circle_status = 5;</code>
        * @return The circleStatus.
        */
       public java.lang.String getCircleStatus() {
@@ -26820,7 +26820,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string circleStatus = 5;</code>
+       * <code>string circle_status = 5;</code>
        * @return The bytes for circleStatus.
        */
       public com.google.protobuf.ByteString
@@ -26837,7 +26837,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string circleStatus = 5;</code>
+       * <code>string circle_status = 5;</code>
        * @param value The circleStatus to set.
        * @return This builder for chaining.
        */
@@ -26850,7 +26850,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string circleStatus = 5;</code>
+       * <code>string circle_status = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCircleStatus() {
@@ -26860,7 +26860,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string circleStatus = 5;</code>
+       * <code>string circle_status = 5;</code>
        * @param value The bytes for circleStatus to set.
        * @return This builder for chaining.
        */
@@ -26876,7 +26876,7 @@ public final class AlgoRecord {
 
       private java.lang.Object circleDeviation_ = "";
       /**
-       * <code>string circleDeviation = 6;</code>
+       * <code>string circle_deviation = 6;</code>
        * @return The circleDeviation.
        */
       public java.lang.String getCircleDeviation() {
@@ -26892,7 +26892,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string circleDeviation = 6;</code>
+       * <code>string circle_deviation = 6;</code>
        * @return The bytes for circleDeviation.
        */
       public com.google.protobuf.ByteString
@@ -26909,7 +26909,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string circleDeviation = 6;</code>
+       * <code>string circle_deviation = 6;</code>
        * @param value The circleDeviation to set.
        * @return This builder for chaining.
        */
@@ -26922,7 +26922,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string circleDeviation = 6;</code>
+       * <code>string circle_deviation = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCircleDeviation() {
@@ -26932,7 +26932,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string circleDeviation = 6;</code>
+       * <code>string circle_deviation = 6;</code>
        * @param value The bytes for circleDeviation to set.
        * @return This builder for chaining.
        */
@@ -27134,96 +27134,97 @@ public final class AlgoRecord {
   static {
     java.lang.String[] descriptorData = {
       "\n\026data/TAlgoRecord.proto\022\014data.medical\032\034" +
-      "google/api/annotations.proto\"\244\001\n\013TAlgoRe" +
-      "cord\022\n\n\002id\030\001 \001(\003\022\016\n\006algoId\030\002 \001(\003\022\017\n\007chec" +
-      "kId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014reques" +
-      "tParam\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n\nc" +
-      "reateTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\"=\n\025G" +
-      "etTAlgoRecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n" +
-      "\013algoVersion\030\002 \001(\t\"}\n\030CreateTAlgoRecordR" +
-      "equest\022\016\n\006algoId\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022" +
-      "\023\n\013originParam\030\003 \001(\t\022\024\n\014requestParam\030\004 \001" +
-      "(\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031CreateTAlgo" +
-      "RecordResponse\022\016\n\006result\030\001 \001(\005\"\261\001\n\030Updat" +
-      "eTAlgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006algoI" +
-      "d\030\002 \001(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013originParam\030" +
-      "\004 \001(\t\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rresponseP" +
-      "aram\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n\nupdate" +
-      "Time\030\010 \001(\t\"+\n\031UpdateTAlgoRecordResponse\022" +
-      "\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoRecordReque" +
-      "st\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021\n\tstart" +
-      "Time\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005" +
-      " \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgoRecord" +
-      "Response\022(\n\005items\030\001 \003(\0132\031.data.medical.T" +
-      "AlgoRecord\",\n\032ReceiveTAlgoRecordResponse" +
-      "\022\016\n\006result\030\001 \001(\005\"q\n\031ReceiveTAlgoRecordRe" +
-      "quest\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msgI" +
-      "d\030\003 \001(\t\022*\n\004data\030\004 \001(\0132\034.data.medical.Alg" +
-      "oRecordData\"y\n\016AlgoRecordData\022\021\n\trequest" +
-      "Id\030\001 \001(\t\022\017\n\007checkId\030\002 \001(\t\022\023\n\013algoVersion" +
-      "\030\003 \001(\t\022.\n\006result\030\004 \001(\0132\036.data.medical.Al" +
-      "goRecordResult\"\346\002\n\020AlgoRecordResult\0220\n\014c" +
-      "onstitution\030\001 \003(\0132\032.data.medical.Constit" +
-      "ution\022(\n\010syndrome\030\002 \003(\0132\026.data.medical.S" +
-      "yndrome\022\026\n\016syndromeStatus\030\003 \001(\t\022\025\n\ryinYa" +
-      "ngStatus\030\004 \001(\t\022\023\n\013statusScore\030\005 \001(\001\022&\n\007h" +
-      "bTemps\030\006 \003(\0132\025.data.medical.HbTemps\022*\n\tm" +
-      "askArray\030\007 \003(\0132\027.data.medical.MaskArray\022" +
-      ",\n\npointArray\030\010 \003(\0132\030.data.medical.Point" +
-      "Array\0220\n\014jingluoArray\030\t \003(\0132\032.data.medic" +
-      "al.JingluoArray\";\n\014Constitution\022\014\n\004name\030" +
-      "\001 \001(\t\022\016\n\006GBCode\030\002 \001(\t\022\r\n\005score\030\003 \001(\t\"o\n\010" +
-      "Syndrome\022\014\n\004name\030\001 \001(\t\022\016\n\006GBCode\030\002 \001(\t\022\025" +
-      "\n\rseverityScore\030\003 \001(\001\022.\n\007content\030\004 \003(\0132\035" +
-      ".data.medical.SyndromeContent\"m\n\017Syndrom" +
-      "eContent\022\017\n\007imgType\030\001 \001(\t\022\020\n\010maskCode\030\002 " +
-      "\001(\t\0227\n\010location\030\003 \001(\0132%.data.medical.Syn" +
-      "dromeContentLocation\"g\n\027SyndromeContentL" +
-      "ocation\022\023\n\013regionLabel\030\001 \001(\t\022\022\n\nregionNa" +
-      "me\030\002 \001(\t\022\026\n\016regionLocation\030\003 \001(\t\022\013\n\003res\030" +
-      "\004 \001(\t\"@\n\007HbTemps\022\014\n\004name\030\001 \001(\t\022\'\n\004temp\030\002" +
-      " \001(\0132\031.data.medical.HbTempsTemp\"C\n\013HbTem" +
-      "psTemp\022\013\n\003max\030\001 \001(\t\022\013\n\003min\030\002 \001(\t\022\013\n\003avg\030" +
-      "\003 \001(\t\022\r\n\005delta\030\004 \001(\t\"p\n\tMaskArray\022\017\n\007img" +
-      "Type\030\001 \001(\t\022\020\n\010maskCode\030\002 \001(\t\022\017\n\007maskImg\030" +
-      "\003 \001(\t\022/\n\007regions\030\004 \003(\0132\036.data.medical.Ma" +
-      "skArrayRegions\"\200\001\n\020MaskArrayRegions\022\023\n\013l" +
-      "abelNumber\030\001 \001(\t\022\021\n\tlabelName\030\002 \001(\t\022\013\n\003m" +
-      "ax\030\003 \001(\t\022\013\n\003min\030\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022\016\n\006de" +
-      "ltat\030\006 \001(\t\022\r\n\005ratio\030\007 \001(\t\"M\n\nPointArray\022" +
-      "\017\n\007imgType\030\001 \001(\t\022.\n\006points\030\002 \003(\0132\036.data." +
-      "medical.PointArrayPoints\"\261\001\n\020PointArrayP" +
-      "oints\022\014\n\004name\030\001 \001(\t\022\020\n\010location\030\002 \001(\t\022\014\n" +
-      "\004temp\030\003 \001(\t\022\016\n\006deltat\030\004 \001(\t\022\014\n\004code\030\005 \001(" +
-      "\t\022\016\n\006status\030\006 \001(\t\022\021\n\tdeviation\030\007 \001(\t\022\022\n\n" +
-      "difference\030\010 \001(\t\022\032\n\022currentTemperature\030\t" +
-      " \001(\t\"\212\001\n\014JingluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004c" +
-      "ode\030\002 \001(\t\022\025\n\rjingluoStatus\030\003 \001(\t\022\030\n\020jing" +
-      "luoDeviation\030\004 \001(\t\022\024\n\014circleStatus\030\005 \001(\t" +
-      "\022\027\n\017circleDeviation\030\006 \001(\t2\315\006\n\021AlgoRecord" +
-      "Service\022s\n\016GetTAlgoRecord\022#.data.medical" +
-      ".GetTAlgoRecordRequest\032\031.data.medical.TA" +
-      "lgoRecord\"!\202\323\344\223\002\033\022\031/v1/algo/record/{chec" +
-      "kId}\022\200\001\n\021CreateTAlgoRecord\022&.data.medica" +
-      "l.CreateTAlgoRecordRequest\032\'.data.medica" +
-      "l.CreateTAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1" +
-      "/algo/record:\001*\022\200\001\n\021UpdateTAlgoRecord\022&." +
-      "data.medical.UpdateTAlgoRecordRequest\032\'." +
-      "data.medical.UpdateTAlgoRecordResponse\"\032" +
-      "\202\323\344\223\002\024\032\017/v1/algo/record:\001*\022\204\001\n\024QueryTAlg" +
-      "oRecordInfo\022%.data.medical.QueryTAlgoRec" +
-      "ordRequest\032$.data.medical.ListAlgoRecord" +
-      "Response\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001" +
-      "*\022\231\001\n\030ReceiveFaceV2TAlgoRecord\022\'.data.me" +
-      "dical.ReceiveTAlgoRecordRequest\032(.data.m" +
-      "edical.ReceiveTAlgoRecordResponse\"*\202\323\344\223\002" +
-      "$\"\037/v1/algo/record/receive/face/v2:\001*\022\231\001" +
-      "\n\030ReceiveBodyV2TAlgoRecord\022\'.data.medica" +
-      "l.ReceiveTAlgoRecordRequest\032(.data.medic" +
-      "al.ReceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/" +
-      "v1/algo/record/receive/body/v2:\001*BB\n\014dat" +
-      "a.medicalB\nAlgoRecordZ&gitlab.yzygs.com/" +
-      "physician/idl/go/datab\006proto3"
+      "google/api/annotations.proto\"\245\001\n\013TAlgoRe" +
+      "cord\022\n\n\002id\030\001 \001(\003\022\017\n\007algo_id\030\002 \001(\003\022\017\n\007che" +
+      "ckId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014reque" +
+      "stParam\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n\n" +
+      "createTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\"=\n\025" +
+      "GetTAlgoRecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023" +
+      "\n\013algoVersion\030\002 \001(\t\"~\n\030CreateTAlgoRecord" +
+      "Request\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(" +
+      "\t\022\023\n\013originParam\030\003 \001(\t\022\024\n\014requestParam\030\004" +
+      " \001(\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031CreateTAl" +
+      "goRecordResponse\022\016\n\006result\030\001 \001(\005\"\262\001\n\030Upd" +
+      "ateTAlgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007alg" +
+      "o_id\030\002 \001(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013originPar" +
+      "am\030\004 \001(\t\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rrespon" +
+      "seParam\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n\nupd" +
+      "ateTime\030\010 \001(\t\"+\n\031UpdateTAlgoRecordRespon" +
+      "se\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoRecordRe" +
+      "quest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021\n\tst" +
+      "artTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNu" +
+      "m\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgoRec" +
+      "ordResponse\022(\n\005items\030\001 \003(\0132\031.data.medica" +
+      "l.TAlgoRecord\",\n\032ReceiveTAlgoRecordRespo" +
+      "nse\022\016\n\006result\030\001 \001(\005\"q\n\031ReceiveTAlgoRecor" +
+      "dRequest\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005m" +
+      "sgId\030\003 \001(\t\022*\n\004data\030\004 \001(\0132\034.data.medical." +
+      "AlgoRecordData\"|\n\016AlgoRecordData\022\022\n\nrequ" +
+      "est_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_v" +
+      "ersion\030\003 \001(\t\022.\n\006result\030\004 \001(\0132\036.data.medi" +
+      "cal.AlgoRecordResult\"\356\002\n\020AlgoRecordResul" +
+      "t\0220\n\014constitution\030\001 \003(\0132\032.data.medical.C" +
+      "onstitution\022(\n\010syndrome\030\002 \003(\0132\026.data.med" +
+      "ical.Syndrome\022\027\n\017syndrome_status\030\003 \001(\t\022\027" +
+      "\n\017yin_yang_status\030\004 \001(\t\022\024\n\014status_score\030" +
+      "\005 \001(\001\022\'\n\010hb_temps\030\006 \003(\0132\025.data.medical.H" +
+      "bTemps\022+\n\nmask_array\030\007 \003(\0132\027.data.medica" +
+      "l.MaskArray\022-\n\013point_array\030\010 \003(\0132\030.data." +
+      "medical.PointArray\0221\n\rjingluo_array\030\t \003(" +
+      "\0132\032.data.medical.JingluoArray\"<\n\014Constit" +
+      "ution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005" +
+      "score\030\003 \001(\t\"o\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\016\n" +
+      "\006GBCode\030\002 \001(\t\022\025\n\rseverityScore\030\003 \001(\001\022.\n\007" +
+      "content\030\004 \003(\0132\035.data.medical.SyndromeCon" +
+      "tent\"o\n\017SyndromeContent\022\020\n\010img_type\030\001 \001(" +
+      "\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\0132%" +
+      ".data.medical.SyndromeContentLocation\"j\n" +
+      "\027SyndromeContentLocation\022\024\n\014region_label" +
+      "\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_lo" +
+      "cation\030\003 \001(\t\022\013\n\003res\030\004 \001(\t\"@\n\007HbTemps\022\014\n\004" +
+      "name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medical." +
+      "HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\t\022" +
+      "\013\n\003min\030\002 \001(\t\022\013\n\003avg\030\003 \001(\t\022\r\n\005delta\030\004 \001(\t" +
+      "\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_" +
+      "code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regions\030" +
+      "\004 \003(\0132\036.data.medical.MaskArrayRegions\"\202\001" +
+      "\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001(\t" +
+      "\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\t\022\013\n\003min" +
+      "\030\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022\016\n\006deltat\030\006 \001(\t\022\r\n\005r" +
+      "atio\030\007 \001(\t\"N\n\nPointArray\022\020\n\010img_type\030\001 \001" +
+      "(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.PointA" +
+      "rrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004name\030" +
+      "\001 \001(\t\022\020\n\010location\030\002 \001(\t\022\014\n\004temp\030\003 \001(\t\022\016\n" +
+      "\006deltat\030\004 \001(\t\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006 " +
+      "\001(\t\022\021\n\tdeviation\030\007 \001(\t\022\022\n\ndifference\030\010 \001" +
+      "(\t\022\033\n\023current_temperature\030\t \001(\t\"\216\001\n\014Jing" +
+      "luoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016" +
+      "jingluo_status\030\003 \001(\t\022\031\n\021jingluo_deviatio" +
+      "n\030\004 \001(\t\022\025\n\rcircle_status\030\005 \001(\t\022\030\n\020circle" +
+      "_deviation\030\006 \001(\t2\315\006\n\021AlgoRecordService\022s" +
+      "\n\016GetTAlgoRecord\022#.data.medical.GetTAlgo" +
+      "RecordRequest\032\031.data.medical.TAlgoRecord" +
+      "\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001\n\021" +
+      "CreateTAlgoRecord\022&.data.medical.CreateT" +
+      "AlgoRecordRequest\032\'.data.medical.CreateT" +
+      "AlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/rec" +
+      "ord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.medi" +
+      "cal.UpdateTAlgoRecordRequest\032\'.data.medi" +
+      "cal.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/" +
+      "v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordIn" +
+      "fo\022%.data.medical.QueryTAlgoRecordReques" +
+      "t\032$.data.medical.ListAlgoRecordResponse\"" +
+      "\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030Rec" +
+      "eiveFaceV2TAlgoRecord\022\'.data.medical.Rec" +
+      "eiveTAlgoRecordRequest\032(.data.medical.Re" +
+      "ceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/al" +
+      "go/record/receive/face/v2:\001*\022\231\001\n\030Receive" +
+      "BodyV2TAlgoRecord\022\'.data.medical.Receive" +
+      "TAlgoRecordRequest\032(.data.medical.Receiv" +
+      "eTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/r" +
+      "ecord/receive/body/v2:\001*BB\n\014data.medical" +
+      "B\nAlgoRecordZ&gitlab.yzygs.com/physician" +
+      "/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
