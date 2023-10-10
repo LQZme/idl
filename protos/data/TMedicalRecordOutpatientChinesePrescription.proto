@@ -60,7 +60,7 @@ message TMedicalRecordOutpatientChinesePrescription {
   //患者姓名
   string userName = 10;
   //患者id
-  int32 userId = 11;
+  string userId = 11;
   //性别代码 GB/T2261.1
   string sex = 12;
   //年龄(岁)
@@ -152,7 +152,7 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //患者姓名
   string userName = 9;
   //患者id
-  int32 userId = 10;
+  string userId = 10;
   //性别代码 GB/T2261.1
   string sex = 11;
   //年龄(岁)
@@ -239,7 +239,7 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //患者姓名
   string userName = 10;
   //患者id
-  int32 userId = 11;
+  string userId = 11;
   //性别代码 GB/T2261.1
   string sex = 12;
   //年龄(岁)
