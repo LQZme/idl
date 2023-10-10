@@ -172,9 +172,9 @@ message AlgoRecordResult {
   // 证候对象集合
   repeated Syndrome syndrome = 2;
   // 证候状态
-  string syndrome_status = 3;
+  repeated string syndrome_status = 3;
   // 阴阳状态
-  string yin_yang_status = 4;
+  repeated string yin_yang_status = 4;
   // 全身状态得分
   double status_score = 5;
   // 脏腑区域温度数组
@@ -191,13 +191,13 @@ message AlgoRecordResult {
 message Constitution {
   string name = 1;
   string GB_code = 2;
-  string score = 3;
+  double score = 3;
 }
 
 message Syndrome {
   string name = 1;
   string GBCode = 2;
-  double severityScore = 3;
+  double severity_score = 3;
   repeated SyndromeContent content = 4;
 
 }
@@ -212,7 +212,7 @@ message SyndromeContent {
 message SyndromeContentLocation {
   string region_label = 1;
   string region_name = 2;
-  string region_location = 3;
+  repeated string region_location = 3;
   string res = 4;
 }
 
@@ -222,10 +222,10 @@ message HbTemps {
 
 }
 message HbTempsTemp {
-  string max = 1;
-  string min = 2;
-  string avg = 3;
-  string delta = 4;
+  double max = 1;
+  double min = 2;
+  double avg = 3;
+  double delta = 4;
 }
 
 message MaskArray {
@@ -236,13 +236,13 @@ message MaskArray {
 }
 
 message MaskArrayRegions {
-  string label_number = 1;
+  int64 label_number = 1;
   string label_name = 2;
-  string max = 3;
-  string min = 4;
-  string avg = 5;
-  string deltat = 6;
-  string ratio = 7;
+  double max = 3;
+  double min = 4;
+  double avg = 5;
+  double deltat = 6;
+  double ratio = 7;
 }
 
 message PointArray {
@@ -253,22 +253,22 @@ message PointArray {
 
 message PointArrayPoints {
   string name = 1;
-  string location = 2;
-  string temp = 3;
-  string deltat = 4;
+  repeated int64 location = 2;
+  double temp = 3;
+  double deltat = 4;
   string code = 5;
-  string status = 6;
-  string deviation = 7;
-  string difference = 8;
-  string current_temperature = 9;
+  int64 status = 6;
+  double deviation = 7;
+  double difference = 8;
+  double current_temperature = 9;
 }
 
 
 message JingluoArray {
   string name = 1;
   string code = 2;
-  string jingluo_status = 3;
-  string jingluo_deviation = 4;
-  string circle_status = 5;
-  string circle_deviation = 6;
+  int64 jingluo_status = 3;
+  double jingluo_deviation = 4;
+  int64 circle_status = 5;
+  double circle_deviation = 6;
 }
