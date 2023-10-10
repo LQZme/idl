@@ -6899,6 +6899,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"department": {
 					"title": "科室名称",
 					"type": "string"

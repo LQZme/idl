@@ -87,6 +87,8 @@ func (m *ExaminationMedicalAdvice) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for Creator
+
 	if len(errors) > 0 {
 		return ExaminationMedicalAdviceMultiError(errors)
 	}

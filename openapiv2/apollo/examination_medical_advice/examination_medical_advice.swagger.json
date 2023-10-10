@@ -83,6 +83,10 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
         }
       },
       "title": "检查项目医嘱表"
