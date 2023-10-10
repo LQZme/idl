@@ -61,6 +61,7 @@ message ExternalTreatmentProject {
 message ProjectMaterial {
   int64 id = 1;
   int64 external_treatment_project_id = 2; // 外治项目id
+  string code = 8; // 材料编码
   string name = 3; // 材料名称
   string type = 4; // 类型
   int64 dosage = 5; // 用量
