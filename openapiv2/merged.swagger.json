@@ -2119,6 +2119,39 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan_allocation/upload": {
+			"post": {
+				"operationId": "ExternalTreatmentAllocationService_UploadImage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planUploadImageParam"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planUploadImageResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "上传方案的图片",
+				"tags": [
+					"ExternalTreatmentAllocationService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan_allocation/{id}": {
 			"put": {
 				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
@@ -7919,6 +7952,32 @@
 					},
 					"title": "罐操作步骤",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_planUploadImageParam": {
+			"properties": {
+				"body": {
+					"format": "byte",
+					"type": "string"
+				},
+				"bucketName": {
+					"type": "string"
+				},
+				"content_type": {
+					"type": "string"
+				},
+				"objectName": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_planUploadImageResp": {
+			"properties": {
+				"url": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -17284,6 +17343,10 @@
 					"title": "主键",
 					"type": "string"
 				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
 				"marital_reproductive_history": {
 					"title": "婚育史",
 					"type": "string"
@@ -17298,6 +17361,14 @@
 				},
 				"onset_solar_term": {
 					"title": "发病节气",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊ID",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
 					"type": "string"
 				},
 				"past_history": {

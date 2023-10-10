@@ -453,6 +453,18 @@
           "format": "int64",
           "title": "主键"
         },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
         "patient_id": {
           "type": "string",
           "format": "int64",
