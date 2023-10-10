@@ -133,10 +133,8 @@ message ListPlanAllocationRequest {
 }
 
 message UploadImageParam {
-  string bucketName = 1;
-  string objectName = 2;
-  bytes body = 3;
-  string content_type= 4;
+  string objectName = 1;
+  bytes body = 2;
 }
 
 message UploadImageResp {
