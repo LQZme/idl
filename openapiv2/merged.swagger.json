@@ -2146,6 +2146,7 @@
 						}
 					}
 				},
+				"summary": "上传方案的图片",
 				"tags": [
 					"ExternalTreatmentAllocationService"
 				]
@@ -7957,20 +7958,17 @@
 		},
 		"external_treatment_planUploadImageParam": {
 			"properties": {
-				"Body": {
-					"items": {
-						"format": "byte",
-						"type": "string"
-					},
-					"type": "array"
+				"body": {
+					"format": "byte",
+					"type": "string"
 				},
-				"content_encoding": {
+				"bucketName": {
 					"type": "string"
 				},
 				"content_type": {
 					"type": "string"
 				},
-				"object_name": {
+				"objectName": {
 					"type": "string"
 				}
 			},

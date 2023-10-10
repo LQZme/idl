@@ -142,37 +142,6 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
     return getUpdatePlanAllocationMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "UploadImage",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod;
-    if ((getUploadImageMethod = ExternalTreatmentPlanAllocationServiceGrpc.getUploadImageMethod) == null) {
-      synchronized (ExternalTreatmentPlanAllocationServiceGrpc.class) {
-        if ((getUploadImageMethod = ExternalTreatmentPlanAllocationServiceGrpc.getUploadImageMethod) == null) {
-          ExternalTreatmentPlanAllocationServiceGrpc.getUploadImageMethod = getUploadImageMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UploadImage"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.getDefaultInstance()))
-              .setSchemaDescriptor(new ExternalTreatmentPlanAllocationServiceMethodDescriptorSupplier("UploadImage"))
-              .build();
-        }
-      }
-    }
-    return getUploadImageMethod;
-  }
-
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -264,13 +233,6 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdatePlanAllocationMethod(), responseObserver);
     }
 
-    /**
-     */
-    public void uploadImage(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUploadImageMethod(), responseObserver);
-    }
-
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -301,13 +263,6 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_UPDATE_PLAN_ALLOCATION)))
-          .addMethod(
-            getUploadImageMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>(
-                  this, METHODID_UPLOAD_IMAGE)))
           .build();
     }
   }
@@ -372,14 +327,6 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdatePlanAllocationMethod(), getCallOptions()), request, responseObserver);
     }
-
-    /**
-     */
-    public void uploadImage(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getUploadImageMethod(), getCallOptions()), request, responseObserver);
-    }
   }
 
   /**
@@ -437,13 +384,6 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
     public com.google.protobuf.Empty updatePlanAllocation(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdatePlanAllocationMethod(), getCallOptions(), request);
-    }
-
-    /**
-     */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp uploadImage(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getUploadImageMethod(), getCallOptions(), request);
     }
   }
 
@@ -507,21 +447,12 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdatePlanAllocationMethod(), getCallOptions()), request);
     }
-
-    /**
-     */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> uploadImage(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getUploadImageMethod(), getCallOptions()), request);
-    }
   }
 
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_LIST = 1;
   private static final int METHODID_CHANGE_STATUS = 2;
   private static final int METHODID_UPDATE_PLAN_ALLOCATION = 3;
-  private static final int METHODID_UPLOAD_IMAGE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -555,10 +486,6 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
         case METHODID_UPDATE_PLAN_ALLOCATION:
           serviceImpl.updatePlanAllocation((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
-        case METHODID_UPLOAD_IMAGE:
-          serviceImpl.uploadImage((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -625,7 +552,6 @@ public final class ExternalTreatmentPlanAllocationServiceGrpc {
               .addMethod(getListMethod())
               .addMethod(getChangeStatusMethod())
               .addMethod(getUpdatePlanAllocationMethod())
-              .addMethod(getUploadImageMethod())
               .build();
         }
       }

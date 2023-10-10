@@ -111,29 +111,29 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     return getChangeStatusMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
+      zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UploadImage",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.class,
-      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.class,
+      requestType = zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.class,
+      responseType = zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod;
+  public static io.grpc.MethodDescriptor<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
+      zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod() {
+    io.grpc.MethodDescriptor<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod;
     if ((getUploadImageMethod = ExternalTreatmentAllocationServiceGrpc.getUploadImageMethod) == null) {
       synchronized (ExternalTreatmentAllocationServiceGrpc.class) {
         if ((getUploadImageMethod = ExternalTreatmentAllocationServiceGrpc.getUploadImageMethod) == null) {
           ExternalTreatmentAllocationServiceGrpc.getUploadImageMethod = getUploadImageMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UploadImage"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.getDefaultInstance()))
+                  zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.getDefaultInstance()))
+                  zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentAllocationServiceMethodDescriptorSupplier("UploadImage"))
               .build();
         }
@@ -224,9 +224,12 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     }
 
     /**
+     * <pre>
+     *上传方案的图片
+     * </pre>
      */
-    public void uploadImage(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> responseObserver) {
+    public void uploadImage(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request,
+        io.grpc.stub.StreamObserver<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUploadImageMethod(), responseObserver);
     }
 
@@ -257,8 +260,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
             getUploadImageMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>(
+                zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
+                zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>(
                   this, METHODID_UPLOAD_IMAGE)))
           .build();
     }
@@ -315,9 +318,12 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     }
 
     /**
+     * <pre>
+     *上传方案的图片
+     * </pre>
      */
-    public void uploadImage(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request,
-        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> responseObserver) {
+    public void uploadImage(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request,
+        io.grpc.stub.StreamObserver<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUploadImageMethod(), getCallOptions()), request, responseObserver);
     }
@@ -371,8 +377,11 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     }
 
     /**
+     * <pre>
+     *上传方案的图片
+     * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp uploadImage(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request) {
+    public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp uploadImage(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUploadImageMethod(), getCallOptions(), request);
     }
@@ -429,9 +438,12 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     }
 
     /**
+     * <pre>
+     *上传方案的图片
+     * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> uploadImage(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> uploadImage(
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUploadImageMethod(), getCallOptions()), request);
     }
@@ -472,8 +484,8 @@ public final class ExternalTreatmentAllocationServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_UPLOAD_IMAGE:
-          serviceImpl.uploadImage((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam) request,
-              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>) responseObserver);
+          serviceImpl.uploadImage((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam) request,
+              (io.grpc.stub.StreamObserver<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp>) responseObserver);
           break;
         default:
           throw new AssertionError();

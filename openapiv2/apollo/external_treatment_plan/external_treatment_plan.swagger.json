@@ -446,14 +446,6 @@
         }
       }
     },
-    "external_treatment_planUploadImageResp": {
-      "type": "object",
-      "properties": {
-        "url": {
-          "type": "string"
-        }
-      }
-    },
     "protobufAny": {
       "type": "object",
       "properties": {

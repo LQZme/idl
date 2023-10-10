@@ -567,7 +567,7 @@ func local_request_ExternalTreatmentAllocationService_ChangeStatus_0(ctx context
 }
 
 func request_ExternalTreatmentAllocationService_UploadImage_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentAllocationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.UploadImageParam
+	var protoReq UploadImageParam
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -584,7 +584,7 @@ func request_ExternalTreatmentAllocationService_UploadImage_0(ctx context.Contex
 }
 
 func local_request_ExternalTreatmentAllocationService_UploadImage_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentAllocationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq external_treatment_plan.UploadImageParam
+	var protoReq UploadImageParam
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

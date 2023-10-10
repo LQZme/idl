@@ -2569,48 +2569,44 @@ var _ interface {
 	ErrorName() string
 } = ExternalTreatExecPlanValidationError{}
 
-// Validate checks the field values on UploadImageParam with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *UploadImageParam) Validate() error {
+// Validate checks the field values on GetPlanByCodeRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetPlanByCodeRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on UploadImageParam with the rules
+// ValidateAll checks the field values on GetPlanByCodeRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// UploadImageParamMultiError, or nil if none found.
-func (m *UploadImageParam) ValidateAll() error {
+// GetPlanByCodeRequestMultiError, or nil if none found.
+func (m *GetPlanByCodeRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *UploadImageParam) validate(all bool) error {
+func (m *GetPlanByCodeRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for ObjectName
-
-	// no validation rules for ContentType
-
-	// no validation rules for ContentEncoding
+	// no validation rules for PlanCode
 
 	if len(errors) > 0 {
-		return UploadImageParamMultiError(errors)
+		return GetPlanByCodeRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// UploadImageParamMultiError is an error wrapping multiple validation errors
-// returned by UploadImageParam.ValidateAll() if the designated constraints
-// aren't met.
-type UploadImageParamMultiError []error
+// GetPlanByCodeRequestMultiError is an error wrapping multiple validation
+// errors returned by GetPlanByCodeRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetPlanByCodeRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m UploadImageParamMultiError) Error() string {
+func (m GetPlanByCodeRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2619,11 +2615,11 @@ func (m UploadImageParamMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m UploadImageParamMultiError) AllErrors() []error { return m }
+func (m GetPlanByCodeRequestMultiError) AllErrors() []error { return m }
 
-// UploadImageParamValidationError is the validation error returned by
-// UploadImageParam.Validate if the designated constraints aren't met.
-type UploadImageParamValidationError struct {
+// GetPlanByCodeRequestValidationError is the validation error returned by
+// GetPlanByCodeRequest.Validate if the designated constraints aren't met.
+type GetPlanByCodeRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2631,22 +2627,24 @@ type UploadImageParamValidationError struct {
 }
 
 // Field function returns field value.
-func (e UploadImageParamValidationError) Field() string { return e.field }
+func (e GetPlanByCodeRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e UploadImageParamValidationError) Reason() string { return e.reason }
+func (e GetPlanByCodeRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e UploadImageParamValidationError) Cause() error { return e.cause }
+func (e GetPlanByCodeRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e UploadImageParamValidationError) Key() bool { return e.key }
+func (e GetPlanByCodeRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e UploadImageParamValidationError) ErrorName() string { return "UploadImageParamValidationError" }
+func (e GetPlanByCodeRequestValidationError) ErrorName() string {
+	return "GetPlanByCodeRequestValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e UploadImageParamValidationError) Error() string {
+func (e GetPlanByCodeRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2658,14 +2656,14 @@ func (e UploadImageParamValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sUploadImageParam.%s: %s%s",
+		"invalid %sGetPlanByCodeRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = UploadImageParamValidationError{}
+var _ error = GetPlanByCodeRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -2673,106 +2671,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = UploadImageParamValidationError{}
-
-// Validate checks the field values on UploadImageResp with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *UploadImageResp) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on UploadImageResp with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// UploadImageRespMultiError, or nil if none found.
-func (m *UploadImageResp) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *UploadImageResp) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Url
-
-	if len(errors) > 0 {
-		return UploadImageRespMultiError(errors)
-	}
-
-	return nil
-}
-
-// UploadImageRespMultiError is an error wrapping multiple validation errors
-// returned by UploadImageResp.ValidateAll() if the designated constraints
-// aren't met.
-type UploadImageRespMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m UploadImageRespMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m UploadImageRespMultiError) AllErrors() []error { return m }
-
-// UploadImageRespValidationError is the validation error returned by
-// UploadImageResp.Validate if the designated constraints aren't met.
-type UploadImageRespValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e UploadImageRespValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e UploadImageRespValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e UploadImageRespValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e UploadImageRespValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e UploadImageRespValidationError) ErrorName() string { return "UploadImageRespValidationError" }
-
-// Error satisfies the builtin error interface
-func (e UploadImageRespValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sUploadImageResp.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = UploadImageRespValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = UploadImageRespValidationError{}
+} = GetPlanByCodeRequestValidationError{}
