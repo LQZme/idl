@@ -21,7 +21,7 @@ service InfraredCheckService {
       body: "*"
     };
   }
-  // 接收红外检查数据
+  // 接收红外检查完成通知
   rpc NotifyInfraredCheckFinish(InfraredCheckFinishRequest) returns (InfraredCheckFinishResponse) {
     option (google.api.http) = {
       post: "/v1/infrared/check/notify/finish"
