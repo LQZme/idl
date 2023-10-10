@@ -113,6 +113,72 @@
         ]
       }
     },
+    "/v1/algo/record/receive/body/v2": {
+      "post": {
+        "summary": "接收全身2.0算法推送数据",
+        "operationId": "AlgoRecordService_ReceiveBodyV2TAlgoRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      }
+    },
+    "/v1/algo/record/receive/face/v2": {
+      "post": {
+        "summary": "接收头面2.0算法推送数据",
+        "operationId": "AlgoRecordService_ReceiveFaceV2TAlgoRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      }
+    },
     "/v1/algo/record/{checkId}": {
       "get": {
         "summary": "通过主键id获取医疗机构信息数据",
@@ -137,6 +203,12 @@
             "in": "path",
             "required": true,
             "type": "string"
+          },
+          {
+            "name": "algoVersion",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -146,6 +218,56 @@
     }
   },
   "definitions": {
+    "medicalAlgoRecordData": {
+      "type": "object",
+      "properties": {
+        "requestId": {
+          "type": "string"
+        },
+        "checkId": {
+          "type": "string"
+        },
+        "algoVersion": {
+          "type": "string"
+        },
+        "result": {
+          "$ref": "#/definitions/medicalAlgoRecordResult"
+        }
+      }
+    },
+    "medicalAlgoRecordResult": {
+      "type": "object",
+      "properties": {
+        "constitution": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalConstitution"
+          }
+        },
+        "syndrome": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalSyndrome"
+          }
+        }
+      }
+    },
+    "medicalConstitution": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "GBCode": {
+          "type": "string"
+        },
+        "score": {
+          "type": "string"
+        }
+      }
+    },
     "medicalCreateTAlgoRecordRequest": {
       "type": "object",
       "properties": {
@@ -224,6 +346,45 @@
           "type": "integer",
           "format": "int32",
           "title": "条数"
+        }
+      }
+    },
+    "medicalReceiveTAlgoRecordRequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "format": "int64"
+        },
+        "msg": {
+          "type": "string"
+        },
+        "msgId": {
+          "type": "string"
+        },
+        "data": {
+          "$ref": "#/definitions/medicalAlgoRecordData"
+        }
+      }
+    },
+    "medicalReceiveTAlgoRecordResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "添加结果"
+        }
+      }
+    },
+    "medicalSyndrome": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "GBCode": {
+          "type": "string"
         }
       }
     },
