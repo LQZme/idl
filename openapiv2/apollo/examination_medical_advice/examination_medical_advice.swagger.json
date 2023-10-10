@@ -17,6 +17,22 @@
   ],
   "paths": {},
   "definitions": {
+    "examination_medical_adviceCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "examination_medical_adviceExaminationMedicalAdvice": {
       "type": "object",
       "properties": {
@@ -91,7 +107,7 @@
       },
       "title": "检查项目医嘱表"
     },
-    "examination_medical_adviceExaminationMedicalAdviceList": {
+    "examination_medical_adviceGetResponse": {
       "type": "object",
       "properties": {
         "items": {
@@ -100,6 +116,10 @@
             "type": "object",
             "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
           }
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },

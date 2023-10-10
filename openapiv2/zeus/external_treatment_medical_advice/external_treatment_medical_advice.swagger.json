@@ -202,6 +202,10 @@
           "format": "int64",
           "title": "外治项目id"
         },
+        "code": {
+          "type": "string",
+          "title": "材料编码"
+        },
         "name": {
           "type": "string",
           "title": "材料名称"

@@ -742,6 +742,8 @@ func (m *ProjectMaterial) validate(all bool) error {
 
 	// no validation rules for ExternalTreatmentProjectId
 
+	// no validation rules for Code
+
 	// no validation rules for Name
 
 	// no validation rules for Type

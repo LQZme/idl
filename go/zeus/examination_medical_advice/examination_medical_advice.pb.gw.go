@@ -33,7 +33,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_ExaminationMedicalAdviceService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client ExaminationMedicalAdviceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq examination_medical_advice.ExaminationMedicalAdviceList
+	var protoReq examination_medical_advice.CreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -50,7 +50,7 @@ func request_ExaminationMedicalAdviceService_CreateUpdate_0(ctx context.Context,
 }
 
 func local_request_ExaminationMedicalAdviceService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server ExaminationMedicalAdviceServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq examination_medical_advice.ExaminationMedicalAdviceList
+	var protoReq examination_medical_advice.CreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

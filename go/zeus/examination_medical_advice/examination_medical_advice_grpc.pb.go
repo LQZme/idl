@@ -25,7 +25,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExaminationMedicalAdviceServiceClient interface {
 	// 创建/更新
-	CreateUpdate(ctx context.Context, in *examination_medical_advice.ExaminationMedicalAdviceList, opts ...grpc.CallOption) (*examination_medical_advice.ExaminationMedicalAdviceList, error)
+	CreateUpdate(ctx context.Context, in *examination_medical_advice.CreateUpdateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateUpdateResponse, error)
 	// 删除
 	Delete(ctx context.Context, in *examination_medical_advice.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -38,8 +38,8 @@ func NewExaminationMedicalAdviceServiceClient(cc grpc.ClientConnInterface) Exami
 	return &examinationMedicalAdviceServiceClient{cc}
 }
 
-func (c *examinationMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *examination_medical_advice.ExaminationMedicalAdviceList, opts ...grpc.CallOption) (*examination_medical_advice.ExaminationMedicalAdviceList, error) {
-	out := new(examination_medical_advice.ExaminationMedicalAdviceList)
+func (c *examinationMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *examination_medical_advice.CreateUpdateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateUpdateResponse, error) {
+	out := new(examination_medical_advice.CreateUpdateResponse)
 	err := c.cc.Invoke(ctx, "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -61,7 +61,7 @@ func (c *examinationMedicalAdviceServiceClient) Delete(ctx context.Context, in *
 // for forward compatibility
 type ExaminationMedicalAdviceServiceServer interface {
 	// 创建/更新
-	CreateUpdate(context.Context, *examination_medical_advice.ExaminationMedicalAdviceList) (*examination_medical_advice.ExaminationMedicalAdviceList, error)
+	CreateUpdate(context.Context, *examination_medical_advice.CreateUpdateRequest) (*examination_medical_advice.CreateUpdateResponse, error)
 	// 删除
 	Delete(context.Context, *examination_medical_advice.DeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExaminationMedicalAdviceServiceServer()
@@ -71,7 +71,7 @@ type ExaminationMedicalAdviceServiceServer interface {
 type UnimplementedExaminationMedicalAdviceServiceServer struct {
 }
 
-func (UnimplementedExaminationMedicalAdviceServiceServer) CreateUpdate(context.Context, *examination_medical_advice.ExaminationMedicalAdviceList) (*examination_medical_advice.ExaminationMedicalAdviceList, error) {
+func (UnimplementedExaminationMedicalAdviceServiceServer) CreateUpdate(context.Context, *examination_medical_advice.CreateUpdateRequest) (*examination_medical_advice.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
 func (UnimplementedExaminationMedicalAdviceServiceServer) Delete(context.Context, *examination_medical_advice.DeleteRequest) (*emptypb.Empty, error) {
@@ -92,7 +92,7 @@ func RegisterExaminationMedicalAdviceServiceServer(s grpc.ServiceRegistrar, srv 
 }
 
 func _ExaminationMedicalAdviceService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(examination_medical_advice.ExaminationMedicalAdviceList)
+	in := new(examination_medical_advice.CreateUpdateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -104,7 +104,7 @@ func _ExaminationMedicalAdviceService_CreateUpdate_Handler(srv interface{}, ctx 
 		FullMethod: "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*examination_medical_advice.ExaminationMedicalAdviceList))
+		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*examination_medical_advice.CreateUpdateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
