@@ -1455,46 +1455,22 @@ public final class ExternalTreatmentPlanOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucketName = 1;</code>
-     * @return The bucketName.
-     */
-    java.lang.String getBucketName();
-    /**
-     * <code>string bucketName = 1;</code>
-     * @return The bytes for bucketName.
-     */
-    com.google.protobuf.ByteString
-        getBucketNameBytes();
-
-    /**
-     * <code>string objectName = 2;</code>
+     * <code>string objectName = 1;</code>
      * @return The objectName.
      */
     java.lang.String getObjectName();
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string objectName = 1;</code>
      * @return The bytes for objectName.
      */
     com.google.protobuf.ByteString
         getObjectNameBytes();
 
     /**
-     * <code>bytes body = 3;</code>
+     * <code>bytes body = 2;</code>
      * @return The body.
      */
     com.google.protobuf.ByteString getBody();
-
-    /**
-     * <code>string content_type = 4;</code>
-     * @return The contentType.
-     */
-    java.lang.String getContentType();
-    /**
-     * <code>string content_type = 4;</code>
-     * @return The bytes for contentType.
-     */
-    com.google.protobuf.ByteString
-        getContentTypeBytes();
   }
   /**
    * Protobuf type {@code zeus.external_treatment_plan.UploadImageParam}
@@ -1509,10 +1485,8 @@ public final class ExternalTreatmentPlanOuterClass {
       super(builder);
     }
     private UploadImageParam() {
-      bucketName_ = "";
       objectName_ = "";
       body_ = com.google.protobuf.ByteString.EMPTY;
-      contentType_ = "";
     }
 
     @java.lang.Override
@@ -1535,50 +1509,11 @@ public final class ExternalTreatmentPlanOuterClass {
               zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.Builder.class);
     }
 
-    public static final int BUCKETNAME_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object bucketName_ = "";
-    /**
-     * <code>string bucketName = 1;</code>
-     * @return The bucketName.
-     */
-    @java.lang.Override
-    public java.lang.String getBucketName() {
-      java.lang.Object ref = bucketName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        bucketName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string bucketName = 1;</code>
-     * @return The bytes for bucketName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getBucketNameBytes() {
-      java.lang.Object ref = bucketName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        bucketName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int OBJECTNAME_FIELD_NUMBER = 2;
+    public static final int OBJECTNAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object objectName_ = "";
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string objectName = 1;</code>
      * @return The objectName.
      */
     @java.lang.Override
@@ -1595,7 +1530,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string objectName = 1;</code>
      * @return The bytes for objectName.
      */
     @java.lang.Override
@@ -1613,54 +1548,15 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
 
-    public static final int BODY_FIELD_NUMBER = 3;
+    public static final int BODY_FIELD_NUMBER = 2;
     private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes body = 3;</code>
+     * <code>bytes body = 2;</code>
      * @return The body.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString getBody() {
       return body_;
-    }
-
-    public static final int CONTENT_TYPE_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object contentType_ = "";
-    /**
-     * <code>string content_type = 4;</code>
-     * @return The contentType.
-     */
-    @java.lang.Override
-    public java.lang.String getContentType() {
-      java.lang.Object ref = contentType_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        contentType_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string content_type = 4;</code>
-     * @return The bytes for contentType.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getContentTypeBytes() {
-      java.lang.Object ref = contentType_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        contentType_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1677,17 +1573,11 @@ public final class ExternalTreatmentPlanOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bucketName_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, objectName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, objectName_);
       }
       if (!body_.isEmpty()) {
-        output.writeBytes(3, body_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, contentType_);
+        output.writeBytes(2, body_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1698,18 +1588,12 @@ public final class ExternalTreatmentPlanOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bucketName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, bucketName_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(objectName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, objectName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, objectName_);
       }
       if (!body_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(3, body_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(contentType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, contentType_);
+          .computeBytesSize(2, body_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1726,14 +1610,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam other = (zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam) obj;
 
-      if (!getBucketName()
-          .equals(other.getBucketName())) return false;
       if (!getObjectName()
           .equals(other.getObjectName())) return false;
       if (!getBody()
           .equals(other.getBody())) return false;
-      if (!getContentType()
-          .equals(other.getContentType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1745,14 +1625,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getBucketName().hashCode();
       hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getObjectName().hashCode();
       hash = (37 * hash) + BODY_FIELD_NUMBER;
       hash = (53 * hash) + getBody().hashCode();
-      hash = (37 * hash) + CONTENT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getContentType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1884,10 +1760,8 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bucketName_ = "";
         objectName_ = "";
         body_ = com.google.protobuf.ByteString.EMPTY;
-        contentType_ = "";
         return this;
       }
 
@@ -1922,16 +1796,10 @@ public final class ExternalTreatmentPlanOuterClass {
       private void buildPartial0(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bucketName_ = bucketName_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.objectName_ = objectName_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.body_ = body_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.contentType_ = contentType_;
         }
       }
 
@@ -1979,23 +1847,13 @@ public final class ExternalTreatmentPlanOuterClass {
 
       public Builder mergeFrom(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam other) {
         if (other == zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.getDefaultInstance()) return this;
-        if (!other.getBucketName().isEmpty()) {
-          bucketName_ = other.bucketName_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
         if (!other.getObjectName().isEmpty()) {
           objectName_ = other.objectName_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (other.getBody() != com.google.protobuf.ByteString.EMPTY) {
           setBody(other.getBody());
-        }
-        if (!other.getContentType().isEmpty()) {
-          contentType_ = other.contentType_;
-          bitField0_ |= 0x00000008;
-          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2024,25 +1882,15 @@ public final class ExternalTreatmentPlanOuterClass {
                 done = true;
                 break;
               case 10: {
-                bucketName_ = input.readStringRequireUtf8();
+                objectName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                objectName_ = input.readStringRequireUtf8();
+                body_ = input.readBytes();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                body_ = input.readBytes();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
-              case 34: {
-                contentType_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2060,81 +1908,9 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object bucketName_ = "";
-      /**
-       * <code>string bucketName = 1;</code>
-       * @return The bucketName.
-       */
-      public java.lang.String getBucketName() {
-        java.lang.Object ref = bucketName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          bucketName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string bucketName = 1;</code>
-       * @return The bytes for bucketName.
-       */
-      public com.google.protobuf.ByteString
-          getBucketNameBytes() {
-        java.lang.Object ref = bucketName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          bucketName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string bucketName = 1;</code>
-       * @param value The bucketName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBucketName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        bucketName_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string bucketName = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBucketName() {
-        bucketName_ = getDefaultInstance().getBucketName();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string bucketName = 1;</code>
-       * @param value The bytes for bucketName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBucketNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        bucketName_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object objectName_ = "";
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string objectName = 1;</code>
        * @return The objectName.
        */
       public java.lang.String getObjectName() {
@@ -2150,7 +1926,7 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string objectName = 1;</code>
        * @return The bytes for objectName.
        */
       public com.google.protobuf.ByteString
@@ -2167,7 +1943,7 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string objectName = 1;</code>
        * @param value The objectName to set.
        * @return This builder for chaining.
        */
@@ -2175,22 +1951,22 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         objectName_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string objectName = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearObjectName() {
         objectName_ = getDefaultInstance().getObjectName();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string objectName = 1;</code>
        * @param value The bytes for objectName to set.
        * @return This builder for chaining.
        */
@@ -2199,14 +1975,14 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         objectName_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
       private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes body = 3;</code>
+       * <code>bytes body = 2;</code>
        * @return The body.
        */
       @java.lang.Override
@@ -2214,96 +1990,24 @@ public final class ExternalTreatmentPlanOuterClass {
         return body_;
       }
       /**
-       * <code>bytes body = 3;</code>
+       * <code>bytes body = 2;</code>
        * @param value The body to set.
        * @return This builder for chaining.
        */
       public Builder setBody(com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         body_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bytes body = 3;</code>
+       * <code>bytes body = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearBody() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         body_ = getDefaultInstance().getBody();
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object contentType_ = "";
-      /**
-       * <code>string content_type = 4;</code>
-       * @return The contentType.
-       */
-      public java.lang.String getContentType() {
-        java.lang.Object ref = contentType_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          contentType_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string content_type = 4;</code>
-       * @return The bytes for contentType.
-       */
-      public com.google.protobuf.ByteString
-          getContentTypeBytes() {
-        java.lang.Object ref = contentType_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          contentType_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string content_type = 4;</code>
-       * @param value The contentType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContentType(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        contentType_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string content_type = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearContentType() {
-        contentType_ = getDefaultInstance().getContentType();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string content_type = 4;</code>
-       * @param value The bytes for contentType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContentTypeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        contentType_ = value;
-        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2956,74 +2660,73 @@ public final class ExternalTreatmentPlanOuterClass {
       "t\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\021\n\tpl" +
       "an_code\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004type" +
       "\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\016\n\006status\030\007 \001(\003\022" +
-      "\026\n\016mechanism_code\030\t \001(\t\"^\n\020UploadImagePa" +
-      "ram\022\022\n\nbucketName\030\001 \001(\t\022\022\n\nobjectName\030\002 " +
-      "\001(\t\022\014\n\004body\030\003 \001(\014\022\024\n\014content_type\030\004 \001(\t\"" +
-      "\036\n\017UploadImageResp\022\013\n\003url\030\001 \001(\t2\206\013\n\034Exte" +
-      "rnalTreatmentPlanService\022\245\001\n\027CreateUpdat" +
-      "eMassagePlan\022,.apollo.external_treatment" +
-      "_plan.MassageTreat\032,.apollo.external_tre" +
-      "atment_plan.MassageTreat\".\202\323\344\223\002(\"#/v1/ex" +
-      "ternal_treatment_plan/massage:\001*\022\225\001\n\023Cre" +
-      "ateUpdatePotPlan\022(.apollo.external_treat" +
-      "ment_plan.PotTreat\032(.apollo.external_tre" +
-      "atment_plan.PotTreat\"*\202\323\344\223\002$\"\037/v1/extern" +
-      "al_treatment_plan/pot:\001*\022\265\001\n\033CreateUpdat" +
-      "eMoxibustionPlan\0220.apollo.external_treat" +
-      "ment_plan.MoxibustionTreat\0320.apollo.exte" +
-      "rnal_treatment_plan.MoxibustionTreat\"2\202\323" +
-      "\344\223\002,\"\'/v1/external_treatment_plan/moxibu" +
-      "stion:\001*\022\224\001\n\014CreateUpdate\022-.apollo.exter" +
-      "nal_treatment_plan.ExternalTreat\032-.apoll" +
-      "o.external_treatment_plan.ExternalTreat\"" +
-      "&\202\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022" +
-      "\220\001\n\003Get\022..apollo.external_treatment_plan" +
-      ".GetPlanRequest\032/.apollo.external_treatm" +
-      "ent_plan.GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/ex" +
-      "ternal_treatment_plan/{id}\022\243\001\n\tGetByCode" +
-      "\0224.apollo.external_treatment_plan.GetPla" +
-      "nByCodeRequest\032/.apollo.external_treatme" +
-      "nt_plan.GetPlanResponse\"/\202\323\344\223\002)\022\'/v1/ext" +
-      "ernal_treatment_plan/{plan_code}\022\216\001\n\004Lis" +
-      "t\022/.apollo.external_treatment_plan.ListP" +
-      "lanRequest\0320.apollo.external_treatment_p" +
-      "lan.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/extern" +
-      "al_treatment_plan\022\201\001\n\nDeletePlan\0221.apoll" +
-      "o.external_treatment_plan.DeletePlanRequ" +
-      "est\032\026.google.protobuf.Empty\"(\202\323\344\223\002\"* /v1" +
-      "/external_treatment_plan/{id}\022\210\001\n\014Change" +
-      "Status\0223.apollo.external_treatment_plan." +
-      "ChangeStatusRequest\032\026.google.protobuf.Em" +
-      "pty\"+\202\323\344\223\002%\032 /v1/external_treatment_plan" +
-      "/{id}:\001*2\311\005\n\"ExternalTreatmentAllocation" +
-      "Service\022\265\001\n\006Create\022;.apollo.external_tre" +
-      "atment_plan.CreatePlanAllocationRequest\032" +
-      ";.apollo.external_treatment_plan.CreateP" +
-      "lanAllocationRequest\"1\202\323\344\223\002+\"&/v1/extern" +
-      "al_treatment_plan_allocation:\001*\022\253\001\n\004List" +
-      "\0227.zeus.external_treatment_plan.ListPlan" +
-      "AllocationRequest\032:.apollo.external_trea" +
-      "tment_plan.ListPlanAllocationResponse\".\202" +
-      "\323\344\223\002(\022&/v1/external_treatment_plan_alloc" +
-      "ation\022\223\001\n\014ChangeStatus\0223.apollo.external" +
-      "_treatment_plan.ChangeStatusRequest\032\026.go" +
-      "ogle.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/externa" +
-      "l_treatment_plan_allocation/{id}:\001*\022\246\001\n\013" +
-      "UploadImage\022..zeus.external_treatment_pl" +
-      "an.UploadImageParam\032-.zeus.external_trea" +
-      "tment_plan.UploadImageResp\"8\202\323\344\223\0022\"-/v1/" +
-      "external_treatment_plan_allocation/uploa" +
-      "d:\001*2\223\002\n ExternalTreatmentExecPlanServic" +
-      "e\022v\n\013AddExecPlan\0225.apollo.external_treat" +
-      "ment_plan.ExternalTreatExecPlan\032\026.google" +
-      ".protobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1/exec_plan:\001" +
-      "*\022w\n\016RemoveExecPlan\0221.apollo.external_tr" +
-      "eatment_plan.DeletePlanRequest\032\026.google." +
-      "protobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/exec_plan/{i" +
-      "d}B\177\n\034zeus.external_treatment_planB\037Exte" +
-      "rnalTreatmentPlanOuterClassZ>gitlab.yzyg" +
-      "s.com/physician/idl/go/zeus/external_tre" +
-      "atment_planb\006proto3"
+      "\026\n\016mechanism_code\030\t \001(\t\"4\n\020UploadImagePa" +
+      "ram\022\022\n\nobjectName\030\001 \001(\t\022\014\n\004body\030\002 \001(\014\"\036\n" +
+      "\017UploadImageResp\022\013\n\003url\030\001 \001(\t2\206\013\n\034Extern" +
+      "alTreatmentPlanService\022\245\001\n\027CreateUpdateM" +
+      "assagePlan\022,.apollo.external_treatment_p" +
+      "lan.MassageTreat\032,.apollo.external_treat" +
+      "ment_plan.MassageTreat\".\202\323\344\223\002(\"#/v1/exte" +
+      "rnal_treatment_plan/massage:\001*\022\225\001\n\023Creat" +
+      "eUpdatePotPlan\022(.apollo.external_treatme" +
+      "nt_plan.PotTreat\032(.apollo.external_treat" +
+      "ment_plan.PotTreat\"*\202\323\344\223\002$\"\037/v1/external" +
+      "_treatment_plan/pot:\001*\022\265\001\n\033CreateUpdateM" +
+      "oxibustionPlan\0220.apollo.external_treatme" +
+      "nt_plan.MoxibustionTreat\0320.apollo.extern" +
+      "al_treatment_plan.MoxibustionTreat\"2\202\323\344\223" +
+      "\002,\"\'/v1/external_treatment_plan/moxibust" +
+      "ion:\001*\022\224\001\n\014CreateUpdate\022-.apollo.externa" +
+      "l_treatment_plan.ExternalTreat\032-.apollo." +
+      "external_treatment_plan.ExternalTreat\"&\202" +
+      "\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022\220\001" +
+      "\n\003Get\022..apollo.external_treatment_plan.G" +
+      "etPlanRequest\032/.apollo.external_treatmen" +
+      "t_plan.GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/exte" +
+      "rnal_treatment_plan/{id}\022\243\001\n\tGetByCode\0224" +
+      ".apollo.external_treatment_plan.GetPlanB" +
+      "yCodeRequest\032/.apollo.external_treatment" +
+      "_plan.GetPlanResponse\"/\202\323\344\223\002)\022\'/v1/exter" +
+      "nal_treatment_plan/{plan_code}\022\216\001\n\004List\022" +
+      "/.apollo.external_treatment_plan.ListPla" +
+      "nRequest\0320.apollo.external_treatment_pla" +
+      "n.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external" +
+      "_treatment_plan\022\201\001\n\nDeletePlan\0221.apollo." +
+      "external_treatment_plan.DeletePlanReques" +
+      "t\032\026.google.protobuf.Empty\"(\202\323\344\223\002\"* /v1/e" +
+      "xternal_treatment_plan/{id}\022\210\001\n\014ChangeSt" +
+      "atus\0223.apollo.external_treatment_plan.Ch" +
+      "angeStatusRequest\032\026.google.protobuf.Empt" +
+      "y\"+\202\323\344\223\002%\032 /v1/external_treatment_plan/{" +
+      "id}:\001*2\311\005\n\"ExternalTreatmentAllocationSe" +
+      "rvice\022\265\001\n\006Create\022;.apollo.external_treat" +
+      "ment_plan.CreatePlanAllocationRequest\032;." +
+      "apollo.external_treatment_plan.CreatePla" +
+      "nAllocationRequest\"1\202\323\344\223\002+\"&/v1/external" +
+      "_treatment_plan_allocation:\001*\022\253\001\n\004List\0227" +
+      ".zeus.external_treatment_plan.ListPlanAl" +
+      "locationRequest\032:.apollo.external_treatm" +
+      "ent_plan.ListPlanAllocationResponse\".\202\323\344" +
+      "\223\002(\022&/v1/external_treatment_plan_allocat" +
+      "ion\022\223\001\n\014ChangeStatus\0223.apollo.external_t" +
+      "reatment_plan.ChangeStatusRequest\032\026.goog" +
+      "le.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_" +
+      "treatment_plan_allocation/{id}:\001*\022\246\001\n\013Up" +
+      "loadImage\022..zeus.external_treatment_plan" +
+      ".UploadImageParam\032-.zeus.external_treatm" +
+      "ent_plan.UploadImageResp\"8\202\323\344\223\0022\"-/v1/ex" +
+      "ternal_treatment_plan_allocation/upload:" +
+      "\001*2\223\002\n ExternalTreatmentExecPlanService\022" +
+      "v\n\013AddExecPlan\0225.apollo.external_treatme" +
+      "nt_plan.ExternalTreatExecPlan\032\026.google.p" +
+      "rotobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1/exec_plan:\001*\022" +
+      "w\n\016RemoveExecPlan\0221.apollo.external_trea" +
+      "tment_plan.DeletePlanRequest\032\026.google.pr" +
+      "otobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/exec_plan/{id}" +
+      "B\177\n\034zeus.external_treatment_planB\037Extern" +
+      "alTreatmentPlanOuterClassZ>gitlab.yzygs." +
+      "com/physician/idl/go/zeus/external_treat" +
+      "ment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3043,7 +2746,7 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_zeus_external_treatment_plan_UploadImageParam_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_plan_UploadImageParam_descriptor,
-        new java.lang.String[] { "BucketName", "ObjectName", "Body", "ContentType", });
+        new java.lang.String[] { "ObjectName", "Body", });
     internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_external_treatment_plan_UploadImageResp_fieldAccessorTable = new

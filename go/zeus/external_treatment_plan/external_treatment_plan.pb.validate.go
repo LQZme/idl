@@ -175,13 +175,9 @@ func (m *UploadImageParam) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for BucketName
-
 	// no validation rules for ObjectName
 
 	// no validation rules for Body
-
-	// no validation rules for ContentType
 
 	if len(errors) > 0 {
 		return UploadImageParamMultiError(errors)

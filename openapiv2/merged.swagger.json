@@ -7962,12 +7962,6 @@
 					"format": "byte",
 					"type": "string"
 				},
-				"bucketName": {
-					"type": "string"
-				},
-				"content_type": {
-					"type": "string"
-				},
 				"objectName": {
 					"type": "string"
 				}
