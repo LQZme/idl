@@ -5,6 +5,8 @@ JAVA_OUT_DIR=java/src/main/java
 GO_OUT_DIR=go
 OPENAPI_V2_OUT_DIR=openapiv2
 
+rm -rf ${JAVA_OUT_DIR}/* ${GO_OUT_DIR}/*
+
 mkdir -p "${GO_OUT_DIR}"
 mkdir -p ./openapiv2
 
