@@ -6274,6 +6274,26 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
 
     /**
      * <pre>
+     * 材料编码
+     * </pre>
+     *
+     * <code>string code = 8;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 材料编码
+     * </pre>
+     *
+     * <code>string code = 8;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <pre>
      * 材料名称
      * </pre>
      *
@@ -6369,6 +6389,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       super(builder);
     }
     private ProjectMaterial() {
+      code_ = "";
       name_ = "";
       type_ = "";
       unit_ = "";
@@ -6418,6 +6439,53 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     @java.lang.Override
     public long getExternalTreatmentProjectId() {
       return externalTreatmentProjectId_;
+    }
+
+    public static final int CODE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 材料编码
+     * </pre>
+     *
+     * <code>string code = 8;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 材料编码
+     * </pre>
+     *
+     * <code>string code = 8;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int NAME_FIELD_NUMBER = 3;
@@ -6626,6 +6694,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, unit_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, code_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6660,6 +6731,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, unit_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, code_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6679,6 +6753,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           != other.getId()) return false;
       if (getExternalTreatmentProjectId()
           != other.getExternalTreatmentProjectId()) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
       if (!getType()
@@ -6706,6 +6782,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       hash = (37 * hash) + EXTERNAL_TREATMENT_PROJECT_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getExternalTreatmentProjectId());
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
@@ -6855,6 +6933,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         bitField0_ = 0;
         id_ = 0L;
         externalTreatmentProjectId_ = 0L;
+        code_ = "";
         name_ = "";
         type_ = "";
         dosage_ = 0L;
@@ -6900,18 +6979,21 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           result.externalTreatmentProjectId_ = externalTreatmentProjectId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.name_ = name_;
+          result.code_ = code_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.type_ = type_;
+          result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dosage_ = dosage_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.total_ = total_;
+          result.dosage_ = dosage_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.total_ = total_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.unit_ = unit_;
         }
       }
@@ -6966,14 +7048,19 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         if (other.getExternalTreatmentProjectId() != 0L) {
           setExternalTreatmentProjectId(other.getExternalTreatmentProjectId());
         }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getType().isEmpty()) {
           type_ = other.type_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (other.getDosage() != 0L) {
@@ -6984,7 +7071,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         }
         if (!other.getUnit().isEmpty()) {
           unit_ = other.unit_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -7025,29 +7112,34 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
               } // case 16
               case 26: {
                 name_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 26
               case 34: {
                 type_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
               case 40: {
                 dosage_ = input.readInt64();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 40
               case 48: {
                 total_ = input.readInt64();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 48
               case 58: {
                 unit_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 58
+              case 66: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7141,6 +7233,98 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         return this;
       }
 
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 材料编码
+       * </pre>
+       *
+       * <code>string code = 8;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 材料编码
+       * </pre>
+       *
+       * <code>string code = 8;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 材料编码
+       * </pre>
+       *
+       * <code>string code = 8;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 材料编码
+       * </pre>
+       *
+       * <code>string code = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 材料编码
+       * </pre>
+       *
+       * <code>string code = 8;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object name_ = "";
       /**
        * <pre>
@@ -7196,7 +7380,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         name_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -7210,7 +7394,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
        */
       public Builder clearName() {
         name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -7228,7 +7412,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         name_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -7288,7 +7472,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         type_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -7302,7 +7486,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
        */
       public Builder clearType() {
         type_ = getDefaultInstance().getType();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -7320,7 +7504,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         type_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -7350,7 +7534,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       public Builder setDosage(long value) {
 
         dosage_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -7363,7 +7547,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearDosage() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         dosage_ = 0L;
         onChanged();
         return this;
@@ -7394,7 +7578,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       public Builder setTotal(long value) {
 
         total_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -7407,7 +7591,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearTotal() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         total_ = 0L;
         onChanged();
         return this;
@@ -7468,7 +7652,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         unit_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -7482,7 +7666,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
        */
       public Builder clearUnit() {
         unit_ = getDefaultInstance().getUnit();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -7500,7 +7684,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         unit_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -8617,28 +8801,28 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "t\022\n\n\002id\030\001 \001(\003\022,\n$external_treatment_medi" +
       "cal_advice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022" +
       "\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency" +
-      "\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\"\215\001\n\017" +
+      "\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\"\233\001\n\017" +
       "ProjectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_" +
-      "treatment_project_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t" +
-      "\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030" +
-      "\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDeleteRequest\022\n\n\002" +
-      "id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical_record" +
-      "_id\030\001 \001(\0032\267\003\n%ExternalTreatmentMedicalAd" +
-      "viceService\022\240\001\n\014CreateUpdate\022N.apollo.ex" +
-      "ternal_treatment_medical_advice.External" +
-      "TreatmentMedicalAdviceDetail\032>.apollo.ex" +
-      "ternal_treatment_medical_advice.CreateUp" +
-      "dateResponse\"\000\022[\n\006Delete\0227.apollo.extern" +
-      "al_treatment_medical_advice.DeleteReques" +
-      "t\032\026.google.protobuf.Empty\"\000\022\215\001\n\003Get\0224.ap" +
-      "ollo.external_treatment_medical_advice.G" +
-      "etRequest\032N.apollo.external_treatment_me" +
-      "dical_advice.ExternalTreatmentMedicalAdv" +
-      "iceDetail\"\000B\240\001\n(apollo.external_treatmen" +
-      "t_medical_adviceB(ExternalTreatmentMedic" +
-      "alAdviceOuterClassZJgitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/external_treatment_" +
-      "medical_adviceb\006proto3"
+      "treatment_project_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t" +
+      "\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005" +
+      " \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDel" +
+      "eteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021" +
+      "medical_record_id\030\001 \001(\0032\267\003\n%ExternalTrea" +
+      "tmentMedicalAdviceService\022\240\001\n\014CreateUpda" +
+      "te\022N.apollo.external_treatment_medical_a" +
+      "dvice.ExternalTreatmentMedicalAdviceDeta" +
+      "il\032>.apollo.external_treatment_medical_a" +
+      "dvice.CreateUpdateResponse\"\000\022[\n\006Delete\0227" +
+      ".apollo.external_treatment_medical_advic" +
+      "e.DeleteRequest\032\026.google.protobuf.Empty\"" +
+      "\000\022\215\001\n\003Get\0224.apollo.external_treatment_me" +
+      "dical_advice.GetRequest\032N.apollo.externa" +
+      "l_treatment_medical_advice.ExternalTreat" +
+      "mentMedicalAdviceDetail\"\000B\240\001\n(apollo.ext" +
+      "ernal_treatment_medical_adviceB(External" +
+      "TreatmentMedicalAdviceOuterClassZJgitlab" +
+      ".yzygs.com/physician/idl/go/apollo/exter" +
+      "nal_treatment_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8680,7 +8864,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_descriptor,
-        new java.lang.String[] { "Id", "ExternalTreatmentProjectId", "Name", "Type", "Dosage", "Total", "Unit", });
+        new java.lang.String[] { "Id", "ExternalTreatmentProjectId", "Code", "Name", "Type", "Dosage", "Total", "Unit", });
     internal_static_apollo_external_treatment_medical_advice_DeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_external_treatment_medical_advice_DeleteRequest_fieldAccessorTable = new

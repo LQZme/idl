@@ -933,7 +933,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceList"
+							"$ref": "#/definitions/examination_medical_adviceCreateUpdateRequest"
 						}
 					}
 				],
@@ -941,7 +941,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceList"
+							"$ref": "#/definitions/examination_medical_adviceCreateUpdateResponse"
 						}
 					},
 					"default": {
@@ -6893,6 +6893,39 @@
 			},
 			"type": "object"
 		},
+		"examination_medical_adviceCreateUpdateRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"examination_medical_adviceCreateUpdateResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
 				"create_time": {
@@ -6975,6 +7008,22 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"examination_medical_adviceGetResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -7557,6 +7606,10 @@
 		},
 		"external_treatment_medical_adviceProjectMaterial": {
 			"properties": {
+				"code": {
+					"title": "材料编码",
+					"type": "string"
+				},
 				"dosage": {
 					"format": "int64",
 					"title": "用量",
@@ -17393,12 +17446,8 @@
 		"medical_recordGetMedicalRecordResponse": {
 			"properties": {
 				"examinations": {
-					"items": {
-						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
-						"type": "object"
-					},
-					"title": "检查项目列表",
-					"type": "array"
+					"$ref": "#/definitions/examination_medical_adviceGetResponse",
+					"title": "检查项目列表"
 				},
 				"external_treatment_medical_advice": {
 					"$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",

@@ -290,38 +290,33 @@ func (m *GetMedicalRecordResponse) validate(all bool) error {
 		}
 	}
 
-	for idx, item := range m.GetExaminations() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetMedicalRecordResponseValidationError{
-						field:  fmt.Sprintf("Examinations[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetMedicalRecordResponseValidationError{
-						field:  fmt.Sprintf("Examinations[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetMedicalRecordResponseValidationError{
-					field:  fmt.Sprintf("Examinations[%v]", idx),
+	if all {
+		switch v := interface{}(m.GetExaminations()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetMedicalRecordResponseValidationError{
+					field:  "Examinations",
 					reason: "embedded message failed validation",
 					cause:  err,
-				}
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetMedicalRecordResponseValidationError{
+					field:  "Examinations",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
 			}
 		}
-
+	} else if v, ok := interface{}(m.GetExaminations()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetMedicalRecordResponseValidationError{
+				field:  "Examinations",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
 	}
 
 	if len(errors) > 0 {
