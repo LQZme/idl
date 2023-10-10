@@ -31,10 +31,23 @@ service ExternalTreatmentPlanService {
       body: "*"
     };
   };
+  // 创建/更新自定义/30病30症方案
+  rpc CreateUpdate(apollo.external_treatment_plan.ExternalTreat) returns(apollo.external_treatment_plan.ExternalTreat) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan"
+      body: "*"
+    };
+  };
   // 获取方案详情
   rpc Get(apollo.external_treatment_plan.GetPlanRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_plan/{id}"
+    };
+  };
+  // 根据方案编码获取方案详情
+  rpc GetByCode(apollo.external_treatment_plan.GetPlanByCodeRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/{plan_code}"
     };
   };
   // 获取方案列表

@@ -14,8 +14,12 @@ service ExternalTreatmentPlanService {
   rpc CreateUpdatePotPlan(PotTreat) returns(PotTreat) {};
   // 创建/更新灸外治方案
   rpc CreateUpdateMoxibustionPlan(MoxibustionTreat) returns(MoxibustionTreat) {};
+  // 创建/更新自定义/30病30症方案
+  rpc CreateUpdate(ExternalTreat) returns(ExternalTreat) {};
   // 获取方案详情
   rpc Get(GetPlanRequest) returns(GetPlanResponse) {};
+  // 根据方案编码获取方案详情
+  rpc GetByCode(GetPlanByCodeRequest) returns(GetPlanResponse) {};
   // 获取方案列表
   rpc List(ListPlanRequest) returns(ListPlanResponse) {};
   // 删除外治方案
@@ -217,4 +221,8 @@ message ExternalTreatExecPlan {
   string create_time = 8;
   int64 frequency = 9;
   string his_code = 10;
+}
+
+message GetPlanByCodeRequest {
+  string plan_code = 1; // 项目编码
 }
