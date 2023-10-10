@@ -11060,7 +11060,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
+     * <code>string syndromeStatus = 3;</code>
      * @return The syndromeStatus.
      */
     java.lang.String getSyndromeStatus();
@@ -11069,7 +11069,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
+     * <code>string syndromeStatus = 3;</code>
      * @return The bytes for syndromeStatus.
      */
     com.google.protobuf.ByteString
@@ -11446,7 +11446,7 @@ public final class AlgoRecord {
       return syndrome_.get(index);
     }
 
-    public static final int SYNDROME_STATUS_FIELD_NUMBER = 3;
+    public static final int SYNDROMESTATUS_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object syndromeStatus_ = "";
     /**
@@ -11454,7 +11454,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
+     * <code>string syndromeStatus = 3;</code>
      * @return The syndromeStatus.
      */
     @java.lang.Override
@@ -11475,7 +11475,7 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
+     * <code>string syndromeStatus = 3;</code>
      * @return The bytes for syndromeStatus.
      */
     @java.lang.Override
@@ -11936,7 +11936,7 @@ public final class AlgoRecord {
         hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
         hash = (53 * hash) + getSyndromeList().hashCode();
       }
-      hash = (37 * hash) + SYNDROME_STATUS_FIELD_NUMBER;
+      hash = (37 * hash) + SYNDROMESTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getSyndromeStatus().hashCode();
       hash = (37 * hash) + YIN_YANG_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getYinYangStatus().hashCode();
@@ -13216,7 +13216,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
+       * <code>string syndromeStatus = 3;</code>
        * @return The syndromeStatus.
        */
       public java.lang.String getSyndromeStatus() {
@@ -13236,7 +13236,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
+       * <code>string syndromeStatus = 3;</code>
        * @return The bytes for syndromeStatus.
        */
       public com.google.protobuf.ByteString
@@ -13257,7 +13257,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
+       * <code>string syndromeStatus = 3;</code>
        * @param value The syndromeStatus to set.
        * @return This builder for chaining.
        */
@@ -13274,7 +13274,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
+       * <code>string syndromeStatus = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSyndromeStatus() {
@@ -13288,7 +13288,7 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
+       * <code>string syndromeStatus = 3;</code>
        * @param value The bytes for syndromeStatus to set.
        * @return This builder for chaining.
        */
@@ -15614,19 +15614,19 @@ public final class AlgoRecord {
         getNameBytes();
 
     /**
-     * <code>string GB_code = 2;</code>
+     * <code>string GBCode = 2;</code>
      * @return The gBCode.
      */
     java.lang.String getGBCode();
     /**
-     * <code>string GB_code = 2;</code>
+     * <code>string GBCode = 2;</code>
      * @return The bytes for gBCode.
      */
     com.google.protobuf.ByteString
         getGBCodeBytes();
 
     /**
-     * <code>double severity_score = 3;</code>
+     * <code>double severityScore = 3;</code>
      * @return The severityScore.
      */
     double getSeverityScore();
@@ -15732,11 +15732,11 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int GB_CODE_FIELD_NUMBER = 2;
+    public static final int GBCODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gBCode_ = "";
     /**
-     * <code>string GB_code = 2;</code>
+     * <code>string GBCode = 2;</code>
      * @return The gBCode.
      */
     @java.lang.Override
@@ -15753,7 +15753,7 @@ public final class AlgoRecord {
       }
     }
     /**
-     * <code>string GB_code = 2;</code>
+     * <code>string GBCode = 2;</code>
      * @return The bytes for gBCode.
      */
     @java.lang.Override
@@ -15771,10 +15771,10 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int SEVERITY_SCORE_FIELD_NUMBER = 3;
+    public static final int SEVERITYSCORE_FIELD_NUMBER = 3;
     private double severityScore_ = 0D;
     /**
-     * <code>double severity_score = 3;</code>
+     * <code>double severityScore = 3;</code>
      * @return The severityScore.
      */
     @java.lang.Override
@@ -15909,9 +15909,9 @@ public final class AlgoRecord {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
+      hash = (37 * hash) + GBCODE_FIELD_NUMBER;
       hash = (53 * hash) + getGBCode().hashCode();
-      hash = (37 * hash) + SEVERITY_SCORE_FIELD_NUMBER;
+      hash = (37 * hash) + SEVERITYSCORE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getSeverityScore()));
       if (getContentCount() > 0) {
@@ -16344,7 +16344,7 @@ public final class AlgoRecord {
 
       private java.lang.Object gBCode_ = "";
       /**
-       * <code>string GB_code = 2;</code>
+       * <code>string GBCode = 2;</code>
        * @return The gBCode.
        */
       public java.lang.String getGBCode() {
@@ -16360,7 +16360,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string GB_code = 2;</code>
+       * <code>string GBCode = 2;</code>
        * @return The bytes for gBCode.
        */
       public com.google.protobuf.ByteString
@@ -16377,7 +16377,7 @@ public final class AlgoRecord {
         }
       }
       /**
-       * <code>string GB_code = 2;</code>
+       * <code>string GBCode = 2;</code>
        * @param value The gBCode to set.
        * @return This builder for chaining.
        */
@@ -16390,7 +16390,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string GB_code = 2;</code>
+       * <code>string GBCode = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBCode() {
@@ -16400,7 +16400,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>string GB_code = 2;</code>
+       * <code>string GBCode = 2;</code>
        * @param value The bytes for gBCode to set.
        * @return This builder for chaining.
        */
@@ -16416,7 +16416,7 @@ public final class AlgoRecord {
 
       private double severityScore_ ;
       /**
-       * <code>double severity_score = 3;</code>
+       * <code>double severityScore = 3;</code>
        * @return The severityScore.
        */
       @java.lang.Override
@@ -16424,7 +16424,7 @@ public final class AlgoRecord {
         return severityScore_;
       }
       /**
-       * <code>double severity_score = 3;</code>
+       * <code>double severityScore = 3;</code>
        * @param value The severityScore to set.
        * @return This builder for chaining.
        */
@@ -16436,7 +16436,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>double severity_score = 3;</code>
+       * <code>double severityScore = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSeverityScore() {
@@ -27162,69 +27162,69 @@ public final class AlgoRecord {
       "AlgoRecordData\"|\n\016AlgoRecordData\022\022\n\nrequ" +
       "est_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_v" +
       "ersion\030\003 \001(\t\022.\n\006result\030\004 \001(\0132\036.data.medi" +
-      "cal.AlgoRecordResult\"\356\002\n\020AlgoRecordResul" +
+      "cal.AlgoRecordResult\"\355\002\n\020AlgoRecordResul" +
       "t\0220\n\014constitution\030\001 \003(\0132\032.data.medical.C" +
       "onstitution\022(\n\010syndrome\030\002 \003(\0132\026.data.med" +
-      "ical.Syndrome\022\027\n\017syndrome_status\030\003 \001(\t\022\027" +
-      "\n\017yin_yang_status\030\004 \001(\t\022\024\n\014status_score\030" +
-      "\005 \001(\001\022\'\n\010hb_temps\030\006 \003(\0132\025.data.medical.H" +
-      "bTemps\022+\n\nmask_array\030\007 \003(\0132\027.data.medica" +
-      "l.MaskArray\022-\n\013point_array\030\010 \003(\0132\030.data." +
-      "medical.PointArray\0221\n\rjingluo_array\030\t \003(" +
-      "\0132\032.data.medical.JingluoArray\"<\n\014Constit" +
-      "ution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005" +
-      "score\030\003 \001(\t\"q\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017\n" +
-      "\007GB_code\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022." +
-      "\n\007content\030\004 \003(\0132\035.data.medical.SyndromeC" +
-      "ontent\"o\n\017SyndromeContent\022\020\n\010img_type\030\001 " +
-      "\001(\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\013" +
-      "2%.data.medical.SyndromeContentLocation\"" +
-      "j\n\027SyndromeContentLocation\022\024\n\014region_lab" +
-      "el\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_" +
-      "location\030\003 \001(\t\022\013\n\003res\030\004 \001(\t\"@\n\007HbTemps\022\014" +
-      "\n\004name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medica" +
-      "l.HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(" +
-      "\t\022\013\n\003min\030\002 \001(\t\022\013\n\003avg\030\003 \001(\t\022\r\n\005delta\030\004 \001" +
-      "(\t\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmas" +
-      "k_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007region" +
-      "s\030\004 \003(\0132\036.data.medical.MaskArrayRegions\"" +
-      "\202\001\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001" +
-      "(\t\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\t\022\013\n\003m" +
-      "in\030\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022\016\n\006deltat\030\006 \001(\t\022\r\n" +
-      "\005ratio\030\007 \001(\t\"N\n\nPointArray\022\020\n\010img_type\030\001" +
-      " \001(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.Poin" +
-      "tArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004nam" +
-      "e\030\001 \001(\t\022\020\n\010location\030\002 \001(\t\022\014\n\004temp\030\003 \001(\t\022" +
-      "\016\n\006deltat\030\004 \001(\t\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030" +
-      "\006 \001(\t\022\021\n\tdeviation\030\007 \001(\t\022\022\n\ndifference\030\010" +
-      " \001(\t\022\033\n\023current_temperature\030\t \001(\t\"\216\001\n\014Ji" +
-      "ngluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026" +
-      "\n\016jingluo_status\030\003 \001(\t\022\031\n\021jingluo_deviat" +
-      "ion\030\004 \001(\t\022\025\n\rcircle_status\030\005 \001(\t\022\030\n\020circ" +
-      "le_deviation\030\006 \001(\t2\315\006\n\021AlgoRecordService" +
-      "\022s\n\016GetTAlgoRecord\022#.data.medical.GetTAl" +
-      "goRecordRequest\032\031.data.medical.TAlgoReco" +
-      "rd\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001" +
-      "\n\021CreateTAlgoRecord\022&.data.medical.Creat" +
-      "eTAlgoRecordRequest\032\'.data.medical.Creat" +
-      "eTAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/r" +
-      "ecord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.me" +
-      "dical.UpdateTAlgoRecordRequest\032\'.data.me" +
-      "dical.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032" +
-      "\017/v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecord" +
-      "Info\022%.data.medical.QueryTAlgoRecordRequ" +
-      "est\032$.data.medical.ListAlgoRecordRespons" +
-      "e\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030R" +
-      "eceiveFaceV2TAlgoRecord\022\'.data.medical.R" +
-      "eceiveTAlgoRecordRequest\032(.data.medical." +
-      "ReceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/" +
-      "algo/record/receive/face/v2:\001*\022\231\001\n\030Recei" +
-      "veBodyV2TAlgoRecord\022\'.data.medical.Recei" +
-      "veTAlgoRecordRequest\032(.data.medical.Rece" +
-      "iveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo" +
-      "/record/receive/body/v2:\001*BB\n\014data.medic" +
-      "alB\nAlgoRecordZ&gitlab.yzygs.com/physici" +
-      "an/idl/go/datab\006proto3"
+      "ical.Syndrome\022\026\n\016syndromeStatus\030\003 \001(\t\022\027\n" +
+      "\017yin_yang_status\030\004 \001(\t\022\024\n\014status_score\030\005" +
+      " \001(\001\022\'\n\010hb_temps\030\006 \003(\0132\025.data.medical.Hb" +
+      "Temps\022+\n\nmask_array\030\007 \003(\0132\027.data.medical" +
+      ".MaskArray\022-\n\013point_array\030\010 \003(\0132\030.data.m" +
+      "edical.PointArray\0221\n\rjingluo_array\030\t \003(\013" +
+      "2\032.data.medical.JingluoArray\"<\n\014Constitu" +
+      "tion\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005s" +
+      "core\030\003 \001(\t\"o\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\016\n\006" +
+      "GBCode\030\002 \001(\t\022\025\n\rseverityScore\030\003 \001(\001\022.\n\007c" +
+      "ontent\030\004 \003(\0132\035.data.medical.SyndromeCont" +
+      "ent\"o\n\017SyndromeContent\022\020\n\010img_type\030\001 \001(\t" +
+      "\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\0132%." +
+      "data.medical.SyndromeContentLocation\"j\n\027" +
+      "SyndromeContentLocation\022\024\n\014region_label\030" +
+      "\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_loc" +
+      "ation\030\003 \001(\t\022\013\n\003res\030\004 \001(\t\"@\n\007HbTemps\022\014\n\004n" +
+      "ame\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medical.H" +
+      "bTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\t\022\013" +
+      "\n\003min\030\002 \001(\t\022\013\n\003avg\030\003 \001(\t\022\r\n\005delta\030\004 \001(\t\"" +
+      "s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_c" +
+      "ode\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regions\030\004" +
+      " \003(\0132\036.data.medical.MaskArrayRegions\"\202\001\n" +
+      "\020MaskArrayRegions\022\024\n\014label_number\030\001 \001(\t\022" +
+      "\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\t\022\013\n\003min\030" +
+      "\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022\016\n\006deltat\030\006 \001(\t\022\r\n\005ra" +
+      "tio\030\007 \001(\t\"N\n\nPointArray\022\020\n\010img_type\030\001 \001(" +
+      "\t\022.\n\006points\030\002 \003(\0132\036.data.medical.PointAr" +
+      "rayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004name\030\001" +
+      " \001(\t\022\020\n\010location\030\002 \001(\t\022\014\n\004temp\030\003 \001(\t\022\016\n\006" +
+      "deltat\030\004 \001(\t\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006 \001" +
+      "(\t\022\021\n\tdeviation\030\007 \001(\t\022\022\n\ndifference\030\010 \001(" +
+      "\t\022\033\n\023current_temperature\030\t \001(\t\"\216\001\n\014Jingl" +
+      "uoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016j" +
+      "ingluo_status\030\003 \001(\t\022\031\n\021jingluo_deviation" +
+      "\030\004 \001(\t\022\025\n\rcircle_status\030\005 \001(\t\022\030\n\020circle_" +
+      "deviation\030\006 \001(\t2\315\006\n\021AlgoRecordService\022s\n" +
+      "\016GetTAlgoRecord\022#.data.medical.GetTAlgoR" +
+      "ecordRequest\032\031.data.medical.TAlgoRecord\"" +
+      "!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001\n\021C" +
+      "reateTAlgoRecord\022&.data.medical.CreateTA" +
+      "lgoRecordRequest\032\'.data.medical.CreateTA" +
+      "lgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/reco" +
+      "rd:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.medic" +
+      "al.UpdateTAlgoRecordRequest\032\'.data.medic" +
+      "al.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v" +
+      "1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordInf" +
+      "o\022%.data.medical.QueryTAlgoRecordRequest" +
+      "\032$.data.medical.ListAlgoRecordResponse\"\037" +
+      "\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030Rece" +
+      "iveFaceV2TAlgoRecord\022\'.data.medical.Rece" +
+      "iveTAlgoRecordRequest\032(.data.medical.Rec" +
+      "eiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/alg" +
+      "o/record/receive/face/v2:\001*\022\231\001\n\030ReceiveB" +
+      "odyV2TAlgoRecord\022\'.data.medical.ReceiveT" +
+      "AlgoRecordRequest\032(.data.medical.Receive" +
+      "TAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/re" +
+      "cord/receive/body/v2:\001*BB\n\014data.medicalB" +
+      "\nAlgoRecordZ&gitlab.yzygs.com/physician/" +
+      "idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
