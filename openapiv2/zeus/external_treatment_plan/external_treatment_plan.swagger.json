@@ -1104,7 +1104,7 @@
     "external_treatment_planUploadImageParam": {
       "type": "object",
       "properties": {
-        "objectName": {
+        "object_name": {
           "type": "string"
         },
         "body": {
