@@ -171,6 +171,37 @@
         "tags": [
           "ExternalTreatmentPlanService"
         ]
+      },
+      "post": {
+        "summary": "创建/更新自定义/30病30症方案",
+        "operationId": "ExternalTreatmentPlanService_CreateUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreat"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreat"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentPlanService"
+        ]
       }
     },
     "/v1/external_treatment_plan/massage": {
@@ -374,6 +405,38 @@
                 }
               }
             }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_plan/{plan_code}": {
+      "get": {
+        "summary": "根据方案编码获取方案详情",
+        "operationId": "ExternalTreatmentPlanService_GetByCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planGetPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "plan_code",
+            "description": "项目编码",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [

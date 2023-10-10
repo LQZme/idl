@@ -10,7 +10,7 @@ import "apollo/occupation/occupation.proto";
 import "google/api/annotations.proto";
 
 
-service occupationService {
+service OccupationService {
   // 获取列表
   rpc List(google.protobuf.Empty) returns(apollo.occupation.ListResponse) {
     option (google.api.http) = {

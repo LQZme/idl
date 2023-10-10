@@ -34,7 +34,7 @@ var file_zeus_occupation_occupation_proto_rawDesc = []byte{
 	0x69, 0x6f, 0x6e, 0x2f, 0x6f, 0x63, 0x63, 0x75, 0x70, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x70,
 	0x72, 0x6f, 0x74, 0x6f, 0x1a, 0x1c, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2f, 0x61, 0x70, 0x69,
 	0x2f, 0x61, 0x6e, 0x6e, 0x6f, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x73, 0x2e, 0x70, 0x72, 0x6f,
-	0x74, 0x6f, 0x32, 0x93, 0x03, 0x0a, 0x11, 0x6f, 0x63, 0x63, 0x75, 0x70, 0x61, 0x74, 0x69, 0x6f,
+	0x74, 0x6f, 0x32, 0x93, 0x03, 0x0a, 0x11, 0x4f, 0x63, 0x63, 0x75, 0x70, 0x61, 0x74, 0x69, 0x6f,
 	0x6e, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x57, 0x0a, 0x04, 0x4c, 0x69, 0x73, 0x74,
 	0x12, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62,
 	0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x1a, 0x1f, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c,
@@ -75,14 +75,14 @@ var file_zeus_occupation_occupation_proto_goTypes = []interface{}{
 	(*occupation.ListResponse)(nil),  // 3: apollo.occupation.ListResponse
 }
 var file_zeus_occupation_occupation_proto_depIdxs = []int32{
-	0, // 0: zeus.occupation.occupationService.List:input_type -> google.protobuf.Empty
-	1, // 1: zeus.occupation.occupationService.Create:input_type -> apollo.occupation.Occupation
-	1, // 2: zeus.occupation.occupationService.Update:input_type -> apollo.occupation.Occupation
-	2, // 3: zeus.occupation.occupationService.Delete:input_type -> apollo.occupation.DeleteRequest
-	3, // 4: zeus.occupation.occupationService.List:output_type -> apollo.occupation.ListResponse
-	1, // 5: zeus.occupation.occupationService.Create:output_type -> apollo.occupation.Occupation
-	1, // 6: zeus.occupation.occupationService.Update:output_type -> apollo.occupation.Occupation
-	0, // 7: zeus.occupation.occupationService.Delete:output_type -> google.protobuf.Empty
+	0, // 0: zeus.occupation.OccupationService.List:input_type -> google.protobuf.Empty
+	1, // 1: zeus.occupation.OccupationService.Create:input_type -> apollo.occupation.Occupation
+	1, // 2: zeus.occupation.OccupationService.Update:input_type -> apollo.occupation.Occupation
+	2, // 3: zeus.occupation.OccupationService.Delete:input_type -> apollo.occupation.DeleteRequest
+	3, // 4: zeus.occupation.OccupationService.List:output_type -> apollo.occupation.ListResponse
+	1, // 5: zeus.occupation.OccupationService.Create:output_type -> apollo.occupation.Occupation
+	1, // 6: zeus.occupation.OccupationService.Update:output_type -> apollo.occupation.Occupation
+	0, // 7: zeus.occupation.OccupationService.Delete:output_type -> google.protobuf.Empty
 	4, // [4:8] is the sub-list for method output_type
 	0, // [0:4] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name

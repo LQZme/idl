@@ -30,6 +30,8 @@ type GlobalExternalTreatmentPlanServiceClient interface {
 	CreateUpdatePotPlan(ctx context.Context, in *external_treatment_plan.PotTreat, opts ...grpc.CallOption) (*external_treatment_plan.PotTreat, error)
 	// 创建/更新灸外治方案
 	CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error)
+	// 创建/更新自定义/30病30症方案
+	CreateUpdate(ctx context.Context, in *external_treatment_plan.ExternalTreat, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreat, error)
 	// 获取方案详情
 	Get(ctx context.Context, in *external_treatment_plan.GetPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error)
 	// 获取方案列表
@@ -69,6 +71,15 @@ func (c *globalExternalTreatmentPlanServiceClient) CreateUpdatePotPlan(ctx conte
 func (c *globalExternalTreatmentPlanServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error) {
 	out := new(external_treatment_plan.MoxibustionTreat)
 	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *globalExternalTreatmentPlanServiceClient) CreateUpdate(ctx context.Context, in *external_treatment_plan.ExternalTreat, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreat, error) {
+	out := new(external_treatment_plan.ExternalTreat)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -121,6 +132,8 @@ type GlobalExternalTreatmentPlanServiceServer interface {
 	CreateUpdatePotPlan(context.Context, *external_treatment_plan.PotTreat) (*external_treatment_plan.PotTreat, error)
 	// 创建/更新灸外治方案
 	CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error)
+	// 创建/更新自定义/30病30症方案
+	CreateUpdate(context.Context, *external_treatment_plan.ExternalTreat) (*external_treatment_plan.ExternalTreat, error)
 	// 获取方案详情
 	Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error)
 	// 获取方案列表
@@ -144,6 +157,9 @@ func (UnimplementedGlobalExternalTreatmentPlanServiceServer) CreateUpdatePotPlan
 }
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMoxibustionPlan not implemented")
+}
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) CreateUpdate(context.Context, *external_treatment_plan.ExternalTreat) (*external_treatment_plan.ExternalTreat, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
@@ -221,6 +237,24 @@ func _GlobalExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler(srv
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(GlobalExternalTreatmentPlanServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*external_treatment_plan.MoxibustionTreat))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _GlobalExternalTreatmentPlanService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_plan.ExternalTreat)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(GlobalExternalTreatmentPlanServiceServer).CreateUpdate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/CreateUpdate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(GlobalExternalTreatmentPlanServiceServer).CreateUpdate(ctx, req.(*external_treatment_plan.ExternalTreat))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -315,6 +349,10 @@ var GlobalExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateUpdateMoxibustionPlan",
 			Handler:    _GlobalExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler,
+		},
+		{
+			MethodName: "CreateUpdate",
+			Handler:    _GlobalExternalTreatmentPlanService_CreateUpdate_Handler,
 		},
 		{
 			MethodName: "Get",

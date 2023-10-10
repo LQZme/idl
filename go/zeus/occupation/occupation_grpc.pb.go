@@ -44,7 +44,7 @@ func NewOccupationServiceClient(cc grpc.ClientConnInterface) OccupationServiceCl
 
 func (c *occupationServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*occupation.ListResponse, error) {
 	out := new(occupation.ListResponse)
-	err := c.cc.Invoke(ctx, "/zeus.occupation.occupationService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.occupation.OccupationService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -53,7 +53,7 @@ func (c *occupationServiceClient) List(ctx context.Context, in *emptypb.Empty, o
 
 func (c *occupationServiceClient) Create(ctx context.Context, in *occupation.Occupation, opts ...grpc.CallOption) (*occupation.Occupation, error) {
 	out := new(occupation.Occupation)
-	err := c.cc.Invoke(ctx, "/zeus.occupation.occupationService/Create", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.occupation.OccupationService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -62,7 +62,7 @@ func (c *occupationServiceClient) Create(ctx context.Context, in *occupation.Occ
 
 func (c *occupationServiceClient) Update(ctx context.Context, in *occupation.Occupation, opts ...grpc.CallOption) (*occupation.Occupation, error) {
 	out := new(occupation.Occupation)
-	err := c.cc.Invoke(ctx, "/zeus.occupation.occupationService/Update", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.occupation.OccupationService/Update", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -71,7 +71,7 @@ func (c *occupationServiceClient) Update(ctx context.Context, in *occupation.Occ
 
 func (c *occupationServiceClient) Delete(ctx context.Context, in *occupation.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.occupation.occupationService/Delete", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus.occupation.OccupationService/Delete", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -132,7 +132,7 @@ func _OccupationService_List_Handler(srv interface{}, ctx context.Context, dec f
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.occupation.occupationService/List",
+		FullMethod: "/zeus.occupation.OccupationService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OccupationServiceServer).List(ctx, req.(*emptypb.Empty))
@@ -150,7 +150,7 @@ func _OccupationService_Create_Handler(srv interface{}, ctx context.Context, dec
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.occupation.occupationService/Create",
+		FullMethod: "/zeus.occupation.OccupationService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OccupationServiceServer).Create(ctx, req.(*occupation.Occupation))
@@ -168,7 +168,7 @@ func _OccupationService_Update_Handler(srv interface{}, ctx context.Context, dec
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.occupation.occupationService/Update",
+		FullMethod: "/zeus.occupation.OccupationService/Update",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OccupationServiceServer).Update(ctx, req.(*occupation.Occupation))
@@ -186,7 +186,7 @@ func _OccupationService_Delete_Handler(srv interface{}, ctx context.Context, dec
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.occupation.occupationService/Delete",
+		FullMethod: "/zeus.occupation.OccupationService/Delete",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OccupationServiceServer).Delete(ctx, req.(*occupation.DeleteRequest))
@@ -198,7 +198,7 @@ func _OccupationService_Delete_Handler(srv interface{}, ctx context.Context, dec
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var OccupationService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "zeus.occupation.occupationService",
+	ServiceName: "zeus.occupation.OccupationService",
 	HandlerType: (*OccupationServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{

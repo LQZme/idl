@@ -18098,6 +18098,46 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
      */
     apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.AcupointOrBuilder getAcupointsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 40;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 41;</code>
+     * @return The age.
+     */
+    long getAge();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 42;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 42;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_execution_plan.GetExecRecordResponse}
@@ -18136,6 +18176,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       remark_ = "";
       therapeuticMethod_ = "";
       acupoints_ = java.util.Collections.emptyList();
+      phone_ = "";
     }
 
     @java.lang.Override
@@ -19371,6 +19412,83 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       return acupoints_.get(index);
     }
 
+    public static final int GENDER_FIELD_NUMBER = 40;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     * 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 40;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int AGE_FIELD_NUMBER = 41;
+    private long age_ = 0L;
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 41;</code>
+     * @return The age.
+     */
+    @java.lang.Override
+    public long getAge() {
+      return age_;
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 42;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 42;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 42;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -19471,6 +19589,15 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       for (int i = 0; i < acupoints_.size(); i++) {
         output.writeMessage(39, acupoints_.get(i));
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(40, gender_);
+      }
+      if (age_ != 0L) {
+        output.writeInt64(41, age_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 42, phone_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -19574,6 +19701,17 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(39, acupoints_.get(i));
       }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(40, gender_);
+      }
+      if (age_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(41, age_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, phone_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -19647,6 +19785,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           .equals(other.getTherapeuticMethod())) return false;
       if (!getAcupointsList()
           .equals(other.getAcupointsList())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (getAge()
+          != other.getAge()) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -19723,6 +19867,14 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         hash = (37 * hash) + ACUPOINTS_FIELD_NUMBER;
         hash = (53 * hash) + getAcupointsList().hashCode();
       }
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAge());
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -19889,6 +20041,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           acupointsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x10000000);
+        gender_ = 0L;
+        age_ = 0L;
+        phone_ = "";
         return this;
       }
 
@@ -20018,6 +20173,15 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
           result.therapeuticMethod_ = therapeuticMethod_;
+        }
+        if (((from_bitField0_ & 0x20000000) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x40000000) != 0)) {
+          result.age_ = age_;
+        }
+        if (((from_bitField0_ & 0x80000000) != 0)) {
+          result.phone_ = phone_;
         }
       }
 
@@ -20221,6 +20385,17 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
             }
           }
         }
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (other.getAge() != 0L) {
+          setAge(other.getAge());
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x80000000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -20400,6 +20575,21 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 }
                 break;
               } // case 314
+              case 320: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x20000000;
+                break;
+              } // case 320
+              case 328: {
+                age_ = input.readInt64();
+                bitField0_ |= 0x40000000;
+                break;
+              } // case 328
+              case 338: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x80000000;
+                break;
+              } // case 338
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -23052,6 +23242,186 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         }
         return acupointsBuilder_;
       }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       * 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 40;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       * 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 40;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x20000000);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long age_ ;
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 41;</code>
+       * @return The age.
+       */
+      @java.lang.Override
+      public long getAge() {
+        return age_;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 41;</code>
+       * @param value The age to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAge(long value) {
+
+        age_ = value;
+        bitField0_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAge() {
+        bitField0_ = (bitField0_ & ~0x40000000);
+        age_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 42;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 42;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 42;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 42;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x80000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 42;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -23956,7 +24326,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "ituationResponse\022_\n\010projects\030\001 \003(\0132M.apo" +
       "llo.external_treatment_execution_plan.Ex" +
       "ternalTreatmentOrderProjectDetail\"\"\n\024Get" +
-      "ExecRecordRequest\022\n\n\002id\030\001 \001(\003\"\226\005\n\025GetExe" +
+      "ExecRecordRequest\022\n\n\002id\030\001 \001(\003\"\302\005\n\025GetExe" +
       "cRecordResponse\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030" +
       "\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 " +
       "\001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 " +
@@ -23973,37 +24343,38 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\003\022\020\n\010pictures\030\032 \001(\t\022\016\n\006remark\030\033 \001(\t\022\032\n\022t" +
       "herapeutic_method\030\034 \001(\t\022E\n\tacupoints\030\' \003" +
       "(\01322.apollo.external_treatment_execution" +
-      "_plan.Acupoint\"8\n\010Acupoint\022\025\n\racupoint_c" +
-      "ode\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t2\274\007\n%Ext" +
-      "ernalTreatmentExecutionPlanService\022\205\001\n\006C" +
-      "reate\0227.apollo.external_treatment_execut" +
-      "ion_plan.CreateRequest\032@.apollo.external" +
-      "_treatment_execution_plan.ExternalTreatm" +
-      "entOrder\"\000\022t\n\003Get\0224.apollo.external_trea" +
-      "tment_execution_plan.GetRequest\0325.apollo" +
-      ".external_treatment_execution_plan.Order" +
-      "Detail\"\000\022w\n\004List\0225.apollo.external_treat" +
-      "ment_execution_plan.ListRequest\0326.apollo" +
-      ".external_treatment_execution_plan.ListR" +
-      "esponse\"\000\022\225\001\n\016ListExecRecord\022?.apollo.ex" +
-      "ternal_treatment_execution_plan.ListExec" +
-      "RecordRequest\032@.apollo.external_treatmen" +
-      "t_execution_plan.ListExecRecordResponse\"" +
-      "\000\022W\n\004Exec\0225.apollo.external_treatment_ex" +
-      "ecution_plan.ExecRequest\032\026.google.protob" +
-      "uf.Empty\"\000\022\225\001\n\016PrintSituation\022?.apollo.e" +
-      "xternal_treatment_execution_plan.PrintSi" +
-      "tuationRequest\032@.apollo.external_treatme" +
-      "nt_execution_plan.PrintSituationResponse" +
-      "\"\000\022\222\001\n\rGetExecRecord\022>.apollo.external_t" +
-      "reatment_execution_plan.GetExecRecordReq" +
-      "uest\032?.apollo.external_treatment_executi" +
-      "on_plan.GetExecRecordResponse\"\000B\240\001\n(apol" +
-      "lo.external_treatment_execution_planB(Ex" +
-      "ternalTreatmentExecutionPlanOuterClassZJ" +
-      "gitlab.yzygs.com/physician/idl/go/apollo" +
-      "/external_treatment_execution_planb\006prot" +
-      "o3"
+      "_plan.Acupoint\022\016\n\006gender\030( \001(\003\022\013\n\003age\030) " +
+      "\001(\003\022\r\n\005phone\030* \001(\t\"8\n\010Acupoint\022\025\n\racupoi" +
+      "nt_code\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t2\274\007\n" +
+      "%ExternalTreatmentExecutionPlanService\022\205" +
+      "\001\n\006Create\0227.apollo.external_treatment_ex" +
+      "ecution_plan.CreateRequest\032@.apollo.exte" +
+      "rnal_treatment_execution_plan.ExternalTr" +
+      "eatmentOrder\"\000\022t\n\003Get\0224.apollo.external_" +
+      "treatment_execution_plan.GetRequest\0325.ap" +
+      "ollo.external_treatment_execution_plan.O" +
+      "rderDetail\"\000\022w\n\004List\0225.apollo.external_t" +
+      "reatment_execution_plan.ListRequest\0326.ap" +
+      "ollo.external_treatment_execution_plan.L" +
+      "istResponse\"\000\022\225\001\n\016ListExecRecord\022?.apoll" +
+      "o.external_treatment_execution_plan.List" +
+      "ExecRecordRequest\032@.apollo.external_trea" +
+      "tment_execution_plan.ListExecRecordRespo" +
+      "nse\"\000\022W\n\004Exec\0225.apollo.external_treatmen" +
+      "t_execution_plan.ExecRequest\032\026.google.pr" +
+      "otobuf.Empty\"\000\022\225\001\n\016PrintSituation\022?.apol" +
+      "lo.external_treatment_execution_plan.Pri" +
+      "ntSituationRequest\032@.apollo.external_tre" +
+      "atment_execution_plan.PrintSituationResp" +
+      "onse\"\000\022\222\001\n\rGetExecRecord\022>.apollo.extern" +
+      "al_treatment_execution_plan.GetExecRecor" +
+      "dRequest\032?.apollo.external_treatment_exe" +
+      "cution_plan.GetExecRecordResponse\"\000B\240\001\n(" +
+      "apollo.external_treatment_execution_plan" +
+      "B(ExternalTreatmentExecutionPlanOuterCla" +
+      "ssZJgitlab.yzygs.com/physician/idl/go/ap" +
+      "ollo/external_treatment_execution_planb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -24099,7 +24470,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor,
-        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "ClassicOriginal", "Type", "Pictures", "Remark", "TherapeuticMethod", "Acupoints", });
+        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "ClassicOriginal", "Type", "Pictures", "Remark", "TherapeuticMethod", "Acupoints", "Gender", "Age", "Phone", });
     internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_external_treatment_execution_plan_Acupoint_fieldAccessorTable = new
