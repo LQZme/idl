@@ -255,11 +255,17 @@
           "title": "证候对象集合"
         },
         "syndromeStatus": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "证候状态"
         },
         "yinYangStatus": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "阴阳状态"
         },
         "statusScore": {
@@ -311,7 +317,8 @@
           "type": "string"
         },
         "score": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         }
       }
     },
@@ -366,16 +373,20 @@
       "type": "object",
       "properties": {
         "max": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "min": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "avg": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "delta": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         }
       }
     },
@@ -389,16 +400,20 @@
           "type": "string"
         },
         "jingluoStatus": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         },
         "jingluoDeviation": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "circleStatus": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         },
         "circleDeviation": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         }
       }
     },
@@ -440,25 +455,31 @@
       "type": "object",
       "properties": {
         "labelNumber": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         },
         "labelName": {
           "type": "string"
         },
         "max": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "min": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "avg": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "deltat": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "ratio": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         }
       }
     },
@@ -484,28 +505,38 @@
           "type": "string"
         },
         "location": {
-          "type": "string"
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
         },
         "temp": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "deltat": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "code": {
           "type": "string"
         },
         "status": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         },
         "deviation": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "difference": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         },
         "currentTemperature": {
-          "type": "string"
+          "type": "number",
+          "format": "double"
         }
       }
     },
@@ -615,7 +646,10 @@
           "type": "string"
         },
         "regionLocation": {
-          "type": "string"
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         },
         "res": {
           "type": "string"

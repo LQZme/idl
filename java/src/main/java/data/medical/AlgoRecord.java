@@ -11060,40 +11060,82 @@ public final class AlgoRecord {
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
-     * @return The syndromeStatus.
+     * <code>repeated string syndrome_status = 3;</code>
+     * @return A list containing the syndromeStatus.
      */
-    java.lang.String getSyndromeStatus();
+    java.util.List<java.lang.String>
+        getSyndromeStatusList();
     /**
      * <pre>
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
-     * @return The bytes for syndromeStatus.
+     * <code>repeated string syndrome_status = 3;</code>
+     * @return The count of syndromeStatus.
+     */
+    int getSyndromeStatusCount();
+    /**
+     * <pre>
+     * 证候状态
+     * </pre>
+     *
+     * <code>repeated string syndrome_status = 3;</code>
+     * @param index The index of the element to return.
+     * @return The syndromeStatus at the given index.
+     */
+    java.lang.String getSyndromeStatus(int index);
+    /**
+     * <pre>
+     * 证候状态
+     * </pre>
+     *
+     * <code>repeated string syndrome_status = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the syndromeStatus at the given index.
      */
     com.google.protobuf.ByteString
-        getSyndromeStatusBytes();
+        getSyndromeStatusBytes(int index);
 
     /**
      * <pre>
      * 阴阳状态
      * </pre>
      *
-     * <code>string yin_yang_status = 4;</code>
-     * @return The yinYangStatus.
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @return A list containing the yinYangStatus.
      */
-    java.lang.String getYinYangStatus();
+    java.util.List<java.lang.String>
+        getYinYangStatusList();
     /**
      * <pre>
      * 阴阳状态
      * </pre>
      *
-     * <code>string yin_yang_status = 4;</code>
-     * @return The bytes for yinYangStatus.
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @return The count of yinYangStatus.
+     */
+    int getYinYangStatusCount();
+    /**
+     * <pre>
+     * 阴阳状态
+     * </pre>
+     *
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @param index The index of the element to return.
+     * @return The yinYangStatus at the given index.
+     */
+    java.lang.String getYinYangStatus(int index);
+    /**
+     * <pre>
+     * 阴阳状态
+     * </pre>
+     *
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the yinYangStatus at the given index.
      */
     com.google.protobuf.ByteString
-        getYinYangStatusBytes();
+        getYinYangStatusBytes(int index);
 
     /**
      * <pre>
@@ -11296,8 +11338,10 @@ public final class AlgoRecord {
     private AlgoRecordResult() {
       constitution_ = java.util.Collections.emptyList();
       syndrome_ = java.util.Collections.emptyList();
-      syndromeStatus_ = "";
-      yinYangStatus_ = "";
+      syndromeStatus_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      yinYangStatus_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       hbTemps_ = java.util.Collections.emptyList();
       maskArray_ = java.util.Collections.emptyList();
       pointArray_ = java.util.Collections.emptyList();
@@ -11448,96 +11492,108 @@ public final class AlgoRecord {
 
     public static final int SYNDROME_STATUS_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object syndromeStatus_ = "";
+    private com.google.protobuf.LazyStringArrayList syndromeStatus_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
-     * @return The syndromeStatus.
+     * <code>repeated string syndrome_status = 3;</code>
+     * @return A list containing the syndromeStatus.
      */
-    @java.lang.Override
-    public java.lang.String getSyndromeStatus() {
-      java.lang.Object ref = syndromeStatus_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        syndromeStatus_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getSyndromeStatusList() {
+      return syndromeStatus_;
     }
     /**
      * <pre>
      * 证候状态
      * </pre>
      *
-     * <code>string syndrome_status = 3;</code>
-     * @return The bytes for syndromeStatus.
+     * <code>repeated string syndrome_status = 3;</code>
+     * @return The count of syndromeStatus.
      */
-    @java.lang.Override
+    public int getSyndromeStatusCount() {
+      return syndromeStatus_.size();
+    }
+    /**
+     * <pre>
+     * 证候状态
+     * </pre>
+     *
+     * <code>repeated string syndrome_status = 3;</code>
+     * @param index The index of the element to return.
+     * @return The syndromeStatus at the given index.
+     */
+    public java.lang.String getSyndromeStatus(int index) {
+      return syndromeStatus_.get(index);
+    }
+    /**
+     * <pre>
+     * 证候状态
+     * </pre>
+     *
+     * <code>repeated string syndrome_status = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the syndromeStatus at the given index.
+     */
     public com.google.protobuf.ByteString
-        getSyndromeStatusBytes() {
-      java.lang.Object ref = syndromeStatus_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        syndromeStatus_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getSyndromeStatusBytes(int index) {
+      return syndromeStatus_.getByteString(index);
     }
 
     public static final int YIN_YANG_STATUS_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object yinYangStatus_ = "";
+    private com.google.protobuf.LazyStringArrayList yinYangStatus_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 阴阳状态
      * </pre>
      *
-     * <code>string yin_yang_status = 4;</code>
-     * @return The yinYangStatus.
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @return A list containing the yinYangStatus.
      */
-    @java.lang.Override
-    public java.lang.String getYinYangStatus() {
-      java.lang.Object ref = yinYangStatus_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        yinYangStatus_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getYinYangStatusList() {
+      return yinYangStatus_;
     }
     /**
      * <pre>
      * 阴阳状态
      * </pre>
      *
-     * <code>string yin_yang_status = 4;</code>
-     * @return The bytes for yinYangStatus.
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @return The count of yinYangStatus.
      */
-    @java.lang.Override
+    public int getYinYangStatusCount() {
+      return yinYangStatus_.size();
+    }
+    /**
+     * <pre>
+     * 阴阳状态
+     * </pre>
+     *
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @param index The index of the element to return.
+     * @return The yinYangStatus at the given index.
+     */
+    public java.lang.String getYinYangStatus(int index) {
+      return yinYangStatus_.get(index);
+    }
+    /**
+     * <pre>
+     * 阴阳状态
+     * </pre>
+     *
+     * <code>repeated string yin_yang_status = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the yinYangStatus at the given index.
+     */
     public com.google.protobuf.ByteString
-        getYinYangStatusBytes() {
-      java.lang.Object ref = yinYangStatus_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        yinYangStatus_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getYinYangStatusBytes(int index) {
+      return yinYangStatus_.getByteString(index);
     }
 
     public static final int STATUS_SCORE_FIELD_NUMBER = 5;
@@ -11819,11 +11875,11 @@ public final class AlgoRecord {
       for (int i = 0; i < syndrome_.size(); i++) {
         output.writeMessage(2, syndrome_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeStatus_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, syndromeStatus_);
+      for (int i = 0; i < syndromeStatus_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, syndromeStatus_.getRaw(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yinYangStatus_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, yinYangStatus_);
+      for (int i = 0; i < yinYangStatus_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, yinYangStatus_.getRaw(i));
       }
       if (java.lang.Double.doubleToRawLongBits(statusScore_) != 0) {
         output.writeDouble(5, statusScore_);
@@ -11857,11 +11913,21 @@ public final class AlgoRecord {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, syndrome_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeStatus_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, syndromeStatus_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < syndromeStatus_.size(); i++) {
+          dataSize += computeStringSizeNoTag(syndromeStatus_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getSyndromeStatusList().size();
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yinYangStatus_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, yinYangStatus_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < yinYangStatus_.size(); i++) {
+          dataSize += computeStringSizeNoTag(yinYangStatus_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getYinYangStatusList().size();
       }
       if (java.lang.Double.doubleToRawLongBits(statusScore_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -11902,10 +11968,10 @@ public final class AlgoRecord {
           .equals(other.getConstitutionList())) return false;
       if (!getSyndromeList()
           .equals(other.getSyndromeList())) return false;
-      if (!getSyndromeStatus()
-          .equals(other.getSyndromeStatus())) return false;
-      if (!getYinYangStatus()
-          .equals(other.getYinYangStatus())) return false;
+      if (!getSyndromeStatusList()
+          .equals(other.getSyndromeStatusList())) return false;
+      if (!getYinYangStatusList()
+          .equals(other.getYinYangStatusList())) return false;
       if (java.lang.Double.doubleToLongBits(getStatusScore())
           != java.lang.Double.doubleToLongBits(
               other.getStatusScore())) return false;
@@ -11936,10 +12002,14 @@ public final class AlgoRecord {
         hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
         hash = (53 * hash) + getSyndromeList().hashCode();
       }
-      hash = (37 * hash) + SYNDROME_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getSyndromeStatus().hashCode();
-      hash = (37 * hash) + YIN_YANG_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getYinYangStatus().hashCode();
+      if (getSyndromeStatusCount() > 0) {
+        hash = (37 * hash) + SYNDROME_STATUS_FIELD_NUMBER;
+        hash = (53 * hash) + getSyndromeStatusList().hashCode();
+      }
+      if (getYinYangStatusCount() > 0) {
+        hash = (37 * hash) + YIN_YANG_STATUS_FIELD_NUMBER;
+        hash = (53 * hash) + getYinYangStatusList().hashCode();
+      }
       hash = (37 * hash) + STATUS_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getStatusScore()));
@@ -12104,8 +12174,10 @@ public final class AlgoRecord {
           syndromeBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
-        syndromeStatus_ = "";
-        yinYangStatus_ = "";
+        syndromeStatus_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        yinYangStatus_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         statusScore_ = 0D;
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
@@ -12227,9 +12299,11 @@ public final class AlgoRecord {
       private void buildPartial0(data.medical.AlgoRecord.AlgoRecordResult result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          syndromeStatus_.makeImmutable();
           result.syndromeStatus_ = syndromeStatus_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
+          yinYangStatus_.makeImmutable();
           result.yinYangStatus_ = yinYangStatus_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -12333,14 +12407,24 @@ public final class AlgoRecord {
             }
           }
         }
-        if (!other.getSyndromeStatus().isEmpty()) {
-          syndromeStatus_ = other.syndromeStatus_;
-          bitField0_ |= 0x00000004;
+        if (!other.syndromeStatus_.isEmpty()) {
+          if (syndromeStatus_.isEmpty()) {
+            syndromeStatus_ = other.syndromeStatus_;
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureSyndromeStatusIsMutable();
+            syndromeStatus_.addAll(other.syndromeStatus_);
+          }
           onChanged();
         }
-        if (!other.getYinYangStatus().isEmpty()) {
-          yinYangStatus_ = other.yinYangStatus_;
-          bitField0_ |= 0x00000008;
+        if (!other.yinYangStatus_.isEmpty()) {
+          if (yinYangStatus_.isEmpty()) {
+            yinYangStatus_ = other.yinYangStatus_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureYinYangStatusIsMutable();
+            yinYangStatus_.addAll(other.yinYangStatus_);
+          }
           onChanged();
         }
         if (other.getStatusScore() != 0D) {
@@ -12503,13 +12587,15 @@ public final class AlgoRecord {
                 break;
               } // case 18
               case 26: {
-                syndromeStatus_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureSyndromeStatusIsMutable();
+                syndromeStatus_.add(s);
                 break;
               } // case 26
               case 34: {
-                yinYangStatus_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureYinYangStatusIsMutable();
+                yinYangStatus_.add(s);
                 break;
               } // case 34
               case 41: {
@@ -13210,61 +13296,78 @@ public final class AlgoRecord {
         return syndromeBuilder_;
       }
 
-      private java.lang.Object syndromeStatus_ = "";
-      /**
-       * <pre>
-       * 证候状态
-       * </pre>
-       *
-       * <code>string syndrome_status = 3;</code>
-       * @return The syndromeStatus.
-       */
-      public java.lang.String getSyndromeStatus() {
-        java.lang.Object ref = syndromeStatus_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          syndromeStatus_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList syndromeStatus_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureSyndromeStatusIsMutable() {
+        if (!syndromeStatus_.isModifiable()) {
+          syndromeStatus_ = new com.google.protobuf.LazyStringArrayList(syndromeStatus_);
         }
+        bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
-       * @return The bytes for syndromeStatus.
+       * <code>repeated string syndrome_status = 3;</code>
+       * @return A list containing the syndromeStatus.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getSyndromeStatusList() {
+        syndromeStatus_.makeImmutable();
+        return syndromeStatus_;
+      }
+      /**
+       * <pre>
+       * 证候状态
+       * </pre>
+       *
+       * <code>repeated string syndrome_status = 3;</code>
+       * @return The count of syndromeStatus.
+       */
+      public int getSyndromeStatusCount() {
+        return syndromeStatus_.size();
+      }
+      /**
+       * <pre>
+       * 证候状态
+       * </pre>
+       *
+       * <code>repeated string syndrome_status = 3;</code>
+       * @param index The index of the element to return.
+       * @return The syndromeStatus at the given index.
+       */
+      public java.lang.String getSyndromeStatus(int index) {
+        return syndromeStatus_.get(index);
+      }
+      /**
+       * <pre>
+       * 证候状态
+       * </pre>
+       *
+       * <code>repeated string syndrome_status = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the syndromeStatus at the given index.
        */
       public com.google.protobuf.ByteString
-          getSyndromeStatusBytes() {
-        java.lang.Object ref = syndromeStatus_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          syndromeStatus_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getSyndromeStatusBytes(int index) {
+        return syndromeStatus_.getByteString(index);
       }
       /**
        * <pre>
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
+       * <code>repeated string syndrome_status = 3;</code>
+       * @param index The index to set the value at.
        * @param value The syndromeStatus to set.
        * @return This builder for chaining.
        */
       public Builder setSyndromeStatus(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        syndromeStatus_ = value;
+        ensureSyndromeStatusIsMutable();
+        syndromeStatus_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -13274,12 +13377,16 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
+       * <code>repeated string syndrome_status = 3;</code>
+       * @param value The syndromeStatus to add.
        * @return This builder for chaining.
        */
-      public Builder clearSyndromeStatus() {
-        syndromeStatus_ = getDefaultInstance().getSyndromeStatus();
-        bitField0_ = (bitField0_ & ~0x00000004);
+      public Builder addSyndromeStatus(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureSyndromeStatusIsMutable();
+        syndromeStatus_.add(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -13288,75 +13395,126 @@ public final class AlgoRecord {
        * 证候状态
        * </pre>
        *
-       * <code>string syndrome_status = 3;</code>
-       * @param value The bytes for syndromeStatus to set.
+       * <code>repeated string syndrome_status = 3;</code>
+       * @param values The syndromeStatus to add.
        * @return This builder for chaining.
        */
-      public Builder setSyndromeStatusBytes(
+      public Builder addAllSyndromeStatus(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureSyndromeStatusIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, syndromeStatus_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证候状态
+       * </pre>
+       *
+       * <code>repeated string syndrome_status = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSyndromeStatus() {
+        syndromeStatus_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证候状态
+       * </pre>
+       *
+       * <code>repeated string syndrome_status = 3;</code>
+       * @param value The bytes of the syndromeStatus to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSyndromeStatusBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        syndromeStatus_ = value;
+        ensureSyndromeStatusIsMutable();
+        syndromeStatus_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
 
-      private java.lang.Object yinYangStatus_ = "";
-      /**
-       * <pre>
-       * 阴阳状态
-       * </pre>
-       *
-       * <code>string yin_yang_status = 4;</code>
-       * @return The yinYangStatus.
-       */
-      public java.lang.String getYinYangStatus() {
-        java.lang.Object ref = yinYangStatus_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          yinYangStatus_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList yinYangStatus_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureYinYangStatusIsMutable() {
+        if (!yinYangStatus_.isModifiable()) {
+          yinYangStatus_ = new com.google.protobuf.LazyStringArrayList(yinYangStatus_);
         }
+        bitField0_ |= 0x00000008;
       }
       /**
        * <pre>
        * 阴阳状态
        * </pre>
        *
-       * <code>string yin_yang_status = 4;</code>
-       * @return The bytes for yinYangStatus.
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @return A list containing the yinYangStatus.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getYinYangStatusList() {
+        yinYangStatus_.makeImmutable();
+        return yinYangStatus_;
+      }
+      /**
+       * <pre>
+       * 阴阳状态
+       * </pre>
+       *
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @return The count of yinYangStatus.
+       */
+      public int getYinYangStatusCount() {
+        return yinYangStatus_.size();
+      }
+      /**
+       * <pre>
+       * 阴阳状态
+       * </pre>
+       *
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @param index The index of the element to return.
+       * @return The yinYangStatus at the given index.
+       */
+      public java.lang.String getYinYangStatus(int index) {
+        return yinYangStatus_.get(index);
+      }
+      /**
+       * <pre>
+       * 阴阳状态
+       * </pre>
+       *
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the yinYangStatus at the given index.
        */
       public com.google.protobuf.ByteString
-          getYinYangStatusBytes() {
-        java.lang.Object ref = yinYangStatus_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          yinYangStatus_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getYinYangStatusBytes(int index) {
+        return yinYangStatus_.getByteString(index);
       }
       /**
        * <pre>
        * 阴阳状态
        * </pre>
        *
-       * <code>string yin_yang_status = 4;</code>
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @param index The index to set the value at.
        * @param value The yinYangStatus to set.
        * @return This builder for chaining.
        */
       public Builder setYinYangStatus(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        yinYangStatus_ = value;
+        ensureYinYangStatusIsMutable();
+        yinYangStatus_.set(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -13366,12 +13524,16 @@ public final class AlgoRecord {
        * 阴阳状态
        * </pre>
        *
-       * <code>string yin_yang_status = 4;</code>
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @param value The yinYangStatus to add.
        * @return This builder for chaining.
        */
-      public Builder clearYinYangStatus() {
-        yinYangStatus_ = getDefaultInstance().getYinYangStatus();
-        bitField0_ = (bitField0_ & ~0x00000008);
+      public Builder addYinYangStatus(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureYinYangStatusIsMutable();
+        yinYangStatus_.add(value);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -13380,15 +13542,49 @@ public final class AlgoRecord {
        * 阴阳状态
        * </pre>
        *
-       * <code>string yin_yang_status = 4;</code>
-       * @param value The bytes for yinYangStatus to set.
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @param values The yinYangStatus to add.
        * @return This builder for chaining.
        */
-      public Builder setYinYangStatusBytes(
+      public Builder addAllYinYangStatus(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureYinYangStatusIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, yinYangStatus_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 阴阳状态
+       * </pre>
+       *
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearYinYangStatus() {
+        yinYangStatus_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 阴阳状态
+       * </pre>
+       *
+       * <code>repeated string yin_yang_status = 4;</code>
+       * @param value The bytes of the yinYangStatus to add.
+       * @return This builder for chaining.
+       */
+      public Builder addYinYangStatusBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        yinYangStatus_ = value;
+        ensureYinYangStatusIsMutable();
+        yinYangStatus_.add(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -14778,16 +14974,10 @@ public final class AlgoRecord {
         getGBCodeBytes();
 
     /**
-     * <code>string score = 3;</code>
+     * <code>double score = 3;</code>
      * @return The score.
      */
-    java.lang.String getScore();
-    /**
-     * <code>string score = 3;</code>
-     * @return The bytes for score.
-     */
-    com.google.protobuf.ByteString
-        getScoreBytes();
+    double getScore();
   }
   /**
    * Protobuf type {@code data.medical.Constitution}
@@ -14804,7 +14994,6 @@ public final class AlgoRecord {
     private Constitution() {
       name_ = "";
       gBCode_ = "";
-      score_ = "";
     }
 
     @java.lang.Override
@@ -14906,42 +15095,14 @@ public final class AlgoRecord {
     }
 
     public static final int SCORE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object score_ = "";
+    private double score_ = 0D;
     /**
-     * <code>string score = 3;</code>
+     * <code>double score = 3;</code>
      * @return The score.
      */
     @java.lang.Override
-    public java.lang.String getScore() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        score_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string score = 3;</code>
-     * @return The bytes for score.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getScoreBytes() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        score_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getScore() {
+      return score_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -14964,8 +15125,8 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gBCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, gBCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, score_);
+      if (java.lang.Double.doubleToRawLongBits(score_) != 0) {
+        output.writeDouble(3, score_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -14982,8 +15143,9 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gBCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, gBCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, score_);
+      if (java.lang.Double.doubleToRawLongBits(score_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, score_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15004,8 +15166,9 @@ public final class AlgoRecord {
           .equals(other.getName())) return false;
       if (!getGBCode()
           .equals(other.getGBCode())) return false;
-      if (!getScore()
-          .equals(other.getScore())) return false;
+      if (java.lang.Double.doubleToLongBits(getScore())
+          != java.lang.Double.doubleToLongBits(
+              other.getScore())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15022,7 +15185,8 @@ public final class AlgoRecord {
       hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getGBCode().hashCode();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getScore()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15156,7 +15320,7 @@ public final class AlgoRecord {
         bitField0_ = 0;
         name_ = "";
         gBCode_ = "";
-        score_ = "";
+        score_ = 0D;
         return this;
       }
 
@@ -15255,10 +15419,8 @@ public final class AlgoRecord {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getScore().isEmpty()) {
-          score_ = other.score_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getScore() != 0D) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -15296,11 +15458,11 @@ public final class AlgoRecord {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                score_ = input.readStringRequireUtf8();
+              case 25: {
+                score_ = input.readDouble();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 25
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15462,74 +15624,34 @@ public final class AlgoRecord {
         return this;
       }
 
-      private java.lang.Object score_ = "";
+      private double score_ ;
       /**
-       * <code>string score = 3;</code>
+       * <code>double score = 3;</code>
        * @return The score.
        */
-      public java.lang.String getScore() {
-        java.lang.Object ref = score_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          score_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getScore() {
+        return score_;
       }
       /**
-       * <code>string score = 3;</code>
-       * @return The bytes for score.
-       */
-      public com.google.protobuf.ByteString
-          getScoreBytes() {
-        java.lang.Object ref = score_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          score_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string score = 3;</code>
+       * <code>double score = 3;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setScore(double value) {
+
         score_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string score = 3;</code>
+       * <code>double score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        score_ = getDefaultInstance().getScore();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string score = 3;</code>
-       * @param value The bytes for score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScoreBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        score_ = value;
-        bitField0_ |= 0x00000004;
+        score_ = 0D;
         onChanged();
         return this;
       }
@@ -15626,7 +15748,7 @@ public final class AlgoRecord {
         getGBCodeBytes();
 
     /**
-     * <code>double severityScore = 3;</code>
+     * <code>double severity_score = 3;</code>
      * @return The severityScore.
      */
     double getSeverityScore();
@@ -15771,10 +15893,10 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int SEVERITYSCORE_FIELD_NUMBER = 3;
+    public static final int SEVERITY_SCORE_FIELD_NUMBER = 3;
     private double severityScore_ = 0D;
     /**
-     * <code>double severityScore = 3;</code>
+     * <code>double severity_score = 3;</code>
      * @return The severityScore.
      */
     @java.lang.Override
@@ -15911,7 +16033,7 @@ public final class AlgoRecord {
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + GBCODE_FIELD_NUMBER;
       hash = (53 * hash) + getGBCode().hashCode();
-      hash = (37 * hash) + SEVERITYSCORE_FIELD_NUMBER;
+      hash = (37 * hash) + SEVERITY_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getSeverityScore()));
       if (getContentCount() > 0) {
@@ -16416,7 +16538,7 @@ public final class AlgoRecord {
 
       private double severityScore_ ;
       /**
-       * <code>double severityScore = 3;</code>
+       * <code>double severity_score = 3;</code>
        * @return The severityScore.
        */
       @java.lang.Override
@@ -16424,7 +16546,7 @@ public final class AlgoRecord {
         return severityScore_;
       }
       /**
-       * <code>double severityScore = 3;</code>
+       * <code>double severity_score = 3;</code>
        * @param value The severityScore to set.
        * @return This builder for chaining.
        */
@@ -16436,7 +16558,7 @@ public final class AlgoRecord {
         return this;
       }
       /**
-       * <code>double severityScore = 3;</code>
+       * <code>double severity_score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSeverityScore() {
@@ -17674,16 +17796,29 @@ public final class AlgoRecord {
         getRegionNameBytes();
 
     /**
-     * <code>string region_location = 3;</code>
-     * @return The regionLocation.
+     * <code>repeated string region_location = 3;</code>
+     * @return A list containing the regionLocation.
      */
-    java.lang.String getRegionLocation();
+    java.util.List<java.lang.String>
+        getRegionLocationList();
     /**
-     * <code>string region_location = 3;</code>
-     * @return The bytes for regionLocation.
+     * <code>repeated string region_location = 3;</code>
+     * @return The count of regionLocation.
+     */
+    int getRegionLocationCount();
+    /**
+     * <code>repeated string region_location = 3;</code>
+     * @param index The index of the element to return.
+     * @return The regionLocation at the given index.
+     */
+    java.lang.String getRegionLocation(int index);
+    /**
+     * <code>repeated string region_location = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the regionLocation at the given index.
      */
     com.google.protobuf.ByteString
-        getRegionLocationBytes();
+        getRegionLocationBytes(int index);
 
     /**
      * <code>string res = 4;</code>
@@ -17712,7 +17847,8 @@ public final class AlgoRecord {
     private SyndromeContentLocation() {
       regionLabel_ = "";
       regionName_ = "";
-      regionLocation_ = "";
+      regionLocation_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       res_ = "";
     }
 
@@ -17816,41 +17952,39 @@ public final class AlgoRecord {
 
     public static final int REGION_LOCATION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object regionLocation_ = "";
+    private com.google.protobuf.LazyStringArrayList regionLocation_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>string region_location = 3;</code>
-     * @return The regionLocation.
+     * <code>repeated string region_location = 3;</code>
+     * @return A list containing the regionLocation.
      */
-    @java.lang.Override
-    public java.lang.String getRegionLocation() {
-      java.lang.Object ref = regionLocation_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        regionLocation_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getRegionLocationList() {
+      return regionLocation_;
     }
     /**
-     * <code>string region_location = 3;</code>
-     * @return The bytes for regionLocation.
+     * <code>repeated string region_location = 3;</code>
+     * @return The count of regionLocation.
      */
-    @java.lang.Override
+    public int getRegionLocationCount() {
+      return regionLocation_.size();
+    }
+    /**
+     * <code>repeated string region_location = 3;</code>
+     * @param index The index of the element to return.
+     * @return The regionLocation at the given index.
+     */
+    public java.lang.String getRegionLocation(int index) {
+      return regionLocation_.get(index);
+    }
+    /**
+     * <code>repeated string region_location = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the regionLocation at the given index.
+     */
     public com.google.protobuf.ByteString
-        getRegionLocationBytes() {
-      java.lang.Object ref = regionLocation_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        regionLocation_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getRegionLocationBytes(int index) {
+      return regionLocation_.getByteString(index);
     }
 
     public static final int RES_FIELD_NUMBER = 4;
@@ -17912,8 +18046,8 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, regionName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionLocation_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, regionLocation_);
+      for (int i = 0; i < regionLocation_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, regionLocation_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(res_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, res_);
@@ -17933,8 +18067,13 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, regionName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionLocation_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, regionLocation_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < regionLocation_.size(); i++) {
+          dataSize += computeStringSizeNoTag(regionLocation_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getRegionLocationList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(res_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, res_);
@@ -17958,8 +18097,8 @@ public final class AlgoRecord {
           .equals(other.getRegionLabel())) return false;
       if (!getRegionName()
           .equals(other.getRegionName())) return false;
-      if (!getRegionLocation()
-          .equals(other.getRegionLocation())) return false;
+      if (!getRegionLocationList()
+          .equals(other.getRegionLocationList())) return false;
       if (!getRes()
           .equals(other.getRes())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -17977,8 +18116,10 @@ public final class AlgoRecord {
       hash = (53 * hash) + getRegionLabel().hashCode();
       hash = (37 * hash) + REGION_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRegionName().hashCode();
-      hash = (37 * hash) + REGION_LOCATION_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionLocation().hashCode();
+      if (getRegionLocationCount() > 0) {
+        hash = (37 * hash) + REGION_LOCATION_FIELD_NUMBER;
+        hash = (53 * hash) + getRegionLocationList().hashCode();
+      }
       hash = (37 * hash) + RES_FIELD_NUMBER;
       hash = (53 * hash) + getRes().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -18114,7 +18255,8 @@ public final class AlgoRecord {
         bitField0_ = 0;
         regionLabel_ = "";
         regionName_ = "";
-        regionLocation_ = "";
+        regionLocation_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         res_ = "";
         return this;
       }
@@ -18156,6 +18298,7 @@ public final class AlgoRecord {
           result.regionName_ = regionName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          regionLocation_.makeImmutable();
           result.regionLocation_ = regionLocation_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -18217,9 +18360,14 @@ public final class AlgoRecord {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getRegionLocation().isEmpty()) {
-          regionLocation_ = other.regionLocation_;
-          bitField0_ |= 0x00000004;
+        if (!other.regionLocation_.isEmpty()) {
+          if (regionLocation_.isEmpty()) {
+            regionLocation_ = other.regionLocation_;
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureRegionLocationIsMutable();
+            regionLocation_.addAll(other.regionLocation_);
+          }
           onChanged();
         }
         if (!other.getRes().isEmpty()) {
@@ -18264,8 +18412,9 @@ public final class AlgoRecord {
                 break;
               } // case 18
               case 26: {
-                regionLocation_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureRegionLocationIsMutable();
+                regionLocation_.add(s);
                 break;
               } // case 26
               case 34: {
@@ -18434,73 +18583,112 @@ public final class AlgoRecord {
         return this;
       }
 
-      private java.lang.Object regionLocation_ = "";
-      /**
-       * <code>string region_location = 3;</code>
-       * @return The regionLocation.
-       */
-      public java.lang.String getRegionLocation() {
-        java.lang.Object ref = regionLocation_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          regionLocation_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList regionLocation_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureRegionLocationIsMutable() {
+        if (!regionLocation_.isModifiable()) {
+          regionLocation_ = new com.google.protobuf.LazyStringArrayList(regionLocation_);
         }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>string region_location = 3;</code>
-       * @return The bytes for regionLocation.
+       * <code>repeated string region_location = 3;</code>
+       * @return A list containing the regionLocation.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getRegionLocationList() {
+        regionLocation_.makeImmutable();
+        return regionLocation_;
+      }
+      /**
+       * <code>repeated string region_location = 3;</code>
+       * @return The count of regionLocation.
+       */
+      public int getRegionLocationCount() {
+        return regionLocation_.size();
+      }
+      /**
+       * <code>repeated string region_location = 3;</code>
+       * @param index The index of the element to return.
+       * @return The regionLocation at the given index.
+       */
+      public java.lang.String getRegionLocation(int index) {
+        return regionLocation_.get(index);
+      }
+      /**
+       * <code>repeated string region_location = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the regionLocation at the given index.
        */
       public com.google.protobuf.ByteString
-          getRegionLocationBytes() {
-        java.lang.Object ref = regionLocation_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          regionLocation_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getRegionLocationBytes(int index) {
+        return regionLocation_.getByteString(index);
       }
       /**
-       * <code>string region_location = 3;</code>
+       * <code>repeated string region_location = 3;</code>
+       * @param index The index to set the value at.
        * @param value The regionLocation to set.
        * @return This builder for chaining.
        */
       public Builder setRegionLocation(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        regionLocation_ = value;
+        ensureRegionLocationIsMutable();
+        regionLocation_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string region_location = 3;</code>
+       * <code>repeated string region_location = 3;</code>
+       * @param value The regionLocation to add.
        * @return This builder for chaining.
        */
-      public Builder clearRegionLocation() {
-        regionLocation_ = getDefaultInstance().getRegionLocation();
-        bitField0_ = (bitField0_ & ~0x00000004);
+      public Builder addRegionLocation(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureRegionLocationIsMutable();
+        regionLocation_.add(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string region_location = 3;</code>
-       * @param value The bytes for regionLocation to set.
+       * <code>repeated string region_location = 3;</code>
+       * @param values The regionLocation to add.
        * @return This builder for chaining.
        */
-      public Builder setRegionLocationBytes(
+      public Builder addAllRegionLocation(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureRegionLocationIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, regionLocation_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string region_location = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionLocation() {
+        regionLocation_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string region_location = 3;</code>
+       * @param value The bytes of the regionLocation to add.
+       * @return This builder for chaining.
+       */
+      public Builder addRegionLocationBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        regionLocation_ = value;
+        ensureRegionLocationIsMutable();
+        regionLocation_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -19394,52 +19582,28 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string max = 1;</code>
+     * <code>double max = 1;</code>
      * @return The max.
      */
-    java.lang.String getMax();
-    /**
-     * <code>string max = 1;</code>
-     * @return The bytes for max.
-     */
-    com.google.protobuf.ByteString
-        getMaxBytes();
+    double getMax();
 
     /**
-     * <code>string min = 2;</code>
+     * <code>double min = 2;</code>
      * @return The min.
      */
-    java.lang.String getMin();
-    /**
-     * <code>string min = 2;</code>
-     * @return The bytes for min.
-     */
-    com.google.protobuf.ByteString
-        getMinBytes();
+    double getMin();
 
     /**
-     * <code>string avg = 3;</code>
+     * <code>double avg = 3;</code>
      * @return The avg.
      */
-    java.lang.String getAvg();
-    /**
-     * <code>string avg = 3;</code>
-     * @return The bytes for avg.
-     */
-    com.google.protobuf.ByteString
-        getAvgBytes();
+    double getAvg();
 
     /**
-     * <code>string delta = 4;</code>
+     * <code>double delta = 4;</code>
      * @return The delta.
      */
-    java.lang.String getDelta();
-    /**
-     * <code>string delta = 4;</code>
-     * @return The bytes for delta.
-     */
-    com.google.protobuf.ByteString
-        getDeltaBytes();
+    double getDelta();
   }
   /**
    * Protobuf type {@code data.medical.HbTempsTemp}
@@ -19454,10 +19618,6 @@ public final class AlgoRecord {
       super(builder);
     }
     private HbTempsTemp() {
-      max_ = "";
-      min_ = "";
-      avg_ = "";
-      delta_ = "";
     }
 
     @java.lang.Override
@@ -19481,159 +19641,47 @@ public final class AlgoRecord {
     }
 
     public static final int MAX_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object max_ = "";
+    private double max_ = 0D;
     /**
-     * <code>string max = 1;</code>
+     * <code>double max = 1;</code>
      * @return The max.
      */
     @java.lang.Override
-    public java.lang.String getMax() {
-      java.lang.Object ref = max_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        max_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string max = 1;</code>
-     * @return The bytes for max.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMaxBytes() {
-      java.lang.Object ref = max_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        max_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getMax() {
+      return max_;
     }
 
     public static final int MIN_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object min_ = "";
+    private double min_ = 0D;
     /**
-     * <code>string min = 2;</code>
+     * <code>double min = 2;</code>
      * @return The min.
      */
     @java.lang.Override
-    public java.lang.String getMin() {
-      java.lang.Object ref = min_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        min_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string min = 2;</code>
-     * @return The bytes for min.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMinBytes() {
-      java.lang.Object ref = min_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        min_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getMin() {
+      return min_;
     }
 
     public static final int AVG_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object avg_ = "";
+    private double avg_ = 0D;
     /**
-     * <code>string avg = 3;</code>
+     * <code>double avg = 3;</code>
      * @return The avg.
      */
     @java.lang.Override
-    public java.lang.String getAvg() {
-      java.lang.Object ref = avg_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        avg_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string avg = 3;</code>
-     * @return The bytes for avg.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAvgBytes() {
-      java.lang.Object ref = avg_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        avg_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getAvg() {
+      return avg_;
     }
 
     public static final int DELTA_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object delta_ = "";
+    private double delta_ = 0D;
     /**
-     * <code>string delta = 4;</code>
+     * <code>double delta = 4;</code>
      * @return The delta.
      */
     @java.lang.Override
-    public java.lang.String getDelta() {
-      java.lang.Object ref = delta_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        delta_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string delta = 4;</code>
-     * @return The bytes for delta.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDeltaBytes() {
-      java.lang.Object ref = delta_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        delta_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getDelta() {
+      return delta_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -19650,17 +19698,17 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(max_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, max_);
+      if (java.lang.Double.doubleToRawLongBits(max_) != 0) {
+        output.writeDouble(1, max_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(min_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, min_);
+      if (java.lang.Double.doubleToRawLongBits(min_) != 0) {
+        output.writeDouble(2, min_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avg_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, avg_);
+      if (java.lang.Double.doubleToRawLongBits(avg_) != 0) {
+        output.writeDouble(3, avg_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(delta_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, delta_);
+      if (java.lang.Double.doubleToRawLongBits(delta_) != 0) {
+        output.writeDouble(4, delta_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -19671,17 +19719,21 @@ public final class AlgoRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(max_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, max_);
+      if (java.lang.Double.doubleToRawLongBits(max_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(1, max_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(min_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, min_);
+      if (java.lang.Double.doubleToRawLongBits(min_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(2, min_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avg_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, avg_);
+      if (java.lang.Double.doubleToRawLongBits(avg_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, avg_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(delta_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, delta_);
+      if (java.lang.Double.doubleToRawLongBits(delta_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(4, delta_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -19698,14 +19750,18 @@ public final class AlgoRecord {
       }
       data.medical.AlgoRecord.HbTempsTemp other = (data.medical.AlgoRecord.HbTempsTemp) obj;
 
-      if (!getMax()
-          .equals(other.getMax())) return false;
-      if (!getMin()
-          .equals(other.getMin())) return false;
-      if (!getAvg()
-          .equals(other.getAvg())) return false;
-      if (!getDelta()
-          .equals(other.getDelta())) return false;
+      if (java.lang.Double.doubleToLongBits(getMax())
+          != java.lang.Double.doubleToLongBits(
+              other.getMax())) return false;
+      if (java.lang.Double.doubleToLongBits(getMin())
+          != java.lang.Double.doubleToLongBits(
+              other.getMin())) return false;
+      if (java.lang.Double.doubleToLongBits(getAvg())
+          != java.lang.Double.doubleToLongBits(
+              other.getAvg())) return false;
+      if (java.lang.Double.doubleToLongBits(getDelta())
+          != java.lang.Double.doubleToLongBits(
+              other.getDelta())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -19718,13 +19774,17 @@ public final class AlgoRecord {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MAX_FIELD_NUMBER;
-      hash = (53 * hash) + getMax().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getMax()));
       hash = (37 * hash) + MIN_FIELD_NUMBER;
-      hash = (53 * hash) + getMin().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getMin()));
       hash = (37 * hash) + AVG_FIELD_NUMBER;
-      hash = (53 * hash) + getAvg().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getAvg()));
       hash = (37 * hash) + DELTA_FIELD_NUMBER;
-      hash = (53 * hash) + getDelta().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getDelta()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -19856,10 +19916,10 @@ public final class AlgoRecord {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        max_ = "";
-        min_ = "";
-        avg_ = "";
-        delta_ = "";
+        max_ = 0D;
+        min_ = 0D;
+        avg_ = 0D;
+        delta_ = 0D;
         return this;
       }
 
@@ -19951,25 +20011,17 @@ public final class AlgoRecord {
 
       public Builder mergeFrom(data.medical.AlgoRecord.HbTempsTemp other) {
         if (other == data.medical.AlgoRecord.HbTempsTemp.getDefaultInstance()) return this;
-        if (!other.getMax().isEmpty()) {
-          max_ = other.max_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getMax() != 0D) {
+          setMax(other.getMax());
         }
-        if (!other.getMin().isEmpty()) {
-          min_ = other.min_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getMin() != 0D) {
+          setMin(other.getMin());
         }
-        if (!other.getAvg().isEmpty()) {
-          avg_ = other.avg_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getAvg() != 0D) {
+          setAvg(other.getAvg());
         }
-        if (!other.getDelta().isEmpty()) {
-          delta_ = other.delta_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getDelta() != 0D) {
+          setDelta(other.getDelta());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -19997,26 +20049,26 @@ public final class AlgoRecord {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                max_ = input.readStringRequireUtf8();
+              case 9: {
+                max_ = input.readDouble();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 18: {
-                min_ = input.readStringRequireUtf8();
+              } // case 9
+              case 17: {
+                min_ = input.readDouble();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
-              case 26: {
-                avg_ = input.readStringRequireUtf8();
+              } // case 17
+              case 25: {
+                avg_ = input.readDouble();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                delta_ = input.readStringRequireUtf8();
+              } // case 25
+              case 33: {
+                delta_ = input.readDouble();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
+              } // case 33
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -20034,290 +20086,130 @@ public final class AlgoRecord {
       }
       private int bitField0_;
 
-      private java.lang.Object max_ = "";
+      private double max_ ;
       /**
-       * <code>string max = 1;</code>
+       * <code>double max = 1;</code>
        * @return The max.
        */
-      public java.lang.String getMax() {
-        java.lang.Object ref = max_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          max_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getMax() {
+        return max_;
       }
       /**
-       * <code>string max = 1;</code>
-       * @return The bytes for max.
-       */
-      public com.google.protobuf.ByteString
-          getMaxBytes() {
-        java.lang.Object ref = max_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          max_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string max = 1;</code>
+       * <code>double max = 1;</code>
        * @param value The max to set.
        * @return This builder for chaining.
        */
-      public Builder setMax(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMax(double value) {
+
         max_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string max = 1;</code>
+       * <code>double max = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMax() {
-        max_ = getDefaultInstance().getMax();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string max = 1;</code>
-       * @param value The bytes for max to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        max_ = value;
-        bitField0_ |= 0x00000001;
+        max_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object min_ = "";
+      private double min_ ;
       /**
-       * <code>string min = 2;</code>
+       * <code>double min = 2;</code>
        * @return The min.
        */
-      public java.lang.String getMin() {
-        java.lang.Object ref = min_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          min_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getMin() {
+        return min_;
       }
       /**
-       * <code>string min = 2;</code>
-       * @return The bytes for min.
-       */
-      public com.google.protobuf.ByteString
-          getMinBytes() {
-        java.lang.Object ref = min_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          min_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string min = 2;</code>
+       * <code>double min = 2;</code>
        * @param value The min to set.
        * @return This builder for chaining.
        */
-      public Builder setMin(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMin(double value) {
+
         min_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string min = 2;</code>
+       * <code>double min = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMin() {
-        min_ = getDefaultInstance().getMin();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string min = 2;</code>
-       * @param value The bytes for min to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMinBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        min_ = value;
-        bitField0_ |= 0x00000002;
+        min_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object avg_ = "";
+      private double avg_ ;
       /**
-       * <code>string avg = 3;</code>
+       * <code>double avg = 3;</code>
        * @return The avg.
        */
-      public java.lang.String getAvg() {
-        java.lang.Object ref = avg_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          avg_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getAvg() {
+        return avg_;
       }
       /**
-       * <code>string avg = 3;</code>
-       * @return The bytes for avg.
-       */
-      public com.google.protobuf.ByteString
-          getAvgBytes() {
-        java.lang.Object ref = avg_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          avg_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string avg = 3;</code>
+       * <code>double avg = 3;</code>
        * @param value The avg to set.
        * @return This builder for chaining.
        */
-      public Builder setAvg(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setAvg(double value) {
+
         avg_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string avg = 3;</code>
+       * <code>double avg = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvg() {
-        avg_ = getDefaultInstance().getAvg();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string avg = 3;</code>
-       * @param value The bytes for avg to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvgBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        avg_ = value;
-        bitField0_ |= 0x00000004;
+        avg_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object delta_ = "";
+      private double delta_ ;
       /**
-       * <code>string delta = 4;</code>
+       * <code>double delta = 4;</code>
        * @return The delta.
        */
-      public java.lang.String getDelta() {
-        java.lang.Object ref = delta_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          delta_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getDelta() {
+        return delta_;
       }
       /**
-       * <code>string delta = 4;</code>
-       * @return The bytes for delta.
-       */
-      public com.google.protobuf.ByteString
-          getDeltaBytes() {
-        java.lang.Object ref = delta_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          delta_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string delta = 4;</code>
+       * <code>double delta = 4;</code>
        * @param value The delta to set.
        * @return This builder for chaining.
        */
-      public Builder setDelta(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDelta(double value) {
+
         delta_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>string delta = 4;</code>
+       * <code>double delta = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearDelta() {
-        delta_ = getDefaultInstance().getDelta();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string delta = 4;</code>
-       * @param value The bytes for delta to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeltaBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        delta_ = value;
-        bitField0_ |= 0x00000008;
+        delta_ = 0D;
         onChanged();
         return this;
       }
@@ -21616,16 +21508,10 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string label_number = 1;</code>
+     * <code>int64 label_number = 1;</code>
      * @return The labelNumber.
      */
-    java.lang.String getLabelNumber();
-    /**
-     * <code>string label_number = 1;</code>
-     * @return The bytes for labelNumber.
-     */
-    com.google.protobuf.ByteString
-        getLabelNumberBytes();
+    long getLabelNumber();
 
     /**
      * <code>string label_name = 2;</code>
@@ -21640,64 +21526,34 @@ public final class AlgoRecord {
         getLabelNameBytes();
 
     /**
-     * <code>string max = 3;</code>
+     * <code>double max = 3;</code>
      * @return The max.
      */
-    java.lang.String getMax();
-    /**
-     * <code>string max = 3;</code>
-     * @return The bytes for max.
-     */
-    com.google.protobuf.ByteString
-        getMaxBytes();
+    double getMax();
 
     /**
-     * <code>string min = 4;</code>
+     * <code>double min = 4;</code>
      * @return The min.
      */
-    java.lang.String getMin();
-    /**
-     * <code>string min = 4;</code>
-     * @return The bytes for min.
-     */
-    com.google.protobuf.ByteString
-        getMinBytes();
+    double getMin();
 
     /**
-     * <code>string avg = 5;</code>
+     * <code>double avg = 5;</code>
      * @return The avg.
      */
-    java.lang.String getAvg();
-    /**
-     * <code>string avg = 5;</code>
-     * @return The bytes for avg.
-     */
-    com.google.protobuf.ByteString
-        getAvgBytes();
+    double getAvg();
 
     /**
-     * <code>string deltat = 6;</code>
+     * <code>double deltat = 6;</code>
      * @return The deltat.
      */
-    java.lang.String getDeltat();
-    /**
-     * <code>string deltat = 6;</code>
-     * @return The bytes for deltat.
-     */
-    com.google.protobuf.ByteString
-        getDeltatBytes();
+    double getDeltat();
 
     /**
-     * <code>string ratio = 7;</code>
+     * <code>double ratio = 7;</code>
      * @return The ratio.
      */
-    java.lang.String getRatio();
-    /**
-     * <code>string ratio = 7;</code>
-     * @return The bytes for ratio.
-     */
-    com.google.protobuf.ByteString
-        getRatioBytes();
+    double getRatio();
   }
   /**
    * Protobuf type {@code data.medical.MaskArrayRegions}
@@ -21712,13 +21568,7 @@ public final class AlgoRecord {
       super(builder);
     }
     private MaskArrayRegions() {
-      labelNumber_ = "";
       labelName_ = "";
-      max_ = "";
-      min_ = "";
-      avg_ = "";
-      deltat_ = "";
-      ratio_ = "";
     }
 
     @java.lang.Override
@@ -21742,42 +21592,14 @@ public final class AlgoRecord {
     }
 
     public static final int LABEL_NUMBER_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object labelNumber_ = "";
+    private long labelNumber_ = 0L;
     /**
-     * <code>string label_number = 1;</code>
+     * <code>int64 label_number = 1;</code>
      * @return The labelNumber.
      */
     @java.lang.Override
-    public java.lang.String getLabelNumber() {
-      java.lang.Object ref = labelNumber_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        labelNumber_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string label_number = 1;</code>
-     * @return The bytes for labelNumber.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLabelNumberBytes() {
-      java.lang.Object ref = labelNumber_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        labelNumber_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getLabelNumber() {
+      return labelNumber_;
     }
 
     public static final int LABEL_NAME_FIELD_NUMBER = 2;
@@ -21820,198 +21642,58 @@ public final class AlgoRecord {
     }
 
     public static final int MAX_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object max_ = "";
+    private double max_ = 0D;
     /**
-     * <code>string max = 3;</code>
+     * <code>double max = 3;</code>
      * @return The max.
      */
     @java.lang.Override
-    public java.lang.String getMax() {
-      java.lang.Object ref = max_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        max_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string max = 3;</code>
-     * @return The bytes for max.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMaxBytes() {
-      java.lang.Object ref = max_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        max_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getMax() {
+      return max_;
     }
 
     public static final int MIN_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object min_ = "";
+    private double min_ = 0D;
     /**
-     * <code>string min = 4;</code>
+     * <code>double min = 4;</code>
      * @return The min.
      */
     @java.lang.Override
-    public java.lang.String getMin() {
-      java.lang.Object ref = min_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        min_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string min = 4;</code>
-     * @return The bytes for min.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMinBytes() {
-      java.lang.Object ref = min_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        min_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getMin() {
+      return min_;
     }
 
     public static final int AVG_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object avg_ = "";
+    private double avg_ = 0D;
     /**
-     * <code>string avg = 5;</code>
+     * <code>double avg = 5;</code>
      * @return The avg.
      */
     @java.lang.Override
-    public java.lang.String getAvg() {
-      java.lang.Object ref = avg_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        avg_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string avg = 5;</code>
-     * @return The bytes for avg.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAvgBytes() {
-      java.lang.Object ref = avg_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        avg_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getAvg() {
+      return avg_;
     }
 
     public static final int DELTAT_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object deltat_ = "";
+    private double deltat_ = 0D;
     /**
-     * <code>string deltat = 6;</code>
+     * <code>double deltat = 6;</code>
      * @return The deltat.
      */
     @java.lang.Override
-    public java.lang.String getDeltat() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        deltat_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string deltat = 6;</code>
-     * @return The bytes for deltat.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDeltatBytes() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        deltat_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getDeltat() {
+      return deltat_;
     }
 
     public static final int RATIO_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object ratio_ = "";
+    private double ratio_ = 0D;
     /**
-     * <code>string ratio = 7;</code>
+     * <code>double ratio = 7;</code>
      * @return The ratio.
      */
     @java.lang.Override
-    public java.lang.String getRatio() {
-      java.lang.Object ref = ratio_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        ratio_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string ratio = 7;</code>
-     * @return The bytes for ratio.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRatioBytes() {
-      java.lang.Object ref = ratio_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        ratio_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getRatio() {
+      return ratio_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -22028,26 +21710,26 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(labelNumber_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, labelNumber_);
+      if (labelNumber_ != 0L) {
+        output.writeInt64(1, labelNumber_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(labelName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, labelName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(max_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, max_);
+      if (java.lang.Double.doubleToRawLongBits(max_) != 0) {
+        output.writeDouble(3, max_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(min_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, min_);
+      if (java.lang.Double.doubleToRawLongBits(min_) != 0) {
+        output.writeDouble(4, min_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avg_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, avg_);
+      if (java.lang.Double.doubleToRawLongBits(avg_) != 0) {
+        output.writeDouble(5, avg_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, deltat_);
+      if (java.lang.Double.doubleToRawLongBits(deltat_) != 0) {
+        output.writeDouble(6, deltat_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(ratio_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, ratio_);
+      if (java.lang.Double.doubleToRawLongBits(ratio_) != 0) {
+        output.writeDouble(7, ratio_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -22058,26 +21740,32 @@ public final class AlgoRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(labelNumber_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, labelNumber_);
+      if (labelNumber_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, labelNumber_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(labelName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, labelName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(max_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, max_);
+      if (java.lang.Double.doubleToRawLongBits(max_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, max_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(min_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, min_);
+      if (java.lang.Double.doubleToRawLongBits(min_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(4, min_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avg_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, avg_);
+      if (java.lang.Double.doubleToRawLongBits(avg_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(5, avg_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, deltat_);
+      if (java.lang.Double.doubleToRawLongBits(deltat_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(6, deltat_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(ratio_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, ratio_);
+      if (java.lang.Double.doubleToRawLongBits(ratio_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(7, ratio_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -22094,20 +21782,25 @@ public final class AlgoRecord {
       }
       data.medical.AlgoRecord.MaskArrayRegions other = (data.medical.AlgoRecord.MaskArrayRegions) obj;
 
-      if (!getLabelNumber()
-          .equals(other.getLabelNumber())) return false;
+      if (getLabelNumber()
+          != other.getLabelNumber()) return false;
       if (!getLabelName()
           .equals(other.getLabelName())) return false;
-      if (!getMax()
-          .equals(other.getMax())) return false;
-      if (!getMin()
-          .equals(other.getMin())) return false;
-      if (!getAvg()
-          .equals(other.getAvg())) return false;
-      if (!getDeltat()
-          .equals(other.getDeltat())) return false;
-      if (!getRatio()
-          .equals(other.getRatio())) return false;
+      if (java.lang.Double.doubleToLongBits(getMax())
+          != java.lang.Double.doubleToLongBits(
+              other.getMax())) return false;
+      if (java.lang.Double.doubleToLongBits(getMin())
+          != java.lang.Double.doubleToLongBits(
+              other.getMin())) return false;
+      if (java.lang.Double.doubleToLongBits(getAvg())
+          != java.lang.Double.doubleToLongBits(
+              other.getAvg())) return false;
+      if (java.lang.Double.doubleToLongBits(getDeltat())
+          != java.lang.Double.doubleToLongBits(
+              other.getDeltat())) return false;
+      if (java.lang.Double.doubleToLongBits(getRatio())
+          != java.lang.Double.doubleToLongBits(
+              other.getRatio())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -22120,19 +21813,25 @@ public final class AlgoRecord {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + LABEL_NUMBER_FIELD_NUMBER;
-      hash = (53 * hash) + getLabelNumber().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLabelNumber());
       hash = (37 * hash) + LABEL_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getLabelName().hashCode();
       hash = (37 * hash) + MAX_FIELD_NUMBER;
-      hash = (53 * hash) + getMax().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getMax()));
       hash = (37 * hash) + MIN_FIELD_NUMBER;
-      hash = (53 * hash) + getMin().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getMin()));
       hash = (37 * hash) + AVG_FIELD_NUMBER;
-      hash = (53 * hash) + getAvg().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getAvg()));
       hash = (37 * hash) + DELTAT_FIELD_NUMBER;
-      hash = (53 * hash) + getDeltat().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getDeltat()));
       hash = (37 * hash) + RATIO_FIELD_NUMBER;
-      hash = (53 * hash) + getRatio().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getRatio()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22264,13 +21963,13 @@ public final class AlgoRecord {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        labelNumber_ = "";
+        labelNumber_ = 0L;
         labelName_ = "";
-        max_ = "";
-        min_ = "";
-        avg_ = "";
-        deltat_ = "";
-        ratio_ = "";
+        max_ = 0D;
+        min_ = 0D;
+        avg_ = 0D;
+        deltat_ = 0D;
+        ratio_ = 0D;
         return this;
       }
 
@@ -22371,40 +22070,28 @@ public final class AlgoRecord {
 
       public Builder mergeFrom(data.medical.AlgoRecord.MaskArrayRegions other) {
         if (other == data.medical.AlgoRecord.MaskArrayRegions.getDefaultInstance()) return this;
-        if (!other.getLabelNumber().isEmpty()) {
-          labelNumber_ = other.labelNumber_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getLabelNumber() != 0L) {
+          setLabelNumber(other.getLabelNumber());
         }
         if (!other.getLabelName().isEmpty()) {
           labelName_ = other.labelName_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getMax().isEmpty()) {
-          max_ = other.max_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getMax() != 0D) {
+          setMax(other.getMax());
         }
-        if (!other.getMin().isEmpty()) {
-          min_ = other.min_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getMin() != 0D) {
+          setMin(other.getMin());
         }
-        if (!other.getAvg().isEmpty()) {
-          avg_ = other.avg_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getAvg() != 0D) {
+          setAvg(other.getAvg());
         }
-        if (!other.getDeltat().isEmpty()) {
-          deltat_ = other.deltat_;
-          bitField0_ |= 0x00000020;
-          onChanged();
+        if (other.getDeltat() != 0D) {
+          setDeltat(other.getDeltat());
         }
-        if (!other.getRatio().isEmpty()) {
-          ratio_ = other.ratio_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (other.getRatio() != 0D) {
+          setRatio(other.getRatio());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -22432,41 +22119,41 @@ public final class AlgoRecord {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                labelNumber_ = input.readStringRequireUtf8();
+              case 8: {
+                labelNumber_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 labelName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                max_ = input.readStringRequireUtf8();
+              case 25: {
+                max_ = input.readDouble();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                min_ = input.readStringRequireUtf8();
+              } // case 25
+              case 33: {
+                min_ = input.readDouble();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
-              case 42: {
-                avg_ = input.readStringRequireUtf8();
+              } // case 33
+              case 41: {
+                avg_ = input.readDouble();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
-              case 50: {
-                deltat_ = input.readStringRequireUtf8();
+              } // case 41
+              case 49: {
+                deltat_ = input.readDouble();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
-              case 58: {
-                ratio_ = input.readStringRequireUtf8();
+              } // case 49
+              case 57: {
+                ratio_ = input.readDouble();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 58
+              } // case 57
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -22484,74 +22171,34 @@ public final class AlgoRecord {
       }
       private int bitField0_;
 
-      private java.lang.Object labelNumber_ = "";
+      private long labelNumber_ ;
       /**
-       * <code>string label_number = 1;</code>
+       * <code>int64 label_number = 1;</code>
        * @return The labelNumber.
        */
-      public java.lang.String getLabelNumber() {
-        java.lang.Object ref = labelNumber_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          labelNumber_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getLabelNumber() {
+        return labelNumber_;
       }
       /**
-       * <code>string label_number = 1;</code>
-       * @return The bytes for labelNumber.
-       */
-      public com.google.protobuf.ByteString
-          getLabelNumberBytes() {
-        java.lang.Object ref = labelNumber_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          labelNumber_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string label_number = 1;</code>
+       * <code>int64 label_number = 1;</code>
        * @param value The labelNumber to set.
        * @return This builder for chaining.
        */
-      public Builder setLabelNumber(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setLabelNumber(long value) {
+
         labelNumber_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string label_number = 1;</code>
+       * <code>int64 label_number = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearLabelNumber() {
-        labelNumber_ = getDefaultInstance().getLabelNumber();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string label_number = 1;</code>
-       * @param value The bytes for labelNumber to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLabelNumberBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        labelNumber_ = value;
-        bitField0_ |= 0x00000001;
+        labelNumber_ = 0L;
         onChanged();
         return this;
       }
@@ -22628,362 +22275,162 @@ public final class AlgoRecord {
         return this;
       }
 
-      private java.lang.Object max_ = "";
+      private double max_ ;
       /**
-       * <code>string max = 3;</code>
+       * <code>double max = 3;</code>
        * @return The max.
        */
-      public java.lang.String getMax() {
-        java.lang.Object ref = max_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          max_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getMax() {
+        return max_;
       }
       /**
-       * <code>string max = 3;</code>
-       * @return The bytes for max.
-       */
-      public com.google.protobuf.ByteString
-          getMaxBytes() {
-        java.lang.Object ref = max_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          max_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string max = 3;</code>
+       * <code>double max = 3;</code>
        * @param value The max to set.
        * @return This builder for chaining.
        */
-      public Builder setMax(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMax(double value) {
+
         max_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string max = 3;</code>
+       * <code>double max = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMax() {
-        max_ = getDefaultInstance().getMax();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string max = 3;</code>
-       * @param value The bytes for max to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        max_ = value;
-        bitField0_ |= 0x00000004;
+        max_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object min_ = "";
+      private double min_ ;
       /**
-       * <code>string min = 4;</code>
+       * <code>double min = 4;</code>
        * @return The min.
        */
-      public java.lang.String getMin() {
-        java.lang.Object ref = min_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          min_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getMin() {
+        return min_;
       }
       /**
-       * <code>string min = 4;</code>
-       * @return The bytes for min.
-       */
-      public com.google.protobuf.ByteString
-          getMinBytes() {
-        java.lang.Object ref = min_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          min_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string min = 4;</code>
+       * <code>double min = 4;</code>
        * @param value The min to set.
        * @return This builder for chaining.
        */
-      public Builder setMin(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMin(double value) {
+
         min_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>string min = 4;</code>
+       * <code>double min = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMin() {
-        min_ = getDefaultInstance().getMin();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string min = 4;</code>
-       * @param value The bytes for min to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMinBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        min_ = value;
-        bitField0_ |= 0x00000008;
+        min_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object avg_ = "";
+      private double avg_ ;
       /**
-       * <code>string avg = 5;</code>
+       * <code>double avg = 5;</code>
        * @return The avg.
        */
-      public java.lang.String getAvg() {
-        java.lang.Object ref = avg_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          avg_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getAvg() {
+        return avg_;
       }
       /**
-       * <code>string avg = 5;</code>
-       * @return The bytes for avg.
-       */
-      public com.google.protobuf.ByteString
-          getAvgBytes() {
-        java.lang.Object ref = avg_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          avg_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string avg = 5;</code>
+       * <code>double avg = 5;</code>
        * @param value The avg to set.
        * @return This builder for chaining.
        */
-      public Builder setAvg(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setAvg(double value) {
+
         avg_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>string avg = 5;</code>
+       * <code>double avg = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvg() {
-        avg_ = getDefaultInstance().getAvg();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string avg = 5;</code>
-       * @param value The bytes for avg to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvgBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        avg_ = value;
-        bitField0_ |= 0x00000010;
+        avg_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object deltat_ = "";
+      private double deltat_ ;
       /**
-       * <code>string deltat = 6;</code>
+       * <code>double deltat = 6;</code>
        * @return The deltat.
        */
-      public java.lang.String getDeltat() {
-        java.lang.Object ref = deltat_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          deltat_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getDeltat() {
+        return deltat_;
       }
       /**
-       * <code>string deltat = 6;</code>
-       * @return The bytes for deltat.
-       */
-      public com.google.protobuf.ByteString
-          getDeltatBytes() {
-        java.lang.Object ref = deltat_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          deltat_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string deltat = 6;</code>
+       * <code>double deltat = 6;</code>
        * @param value The deltat to set.
        * @return This builder for chaining.
        */
-      public Builder setDeltat(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDeltat(double value) {
+
         deltat_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>string deltat = 6;</code>
+       * <code>double deltat = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeltat() {
-        deltat_ = getDefaultInstance().getDeltat();
         bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string deltat = 6;</code>
-       * @param value The bytes for deltat to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeltatBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        deltat_ = value;
-        bitField0_ |= 0x00000020;
+        deltat_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object ratio_ = "";
+      private double ratio_ ;
       /**
-       * <code>string ratio = 7;</code>
+       * <code>double ratio = 7;</code>
        * @return The ratio.
        */
-      public java.lang.String getRatio() {
-        java.lang.Object ref = ratio_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          ratio_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getRatio() {
+        return ratio_;
       }
       /**
-       * <code>string ratio = 7;</code>
-       * @return The bytes for ratio.
-       */
-      public com.google.protobuf.ByteString
-          getRatioBytes() {
-        java.lang.Object ref = ratio_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          ratio_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string ratio = 7;</code>
+       * <code>double ratio = 7;</code>
        * @param value The ratio to set.
        * @return This builder for chaining.
        */
-      public Builder setRatio(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRatio(double value) {
+
         ratio_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>string ratio = 7;</code>
+       * <code>double ratio = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRatio() {
-        ratio_ = getDefaultInstance().getRatio();
         bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string ratio = 7;</code>
-       * @param value The bytes for ratio to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRatioBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ratio_ = value;
-        bitField0_ |= 0x00000040;
+        ratio_ = 0D;
         onChanged();
         return this;
       }
@@ -23998,40 +23445,33 @@ public final class AlgoRecord {
         getNameBytes();
 
     /**
-     * <code>string location = 2;</code>
-     * @return The location.
+     * <code>repeated int64 location = 2;</code>
+     * @return A list containing the location.
      */
-    java.lang.String getLocation();
+    java.util.List<java.lang.Long> getLocationList();
     /**
-     * <code>string location = 2;</code>
-     * @return The bytes for location.
+     * <code>repeated int64 location = 2;</code>
+     * @return The count of location.
      */
-    com.google.protobuf.ByteString
-        getLocationBytes();
+    int getLocationCount();
+    /**
+     * <code>repeated int64 location = 2;</code>
+     * @param index The index of the element to return.
+     * @return The location at the given index.
+     */
+    long getLocation(int index);
 
     /**
-     * <code>string temp = 3;</code>
+     * <code>double temp = 3;</code>
      * @return The temp.
      */
-    java.lang.String getTemp();
-    /**
-     * <code>string temp = 3;</code>
-     * @return The bytes for temp.
-     */
-    com.google.protobuf.ByteString
-        getTempBytes();
+    double getTemp();
 
     /**
-     * <code>string deltat = 4;</code>
+     * <code>double deltat = 4;</code>
      * @return The deltat.
      */
-    java.lang.String getDeltat();
-    /**
-     * <code>string deltat = 4;</code>
-     * @return The bytes for deltat.
-     */
-    com.google.protobuf.ByteString
-        getDeltatBytes();
+    double getDeltat();
 
     /**
      * <code>string code = 5;</code>
@@ -24046,52 +23486,28 @@ public final class AlgoRecord {
         getCodeBytes();
 
     /**
-     * <code>string status = 6;</code>
+     * <code>int64 status = 6;</code>
      * @return The status.
      */
-    java.lang.String getStatus();
-    /**
-     * <code>string status = 6;</code>
-     * @return The bytes for status.
-     */
-    com.google.protobuf.ByteString
-        getStatusBytes();
+    long getStatus();
 
     /**
-     * <code>string deviation = 7;</code>
+     * <code>double deviation = 7;</code>
      * @return The deviation.
      */
-    java.lang.String getDeviation();
-    /**
-     * <code>string deviation = 7;</code>
-     * @return The bytes for deviation.
-     */
-    com.google.protobuf.ByteString
-        getDeviationBytes();
+    double getDeviation();
 
     /**
-     * <code>string difference = 8;</code>
+     * <code>double difference = 8;</code>
      * @return The difference.
      */
-    java.lang.String getDifference();
-    /**
-     * <code>string difference = 8;</code>
-     * @return The bytes for difference.
-     */
-    com.google.protobuf.ByteString
-        getDifferenceBytes();
+    double getDifference();
 
     /**
-     * <code>string current_temperature = 9;</code>
+     * <code>double current_temperature = 9;</code>
      * @return The currentTemperature.
      */
-    java.lang.String getCurrentTemperature();
-    /**
-     * <code>string current_temperature = 9;</code>
-     * @return The bytes for currentTemperature.
-     */
-    com.google.protobuf.ByteString
-        getCurrentTemperatureBytes();
+    double getCurrentTemperature();
   }
   /**
    * Protobuf type {@code data.medical.PointArrayPoints}
@@ -24107,14 +23523,8 @@ public final class AlgoRecord {
     }
     private PointArrayPoints() {
       name_ = "";
-      location_ = "";
-      temp_ = "";
-      deltat_ = "";
+      location_ = emptyLongList();
       code_ = "";
-      status_ = "";
-      deviation_ = "";
-      difference_ = "";
-      currentTemperature_ = "";
     }
 
     @java.lang.Override
@@ -24178,119 +23588,53 @@ public final class AlgoRecord {
 
     public static final int LOCATION_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object location_ = "";
+    private com.google.protobuf.Internal.LongList location_;
     /**
-     * <code>string location = 2;</code>
-     * @return The location.
+     * <code>repeated int64 location = 2;</code>
+     * @return A list containing the location.
      */
     @java.lang.Override
-    public java.lang.String getLocation() {
-      java.lang.Object ref = location_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        location_ = s;
-        return s;
-      }
+    public java.util.List<java.lang.Long>
+        getLocationList() {
+      return location_;
     }
     /**
-     * <code>string location = 2;</code>
-     * @return The bytes for location.
+     * <code>repeated int64 location = 2;</code>
+     * @return The count of location.
      */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLocationBytes() {
-      java.lang.Object ref = location_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        location_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getLocationCount() {
+      return location_.size();
     }
+    /**
+     * <code>repeated int64 location = 2;</code>
+     * @param index The index of the element to return.
+     * @return The location at the given index.
+     */
+    public long getLocation(int index) {
+      return location_.getLong(index);
+    }
+    private int locationMemoizedSerializedSize = -1;
 
     public static final int TEMP_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object temp_ = "";
+    private double temp_ = 0D;
     /**
-     * <code>string temp = 3;</code>
+     * <code>double temp = 3;</code>
      * @return The temp.
      */
     @java.lang.Override
-    public java.lang.String getTemp() {
-      java.lang.Object ref = temp_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        temp_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string temp = 3;</code>
-     * @return The bytes for temp.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTempBytes() {
-      java.lang.Object ref = temp_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        temp_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getTemp() {
+      return temp_;
     }
 
     public static final int DELTAT_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object deltat_ = "";
+    private double deltat_ = 0D;
     /**
-     * <code>string deltat = 4;</code>
+     * <code>double deltat = 4;</code>
      * @return The deltat.
      */
     @java.lang.Override
-    public java.lang.String getDeltat() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        deltat_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string deltat = 4;</code>
-     * @return The bytes for deltat.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDeltatBytes() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        deltat_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getDeltat() {
+      return deltat_;
     }
 
     public static final int CODE_FIELD_NUMBER = 5;
@@ -24333,159 +23677,47 @@ public final class AlgoRecord {
     }
 
     public static final int STATUS_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object status_ = "";
+    private long status_ = 0L;
     /**
-     * <code>string status = 6;</code>
+     * <code>int64 status = 6;</code>
      * @return The status.
      */
     @java.lang.Override
-    public java.lang.String getStatus() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        status_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string status = 6;</code>
-     * @return The bytes for status.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getStatusBytes() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        status_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getStatus() {
+      return status_;
     }
 
     public static final int DEVIATION_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object deviation_ = "";
+    private double deviation_ = 0D;
     /**
-     * <code>string deviation = 7;</code>
+     * <code>double deviation = 7;</code>
      * @return The deviation.
      */
     @java.lang.Override
-    public java.lang.String getDeviation() {
-      java.lang.Object ref = deviation_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        deviation_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string deviation = 7;</code>
-     * @return The bytes for deviation.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDeviationBytes() {
-      java.lang.Object ref = deviation_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        deviation_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getDeviation() {
+      return deviation_;
     }
 
     public static final int DIFFERENCE_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object difference_ = "";
+    private double difference_ = 0D;
     /**
-     * <code>string difference = 8;</code>
+     * <code>double difference = 8;</code>
      * @return The difference.
      */
     @java.lang.Override
-    public java.lang.String getDifference() {
-      java.lang.Object ref = difference_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        difference_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string difference = 8;</code>
-     * @return The bytes for difference.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDifferenceBytes() {
-      java.lang.Object ref = difference_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        difference_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getDifference() {
+      return difference_;
     }
 
     public static final int CURRENT_TEMPERATURE_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object currentTemperature_ = "";
+    private double currentTemperature_ = 0D;
     /**
-     * <code>string current_temperature = 9;</code>
+     * <code>double current_temperature = 9;</code>
      * @return The currentTemperature.
      */
     @java.lang.Override
-    public java.lang.String getCurrentTemperature() {
-      java.lang.Object ref = currentTemperature_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        currentTemperature_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string current_temperature = 9;</code>
-     * @return The bytes for currentTemperature.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCurrentTemperatureBytes() {
-      java.lang.Object ref = currentTemperature_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        currentTemperature_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getCurrentTemperature() {
+      return currentTemperature_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -24502,32 +23734,37 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, location_);
+      if (getLocationList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(locationMemoizedSerializedSize);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temp_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, temp_);
+      for (int i = 0; i < location_.size(); i++) {
+        output.writeInt64NoTag(location_.getLong(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, deltat_);
+      if (java.lang.Double.doubleToRawLongBits(temp_) != 0) {
+        output.writeDouble(3, temp_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(deltat_) != 0) {
+        output.writeDouble(4, deltat_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, code_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, status_);
+      if (status_ != 0L) {
+        output.writeInt64(6, status_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviation_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, deviation_);
+      if (java.lang.Double.doubleToRawLongBits(deviation_) != 0) {
+        output.writeDouble(7, deviation_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(difference_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, difference_);
+      if (java.lang.Double.doubleToRawLongBits(difference_) != 0) {
+        output.writeDouble(8, difference_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentTemperature_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, currentTemperature_);
+      if (java.lang.Double.doubleToRawLongBits(currentTemperature_) != 0) {
+        output.writeDouble(9, currentTemperature_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -24541,29 +23778,46 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, location_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < location_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt64SizeNoTag(location_.getLong(i));
+        }
+        size += dataSize;
+        if (!getLocationList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        locationMemoizedSerializedSize = dataSize;
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temp_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, temp_);
+      if (java.lang.Double.doubleToRawLongBits(temp_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, temp_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, deltat_);
+      if (java.lang.Double.doubleToRawLongBits(deltat_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(4, deltat_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, code_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, status_);
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, status_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviation_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, deviation_);
+      if (java.lang.Double.doubleToRawLongBits(deviation_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(7, deviation_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(difference_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, difference_);
+      if (java.lang.Double.doubleToRawLongBits(difference_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(8, difference_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentTemperature_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, currentTemperature_);
+      if (java.lang.Double.doubleToRawLongBits(currentTemperature_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(9, currentTemperature_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -24582,22 +23836,27 @@ public final class AlgoRecord {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getLocation()
-          .equals(other.getLocation())) return false;
-      if (!getTemp()
-          .equals(other.getTemp())) return false;
-      if (!getDeltat()
-          .equals(other.getDeltat())) return false;
+      if (!getLocationList()
+          .equals(other.getLocationList())) return false;
+      if (java.lang.Double.doubleToLongBits(getTemp())
+          != java.lang.Double.doubleToLongBits(
+              other.getTemp())) return false;
+      if (java.lang.Double.doubleToLongBits(getDeltat())
+          != java.lang.Double.doubleToLongBits(
+              other.getDeltat())) return false;
       if (!getCode()
           .equals(other.getCode())) return false;
-      if (!getStatus()
-          .equals(other.getStatus())) return false;
-      if (!getDeviation()
-          .equals(other.getDeviation())) return false;
-      if (!getDifference()
-          .equals(other.getDifference())) return false;
-      if (!getCurrentTemperature()
-          .equals(other.getCurrentTemperature())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (java.lang.Double.doubleToLongBits(getDeviation())
+          != java.lang.Double.doubleToLongBits(
+              other.getDeviation())) return false;
+      if (java.lang.Double.doubleToLongBits(getDifference())
+          != java.lang.Double.doubleToLongBits(
+              other.getDifference())) return false;
+      if (java.lang.Double.doubleToLongBits(getCurrentTemperature())
+          != java.lang.Double.doubleToLongBits(
+              other.getCurrentTemperature())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -24611,22 +23870,30 @@ public final class AlgoRecord {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + LOCATION_FIELD_NUMBER;
-      hash = (53 * hash) + getLocation().hashCode();
+      if (getLocationCount() > 0) {
+        hash = (37 * hash) + LOCATION_FIELD_NUMBER;
+        hash = (53 * hash) + getLocationList().hashCode();
+      }
       hash = (37 * hash) + TEMP_FIELD_NUMBER;
-      hash = (53 * hash) + getTemp().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getTemp()));
       hash = (37 * hash) + DELTAT_FIELD_NUMBER;
-      hash = (53 * hash) + getDeltat().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getDeltat()));
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getStatus().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
       hash = (37 * hash) + DEVIATION_FIELD_NUMBER;
-      hash = (53 * hash) + getDeviation().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getDeviation()));
       hash = (37 * hash) + DIFFERENCE_FIELD_NUMBER;
-      hash = (53 * hash) + getDifference().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getDifference()));
       hash = (37 * hash) + CURRENT_TEMPERATURE_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentTemperature().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getCurrentTemperature()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -24759,14 +24026,14 @@ public final class AlgoRecord {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        location_ = "";
-        temp_ = "";
-        deltat_ = "";
+        location_ = emptyLongList();
+        temp_ = 0D;
+        deltat_ = 0D;
         code_ = "";
-        status_ = "";
-        deviation_ = "";
-        difference_ = "";
-        currentTemperature_ = "";
+        status_ = 0L;
+        deviation_ = 0D;
+        difference_ = 0D;
+        currentTemperature_ = 0D;
         return this;
       }
 
@@ -24793,18 +24060,24 @@ public final class AlgoRecord {
       @java.lang.Override
       public data.medical.AlgoRecord.PointArrayPoints buildPartial() {
         data.medical.AlgoRecord.PointArrayPoints result = new data.medical.AlgoRecord.PointArrayPoints(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(data.medical.AlgoRecord.PointArrayPoints result) {
+        if (((bitField0_ & 0x00000002) != 0)) {
+          location_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000002);
+        }
+        result.location_ = location_;
       }
 
       private void buildPartial0(data.medical.AlgoRecord.PointArrayPoints result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.name_ = name_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.location_ = location_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.temp_ = temp_;
@@ -24878,45 +24151,38 @@ public final class AlgoRecord {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getLocation().isEmpty()) {
-          location_ = other.location_;
-          bitField0_ |= 0x00000002;
+        if (!other.location_.isEmpty()) {
+          if (location_.isEmpty()) {
+            location_ = other.location_;
+            bitField0_ = (bitField0_ & ~0x00000002);
+          } else {
+            ensureLocationIsMutable();
+            location_.addAll(other.location_);
+          }
           onChanged();
         }
-        if (!other.getTemp().isEmpty()) {
-          temp_ = other.temp_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getTemp() != 0D) {
+          setTemp(other.getTemp());
         }
-        if (!other.getDeltat().isEmpty()) {
-          deltat_ = other.deltat_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getDeltat() != 0D) {
+          setDeltat(other.getDeltat());
         }
         if (!other.getCode().isEmpty()) {
           code_ = other.code_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getStatus().isEmpty()) {
-          status_ = other.status_;
-          bitField0_ |= 0x00000020;
-          onChanged();
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
         }
-        if (!other.getDeviation().isEmpty()) {
-          deviation_ = other.deviation_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (other.getDeviation() != 0D) {
+          setDeviation(other.getDeviation());
         }
-        if (!other.getDifference().isEmpty()) {
-          difference_ = other.difference_;
-          bitField0_ |= 0x00000080;
-          onChanged();
+        if (other.getDifference() != 0D) {
+          setDifference(other.getDifference());
         }
-        if (!other.getCurrentTemperature().isEmpty()) {
-          currentTemperature_ = other.currentTemperature_;
-          bitField0_ |= 0x00000100;
-          onChanged();
+        if (other.getCurrentTemperature() != 0D) {
+          setCurrentTemperature(other.getCurrentTemperature());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -24949,46 +24215,57 @@ public final class AlgoRecord {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 16: {
+                long v = input.readInt64();
+                ensureLocationIsMutable();
+                location_.addLong(v);
+                break;
+              } // case 16
               case 18: {
-                location_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureLocationIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  location_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
                 break;
               } // case 18
-              case 26: {
-                temp_ = input.readStringRequireUtf8();
+              case 25: {
+                temp_ = input.readDouble();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                deltat_ = input.readStringRequireUtf8();
+              } // case 25
+              case 33: {
+                deltat_ = input.readDouble();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
+              } // case 33
               case 42: {
                 code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
-              case 50: {
-                status_ = input.readStringRequireUtf8();
+              case 48: {
+                status_ = input.readInt64();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
-              case 58: {
-                deviation_ = input.readStringRequireUtf8();
+              } // case 48
+              case 57: {
+                deviation_ = input.readDouble();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 58
-              case 66: {
-                difference_ = input.readStringRequireUtf8();
+              } // case 57
+              case 65: {
+                difference_ = input.readDouble();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 66
-              case 74: {
-                currentTemperature_ = input.readStringRequireUtf8();
+              } // case 65
+              case 73: {
+                currentTemperature_ = input.readDouble();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 74
+              } // case 73
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -25078,218 +24355,147 @@ public final class AlgoRecord {
         return this;
       }
 
-      private java.lang.Object location_ = "";
-      /**
-       * <code>string location = 2;</code>
-       * @return The location.
-       */
-      public java.lang.String getLocation() {
-        java.lang.Object ref = location_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          location_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.Internal.LongList location_ = emptyLongList();
+      private void ensureLocationIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          location_ = mutableCopy(location_);
+          bitField0_ |= 0x00000002;
         }
       }
       /**
-       * <code>string location = 2;</code>
-       * @return The bytes for location.
+       * <code>repeated int64 location = 2;</code>
+       * @return A list containing the location.
        */
-      public com.google.protobuf.ByteString
-          getLocationBytes() {
-        java.lang.Object ref = location_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          location_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+      public java.util.List<java.lang.Long>
+          getLocationList() {
+        return ((bitField0_ & 0x00000002) != 0) ?
+                 java.util.Collections.unmodifiableList(location_) : location_;
       }
       /**
-       * <code>string location = 2;</code>
+       * <code>repeated int64 location = 2;</code>
+       * @return The count of location.
+       */
+      public int getLocationCount() {
+        return location_.size();
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
+       * @param index The index of the element to return.
+       * @return The location at the given index.
+       */
+      public long getLocation(int index) {
+        return location_.getLong(index);
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
+       * @param index The index to set the value at.
        * @param value The location to set.
        * @return This builder for chaining.
        */
       public Builder setLocation(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        location_ = value;
-        bitField0_ |= 0x00000002;
+          int index, long value) {
+
+        ensureLocationIsMutable();
+        location_.setLong(index, value);
         onChanged();
         return this;
       }
       /**
-       * <code>string location = 2;</code>
+       * <code>repeated int64 location = 2;</code>
+       * @param value The location to add.
+       * @return This builder for chaining.
+       */
+      public Builder addLocation(long value) {
+
+        ensureLocationIsMutable();
+        location_.addLong(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
+       * @param values The location to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLocation(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureLocationIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, location_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocation() {
-        location_ = getDefaultInstance().getLocation();
+        location_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
-      /**
-       * <code>string location = 2;</code>
-       * @param value The bytes for location to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLocationBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        location_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
 
-      private java.lang.Object temp_ = "";
+      private double temp_ ;
       /**
-       * <code>string temp = 3;</code>
+       * <code>double temp = 3;</code>
        * @return The temp.
        */
-      public java.lang.String getTemp() {
-        java.lang.Object ref = temp_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          temp_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getTemp() {
+        return temp_;
       }
       /**
-       * <code>string temp = 3;</code>
-       * @return The bytes for temp.
-       */
-      public com.google.protobuf.ByteString
-          getTempBytes() {
-        java.lang.Object ref = temp_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          temp_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string temp = 3;</code>
+       * <code>double temp = 3;</code>
        * @param value The temp to set.
        * @return This builder for chaining.
        */
-      public Builder setTemp(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTemp(double value) {
+
         temp_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string temp = 3;</code>
+       * <code>double temp = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemp() {
-        temp_ = getDefaultInstance().getTemp();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string temp = 3;</code>
-       * @param value The bytes for temp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTempBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        temp_ = value;
-        bitField0_ |= 0x00000004;
+        temp_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object deltat_ = "";
+      private double deltat_ ;
       /**
-       * <code>string deltat = 4;</code>
+       * <code>double deltat = 4;</code>
        * @return The deltat.
        */
-      public java.lang.String getDeltat() {
-        java.lang.Object ref = deltat_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          deltat_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getDeltat() {
+        return deltat_;
       }
       /**
-       * <code>string deltat = 4;</code>
-       * @return The bytes for deltat.
-       */
-      public com.google.protobuf.ByteString
-          getDeltatBytes() {
-        java.lang.Object ref = deltat_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          deltat_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string deltat = 4;</code>
+       * <code>double deltat = 4;</code>
        * @param value The deltat to set.
        * @return This builder for chaining.
        */
-      public Builder setDeltat(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDeltat(double value) {
+
         deltat_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>string deltat = 4;</code>
+       * <code>double deltat = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeltat() {
-        deltat_ = getDefaultInstance().getDeltat();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string deltat = 4;</code>
-       * @param value The bytes for deltat to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeltatBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        deltat_ = value;
-        bitField0_ |= 0x00000008;
+        deltat_ = 0D;
         onChanged();
         return this;
       }
@@ -25366,290 +24572,130 @@ public final class AlgoRecord {
         return this;
       }
 
-      private java.lang.Object status_ = "";
+      private long status_ ;
       /**
-       * <code>string status = 6;</code>
+       * <code>int64 status = 6;</code>
        * @return The status.
        */
-      public java.lang.String getStatus() {
-        java.lang.Object ref = status_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          status_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
       }
       /**
-       * <code>string status = 6;</code>
-       * @return The bytes for status.
-       */
-      public com.google.protobuf.ByteString
-          getStatusBytes() {
-        java.lang.Object ref = status_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          status_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string status = 6;</code>
+       * <code>int64 status = 6;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setStatus(long value) {
+
         status_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>string status = 6;</code>
+       * <code>int64 status = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        status_ = getDefaultInstance().getStatus();
         bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string status = 6;</code>
-       * @param value The bytes for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        status_ = value;
-        bitField0_ |= 0x00000020;
+        status_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object deviation_ = "";
+      private double deviation_ ;
       /**
-       * <code>string deviation = 7;</code>
+       * <code>double deviation = 7;</code>
        * @return The deviation.
        */
-      public java.lang.String getDeviation() {
-        java.lang.Object ref = deviation_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          deviation_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getDeviation() {
+        return deviation_;
       }
       /**
-       * <code>string deviation = 7;</code>
-       * @return The bytes for deviation.
-       */
-      public com.google.protobuf.ByteString
-          getDeviationBytes() {
-        java.lang.Object ref = deviation_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          deviation_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string deviation = 7;</code>
+       * <code>double deviation = 7;</code>
        * @param value The deviation to set.
        * @return This builder for chaining.
        */
-      public Builder setDeviation(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDeviation(double value) {
+
         deviation_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>string deviation = 7;</code>
+       * <code>double deviation = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviation() {
-        deviation_ = getDefaultInstance().getDeviation();
         bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string deviation = 7;</code>
-       * @param value The bytes for deviation to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeviationBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        deviation_ = value;
-        bitField0_ |= 0x00000040;
+        deviation_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object difference_ = "";
+      private double difference_ ;
       /**
-       * <code>string difference = 8;</code>
+       * <code>double difference = 8;</code>
        * @return The difference.
        */
-      public java.lang.String getDifference() {
-        java.lang.Object ref = difference_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          difference_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getDifference() {
+        return difference_;
       }
       /**
-       * <code>string difference = 8;</code>
-       * @return The bytes for difference.
-       */
-      public com.google.protobuf.ByteString
-          getDifferenceBytes() {
-        java.lang.Object ref = difference_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          difference_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string difference = 8;</code>
+       * <code>double difference = 8;</code>
        * @param value The difference to set.
        * @return This builder for chaining.
        */
-      public Builder setDifference(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDifference(double value) {
+
         difference_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>string difference = 8;</code>
+       * <code>double difference = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifference() {
-        difference_ = getDefaultInstance().getDifference();
         bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string difference = 8;</code>
-       * @param value The bytes for difference to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDifferenceBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        difference_ = value;
-        bitField0_ |= 0x00000080;
+        difference_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object currentTemperature_ = "";
+      private double currentTemperature_ ;
       /**
-       * <code>string current_temperature = 9;</code>
+       * <code>double current_temperature = 9;</code>
        * @return The currentTemperature.
        */
-      public java.lang.String getCurrentTemperature() {
-        java.lang.Object ref = currentTemperature_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          currentTemperature_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getCurrentTemperature() {
+        return currentTemperature_;
       }
       /**
-       * <code>string current_temperature = 9;</code>
-       * @return The bytes for currentTemperature.
-       */
-      public com.google.protobuf.ByteString
-          getCurrentTemperatureBytes() {
-        java.lang.Object ref = currentTemperature_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          currentTemperature_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string current_temperature = 9;</code>
+       * <code>double current_temperature = 9;</code>
        * @param value The currentTemperature to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentTemperature(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setCurrentTemperature(double value) {
+
         currentTemperature_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>string current_temperature = 9;</code>
+       * <code>double current_temperature = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurrentTemperature() {
-        currentTemperature_ = getDefaultInstance().getCurrentTemperature();
         bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string current_temperature = 9;</code>
-       * @param value The bytes for currentTemperature to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurrentTemperatureBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        currentTemperature_ = value;
-        bitField0_ |= 0x00000100;
+        currentTemperature_ = 0D;
         onChanged();
         return this;
       }
@@ -25746,52 +24792,28 @@ public final class AlgoRecord {
         getCodeBytes();
 
     /**
-     * <code>string jingluo_status = 3;</code>
+     * <code>int64 jingluo_status = 3;</code>
      * @return The jingluoStatus.
      */
-    java.lang.String getJingluoStatus();
-    /**
-     * <code>string jingluo_status = 3;</code>
-     * @return The bytes for jingluoStatus.
-     */
-    com.google.protobuf.ByteString
-        getJingluoStatusBytes();
+    long getJingluoStatus();
 
     /**
-     * <code>string jingluo_deviation = 4;</code>
+     * <code>double jingluo_deviation = 4;</code>
      * @return The jingluoDeviation.
      */
-    java.lang.String getJingluoDeviation();
-    /**
-     * <code>string jingluo_deviation = 4;</code>
-     * @return The bytes for jingluoDeviation.
-     */
-    com.google.protobuf.ByteString
-        getJingluoDeviationBytes();
+    double getJingluoDeviation();
 
     /**
-     * <code>string circle_status = 5;</code>
+     * <code>int64 circle_status = 5;</code>
      * @return The circleStatus.
      */
-    java.lang.String getCircleStatus();
-    /**
-     * <code>string circle_status = 5;</code>
-     * @return The bytes for circleStatus.
-     */
-    com.google.protobuf.ByteString
-        getCircleStatusBytes();
+    long getCircleStatus();
 
     /**
-     * <code>string circle_deviation = 6;</code>
+     * <code>double circle_deviation = 6;</code>
      * @return The circleDeviation.
      */
-    java.lang.String getCircleDeviation();
-    /**
-     * <code>string circle_deviation = 6;</code>
-     * @return The bytes for circleDeviation.
-     */
-    com.google.protobuf.ByteString
-        getCircleDeviationBytes();
+    double getCircleDeviation();
   }
   /**
    * Protobuf type {@code data.medical.JingluoArray}
@@ -25808,10 +24830,6 @@ public final class AlgoRecord {
     private JingluoArray() {
       name_ = "";
       code_ = "";
-      jingluoStatus_ = "";
-      jingluoDeviation_ = "";
-      circleStatus_ = "";
-      circleDeviation_ = "";
     }
 
     @java.lang.Override
@@ -25913,159 +24931,47 @@ public final class AlgoRecord {
     }
 
     public static final int JINGLUO_STATUS_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object jingluoStatus_ = "";
+    private long jingluoStatus_ = 0L;
     /**
-     * <code>string jingluo_status = 3;</code>
+     * <code>int64 jingluo_status = 3;</code>
      * @return The jingluoStatus.
      */
     @java.lang.Override
-    public java.lang.String getJingluoStatus() {
-      java.lang.Object ref = jingluoStatus_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        jingluoStatus_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string jingluo_status = 3;</code>
-     * @return The bytes for jingluoStatus.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getJingluoStatusBytes() {
-      java.lang.Object ref = jingluoStatus_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        jingluoStatus_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getJingluoStatus() {
+      return jingluoStatus_;
     }
 
     public static final int JINGLUO_DEVIATION_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object jingluoDeviation_ = "";
+    private double jingluoDeviation_ = 0D;
     /**
-     * <code>string jingluo_deviation = 4;</code>
+     * <code>double jingluo_deviation = 4;</code>
      * @return The jingluoDeviation.
      */
     @java.lang.Override
-    public java.lang.String getJingluoDeviation() {
-      java.lang.Object ref = jingluoDeviation_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        jingluoDeviation_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string jingluo_deviation = 4;</code>
-     * @return The bytes for jingluoDeviation.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getJingluoDeviationBytes() {
-      java.lang.Object ref = jingluoDeviation_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        jingluoDeviation_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getJingluoDeviation() {
+      return jingluoDeviation_;
     }
 
     public static final int CIRCLE_STATUS_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object circleStatus_ = "";
+    private long circleStatus_ = 0L;
     /**
-     * <code>string circle_status = 5;</code>
+     * <code>int64 circle_status = 5;</code>
      * @return The circleStatus.
      */
     @java.lang.Override
-    public java.lang.String getCircleStatus() {
-      java.lang.Object ref = circleStatus_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        circleStatus_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string circle_status = 5;</code>
-     * @return The bytes for circleStatus.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCircleStatusBytes() {
-      java.lang.Object ref = circleStatus_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        circleStatus_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getCircleStatus() {
+      return circleStatus_;
     }
 
     public static final int CIRCLE_DEVIATION_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object circleDeviation_ = "";
+    private double circleDeviation_ = 0D;
     /**
-     * <code>string circle_deviation = 6;</code>
+     * <code>double circle_deviation = 6;</code>
      * @return The circleDeviation.
      */
     @java.lang.Override
-    public java.lang.String getCircleDeviation() {
-      java.lang.Object ref = circleDeviation_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        circleDeviation_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string circle_deviation = 6;</code>
-     * @return The bytes for circleDeviation.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCircleDeviationBytes() {
-      java.lang.Object ref = circleDeviation_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        circleDeviation_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getCircleDeviation() {
+      return circleDeviation_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -26088,17 +24994,17 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(jingluoStatus_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, jingluoStatus_);
+      if (jingluoStatus_ != 0L) {
+        output.writeInt64(3, jingluoStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(jingluoDeviation_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, jingluoDeviation_);
+      if (java.lang.Double.doubleToRawLongBits(jingluoDeviation_) != 0) {
+        output.writeDouble(4, jingluoDeviation_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(circleStatus_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, circleStatus_);
+      if (circleStatus_ != 0L) {
+        output.writeInt64(5, circleStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(circleDeviation_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, circleDeviation_);
+      if (java.lang.Double.doubleToRawLongBits(circleDeviation_) != 0) {
+        output.writeDouble(6, circleDeviation_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -26115,17 +25021,21 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(jingluoStatus_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, jingluoStatus_);
+      if (jingluoStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, jingluoStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(jingluoDeviation_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, jingluoDeviation_);
+      if (java.lang.Double.doubleToRawLongBits(jingluoDeviation_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(4, jingluoDeviation_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(circleStatus_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, circleStatus_);
+      if (circleStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, circleStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(circleDeviation_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, circleDeviation_);
+      if (java.lang.Double.doubleToRawLongBits(circleDeviation_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(6, circleDeviation_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -26146,14 +25056,16 @@ public final class AlgoRecord {
           .equals(other.getName())) return false;
       if (!getCode()
           .equals(other.getCode())) return false;
-      if (!getJingluoStatus()
-          .equals(other.getJingluoStatus())) return false;
-      if (!getJingluoDeviation()
-          .equals(other.getJingluoDeviation())) return false;
-      if (!getCircleStatus()
-          .equals(other.getCircleStatus())) return false;
-      if (!getCircleDeviation()
-          .equals(other.getCircleDeviation())) return false;
+      if (getJingluoStatus()
+          != other.getJingluoStatus()) return false;
+      if (java.lang.Double.doubleToLongBits(getJingluoDeviation())
+          != java.lang.Double.doubleToLongBits(
+              other.getJingluoDeviation())) return false;
+      if (getCircleStatus()
+          != other.getCircleStatus()) return false;
+      if (java.lang.Double.doubleToLongBits(getCircleDeviation())
+          != java.lang.Double.doubleToLongBits(
+              other.getCircleDeviation())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -26170,13 +25082,17 @@ public final class AlgoRecord {
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + JINGLUO_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getJingluoStatus().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getJingluoStatus());
       hash = (37 * hash) + JINGLUO_DEVIATION_FIELD_NUMBER;
-      hash = (53 * hash) + getJingluoDeviation().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getJingluoDeviation()));
       hash = (37 * hash) + CIRCLE_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getCircleStatus().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCircleStatus());
       hash = (37 * hash) + CIRCLE_DEVIATION_FIELD_NUMBER;
-      hash = (53 * hash) + getCircleDeviation().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getCircleDeviation()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -26310,10 +25226,10 @@ public final class AlgoRecord {
         bitField0_ = 0;
         name_ = "";
         code_ = "";
-        jingluoStatus_ = "";
-        jingluoDeviation_ = "";
-        circleStatus_ = "";
-        circleDeviation_ = "";
+        jingluoStatus_ = 0L;
+        jingluoDeviation_ = 0D;
+        circleStatus_ = 0L;
+        circleDeviation_ = 0D;
         return this;
       }
 
@@ -26421,25 +25337,17 @@ public final class AlgoRecord {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getJingluoStatus().isEmpty()) {
-          jingluoStatus_ = other.jingluoStatus_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getJingluoStatus() != 0L) {
+          setJingluoStatus(other.getJingluoStatus());
         }
-        if (!other.getJingluoDeviation().isEmpty()) {
-          jingluoDeviation_ = other.jingluoDeviation_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getJingluoDeviation() != 0D) {
+          setJingluoDeviation(other.getJingluoDeviation());
         }
-        if (!other.getCircleStatus().isEmpty()) {
-          circleStatus_ = other.circleStatus_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getCircleStatus() != 0L) {
+          setCircleStatus(other.getCircleStatus());
         }
-        if (!other.getCircleDeviation().isEmpty()) {
-          circleDeviation_ = other.circleDeviation_;
-          bitField0_ |= 0x00000020;
-          onChanged();
+        if (other.getCircleDeviation() != 0D) {
+          setCircleDeviation(other.getCircleDeviation());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -26477,26 +25385,26 @@ public final class AlgoRecord {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                jingluoStatus_ = input.readStringRequireUtf8();
+              case 24: {
+                jingluoStatus_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                jingluoDeviation_ = input.readStringRequireUtf8();
+              } // case 24
+              case 33: {
+                jingluoDeviation_ = input.readDouble();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
-              case 42: {
-                circleStatus_ = input.readStringRequireUtf8();
+              } // case 33
+              case 40: {
+                circleStatus_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
-              case 50: {
-                circleDeviation_ = input.readStringRequireUtf8();
+              } // case 40
+              case 49: {
+                circleDeviation_ = input.readDouble();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
+              } // case 49
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26658,290 +25566,130 @@ public final class AlgoRecord {
         return this;
       }
 
-      private java.lang.Object jingluoStatus_ = "";
+      private long jingluoStatus_ ;
       /**
-       * <code>string jingluo_status = 3;</code>
+       * <code>int64 jingluo_status = 3;</code>
        * @return The jingluoStatus.
        */
-      public java.lang.String getJingluoStatus() {
-        java.lang.Object ref = jingluoStatus_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          jingluoStatus_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getJingluoStatus() {
+        return jingluoStatus_;
       }
       /**
-       * <code>string jingluo_status = 3;</code>
-       * @return The bytes for jingluoStatus.
-       */
-      public com.google.protobuf.ByteString
-          getJingluoStatusBytes() {
-        java.lang.Object ref = jingluoStatus_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          jingluoStatus_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string jingluo_status = 3;</code>
+       * <code>int64 jingluo_status = 3;</code>
        * @param value The jingluoStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setJingluoStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setJingluoStatus(long value) {
+
         jingluoStatus_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string jingluo_status = 3;</code>
+       * <code>int64 jingluo_status = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearJingluoStatus() {
-        jingluoStatus_ = getDefaultInstance().getJingluoStatus();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string jingluo_status = 3;</code>
-       * @param value The bytes for jingluoStatus to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJingluoStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        jingluoStatus_ = value;
-        bitField0_ |= 0x00000004;
+        jingluoStatus_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object jingluoDeviation_ = "";
+      private double jingluoDeviation_ ;
       /**
-       * <code>string jingluo_deviation = 4;</code>
+       * <code>double jingluo_deviation = 4;</code>
        * @return The jingluoDeviation.
        */
-      public java.lang.String getJingluoDeviation() {
-        java.lang.Object ref = jingluoDeviation_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          jingluoDeviation_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getJingluoDeviation() {
+        return jingluoDeviation_;
       }
       /**
-       * <code>string jingluo_deviation = 4;</code>
-       * @return The bytes for jingluoDeviation.
-       */
-      public com.google.protobuf.ByteString
-          getJingluoDeviationBytes() {
-        java.lang.Object ref = jingluoDeviation_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          jingluoDeviation_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string jingluo_deviation = 4;</code>
+       * <code>double jingluo_deviation = 4;</code>
        * @param value The jingluoDeviation to set.
        * @return This builder for chaining.
        */
-      public Builder setJingluoDeviation(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setJingluoDeviation(double value) {
+
         jingluoDeviation_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>string jingluo_deviation = 4;</code>
+       * <code>double jingluo_deviation = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearJingluoDeviation() {
-        jingluoDeviation_ = getDefaultInstance().getJingluoDeviation();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string jingluo_deviation = 4;</code>
-       * @param value The bytes for jingluoDeviation to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJingluoDeviationBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        jingluoDeviation_ = value;
-        bitField0_ |= 0x00000008;
+        jingluoDeviation_ = 0D;
         onChanged();
         return this;
       }
 
-      private java.lang.Object circleStatus_ = "";
+      private long circleStatus_ ;
       /**
-       * <code>string circle_status = 5;</code>
+       * <code>int64 circle_status = 5;</code>
        * @return The circleStatus.
        */
-      public java.lang.String getCircleStatus() {
-        java.lang.Object ref = circleStatus_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          circleStatus_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getCircleStatus() {
+        return circleStatus_;
       }
       /**
-       * <code>string circle_status = 5;</code>
-       * @return The bytes for circleStatus.
-       */
-      public com.google.protobuf.ByteString
-          getCircleStatusBytes() {
-        java.lang.Object ref = circleStatus_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          circleStatus_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string circle_status = 5;</code>
+       * <code>int64 circle_status = 5;</code>
        * @param value The circleStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setCircleStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setCircleStatus(long value) {
+
         circleStatus_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>string circle_status = 5;</code>
+       * <code>int64 circle_status = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCircleStatus() {
-        circleStatus_ = getDefaultInstance().getCircleStatus();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string circle_status = 5;</code>
-       * @param value The bytes for circleStatus to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCircleStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        circleStatus_ = value;
-        bitField0_ |= 0x00000010;
+        circleStatus_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object circleDeviation_ = "";
+      private double circleDeviation_ ;
       /**
-       * <code>string circle_deviation = 6;</code>
+       * <code>double circle_deviation = 6;</code>
        * @return The circleDeviation.
        */
-      public java.lang.String getCircleDeviation() {
-        java.lang.Object ref = circleDeviation_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          circleDeviation_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getCircleDeviation() {
+        return circleDeviation_;
       }
       /**
-       * <code>string circle_deviation = 6;</code>
-       * @return The bytes for circleDeviation.
-       */
-      public com.google.protobuf.ByteString
-          getCircleDeviationBytes() {
-        java.lang.Object ref = circleDeviation_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          circleDeviation_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string circle_deviation = 6;</code>
+       * <code>double circle_deviation = 6;</code>
        * @param value The circleDeviation to set.
        * @return This builder for chaining.
        */
-      public Builder setCircleDeviation(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setCircleDeviation(double value) {
+
         circleDeviation_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>string circle_deviation = 6;</code>
+       * <code>double circle_deviation = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCircleDeviation() {
-        circleDeviation_ = getDefaultInstance().getCircleDeviation();
         bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string circle_deviation = 6;</code>
-       * @param value The bytes for circleDeviation to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCircleDeviationBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        circleDeviation_ = value;
-        bitField0_ |= 0x00000020;
+        circleDeviation_ = 0D;
         onChanged();
         return this;
       }
@@ -27165,66 +25913,66 @@ public final class AlgoRecord {
       "cal.AlgoRecordResult\"\356\002\n\020AlgoRecordResul" +
       "t\0220\n\014constitution\030\001 \003(\0132\032.data.medical.C" +
       "onstitution\022(\n\010syndrome\030\002 \003(\0132\026.data.med" +
-      "ical.Syndrome\022\027\n\017syndrome_status\030\003 \001(\t\022\027" +
-      "\n\017yin_yang_status\030\004 \001(\t\022\024\n\014status_score\030" +
+      "ical.Syndrome\022\027\n\017syndrome_status\030\003 \003(\t\022\027" +
+      "\n\017yin_yang_status\030\004 \003(\t\022\024\n\014status_score\030" +
       "\005 \001(\001\022\'\n\010hb_temps\030\006 \003(\0132\025.data.medical.H" +
       "bTemps\022+\n\nmask_array\030\007 \003(\0132\027.data.medica" +
       "l.MaskArray\022-\n\013point_array\030\010 \003(\0132\030.data." +
       "medical.PointArray\0221\n\rjingluo_array\030\t \003(" +
       "\0132\032.data.medical.JingluoArray\"<\n\014Constit" +
       "ution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005" +
-      "score\030\003 \001(\t\"o\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\016\n" +
-      "\006GBCode\030\002 \001(\t\022\025\n\rseverityScore\030\003 \001(\001\022.\n\007" +
-      "content\030\004 \003(\0132\035.data.medical.SyndromeCon" +
-      "tent\"o\n\017SyndromeContent\022\020\n\010img_type\030\001 \001(" +
-      "\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\0132%" +
-      ".data.medical.SyndromeContentLocation\"j\n" +
-      "\027SyndromeContentLocation\022\024\n\014region_label" +
-      "\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_lo" +
-      "cation\030\003 \001(\t\022\013\n\003res\030\004 \001(\t\"@\n\007HbTemps\022\014\n\004" +
-      "name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medical." +
-      "HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\t\022" +
-      "\013\n\003min\030\002 \001(\t\022\013\n\003avg\030\003 \001(\t\022\r\n\005delta\030\004 \001(\t" +
-      "\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_" +
-      "code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regions\030" +
-      "\004 \003(\0132\036.data.medical.MaskArrayRegions\"\202\001" +
-      "\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001(\t" +
-      "\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\t\022\013\n\003min" +
-      "\030\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022\016\n\006deltat\030\006 \001(\t\022\r\n\005r" +
-      "atio\030\007 \001(\t\"N\n\nPointArray\022\020\n\010img_type\030\001 \001" +
-      "(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.PointA" +
-      "rrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004name\030" +
-      "\001 \001(\t\022\020\n\010location\030\002 \001(\t\022\014\n\004temp\030\003 \001(\t\022\016\n" +
-      "\006deltat\030\004 \001(\t\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006 " +
-      "\001(\t\022\021\n\tdeviation\030\007 \001(\t\022\022\n\ndifference\030\010 \001" +
-      "(\t\022\033\n\023current_temperature\030\t \001(\t\"\216\001\n\014Jing" +
-      "luoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016" +
-      "jingluo_status\030\003 \001(\t\022\031\n\021jingluo_deviatio" +
-      "n\030\004 \001(\t\022\025\n\rcircle_status\030\005 \001(\t\022\030\n\020circle" +
-      "_deviation\030\006 \001(\t2\315\006\n\021AlgoRecordService\022s" +
-      "\n\016GetTAlgoRecord\022#.data.medical.GetTAlgo" +
-      "RecordRequest\032\031.data.medical.TAlgoRecord" +
-      "\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001\n\021" +
-      "CreateTAlgoRecord\022&.data.medical.CreateT" +
-      "AlgoRecordRequest\032\'.data.medical.CreateT" +
-      "AlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/rec" +
-      "ord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.medi" +
-      "cal.UpdateTAlgoRecordRequest\032\'.data.medi" +
-      "cal.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/" +
-      "v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordIn" +
-      "fo\022%.data.medical.QueryTAlgoRecordReques" +
-      "t\032$.data.medical.ListAlgoRecordResponse\"" +
-      "\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030Rec" +
-      "eiveFaceV2TAlgoRecord\022\'.data.medical.Rec" +
-      "eiveTAlgoRecordRequest\032(.data.medical.Re" +
-      "ceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/al" +
-      "go/record/receive/face/v2:\001*\022\231\001\n\030Receive" +
-      "BodyV2TAlgoRecord\022\'.data.medical.Receive" +
-      "TAlgoRecordRequest\032(.data.medical.Receiv" +
-      "eTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/r" +
-      "ecord/receive/body/v2:\001*BB\n\014data.medical" +
-      "B\nAlgoRecordZ&gitlab.yzygs.com/physician" +
-      "/idl/go/datab\006proto3"
+      "score\030\003 \001(\001\"p\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\016\n" +
+      "\006GBCode\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022.\n" +
+      "\007content\030\004 \003(\0132\035.data.medical.SyndromeCo" +
+      "ntent\"o\n\017SyndromeContent\022\020\n\010img_type\030\001 \001" +
+      "(\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\0132" +
+      "%.data.medical.SyndromeContentLocation\"j" +
+      "\n\027SyndromeContentLocation\022\024\n\014region_labe" +
+      "l\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_l" +
+      "ocation\030\003 \003(\t\022\013\n\003res\030\004 \001(\t\"@\n\007HbTemps\022\014\n" +
+      "\004name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medical" +
+      ".HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\001" +
+      "\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 \001(" +
+      "\001\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask" +
+      "_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regions" +
+      "\030\004 \003(\0132\036.data.medical.MaskArrayRegions\"\202" +
+      "\001\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001(" +
+      "\003\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003mi" +
+      "n\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n\005" +
+      "ratio\030\007 \001(\001\"N\n\nPointArray\022\020\n\010img_type\030\001 " +
+      "\001(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.Point" +
+      "ArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004name" +
+      "\030\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001\022\016" +
+      "\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006" +
+      " \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010 " +
+      "\001(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014Jin" +
+      "gluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n" +
+      "\016jingluo_status\030\003 \001(\003\022\031\n\021jingluo_deviati" +
+      "on\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circl" +
+      "e_deviation\030\006 \001(\0012\315\006\n\021AlgoRecordService\022" +
+      "s\n\016GetTAlgoRecord\022#.data.medical.GetTAlg" +
+      "oRecordRequest\032\031.data.medical.TAlgoRecor" +
+      "d\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001\n" +
+      "\021CreateTAlgoRecord\022&.data.medical.Create" +
+      "TAlgoRecordRequest\032\'.data.medical.Create" +
+      "TAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/re" +
+      "cord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.med" +
+      "ical.UpdateTAlgoRecordRequest\032\'.data.med" +
+      "ical.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017" +
+      "/v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordI" +
+      "nfo\022%.data.medical.QueryTAlgoRecordReque" +
+      "st\032$.data.medical.ListAlgoRecordResponse" +
+      "\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030Re" +
+      "ceiveFaceV2TAlgoRecord\022\'.data.medical.Re" +
+      "ceiveTAlgoRecordRequest\032(.data.medical.R" +
+      "eceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/a" +
+      "lgo/record/receive/face/v2:\001*\022\231\001\n\030Receiv" +
+      "eBodyV2TAlgoRecord\022\'.data.medical.Receiv" +
+      "eTAlgoRecordRequest\032(.data.medical.Recei" +
+      "veTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/" +
+      "record/receive/body/v2:\001*BB\n\014data.medica" +
+      "lB\nAlgoRecordZ&gitlab.yzygs.com/physicia" +
+      "n/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

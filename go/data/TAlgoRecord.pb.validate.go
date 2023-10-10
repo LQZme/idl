@@ -1410,10 +1410,6 @@ func (m *AlgoRecordResult) validate(all bool) error {
 
 	}
 
-	// no validation rules for SyndromeStatus
-
-	// no validation rules for YinYangStatus
-
 	// no validation rules for StatusScore
 
 	for idx, item := range m.GetHbTemps() {
@@ -2032,8 +2028,6 @@ func (m *SyndromeContentLocation) validate(all bool) error {
 	// no validation rules for RegionLabel
 
 	// no validation rules for RegionName
-
-	// no validation rules for RegionLocation
 
 	// no validation rules for Res
 
@@ -2764,8 +2758,6 @@ func (m *PointArrayPoints) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for Name
-
-	// no validation rules for Location
 
 	// no validation rules for Temp
 
