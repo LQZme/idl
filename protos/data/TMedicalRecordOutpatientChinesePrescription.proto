@@ -60,7 +60,7 @@ message TMedicalRecordOutpatientChinesePrescription {
   //患者姓名
   string userName = 10;
   //患者id
-  int32 userId = 11;
+  string userId = 11;
   //性别代码 GB/T2261.1
   string sex = 12;
   //年龄(岁)
@@ -119,6 +119,8 @@ message TMedicalRecordOutpatientChinesePrescription {
   string createTime = 39;
   //更新时间
   string updateTime = 40;
+  //门诊流水号
+  string outpatientNo = 41;
 }
 
 
@@ -150,7 +152,7 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //患者姓名
   string userName = 9;
   //患者id
-  int32 userId = 10;
+  string userId = 10;
   //性别代码 GB/T2261.1
   string sex = 11;
   //年龄(岁)
@@ -205,6 +207,8 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   double prescriptionDrugsAmount = 36;
   //中药饮片处方
   string tmcDecoctionPrescription = 37;
+  //门诊流水号
+  string outpatientNo = 38;
 }
 
 message CreateTMedicalRecordOutpatientChinesePrescriptionResponse {
@@ -235,7 +239,7 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //患者姓名
   string userName = 10;
   //患者id
-  int32 userId = 11;
+  string userId = 11;
   //性别代码 GB/T2261.1
   string sex = 12;
   //年龄(岁)
@@ -290,6 +294,8 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   double prescriptionDrugsAmount = 37;
   //中药饮片处方
   string tmcDecoctionPrescription = 38;
+  //门诊流水号
+  string outpatientNo = 39;
 }
 
 message UpdateTMedicalRecordOutpatientChinesePrescriptionResponse {
@@ -310,6 +316,8 @@ message QueryTMedicalRecordOutpatientChinesePrescriptionRequest {
   int32 pageNum = 5;
   //条数
   int32 pageSize =6;
+  //门诊流水号
+  string outpatientNo = 7;
 }
 
 

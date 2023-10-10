@@ -190,6 +190,8 @@ message TMedicalRecordInspect {
   string disease_abstract = 69;
   //检查目的
   string objective = 70;
+  //门诊流水号
+  string outpatientNo = 71;
 }
 
 
@@ -332,6 +334,8 @@ message CreateTMedicalRecordInspectRequest {
   string disease_abstract = 66;
   //检查目的
   string objective = 67;
+  //门诊流水号
+  string outpatientNo = 68;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -477,6 +481,8 @@ message UpdateTMedicalRecordInspectRequest {
   string disease_abstract = 67;
   //检查目的
   string objective = 68;
+  //门诊流水号
+  string outpatientNo = 69;
 }
 
 message UpdateTMedicalRecordInspectResponse {
@@ -497,6 +503,8 @@ message QueryTMedicalRecordInspectRequest {
   int32 pageNum = 5;
   //条数
   int32 pageSize =6;
+  //门诊流水号
+  string outpatientNo = 7;
 }
 
 message ListMedicalRecordInspectResponse {
