@@ -59,7 +59,7 @@ message TAlgoRecord {
   //主键id
   int64 id = 1;
   // 算法id
-  int64 algoId = 2;
+  int64 algo_id = 2;
   // 检查id
   string checkId = 3;
   // 原始请求参数
@@ -87,7 +87,7 @@ message GetTAlgoRecordRequest {
 
 message CreateTAlgoRecordRequest {
   // 算法id
-  int64 algoId = 1;
+  int64 algo_id = 1;
   // 检查id
   string checkId = 2;
   // 原始请求参数
@@ -107,7 +107,7 @@ message UpdateTAlgoRecordRequest {
   //主键id
   int64 id = 1;
   // 算法id
-  int64 algoId = 2;
+  int64 algo_id = 2;
   // 检查id
   string checkId = 3;
   // 原始请求参数
@@ -160,9 +160,9 @@ message ReceiveTAlgoRecordRequest {
 }
 
 message AlgoRecordData {
-  string requestId = 1;
-  string checkId = 2;
-  string algoVersion = 3;
+  string request_id = 1;
+  string check_id = 2;
+  string algo_version = 3;
   AlgoRecordResult result = 4;
 }
 
@@ -174,23 +174,23 @@ message AlgoRecordResult {
   // 证候状态
   string syndromeStatus = 3;
   // 阴阳状态
-  string yinYangStatus = 4;
+  string yin_yang_status = 4;
   // 全身状态得分
-  double statusScore = 5;
+  double status_score = 5;
   // 脏腑区域温度数组
-  repeated HbTemps hbTemps = 6;
+  repeated HbTemps hb_temps = 6;
   // 标注信息集合
-  repeated MaskArray maskArray = 7;
+  repeated MaskArray mask_array = 7;
   // 穴位信息集合
-  repeated PointArray pointArray = 8;
+  repeated PointArray point_array = 8;
   // 经络数组
-  repeated JingluoArray jingluoArray = 9;
+  repeated JingluoArray jingluo_array = 9;
 
 }
 
 message Constitution {
   string name = 1;
-  string GBCode = 2;
+  string GB_code = 2;
   string score = 3;
 }
 
@@ -203,16 +203,16 @@ message Syndrome {
 }
 
 message SyndromeContent {
-  string imgType = 1;
-  string maskCode = 2;
+  string img_type = 1;
+  string mask_code = 2;
   SyndromeContentLocation location = 3;
 
 }
 
 message SyndromeContentLocation {
-  string regionLabel = 1;
-  string regionName = 2;
-  string regionLocation = 3;
+  string region_label = 1;
+  string region_name = 2;
+  string region_location = 3;
   string res = 4;
 }
 
@@ -229,15 +229,15 @@ message HbTempsTemp {
 }
 
 message MaskArray {
-  string imgType = 1;
-  string maskCode = 2;
-  string maskImg = 3;
+  string img_type = 1;
+  string mask_code = 2;
+  string mask_img = 3;
   repeated MaskArrayRegions regions = 4;
 }
 
 message MaskArrayRegions {
-  string labelNumber = 1;
-  string labelName = 2;
+  string label_number = 1;
+  string label_name = 2;
   string max = 3;
   string min = 4;
   string avg = 5;
@@ -246,7 +246,7 @@ message MaskArrayRegions {
 }
 
 message PointArray {
-  string imgType = 1;
+  string img_type = 1;
   repeated PointArrayPoints points = 2;
 
 }
@@ -260,15 +260,15 @@ message PointArrayPoints {
   string status = 6;
   string deviation = 7;
   string difference = 8;
-  string currentTemperature = 9;
+  string current_temperature = 9;
 }
 
 
 message JingluoArray {
   string name = 1;
   string code = 2;
-  string jingluoStatus = 3;
-  string jingluoDeviation = 4;
-  string circleStatus = 5;
-  string circleDeviation = 6;
+  string jingluo_status = 3;
+  string jingluo_deviation = 4;
+  string circle_status = 5;
+  string circle_deviation = 6;
 }
