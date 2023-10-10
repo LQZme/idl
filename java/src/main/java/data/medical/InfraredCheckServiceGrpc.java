@@ -77,6 +77,37 @@ public final class InfraredCheckServiceGrpc {
     return getCreateTInfraredCheckMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredCheck.InfraredCheckFinishRequest,
+      data.medical.InfraredCheck.InfraredCheckFinishResponse> getNotifyInfraredCheckFinishMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "NotifyInfraredCheckFinish",
+      requestType = data.medical.InfraredCheck.InfraredCheckFinishRequest.class,
+      responseType = data.medical.InfraredCheck.InfraredCheckFinishResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredCheck.InfraredCheckFinishRequest,
+      data.medical.InfraredCheck.InfraredCheckFinishResponse> getNotifyInfraredCheckFinishMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredCheck.InfraredCheckFinishRequest, data.medical.InfraredCheck.InfraredCheckFinishResponse> getNotifyInfraredCheckFinishMethod;
+    if ((getNotifyInfraredCheckFinishMethod = InfraredCheckServiceGrpc.getNotifyInfraredCheckFinishMethod) == null) {
+      synchronized (InfraredCheckServiceGrpc.class) {
+        if ((getNotifyInfraredCheckFinishMethod = InfraredCheckServiceGrpc.getNotifyInfraredCheckFinishMethod) == null) {
+          InfraredCheckServiceGrpc.getNotifyInfraredCheckFinishMethod = getNotifyInfraredCheckFinishMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredCheck.InfraredCheckFinishRequest, data.medical.InfraredCheck.InfraredCheckFinishResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "NotifyInfraredCheckFinish"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredCheck.InfraredCheckFinishRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredCheck.InfraredCheckFinishResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredCheckServiceMethodDescriptorSupplier("NotifyInfraredCheckFinish"))
+              .build();
+        }
+      }
+    }
+    return getNotifyInfraredCheckFinishMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +176,16 @@ public final class InfraredCheckServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateTInfraredCheckMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 接收红外检查数据
+     * </pre>
+     */
+    public void notifyInfraredCheckFinish(data.medical.InfraredCheck.InfraredCheckFinishRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredCheck.InfraredCheckFinishResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getNotifyInfraredCheckFinishMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +202,13 @@ public final class InfraredCheckServiceGrpc {
                 data.medical.InfraredCheck.CreateTInfraredCheckRequest,
                 data.medical.InfraredCheck.CreateTInfraredCheckResponse>(
                   this, METHODID_CREATE_TINFRARED_CHECK)))
+          .addMethod(
+            getNotifyInfraredCheckFinishMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredCheck.InfraredCheckFinishRequest,
+                data.medical.InfraredCheck.InfraredCheckFinishResponse>(
+                  this, METHODID_NOTIFY_INFRARED_CHECK_FINISH)))
           .build();
     }
   }
@@ -200,6 +248,17 @@ public final class InfraredCheckServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateTInfraredCheckMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 接收红外检查数据
+     * </pre>
+     */
+    public void notifyInfraredCheckFinish(data.medical.InfraredCheck.InfraredCheckFinishRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredCheck.InfraredCheckFinishResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getNotifyInfraredCheckFinishMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +293,16 @@ public final class InfraredCheckServiceGrpc {
     public data.medical.InfraredCheck.CreateTInfraredCheckResponse createTInfraredCheck(data.medical.InfraredCheck.CreateTInfraredCheckRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateTInfraredCheckMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 接收红外检查数据
+     * </pre>
+     */
+    public data.medical.InfraredCheck.InfraredCheckFinishResponse notifyInfraredCheckFinish(data.medical.InfraredCheck.InfraredCheckFinishRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getNotifyInfraredCheckFinishMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +341,22 @@ public final class InfraredCheckServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateTInfraredCheckMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 接收红外检查数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredCheck.InfraredCheckFinishResponse> notifyInfraredCheckFinish(
+        data.medical.InfraredCheck.InfraredCheckFinishRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getNotifyInfraredCheckFinishMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_TINFRARED_CHECK = 0;
   private static final int METHODID_CREATE_TINFRARED_CHECK = 1;
+  private static final int METHODID_NOTIFY_INFRARED_CHECK_FINISH = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -301,6 +382,10 @@ public final class InfraredCheckServiceGrpc {
         case METHODID_CREATE_TINFRARED_CHECK:
           serviceImpl.createTInfraredCheck((data.medical.InfraredCheck.CreateTInfraredCheckRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredCheck.CreateTInfraredCheckResponse>) responseObserver);
+          break;
+        case METHODID_NOTIFY_INFRARED_CHECK_FINISH:
+          serviceImpl.notifyInfraredCheckFinish((data.medical.InfraredCheck.InfraredCheckFinishRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredCheck.InfraredCheckFinishResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -365,6 +450,7 @@ public final class InfraredCheckServiceGrpc {
               .setSchemaDescriptor(new InfraredCheckServiceFileDescriptorSupplier())
               .addMethod(getGetTInfraredCheckMethod())
               .addMethod(getCreateTInfraredCheckMethod())
+              .addMethod(getNotifyInfraredCheckFinishMethod())
               .build();
         }
       }

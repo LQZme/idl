@@ -20,6 +20,13 @@ service InfraredCheckService {
       post: "/v1/infrared/check"
       body: "*"
     };
+  }
+  // 接收红外检查数据
+  rpc NotifyInfraredCheckFinish(InfraredCheckFinishRequest) returns (InfraredCheckFinishResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/check/notify/finish"
+      body: "*"
+    };
   };
 }
 
@@ -146,4 +153,12 @@ message TInfraredCheck {
 message ListInfraredCheckResponse {
   //list
   repeated TInfraredCheck items = 1;
+}
+
+message InfraredCheckFinishRequest {
+  string checkId = 1;
+}
+
+message InfraredCheckFinishResponse {
+  int32 result = 1;
 }

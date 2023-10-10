@@ -49,6 +49,39 @@
         ]
       }
     },
+    "/v1/infrared/check/notify/finish": {
+      "post": {
+        "summary": "接收红外检查数据",
+        "operationId": "InfraredCheckService_NotifyInfraredCheckFinish",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalInfraredCheckFinishResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalInfraredCheckFinishRequest"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredCheckService"
+        ]
+      }
+    },
     "/v1/infrared/check/{checkId}": {
       "get": {
         "summary": "查询红外检查影像数据",
@@ -272,6 +305,23 @@
         }
       },
       "title": "环境信息"
+    },
+    "medicalInfraredCheckFinishRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalInfraredCheckFinishResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
     },
     "medicalListInfraredCheckResponse": {
       "type": "object",

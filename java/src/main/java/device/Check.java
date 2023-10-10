@@ -97,7 +97,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -106,7 +106,7 @@ public final class Check {
     boolean hasCheckStatus();
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -434,7 +434,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -446,7 +446,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 4;</code>
@@ -1550,7 +1550,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -1562,7 +1562,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -1574,7 +1574,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -1590,7 +1590,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 4;</code>
@@ -2222,7 +2222,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -2231,7 +2231,7 @@ public final class Check {
     boolean hasCheckStatus();
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -2558,7 +2558,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -2570,7 +2570,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 5;</code>
@@ -3644,7 +3644,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -3656,7 +3656,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -3668,7 +3668,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -3684,7 +3684,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 5;</code>
@@ -8849,13 +8849,294 @@ public final class Check {
 
     /**
      * <pre>
-     *添加结果 1成功  0失败
+     *id  返回为空
      * </pre>
      *
-     * <code>int32 result = 1;</code>
-     * @return The result.
+     * <code>int64 id = 1;</code>
+     * @return The id.
      */
-    int getResult();
+    long getId();
+
+    /**
+     * <pre>
+     *消息id
+     * </pre>
+     *
+     * <code>string msgId = 2;</code>
+     * @return The msgId.
+     */
+    java.lang.String getMsgId();
+    /**
+     * <pre>
+     *消息id
+     * </pre>
+     *
+     * <code>string msgId = 2;</code>
+     * @return The bytes for msgId.
+     */
+    com.google.protobuf.ByteString
+        getMsgIdBytes();
+
+    /**
+     * <pre>
+     *温度数组文件路径
+     * </pre>
+     *
+     * <code>string temperaturesUrl = 3;</code>
+     * @return The temperaturesUrl.
+     */
+    java.lang.String getTemperaturesUrl();
+    /**
+     * <pre>
+     *温度数组文件路径
+     * </pre>
+     *
+     * <code>string temperaturesUrl = 3;</code>
+     * @return The bytes for temperaturesUrl.
+     */
+    com.google.protobuf.ByteString
+        getTemperaturesUrlBytes();
+
+    /**
+     * <pre>
+     *灰度数组文件路径
+     * </pre>
+     *
+     * <code>string grayscaleUrl = 4;</code>
+     * @return The grayscaleUrl.
+     */
+    java.lang.String getGrayscaleUrl();
+    /**
+     * <pre>
+     *灰度数组文件路径
+     * </pre>
+     *
+     * <code>string grayscaleUrl = 4;</code>
+     * @return The bytes for grayscaleUrl.
+     */
+    com.google.protobuf.ByteString
+        getGrayscaleUrlBytes();
+
+    /**
+     * <pre>
+     *灰度生成图像
+     * </pre>
+     *
+     * <code>string imageUrl = 5;</code>
+     * @return The imageUrl.
+     */
+    java.lang.String getImageUrl();
+    /**
+     * <pre>
+     *灰度生成图像
+     * </pre>
+     *
+     * <code>string imageUrl = 5;</code>
+     * @return The bytes for imageUrl.
+     */
+    com.google.protobuf.ByteString
+        getImageUrlBytes();
+
+    /**
+     * <pre>
+     *图像宽度px
+     * </pre>
+     *
+     * <code>int64 imageWidth = 6;</code>
+     * @return The imageWidth.
+     */
+    long getImageWidth();
+
+    /**
+     * <pre>
+     *图像高度px
+     * </pre>
+     *
+     * <code>int64 imageHeight = 7;</code>
+     * @return The imageHeight.
+     */
+    long getImageHeight();
+
+    /**
+     * <pre>
+     *体位类型
+     * </pre>
+     *
+     * <code>string positionType = 8;</code>
+     * @return The positionType.
+     */
+    java.lang.String getPositionType();
+    /**
+     * <pre>
+     *体位类型
+     * </pre>
+     *
+     * <code>string positionType = 8;</code>
+     * @return The bytes for positionType.
+     */
+    com.google.protobuf.ByteString
+        getPositionTypeBytes();
+
+    /**
+     * <pre>
+     *体位名称
+     * </pre>
+     *
+     * <code>string positionName = 9;</code>
+     * @return The positionName.
+     */
+    java.lang.String getPositionName();
+    /**
+     * <pre>
+     *体位名称
+     * </pre>
+     *
+     * <code>string positionName = 9;</code>
+     * @return The bytes for positionName.
+     */
+    com.google.protobuf.ByteString
+        getPositionNameBytes();
+
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 10;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 10;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     *温度系数
+     * </pre>
+     *
+     * <code>int64 temperatureCoefficient = 11;</code>
+     * @return The temperatureCoefficient.
+     */
+    long getTemperatureCoefficient();
+
+    /**
+     * <pre>
+     *生成唯一id做幂等
+     * </pre>
+     *
+     * <code>string uniqueId = 12;</code>
+     * @return The uniqueId.
+     */
+    java.lang.String getUniqueId();
+    /**
+     * <pre>
+     *生成唯一id做幂等
+     * </pre>
+     *
+     * <code>string uniqueId = 12;</code>
+     * @return The bytes for uniqueId.
+     */
+    com.google.protobuf.ByteString
+        getUniqueIdBytes();
+
+    /**
+     * <pre>
+     *采集时间 非必传，如果不传值默认为请求时间
+     * </pre>
+     *
+     * <code>string acquisitionTime = 13;</code>
+     * @return The acquisitionTime.
+     */
+    java.lang.String getAcquisitionTime();
+    /**
+     * <pre>
+     *采集时间 非必传，如果不传值默认为请求时间
+     * </pre>
+     *
+     * <code>string acquisitionTime = 13;</code>
+     * @return The bytes for acquisitionTime.
+     */
+    com.google.protobuf.ByteString
+        getAcquisitionTimeBytes();
+
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    java.util.List<device.Check.EnvironParamRequest> 
+        getEnvironParamsList();
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    device.Check.EnvironParamRequest getEnvironParams(int index);
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    int getEnvironParamsCount();
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    java.util.List<? extends device.Check.EnvironParamRequestOrBuilder> 
+        getEnvironParamsOrBuilderList();
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    device.Check.EnvironParamRequestOrBuilder getEnvironParamsOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     *检查记录信息
+     * </pre>
+     *
+     * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+     * @return Whether the checkRecordVo field is set.
+     */
+    boolean hasCheckRecordVo();
+    /**
+     * <pre>
+     *检查记录信息
+     * </pre>
+     *
+     * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+     * @return The checkRecordVo.
+     */
+    device.Check.CheckRecordVo getCheckRecordVo();
+    /**
+     * <pre>
+     *检查记录信息
+     * </pre>
+     *
+     * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+     */
+    device.Check.CheckRecordVoOrBuilder getCheckRecordVoOrBuilder();
   }
   /**
    * <pre>
@@ -8874,6 +9155,16 @@ public final class Check {
       super(builder);
     }
     private InfraredVoResponse() {
+      msgId_ = "";
+      temperaturesUrl_ = "";
+      grayscaleUrl_ = "";
+      imageUrl_ = "";
+      positionType_ = "";
+      positionName_ = "";
+      createTime_ = "";
+      uniqueId_ = "";
+      acquisitionTime_ = "";
+      environParams_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -8896,19 +9187,586 @@ public final class Check {
               device.Check.InfraredVoResponse.class, device.Check.InfraredVoResponse.Builder.class);
     }
 
-    public static final int RESULT_FIELD_NUMBER = 1;
-    private int result_ = 0;
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
     /**
      * <pre>
-     *添加结果 1成功  0失败
+     *id  返回为空
      * </pre>
      *
-     * <code>int32 result = 1;</code>
-     * @return The result.
+     * <code>int64 id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public int getResult() {
-      return result_;
+    public long getId() {
+      return id_;
+    }
+
+    public static final int MSGID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object msgId_ = "";
+    /**
+     * <pre>
+     *消息id
+     * </pre>
+     *
+     * <code>string msgId = 2;</code>
+     * @return The msgId.
+     */
+    @java.lang.Override
+    public java.lang.String getMsgId() {
+      java.lang.Object ref = msgId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        msgId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *消息id
+     * </pre>
+     *
+     * <code>string msgId = 2;</code>
+     * @return The bytes for msgId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMsgIdBytes() {
+      java.lang.Object ref = msgId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        msgId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMPERATURESURL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object temperaturesUrl_ = "";
+    /**
+     * <pre>
+     *温度数组文件路径
+     * </pre>
+     *
+     * <code>string temperaturesUrl = 3;</code>
+     * @return The temperaturesUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getTemperaturesUrl() {
+      java.lang.Object ref = temperaturesUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        temperaturesUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *温度数组文件路径
+     * </pre>
+     *
+     * <code>string temperaturesUrl = 3;</code>
+     * @return The bytes for temperaturesUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTemperaturesUrlBytes() {
+      java.lang.Object ref = temperaturesUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        temperaturesUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GRAYSCALEURL_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object grayscaleUrl_ = "";
+    /**
+     * <pre>
+     *灰度数组文件路径
+     * </pre>
+     *
+     * <code>string grayscaleUrl = 4;</code>
+     * @return The grayscaleUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getGrayscaleUrl() {
+      java.lang.Object ref = grayscaleUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        grayscaleUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *灰度数组文件路径
+     * </pre>
+     *
+     * <code>string grayscaleUrl = 4;</code>
+     * @return The bytes for grayscaleUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGrayscaleUrlBytes() {
+      java.lang.Object ref = grayscaleUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        grayscaleUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int IMAGEURL_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object imageUrl_ = "";
+    /**
+     * <pre>
+     *灰度生成图像
+     * </pre>
+     *
+     * <code>string imageUrl = 5;</code>
+     * @return The imageUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getImageUrl() {
+      java.lang.Object ref = imageUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        imageUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *灰度生成图像
+     * </pre>
+     *
+     * <code>string imageUrl = 5;</code>
+     * @return The bytes for imageUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getImageUrlBytes() {
+      java.lang.Object ref = imageUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        imageUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int IMAGEWIDTH_FIELD_NUMBER = 6;
+    private long imageWidth_ = 0L;
+    /**
+     * <pre>
+     *图像宽度px
+     * </pre>
+     *
+     * <code>int64 imageWidth = 6;</code>
+     * @return The imageWidth.
+     */
+    @java.lang.Override
+    public long getImageWidth() {
+      return imageWidth_;
+    }
+
+    public static final int IMAGEHEIGHT_FIELD_NUMBER = 7;
+    private long imageHeight_ = 0L;
+    /**
+     * <pre>
+     *图像高度px
+     * </pre>
+     *
+     * <code>int64 imageHeight = 7;</code>
+     * @return The imageHeight.
+     */
+    @java.lang.Override
+    public long getImageHeight() {
+      return imageHeight_;
+    }
+
+    public static final int POSITIONTYPE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object positionType_ = "";
+    /**
+     * <pre>
+     *体位类型
+     * </pre>
+     *
+     * <code>string positionType = 8;</code>
+     * @return The positionType.
+     */
+    @java.lang.Override
+    public java.lang.String getPositionType() {
+      java.lang.Object ref = positionType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        positionType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *体位类型
+     * </pre>
+     *
+     * <code>string positionType = 8;</code>
+     * @return The bytes for positionType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionTypeBytes() {
+      java.lang.Object ref = positionType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        positionType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int POSITIONNAME_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object positionName_ = "";
+    /**
+     * <pre>
+     *体位名称
+     * </pre>
+     *
+     * <code>string positionName = 9;</code>
+     * @return The positionName.
+     */
+    @java.lang.Override
+    public java.lang.String getPositionName() {
+      java.lang.Object ref = positionName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        positionName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *体位名称
+     * </pre>
+     *
+     * <code>string positionName = 9;</code>
+     * @return The bytes for positionName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionNameBytes() {
+      java.lang.Object ref = positionName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        positionName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATETIME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 10;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建时间
+     * </pre>
+     *
+     * <code>string createTime = 10;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMPERATURECOEFFICIENT_FIELD_NUMBER = 11;
+    private long temperatureCoefficient_ = 0L;
+    /**
+     * <pre>
+     *温度系数
+     * </pre>
+     *
+     * <code>int64 temperatureCoefficient = 11;</code>
+     * @return The temperatureCoefficient.
+     */
+    @java.lang.Override
+    public long getTemperatureCoefficient() {
+      return temperatureCoefficient_;
+    }
+
+    public static final int UNIQUEID_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object uniqueId_ = "";
+    /**
+     * <pre>
+     *生成唯一id做幂等
+     * </pre>
+     *
+     * <code>string uniqueId = 12;</code>
+     * @return The uniqueId.
+     */
+    @java.lang.Override
+    public java.lang.String getUniqueId() {
+      java.lang.Object ref = uniqueId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        uniqueId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *生成唯一id做幂等
+     * </pre>
+     *
+     * <code>string uniqueId = 12;</code>
+     * @return The bytes for uniqueId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUniqueIdBytes() {
+      java.lang.Object ref = uniqueId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        uniqueId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ACQUISITIONTIME_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object acquisitionTime_ = "";
+    /**
+     * <pre>
+     *采集时间 非必传，如果不传值默认为请求时间
+     * </pre>
+     *
+     * <code>string acquisitionTime = 13;</code>
+     * @return The acquisitionTime.
+     */
+    @java.lang.Override
+    public java.lang.String getAcquisitionTime() {
+      java.lang.Object ref = acquisitionTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        acquisitionTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *采集时间 非必传，如果不传值默认为请求时间
+     * </pre>
+     *
+     * <code>string acquisitionTime = 13;</code>
+     * @return The bytes for acquisitionTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAcquisitionTimeBytes() {
+      java.lang.Object ref = acquisitionTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        acquisitionTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENVIRONPARAMS_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private java.util.List<device.Check.EnvironParamRequest> environParams_;
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.List<device.Check.EnvironParamRequest> getEnvironParamsList() {
+      return environParams_;
+    }
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends device.Check.EnvironParamRequestOrBuilder> 
+        getEnvironParamsOrBuilderList() {
+      return environParams_;
+    }
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    @java.lang.Override
+    public int getEnvironParamsCount() {
+      return environParams_.size();
+    }
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    @java.lang.Override
+    public device.Check.EnvironParamRequest getEnvironParams(int index) {
+      return environParams_.get(index);
+    }
+    /**
+     * <pre>
+     *环境参数数据
+     * </pre>
+     *
+     * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+     */
+    @java.lang.Override
+    public device.Check.EnvironParamRequestOrBuilder getEnvironParamsOrBuilder(
+        int index) {
+      return environParams_.get(index);
+    }
+
+    public static final int CHECKRECORDVO_FIELD_NUMBER = 15;
+    private device.Check.CheckRecordVo checkRecordVo_;
+    /**
+     * <pre>
+     *检查记录信息
+     * </pre>
+     *
+     * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+     * @return Whether the checkRecordVo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckRecordVo() {
+      return checkRecordVo_ != null;
+    }
+    /**
+     * <pre>
+     *检查记录信息
+     * </pre>
+     *
+     * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+     * @return The checkRecordVo.
+     */
+    @java.lang.Override
+    public device.Check.CheckRecordVo getCheckRecordVo() {
+      return checkRecordVo_ == null ? device.Check.CheckRecordVo.getDefaultInstance() : checkRecordVo_;
+    }
+    /**
+     * <pre>
+     *检查记录信息
+     * </pre>
+     *
+     * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+     */
+    @java.lang.Override
+    public device.Check.CheckRecordVoOrBuilder getCheckRecordVoOrBuilder() {
+      return checkRecordVo_ == null ? device.Check.CheckRecordVo.getDefaultInstance() : checkRecordVo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -8925,8 +9783,50 @@ public final class Check {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (result_ != 0) {
-        output.writeInt32(1, result_);
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msgId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, msgId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temperaturesUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, temperaturesUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(grayscaleUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, grayscaleUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, imageUrl_);
+      }
+      if (imageWidth_ != 0L) {
+        output.writeInt64(6, imageWidth_);
+      }
+      if (imageHeight_ != 0L) {
+        output.writeInt64(7, imageHeight_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, positionType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, positionName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, createTime_);
+      }
+      if (temperatureCoefficient_ != 0L) {
+        output.writeInt64(11, temperatureCoefficient_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(uniqueId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, uniqueId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acquisitionTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, acquisitionTime_);
+      }
+      for (int i = 0; i < environParams_.size(); i++) {
+        output.writeMessage(14, environParams_.get(i));
+      }
+      if (checkRecordVo_ != null) {
+        output.writeMessage(15, getCheckRecordVo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -8937,9 +9837,56 @@ public final class Check {
       if (size != -1) return size;
 
       size = 0;
-      if (result_ != 0) {
+      if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, result_);
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msgId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, msgId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temperaturesUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, temperaturesUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(grayscaleUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, grayscaleUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, imageUrl_);
+      }
+      if (imageWidth_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, imageWidth_);
+      }
+      if (imageHeight_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, imageHeight_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, positionType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, positionName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, createTime_);
+      }
+      if (temperatureCoefficient_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, temperatureCoefficient_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(uniqueId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, uniqueId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acquisitionTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, acquisitionTime_);
+      }
+      for (int i = 0; i < environParams_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, environParams_.get(i));
+      }
+      if (checkRecordVo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getCheckRecordVo());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -8956,8 +9903,39 @@ public final class Check {
       }
       device.Check.InfraredVoResponse other = (device.Check.InfraredVoResponse) obj;
 
-      if (getResult()
-          != other.getResult()) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (!getMsgId()
+          .equals(other.getMsgId())) return false;
+      if (!getTemperaturesUrl()
+          .equals(other.getTemperaturesUrl())) return false;
+      if (!getGrayscaleUrl()
+          .equals(other.getGrayscaleUrl())) return false;
+      if (!getImageUrl()
+          .equals(other.getImageUrl())) return false;
+      if (getImageWidth()
+          != other.getImageWidth()) return false;
+      if (getImageHeight()
+          != other.getImageHeight()) return false;
+      if (!getPositionType()
+          .equals(other.getPositionType())) return false;
+      if (!getPositionName()
+          .equals(other.getPositionName())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (getTemperatureCoefficient()
+          != other.getTemperatureCoefficient()) return false;
+      if (!getUniqueId()
+          .equals(other.getUniqueId())) return false;
+      if (!getAcquisitionTime()
+          .equals(other.getAcquisitionTime())) return false;
+      if (!getEnvironParamsList()
+          .equals(other.getEnvironParamsList())) return false;
+      if (hasCheckRecordVo() != other.hasCheckRecordVo()) return false;
+      if (hasCheckRecordVo()) {
+        if (!getCheckRecordVo()
+            .equals(other.getCheckRecordVo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8969,8 +9947,44 @@ public final class Check {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RESULT_FIELD_NUMBER;
-      hash = (53 * hash) + getResult();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + MSGID_FIELD_NUMBER;
+      hash = (53 * hash) + getMsgId().hashCode();
+      hash = (37 * hash) + TEMPERATURESURL_FIELD_NUMBER;
+      hash = (53 * hash) + getTemperaturesUrl().hashCode();
+      hash = (37 * hash) + GRAYSCALEURL_FIELD_NUMBER;
+      hash = (53 * hash) + getGrayscaleUrl().hashCode();
+      hash = (37 * hash) + IMAGEURL_FIELD_NUMBER;
+      hash = (53 * hash) + getImageUrl().hashCode();
+      hash = (37 * hash) + IMAGEWIDTH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getImageWidth());
+      hash = (37 * hash) + IMAGEHEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getImageHeight());
+      hash = (37 * hash) + POSITIONTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPositionType().hashCode();
+      hash = (37 * hash) + POSITIONNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPositionName().hashCode();
+      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + TEMPERATURECOEFFICIENT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTemperatureCoefficient());
+      hash = (37 * hash) + UNIQUEID_FIELD_NUMBER;
+      hash = (53 * hash) + getUniqueId().hashCode();
+      hash = (37 * hash) + ACQUISITIONTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getAcquisitionTime().hashCode();
+      if (getEnvironParamsCount() > 0) {
+        hash = (37 * hash) + ENVIRONPARAMS_FIELD_NUMBER;
+        hash = (53 * hash) + getEnvironParamsList().hashCode();
+      }
+      if (hasCheckRecordVo()) {
+        hash = (37 * hash) + CHECKRECORDVO_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckRecordVo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9106,7 +10120,31 @@ public final class Check {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        result_ = 0;
+        id_ = 0L;
+        msgId_ = "";
+        temperaturesUrl_ = "";
+        grayscaleUrl_ = "";
+        imageUrl_ = "";
+        imageWidth_ = 0L;
+        imageHeight_ = 0L;
+        positionType_ = "";
+        positionName_ = "";
+        createTime_ = "";
+        temperatureCoefficient_ = 0L;
+        uniqueId_ = "";
+        acquisitionTime_ = "";
+        if (environParamsBuilder_ == null) {
+          environParams_ = java.util.Collections.emptyList();
+        } else {
+          environParams_ = null;
+          environParamsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00002000);
+        checkRecordVo_ = null;
+        if (checkRecordVoBuilder_ != null) {
+          checkRecordVoBuilder_.dispose();
+          checkRecordVoBuilder_ = null;
+        }
         return this;
       }
 
@@ -9133,15 +10171,69 @@ public final class Check {
       @java.lang.Override
       public device.Check.InfraredVoResponse buildPartial() {
         device.Check.InfraredVoResponse result = new device.Check.InfraredVoResponse(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(device.Check.InfraredVoResponse result) {
+        if (environParamsBuilder_ == null) {
+          if (((bitField0_ & 0x00002000) != 0)) {
+            environParams_ = java.util.Collections.unmodifiableList(environParams_);
+            bitField0_ = (bitField0_ & ~0x00002000);
+          }
+          result.environParams_ = environParams_;
+        } else {
+          result.environParams_ = environParamsBuilder_.build();
+        }
+      }
+
       private void buildPartial0(device.Check.InfraredVoResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.result_ = result_;
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.msgId_ = msgId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.temperaturesUrl_ = temperaturesUrl_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.grayscaleUrl_ = grayscaleUrl_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.imageUrl_ = imageUrl_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.imageWidth_ = imageWidth_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.imageHeight_ = imageHeight_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.positionType_ = positionType_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.positionName_ = positionName_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.temperatureCoefficient_ = temperatureCoefficient_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.uniqueId_ = uniqueId_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.acquisitionTime_ = acquisitionTime_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.checkRecordVo_ = checkRecordVoBuilder_ == null
+              ? checkRecordVo_
+              : checkRecordVoBuilder_.build();
         }
       }
 
@@ -9189,8 +10281,91 @@ public final class Check {
 
       public Builder mergeFrom(device.Check.InfraredVoResponse other) {
         if (other == device.Check.InfraredVoResponse.getDefaultInstance()) return this;
-        if (other.getResult() != 0) {
-          setResult(other.getResult());
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getMsgId().isEmpty()) {
+          msgId_ = other.msgId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getTemperaturesUrl().isEmpty()) {
+          temperaturesUrl_ = other.temperaturesUrl_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getGrayscaleUrl().isEmpty()) {
+          grayscaleUrl_ = other.grayscaleUrl_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getImageUrl().isEmpty()) {
+          imageUrl_ = other.imageUrl_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (other.getImageWidth() != 0L) {
+          setImageWidth(other.getImageWidth());
+        }
+        if (other.getImageHeight() != 0L) {
+          setImageHeight(other.getImageHeight());
+        }
+        if (!other.getPositionType().isEmpty()) {
+          positionType_ = other.positionType_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getPositionName().isEmpty()) {
+          positionName_ = other.positionName_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (other.getTemperatureCoefficient() != 0L) {
+          setTemperatureCoefficient(other.getTemperatureCoefficient());
+        }
+        if (!other.getUniqueId().isEmpty()) {
+          uniqueId_ = other.uniqueId_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getAcquisitionTime().isEmpty()) {
+          acquisitionTime_ = other.acquisitionTime_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (environParamsBuilder_ == null) {
+          if (!other.environParams_.isEmpty()) {
+            if (environParams_.isEmpty()) {
+              environParams_ = other.environParams_;
+              bitField0_ = (bitField0_ & ~0x00002000);
+            } else {
+              ensureEnvironParamsIsMutable();
+              environParams_.addAll(other.environParams_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.environParams_.isEmpty()) {
+            if (environParamsBuilder_.isEmpty()) {
+              environParamsBuilder_.dispose();
+              environParamsBuilder_ = null;
+              environParams_ = other.environParams_;
+              bitField0_ = (bitField0_ & ~0x00002000);
+              environParamsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getEnvironParamsFieldBuilder() : null;
+            } else {
+              environParamsBuilder_.addAllMessages(other.environParams_);
+            }
+          }
+        }
+        if (other.hasCheckRecordVo()) {
+          mergeCheckRecordVo(other.getCheckRecordVo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -9219,10 +10394,90 @@ public final class Check {
                 done = true;
                 break;
               case 8: {
-                result_ = input.readInt32();
+                id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                msgId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                temperaturesUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                grayscaleUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                imageUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 48: {
+                imageWidth_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                imageHeight_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 66: {
+                positionType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                positionName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 88: {
+                temperatureCoefficient_ = input.readInt64();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
+              case 98: {
+                uniqueId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 106: {
+                acquisitionTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
+              case 114: {
+                device.Check.EnvironParamRequest m =
+                    input.readMessage(
+                        device.Check.EnvironParamRequest.parser(),
+                        extensionRegistry);
+                if (environParamsBuilder_ == null) {
+                  ensureEnvironParamsIsMutable();
+                  environParams_.add(m);
+                } else {
+                  environParamsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 114
+              case 122: {
+                input.readMessage(
+                    getCheckRecordVoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9240,48 +10495,1475 @@ public final class Check {
       }
       private int bitField0_;
 
-      private int result_ ;
+      private long id_ ;
       /**
        * <pre>
-       *添加结果 1成功  0失败
+       *id  返回为空
        * </pre>
        *
-       * <code>int32 result = 1;</code>
-       * @return The result.
+       * <code>int64 id = 1;</code>
+       * @return The id.
        */
       @java.lang.Override
-      public int getResult() {
-        return result_;
+      public long getId() {
+        return id_;
       }
       /**
        * <pre>
-       *添加结果 1成功  0失败
+       *id  返回为空
        * </pre>
        *
-       * <code>int32 result = 1;</code>
-       * @param value The result to set.
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setResult(int value) {
+      public Builder setId(long value) {
 
-        result_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *添加结果 1成功  0失败
+       *id  返回为空
        * </pre>
        *
-       * <code>int32 result = 1;</code>
+       * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearResult() {
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        result_ = 0;
+        id_ = 0L;
         onChanged();
         return this;
+      }
+
+      private java.lang.Object msgId_ = "";
+      /**
+       * <pre>
+       *消息id
+       * </pre>
+       *
+       * <code>string msgId = 2;</code>
+       * @return The msgId.
+       */
+      public java.lang.String getMsgId() {
+        java.lang.Object ref = msgId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          msgId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *消息id
+       * </pre>
+       *
+       * <code>string msgId = 2;</code>
+       * @return The bytes for msgId.
+       */
+      public com.google.protobuf.ByteString
+          getMsgIdBytes() {
+        java.lang.Object ref = msgId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          msgId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *消息id
+       * </pre>
+       *
+       * <code>string msgId = 2;</code>
+       * @param value The msgId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsgId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        msgId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *消息id
+       * </pre>
+       *
+       * <code>string msgId = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMsgId() {
+        msgId_ = getDefaultInstance().getMsgId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *消息id
+       * </pre>
+       *
+       * <code>string msgId = 2;</code>
+       * @param value The bytes for msgId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsgIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        msgId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object temperaturesUrl_ = "";
+      /**
+       * <pre>
+       *温度数组文件路径
+       * </pre>
+       *
+       * <code>string temperaturesUrl = 3;</code>
+       * @return The temperaturesUrl.
+       */
+      public java.lang.String getTemperaturesUrl() {
+        java.lang.Object ref = temperaturesUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          temperaturesUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *温度数组文件路径
+       * </pre>
+       *
+       * <code>string temperaturesUrl = 3;</code>
+       * @return The bytes for temperaturesUrl.
+       */
+      public com.google.protobuf.ByteString
+          getTemperaturesUrlBytes() {
+        java.lang.Object ref = temperaturesUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          temperaturesUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *温度数组文件路径
+       * </pre>
+       *
+       * <code>string temperaturesUrl = 3;</code>
+       * @param value The temperaturesUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperaturesUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        temperaturesUrl_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *温度数组文件路径
+       * </pre>
+       *
+       * <code>string temperaturesUrl = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemperaturesUrl() {
+        temperaturesUrl_ = getDefaultInstance().getTemperaturesUrl();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *温度数组文件路径
+       * </pre>
+       *
+       * <code>string temperaturesUrl = 3;</code>
+       * @param value The bytes for temperaturesUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperaturesUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        temperaturesUrl_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object grayscaleUrl_ = "";
+      /**
+       * <pre>
+       *灰度数组文件路径
+       * </pre>
+       *
+       * <code>string grayscaleUrl = 4;</code>
+       * @return The grayscaleUrl.
+       */
+      public java.lang.String getGrayscaleUrl() {
+        java.lang.Object ref = grayscaleUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          grayscaleUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *灰度数组文件路径
+       * </pre>
+       *
+       * <code>string grayscaleUrl = 4;</code>
+       * @return The bytes for grayscaleUrl.
+       */
+      public com.google.protobuf.ByteString
+          getGrayscaleUrlBytes() {
+        java.lang.Object ref = grayscaleUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          grayscaleUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *灰度数组文件路径
+       * </pre>
+       *
+       * <code>string grayscaleUrl = 4;</code>
+       * @param value The grayscaleUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGrayscaleUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        grayscaleUrl_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *灰度数组文件路径
+       * </pre>
+       *
+       * <code>string grayscaleUrl = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGrayscaleUrl() {
+        grayscaleUrl_ = getDefaultInstance().getGrayscaleUrl();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *灰度数组文件路径
+       * </pre>
+       *
+       * <code>string grayscaleUrl = 4;</code>
+       * @param value The bytes for grayscaleUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGrayscaleUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        grayscaleUrl_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object imageUrl_ = "";
+      /**
+       * <pre>
+       *灰度生成图像
+       * </pre>
+       *
+       * <code>string imageUrl = 5;</code>
+       * @return The imageUrl.
+       */
+      public java.lang.String getImageUrl() {
+        java.lang.Object ref = imageUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          imageUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *灰度生成图像
+       * </pre>
+       *
+       * <code>string imageUrl = 5;</code>
+       * @return The bytes for imageUrl.
+       */
+      public com.google.protobuf.ByteString
+          getImageUrlBytes() {
+        java.lang.Object ref = imageUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          imageUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *灰度生成图像
+       * </pre>
+       *
+       * <code>string imageUrl = 5;</code>
+       * @param value The imageUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        imageUrl_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *灰度生成图像
+       * </pre>
+       *
+       * <code>string imageUrl = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImageUrl() {
+        imageUrl_ = getDefaultInstance().getImageUrl();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *灰度生成图像
+       * </pre>
+       *
+       * <code>string imageUrl = 5;</code>
+       * @param value The bytes for imageUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        imageUrl_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private long imageWidth_ ;
+      /**
+       * <pre>
+       *图像宽度px
+       * </pre>
+       *
+       * <code>int64 imageWidth = 6;</code>
+       * @return The imageWidth.
+       */
+      @java.lang.Override
+      public long getImageWidth() {
+        return imageWidth_;
+      }
+      /**
+       * <pre>
+       *图像宽度px
+       * </pre>
+       *
+       * <code>int64 imageWidth = 6;</code>
+       * @param value The imageWidth to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageWidth(long value) {
+
+        imageWidth_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图像宽度px
+       * </pre>
+       *
+       * <code>int64 imageWidth = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImageWidth() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        imageWidth_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long imageHeight_ ;
+      /**
+       * <pre>
+       *图像高度px
+       * </pre>
+       *
+       * <code>int64 imageHeight = 7;</code>
+       * @return The imageHeight.
+       */
+      @java.lang.Override
+      public long getImageHeight() {
+        return imageHeight_;
+      }
+      /**
+       * <pre>
+       *图像高度px
+       * </pre>
+       *
+       * <code>int64 imageHeight = 7;</code>
+       * @param value The imageHeight to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageHeight(long value) {
+
+        imageHeight_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图像高度px
+       * </pre>
+       *
+       * <code>int64 imageHeight = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImageHeight() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        imageHeight_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object positionType_ = "";
+      /**
+       * <pre>
+       *体位类型
+       * </pre>
+       *
+       * <code>string positionType = 8;</code>
+       * @return The positionType.
+       */
+      public java.lang.String getPositionType() {
+        java.lang.Object ref = positionType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          positionType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *体位类型
+       * </pre>
+       *
+       * <code>string positionType = 8;</code>
+       * @return The bytes for positionType.
+       */
+      public com.google.protobuf.ByteString
+          getPositionTypeBytes() {
+        java.lang.Object ref = positionType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          positionType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *体位类型
+       * </pre>
+       *
+       * <code>string positionType = 8;</code>
+       * @param value The positionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        positionType_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体位类型
+       * </pre>
+       *
+       * <code>string positionType = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPositionType() {
+        positionType_ = getDefaultInstance().getPositionType();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体位类型
+       * </pre>
+       *
+       * <code>string positionType = 8;</code>
+       * @param value The bytes for positionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        positionType_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object positionName_ = "";
+      /**
+       * <pre>
+       *体位名称
+       * </pre>
+       *
+       * <code>string positionName = 9;</code>
+       * @return The positionName.
+       */
+      public java.lang.String getPositionName() {
+        java.lang.Object ref = positionName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          positionName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *体位名称
+       * </pre>
+       *
+       * <code>string positionName = 9;</code>
+       * @return The bytes for positionName.
+       */
+      public com.google.protobuf.ByteString
+          getPositionNameBytes() {
+        java.lang.Object ref = positionName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          positionName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *体位名称
+       * </pre>
+       *
+       * <code>string positionName = 9;</code>
+       * @param value The positionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        positionName_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体位名称
+       * </pre>
+       *
+       * <code>string positionName = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPositionName() {
+        positionName_ = getDefaultInstance().getPositionName();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体位名称
+       * </pre>
+       *
+       * <code>string positionName = 9;</code>
+       * @param value The bytes for positionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        positionName_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 10;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 10;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 10;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建时间
+       * </pre>
+       *
+       * <code>string createTime = 10;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private long temperatureCoefficient_ ;
+      /**
+       * <pre>
+       *温度系数
+       * </pre>
+       *
+       * <code>int64 temperatureCoefficient = 11;</code>
+       * @return The temperatureCoefficient.
+       */
+      @java.lang.Override
+      public long getTemperatureCoefficient() {
+        return temperatureCoefficient_;
+      }
+      /**
+       * <pre>
+       *温度系数
+       * </pre>
+       *
+       * <code>int64 temperatureCoefficient = 11;</code>
+       * @param value The temperatureCoefficient to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperatureCoefficient(long value) {
+
+        temperatureCoefficient_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *温度系数
+       * </pre>
+       *
+       * <code>int64 temperatureCoefficient = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemperatureCoefficient() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        temperatureCoefficient_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object uniqueId_ = "";
+      /**
+       * <pre>
+       *生成唯一id做幂等
+       * </pre>
+       *
+       * <code>string uniqueId = 12;</code>
+       * @return The uniqueId.
+       */
+      public java.lang.String getUniqueId() {
+        java.lang.Object ref = uniqueId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          uniqueId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *生成唯一id做幂等
+       * </pre>
+       *
+       * <code>string uniqueId = 12;</code>
+       * @return The bytes for uniqueId.
+       */
+      public com.google.protobuf.ByteString
+          getUniqueIdBytes() {
+        java.lang.Object ref = uniqueId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          uniqueId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *生成唯一id做幂等
+       * </pre>
+       *
+       * <code>string uniqueId = 12;</code>
+       * @param value The uniqueId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUniqueId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        uniqueId_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生成唯一id做幂等
+       * </pre>
+       *
+       * <code>string uniqueId = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUniqueId() {
+        uniqueId_ = getDefaultInstance().getUniqueId();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生成唯一id做幂等
+       * </pre>
+       *
+       * <code>string uniqueId = 12;</code>
+       * @param value The bytes for uniqueId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUniqueIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        uniqueId_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object acquisitionTime_ = "";
+      /**
+       * <pre>
+       *采集时间 非必传，如果不传值默认为请求时间
+       * </pre>
+       *
+       * <code>string acquisitionTime = 13;</code>
+       * @return The acquisitionTime.
+       */
+      public java.lang.String getAcquisitionTime() {
+        java.lang.Object ref = acquisitionTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          acquisitionTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *采集时间 非必传，如果不传值默认为请求时间
+       * </pre>
+       *
+       * <code>string acquisitionTime = 13;</code>
+       * @return The bytes for acquisitionTime.
+       */
+      public com.google.protobuf.ByteString
+          getAcquisitionTimeBytes() {
+        java.lang.Object ref = acquisitionTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          acquisitionTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *采集时间 非必传，如果不传值默认为请求时间
+       * </pre>
+       *
+       * <code>string acquisitionTime = 13;</code>
+       * @param value The acquisitionTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcquisitionTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        acquisitionTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *采集时间 非必传，如果不传值默认为请求时间
+       * </pre>
+       *
+       * <code>string acquisitionTime = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAcquisitionTime() {
+        acquisitionTime_ = getDefaultInstance().getAcquisitionTime();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *采集时间 非必传，如果不传值默认为请求时间
+       * </pre>
+       *
+       * <code>string acquisitionTime = 13;</code>
+       * @param value The bytes for acquisitionTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcquisitionTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        acquisitionTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<device.Check.EnvironParamRequest> environParams_ =
+        java.util.Collections.emptyList();
+      private void ensureEnvironParamsIsMutable() {
+        if (!((bitField0_ & 0x00002000) != 0)) {
+          environParams_ = new java.util.ArrayList<device.Check.EnvironParamRequest>(environParams_);
+          bitField0_ |= 0x00002000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          device.Check.EnvironParamRequest, device.Check.EnvironParamRequest.Builder, device.Check.EnvironParamRequestOrBuilder> environParamsBuilder_;
+
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public java.util.List<device.Check.EnvironParamRequest> getEnvironParamsList() {
+        if (environParamsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(environParams_);
+        } else {
+          return environParamsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public int getEnvironParamsCount() {
+        if (environParamsBuilder_ == null) {
+          return environParams_.size();
+        } else {
+          return environParamsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public device.Check.EnvironParamRequest getEnvironParams(int index) {
+        if (environParamsBuilder_ == null) {
+          return environParams_.get(index);
+        } else {
+          return environParamsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder setEnvironParams(
+          int index, device.Check.EnvironParamRequest value) {
+        if (environParamsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureEnvironParamsIsMutable();
+          environParams_.set(index, value);
+          onChanged();
+        } else {
+          environParamsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder setEnvironParams(
+          int index, device.Check.EnvironParamRequest.Builder builderForValue) {
+        if (environParamsBuilder_ == null) {
+          ensureEnvironParamsIsMutable();
+          environParams_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          environParamsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder addEnvironParams(device.Check.EnvironParamRequest value) {
+        if (environParamsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureEnvironParamsIsMutable();
+          environParams_.add(value);
+          onChanged();
+        } else {
+          environParamsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder addEnvironParams(
+          int index, device.Check.EnvironParamRequest value) {
+        if (environParamsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureEnvironParamsIsMutable();
+          environParams_.add(index, value);
+          onChanged();
+        } else {
+          environParamsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder addEnvironParams(
+          device.Check.EnvironParamRequest.Builder builderForValue) {
+        if (environParamsBuilder_ == null) {
+          ensureEnvironParamsIsMutable();
+          environParams_.add(builderForValue.build());
+          onChanged();
+        } else {
+          environParamsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder addEnvironParams(
+          int index, device.Check.EnvironParamRequest.Builder builderForValue) {
+        if (environParamsBuilder_ == null) {
+          ensureEnvironParamsIsMutable();
+          environParams_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          environParamsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder addAllEnvironParams(
+          java.lang.Iterable<? extends device.Check.EnvironParamRequest> values) {
+        if (environParamsBuilder_ == null) {
+          ensureEnvironParamsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, environParams_);
+          onChanged();
+        } else {
+          environParamsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder clearEnvironParams() {
+        if (environParamsBuilder_ == null) {
+          environParams_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00002000);
+          onChanged();
+        } else {
+          environParamsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public Builder removeEnvironParams(int index) {
+        if (environParamsBuilder_ == null) {
+          ensureEnvironParamsIsMutable();
+          environParams_.remove(index);
+          onChanged();
+        } else {
+          environParamsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public device.Check.EnvironParamRequest.Builder getEnvironParamsBuilder(
+          int index) {
+        return getEnvironParamsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public device.Check.EnvironParamRequestOrBuilder getEnvironParamsOrBuilder(
+          int index) {
+        if (environParamsBuilder_ == null) {
+          return environParams_.get(index);  } else {
+          return environParamsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public java.util.List<? extends device.Check.EnvironParamRequestOrBuilder> 
+           getEnvironParamsOrBuilderList() {
+        if (environParamsBuilder_ != null) {
+          return environParamsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(environParams_);
+        }
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public device.Check.EnvironParamRequest.Builder addEnvironParamsBuilder() {
+        return getEnvironParamsFieldBuilder().addBuilder(
+            device.Check.EnvironParamRequest.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public device.Check.EnvironParamRequest.Builder addEnvironParamsBuilder(
+          int index) {
+        return getEnvironParamsFieldBuilder().addBuilder(
+            index, device.Check.EnvironParamRequest.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *环境参数数据
+       * </pre>
+       *
+       * <code>repeated .device.EnvironParamRequest environParams = 14;</code>
+       */
+      public java.util.List<device.Check.EnvironParamRequest.Builder> 
+           getEnvironParamsBuilderList() {
+        return getEnvironParamsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          device.Check.EnvironParamRequest, device.Check.EnvironParamRequest.Builder, device.Check.EnvironParamRequestOrBuilder> 
+          getEnvironParamsFieldBuilder() {
+        if (environParamsBuilder_ == null) {
+          environParamsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              device.Check.EnvironParamRequest, device.Check.EnvironParamRequest.Builder, device.Check.EnvironParamRequestOrBuilder>(
+                  environParams_,
+                  ((bitField0_ & 0x00002000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          environParams_ = null;
+        }
+        return environParamsBuilder_;
+      }
+
+      private device.Check.CheckRecordVo checkRecordVo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder> checkRecordVoBuilder_;
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       * @return Whether the checkRecordVo field is set.
+       */
+      public boolean hasCheckRecordVo() {
+        return ((bitField0_ & 0x00004000) != 0);
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       * @return The checkRecordVo.
+       */
+      public device.Check.CheckRecordVo getCheckRecordVo() {
+        if (checkRecordVoBuilder_ == null) {
+          return checkRecordVo_ == null ? device.Check.CheckRecordVo.getDefaultInstance() : checkRecordVo_;
+        } else {
+          return checkRecordVoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       */
+      public Builder setCheckRecordVo(device.Check.CheckRecordVo value) {
+        if (checkRecordVoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          checkRecordVo_ = value;
+        } else {
+          checkRecordVoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       */
+      public Builder setCheckRecordVo(
+          device.Check.CheckRecordVo.Builder builderForValue) {
+        if (checkRecordVoBuilder_ == null) {
+          checkRecordVo_ = builderForValue.build();
+        } else {
+          checkRecordVoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       */
+      public Builder mergeCheckRecordVo(device.Check.CheckRecordVo value) {
+        if (checkRecordVoBuilder_ == null) {
+          if (((bitField0_ & 0x00004000) != 0) &&
+            checkRecordVo_ != null &&
+            checkRecordVo_ != device.Check.CheckRecordVo.getDefaultInstance()) {
+            getCheckRecordVoBuilder().mergeFrom(value);
+          } else {
+            checkRecordVo_ = value;
+          }
+        } else {
+          checkRecordVoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       */
+      public Builder clearCheckRecordVo() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        checkRecordVo_ = null;
+        if (checkRecordVoBuilder_ != null) {
+          checkRecordVoBuilder_.dispose();
+          checkRecordVoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       */
+      public device.Check.CheckRecordVo.Builder getCheckRecordVoBuilder() {
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return getCheckRecordVoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       */
+      public device.Check.CheckRecordVoOrBuilder getCheckRecordVoOrBuilder() {
+        if (checkRecordVoBuilder_ != null) {
+          return checkRecordVoBuilder_.getMessageOrBuilder();
+        } else {
+          return checkRecordVo_ == null ?
+              device.Check.CheckRecordVo.getDefaultInstance() : checkRecordVo_;
+        }
+      }
+      /**
+       * <pre>
+       *检查记录信息
+       * </pre>
+       *
+       * <code>.device.CheckRecordVo checkRecordVo = 15;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder> 
+          getCheckRecordVoFieldBuilder() {
+        if (checkRecordVoBuilder_ == null) {
+          checkRecordVoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              device.Check.CheckRecordVo, device.Check.CheckRecordVo.Builder, device.Check.CheckRecordVoOrBuilder>(
+                  getCheckRecordVo(),
+                  getParentForChildren(),
+                  isClean());
+          checkRecordVo_ = null;
+        }
+        return checkRecordVoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -9533,7 +12215,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 13;</code>
@@ -10046,7 +12728,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 13;</code>
@@ -11778,7 +14460,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 13;</code>
@@ -11790,7 +14472,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 13;</code>
@@ -11806,7 +14488,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 13;</code>
@@ -13349,7 +16031,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -13358,7 +16040,7 @@ public final class Check {
     boolean hasCheckStatus();
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -13848,7 +16530,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -13860,7 +16542,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>optional int64 checkStatus = 12;</code>
@@ -15358,7 +18040,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -15370,7 +18052,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -15382,7 +18064,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -15398,7 +18080,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 报告生成成功 30 报告生成失败 40 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>optional int64 checkStatus = 12;</code>
@@ -18804,7 +21486,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态
+     *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 2;</code>
@@ -18899,7 +21581,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态
+     *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 2;</code>
@@ -19355,7 +22037,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态
+       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -19367,7 +22049,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态
+       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -19383,7 +22065,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态
+       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -20071,63 +22753,72 @@ public final class Check {
       "ionTypeB\022\n\020_acquisitionTime\"o\n\023EnvironPa" +
       "ramRequest\022\014\n\004type\030\001 \001(\003\022\020\n\010typeText\030\002 \001" +
       "(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(" +
-      "\t\022\021\n\tasDefault\030\005 \001(\010\"$\n\022InfraredVoRespon" +
-      "se\022\016\n\006result\030\001 \001(\005\"\302\002\n\rCheckRecordVo\022\n\n\002" +
-      "id\030\001 \001(\003\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientI" +
-      "d\030\003 \001(\003\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(" +
-      "\t\022\020\n\010username\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006ge" +
-      "nder\030\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\tcheckType\030\n \001" +
-      "(\003\022\017\n\007project\030\013 \001(\003\022\023\n\013projectName\030\014 \001(\t" +
-      "\022\023\n\013checkStatus\030\r \001(\003\022\027\n\017applicationTime" +
-      "\030\016 \001(\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode\030\020" +
-      " \001(\t\022\021\n\taliasName\030\021 \001(\t\"Y\n!CreateCheckRe" +
-      "cordInsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013chec" +
-      "kRecord\030\002 \001(\0132\023.device.CheckRecord\"\376\002\n\013C" +
-      "heckRecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCod" +
-      "e\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\003\022\024\n\007checkId\030\004 " +
-      "\001(\tH\001\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010userna" +
-      "me\030\006 \001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gen" +
-      "der\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\026\n\tchec" +
-      "kType\030\n \001(\003H\007\210\001\001\022\024\n\007project\030\013 \001(\003H\010\210\001\001\022\030" +
-      "\n\013checkStatus\030\014 \001(\003H\t\210\001\001B\005\n\003_idB\n\n\010_chec" +
-      "kIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t" +
-      "\n\007_genderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_proj" +
-      "ectB\016\n\014_checkStatus\"#\n\023CreateCheckRespon" +
-      "se\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002s" +
-      "n\030\001 \001(\t\"B\n\024CheckAliasVoResponse\022*\n\014check" +
-      "AliasVo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014C" +
-      "heckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 " +
-      "\001(\t\022\017\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(" +
-      "\t\022\021\n\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"" +
-      "<\n\024CheckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t" +
-      "\022\023\n\013checkStatus\030\002 \001(\003\"%\n\025CheckIdStatusRe" +
-      "sponse\022\014\n\004flag\030\001 \001(\0102\311\007\n\014CheckService\022u\n" +
-      "\016UploadInfrared\022\033.device.InfraredDataReq" +
-      "uest\032\032.device.InfraredVoResponse\"*\202\323\344\223\002$" +
-      "\"\037/infrared-check/infrared/upload:\001*\022\214\001\n" +
-      "\024QueryClinicCheckList\022\".device.ClinicChe" +
-      "ckQueryDtoRequest\032#.device.CheckInfoList" +
-      "VoPageResponse\"+\202\323\344\223\002%\" /infrared-check/" +
-      "clinicCheck/list:\001*\022\214\001\n\024QueryDeviceCheck" +
-      "List\022\".device.DeviceCheckQueryDtoRequest" +
-      "\032#.device.CheckInfoListVoPageResponse\"+\202" +
-      "\323\344\223\002%\" /infrared-check/deviceCheck/list:" +
-      "\001*\022\200\001\n\027CreateClinicCheckRecord\022\023.device." +
-      "CheckRecord\032\033.device.CreateCheckResponse" +
-      "\"3\202\323\344\223\002-\"(/infrared-check/clinicCheck/cr" +
-      "eateRecord:\001*\022\226\001\n\027CreateDeviceCheckRecor" +
-      "d\022).device.CreateCheckRecordInsertDtoReq" +
-      "uest\032\033.device.CreateCheckResponse\"3\202\323\344\223\002" +
-      "-\"(/infrared-check/deviceCheck/createRec" +
-      "ord:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device.D" +
-      "eviceSnRequest\032\034.device.CheckAliasVoResp" +
-      "onse\"1\202\323\344\223\002+\022)/infrared-check/deviceChec" +
-      "k/getCheckAlias\022\206\001\n\025UpdateStatusByCheckI" +
-      "d\022\034.device.CheckIdStatusRequest\032\035.device" +
-      ".CheckIdStatusResponse\"0\202\323\344\223\002*\"%/infrare" +
-      "d-check/updateStatusByCheckId:\001*B9\n\006devi" +
-      "ceB\005CheckZ(gitlab.yzygs.com/physician/id" +
-      "l/go/deviceb\006proto3"
+      "\t\022\021\n\tasDefault\030\005 \001(\010\"\206\003\n\022InfraredVoRespo" +
+      "nse\022\n\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017temper" +
+      "aturesUrl\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020\n" +
+      "\010imageUrl\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013i" +
+      "mageHeight\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024" +
+      "\n\014positionName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t" +
+      "\022\036\n\026temperatureCoefficient\030\013 \001(\003\022\020\n\010uniq" +
+      "ueId\030\014 \001(\t\022\027\n\017acquisitionTime\030\r \001(\t\0222\n\re" +
+      "nvironParams\030\016 \003(\0132\033.device.EnvironParam" +
+      "Request\022,\n\rcheckRecordVo\030\017 \001(\0132\025.device." +
+      "CheckRecordVo\"\302\002\n\rCheckRecordVo\022\n\n\002id\030\001 " +
+      "\001(\003\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientId\030\003 \001" +
+      "(\003\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010" +
+      "username\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender\030" +
+      "\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\tcheckType\030\n \001(\003\022\017\n" +
+      "\007project\030\013 \001(\003\022\023\n\013projectName\030\014 \001(\t\022\023\n\013c" +
+      "heckStatus\030\r \001(\003\022\027\n\017applicationTime\030\016 \001(" +
+      "\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode\030\020 \001(\t\022" +
+      "\021\n\taliasName\030\021 \001(\t\"Y\n!CreateCheckRecordI" +
+      "nsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013checkReco" +
+      "rd\030\002 \001(\0132\023.device.CheckRecord\"\376\002\n\013CheckR" +
+      "ecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001" +
+      "(\t\022\021\n\tpatientId\030\003 \001(\003\022\024\n\007checkId\030\004 \001(\tH\001" +
+      "\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 " +
+      "\001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010" +
+      " \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\026\n\tcheckType" +
+      "\030\n \001(\003H\007\210\001\001\022\024\n\007project\030\013 \001(\003H\010\210\001\001\022\030\n\013che" +
+      "ckStatus\030\014 \001(\003H\t\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n" +
+      "\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_ge" +
+      "nderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_projectB\016" +
+      "\n\014_checkStatus\"#\n\023CreateCheckResponse\022\014\n" +
+      "\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002sn\030\001 \001" +
+      "(\t\"B\n\024CheckAliasVoResponse\022*\n\014checkAlias" +
+      "Vo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014CheckA" +
+      "liasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 \001(\t\022\017" +
+      "\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(\t\022\021\n\t" +
+      "aliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024Ch" +
+      "eckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013c" +
+      "heckStatus\030\002 \001(\003\"%\n\025CheckIdStatusRespons" +
+      "e\022\014\n\004flag\030\001 \001(\0102\303\007\n\014CheckService\022u\n\016Uplo" +
+      "adInfrared\022\033.device.InfraredDataRequest\032" +
+      "\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037/in" +
+      "frared-check/infrared/upload:\001*\022\214\001\n\024Quer" +
+      "yClinicCheckList\022\".device.ClinicCheckQue" +
+      "ryDtoRequest\032#.device.CheckInfoListVoPag" +
+      "eResponse\"+\202\323\344\223\002%\" /infrared-check/clini" +
+      "cCheck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022" +
+      "\".device.DeviceCheckQueryDtoRequest\032#.de" +
+      "vice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%" +
+      "\" /infrared-check/deviceCheck/list:\001*\022\200\001" +
+      "\n\027CreateClinicCheckRecord\022\023.device.Check" +
+      "Record\032\033.device.CreateCheckResponse\"3\202\323\344" +
+      "\223\002-\"(/infrared-check/clinicCheck/createR" +
+      "ecord:\001*\022\220\001\n\027CreateDeviceCheckRecord\022).d" +
+      "evice.CreateCheckRecordInsertDtoRequest\032" +
+      "\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(/infrare" +
+      "d-check/deviceCheck/createRecord:\001*\022\177\n\023G" +
+      "etDeviceCheckAlias\022\027.device.DeviceSnRequ" +
+      "est\032\034.device.CheckAliasVoResponse\"1\202\323\344\223\002" +
+      "+\022)/infrared-check/deviceCheck/getCheckA" +
+      "lias\022\206\001\n\025UpdateStatusByCheckId\022\034.device." +
+      "CheckIdStatusRequest\032\035.device.CheckIdSta" +
+      "tusResponse\"0\202\323\344\223\002*\"%/infrared-check/upd" +
+      "ateStatusByCheckId:\001*B9\n\006deviceB\005CheckZ(" +
+      "gitlab.yzygs.com/physician/idl/go/device" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -20169,7 +22860,7 @@ public final class Check {
     internal_static_device_InfraredVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_InfraredVoResponse_descriptor,
-        new java.lang.String[] { "Result", });
+        new java.lang.String[] { "Id", "MsgId", "TemperaturesUrl", "GrayscaleUrl", "ImageUrl", "ImageWidth", "ImageHeight", "PositionType", "PositionName", "CreateTime", "TemperatureCoefficient", "UniqueId", "AcquisitionTime", "EnvironParams", "CheckRecordVo", });
     internal_static_device_CheckRecordVo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_device_CheckRecordVo_fieldAccessorTable = new
