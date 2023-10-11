@@ -667,6 +667,26 @@ public final class MedicalRecordUserInfo {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 34;</code>
+     * @return The address.
+     */
+    java.lang.String getAddress();
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 34;</code>
+     * @return The bytes for address.
+     */
+    com.google.protobuf.ByteString
+        getAddressBytes();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordUserInfo}
@@ -713,6 +733,7 @@ public final class MedicalRecordUserInfo {
       inpatientNumber_ = "";
       createTime_ = "";
       updateTime_ = "";
+      address_ = "";
     }
 
     @java.lang.Override
@@ -2254,6 +2275,53 @@ public final class MedicalRecordUserInfo {
       }
     }
 
+    public static final int ADDRESS_FIELD_NUMBER = 34;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object address_ = "";
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 34;</code>
+     * @return The address.
+     */
+    @java.lang.Override
+    public java.lang.String getAddress() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        address_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 34;</code>
+     * @return The bytes for address.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAddressBytes() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        address_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2367,6 +2435,9 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 33, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 34, address_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2476,6 +2547,9 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, address_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2557,6 +2631,8 @@ public final class MedicalRecordUserInfo {
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getAddress()
+          .equals(other.getAddress())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2635,6 +2711,8 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getAddress().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2800,6 +2878,7 @@ public final class MedicalRecordUserInfo {
         inpatientNumber_ = "";
         createTime_ = "";
         updateTime_ = "";
+        address_ = "";
         return this;
       }
 
@@ -2936,6 +3015,9 @@ public final class MedicalRecordUserInfo {
         int from_bitField1_ = bitField1_;
         if (((from_bitField1_ & 0x00000001) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.address_ = address_;
         }
       }
 
@@ -3146,6 +3228,11 @@ public final class MedicalRecordUserInfo {
           bitField1_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getAddress().isEmpty()) {
+          address_ = other.address_;
+          bitField1_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3337,6 +3424,11 @@ public final class MedicalRecordUserInfo {
                 bitField1_ |= 0x00000001;
                 break;
               } // case 266
+              case 274: {
+                address_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 274
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6342,6 +6434,98 @@ public final class MedicalRecordUserInfo {
         onChanged();
         return this;
       }
+
+      private java.lang.Object address_ = "";
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 34;</code>
+       * @return The address.
+       */
+      public java.lang.String getAddress() {
+        java.lang.Object ref = address_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          address_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 34;</code>
+       * @return The bytes for address.
+       */
+      public com.google.protobuf.ByteString
+          getAddressBytes() {
+        java.lang.Object ref = address_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          address_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 34;</code>
+       * @param value The address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        address_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAddress() {
+        address_ = getDefaultInstance().getAddress();
+        bitField1_ = (bitField1_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 34;</code>
+       * @param value The bytes for address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        address_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -8681,6 +8865,26 @@ java.lang.String defaultValue) {
      */
     com.google.protobuf.ByteString
         getInpatientNumberBytes();
+
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 31;</code>
+     * @return The address.
+     */
+    java.lang.String getAddress();
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 31;</code>
+     * @return The bytes for address.
+     */
+    com.google.protobuf.ByteString
+        getAddressBytes();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordUserInfoRequest}
@@ -8725,6 +8929,7 @@ java.lang.String defaultValue) {
       archivesUserName_ = "";
       outpatientNumber_ = "";
       inpatientNumber_ = "";
+      address_ = "";
     }
 
     @java.lang.Override
@@ -10157,6 +10362,53 @@ java.lang.String defaultValue) {
       }
     }
 
+    public static final int ADDRESS_FIELD_NUMBER = 31;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object address_ = "";
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 31;</code>
+     * @return The address.
+     */
+    @java.lang.Override
+    public java.lang.String getAddress() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        address_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 31;</code>
+     * @return The bytes for address.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAddressBytes() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        address_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10261,6 +10513,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientNumber_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 30, inpatientNumber_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 31, address_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10360,6 +10615,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientNumber_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(30, inpatientNumber_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(31, address_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10435,6 +10693,8 @@ java.lang.String defaultValue) {
           .equals(other.getOutpatientNumber())) return false;
       if (!getInpatientNumber()
           .equals(other.getInpatientNumber())) return false;
+      if (!getAddress()
+          .equals(other.getAddress())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10506,6 +10766,8 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getOutpatientNumber().hashCode();
       hash = (37 * hash) + INPATIENTNUMBER_FIELD_NUMBER;
       hash = (53 * hash) + getInpatientNumber().hashCode();
+      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getAddress().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10667,6 +10929,7 @@ java.lang.String defaultValue) {
         archivesUserName_ = "";
         outpatientNumber_ = "";
         inpatientNumber_ = "";
+        address_ = "";
         return this;
       }
 
@@ -10789,6 +11052,9 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x20000000) != 0)) {
           result.inpatientNumber_ = inpatientNumber_;
+        }
+        if (((from_bitField0_ & 0x40000000) != 0)) {
+          result.address_ = address_;
         }
       }
 
@@ -10986,6 +11252,11 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x20000000;
           onChanged();
         }
+        if (!other.getAddress().isEmpty()) {
+          address_ = other.address_;
+          bitField0_ |= 0x40000000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -11162,6 +11433,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x20000000;
                 break;
               } // case 242
+              case 250: {
+                address_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x40000000;
+                break;
+              } // case 250
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13938,6 +14214,98 @@ java.lang.String defaultValue) {
         onChanged();
         return this;
       }
+
+      private java.lang.Object address_ = "";
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 31;</code>
+       * @return The address.
+       */
+      public java.lang.String getAddress() {
+        java.lang.Object ref = address_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          address_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 31;</code>
+       * @return The bytes for address.
+       */
+      public com.google.protobuf.ByteString
+          getAddressBytes() {
+        java.lang.Object ref = address_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          address_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 31;</code>
+       * @param value The address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        address_ = value;
+        bitField0_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 31;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAddress() {
+        address_ = getDefaultInstance().getAddress();
+        bitField0_ = (bitField0_ & ~0x40000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 31;</code>
+       * @param value The bytes for address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        address_ = value;
+        bitField0_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -15111,6 +15479,26 @@ java.lang.String defaultValue) {
      */
     com.google.protobuf.ByteString
         getInpatientNumberBytes();
+
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 32;</code>
+     * @return The address.
+     */
+    java.lang.String getAddress();
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 32;</code>
+     * @return The bytes for address.
+     */
+    com.google.protobuf.ByteString
+        getAddressBytes();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTMedicalRecordUserInfoRequest}
@@ -15155,6 +15543,7 @@ java.lang.String defaultValue) {
       archivesUserName_ = "";
       outpatientNumber_ = "";
       inpatientNumber_ = "";
+      address_ = "";
     }
 
     @java.lang.Override
@@ -16602,6 +16991,53 @@ java.lang.String defaultValue) {
       }
     }
 
+    public static final int ADDRESS_FIELD_NUMBER = 32;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object address_ = "";
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 32;</code>
+     * @return The address.
+     */
+    @java.lang.Override
+    public java.lang.String getAddress() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        address_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *详细地址
+     * </pre>
+     *
+     * <code>string address = 32;</code>
+     * @return The bytes for address.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAddressBytes() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        address_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -16709,6 +17145,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientNumber_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 31, inpatientNumber_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 32, address_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -16812,6 +17251,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientNumber_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(31, inpatientNumber_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, address_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -16889,6 +17331,8 @@ java.lang.String defaultValue) {
           .equals(other.getOutpatientNumber())) return false;
       if (!getInpatientNumber()
           .equals(other.getInpatientNumber())) return false;
+      if (!getAddress()
+          .equals(other.getAddress())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16963,6 +17407,8 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getOutpatientNumber().hashCode();
       hash = (37 * hash) + INPATIENTNUMBER_FIELD_NUMBER;
       hash = (53 * hash) + getInpatientNumber().hashCode();
+      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getAddress().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17125,6 +17571,7 @@ java.lang.String defaultValue) {
         archivesUserName_ = "";
         outpatientNumber_ = "";
         inpatientNumber_ = "";
+        address_ = "";
         return this;
       }
 
@@ -17250,6 +17697,9 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x40000000) != 0)) {
           result.inpatientNumber_ = inpatientNumber_;
+        }
+        if (((from_bitField0_ & 0x80000000) != 0)) {
+          result.address_ = address_;
         }
       }
 
@@ -17450,6 +17900,11 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x40000000;
           onChanged();
         }
+        if (!other.getAddress().isEmpty()) {
+          address_ = other.address_;
+          bitField0_ |= 0x80000000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -17631,6 +18086,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x40000000;
                 break;
               } // case 250
+              case 258: {
+                address_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x80000000;
+                break;
+              } // case 258
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -20451,6 +20911,98 @@ java.lang.String defaultValue) {
         onChanged();
         return this;
       }
+
+      private java.lang.Object address_ = "";
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 32;</code>
+       * @return The address.
+       */
+      public java.lang.String getAddress() {
+        java.lang.Object ref = address_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          address_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 32;</code>
+       * @return The bytes for address.
+       */
+      public com.google.protobuf.ByteString
+          getAddressBytes() {
+        java.lang.Object ref = address_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          address_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 32;</code>
+       * @param value The address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        address_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 32;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAddress() {
+        address_ = getDefaultInstance().getAddress();
+        bitField0_ = (bitField0_ & ~0x80000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *详细地址
+       * </pre>
+       *
+       * <code>string address = 32;</code>
+       * @param value The bytes for address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        address_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -21106,11 +21658,19 @@ java.lang.String defaultValue) {
     int getPageSize();
 
     /**
+     * <pre>
+     *身份证
+     * </pre>
+     *
      * <code>string idCardCode = 7;</code>
      * @return The idCardCode.
      */
     java.lang.String getIdCardCode();
     /**
+     * <pre>
+     *身份证
+     * </pre>
+     *
      * <code>string idCardCode = 7;</code>
      * @return The bytes for idCardCode.
      */
@@ -21118,11 +21678,19 @@ java.lang.String defaultValue) {
         getIdCardCodeBytes();
 
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The bytes for name.
      */
@@ -21359,6 +21927,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object idCardCode_ = "";
     /**
+     * <pre>
+     *身份证
+     * </pre>
+     *
      * <code>string idCardCode = 7;</code>
      * @return The idCardCode.
      */
@@ -21376,6 +21948,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *身份证
+     * </pre>
+     *
      * <code>string idCardCode = 7;</code>
      * @return The bytes for idCardCode.
      */
@@ -21398,6 +21974,10 @@ java.lang.String defaultValue) {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The name.
      */
@@ -21415,6 +21995,10 @@ java.lang.String defaultValue) {
       }
     }
     /**
+     * <pre>
+     *姓名
+     * </pre>
+     *
      * <code>string name = 8;</code>
      * @return The bytes for name.
      */
@@ -22335,6 +22919,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object idCardCode_ = "";
       /**
+       * <pre>
+       *身份证
+       * </pre>
+       *
        * <code>string idCardCode = 7;</code>
        * @return The idCardCode.
        */
@@ -22351,6 +22939,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证
+       * </pre>
+       *
        * <code>string idCardCode = 7;</code>
        * @return The bytes for idCardCode.
        */
@@ -22368,6 +22960,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *身份证
+       * </pre>
+       *
        * <code>string idCardCode = 7;</code>
        * @param value The idCardCode to set.
        * @return This builder for chaining.
@@ -22381,6 +22977,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证
+       * </pre>
+       *
        * <code>string idCardCode = 7;</code>
        * @return This builder for chaining.
        */
@@ -22391,6 +22991,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *身份证
+       * </pre>
+       *
        * <code>string idCardCode = 7;</code>
        * @param value The bytes for idCardCode to set.
        * @return This builder for chaining.
@@ -22407,6 +23011,10 @@ java.lang.String defaultValue) {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return The name.
        */
@@ -22423,6 +23031,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return The bytes for name.
        */
@@ -22440,6 +23052,10 @@ java.lang.String defaultValue) {
         }
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -22453,6 +23069,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @return This builder for chaining.
        */
@@ -22463,6 +23083,10 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
+       * <pre>
+       *姓名
+       * </pre>
+       *
        * <code>string name = 8;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -23573,7 +24197,7 @@ java.lang.String defaultValue) {
     java.lang.String[] descriptorData = {
       "\n!data/TMedicalRecordUserInfo.proto\022\014dat" +
       "a.medical\032\034google/api/annotations.proto\"" +
-      "\253\005\n\026TMedicalRecordUserInfo\022\n\n\002id\030\001 \001(\003\022\021" +
+      "\274\005\n\026TMedicalRecordUserInfo\022\n\n\002id\030\001 \001(\003\022\021" +
       "\n\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n" +
       "\nidCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n" +
       "\020healthCardNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 " +
@@ -23590,80 +24214,81 @@ java.lang.String defaultValue) {
       "de\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020ou" +
       "tpatientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030" +
       "\037 \001(\t\022\022\n\ncreateTime\030  \001(\t\022\022\n\nupdateTime\030" +
-      "! \001(\t\"\254\001\n GetTMedicalRecordUserInfoReque" +
-      "st\022\n\n\002id\030\001 \001(\003\022L\n\007userMap\030\002 \003(\0132;.data.m" +
-      "edical.GetTMedicalRecordUserInfoRequest." +
-      "UserMapEntry\032.\n\014UserMapEntry\022\013\n\003key\030\001 \001(" +
-      "\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\211\001\n\nweiRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\022<\n\nuserWeiMap\030\002 \003(\0132(.data.medic" +
-      "al.weiRequest.UserWeiMapEntry\0321\n\017UserWei" +
-      "MapEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001" +
-      "\"\204\005\n#CreateTMedicalRecordUserInfoRequest" +
-      "\022\021\n\tpatientId\030\001 \001(\t\022\022\n\nhealthCode\030\002 \001(\t\022" +
-      "\022\n\nidCardCode\030\003 \001(\t\022\022\n\nidCardType\030\004 \001(\t\022" +
-      "\030\n\020healthCardNumber\030\005 \001(\t\022\022\n\ninsureType\030" +
-      "\006 \001(\t\022\014\n\004name\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n" +
-      "\003sex\030\t \001(\t\022\025\n\rmaritalStatus\030\n \001(\t\022\016\n\006nat" +
-      "ion\030\013 \001(\t\022\022\n\nemployment\030\014 \001(\t\022\023\n\013company" +
-      "Name\030\r \001(\t\022\024\n\014companyPhone\030\016 \001(\t\022\023\n\013addr" +
-      "essType\030\017 \001(\t\022\020\n\010province\030\020 \001(\t\022\014\n\004city\030" +
-      "\021 \001(\t\022\016\n\006county\030\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016" +
-      "\n\006hamlet\030\024 \001(\t\022\023\n\013houseNumber\030\025 \001(\t\022\022\n\np" +
-      "ostalCode\030\026 \001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n\014contac" +
-      "tsName\030\030 \001(\t\022\025\n\rcontactsPhone\030\031 \001(\t\022\024\n\014a" +
-      "rchivesDate\030\032 \001(\t\022\037\n\027medicalOrganization" +
-      "Code\030\033 \001(\t\022\030\n\020archivesUserName\030\034 \001(\t\022\030\n\020" +
-      "outpatientNumber\030\035 \001(\t\022\027\n\017inpatientNumbe" +
-      "r\030\036 \001(\t\"6\n$CreateTMedicalRecordUserInfoR" +
-      "esponse\022\016\n\006result\030\001 \001(\005\"\220\005\n#UpdateTMedic" +
-      "alRecordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tp" +
-      "atientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\nid" +
-      "CardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020he" +
-      "althCardNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001(\t" +
-      "\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003sex\030" +
-      "\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006nation\030\014" +
-      " \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013companyName\030" +
-      "\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013addressTy" +
-      "pe\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004city\030\022 \001(\t" +
-      "\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006ham" +
-      "let\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n\npostal" +
-      "Code\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014contactsNam" +
-      "e\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n\014archiv" +
-      "esDate\030\033 \001(\t\022\037\n\027medicalOrganizationCode\030" +
-      "\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020outpa" +
-      "tientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 \001" +
-      "(\t\"6\n$UpdateTMedicalRecordUserInfoRespon" +
-      "se\022\016\n\006result\030\001 \001(\005\"\254\001\n\"QueryTMedicalReco" +
+      "! \001(\t\022\017\n\007address\030\" \001(\t\"\254\001\n GetTMedicalRe" +
+      "cordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022L\n\007userM" +
+      "ap\030\002 \003(\0132;.data.medical.GetTMedicalRecor" +
+      "dUserInfoRequest.UserMapEntry\032.\n\014UserMap" +
+      "Entry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\211\001" +
+      "\n\nweiRequest\022\n\n\002id\030\001 \001(\003\022<\n\nuserWeiMap\030\002" +
+      " \003(\0132(.data.medical.weiRequest.UserWeiMa" +
+      "pEntry\0321\n\017UserWeiMapEntry\022\013\n\003key\030\001 \001(\t\022\r" +
+      "\n\005value\030\002 \001(\t:\0028\001\"\225\005\n#CreateTMedicalReco" +
+      "rdUserInfoRequest\022\021\n\tpatientId\030\001 \001(\t\022\022\n\n" +
+      "healthCode\030\002 \001(\t\022\022\n\nidCardCode\030\003 \001(\t\022\022\n\n" +
+      "idCardType\030\004 \001(\t\022\030\n\020healthCardNumber\030\005 \001" +
+      "(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004name\030\007 \001(\t\022\020\n\010" +
+      "birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t\022\025\n\rmaritalSt" +
+      "atus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022\022\n\nemployment" +
+      "\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t\022\024\n\014companyPh" +
+      "one\030\016 \001(\t\022\023\n\013addressType\030\017 \001(\t\022\020\n\010provin" +
+      "ce\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006county\030\022 \001(\t\022\017" +
+      "\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024 \001(\t\022\023\n\013house" +
+      "Number\030\025 \001(\t\022\022\n\npostalCode\030\026 \001(\t\022\r\n\005phon" +
+      "e\030\027 \001(\t\022\024\n\014contactsName\030\030 \001(\t\022\025\n\rcontact" +
+      "sPhone\030\031 \001(\t\022\024\n\014archivesDate\030\032 \001(\t\022\037\n\027me" +
+      "dicalOrganizationCode\030\033 \001(\t\022\030\n\020archivesU" +
+      "serName\030\034 \001(\t\022\030\n\020outpatientNumber\030\035 \001(\t\022" +
+      "\027\n\017inpatientNumber\030\036 \001(\t\022\017\n\007address\030\037 \001(" +
+      "\t\"6\n$CreateTMedicalRecordUserInfoRespons" +
+      "e\022\016\n\006result\030\001 \001(\005\"\241\005\n#UpdateTMedicalReco" +
       "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
-      "Id\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004" +
-      " \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022" +
-      "\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\"g\n!Lis" +
-      "tMedicalRecordUserInfoResponse\0223\n\005items\030" +
-      "\001 \003(\0132$.data.medical.TMedicalRecordUserI" +
-      "nfo\022\r\n\005count\030\002 \001(\0032\256\006\n\034MedicalRecordUser" +
-      "InfoService\022\234\001\n\031GetTMedicalRecordUserInf" +
-      "o\022..data.medical.GetTMedicalRecordUserIn" +
-      "foRequest\032$.data.medical.TMedicalRecordU" +
-      "serInfo\")\202\323\344\223\002#\022!/v1/medical/record/user" +
-      "/info/{id}\022\256\001\n\034CreateTMedicalRecordUserI" +
-      "nfo\0221.data.medical.CreateTMedicalRecordU" +
-      "serInfoRequest\0322.data.medical.CreateTMed" +
+      "Id\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\nidCardCo" +
+      "de\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020healthCa" +
+      "rdNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004na" +
+      "me\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(\t\022" +
+      "\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t\022\022" +
+      "\n\nemployment\030\r \001(\t\022\023\n\013companyName\030\016 \001(\t\022" +
+      "\024\n\014companyPhone\030\017 \001(\t\022\023\n\013addressType\030\020 \001" +
+      "(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006co" +
+      "unty\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030\025 " +
+      "\001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n\npostalCode\030\027" +
+      " \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014contactsName\030\031 \001(" +
+      "\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n\014archivesDate" +
+      "\030\033 \001(\t\022\037\n\027medicalOrganizationCode\030\034 \001(\t\022" +
+      "\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020outpatientN" +
+      "umber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 \001(\t\022\017\n\007" +
+      "address\030  \001(\t\"6\n$UpdateTMedicalRecordUse" +
+      "rInfoResponse\022\016\n\006result\030\001 \001(\005\"\254\001\n\"QueryT" +
+      "MedicalRecordUserInfoRequest\022\n\n\002id\030\001 \001(\003" +
+      "\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017" +
+      "\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010page" +
+      "Size\030\006 \001(\005\022\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010" +
+      " \001(\t\"g\n!ListMedicalRecordUserInfoRespons" +
+      "e\0223\n\005items\030\001 \003(\0132$.data.medical.TMedical" +
+      "RecordUserInfo\022\r\n\005count\030\002 \001(\0032\256\006\n\034Medica" +
+      "lRecordUserInfoService\022\234\001\n\031GetTMedicalRe" +
+      "cordUserInfo\022..data.medical.GetTMedicalR" +
+      "ecordUserInfoRequest\032$.data.medical.TMed" +
+      "icalRecordUserInfo\")\202\323\344\223\002#\022!/v1/medical/" +
+      "record/user/info/{id}\022\256\001\n\034CreateTMedical" +
+      "RecordUserInfo\0221.data.medical.CreateTMed" +
+      "icalRecordUserInfoRequest\0322.data.medical" +
+      ".CreateTMedicalRecordUserInfoResponse\"\'\202" +
+      "\323\344\223\002!\"\034/v1/medical/record/user/info:\001*\022\256" +
+      "\001\n\034UpdateTMedicalRecordUserInfo\0221.data.m" +
+      "edical.UpdateTMedicalRecordUserInfoReque" +
+      "st\0322.data.medical.UpdateTMedicalRecordUs" +
+      "erInfoResponse\"\'\202\323\344\223\002!\032\034/v1/medical/reco" +
+      "rd/user/info:\001*\022\251\001\n\033QueryTMedicalRecordU" +
+      "serInfo\0220.data.medical.QueryTMedicalReco" +
+      "rdUserInfoRequest\032/.data.medical.ListMed" +
       "icalRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/" +
-      "medical/record/user/info:\001*\022\256\001\n\034UpdateTM" +
-      "edicalRecordUserInfo\0221.data.medical.Upda" +
-      "teTMedicalRecordUserInfoRequest\0322.data.m" +
-      "edical.UpdateTMedicalRecordUserInfoRespo" +
-      "nse\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/inf" +
-      "o:\001*\022\251\001\n\033QueryTMedicalRecordUserInfo\0220.d" +
-      "ata.medical.QueryTMedicalRecordUserInfoR" +
-      "equest\032/.data.medical.ListMedicalRecordU" +
-      "serInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/rec" +
-      "ord/user/list:\001*\022a\n\013subUserInfo\022\030.data.m" +
-      "edical.weiRequest\0322.data.medical.UpdateT" +
-      "MedicalRecordUserInfoResponse\"\000(\0010\001BM\n\014d" +
-      "ata.medicalB\025MedicalRecordUserInfoZ&gitl" +
-      "ab.yzygs.com/physician/idl/go/datab\006prot" +
-      "o3"
+      "medical/record/user/list:\001*\022a\n\013subUserIn" +
+      "fo\022\030.data.medical.weiRequest\0322.data.medi" +
+      "cal.UpdateTMedicalRecordUserInfoResponse" +
+      "\"\000(\0010\001BM\n\014data.medicalB\025MedicalRecordUse" +
+      "rInfoZ&gitlab.yzygs.com/physician/idl/go" +
+      "/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -23675,7 +24300,7 @@ java.lang.String defaultValue) {
     internal_static_data_medical_TMedicalRecordUserInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordUserInfo_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "CreateTime", "UpdateTime", "Address", });
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_fieldAccessorTable = new
@@ -23705,7 +24330,7 @@ java.lang.String defaultValue) {
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", });
+        new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", });
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
@@ -23717,7 +24342,7 @@ java.lang.String defaultValue) {
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", });
+        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable = new

@@ -48,9 +48,9 @@ message TMedicalRecordOutpatient {
   //科室编号代码
   string medicalDepartmentId = 4;
   //患者名称
-  string userName = 5;
+  string patientName = 5;
   //患者id
-  int32 userId = 6;
+  string patientId = 6;
   //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
@@ -68,7 +68,7 @@ message TMedicalRecordOutpatient {
   //接诊医生名称
   string receptionDoctorName = 14;
   //接诊医生id
-  int32 receptionDoctorId = 15;
+  string receptionDoctorId = 15;
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 16;
   //主诉
@@ -143,11 +143,15 @@ message TMedicalRecordOutpatient {
   string createTime = 51;
   //更新时间
   string updateTime = 52;
+  //病历id
+  string outpatientId = 53;
+  //医疗结构名称
+  string medicalOrganizationName = 54;
 }
 
 message GetTMedicalRecordOutpatientRequest {
   int64 id = 1;
-  int32 userId = 2;
+  string patientId = 2;
 }
 
 message CreateTMedicalRecordOutpatientRequest {
@@ -158,9 +162,9 @@ message CreateTMedicalRecordOutpatientRequest {
   //科室编号代码
   string medicalDepartmentId = 3;
   //患者名称
-  string userName = 4;
+  string patientName = 4;
   //患者id
-  int32 userId = 5;
+  string patientId = 5;
   //性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 6;
   //出生日期
@@ -178,7 +182,7 @@ message CreateTMedicalRecordOutpatientRequest {
   //接诊医生名称
   string receptionDoctorName = 13;
   //接诊医生id
-  int32 receptionDoctorId = 14;
+  string receptionDoctorId = 14;
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 15;
   //主诉
@@ -249,6 +253,10 @@ message CreateTMedicalRecordOutpatientRequest {
   string auxiliaryInspectionResult = 48;
   //手机号
   string phone = 49;
+  //病历id
+  string outpatientId = 50;
+  //医疗结构名称
+  string medicalOrganizationName = 51;
 }
 
 message CreateTMedicalRecordOutpatientResponse {
@@ -267,9 +275,9 @@ message UpdateTMedicalRecordOutpatientRequest {
   //科室编号代码
   string medicalDepartmentId = 4;
   //患者名称
-  string userName = 5;
+  string patientName = 5;
   //患者id
-  int32 userId = 6;
+  string patientId = 6;
   //性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别
   string sex = 7;
   //出生日期 yyyy-mm-dd
@@ -287,7 +295,7 @@ message UpdateTMedicalRecordOutpatientRequest {
   //接诊医生名称
   string receptionDoctorName = 14;
   //接诊医生id
-  int32 receptionDoctorId = 15;
+  string receptionDoctorId = 15;
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 16;
   //主诉
@@ -358,6 +366,12 @@ message UpdateTMedicalRecordOutpatientRequest {
   string auxiliaryInspectionResult = 49;
   //手机号
   string phone = 50;
+  //病历id
+  string outpatientId = 51;
+  //医疗结构名称
+  string medicalOrganizationName = 52;
+  //门诊流水号
+  string outpatientNo = 53;
 }
 
 message UpdateTMedicalRecordOutpatientResponse {
@@ -370,7 +384,7 @@ message QueryTMedicalRecordOutpatientRequest {
   //主键
   int64 id = 1;
   //患者id
-  int32 userId = 2;
+  string patientId = 2;
   //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
   string startTime = 3;
   //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
@@ -386,13 +400,17 @@ message QueryTMedicalRecordOutpatientRequest {
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 9;
   //患者名称
-  string userName = 10;
+  string patientName = 10;
   //患者手机号
   string phone = 11;
   //就诊日期-开始时间 yyyy-MM-dd HH:mm:ss
   string diagnosisStartTime = 12;
   //就诊日期-结束时间 yyyy-MM-dd HH:mm:ss
   string diagnosisEndTime = 13;
+  //门诊流水号
+  string outpatientNo = 14;
+  //病历号
+  string OutpatientId = 15;
 
 }
 

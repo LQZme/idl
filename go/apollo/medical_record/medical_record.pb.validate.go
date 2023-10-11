@@ -173,6 +173,12 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for OutpatientNo
+
+	// no validation rules for OutpatientId
+
+	// no validation rules for MedicalRecordId
+
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
 	}
@@ -635,6 +641,12 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for OutpatientId
+
+	// no validation rules for InpatientId
+
+	// no validation rules for OutpatientNo
+
 	// no validation rules for PatientId
 
 	// no validation rules for Name
@@ -681,8 +693,6 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for PulseCondition
 
-	// no validation rules for TongueImage
-
 	// no validation rules for HeartRate
 
 	// no validation rules for PhysicalExamination
@@ -708,6 +718,10 @@ func (m *MedicalRecord) validate(all bool) error {
 	// no validation rules for Age
 
 	// no validation rules for CreateTime
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)

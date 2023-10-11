@@ -1,0 +1,105 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/inspection_item/inspection_item.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "InspectionItemService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {},
+  "definitions": {
+    "inspection_itemInspectionItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "type": {
+          "type": "string",
+          "title": "项目类型"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "单价（分）"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1启用 -1停用"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "检查项目表"
+    },
+    "inspection_itemListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/inspection_itemInspectionItem"
+          }
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

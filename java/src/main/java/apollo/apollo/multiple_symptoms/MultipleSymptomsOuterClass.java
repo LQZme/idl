@@ -3981,6 +3981,5853 @@ public final class MultipleSymptomsOuterClass {
 
   }
 
+  public interface GetSymptomsElementScoreParamOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.multiple_symptoms.GetSymptomsElementScoreParam)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @return A list containing the symptomsCode.
+     */
+    java.util.List<java.lang.String>
+        getSymptomsCodeList();
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @return The count of symptomsCode.
+     */
+    int getSymptomsCodeCount();
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @param index The index of the element to return.
+     * @return The symptomsCode at the given index.
+     */
+    java.lang.String getSymptomsCode(int index);
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the symptomsCode at the given index.
+     */
+    com.google.protobuf.ByteString
+        getSymptomsCodeBytes(int index);
+  }
+  /**
+   * Protobuf type {@code apollo.multiple_symptoms.GetSymptomsElementScoreParam}
+   */
+  public static final class GetSymptomsElementScoreParam extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.multiple_symptoms.GetSymptomsElementScoreParam)
+      GetSymptomsElementScoreParamOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetSymptomsElementScoreParam.newBuilder() to construct.
+    private GetSymptomsElementScoreParam(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetSymptomsElementScoreParam() {
+      symptomsCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetSymptomsElementScoreParam();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.Builder.class);
+    }
+
+    public static final int SYMPTOMS_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @return A list containing the symptomsCode.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getSymptomsCodeList() {
+      return symptomsCode_;
+    }
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @return The count of symptomsCode.
+     */
+    public int getSymptomsCodeCount() {
+      return symptomsCode_.size();
+    }
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @param index The index of the element to return.
+     * @return The symptomsCode at the given index.
+     */
+    public java.lang.String getSymptomsCode(int index) {
+      return symptomsCode_.get(index);
+    }
+    /**
+     * <code>repeated string symptoms_code = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the symptomsCode at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getSymptomsCodeBytes(int index) {
+      return symptomsCode_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < symptomsCode_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, symptomsCode_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < symptomsCode_.size(); i++) {
+          dataSize += computeStringSizeNoTag(symptomsCode_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getSymptomsCodeList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam)) {
+        return super.equals(obj);
+      }
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam other = (apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam) obj;
+
+      if (!getSymptomsCodeList()
+          .equals(other.getSymptomsCodeList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getSymptomsCodeCount() > 0) {
+        hash = (37 * hash) + SYMPTOMS_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getSymptomsCodeList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.multiple_symptoms.GetSymptomsElementScoreParam}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.multiple_symptoms.GetSymptomsElementScoreParam)
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParamOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.Builder.class);
+      }
+
+      // Construct using apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        symptomsCode_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam getDefaultInstanceForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam build() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam buildPartial() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam result = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          symptomsCode_.makeImmutable();
+          result.symptomsCode_ = symptomsCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam) {
+          return mergeFrom((apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam other) {
+        if (other == apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.getDefaultInstance()) return this;
+        if (!other.symptomsCode_.isEmpty()) {
+          if (symptomsCode_.isEmpty()) {
+            symptomsCode_ = other.symptomsCode_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureSymptomsCodeIsMutable();
+            symptomsCode_.addAll(other.symptomsCode_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureSymptomsCodeIsMutable();
+                symptomsCode_.add(s);
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureSymptomsCodeIsMutable() {
+        if (!symptomsCode_.isModifiable()) {
+          symptomsCode_ = new com.google.protobuf.LazyStringArrayList(symptomsCode_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @return A list containing the symptomsCode.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getSymptomsCodeList() {
+        symptomsCode_.makeImmutable();
+        return symptomsCode_;
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @return The count of symptomsCode.
+       */
+      public int getSymptomsCodeCount() {
+        return symptomsCode_.size();
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @param index The index of the element to return.
+       * @return The symptomsCode at the given index.
+       */
+      public java.lang.String getSymptomsCode(int index) {
+        return symptomsCode_.get(index);
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the symptomsCode at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getSymptomsCodeBytes(int index) {
+        return symptomsCode_.getByteString(index);
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The symptomsCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomsCode(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureSymptomsCodeIsMutable();
+        symptomsCode_.set(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @param value The symptomsCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSymptomsCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureSymptomsCodeIsMutable();
+        symptomsCode_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @param values The symptomsCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSymptomsCode(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureSymptomsCodeIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, symptomsCode_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSymptomsCode() {
+        symptomsCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string symptoms_code = 1;</code>
+       * @param value The bytes of the symptomsCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSymptomsCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureSymptomsCodeIsMutable();
+        symptomsCode_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.multiple_symptoms.GetSymptomsElementScoreParam)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.multiple_symptoms.GetSymptomsElementScoreParam)
+    private static final apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam();
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetSymptomsElementScoreParam>
+        PARSER = new com.google.protobuf.AbstractParser<GetSymptomsElementScoreParam>() {
+      @java.lang.Override
+      public GetSymptomsElementScoreParam parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetSymptomsElementScoreParam> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetSymptomsElementScoreParam> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetSymptomsElementScoreRespOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.multiple_symptoms.GetSymptomsElementScoreResp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    int getScoreCount();
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    boolean containsScore(
+        java.lang.String key);
+    /**
+     * Use {@link #getScoreMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, java.lang.Float>
+    getScore();
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    java.util.Map<java.lang.String, java.lang.Float>
+    getScoreMap();
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    float getScoreOrDefault(
+        java.lang.String key,
+        float defaultValue);
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    float getScoreOrThrow(
+        java.lang.String key);
+  }
+  /**
+   * Protobuf type {@code apollo.multiple_symptoms.GetSymptomsElementScoreResp}
+   */
+  public static final class GetSymptomsElementScoreResp extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.multiple_symptoms.GetSymptomsElementScoreResp)
+      GetSymptomsElementScoreRespOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetSymptomsElementScoreResp.newBuilder() to construct.
+    private GetSymptomsElementScoreResp(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetSymptomsElementScoreResp() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetSymptomsElementScoreResp();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor;
+    }
+
+    @SuppressWarnings({"rawtypes"})
+    @java.lang.Override
+    protected com.google.protobuf.MapField internalGetMapField(
+        int number) {
+      switch (number) {
+        case 1:
+          return internalGetScore();
+        default:
+          throw new RuntimeException(
+              "Invalid map field number: " + number);
+      }
+    }
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.Builder.class);
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 1;
+    private static final class ScoreDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.String, java.lang.Float> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.String, java.lang.Float>newDefaultInstance(
+                  apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_ScoreEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "",
+                  com.google.protobuf.WireFormat.FieldType.FLOAT,
+                  0F);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.String, java.lang.Float> score_;
+    private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
+    internalGetScore() {
+      if (score_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            ScoreDefaultEntryHolder.defaultEntry);
+      }
+      return score_;
+    }
+    public int getScoreCount() {
+      return internalGetScore().getMap().size();
+    }
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    @java.lang.Override
+    public boolean containsScore(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      return internalGetScore().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getScoreMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.String, java.lang.Float> getScore() {
+      return getScoreMap();
+    }
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.String, java.lang.Float> getScoreMap() {
+      return internalGetScore().getMap();
+    }
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    @java.lang.Override
+    public float getScoreOrDefault(
+        java.lang.String key,
+        float defaultValue) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.Float> map =
+          internalGetScore().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;string, float&gt; score = 1;</code>
+     */
+    @java.lang.Override
+    public float getScoreOrThrow(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.Float> map =
+          internalGetScore().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      com.google.protobuf.GeneratedMessageV3
+        .serializeStringMapTo(
+          output,
+          internalGetScore(),
+          ScoreDefaultEntryHolder.defaultEntry,
+          1);
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (java.util.Map.Entry<java.lang.String, java.lang.Float> entry
+           : internalGetScore().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.String, java.lang.Float>
+        score__ = ScoreDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .build();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(1, score__);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp)) {
+        return super.equals(obj);
+      }
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp other = (apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp) obj;
+
+      if (!internalGetScore().equals(
+          other.internalGetScore())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (!internalGetScore().getMap().isEmpty()) {
+        hash = (37 * hash) + SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetScore().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.multiple_symptoms.GetSymptomsElementScoreResp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.multiple_symptoms.GetSymptomsElementScoreResp)
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreRespOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor;
+      }
+
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMapField(
+          int number) {
+        switch (number) {
+          case 1:
+            return internalGetScore();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMutableMapField(
+          int number) {
+        switch (number) {
+          case 1:
+            return internalGetMutableScore();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.Builder.class);
+      }
+
+      // Construct using apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        internalGetMutableScore().clear();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp getDefaultInstanceForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp build() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp buildPartial() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp result = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.score_ = internalGetScore();
+          result.score_.makeImmutable();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp) {
+          return mergeFrom((apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp other) {
+        if (other == apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.getDefaultInstance()) return this;
+        internalGetMutableScore().mergeFrom(
+            other.internalGetScore());
+        bitField0_ |= 0x00000001;
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Float>
+                score__ = input.readMessage(
+                    ScoreDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableScore().getMutableMap().put(
+                    score__.getKey(), score__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.MapField<
+          java.lang.String, java.lang.Float> score_;
+      private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
+          internalGetScore() {
+        if (score_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              ScoreDefaultEntryHolder.defaultEntry);
+        }
+        return score_;
+      }
+      private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
+          internalGetMutableScore() {
+        if (score_ == null) {
+          score_ = com.google.protobuf.MapField.newMapField(
+              ScoreDefaultEntryHolder.defaultEntry);
+        }
+        if (!score_.isMutable()) {
+          score_ = score_.copy();
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return score_;
+      }
+      public int getScoreCount() {
+        return internalGetScore().getMap().size();
+      }
+      /**
+       * <code>map&lt;string, float&gt; score = 1;</code>
+       */
+      @java.lang.Override
+      public boolean containsScore(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        return internalGetScore().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getScoreMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.Float> getScore() {
+        return getScoreMap();
+      }
+      /**
+       * <code>map&lt;string, float&gt; score = 1;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.String, java.lang.Float> getScoreMap() {
+        return internalGetScore().getMap();
+      }
+      /**
+       * <code>map&lt;string, float&gt; score = 1;</code>
+       */
+      @java.lang.Override
+      public float getScoreOrDefault(
+          java.lang.String key,
+          float defaultValue) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.Float> map =
+            internalGetScore().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;string, float&gt; score = 1;</code>
+       */
+      @java.lang.Override
+      public float getScoreOrThrow(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.Float> map =
+            internalGetScore().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        internalGetMutableScore().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;string, float&gt; score = 1;</code>
+       */
+      public Builder removeScore(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        internalGetMutableScore().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.Float>
+          getMutableScore() {
+        bitField0_ |= 0x00000001;
+        return internalGetMutableScore().getMutableMap();
+      }
+      /**
+       * <code>map&lt;string, float&gt; score = 1;</code>
+       */
+      public Builder putScore(
+          java.lang.String key,
+          float value) {
+        if (key == null) { throw new NullPointerException("map key"); }
+
+        internalGetMutableScore().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000001;
+        return this;
+      }
+      /**
+       * <code>map&lt;string, float&gt; score = 1;</code>
+       */
+      public Builder putAllScore(
+          java.util.Map<java.lang.String, java.lang.Float> values) {
+        internalGetMutableScore().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000001;
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.multiple_symptoms.GetSymptomsElementScoreResp)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.multiple_symptoms.GetSymptomsElementScoreResp)
+    private static final apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp();
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetSymptomsElementScoreResp>
+        PARSER = new com.google.protobuf.AbstractParser<GetSymptomsElementScoreResp>() {
+      @java.lang.Override
+      public GetSymptomsElementScoreResp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetSymptomsElementScoreResp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetSymptomsElementScoreResp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SymptomsElementScoreOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.multiple_symptoms.SymptomsElementScore)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     *症候名
+     * </pre>
+     *
+     * <code>string disease_name = 2;</code>
+     * @return The diseaseName.
+     */
+    java.lang.String getDiseaseName();
+    /**
+     * <pre>
+     *症候名
+     * </pre>
+     *
+     * <code>string disease_name = 2;</code>
+     * @return The bytes for diseaseName.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseNameBytes();
+
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>string disease_code = 3;</code>
+     * @return The diseaseCode.
+     */
+    java.lang.String getDiseaseCode();
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>string disease_code = 3;</code>
+     * @return The bytes for diseaseCode.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseCodeBytes();
+
+    /**
+     * <pre>
+     *	心神
+     * </pre>
+     *
+     * <code>float mind = 4;</code>
+     * @return The mind.
+     */
+    float getMind();
+
+    /**
+     * <pre>
+     *	心
+     * </pre>
+     *
+     * <code>float heart = 5;</code>
+     * @return The heart.
+     */
+    float getHeart();
+
+    /**
+     * <pre>
+     *	肺
+     * </pre>
+     *
+     * <code>float lungs = 6;</code>
+     * @return The lungs.
+     */
+    float getLungs();
+
+    /**
+     * <pre>
+     *	脾
+     * </pre>
+     *
+     * <code>float spleen = 7;</code>
+     * @return The spleen.
+     */
+    float getSpleen();
+
+    /**
+     * <pre>
+     *	肝
+     * </pre>
+     *
+     * <code>float liver = 8;</code>
+     * @return The liver.
+     */
+    float getLiver();
+
+    /**
+     * <pre>
+     *	肾
+     * </pre>
+     *
+     * <code>float kidney = 9;</code>
+     * @return The kidney.
+     */
+    float getKidney();
+
+    /**
+     * <pre>
+     *	小肠
+     * </pre>
+     *
+     * <code>float smallIntestine = 10;</code>
+     * @return The smallIntestine.
+     */
+    float getSmallIntestine();
+
+    /**
+     * <pre>
+     *	大肠
+     * </pre>
+     *
+     * <code>float largeIntestine = 11;</code>
+     * @return The largeIntestine.
+     */
+    float getLargeIntestine();
+
+    /**
+     * <pre>
+     *	胃
+     * </pre>
+     *
+     * <code>float stomach = 12;</code>
+     * @return The stomach.
+     */
+    float getStomach();
+
+    /**
+     * <pre>
+     *	胆
+     * </pre>
+     *
+     * <code>float gallBladder = 13;</code>
+     * @return The gallBladder.
+     */
+    float getGallBladder();
+
+    /**
+     * <pre>
+     *	膀胱
+     * </pre>
+     *
+     * <code>float bladder = 14;</code>
+     * @return The bladder.
+     */
+    float getBladder();
+
+    /**
+     * <pre>
+     *	胸膈
+     * </pre>
+     *
+     * <code>float chestDiaphragm = 15;</code>
+     * @return The chestDiaphragm.
+     */
+    float getChestDiaphragm();
+
+    /**
+     * <pre>
+     *	肌肤
+     * </pre>
+     *
+     * <code>float skin = 16;</code>
+     * @return The skin.
+     */
+    float getSkin();
+
+    /**
+     * <pre>
+     *	经络
+     * </pre>
+     *
+     * <code>float meridian = 17;</code>
+     * @return The meridian.
+     */
+    float getMeridian();
+
+    /**
+     * <pre>
+     *	筋骨
+     * </pre>
+     *
+     * <code>float physique = 18;</code>
+     * @return The physique.
+     */
+    float getPhysique();
+
+    /**
+     * <pre>
+     *	胞宫
+     * </pre>
+     *
+     * <code>float cellular = 19;</code>
+     * @return The cellular.
+     */
+    float getCellular();
+
+    /**
+     * <pre>
+     *	表
+     * </pre>
+     *
+     * <code>float table = 20;</code>
+     * @return The table.
+     */
+    float getTable();
+
+    /**
+     * <pre>
+     *	风
+     * </pre>
+     *
+     * <code>float wind = 21;</code>
+     * @return The wind.
+     */
+    float getWind();
+
+    /**
+     * <pre>
+     *	寒
+     * </pre>
+     *
+     * <code>float cold = 22;</code>
+     * @return The cold.
+     */
+    float getCold();
+
+    /**
+     * <pre>
+     *	暑
+     * </pre>
+     *
+     * <code>float summer = 23;</code>
+     * @return The summer.
+     */
+    float getSummer();
+
+    /**
+     * <pre>
+     *	湿
+     * </pre>
+     *
+     * <code>float wet = 24;</code>
+     * @return The wet.
+     */
+    float getWet();
+
+    /**
+     * <pre>
+     *	燥
+     * </pre>
+     *
+     * <code>float dry = 25;</code>
+     * @return The dry.
+     */
+    float getDry();
+
+    /**
+     * <pre>
+     *	热
+     * </pre>
+     *
+     * <code>float hot = 26;</code>
+     * @return The hot.
+     */
+    float getHot();
+
+    /**
+     * <pre>
+     *	气虚
+     * </pre>
+     *
+     * <code>float deficiencyOfGas = 27;</code>
+     * @return The deficiencyOfGas.
+     */
+    float getDeficiencyOfGas();
+
+    /**
+     * <pre>
+     *	气滞
+     * </pre>
+     *
+     * <code>float airStagnation = 28;</code>
+     * @return The airStagnation.
+     */
+    float getAirStagnation();
+
+    /**
+     * <pre>
+     *	气陷
+     * </pre>
+     *
+     * <code>float airDepression = 29;</code>
+     * @return The airDepression.
+     */
+    float getAirDepression();
+
+    /**
+     * <pre>
+     *	气不固
+     * </pre>
+     *
+     * <code>float gasIsNotSolid = 30;</code>
+     * @return The gasIsNotSolid.
+     */
+    float getGasIsNotSolid();
+
+    /**
+     * <pre>
+     *	血虚
+     * </pre>
+     *
+     * <code>float bloodDeficiency = 31;</code>
+     * @return The bloodDeficiency.
+     */
+    float getBloodDeficiency();
+
+    /**
+     * <pre>
+     *	血瘀
+     * </pre>
+     *
+     * <code>float bloodStasis = 32;</code>
+     * @return The bloodStasis.
+     */
+    float getBloodStasis();
+
+    /**
+     * <pre>
+     *	血寒
+     * </pre>
+     *
+     * <code>float bloodChill = 33;</code>
+     * @return The bloodChill.
+     */
+    float getBloodChill();
+
+    /**
+     * <pre>
+     *	血热
+     * </pre>
+     *
+     * <code>float bloodFever = 34;</code>
+     * @return The bloodFever.
+     */
+    float getBloodFever();
+
+    /**
+     * <pre>
+     *	痰
+     * </pre>
+     *
+     * <code>float phlegm = 35;</code>
+     * @return The phlegm.
+     */
+    float getPhlegm();
+
+    /**
+     * <pre>
+     *	津亏
+     * </pre>
+     *
+     * <code>float losses = 36;</code>
+     * @return The losses.
+     */
+    float getLosses();
+
+    /**
+     * <pre>
+     *	精亏
+     * </pre>
+     *
+     * <code>float loss = 37;</code>
+     * @return The loss.
+     */
+    float getLoss();
+
+    /**
+     * <pre>
+     *	食积
+     * </pre>
+     *
+     * <code>float foodAccumulation = 38;</code>
+     * @return The foodAccumulation.
+     */
+    float getFoodAccumulation();
+
+    /**
+     * <pre>
+     *	阳虚
+     * </pre>
+     *
+     * <code>float yang = 39;</code>
+     * @return The yang.
+     */
+    float getYang();
+
+    /**
+     * <pre>
+     *	阳浮
+     * </pre>
+     *
+     * <code>float impotence = 40;</code>
+     * @return The impotence.
+     */
+    float getImpotence();
+
+    /**
+     * <pre>
+     *	阴虚
+     * </pre>
+     *
+     * <code>float yinDeficiency = 41;</code>
+     * @return The yinDeficiency.
+     */
+    float getYinDeficiency();
+
+    /**
+     * <pre>
+     *	阳亢
+     * </pre>
+     *
+     * <code>float yangHyperactivity = 42;</code>
+     * @return The yangHyperactivity.
+     */
+    float getYangHyperactivity();
+  }
+  /**
+   * Protobuf type {@code apollo.multiple_symptoms.SymptomsElementScore}
+   */
+  public static final class SymptomsElementScore extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.multiple_symptoms.SymptomsElementScore)
+      SymptomsElementScoreOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SymptomsElementScore.newBuilder() to construct.
+    private SymptomsElementScore(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SymptomsElementScore() {
+      diseaseName_ = "";
+      diseaseCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SymptomsElementScore();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsElementScore_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int DISEASE_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseName_ = "";
+    /**
+     * <pre>
+     *症候名
+     * </pre>
+     *
+     * <code>string disease_name = 2;</code>
+     * @return The diseaseName.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseName() {
+      java.lang.Object ref = diseaseName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *症候名
+     * </pre>
+     *
+     * <code>string disease_name = 2;</code>
+     * @return The bytes for diseaseName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseNameBytes() {
+      java.lang.Object ref = diseaseName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASE_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseCode_ = "";
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>string disease_code = 3;</code>
+     * @return The diseaseCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseCode() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>string disease_code = 3;</code>
+     * @return The bytes for diseaseCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseCodeBytes() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MIND_FIELD_NUMBER = 4;
+    private float mind_ = 0F;
+    /**
+     * <pre>
+     *	心神
+     * </pre>
+     *
+     * <code>float mind = 4;</code>
+     * @return The mind.
+     */
+    @java.lang.Override
+    public float getMind() {
+      return mind_;
+    }
+
+    public static final int HEART_FIELD_NUMBER = 5;
+    private float heart_ = 0F;
+    /**
+     * <pre>
+     *	心
+     * </pre>
+     *
+     * <code>float heart = 5;</code>
+     * @return The heart.
+     */
+    @java.lang.Override
+    public float getHeart() {
+      return heart_;
+    }
+
+    public static final int LUNGS_FIELD_NUMBER = 6;
+    private float lungs_ = 0F;
+    /**
+     * <pre>
+     *	肺
+     * </pre>
+     *
+     * <code>float lungs = 6;</code>
+     * @return The lungs.
+     */
+    @java.lang.Override
+    public float getLungs() {
+      return lungs_;
+    }
+
+    public static final int SPLEEN_FIELD_NUMBER = 7;
+    private float spleen_ = 0F;
+    /**
+     * <pre>
+     *	脾
+     * </pre>
+     *
+     * <code>float spleen = 7;</code>
+     * @return The spleen.
+     */
+    @java.lang.Override
+    public float getSpleen() {
+      return spleen_;
+    }
+
+    public static final int LIVER_FIELD_NUMBER = 8;
+    private float liver_ = 0F;
+    /**
+     * <pre>
+     *	肝
+     * </pre>
+     *
+     * <code>float liver = 8;</code>
+     * @return The liver.
+     */
+    @java.lang.Override
+    public float getLiver() {
+      return liver_;
+    }
+
+    public static final int KIDNEY_FIELD_NUMBER = 9;
+    private float kidney_ = 0F;
+    /**
+     * <pre>
+     *	肾
+     * </pre>
+     *
+     * <code>float kidney = 9;</code>
+     * @return The kidney.
+     */
+    @java.lang.Override
+    public float getKidney() {
+      return kidney_;
+    }
+
+    public static final int SMALLINTESTINE_FIELD_NUMBER = 10;
+    private float smallIntestine_ = 0F;
+    /**
+     * <pre>
+     *	小肠
+     * </pre>
+     *
+     * <code>float smallIntestine = 10;</code>
+     * @return The smallIntestine.
+     */
+    @java.lang.Override
+    public float getSmallIntestine() {
+      return smallIntestine_;
+    }
+
+    public static final int LARGEINTESTINE_FIELD_NUMBER = 11;
+    private float largeIntestine_ = 0F;
+    /**
+     * <pre>
+     *	大肠
+     * </pre>
+     *
+     * <code>float largeIntestine = 11;</code>
+     * @return The largeIntestine.
+     */
+    @java.lang.Override
+    public float getLargeIntestine() {
+      return largeIntestine_;
+    }
+
+    public static final int STOMACH_FIELD_NUMBER = 12;
+    private float stomach_ = 0F;
+    /**
+     * <pre>
+     *	胃
+     * </pre>
+     *
+     * <code>float stomach = 12;</code>
+     * @return The stomach.
+     */
+    @java.lang.Override
+    public float getStomach() {
+      return stomach_;
+    }
+
+    public static final int GALLBLADDER_FIELD_NUMBER = 13;
+    private float gallBladder_ = 0F;
+    /**
+     * <pre>
+     *	胆
+     * </pre>
+     *
+     * <code>float gallBladder = 13;</code>
+     * @return The gallBladder.
+     */
+    @java.lang.Override
+    public float getGallBladder() {
+      return gallBladder_;
+    }
+
+    public static final int BLADDER_FIELD_NUMBER = 14;
+    private float bladder_ = 0F;
+    /**
+     * <pre>
+     *	膀胱
+     * </pre>
+     *
+     * <code>float bladder = 14;</code>
+     * @return The bladder.
+     */
+    @java.lang.Override
+    public float getBladder() {
+      return bladder_;
+    }
+
+    public static final int CHESTDIAPHRAGM_FIELD_NUMBER = 15;
+    private float chestDiaphragm_ = 0F;
+    /**
+     * <pre>
+     *	胸膈
+     * </pre>
+     *
+     * <code>float chestDiaphragm = 15;</code>
+     * @return The chestDiaphragm.
+     */
+    @java.lang.Override
+    public float getChestDiaphragm() {
+      return chestDiaphragm_;
+    }
+
+    public static final int SKIN_FIELD_NUMBER = 16;
+    private float skin_ = 0F;
+    /**
+     * <pre>
+     *	肌肤
+     * </pre>
+     *
+     * <code>float skin = 16;</code>
+     * @return The skin.
+     */
+    @java.lang.Override
+    public float getSkin() {
+      return skin_;
+    }
+
+    public static final int MERIDIAN_FIELD_NUMBER = 17;
+    private float meridian_ = 0F;
+    /**
+     * <pre>
+     *	经络
+     * </pre>
+     *
+     * <code>float meridian = 17;</code>
+     * @return The meridian.
+     */
+    @java.lang.Override
+    public float getMeridian() {
+      return meridian_;
+    }
+
+    public static final int PHYSIQUE_FIELD_NUMBER = 18;
+    private float physique_ = 0F;
+    /**
+     * <pre>
+     *	筋骨
+     * </pre>
+     *
+     * <code>float physique = 18;</code>
+     * @return The physique.
+     */
+    @java.lang.Override
+    public float getPhysique() {
+      return physique_;
+    }
+
+    public static final int CELLULAR_FIELD_NUMBER = 19;
+    private float cellular_ = 0F;
+    /**
+     * <pre>
+     *	胞宫
+     * </pre>
+     *
+     * <code>float cellular = 19;</code>
+     * @return The cellular.
+     */
+    @java.lang.Override
+    public float getCellular() {
+      return cellular_;
+    }
+
+    public static final int TABLE_FIELD_NUMBER = 20;
+    private float table_ = 0F;
+    /**
+     * <pre>
+     *	表
+     * </pre>
+     *
+     * <code>float table = 20;</code>
+     * @return The table.
+     */
+    @java.lang.Override
+    public float getTable() {
+      return table_;
+    }
+
+    public static final int WIND_FIELD_NUMBER = 21;
+    private float wind_ = 0F;
+    /**
+     * <pre>
+     *	风
+     * </pre>
+     *
+     * <code>float wind = 21;</code>
+     * @return The wind.
+     */
+    @java.lang.Override
+    public float getWind() {
+      return wind_;
+    }
+
+    public static final int COLD_FIELD_NUMBER = 22;
+    private float cold_ = 0F;
+    /**
+     * <pre>
+     *	寒
+     * </pre>
+     *
+     * <code>float cold = 22;</code>
+     * @return The cold.
+     */
+    @java.lang.Override
+    public float getCold() {
+      return cold_;
+    }
+
+    public static final int SUMMER_FIELD_NUMBER = 23;
+    private float summer_ = 0F;
+    /**
+     * <pre>
+     *	暑
+     * </pre>
+     *
+     * <code>float summer = 23;</code>
+     * @return The summer.
+     */
+    @java.lang.Override
+    public float getSummer() {
+      return summer_;
+    }
+
+    public static final int WET_FIELD_NUMBER = 24;
+    private float wet_ = 0F;
+    /**
+     * <pre>
+     *	湿
+     * </pre>
+     *
+     * <code>float wet = 24;</code>
+     * @return The wet.
+     */
+    @java.lang.Override
+    public float getWet() {
+      return wet_;
+    }
+
+    public static final int DRY_FIELD_NUMBER = 25;
+    private float dry_ = 0F;
+    /**
+     * <pre>
+     *	燥
+     * </pre>
+     *
+     * <code>float dry = 25;</code>
+     * @return The dry.
+     */
+    @java.lang.Override
+    public float getDry() {
+      return dry_;
+    }
+
+    public static final int HOT_FIELD_NUMBER = 26;
+    private float hot_ = 0F;
+    /**
+     * <pre>
+     *	热
+     * </pre>
+     *
+     * <code>float hot = 26;</code>
+     * @return The hot.
+     */
+    @java.lang.Override
+    public float getHot() {
+      return hot_;
+    }
+
+    public static final int DEFICIENCYOFGAS_FIELD_NUMBER = 27;
+    private float deficiencyOfGas_ = 0F;
+    /**
+     * <pre>
+     *	气虚
+     * </pre>
+     *
+     * <code>float deficiencyOfGas = 27;</code>
+     * @return The deficiencyOfGas.
+     */
+    @java.lang.Override
+    public float getDeficiencyOfGas() {
+      return deficiencyOfGas_;
+    }
+
+    public static final int AIRSTAGNATION_FIELD_NUMBER = 28;
+    private float airStagnation_ = 0F;
+    /**
+     * <pre>
+     *	气滞
+     * </pre>
+     *
+     * <code>float airStagnation = 28;</code>
+     * @return The airStagnation.
+     */
+    @java.lang.Override
+    public float getAirStagnation() {
+      return airStagnation_;
+    }
+
+    public static final int AIRDEPRESSION_FIELD_NUMBER = 29;
+    private float airDepression_ = 0F;
+    /**
+     * <pre>
+     *	气陷
+     * </pre>
+     *
+     * <code>float airDepression = 29;</code>
+     * @return The airDepression.
+     */
+    @java.lang.Override
+    public float getAirDepression() {
+      return airDepression_;
+    }
+
+    public static final int GASISNOTSOLID_FIELD_NUMBER = 30;
+    private float gasIsNotSolid_ = 0F;
+    /**
+     * <pre>
+     *	气不固
+     * </pre>
+     *
+     * <code>float gasIsNotSolid = 30;</code>
+     * @return The gasIsNotSolid.
+     */
+    @java.lang.Override
+    public float getGasIsNotSolid() {
+      return gasIsNotSolid_;
+    }
+
+    public static final int BLOODDEFICIENCY_FIELD_NUMBER = 31;
+    private float bloodDeficiency_ = 0F;
+    /**
+     * <pre>
+     *	血虚
+     * </pre>
+     *
+     * <code>float bloodDeficiency = 31;</code>
+     * @return The bloodDeficiency.
+     */
+    @java.lang.Override
+    public float getBloodDeficiency() {
+      return bloodDeficiency_;
+    }
+
+    public static final int BLOODSTASIS_FIELD_NUMBER = 32;
+    private float bloodStasis_ = 0F;
+    /**
+     * <pre>
+     *	血瘀
+     * </pre>
+     *
+     * <code>float bloodStasis = 32;</code>
+     * @return The bloodStasis.
+     */
+    @java.lang.Override
+    public float getBloodStasis() {
+      return bloodStasis_;
+    }
+
+    public static final int BLOODCHILL_FIELD_NUMBER = 33;
+    private float bloodChill_ = 0F;
+    /**
+     * <pre>
+     *	血寒
+     * </pre>
+     *
+     * <code>float bloodChill = 33;</code>
+     * @return The bloodChill.
+     */
+    @java.lang.Override
+    public float getBloodChill() {
+      return bloodChill_;
+    }
+
+    public static final int BLOODFEVER_FIELD_NUMBER = 34;
+    private float bloodFever_ = 0F;
+    /**
+     * <pre>
+     *	血热
+     * </pre>
+     *
+     * <code>float bloodFever = 34;</code>
+     * @return The bloodFever.
+     */
+    @java.lang.Override
+    public float getBloodFever() {
+      return bloodFever_;
+    }
+
+    public static final int PHLEGM_FIELD_NUMBER = 35;
+    private float phlegm_ = 0F;
+    /**
+     * <pre>
+     *	痰
+     * </pre>
+     *
+     * <code>float phlegm = 35;</code>
+     * @return The phlegm.
+     */
+    @java.lang.Override
+    public float getPhlegm() {
+      return phlegm_;
+    }
+
+    public static final int LOSSES_FIELD_NUMBER = 36;
+    private float losses_ = 0F;
+    /**
+     * <pre>
+     *	津亏
+     * </pre>
+     *
+     * <code>float losses = 36;</code>
+     * @return The losses.
+     */
+    @java.lang.Override
+    public float getLosses() {
+      return losses_;
+    }
+
+    public static final int LOSS_FIELD_NUMBER = 37;
+    private float loss_ = 0F;
+    /**
+     * <pre>
+     *	精亏
+     * </pre>
+     *
+     * <code>float loss = 37;</code>
+     * @return The loss.
+     */
+    @java.lang.Override
+    public float getLoss() {
+      return loss_;
+    }
+
+    public static final int FOODACCUMULATION_FIELD_NUMBER = 38;
+    private float foodAccumulation_ = 0F;
+    /**
+     * <pre>
+     *	食积
+     * </pre>
+     *
+     * <code>float foodAccumulation = 38;</code>
+     * @return The foodAccumulation.
+     */
+    @java.lang.Override
+    public float getFoodAccumulation() {
+      return foodAccumulation_;
+    }
+
+    public static final int YANG_FIELD_NUMBER = 39;
+    private float yang_ = 0F;
+    /**
+     * <pre>
+     *	阳虚
+     * </pre>
+     *
+     * <code>float yang = 39;</code>
+     * @return The yang.
+     */
+    @java.lang.Override
+    public float getYang() {
+      return yang_;
+    }
+
+    public static final int IMPOTENCE_FIELD_NUMBER = 40;
+    private float impotence_ = 0F;
+    /**
+     * <pre>
+     *	阳浮
+     * </pre>
+     *
+     * <code>float impotence = 40;</code>
+     * @return The impotence.
+     */
+    @java.lang.Override
+    public float getImpotence() {
+      return impotence_;
+    }
+
+    public static final int YINDEFICIENCY_FIELD_NUMBER = 41;
+    private float yinDeficiency_ = 0F;
+    /**
+     * <pre>
+     *	阴虚
+     * </pre>
+     *
+     * <code>float yinDeficiency = 41;</code>
+     * @return The yinDeficiency.
+     */
+    @java.lang.Override
+    public float getYinDeficiency() {
+      return yinDeficiency_;
+    }
+
+    public static final int YANGHYPERACTIVITY_FIELD_NUMBER = 42;
+    private float yangHyperactivity_ = 0F;
+    /**
+     * <pre>
+     *	阳亢
+     * </pre>
+     *
+     * <code>float yangHyperactivity = 42;</code>
+     * @return The yangHyperactivity.
+     */
+    @java.lang.Override
+    public float getYangHyperactivity() {
+      return yangHyperactivity_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, diseaseName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, diseaseCode_);
+      }
+      if (java.lang.Float.floatToRawIntBits(mind_) != 0) {
+        output.writeFloat(4, mind_);
+      }
+      if (java.lang.Float.floatToRawIntBits(heart_) != 0) {
+        output.writeFloat(5, heart_);
+      }
+      if (java.lang.Float.floatToRawIntBits(lungs_) != 0) {
+        output.writeFloat(6, lungs_);
+      }
+      if (java.lang.Float.floatToRawIntBits(spleen_) != 0) {
+        output.writeFloat(7, spleen_);
+      }
+      if (java.lang.Float.floatToRawIntBits(liver_) != 0) {
+        output.writeFloat(8, liver_);
+      }
+      if (java.lang.Float.floatToRawIntBits(kidney_) != 0) {
+        output.writeFloat(9, kidney_);
+      }
+      if (java.lang.Float.floatToRawIntBits(smallIntestine_) != 0) {
+        output.writeFloat(10, smallIntestine_);
+      }
+      if (java.lang.Float.floatToRawIntBits(largeIntestine_) != 0) {
+        output.writeFloat(11, largeIntestine_);
+      }
+      if (java.lang.Float.floatToRawIntBits(stomach_) != 0) {
+        output.writeFloat(12, stomach_);
+      }
+      if (java.lang.Float.floatToRawIntBits(gallBladder_) != 0) {
+        output.writeFloat(13, gallBladder_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bladder_) != 0) {
+        output.writeFloat(14, bladder_);
+      }
+      if (java.lang.Float.floatToRawIntBits(chestDiaphragm_) != 0) {
+        output.writeFloat(15, chestDiaphragm_);
+      }
+      if (java.lang.Float.floatToRawIntBits(skin_) != 0) {
+        output.writeFloat(16, skin_);
+      }
+      if (java.lang.Float.floatToRawIntBits(meridian_) != 0) {
+        output.writeFloat(17, meridian_);
+      }
+      if (java.lang.Float.floatToRawIntBits(physique_) != 0) {
+        output.writeFloat(18, physique_);
+      }
+      if (java.lang.Float.floatToRawIntBits(cellular_) != 0) {
+        output.writeFloat(19, cellular_);
+      }
+      if (java.lang.Float.floatToRawIntBits(table_) != 0) {
+        output.writeFloat(20, table_);
+      }
+      if (java.lang.Float.floatToRawIntBits(wind_) != 0) {
+        output.writeFloat(21, wind_);
+      }
+      if (java.lang.Float.floatToRawIntBits(cold_) != 0) {
+        output.writeFloat(22, cold_);
+      }
+      if (java.lang.Float.floatToRawIntBits(summer_) != 0) {
+        output.writeFloat(23, summer_);
+      }
+      if (java.lang.Float.floatToRawIntBits(wet_) != 0) {
+        output.writeFloat(24, wet_);
+      }
+      if (java.lang.Float.floatToRawIntBits(dry_) != 0) {
+        output.writeFloat(25, dry_);
+      }
+      if (java.lang.Float.floatToRawIntBits(hot_) != 0) {
+        output.writeFloat(26, hot_);
+      }
+      if (java.lang.Float.floatToRawIntBits(deficiencyOfGas_) != 0) {
+        output.writeFloat(27, deficiencyOfGas_);
+      }
+      if (java.lang.Float.floatToRawIntBits(airStagnation_) != 0) {
+        output.writeFloat(28, airStagnation_);
+      }
+      if (java.lang.Float.floatToRawIntBits(airDepression_) != 0) {
+        output.writeFloat(29, airDepression_);
+      }
+      if (java.lang.Float.floatToRawIntBits(gasIsNotSolid_) != 0) {
+        output.writeFloat(30, gasIsNotSolid_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodDeficiency_) != 0) {
+        output.writeFloat(31, bloodDeficiency_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodStasis_) != 0) {
+        output.writeFloat(32, bloodStasis_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodChill_) != 0) {
+        output.writeFloat(33, bloodChill_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodFever_) != 0) {
+        output.writeFloat(34, bloodFever_);
+      }
+      if (java.lang.Float.floatToRawIntBits(phlegm_) != 0) {
+        output.writeFloat(35, phlegm_);
+      }
+      if (java.lang.Float.floatToRawIntBits(losses_) != 0) {
+        output.writeFloat(36, losses_);
+      }
+      if (java.lang.Float.floatToRawIntBits(loss_) != 0) {
+        output.writeFloat(37, loss_);
+      }
+      if (java.lang.Float.floatToRawIntBits(foodAccumulation_) != 0) {
+        output.writeFloat(38, foodAccumulation_);
+      }
+      if (java.lang.Float.floatToRawIntBits(yang_) != 0) {
+        output.writeFloat(39, yang_);
+      }
+      if (java.lang.Float.floatToRawIntBits(impotence_) != 0) {
+        output.writeFloat(40, impotence_);
+      }
+      if (java.lang.Float.floatToRawIntBits(yinDeficiency_) != 0) {
+        output.writeFloat(41, yinDeficiency_);
+      }
+      if (java.lang.Float.floatToRawIntBits(yangHyperactivity_) != 0) {
+        output.writeFloat(42, yangHyperactivity_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, diseaseName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, diseaseCode_);
+      }
+      if (java.lang.Float.floatToRawIntBits(mind_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(4, mind_);
+      }
+      if (java.lang.Float.floatToRawIntBits(heart_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(5, heart_);
+      }
+      if (java.lang.Float.floatToRawIntBits(lungs_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(6, lungs_);
+      }
+      if (java.lang.Float.floatToRawIntBits(spleen_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(7, spleen_);
+      }
+      if (java.lang.Float.floatToRawIntBits(liver_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(8, liver_);
+      }
+      if (java.lang.Float.floatToRawIntBits(kidney_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(9, kidney_);
+      }
+      if (java.lang.Float.floatToRawIntBits(smallIntestine_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(10, smallIntestine_);
+      }
+      if (java.lang.Float.floatToRawIntBits(largeIntestine_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(11, largeIntestine_);
+      }
+      if (java.lang.Float.floatToRawIntBits(stomach_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(12, stomach_);
+      }
+      if (java.lang.Float.floatToRawIntBits(gallBladder_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(13, gallBladder_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bladder_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(14, bladder_);
+      }
+      if (java.lang.Float.floatToRawIntBits(chestDiaphragm_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(15, chestDiaphragm_);
+      }
+      if (java.lang.Float.floatToRawIntBits(skin_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(16, skin_);
+      }
+      if (java.lang.Float.floatToRawIntBits(meridian_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(17, meridian_);
+      }
+      if (java.lang.Float.floatToRawIntBits(physique_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(18, physique_);
+      }
+      if (java.lang.Float.floatToRawIntBits(cellular_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(19, cellular_);
+      }
+      if (java.lang.Float.floatToRawIntBits(table_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20, table_);
+      }
+      if (java.lang.Float.floatToRawIntBits(wind_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(21, wind_);
+      }
+      if (java.lang.Float.floatToRawIntBits(cold_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(22, cold_);
+      }
+      if (java.lang.Float.floatToRawIntBits(summer_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(23, summer_);
+      }
+      if (java.lang.Float.floatToRawIntBits(wet_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(24, wet_);
+      }
+      if (java.lang.Float.floatToRawIntBits(dry_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(25, dry_);
+      }
+      if (java.lang.Float.floatToRawIntBits(hot_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(26, hot_);
+      }
+      if (java.lang.Float.floatToRawIntBits(deficiencyOfGas_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(27, deficiencyOfGas_);
+      }
+      if (java.lang.Float.floatToRawIntBits(airStagnation_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(28, airStagnation_);
+      }
+      if (java.lang.Float.floatToRawIntBits(airDepression_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(29, airDepression_);
+      }
+      if (java.lang.Float.floatToRawIntBits(gasIsNotSolid_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(30, gasIsNotSolid_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodDeficiency_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(31, bloodDeficiency_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodStasis_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(32, bloodStasis_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodChill_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(33, bloodChill_);
+      }
+      if (java.lang.Float.floatToRawIntBits(bloodFever_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(34, bloodFever_);
+      }
+      if (java.lang.Float.floatToRawIntBits(phlegm_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(35, phlegm_);
+      }
+      if (java.lang.Float.floatToRawIntBits(losses_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(36, losses_);
+      }
+      if (java.lang.Float.floatToRawIntBits(loss_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(37, loss_);
+      }
+      if (java.lang.Float.floatToRawIntBits(foodAccumulation_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(38, foodAccumulation_);
+      }
+      if (java.lang.Float.floatToRawIntBits(yang_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(39, yang_);
+      }
+      if (java.lang.Float.floatToRawIntBits(impotence_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(40, impotence_);
+      }
+      if (java.lang.Float.floatToRawIntBits(yinDeficiency_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(41, yinDeficiency_);
+      }
+      if (java.lang.Float.floatToRawIntBits(yangHyperactivity_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(42, yangHyperactivity_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore)) {
+        return super.equals(obj);
+      }
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore other = (apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getDiseaseName()
+          .equals(other.getDiseaseName())) return false;
+      if (!getDiseaseCode()
+          .equals(other.getDiseaseCode())) return false;
+      if (java.lang.Float.floatToIntBits(getMind())
+          != java.lang.Float.floatToIntBits(
+              other.getMind())) return false;
+      if (java.lang.Float.floatToIntBits(getHeart())
+          != java.lang.Float.floatToIntBits(
+              other.getHeart())) return false;
+      if (java.lang.Float.floatToIntBits(getLungs())
+          != java.lang.Float.floatToIntBits(
+              other.getLungs())) return false;
+      if (java.lang.Float.floatToIntBits(getSpleen())
+          != java.lang.Float.floatToIntBits(
+              other.getSpleen())) return false;
+      if (java.lang.Float.floatToIntBits(getLiver())
+          != java.lang.Float.floatToIntBits(
+              other.getLiver())) return false;
+      if (java.lang.Float.floatToIntBits(getKidney())
+          != java.lang.Float.floatToIntBits(
+              other.getKidney())) return false;
+      if (java.lang.Float.floatToIntBits(getSmallIntestine())
+          != java.lang.Float.floatToIntBits(
+              other.getSmallIntestine())) return false;
+      if (java.lang.Float.floatToIntBits(getLargeIntestine())
+          != java.lang.Float.floatToIntBits(
+              other.getLargeIntestine())) return false;
+      if (java.lang.Float.floatToIntBits(getStomach())
+          != java.lang.Float.floatToIntBits(
+              other.getStomach())) return false;
+      if (java.lang.Float.floatToIntBits(getGallBladder())
+          != java.lang.Float.floatToIntBits(
+              other.getGallBladder())) return false;
+      if (java.lang.Float.floatToIntBits(getBladder())
+          != java.lang.Float.floatToIntBits(
+              other.getBladder())) return false;
+      if (java.lang.Float.floatToIntBits(getChestDiaphragm())
+          != java.lang.Float.floatToIntBits(
+              other.getChestDiaphragm())) return false;
+      if (java.lang.Float.floatToIntBits(getSkin())
+          != java.lang.Float.floatToIntBits(
+              other.getSkin())) return false;
+      if (java.lang.Float.floatToIntBits(getMeridian())
+          != java.lang.Float.floatToIntBits(
+              other.getMeridian())) return false;
+      if (java.lang.Float.floatToIntBits(getPhysique())
+          != java.lang.Float.floatToIntBits(
+              other.getPhysique())) return false;
+      if (java.lang.Float.floatToIntBits(getCellular())
+          != java.lang.Float.floatToIntBits(
+              other.getCellular())) return false;
+      if (java.lang.Float.floatToIntBits(getTable())
+          != java.lang.Float.floatToIntBits(
+              other.getTable())) return false;
+      if (java.lang.Float.floatToIntBits(getWind())
+          != java.lang.Float.floatToIntBits(
+              other.getWind())) return false;
+      if (java.lang.Float.floatToIntBits(getCold())
+          != java.lang.Float.floatToIntBits(
+              other.getCold())) return false;
+      if (java.lang.Float.floatToIntBits(getSummer())
+          != java.lang.Float.floatToIntBits(
+              other.getSummer())) return false;
+      if (java.lang.Float.floatToIntBits(getWet())
+          != java.lang.Float.floatToIntBits(
+              other.getWet())) return false;
+      if (java.lang.Float.floatToIntBits(getDry())
+          != java.lang.Float.floatToIntBits(
+              other.getDry())) return false;
+      if (java.lang.Float.floatToIntBits(getHot())
+          != java.lang.Float.floatToIntBits(
+              other.getHot())) return false;
+      if (java.lang.Float.floatToIntBits(getDeficiencyOfGas())
+          != java.lang.Float.floatToIntBits(
+              other.getDeficiencyOfGas())) return false;
+      if (java.lang.Float.floatToIntBits(getAirStagnation())
+          != java.lang.Float.floatToIntBits(
+              other.getAirStagnation())) return false;
+      if (java.lang.Float.floatToIntBits(getAirDepression())
+          != java.lang.Float.floatToIntBits(
+              other.getAirDepression())) return false;
+      if (java.lang.Float.floatToIntBits(getGasIsNotSolid())
+          != java.lang.Float.floatToIntBits(
+              other.getGasIsNotSolid())) return false;
+      if (java.lang.Float.floatToIntBits(getBloodDeficiency())
+          != java.lang.Float.floatToIntBits(
+              other.getBloodDeficiency())) return false;
+      if (java.lang.Float.floatToIntBits(getBloodStasis())
+          != java.lang.Float.floatToIntBits(
+              other.getBloodStasis())) return false;
+      if (java.lang.Float.floatToIntBits(getBloodChill())
+          != java.lang.Float.floatToIntBits(
+              other.getBloodChill())) return false;
+      if (java.lang.Float.floatToIntBits(getBloodFever())
+          != java.lang.Float.floatToIntBits(
+              other.getBloodFever())) return false;
+      if (java.lang.Float.floatToIntBits(getPhlegm())
+          != java.lang.Float.floatToIntBits(
+              other.getPhlegm())) return false;
+      if (java.lang.Float.floatToIntBits(getLosses())
+          != java.lang.Float.floatToIntBits(
+              other.getLosses())) return false;
+      if (java.lang.Float.floatToIntBits(getLoss())
+          != java.lang.Float.floatToIntBits(
+              other.getLoss())) return false;
+      if (java.lang.Float.floatToIntBits(getFoodAccumulation())
+          != java.lang.Float.floatToIntBits(
+              other.getFoodAccumulation())) return false;
+      if (java.lang.Float.floatToIntBits(getYang())
+          != java.lang.Float.floatToIntBits(
+              other.getYang())) return false;
+      if (java.lang.Float.floatToIntBits(getImpotence())
+          != java.lang.Float.floatToIntBits(
+              other.getImpotence())) return false;
+      if (java.lang.Float.floatToIntBits(getYinDeficiency())
+          != java.lang.Float.floatToIntBits(
+              other.getYinDeficiency())) return false;
+      if (java.lang.Float.floatToIntBits(getYangHyperactivity())
+          != java.lang.Float.floatToIntBits(
+              other.getYangHyperactivity())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + DISEASE_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseName().hashCode();
+      hash = (37 * hash) + DISEASE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseCode().hashCode();
+      hash = (37 * hash) + MIND_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getMind());
+      hash = (37 * hash) + HEART_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getHeart());
+      hash = (37 * hash) + LUNGS_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getLungs());
+      hash = (37 * hash) + SPLEEN_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getSpleen());
+      hash = (37 * hash) + LIVER_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getLiver());
+      hash = (37 * hash) + KIDNEY_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getKidney());
+      hash = (37 * hash) + SMALLINTESTINE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getSmallIntestine());
+      hash = (37 * hash) + LARGEINTESTINE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getLargeIntestine());
+      hash = (37 * hash) + STOMACH_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getStomach());
+      hash = (37 * hash) + GALLBLADDER_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getGallBladder());
+      hash = (37 * hash) + BLADDER_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getBladder());
+      hash = (37 * hash) + CHESTDIAPHRAGM_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getChestDiaphragm());
+      hash = (37 * hash) + SKIN_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getSkin());
+      hash = (37 * hash) + MERIDIAN_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getMeridian());
+      hash = (37 * hash) + PHYSIQUE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPhysique());
+      hash = (37 * hash) + CELLULAR_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getCellular());
+      hash = (37 * hash) + TABLE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getTable());
+      hash = (37 * hash) + WIND_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getWind());
+      hash = (37 * hash) + COLD_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getCold());
+      hash = (37 * hash) + SUMMER_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getSummer());
+      hash = (37 * hash) + WET_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getWet());
+      hash = (37 * hash) + DRY_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getDry());
+      hash = (37 * hash) + HOT_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getHot());
+      hash = (37 * hash) + DEFICIENCYOFGAS_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getDeficiencyOfGas());
+      hash = (37 * hash) + AIRSTAGNATION_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getAirStagnation());
+      hash = (37 * hash) + AIRDEPRESSION_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getAirDepression());
+      hash = (37 * hash) + GASISNOTSOLID_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getGasIsNotSolid());
+      hash = (37 * hash) + BLOODDEFICIENCY_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getBloodDeficiency());
+      hash = (37 * hash) + BLOODSTASIS_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getBloodStasis());
+      hash = (37 * hash) + BLOODCHILL_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getBloodChill());
+      hash = (37 * hash) + BLOODFEVER_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getBloodFever());
+      hash = (37 * hash) + PHLEGM_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPhlegm());
+      hash = (37 * hash) + LOSSES_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getLosses());
+      hash = (37 * hash) + LOSS_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getLoss());
+      hash = (37 * hash) + FOODACCUMULATION_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getFoodAccumulation());
+      hash = (37 * hash) + YANG_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getYang());
+      hash = (37 * hash) + IMPOTENCE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getImpotence());
+      hash = (37 * hash) + YINDEFICIENCY_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getYinDeficiency());
+      hash = (37 * hash) + YANGHYPERACTIVITY_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getYangHyperactivity());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.multiple_symptoms.SymptomsElementScore}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.multiple_symptoms.SymptomsElementScore)
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScoreOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsElementScore_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore.Builder.class);
+      }
+
+      // Construct using apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        bitField1_ = 0;
+        id_ = 0L;
+        diseaseName_ = "";
+        diseaseCode_ = "";
+        mind_ = 0F;
+        heart_ = 0F;
+        lungs_ = 0F;
+        spleen_ = 0F;
+        liver_ = 0F;
+        kidney_ = 0F;
+        smallIntestine_ = 0F;
+        largeIntestine_ = 0F;
+        stomach_ = 0F;
+        gallBladder_ = 0F;
+        bladder_ = 0F;
+        chestDiaphragm_ = 0F;
+        skin_ = 0F;
+        meridian_ = 0F;
+        physique_ = 0F;
+        cellular_ = 0F;
+        table_ = 0F;
+        wind_ = 0F;
+        cold_ = 0F;
+        summer_ = 0F;
+        wet_ = 0F;
+        dry_ = 0F;
+        hot_ = 0F;
+        deficiencyOfGas_ = 0F;
+        airStagnation_ = 0F;
+        airDepression_ = 0F;
+        gasIsNotSolid_ = 0F;
+        bloodDeficiency_ = 0F;
+        bloodStasis_ = 0F;
+        bloodChill_ = 0F;
+        bloodFever_ = 0F;
+        phlegm_ = 0F;
+        losses_ = 0F;
+        loss_ = 0F;
+        foodAccumulation_ = 0F;
+        yang_ = 0F;
+        impotence_ = 0F;
+        yinDeficiency_ = 0F;
+        yangHyperactivity_ = 0F;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore getDefaultInstanceForType() {
+        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore build() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore buildPartial() {
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore result = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.diseaseName_ = diseaseName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.diseaseCode_ = diseaseCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mind_ = mind_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.heart_ = heart_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.lungs_ = lungs_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.spleen_ = spleen_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.liver_ = liver_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.kidney_ = kidney_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.smallIntestine_ = smallIntestine_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.largeIntestine_ = largeIntestine_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.stomach_ = stomach_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.gallBladder_ = gallBladder_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.bladder_ = bladder_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.chestDiaphragm_ = chestDiaphragm_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.skin_ = skin_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.meridian_ = meridian_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.physique_ = physique_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.cellular_ = cellular_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.table_ = table_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          result.wind_ = wind_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.cold_ = cold_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          result.summer_ = summer_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          result.wet_ = wet_;
+        }
+        if (((from_bitField0_ & 0x01000000) != 0)) {
+          result.dry_ = dry_;
+        }
+        if (((from_bitField0_ & 0x02000000) != 0)) {
+          result.hot_ = hot_;
+        }
+        if (((from_bitField0_ & 0x04000000) != 0)) {
+          result.deficiencyOfGas_ = deficiencyOfGas_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          result.airStagnation_ = airStagnation_;
+        }
+        if (((from_bitField0_ & 0x10000000) != 0)) {
+          result.airDepression_ = airDepression_;
+        }
+        if (((from_bitField0_ & 0x20000000) != 0)) {
+          result.gasIsNotSolid_ = gasIsNotSolid_;
+        }
+        if (((from_bitField0_ & 0x40000000) != 0)) {
+          result.bloodDeficiency_ = bloodDeficiency_;
+        }
+        if (((from_bitField0_ & 0x80000000) != 0)) {
+          result.bloodStasis_ = bloodStasis_;
+        }
+      }
+
+      private void buildPartial1(apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.bloodChill_ = bloodChill_;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.bloodFever_ = bloodFever_;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.phlegm_ = phlegm_;
+        }
+        if (((from_bitField1_ & 0x00000008) != 0)) {
+          result.losses_ = losses_;
+        }
+        if (((from_bitField1_ & 0x00000010) != 0)) {
+          result.loss_ = loss_;
+        }
+        if (((from_bitField1_ & 0x00000020) != 0)) {
+          result.foodAccumulation_ = foodAccumulation_;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.yang_ = yang_;
+        }
+        if (((from_bitField1_ & 0x00000080) != 0)) {
+          result.impotence_ = impotence_;
+        }
+        if (((from_bitField1_ & 0x00000100) != 0)) {
+          result.yinDeficiency_ = yinDeficiency_;
+        }
+        if (((from_bitField1_ & 0x00000200) != 0)) {
+          result.yangHyperactivity_ = yangHyperactivity_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore) {
+          return mergeFrom((apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore other) {
+        if (other == apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getDiseaseName().isEmpty()) {
+          diseaseName_ = other.diseaseName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getDiseaseCode().isEmpty()) {
+          diseaseCode_ = other.diseaseCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getMind() != 0F) {
+          setMind(other.getMind());
+        }
+        if (other.getHeart() != 0F) {
+          setHeart(other.getHeart());
+        }
+        if (other.getLungs() != 0F) {
+          setLungs(other.getLungs());
+        }
+        if (other.getSpleen() != 0F) {
+          setSpleen(other.getSpleen());
+        }
+        if (other.getLiver() != 0F) {
+          setLiver(other.getLiver());
+        }
+        if (other.getKidney() != 0F) {
+          setKidney(other.getKidney());
+        }
+        if (other.getSmallIntestine() != 0F) {
+          setSmallIntestine(other.getSmallIntestine());
+        }
+        if (other.getLargeIntestine() != 0F) {
+          setLargeIntestine(other.getLargeIntestine());
+        }
+        if (other.getStomach() != 0F) {
+          setStomach(other.getStomach());
+        }
+        if (other.getGallBladder() != 0F) {
+          setGallBladder(other.getGallBladder());
+        }
+        if (other.getBladder() != 0F) {
+          setBladder(other.getBladder());
+        }
+        if (other.getChestDiaphragm() != 0F) {
+          setChestDiaphragm(other.getChestDiaphragm());
+        }
+        if (other.getSkin() != 0F) {
+          setSkin(other.getSkin());
+        }
+        if (other.getMeridian() != 0F) {
+          setMeridian(other.getMeridian());
+        }
+        if (other.getPhysique() != 0F) {
+          setPhysique(other.getPhysique());
+        }
+        if (other.getCellular() != 0F) {
+          setCellular(other.getCellular());
+        }
+        if (other.getTable() != 0F) {
+          setTable(other.getTable());
+        }
+        if (other.getWind() != 0F) {
+          setWind(other.getWind());
+        }
+        if (other.getCold() != 0F) {
+          setCold(other.getCold());
+        }
+        if (other.getSummer() != 0F) {
+          setSummer(other.getSummer());
+        }
+        if (other.getWet() != 0F) {
+          setWet(other.getWet());
+        }
+        if (other.getDry() != 0F) {
+          setDry(other.getDry());
+        }
+        if (other.getHot() != 0F) {
+          setHot(other.getHot());
+        }
+        if (other.getDeficiencyOfGas() != 0F) {
+          setDeficiencyOfGas(other.getDeficiencyOfGas());
+        }
+        if (other.getAirStagnation() != 0F) {
+          setAirStagnation(other.getAirStagnation());
+        }
+        if (other.getAirDepression() != 0F) {
+          setAirDepression(other.getAirDepression());
+        }
+        if (other.getGasIsNotSolid() != 0F) {
+          setGasIsNotSolid(other.getGasIsNotSolid());
+        }
+        if (other.getBloodDeficiency() != 0F) {
+          setBloodDeficiency(other.getBloodDeficiency());
+        }
+        if (other.getBloodStasis() != 0F) {
+          setBloodStasis(other.getBloodStasis());
+        }
+        if (other.getBloodChill() != 0F) {
+          setBloodChill(other.getBloodChill());
+        }
+        if (other.getBloodFever() != 0F) {
+          setBloodFever(other.getBloodFever());
+        }
+        if (other.getPhlegm() != 0F) {
+          setPhlegm(other.getPhlegm());
+        }
+        if (other.getLosses() != 0F) {
+          setLosses(other.getLosses());
+        }
+        if (other.getLoss() != 0F) {
+          setLoss(other.getLoss());
+        }
+        if (other.getFoodAccumulation() != 0F) {
+          setFoodAccumulation(other.getFoodAccumulation());
+        }
+        if (other.getYang() != 0F) {
+          setYang(other.getYang());
+        }
+        if (other.getImpotence() != 0F) {
+          setImpotence(other.getImpotence());
+        }
+        if (other.getYinDeficiency() != 0F) {
+          setYinDeficiency(other.getYinDeficiency());
+        }
+        if (other.getYangHyperactivity() != 0F) {
+          setYangHyperactivity(other.getYangHyperactivity());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                diseaseName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                diseaseCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 37: {
+                mind_ = input.readFloat();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 37
+              case 45: {
+                heart_ = input.readFloat();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 45
+              case 53: {
+                lungs_ = input.readFloat();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 53
+              case 61: {
+                spleen_ = input.readFloat();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 61
+              case 69: {
+                liver_ = input.readFloat();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 69
+              case 77: {
+                kidney_ = input.readFloat();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 77
+              case 85: {
+                smallIntestine_ = input.readFloat();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 85
+              case 93: {
+                largeIntestine_ = input.readFloat();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 93
+              case 101: {
+                stomach_ = input.readFloat();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 101
+              case 109: {
+                gallBladder_ = input.readFloat();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 109
+              case 117: {
+                bladder_ = input.readFloat();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 117
+              case 125: {
+                chestDiaphragm_ = input.readFloat();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 125
+              case 133: {
+                skin_ = input.readFloat();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 133
+              case 141: {
+                meridian_ = input.readFloat();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 141
+              case 149: {
+                physique_ = input.readFloat();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 149
+              case 157: {
+                cellular_ = input.readFloat();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 157
+              case 165: {
+                table_ = input.readFloat();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 165
+              case 173: {
+                wind_ = input.readFloat();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 173
+              case 181: {
+                cold_ = input.readFloat();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 181
+              case 189: {
+                summer_ = input.readFloat();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 189
+              case 197: {
+                wet_ = input.readFloat();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 197
+              case 205: {
+                dry_ = input.readFloat();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 205
+              case 213: {
+                hot_ = input.readFloat();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 213
+              case 221: {
+                deficiencyOfGas_ = input.readFloat();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 221
+              case 229: {
+                airStagnation_ = input.readFloat();
+                bitField0_ |= 0x08000000;
+                break;
+              } // case 229
+              case 237: {
+                airDepression_ = input.readFloat();
+                bitField0_ |= 0x10000000;
+                break;
+              } // case 237
+              case 245: {
+                gasIsNotSolid_ = input.readFloat();
+                bitField0_ |= 0x20000000;
+                break;
+              } // case 245
+              case 253: {
+                bloodDeficiency_ = input.readFloat();
+                bitField0_ |= 0x40000000;
+                break;
+              } // case 253
+              case 261: {
+                bloodStasis_ = input.readFloat();
+                bitField0_ |= 0x80000000;
+                break;
+              } // case 261
+              case 269: {
+                bloodChill_ = input.readFloat();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 269
+              case 277: {
+                bloodFever_ = input.readFloat();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 277
+              case 285: {
+                phlegm_ = input.readFloat();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 285
+              case 293: {
+                losses_ = input.readFloat();
+                bitField1_ |= 0x00000008;
+                break;
+              } // case 293
+              case 301: {
+                loss_ = input.readFloat();
+                bitField1_ |= 0x00000010;
+                break;
+              } // case 301
+              case 309: {
+                foodAccumulation_ = input.readFloat();
+                bitField1_ |= 0x00000020;
+                break;
+              } // case 309
+              case 317: {
+                yang_ = input.readFloat();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 317
+              case 325: {
+                impotence_ = input.readFloat();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 325
+              case 333: {
+                yinDeficiency_ = input.readFloat();
+                bitField1_ |= 0x00000100;
+                break;
+              } // case 333
+              case 341: {
+                yangHyperactivity_ = input.readFloat();
+                bitField1_ |= 0x00000200;
+                break;
+              } // case 341
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+      private int bitField1_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseName_ = "";
+      /**
+       * <pre>
+       *症候名
+       * </pre>
+       *
+       * <code>string disease_name = 2;</code>
+       * @return The diseaseName.
+       */
+      public java.lang.String getDiseaseName() {
+        java.lang.Object ref = diseaseName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症候名
+       * </pre>
+       *
+       * <code>string disease_name = 2;</code>
+       * @return The bytes for diseaseName.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseNameBytes() {
+        java.lang.Object ref = diseaseName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症候名
+       * </pre>
+       *
+       * <code>string disease_name = 2;</code>
+       * @param value The diseaseName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候名
+       * </pre>
+       *
+       * <code>string disease_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseName() {
+        diseaseName_ = getDefaultInstance().getDiseaseName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候名
+       * </pre>
+       *
+       * <code>string disease_name = 2;</code>
+       * @param value The bytes for diseaseName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseCode_ = "";
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>string disease_code = 3;</code>
+       * @return The diseaseCode.
+       */
+      public java.lang.String getDiseaseCode() {
+        java.lang.Object ref = diseaseCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>string disease_code = 3;</code>
+       * @return The bytes for diseaseCode.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseCodeBytes() {
+        java.lang.Object ref = diseaseCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>string disease_code = 3;</code>
+       * @param value The diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>string disease_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseCode() {
+        diseaseCode_ = getDefaultInstance().getDiseaseCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>string disease_code = 3;</code>
+       * @param value The bytes for diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private float mind_ ;
+      /**
+       * <pre>
+       *	心神
+       * </pre>
+       *
+       * <code>float mind = 4;</code>
+       * @return The mind.
+       */
+      @java.lang.Override
+      public float getMind() {
+        return mind_;
+      }
+      /**
+       * <pre>
+       *	心神
+       * </pre>
+       *
+       * <code>float mind = 4;</code>
+       * @param value The mind to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMind(float value) {
+
+        mind_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	心神
+       * </pre>
+       *
+       * <code>float mind = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMind() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        mind_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float heart_ ;
+      /**
+       * <pre>
+       *	心
+       * </pre>
+       *
+       * <code>float heart = 5;</code>
+       * @return The heart.
+       */
+      @java.lang.Override
+      public float getHeart() {
+        return heart_;
+      }
+      /**
+       * <pre>
+       *	心
+       * </pre>
+       *
+       * <code>float heart = 5;</code>
+       * @param value The heart to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeart(float value) {
+
+        heart_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	心
+       * </pre>
+       *
+       * <code>float heart = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeart() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        heart_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float lungs_ ;
+      /**
+       * <pre>
+       *	肺
+       * </pre>
+       *
+       * <code>float lungs = 6;</code>
+       * @return The lungs.
+       */
+      @java.lang.Override
+      public float getLungs() {
+        return lungs_;
+      }
+      /**
+       * <pre>
+       *	肺
+       * </pre>
+       *
+       * <code>float lungs = 6;</code>
+       * @param value The lungs to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLungs(float value) {
+
+        lungs_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	肺
+       * </pre>
+       *
+       * <code>float lungs = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLungs() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        lungs_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float spleen_ ;
+      /**
+       * <pre>
+       *	脾
+       * </pre>
+       *
+       * <code>float spleen = 7;</code>
+       * @return The spleen.
+       */
+      @java.lang.Override
+      public float getSpleen() {
+        return spleen_;
+      }
+      /**
+       * <pre>
+       *	脾
+       * </pre>
+       *
+       * <code>float spleen = 7;</code>
+       * @param value The spleen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSpleen(float value) {
+
+        spleen_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	脾
+       * </pre>
+       *
+       * <code>float spleen = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSpleen() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        spleen_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float liver_ ;
+      /**
+       * <pre>
+       *	肝
+       * </pre>
+       *
+       * <code>float liver = 8;</code>
+       * @return The liver.
+       */
+      @java.lang.Override
+      public float getLiver() {
+        return liver_;
+      }
+      /**
+       * <pre>
+       *	肝
+       * </pre>
+       *
+       * <code>float liver = 8;</code>
+       * @param value The liver to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLiver(float value) {
+
+        liver_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	肝
+       * </pre>
+       *
+       * <code>float liver = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLiver() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        liver_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float kidney_ ;
+      /**
+       * <pre>
+       *	肾
+       * </pre>
+       *
+       * <code>float kidney = 9;</code>
+       * @return The kidney.
+       */
+      @java.lang.Override
+      public float getKidney() {
+        return kidney_;
+      }
+      /**
+       * <pre>
+       *	肾
+       * </pre>
+       *
+       * <code>float kidney = 9;</code>
+       * @param value The kidney to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKidney(float value) {
+
+        kidney_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	肾
+       * </pre>
+       *
+       * <code>float kidney = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKidney() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        kidney_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float smallIntestine_ ;
+      /**
+       * <pre>
+       *	小肠
+       * </pre>
+       *
+       * <code>float smallIntestine = 10;</code>
+       * @return The smallIntestine.
+       */
+      @java.lang.Override
+      public float getSmallIntestine() {
+        return smallIntestine_;
+      }
+      /**
+       * <pre>
+       *	小肠
+       * </pre>
+       *
+       * <code>float smallIntestine = 10;</code>
+       * @param value The smallIntestine to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSmallIntestine(float value) {
+
+        smallIntestine_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	小肠
+       * </pre>
+       *
+       * <code>float smallIntestine = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSmallIntestine() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        smallIntestine_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float largeIntestine_ ;
+      /**
+       * <pre>
+       *	大肠
+       * </pre>
+       *
+       * <code>float largeIntestine = 11;</code>
+       * @return The largeIntestine.
+       */
+      @java.lang.Override
+      public float getLargeIntestine() {
+        return largeIntestine_;
+      }
+      /**
+       * <pre>
+       *	大肠
+       * </pre>
+       *
+       * <code>float largeIntestine = 11;</code>
+       * @param value The largeIntestine to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLargeIntestine(float value) {
+
+        largeIntestine_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	大肠
+       * </pre>
+       *
+       * <code>float largeIntestine = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLargeIntestine() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        largeIntestine_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float stomach_ ;
+      /**
+       * <pre>
+       *	胃
+       * </pre>
+       *
+       * <code>float stomach = 12;</code>
+       * @return The stomach.
+       */
+      @java.lang.Override
+      public float getStomach() {
+        return stomach_;
+      }
+      /**
+       * <pre>
+       *	胃
+       * </pre>
+       *
+       * <code>float stomach = 12;</code>
+       * @param value The stomach to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStomach(float value) {
+
+        stomach_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	胃
+       * </pre>
+       *
+       * <code>float stomach = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStomach() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        stomach_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float gallBladder_ ;
+      /**
+       * <pre>
+       *	胆
+       * </pre>
+       *
+       * <code>float gallBladder = 13;</code>
+       * @return The gallBladder.
+       */
+      @java.lang.Override
+      public float getGallBladder() {
+        return gallBladder_;
+      }
+      /**
+       * <pre>
+       *	胆
+       * </pre>
+       *
+       * <code>float gallBladder = 13;</code>
+       * @param value The gallBladder to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGallBladder(float value) {
+
+        gallBladder_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	胆
+       * </pre>
+       *
+       * <code>float gallBladder = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGallBladder() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        gallBladder_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float bladder_ ;
+      /**
+       * <pre>
+       *	膀胱
+       * </pre>
+       *
+       * <code>float bladder = 14;</code>
+       * @return The bladder.
+       */
+      @java.lang.Override
+      public float getBladder() {
+        return bladder_;
+      }
+      /**
+       * <pre>
+       *	膀胱
+       * </pre>
+       *
+       * <code>float bladder = 14;</code>
+       * @param value The bladder to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBladder(float value) {
+
+        bladder_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	膀胱
+       * </pre>
+       *
+       * <code>float bladder = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBladder() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        bladder_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float chestDiaphragm_ ;
+      /**
+       * <pre>
+       *	胸膈
+       * </pre>
+       *
+       * <code>float chestDiaphragm = 15;</code>
+       * @return The chestDiaphragm.
+       */
+      @java.lang.Override
+      public float getChestDiaphragm() {
+        return chestDiaphragm_;
+      }
+      /**
+       * <pre>
+       *	胸膈
+       * </pre>
+       *
+       * <code>float chestDiaphragm = 15;</code>
+       * @param value The chestDiaphragm to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChestDiaphragm(float value) {
+
+        chestDiaphragm_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	胸膈
+       * </pre>
+       *
+       * <code>float chestDiaphragm = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChestDiaphragm() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        chestDiaphragm_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float skin_ ;
+      /**
+       * <pre>
+       *	肌肤
+       * </pre>
+       *
+       * <code>float skin = 16;</code>
+       * @return The skin.
+       */
+      @java.lang.Override
+      public float getSkin() {
+        return skin_;
+      }
+      /**
+       * <pre>
+       *	肌肤
+       * </pre>
+       *
+       * <code>float skin = 16;</code>
+       * @param value The skin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkin(float value) {
+
+        skin_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	肌肤
+       * </pre>
+       *
+       * <code>float skin = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkin() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        skin_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float meridian_ ;
+      /**
+       * <pre>
+       *	经络
+       * </pre>
+       *
+       * <code>float meridian = 17;</code>
+       * @return The meridian.
+       */
+      @java.lang.Override
+      public float getMeridian() {
+        return meridian_;
+      }
+      /**
+       * <pre>
+       *	经络
+       * </pre>
+       *
+       * <code>float meridian = 17;</code>
+       * @param value The meridian to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMeridian(float value) {
+
+        meridian_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	经络
+       * </pre>
+       *
+       * <code>float meridian = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMeridian() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        meridian_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float physique_ ;
+      /**
+       * <pre>
+       *	筋骨
+       * </pre>
+       *
+       * <code>float physique = 18;</code>
+       * @return The physique.
+       */
+      @java.lang.Override
+      public float getPhysique() {
+        return physique_;
+      }
+      /**
+       * <pre>
+       *	筋骨
+       * </pre>
+       *
+       * <code>float physique = 18;</code>
+       * @param value The physique to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysique(float value) {
+
+        physique_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	筋骨
+       * </pre>
+       *
+       * <code>float physique = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhysique() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        physique_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float cellular_ ;
+      /**
+       * <pre>
+       *	胞宫
+       * </pre>
+       *
+       * <code>float cellular = 19;</code>
+       * @return The cellular.
+       */
+      @java.lang.Override
+      public float getCellular() {
+        return cellular_;
+      }
+      /**
+       * <pre>
+       *	胞宫
+       * </pre>
+       *
+       * <code>float cellular = 19;</code>
+       * @param value The cellular to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCellular(float value) {
+
+        cellular_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	胞宫
+       * </pre>
+       *
+       * <code>float cellular = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCellular() {
+        bitField0_ = (bitField0_ & ~0x00040000);
+        cellular_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float table_ ;
+      /**
+       * <pre>
+       *	表
+       * </pre>
+       *
+       * <code>float table = 20;</code>
+       * @return The table.
+       */
+      @java.lang.Override
+      public float getTable() {
+        return table_;
+      }
+      /**
+       * <pre>
+       *	表
+       * </pre>
+       *
+       * <code>float table = 20;</code>
+       * @param value The table to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTable(float value) {
+
+        table_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	表
+       * </pre>
+       *
+       * <code>float table = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTable() {
+        bitField0_ = (bitField0_ & ~0x00080000);
+        table_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float wind_ ;
+      /**
+       * <pre>
+       *	风
+       * </pre>
+       *
+       * <code>float wind = 21;</code>
+       * @return The wind.
+       */
+      @java.lang.Override
+      public float getWind() {
+        return wind_;
+      }
+      /**
+       * <pre>
+       *	风
+       * </pre>
+       *
+       * <code>float wind = 21;</code>
+       * @param value The wind to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWind(float value) {
+
+        wind_ = value;
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	风
+       * </pre>
+       *
+       * <code>float wind = 21;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWind() {
+        bitField0_ = (bitField0_ & ~0x00100000);
+        wind_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float cold_ ;
+      /**
+       * <pre>
+       *	寒
+       * </pre>
+       *
+       * <code>float cold = 22;</code>
+       * @return The cold.
+       */
+      @java.lang.Override
+      public float getCold() {
+        return cold_;
+      }
+      /**
+       * <pre>
+       *	寒
+       * </pre>
+       *
+       * <code>float cold = 22;</code>
+       * @param value The cold to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCold(float value) {
+
+        cold_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	寒
+       * </pre>
+       *
+       * <code>float cold = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCold() {
+        bitField0_ = (bitField0_ & ~0x00200000);
+        cold_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float summer_ ;
+      /**
+       * <pre>
+       *	暑
+       * </pre>
+       *
+       * <code>float summer = 23;</code>
+       * @return The summer.
+       */
+      @java.lang.Override
+      public float getSummer() {
+        return summer_;
+      }
+      /**
+       * <pre>
+       *	暑
+       * </pre>
+       *
+       * <code>float summer = 23;</code>
+       * @param value The summer to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSummer(float value) {
+
+        summer_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	暑
+       * </pre>
+       *
+       * <code>float summer = 23;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSummer() {
+        bitField0_ = (bitField0_ & ~0x00400000);
+        summer_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float wet_ ;
+      /**
+       * <pre>
+       *	湿
+       * </pre>
+       *
+       * <code>float wet = 24;</code>
+       * @return The wet.
+       */
+      @java.lang.Override
+      public float getWet() {
+        return wet_;
+      }
+      /**
+       * <pre>
+       *	湿
+       * </pre>
+       *
+       * <code>float wet = 24;</code>
+       * @param value The wet to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWet(float value) {
+
+        wet_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	湿
+       * </pre>
+       *
+       * <code>float wet = 24;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWet() {
+        bitField0_ = (bitField0_ & ~0x00800000);
+        wet_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float dry_ ;
+      /**
+       * <pre>
+       *	燥
+       * </pre>
+       *
+       * <code>float dry = 25;</code>
+       * @return The dry.
+       */
+      @java.lang.Override
+      public float getDry() {
+        return dry_;
+      }
+      /**
+       * <pre>
+       *	燥
+       * </pre>
+       *
+       * <code>float dry = 25;</code>
+       * @param value The dry to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDry(float value) {
+
+        dry_ = value;
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	燥
+       * </pre>
+       *
+       * <code>float dry = 25;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDry() {
+        bitField0_ = (bitField0_ & ~0x01000000);
+        dry_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float hot_ ;
+      /**
+       * <pre>
+       *	热
+       * </pre>
+       *
+       * <code>float hot = 26;</code>
+       * @return The hot.
+       */
+      @java.lang.Override
+      public float getHot() {
+        return hot_;
+      }
+      /**
+       * <pre>
+       *	热
+       * </pre>
+       *
+       * <code>float hot = 26;</code>
+       * @param value The hot to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHot(float value) {
+
+        hot_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	热
+       * </pre>
+       *
+       * <code>float hot = 26;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHot() {
+        bitField0_ = (bitField0_ & ~0x02000000);
+        hot_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float deficiencyOfGas_ ;
+      /**
+       * <pre>
+       *	气虚
+       * </pre>
+       *
+       * <code>float deficiencyOfGas = 27;</code>
+       * @return The deficiencyOfGas.
+       */
+      @java.lang.Override
+      public float getDeficiencyOfGas() {
+        return deficiencyOfGas_;
+      }
+      /**
+       * <pre>
+       *	气虚
+       * </pre>
+       *
+       * <code>float deficiencyOfGas = 27;</code>
+       * @param value The deficiencyOfGas to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeficiencyOfGas(float value) {
+
+        deficiencyOfGas_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	气虚
+       * </pre>
+       *
+       * <code>float deficiencyOfGas = 27;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeficiencyOfGas() {
+        bitField0_ = (bitField0_ & ~0x04000000);
+        deficiencyOfGas_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float airStagnation_ ;
+      /**
+       * <pre>
+       *	气滞
+       * </pre>
+       *
+       * <code>float airStagnation = 28;</code>
+       * @return The airStagnation.
+       */
+      @java.lang.Override
+      public float getAirStagnation() {
+        return airStagnation_;
+      }
+      /**
+       * <pre>
+       *	气滞
+       * </pre>
+       *
+       * <code>float airStagnation = 28;</code>
+       * @param value The airStagnation to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAirStagnation(float value) {
+
+        airStagnation_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	气滞
+       * </pre>
+       *
+       * <code>float airStagnation = 28;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAirStagnation() {
+        bitField0_ = (bitField0_ & ~0x08000000);
+        airStagnation_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float airDepression_ ;
+      /**
+       * <pre>
+       *	气陷
+       * </pre>
+       *
+       * <code>float airDepression = 29;</code>
+       * @return The airDepression.
+       */
+      @java.lang.Override
+      public float getAirDepression() {
+        return airDepression_;
+      }
+      /**
+       * <pre>
+       *	气陷
+       * </pre>
+       *
+       * <code>float airDepression = 29;</code>
+       * @param value The airDepression to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAirDepression(float value) {
+
+        airDepression_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	气陷
+       * </pre>
+       *
+       * <code>float airDepression = 29;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAirDepression() {
+        bitField0_ = (bitField0_ & ~0x10000000);
+        airDepression_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float gasIsNotSolid_ ;
+      /**
+       * <pre>
+       *	气不固
+       * </pre>
+       *
+       * <code>float gasIsNotSolid = 30;</code>
+       * @return The gasIsNotSolid.
+       */
+      @java.lang.Override
+      public float getGasIsNotSolid() {
+        return gasIsNotSolid_;
+      }
+      /**
+       * <pre>
+       *	气不固
+       * </pre>
+       *
+       * <code>float gasIsNotSolid = 30;</code>
+       * @param value The gasIsNotSolid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGasIsNotSolid(float value) {
+
+        gasIsNotSolid_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	气不固
+       * </pre>
+       *
+       * <code>float gasIsNotSolid = 30;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGasIsNotSolid() {
+        bitField0_ = (bitField0_ & ~0x20000000);
+        gasIsNotSolid_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float bloodDeficiency_ ;
+      /**
+       * <pre>
+       *	血虚
+       * </pre>
+       *
+       * <code>float bloodDeficiency = 31;</code>
+       * @return The bloodDeficiency.
+       */
+      @java.lang.Override
+      public float getBloodDeficiency() {
+        return bloodDeficiency_;
+      }
+      /**
+       * <pre>
+       *	血虚
+       * </pre>
+       *
+       * <code>float bloodDeficiency = 31;</code>
+       * @param value The bloodDeficiency to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBloodDeficiency(float value) {
+
+        bloodDeficiency_ = value;
+        bitField0_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	血虚
+       * </pre>
+       *
+       * <code>float bloodDeficiency = 31;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBloodDeficiency() {
+        bitField0_ = (bitField0_ & ~0x40000000);
+        bloodDeficiency_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float bloodStasis_ ;
+      /**
+       * <pre>
+       *	血瘀
+       * </pre>
+       *
+       * <code>float bloodStasis = 32;</code>
+       * @return The bloodStasis.
+       */
+      @java.lang.Override
+      public float getBloodStasis() {
+        return bloodStasis_;
+      }
+      /**
+       * <pre>
+       *	血瘀
+       * </pre>
+       *
+       * <code>float bloodStasis = 32;</code>
+       * @param value The bloodStasis to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBloodStasis(float value) {
+
+        bloodStasis_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	血瘀
+       * </pre>
+       *
+       * <code>float bloodStasis = 32;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBloodStasis() {
+        bitField0_ = (bitField0_ & ~0x80000000);
+        bloodStasis_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float bloodChill_ ;
+      /**
+       * <pre>
+       *	血寒
+       * </pre>
+       *
+       * <code>float bloodChill = 33;</code>
+       * @return The bloodChill.
+       */
+      @java.lang.Override
+      public float getBloodChill() {
+        return bloodChill_;
+      }
+      /**
+       * <pre>
+       *	血寒
+       * </pre>
+       *
+       * <code>float bloodChill = 33;</code>
+       * @param value The bloodChill to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBloodChill(float value) {
+
+        bloodChill_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	血寒
+       * </pre>
+       *
+       * <code>float bloodChill = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBloodChill() {
+        bitField1_ = (bitField1_ & ~0x00000001);
+        bloodChill_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float bloodFever_ ;
+      /**
+       * <pre>
+       *	血热
+       * </pre>
+       *
+       * <code>float bloodFever = 34;</code>
+       * @return The bloodFever.
+       */
+      @java.lang.Override
+      public float getBloodFever() {
+        return bloodFever_;
+      }
+      /**
+       * <pre>
+       *	血热
+       * </pre>
+       *
+       * <code>float bloodFever = 34;</code>
+       * @param value The bloodFever to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBloodFever(float value) {
+
+        bloodFever_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	血热
+       * </pre>
+       *
+       * <code>float bloodFever = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBloodFever() {
+        bitField1_ = (bitField1_ & ~0x00000002);
+        bloodFever_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float phlegm_ ;
+      /**
+       * <pre>
+       *	痰
+       * </pre>
+       *
+       * <code>float phlegm = 35;</code>
+       * @return The phlegm.
+       */
+      @java.lang.Override
+      public float getPhlegm() {
+        return phlegm_;
+      }
+      /**
+       * <pre>
+       *	痰
+       * </pre>
+       *
+       * <code>float phlegm = 35;</code>
+       * @param value The phlegm to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhlegm(float value) {
+
+        phlegm_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	痰
+       * </pre>
+       *
+       * <code>float phlegm = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhlegm() {
+        bitField1_ = (bitField1_ & ~0x00000004);
+        phlegm_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float losses_ ;
+      /**
+       * <pre>
+       *	津亏
+       * </pre>
+       *
+       * <code>float losses = 36;</code>
+       * @return The losses.
+       */
+      @java.lang.Override
+      public float getLosses() {
+        return losses_;
+      }
+      /**
+       * <pre>
+       *	津亏
+       * </pre>
+       *
+       * <code>float losses = 36;</code>
+       * @param value The losses to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLosses(float value) {
+
+        losses_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	津亏
+       * </pre>
+       *
+       * <code>float losses = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLosses() {
+        bitField1_ = (bitField1_ & ~0x00000008);
+        losses_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float loss_ ;
+      /**
+       * <pre>
+       *	精亏
+       * </pre>
+       *
+       * <code>float loss = 37;</code>
+       * @return The loss.
+       */
+      @java.lang.Override
+      public float getLoss() {
+        return loss_;
+      }
+      /**
+       * <pre>
+       *	精亏
+       * </pre>
+       *
+       * <code>float loss = 37;</code>
+       * @param value The loss to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLoss(float value) {
+
+        loss_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	精亏
+       * </pre>
+       *
+       * <code>float loss = 37;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLoss() {
+        bitField1_ = (bitField1_ & ~0x00000010);
+        loss_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float foodAccumulation_ ;
+      /**
+       * <pre>
+       *	食积
+       * </pre>
+       *
+       * <code>float foodAccumulation = 38;</code>
+       * @return The foodAccumulation.
+       */
+      @java.lang.Override
+      public float getFoodAccumulation() {
+        return foodAccumulation_;
+      }
+      /**
+       * <pre>
+       *	食积
+       * </pre>
+       *
+       * <code>float foodAccumulation = 38;</code>
+       * @param value The foodAccumulation to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFoodAccumulation(float value) {
+
+        foodAccumulation_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	食积
+       * </pre>
+       *
+       * <code>float foodAccumulation = 38;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFoodAccumulation() {
+        bitField1_ = (bitField1_ & ~0x00000020);
+        foodAccumulation_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float yang_ ;
+      /**
+       * <pre>
+       *	阳虚
+       * </pre>
+       *
+       * <code>float yang = 39;</code>
+       * @return The yang.
+       */
+      @java.lang.Override
+      public float getYang() {
+        return yang_;
+      }
+      /**
+       * <pre>
+       *	阳虚
+       * </pre>
+       *
+       * <code>float yang = 39;</code>
+       * @param value The yang to set.
+       * @return This builder for chaining.
+       */
+      public Builder setYang(float value) {
+
+        yang_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	阳虚
+       * </pre>
+       *
+       * <code>float yang = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearYang() {
+        bitField1_ = (bitField1_ & ~0x00000040);
+        yang_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float impotence_ ;
+      /**
+       * <pre>
+       *	阳浮
+       * </pre>
+       *
+       * <code>float impotence = 40;</code>
+       * @return The impotence.
+       */
+      @java.lang.Override
+      public float getImpotence() {
+        return impotence_;
+      }
+      /**
+       * <pre>
+       *	阳浮
+       * </pre>
+       *
+       * <code>float impotence = 40;</code>
+       * @param value The impotence to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImpotence(float value) {
+
+        impotence_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	阳浮
+       * </pre>
+       *
+       * <code>float impotence = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImpotence() {
+        bitField1_ = (bitField1_ & ~0x00000080);
+        impotence_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float yinDeficiency_ ;
+      /**
+       * <pre>
+       *	阴虚
+       * </pre>
+       *
+       * <code>float yinDeficiency = 41;</code>
+       * @return The yinDeficiency.
+       */
+      @java.lang.Override
+      public float getYinDeficiency() {
+        return yinDeficiency_;
+      }
+      /**
+       * <pre>
+       *	阴虚
+       * </pre>
+       *
+       * <code>float yinDeficiency = 41;</code>
+       * @param value The yinDeficiency to set.
+       * @return This builder for chaining.
+       */
+      public Builder setYinDeficiency(float value) {
+
+        yinDeficiency_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	阴虚
+       * </pre>
+       *
+       * <code>float yinDeficiency = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearYinDeficiency() {
+        bitField1_ = (bitField1_ & ~0x00000100);
+        yinDeficiency_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float yangHyperactivity_ ;
+      /**
+       * <pre>
+       *	阳亢
+       * </pre>
+       *
+       * <code>float yangHyperactivity = 42;</code>
+       * @return The yangHyperactivity.
+       */
+      @java.lang.Override
+      public float getYangHyperactivity() {
+        return yangHyperactivity_;
+      }
+      /**
+       * <pre>
+       *	阳亢
+       * </pre>
+       *
+       * <code>float yangHyperactivity = 42;</code>
+       * @param value The yangHyperactivity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setYangHyperactivity(float value) {
+
+        yangHyperactivity_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	阳亢
+       * </pre>
+       *
+       * <code>float yangHyperactivity = 42;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearYangHyperactivity() {
+        bitField1_ = (bitField1_ & ~0x00000200);
+        yangHyperactivity_ = 0F;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.multiple_symptoms.SymptomsElementScore)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.multiple_symptoms.SymptomsElementScore)
+    private static final apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore();
+    }
+
+    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SymptomsElementScore>
+        PARSER = new com.google.protobuf.AbstractParser<SymptomsElementScore>() {
+      @java.lang.Override
+      public SymptomsElementScore parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SymptomsElementScore> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SymptomsElementScore> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsElementScore getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_multiple_symptoms_DiseaseTreeResp_descriptor;
   private static final 
@@ -4001,6 +9848,26 @@ public final class MultipleSymptomsOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_multiple_symptoms_DiseaseTree_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_ScoreEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_ScoreEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_multiple_symptoms_SymptomsElementScore_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -4023,13 +9890,41 @@ public final class MultipleSymptomsOuterClass {
       "\"|\n\013DiseaseTree\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
       "\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010seq" +
       "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006enable" +
-      "\030\007 \001(\0032p\n\027MultipleSymptomsService\022U\n\016Get" +
-      "DiseaseTree\022\026.google.protobuf.Empty\032).ap" +
-      "ollo.multiple_symptoms.DiseaseTreeResp\"\000" +
-      "Br\n\030apollo.multiple_symptomsB\032MultipleSy" +
-      "mptomsOuterClassZ:gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/multiple_symptomsb\006pr" +
-      "oto3"
+      "\030\007 \001(\003\"5\n\034GetSymptomsElementScoreParam\022\025" +
+      "\n\rsymptoms_code\030\001 \003(\t\"\234\001\n\033GetSymptomsEle" +
+      "mentScoreResp\022O\n\005score\030\001 \003(\0132@.apollo.mu" +
+      "ltiple_symptoms.GetSymptomsElementScoreR" +
+      "esp.ScoreEntry\032,\n\nScoreEntry\022\013\n\003key\030\001 \001(" +
+      "\t\022\r\n\005value\030\002 \001(\002:\0028\001\"\235\006\n\024SymptomsElement" +
+      "Score\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_name\030\002 \001(\t\022" +
+      "\024\n\014disease_code\030\003 \001(\t\022\014\n\004mind\030\004 \001(\002\022\r\n\005h" +
+      "eart\030\005 \001(\002\022\r\n\005lungs\030\006 \001(\002\022\016\n\006spleen\030\007 \001(" +
+      "\002\022\r\n\005liver\030\010 \001(\002\022\016\n\006kidney\030\t \001(\002\022\026\n\016smal" +
+      "lIntestine\030\n \001(\002\022\026\n\016largeIntestine\030\013 \001(\002" +
+      "\022\017\n\007stomach\030\014 \001(\002\022\023\n\013gallBladder\030\r \001(\002\022\017" +
+      "\n\007bladder\030\016 \001(\002\022\026\n\016chestDiaphragm\030\017 \001(\002\022" +
+      "\014\n\004skin\030\020 \001(\002\022\020\n\010meridian\030\021 \001(\002\022\020\n\010physi" +
+      "que\030\022 \001(\002\022\020\n\010cellular\030\023 \001(\002\022\r\n\005table\030\024 \001" +
+      "(\002\022\014\n\004wind\030\025 \001(\002\022\014\n\004cold\030\026 \001(\002\022\016\n\006summer" +
+      "\030\027 \001(\002\022\013\n\003wet\030\030 \001(\002\022\013\n\003dry\030\031 \001(\002\022\013\n\003hot\030" +
+      "\032 \001(\002\022\027\n\017deficiencyOfGas\030\033 \001(\002\022\025\n\rairSta" +
+      "gnation\030\034 \001(\002\022\025\n\rairDepression\030\035 \001(\002\022\025\n\r" +
+      "gasIsNotSolid\030\036 \001(\002\022\027\n\017bloodDeficiency\030\037" +
+      " \001(\002\022\023\n\013bloodStasis\030  \001(\002\022\022\n\nbloodChill\030" +
+      "! \001(\002\022\022\n\nbloodFever\030\" \001(\002\022\016\n\006phlegm\030# \001(" +
+      "\002\022\016\n\006losses\030$ \001(\002\022\014\n\004loss\030% \001(\002\022\030\n\020foodA" +
+      "ccumulation\030& \001(\002\022\014\n\004yang\030\' \001(\002\022\021\n\timpot" +
+      "ence\030( \001(\002\022\025\n\ryinDeficiency\030) \001(\002\022\031\n\021yan" +
+      "gHyperactivity\030* \001(\0022\375\001\n\027MultipleSymptom" +
+      "sService\022U\n\016GetDiseaseTree\022\026.google.prot" +
+      "obuf.Empty\032).apollo.multiple_symptoms.Di" +
+      "seaseTreeResp\"\000\022\212\001\n\027GetSymptomsElementSc" +
+      "ore\0226.apollo.multiple_symptoms.GetSympto" +
+      "msElementScoreParam\0325.apollo.multiple_sy" +
+      "mptoms.GetSymptomsElementScoreResp\"\000Br\n\030" +
+      "apollo.multiple_symptomsB\032MultipleSympto" +
+      "msOuterClassZ:gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/multiple_symptomsb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4060,6 +9955,30 @@ public final class MultipleSymptomsOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_multiple_symptoms_DiseaseTree_descriptor,
         new java.lang.String[] { "Id", "Name", "Code", "Position", "Sequence", "ParentId", "Enable", });
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_descriptor,
+        new java.lang.String[] { "SymptomsCode", });
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor,
+        new java.lang.String[] { "Score", });
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_ScoreEntry_descriptor =
+      internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor.getNestedTypes().get(0);
+    internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_ScoreEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_ScoreEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_apollo_multiple_symptoms_SymptomsElementScore_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor,
+        new java.lang.String[] { "Id", "DiseaseName", "DiseaseCode", "Mind", "Heart", "Lungs", "Spleen", "Liver", "Kidney", "SmallIntestine", "LargeIntestine", "Stomach", "GallBladder", "Bladder", "ChestDiaphragm", "Skin", "Meridian", "Physique", "Cellular", "Table", "Wind", "Cold", "Summer", "Wet", "Dry", "Hot", "DeficiencyOfGas", "AirStagnation", "AirDepression", "GasIsNotSolid", "BloodDeficiency", "BloodStasis", "BloodChill", "BloodFever", "Phlegm", "Losses", "Loss", "FoodAccumulation", "Yang", "Impotence", "YinDeficiency", "YangHyperactivity", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 

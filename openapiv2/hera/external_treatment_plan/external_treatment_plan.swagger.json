@@ -61,7 +61,7 @@
           },
           {
             "name": "type",
-            "description": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义",
+            "description": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
             "in": "query",
             "required": false,
             "type": "string",
@@ -96,6 +96,37 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          }
+        ],
+        "tags": [
+          "GlobalExternalTreatmentPlanService"
+        ]
+      },
+      "post": {
+        "summary": "创建/更新自定义/30病30症方案",
+        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreat"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreat"
+            }
           }
         ],
         "tags": [
@@ -535,6 +566,10 @@
           "type": "string",
           "title": "项目介绍(方法)"
         },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
         "disease": {
           "type": "string",
           "title": "病名"
@@ -571,7 +606,7 @@
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义"
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
         },
         "creator": {
           "type": "string",
@@ -601,7 +636,11 @@
         "attribute": {
           "type": "string",
           "format": "int64",
-          "title": "项目属性， 1官方 2机构自定义"
+          "title": "项目属性， 1官方 2机构自定义 3知识库"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
         }
       },
       "title": "外治方案表"
@@ -624,7 +663,7 @@
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "项目类型，1古法经络按摩 2纳米国瓷能量罐疗法 3智能红外光灸疗法 4生命能量5S疗法 5九象5s特色调理 6自然拍打法 7九象特色体质调理方案 830病30症 9自定义"
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
         },
         "duration": {
           "type": "string",

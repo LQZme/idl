@@ -939,3 +939,212 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListInfraredCheckResponseValidationError{}
+
+// Validate checks the field values on InfraredCheckFinishRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InfraredCheckFinishRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InfraredCheckFinishRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InfraredCheckFinishRequestMultiError, or nil if none found.
+func (m *InfraredCheckFinishRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InfraredCheckFinishRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return InfraredCheckFinishRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// InfraredCheckFinishRequestMultiError is an error wrapping multiple
+// validation errors returned by InfraredCheckFinishRequest.ValidateAll() if
+// the designated constraints aren't met.
+type InfraredCheckFinishRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InfraredCheckFinishRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InfraredCheckFinishRequestMultiError) AllErrors() []error { return m }
+
+// InfraredCheckFinishRequestValidationError is the validation error returned
+// by InfraredCheckFinishRequest.Validate if the designated constraints aren't met.
+type InfraredCheckFinishRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InfraredCheckFinishRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InfraredCheckFinishRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InfraredCheckFinishRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InfraredCheckFinishRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InfraredCheckFinishRequestValidationError) ErrorName() string {
+	return "InfraredCheckFinishRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e InfraredCheckFinishRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInfraredCheckFinishRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InfraredCheckFinishRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InfraredCheckFinishRequestValidationError{}
+
+// Validate checks the field values on InfraredCheckFinishResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InfraredCheckFinishResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InfraredCheckFinishResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InfraredCheckFinishResponseMultiError, or nil if none found.
+func (m *InfraredCheckFinishResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InfraredCheckFinishResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Result
+
+	if len(errors) > 0 {
+		return InfraredCheckFinishResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// InfraredCheckFinishResponseMultiError is an error wrapping multiple
+// validation errors returned by InfraredCheckFinishResponse.ValidateAll() if
+// the designated constraints aren't met.
+type InfraredCheckFinishResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InfraredCheckFinishResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InfraredCheckFinishResponseMultiError) AllErrors() []error { return m }
+
+// InfraredCheckFinishResponseValidationError is the validation error returned
+// by InfraredCheckFinishResponse.Validate if the designated constraints
+// aren't met.
+type InfraredCheckFinishResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InfraredCheckFinishResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InfraredCheckFinishResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InfraredCheckFinishResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InfraredCheckFinishResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InfraredCheckFinishResponseValidationError) ErrorName() string {
+	return "InfraredCheckFinishResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e InfraredCheckFinishResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInfraredCheckFinishResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InfraredCheckFinishResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InfraredCheckFinishResponseValidationError{}

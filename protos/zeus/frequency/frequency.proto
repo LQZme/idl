@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package zeus.frequency;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/frequency";
+option java_package = "zeus.frequency";
+option java_outer_classname = "FrequencyOuterClass";
+import "google/protobuf/empty.proto";
+import "apollo/frequency/frequency.proto";
+import "google/api/annotations.proto";
+
+
+service FrequencyService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(apollo.frequency.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/frequency"
+    };
+  };
+  // 创建
+  rpc Create(apollo.frequency.Frequency) returns(apollo.frequency.Frequency) {
+    option (google.api.http) = {
+      post: "/v1/frequency"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(apollo.frequency.Frequency) returns(apollo.frequency.Frequency) {
+    option (google.api.http) = {
+      put: "/v1/frequency"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(apollo.frequency.DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/frequency/{id}"
+    };
+  };
+}

@@ -31,6 +31,9 @@ message CreateMedicalRecordRequest {
   string phone = 4; // 手机号
   string doctor = 5; // 医生
   int64 patient_id = 6; // 患者id
+  string outpatient_no = 7; //门诊流水号
+  string outpatient_id = 8; //门诊号
+  string medical_record_id = 9; //病历ID
 }
 
 message GetMedicalRecordListRequest {
@@ -54,6 +57,9 @@ message DeleteMedicalRecordRequest {
 // 病历
 message MedicalRecord {
   int64 id = 21; // 主键
+  string outpatient_id  = 22; //门诊ID
+  string inpatient_id = 23; //住院ID
+  string outpatient_no = 24; //门诊流水号
   int64 patient_id = 2; // 患者id
   string name = 3; // 姓名
   string phone = 4; // 手机号
@@ -77,7 +83,6 @@ message MedicalRecord {
   string current_medical_history = 7; // 现病史
   string past_history = 8; // 既往史
   string pulse_condition = 9; // 脉象
-  string tongue_image = 10; // 舌象
   int64 heart_rate = 13; // 心率(次/分)
   string physical_examination = 14; // 体格检查
   string auxiliary_examination = 40; // 辅助检查
@@ -89,6 +94,8 @@ message MedicalRecord {
   string therapeutic_method = 18; // 治法
   string visit_time = 19; // 就诊时间
   int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
-  int64 age = 22; // 年龄
+  int64 age = 50; // 年龄
   string create_time = 43; // 创建时间
+  string mechanism_code = 44; // 机构code
+  string update_time = 45; // 更新时间
 }

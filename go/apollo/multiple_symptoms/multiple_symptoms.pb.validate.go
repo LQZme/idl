@@ -554,3 +554,397 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DiseaseTreeValidationError{}
+
+// Validate checks the field values on GetSymptomsElementScoreParam with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetSymptomsElementScoreParam) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetSymptomsElementScoreParam with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetSymptomsElementScoreParamMultiError, or nil if none found.
+func (m *GetSymptomsElementScoreParam) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetSymptomsElementScoreParam) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return GetSymptomsElementScoreParamMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetSymptomsElementScoreParamMultiError is an error wrapping multiple
+// validation errors returned by GetSymptomsElementScoreParam.ValidateAll() if
+// the designated constraints aren't met.
+type GetSymptomsElementScoreParamMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetSymptomsElementScoreParamMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetSymptomsElementScoreParamMultiError) AllErrors() []error { return m }
+
+// GetSymptomsElementScoreParamValidationError is the validation error returned
+// by GetSymptomsElementScoreParam.Validate if the designated constraints
+// aren't met.
+type GetSymptomsElementScoreParamValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetSymptomsElementScoreParamValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetSymptomsElementScoreParamValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetSymptomsElementScoreParamValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetSymptomsElementScoreParamValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetSymptomsElementScoreParamValidationError) ErrorName() string {
+	return "GetSymptomsElementScoreParamValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetSymptomsElementScoreParamValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetSymptomsElementScoreParam.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetSymptomsElementScoreParamValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetSymptomsElementScoreParamValidationError{}
+
+// Validate checks the field values on GetSymptomsElementScoreResp with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetSymptomsElementScoreResp) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetSymptomsElementScoreResp with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetSymptomsElementScoreRespMultiError, or nil if none found.
+func (m *GetSymptomsElementScoreResp) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetSymptomsElementScoreResp) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Score
+
+	if len(errors) > 0 {
+		return GetSymptomsElementScoreRespMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetSymptomsElementScoreRespMultiError is an error wrapping multiple
+// validation errors returned by GetSymptomsElementScoreResp.ValidateAll() if
+// the designated constraints aren't met.
+type GetSymptomsElementScoreRespMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetSymptomsElementScoreRespMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetSymptomsElementScoreRespMultiError) AllErrors() []error { return m }
+
+// GetSymptomsElementScoreRespValidationError is the validation error returned
+// by GetSymptomsElementScoreResp.Validate if the designated constraints
+// aren't met.
+type GetSymptomsElementScoreRespValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetSymptomsElementScoreRespValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetSymptomsElementScoreRespValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetSymptomsElementScoreRespValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetSymptomsElementScoreRespValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetSymptomsElementScoreRespValidationError) ErrorName() string {
+	return "GetSymptomsElementScoreRespValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetSymptomsElementScoreRespValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetSymptomsElementScoreResp.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetSymptomsElementScoreRespValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetSymptomsElementScoreRespValidationError{}
+
+// Validate checks the field values on SymptomsElementScore with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SymptomsElementScore) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SymptomsElementScore with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SymptomsElementScoreMultiError, or nil if none found.
+func (m *SymptomsElementScore) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SymptomsElementScore) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for DiseaseName
+
+	// no validation rules for DiseaseCode
+
+	// no validation rules for Mind
+
+	// no validation rules for Heart
+
+	// no validation rules for Lungs
+
+	// no validation rules for Spleen
+
+	// no validation rules for Liver
+
+	// no validation rules for Kidney
+
+	// no validation rules for SmallIntestine
+
+	// no validation rules for LargeIntestine
+
+	// no validation rules for Stomach
+
+	// no validation rules for GallBladder
+
+	// no validation rules for Bladder
+
+	// no validation rules for ChestDiaphragm
+
+	// no validation rules for Skin
+
+	// no validation rules for Meridian
+
+	// no validation rules for Physique
+
+	// no validation rules for Cellular
+
+	// no validation rules for Table
+
+	// no validation rules for Wind
+
+	// no validation rules for Cold
+
+	// no validation rules for Summer
+
+	// no validation rules for Wet
+
+	// no validation rules for Dry
+
+	// no validation rules for Hot
+
+	// no validation rules for DeficiencyOfGas
+
+	// no validation rules for AirStagnation
+
+	// no validation rules for AirDepression
+
+	// no validation rules for GasIsNotSolid
+
+	// no validation rules for BloodDeficiency
+
+	// no validation rules for BloodStasis
+
+	// no validation rules for BloodChill
+
+	// no validation rules for BloodFever
+
+	// no validation rules for Phlegm
+
+	// no validation rules for Losses
+
+	// no validation rules for Loss
+
+	// no validation rules for FoodAccumulation
+
+	// no validation rules for Yang
+
+	// no validation rules for Impotence
+
+	// no validation rules for YinDeficiency
+
+	// no validation rules for YangHyperactivity
+
+	if len(errors) > 0 {
+		return SymptomsElementScoreMultiError(errors)
+	}
+
+	return nil
+}
+
+// SymptomsElementScoreMultiError is an error wrapping multiple validation
+// errors returned by SymptomsElementScore.ValidateAll() if the designated
+// constraints aren't met.
+type SymptomsElementScoreMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SymptomsElementScoreMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SymptomsElementScoreMultiError) AllErrors() []error { return m }
+
+// SymptomsElementScoreValidationError is the validation error returned by
+// SymptomsElementScore.Validate if the designated constraints aren't met.
+type SymptomsElementScoreValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SymptomsElementScoreValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SymptomsElementScoreValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SymptomsElementScoreValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SymptomsElementScoreValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SymptomsElementScoreValidationError) ErrorName() string {
+	return "SymptomsElementScoreValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SymptomsElementScoreValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSymptomsElementScore.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SymptomsElementScoreValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SymptomsElementScoreValidationError{}

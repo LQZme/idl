@@ -17,6 +17,23 @@
   ],
   "paths": {},
   "definitions": {
+    "external_treatment_medical_adviceCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "title": "外治医嘱详情信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
       "properties": {
@@ -117,6 +134,10 @@
           "type": "string",
           "format": "int64",
           "title": "外治项目id"
+        },
+        "code": {
+          "type": "string",
+          "title": "材料编码"
         },
         "name": {
           "type": "string",

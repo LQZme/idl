@@ -277,6 +277,10 @@
         "inpatientNumber": {
           "type": "string",
           "title": "住院号"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
         }
       }
     },
@@ -338,10 +342,12 @@
           "title": "条数"
         },
         "idCardCode": {
-          "type": "string"
+          "type": "string",
+          "title": "身份证"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "姓名"
         }
       }
     },
@@ -480,6 +486,10 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
         }
       }
     },
@@ -610,6 +620,10 @@
         "inpatientNumber": {
           "type": "string",
           "title": "住院号"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
         }
       }
     },

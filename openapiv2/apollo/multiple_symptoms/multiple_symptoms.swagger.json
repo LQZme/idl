@@ -55,6 +55,18 @@
         }
       }
     },
+    "multiple_symptomsGetSymptomsElementScoreResp": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "format": "float"
+          }
+        }
+      }
+    },
     "multiple_symptomsTreeNode": {
       "type": "object",
       "properties": {

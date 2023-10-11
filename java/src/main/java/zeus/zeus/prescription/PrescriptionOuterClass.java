@@ -26,26 +26,25 @@ public final class PrescriptionOuterClass {
       "\n$zeus/prescription/prescription.proto\022\021" +
       "zeus.prescription\032\033google/protobuf/empty" +
       ".proto\032\034google/api/annotations.proto\032&ap" +
-      "ollo/prescription/prescription.proto2\350\004\n" +
-      "\023PrescriptionService\022\235\001\n\030CreateUpdatePre" +
+      "ollo/prescription/prescription.proto2\340\004\n" +
+      "\023PrescriptionService\022\225\001\n\030CreateUpdatePre" +
       "scription\0221.apollo.prescription.Prescrip" +
-      "tionBasicAndDrugInfo\0321.apollo.prescripti" +
-      "on.PrescriptionBasicAndDrugInfo\"\033\202\323\344\223\002\025\"" +
-      "\020/v1/prescription:\001*\022{\n\022DeletePrescripti" +
-      "on\022..apollo.prescription.DeletePrescript" +
-      "ionRequest\032\026.google.protobuf.Empty\"\035\202\323\344\223" +
-      "\002\027*\025/v1/prescription/{id}\022\205\001\n\023CollectPre" +
-      "scription\022/.apollo.prescription.CollectP" +
-      "rescriptionRequest\032\026.google.protobuf.Emp" +
-      "ty\"%\202\323\344\223\002\037\"\032/v1/prescription/collected:\001" +
-      "*\022\253\001\n\030GetCollectedPrescription\0224.apollo." +
-      "prescription.GetCollectedPrescriptionReq" +
-      "uest\0325.apollo.prescription.GetCollectedP" +
-      "rescriptionResponse\"\"\202\323\344\223\002\034\022\032/v1/prescri" +
-      "ption/collectedB`\n\021zeus.prescriptionB\026Pr" +
-      "escriptionOuterClassZ3gitlab.yzygs.com/p" +
-      "hysician/idl/go/zeus/prescriptionb\006proto" +
-      "3"
+      "tionBasicAndDrugInfo\032).apollo.prescripti" +
+      "on.CreateUpdateResponse\"\033\202\323\344\223\002\025\"\020/v1/pre" +
+      "scription:\001*\022{\n\022DeletePrescription\022..apo" +
+      "llo.prescription.DeletePrescriptionReque" +
+      "st\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/" +
+      "prescription/{id}\022\205\001\n\023CollectPrescriptio" +
+      "n\022/.apollo.prescription.CollectPrescript" +
+      "ionRequest\032\026.google.protobuf.Empty\"%\202\323\344\223" +
+      "\002\037\"\032/v1/prescription/collected:\001*\022\253\001\n\030Ge" +
+      "tCollectedPrescription\0224.apollo.prescrip" +
+      "tion.GetCollectedPrescriptionRequest\0325.a" +
+      "pollo.prescription.GetCollectedPrescript" +
+      "ionResponse\"\"\202\323\344\223\002\034\022\032/v1/prescription/co" +
+      "llectedB`\n\021zeus.prescriptionB\026Prescripti" +
+      "onOuterClassZ3gitlab.yzygs.com/physician" +
+      "/idl/go/zeus/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

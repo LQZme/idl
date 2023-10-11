@@ -134,7 +134,7 @@ func local_request_CheckService_QueryDeviceCheckList_0(ctx context.Context, mars
 }
 
 func request_CheckService_CreateClinicCheckRecord_0(ctx context.Context, marshaler runtime.Marshaler, client CheckServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateCheckRecordRequest
+	var protoReq CheckRecord
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -151,7 +151,7 @@ func request_CheckService_CreateClinicCheckRecord_0(ctx context.Context, marshal
 }
 
 func local_request_CheckService_CreateClinicCheckRecord_0(ctx context.Context, marshaler runtime.Marshaler, server CheckServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateCheckRecordRequest
+	var protoReq CheckRecord
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

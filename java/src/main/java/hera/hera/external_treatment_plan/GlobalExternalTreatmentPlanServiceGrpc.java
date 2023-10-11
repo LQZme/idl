@@ -108,6 +108,37 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
     return getCreateUpdateMoxibustionPlanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat> getCreateUpdateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateUpdate",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat.class,
+      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat> getCreateUpdateMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat> getCreateUpdateMethod;
+    if ((getCreateUpdateMethod = GlobalExternalTreatmentPlanServiceGrpc.getCreateUpdateMethod) == null) {
+      synchronized (GlobalExternalTreatmentPlanServiceGrpc.class) {
+        if ((getCreateUpdateMethod = GlobalExternalTreatmentPlanServiceGrpc.getCreateUpdateMethod) == null) {
+          GlobalExternalTreatmentPlanServiceGrpc.getCreateUpdateMethod = getCreateUpdateMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat.getDefaultInstance()))
+              .setSchemaDescriptor(new GlobalExternalTreatmentPlanServiceMethodDescriptorSupplier("CreateUpdate"))
+              .build();
+        }
+      }
+    }
+    return getCreateUpdateMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanRequest,
       apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanResponse> getGetMethod;
 
@@ -312,6 +343,16 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
+     * 创建/更新自定义/30病30症方案
+     * </pre>
+     */
+    public void createUpdate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取方案详情
      * </pre>
      */
@@ -373,6 +414,13 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat,
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat>(
                   this, METHODID_CREATE_UPDATE_MOXIBUSTION_PLAN)))
+          .addMethod(
+            getCreateUpdateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat>(
+                  this, METHODID_CREATE_UPDATE)))
           .addMethod(
             getGetMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -450,6 +498,17 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdateMoxibustionPlanMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新自定义/30病30症方案
+     * </pre>
+     */
+    public void createUpdate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -543,6 +602,16 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
+     * 创建/更新自定义/30病30症方案
+     * </pre>
+     */
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat createUpdate(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateUpdateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 获取方案详情
      * </pre>
      */
@@ -631,6 +700,17 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
+     * 创建/更新自定义/30病30症方案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat> createUpdate(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取方案详情
      * </pre>
      */
@@ -677,10 +757,11 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
   private static final int METHODID_CREATE_UPDATE_MASSAGE_PLAN = 0;
   private static final int METHODID_CREATE_UPDATE_POT_PLAN = 1;
   private static final int METHODID_CREATE_UPDATE_MOXIBUSTION_PLAN = 2;
-  private static final int METHODID_GET = 3;
-  private static final int METHODID_LIST = 4;
-  private static final int METHODID_DELETE_PLAN = 5;
-  private static final int METHODID_CHANGE_STATUS = 6;
+  private static final int METHODID_CREATE_UPDATE = 3;
+  private static final int METHODID_GET = 4;
+  private static final int METHODID_LIST = 5;
+  private static final int METHODID_DELETE_PLAN = 6;
+  private static final int METHODID_CHANGE_STATUS = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -710,6 +791,10 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
         case METHODID_CREATE_UPDATE_MOXIBUSTION_PLAN:
           serviceImpl.createUpdateMoxibustionPlan((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat>) responseObserver);
+          break;
+        case METHODID_CREATE_UPDATE:
+          serviceImpl.createUpdate((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat>) responseObserver);
           break;
         case METHODID_GET:
           serviceImpl.get((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanRequest) request,
@@ -791,6 +876,7 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
               .addMethod(getCreateUpdateMassagePlanMethod())
               .addMethod(getCreateUpdatePotPlanMethod())
               .addMethod(getCreateUpdateMoxibustionPlanMethod())
+              .addMethod(getCreateUpdateMethod())
               .addMethod(getGetMethod())
               .addMethod(getListMethod())
               .addMethod(getDeletePlanMethod())

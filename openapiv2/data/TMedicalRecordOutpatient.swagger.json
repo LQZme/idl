@@ -140,11 +140,10 @@
             "format": "int64"
           },
           {
-            "name": "userId",
+            "name": "patientId",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           }
         ],
         "tags": [
@@ -169,13 +168,12 @@
           "type": "string",
           "title": "科室编号代码"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
+        "patientId": {
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -213,8 +211,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
@@ -357,6 +354,14 @@
         "phone": {
           "type": "string",
           "title": "手机号"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "病历id"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗结构名称"
         }
       }
     },
@@ -395,9 +400,8 @@
           "format": "int64",
           "title": "主键"
         },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
+        "patientId": {
+          "type": "string",
           "title": "患者id"
         },
         "startTime": {
@@ -431,7 +435,7 @@
           "format": "int32",
           "title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
@@ -446,6 +450,14 @@
         "diagnosisEndTime": {
           "type": "string",
           "title": "就诊日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "OutpatientId": {
+          "type": "string",
+          "title": "病历号"
         }
       }
     },
@@ -469,13 +481,12 @@
           "type": "string",
           "title": "科室编号代码"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
+        "patientId": {
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -513,8 +524,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
@@ -665,6 +675,14 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "病历id"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗结构名称"
         }
       }
     },
@@ -688,13 +706,12 @@
           "type": "string",
           "title": "科室编号代码"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
+        "patientId": {
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -732,8 +749,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
@@ -876,6 +892,18 @@
         "phone": {
           "type": "string",
           "title": "手机号"
+        },
+        "outpatientId": {
+          "type": "string",
+          "title": "病历id"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗结构名称"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },

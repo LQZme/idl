@@ -185,13 +185,12 @@
           "format": "int32",
           "title": "处方开立科室id"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
+        "patientId": {
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -302,6 +301,10 @@
         "tmcDecoctionPrescription": {
           "type": "string",
           "title": "中药饮片处方"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -340,7 +343,7 @@
           "format": "int64",
           "title": "主键"
         },
-        "userId": {
+        "patientId": {
           "type": "string",
           "title": "患者id"
         },
@@ -361,6 +364,10 @@
           "type": "integer",
           "format": "int32",
           "title": "条数"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -406,13 +413,12 @@
           "format": "int32",
           "title": "处方开立科室id"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
+        "patientId": {
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -531,6 +537,10 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -576,13 +586,12 @@
           "format": "int32",
           "title": "处方开立科室id"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
-        "userId": {
-          "type": "integer",
-          "format": "int32",
+        "patientId": {
+          "type": "string",
           "title": "患者id"
         },
         "sex": {
@@ -693,6 +702,10 @@
         "tmcDecoctionPrescription": {
           "type": "string",
           "title": "中药饮片处方"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },

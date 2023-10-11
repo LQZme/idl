@@ -29,10 +29,14 @@ type ExternalTreatmentExecutionPlanServiceClient interface {
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*OrderDetail, error)
 	// 获取列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 获取各项目执行情况列表
+	ListExecRecord(ctx context.Context, in *ListExecRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error)
 	// 执行某项目
 	Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
 	PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error)
+	// 获取执行详情
+	GetExecRecord(ctx context.Context, in *GetExecRecordRequest, opts ...grpc.CallOption) (*GetExecRecordResponse, error)
 }
 
 type externalTreatmentExecutionPlanServiceClient struct {
@@ -70,6 +74,15 @@ func (c *externalTreatmentExecutionPlanServiceClient) List(ctx context.Context, 
 	return out, nil
 }
 
+func (c *externalTreatmentExecutionPlanServiceClient) ListExecRecord(ctx context.Context, in *ListExecRecordRequest, opts ...grpc.CallOption) (*ListExecRecordResponse, error) {
+	out := new(ListExecRecordResponse)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/ListExecRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *externalTreatmentExecutionPlanServiceClient) Exec(ctx context.Context, in *ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec", in, out, opts...)
@@ -88,6 +101,15 @@ func (c *externalTreatmentExecutionPlanServiceClient) PrintSituation(ctx context
 	return out, nil
 }
 
+func (c *externalTreatmentExecutionPlanServiceClient) GetExecRecord(ctx context.Context, in *GetExecRecordRequest, opts ...grpc.CallOption) (*GetExecRecordResponse, error) {
+	out := new(GetExecRecordResponse)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/GetExecRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentExecutionPlanServiceServer is the server API for ExternalTreatmentExecutionPlanService service.
 // All implementations must embed UnimplementedExternalTreatmentExecutionPlanServiceServer
 // for forward compatibility
@@ -98,10 +120,14 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 	Get(context.Context, *GetRequest) (*OrderDetail, error)
 	// 获取列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
+	// 获取各项目执行情况列表
+	ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error)
 	// 执行某项目
 	Exec(context.Context, *ExecRequest) (*emptypb.Empty, error)
 	// 获取打印时项目执行情况
 	PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error)
+	// 获取执行详情
+	GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error)
 	mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer()
 }
 
@@ -118,11 +144,17 @@ func (UnimplementedExternalTreatmentExecutionPlanServiceServer) Get(context.Cont
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListExecRecord(context.Context, *ListExecRecordRequest) (*ListExecRecordResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListExecRecord not implemented")
+}
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) Exec(context.Context, *ExecRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Exec not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PrintSituation not implemented")
+}
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetExecRecord not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer() {
 }
@@ -192,6 +224,24 @@ func _ExternalTreatmentExecutionPlanService_List_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentExecutionPlanService_ListExecRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListExecRecordRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).ListExecRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/ListExecRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).ListExecRecord(ctx, req.(*ListExecRecordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _ExternalTreatmentExecutionPlanService_Exec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ExecRequest)
 	if err := dec(in); err != nil {
@@ -228,6 +278,24 @@ func _ExternalTreatmentExecutionPlanService_PrintSituation_Handler(srv interface
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentExecutionPlanService_GetExecRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetExecRecordRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).GetExecRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/GetExecRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).GetExecRecord(ctx, req.(*GetExecRecordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentExecutionPlanService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentExecutionPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -248,12 +316,20 @@ var ExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _ExternalTreatmentExecutionPlanService_List_Handler,
 		},
 		{
+			MethodName: "ListExecRecord",
+			Handler:    _ExternalTreatmentExecutionPlanService_ListExecRecord_Handler,
+		},
+		{
 			MethodName: "Exec",
 			Handler:    _ExternalTreatmentExecutionPlanService_Exec_Handler,
 		},
 		{
 			MethodName: "PrintSituation",
 			Handler:    _ExternalTreatmentExecutionPlanService_PrintSituation_Handler,
+		},
+		{
+			MethodName: "GetExecRecord",
+			Handler:    _ExternalTreatmentExecutionPlanService_GetExecRecord_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

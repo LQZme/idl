@@ -32,14 +32,44 @@ service ExternalTreatmentExecutionPlanService {
   // 执行某项目
   rpc Exec(apollo.external_treatment_execution_plan.ExecRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/external_treatment_execution_plan/project/{project_id}"
+      put: "/v1/external_treatment_execution_plan/record/{id}"
       body: "*"
     };
   };
   // 获取打印时项目执行情况
   rpc PrintSituation(apollo.external_treatment_execution_plan.PrintSituationRequest) returns(apollo.external_treatment_execution_plan.PrintSituationResponse) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_execution_plan/record/{record_id}"
+      get: "/v1/external_treatment_execution_plan/record/{id}"
     };
   };
+  // 获取订单下各项目执行情况列表
+  rpc ListExecRecord(ListOrderExecRecordRequest) returns (apollo.external_treatment_execution_plan.ListExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record"
+    };
+  };
+  // 获取该机构所有已开始的执行列表
+  rpc ListAllExecRecord(ListAllRecordRequest) returns (apollo.external_treatment_execution_plan.ListExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/all_record"
+    };
+  };
+  // 获取执行详情
+  rpc GetExecRecord(apollo.external_treatment_execution_plan.GetExecRecordRequest) returns(apollo.external_treatment_execution_plan.GetExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record/detail/{id}"
+    };
+  };
+}
+
+message ListOrderExecRecordRequest {
+  int64 id = 1; // 订单id
+}
+
+message ListAllRecordRequest {
+  int64 status = 1; // 执行状态，1未开始 2待执行 3执行中 4已完成 5已撤回
+  string mechanism_code = 2; // 机构code
+  string patient_name =3; // 患者姓名
+  string plan_name = 4; // 项目名称
+  int64 mine = 5; // 是否仅看我的，1是 2否
 }

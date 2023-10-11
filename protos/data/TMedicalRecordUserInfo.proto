@@ -107,6 +107,8 @@ message TMedicalRecordUserInfo {
   string createTime = 32;
   //更新时间
   string updateTime = 33;
+  //详细地址
+  string address = 34;
 }
 
 
@@ -184,6 +186,8 @@ message CreateTMedicalRecordUserInfoRequest {
   string outpatientNumber = 29;
   //住院号
   string inpatientNumber = 30;
+  //详细地址
+  string address = 31;
 }
 
 message CreateTMedicalRecordUserInfoResponse {
@@ -255,6 +259,8 @@ message UpdateTMedicalRecordUserInfoRequest {
   string outpatientNumber = 30;
   //住院号
   string inpatientNumber = 31;
+  //详细地址
+  string address = 32;
 }
 
 message UpdateTMedicalRecordUserInfoResponse {
@@ -275,9 +281,9 @@ message QueryTMedicalRecordUserInfoRequest {
   int32 pageNum = 5;
   //条数
   int32 pageSize = 6;
-
+  //身份证
   string idCardCode = 7;
-
+  //姓名
   string name = 8;
 }
 

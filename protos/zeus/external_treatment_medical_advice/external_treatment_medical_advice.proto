@@ -11,7 +11,7 @@ import "apollo/external_treatment_medical_advice/external_treatment_medical_advi
 
 service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
-  rpc CreateUpdate(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) returns(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) {
+  rpc CreateUpdate(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail) returns(apollo.external_treatment_medical_advice.CreateUpdateResponse) {
     option (google.api.http) = {
       post: "/v1/external_treatment_medical_advice"
       body: "*"
