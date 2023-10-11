@@ -563,6 +563,10 @@
           "type": "string",
           "title": "门诊流水号"
         },
+        "medical_record_id": {
+          "type": "string",
+          "title": "病历ID"
+        },
         "patient_id": {
           "type": "string",
           "format": "int64",
@@ -822,6 +826,18 @@
         "create_time": {
           "type": "string",
           "title": "创建时间"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
         }
       },
       "title": "患者表"
