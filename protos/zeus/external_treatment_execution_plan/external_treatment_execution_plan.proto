@@ -49,7 +49,7 @@ service ExternalTreatmentExecutionPlanService {
     };
   };
   // 获取该机构所有已开始的执行列表
-  rpc ListAllExecRecord(ListAllRecordRequest) returns (apollo.external_treatment_execution_plan.ListExecRecordResponse) {
+  rpc ListAllExecRecord(ListAllRecordRequest) returns (ListAllRecordResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/all_record"
     };
@@ -72,4 +72,11 @@ message ListAllRecordRequest {
   string patient_name =3; // 患者姓名
   string plan_name = 4; // 项目名称
   int64 mine = 5; // 是否仅看我的，1是 2否
+  int64 page = 6;
+  int64 page_size = 7;
+}
+
+message ListAllRecordResponse {
+  repeated apollo.external_treatment_execution_plan.ExternalTreatmentOrderExecRecord records = 1; // 执行记录列表
+  int64 total = 2;
 }
