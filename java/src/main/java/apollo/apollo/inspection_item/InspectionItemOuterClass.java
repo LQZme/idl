@@ -3074,30 +3074,35 @@ public final class InspectionItemOuterClass {
     java.lang.String[] descriptorData = {
       "\n,apollo/inspection_item/inspection_item" +
       ".proto\022\026apollo.inspection_item\032\033google/p" +
-      "rotobuf/empty.proto\"\237\001\n\016InspectionItem\022\n" +
-      "\n\002id\030\001 \001(\003\022\014\n\004type\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014" +
-      "\n\004unit\030\004 \001(\t\022\r\n\005price\030\005 \001(\003\022\016\n\006status\030\006 " +
-      "\001(\003\022\016\n\006remark\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t" +
-      "\022\023\n\013update_time\030\t \001(\t\"E\n\014ListResponse\0225\n" +
-      "\005items\030\001 \003(\0132&.apollo.inspection_item.In" +
-      "spectionItem\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(" +
-      "\0032\342\002\n\025InspectionItemService\022F\n\004List\022\026.go" +
-      "ogle.protobuf.Empty\032$.apollo.inspection_" +
-      "item.ListResponse\"\000\022Z\n\006Create\022&.apollo.i" +
-      "nspection_item.InspectionItem\032&.apollo.i" +
-      "nspection_item.InspectionItem\"\000\022Z\n\006Updat" +
-      "e\022&.apollo.inspection_item.InspectionIte" +
-      "m\032&.apollo.inspection_item.InspectionIte" +
-      "m\"\000\022I\n\006Delete\022%.apollo.inspection_item.D" +
-      "eleteRequest\032\026.google.protobuf.Empty\"\000Bl" +
-      "\n\026apollo.inspection_itemB\030InspectionItem" +
-      "OuterClassZ8gitlab.yzygs.com/physician/i" +
-      "dl/go/apollo/inspection_itemb\006proto3"
+      "rotobuf/empty.proto\032\034google/api/annotati" +
+      "ons.proto\"\237\001\n\016InspectionItem\022\n\n\002id\030\001 \001(\003" +
+      "\022\014\n\004type\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004unit\030\004 \001" +
+      "(\t\022\r\n\005price\030\005 \001(\003\022\016\n\006status\030\006 \001(\003\022\016\n\006rem" +
+      "ark\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update" +
+      "_time\030\t \001(\t\"E\n\014ListResponse\0225\n\005items\030\001 \003" +
+      "(\0132&.apollo.inspection_item.InspectionIt" +
+      "em\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0032\331\003\n\025Insp" +
+      "ectionItemService\022a\n\004List\022\026.google.proto" +
+      "buf.Empty\032$.apollo.inspection_item.ListR" +
+      "esponse\"\033\202\323\344\223\002\025\022\023/v1/inspection_item\022x\n\006" +
+      "Create\022&.apollo.inspection_item.Inspecti" +
+      "onItem\032&.apollo.inspection_item.Inspecti" +
+      "onItem\"\036\202\323\344\223\002\030\"\023/v1/inspection_item:\001*\022x" +
+      "\n\006Update\022&.apollo.inspection_item.Inspec" +
+      "tionItem\032&.apollo.inspection_item.Inspec" +
+      "tionItem\"\036\202\323\344\223\002\030\032\023/v1/inspection_item:\001*" +
+      "\022i\n\006Delete\022%.apollo.inspection_item.Dele" +
+      "teRequest\032\026.google.protobuf.Empty\" \202\323\344\223\002" +
+      "\032*\030/v1/inspection_item/{id}Bl\n\026apollo.in" +
+      "spection_itemB\030InspectionItemOuterClassZ" +
+      "8gitlab.yzygs.com/physician/idl/go/apoll" +
+      "o/inspection_itemb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_inspection_item_InspectionItem_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -3117,7 +3122,13 @@ public final class InspectionItemOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_inspection_item_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

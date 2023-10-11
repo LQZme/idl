@@ -15,27 +15,27 @@ public final class MedicineDiagnosisServiceGrpc {
   public static final String SERVICE_NAME = "apollo.medicine_diagnosis.MedicineDiagnosisService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  private static volatile io.grpc.MethodDescriptor<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest,
       apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = com.google.protobuf.Empty.class,
+      requestType = apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest.class,
       responseType = apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  public static io.grpc.MethodDescriptor<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest,
       apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> getListMethod;
+    io.grpc.MethodDescriptor<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest, apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> getListMethod;
     if ((getListMethod = MedicineDiagnosisServiceGrpc.getListMethod) == null) {
       synchronized (MedicineDiagnosisServiceGrpc.class) {
         if ((getListMethod = MedicineDiagnosisServiceGrpc.getListMethod) == null) {
           MedicineDiagnosisServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest, apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicineDiagnosisServiceMethodDescriptorSupplier("List"))
@@ -192,7 +192,7 @@ public final class MedicineDiagnosisServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
@@ -233,7 +233,7 @@ public final class MedicineDiagnosisServiceGrpc {
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                com.google.protobuf.Empty,
+                apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest,
                 apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
@@ -280,7 +280,7 @@ public final class MedicineDiagnosisServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
@@ -339,7 +339,7 @@ public final class MedicineDiagnosisServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse list(com.google.protobuf.Empty request) {
+    public apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse list(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -395,7 +395,7 @@ public final class MedicineDiagnosisServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse> list(
-        com.google.protobuf.Empty request) {
+        apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -457,7 +457,7 @@ public final class MedicineDiagnosisServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_LIST:
-          serviceImpl.list((com.google.protobuf.Empty) request,
+          serviceImpl.list((apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:

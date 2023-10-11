@@ -15,7 +15,126 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/frequency": {
+      "get": {
+        "summary": "获取列表",
+        "operationId": "FrequencyService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/frequencyListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "FrequencyService"
+        ]
+      },
+      "post": {
+        "summary": "创建",
+        "operationId": "FrequencyService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/frequencyFrequency"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/frequencyFrequency"
+            }
+          }
+        ],
+        "tags": [
+          "FrequencyService"
+        ]
+      },
+      "put": {
+        "summary": "更新",
+        "operationId": "FrequencyService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/frequencyFrequency"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/frequencyFrequency"
+            }
+          }
+        ],
+        "tags": [
+          "FrequencyService"
+        ]
+      }
+    },
+    "/v1/frequency/{id}": {
+      "delete": {
+        "summary": "删除",
+        "operationId": "FrequencyService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "FrequencyService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "frequencyFrequency": {
       "type": "object",

@@ -925,6 +925,41 @@
 			}
 		},
 		"/v1/examination_medical_advice": {
+			"delete": {
+				"operationId": "ExaminationMedicalAdviceService_Delete",
+				"parameters": [
+					{
+						"collectionFormat": "multi",
+						"in": "query",
+						"items": {
+							"format": "int64",
+							"type": "string"
+						},
+						"name": "ids",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"ExaminationMedicalAdviceService"
+				]
+			},
 			"post": {
 				"operationId": "ExaminationMedicalAdviceService_CreateUpdate",
 				"parameters": [

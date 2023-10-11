@@ -17,6 +17,41 @@
   ],
   "paths": {
     "/v1/examination_medical_advice": {
+      "delete": {
+        "summary": "删除",
+        "operationId": "ExaminationMedicalAdviceService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "ids",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "int64"
+            },
+            "collectionFormat": "multi"
+          }
+        ],
+        "tags": [
+          "ExaminationMedicalAdviceService"
+        ]
+      },
       "post": {
         "summary": "创建/更新",
         "operationId": "ExaminationMedicalAdviceService_CreateUpdate",
@@ -42,39 +77,6 @@
             "schema": {
               "$ref": "#/definitions/examination_medical_adviceCreateUpdateRequest"
             }
-          }
-        ],
-        "tags": [
-          "ExaminationMedicalAdviceService"
-        ]
-      }
-    },
-    "/v1/examination_medical_advice/{id}": {
-      "delete": {
-        "summary": "删除",
-        "operationId": "ExaminationMedicalAdviceService_Delete",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
           }
         ],
         "tags": [

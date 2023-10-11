@@ -3074,28 +3074,32 @@ public final class FrequencyOuterClass {
     java.lang.String[] descriptorData = {
       "\n apollo/frequency/frequency.proto\022\020apol" +
       "lo.frequency\032\033google/protobuf/empty.prot" +
-      "o\"\247\001\n\tFrequency\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(" +
-      "\t\022\014\n\004name\030\003 \001(\t\022\031\n\021daily_usage_times\030\004 \001" +
-      "(\003\022\014\n\004time\030\005 \001(\t\022\017\n\007lx_type\030\006 \001(\003\022\016\n\006rem" +
-      "ark\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update" +
-      "_time\030\t \001(\t\":\n\014ListResponse\022*\n\005items\030\001 \003" +
-      "(\0132\033.apollo.frequency.Frequency\"\033\n\rDelet" +
-      "eRequest\022\n\n\002id\030\001 \001(\0032\245\002\n\020FrequencyServic" +
-      "e\022@\n\004List\022\026.google.protobuf.Empty\032\036.apol" +
-      "lo.frequency.ListResponse\"\000\022D\n\006Create\022\033." +
-      "apollo.frequency.Frequency\032\033.apollo.freq" +
-      "uency.Frequency\"\000\022D\n\006Update\022\033.apollo.fre" +
-      "quency.Frequency\032\033.apollo.frequency.Freq" +
-      "uency\"\000\022C\n\006Delete\022\037.apollo.frequency.Del" +
-      "eteRequest\032\026.google.protobuf.Empty\"\000B[\n\020" +
-      "apollo.frequencyB\023FrequencyOuterClassZ2g" +
-      "itlab.yzygs.com/physician/idl/go/apollo/" +
-      "frequencyb\006proto3"
+      "o\032\034google/api/annotations.proto\"\247\001\n\tFreq" +
+      "uency\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030" +
+      "\003 \001(\t\022\031\n\021daily_usage_times\030\004 \001(\003\022\014\n\004time" +
+      "\030\005 \001(\t\022\017\n\007lx_type\030\006 \001(\003\022\016\n\006remark\030\007 \001(\t\022" +
+      "\023\n\013create_time\030\010 \001(\t\022\023\n\013update_time\030\t \001(" +
+      "\t\":\n\014ListResponse\022*\n\005items\030\001 \003(\0132\033.apoll" +
+      "o.frequency.Frequency\"\033\n\rDeleteRequest\022\n" +
+      "\n\002id\030\001 \001(\0032\204\003\n\020FrequencyService\022U\n\004List\022" +
+      "\026.google.protobuf.Empty\032\036.apollo.frequen" +
+      "cy.ListResponse\"\025\202\323\344\223\002\017\022\r/v1/frequency\022\\" +
+      "\n\006Create\022\033.apollo.frequency.Frequency\032\033." +
+      "apollo.frequency.Frequency\"\030\202\323\344\223\002\022\"\r/v1/" +
+      "frequency:\001*\022\\\n\006Update\022\033.apollo.frequenc" +
+      "y.Frequency\032\033.apollo.frequency.Frequency" +
+      "\"\030\202\323\344\223\002\022\032\r/v1/frequency:\001*\022]\n\006Delete\022\037.a" +
+      "pollo.frequency.DeleteRequest\032\026.google.p" +
+      "rotobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/frequency/{id" +
+      "}B[\n\020apollo.frequencyB\023FrequencyOuterCla" +
+      "ssZ2gitlab.yzygs.com/physician/idl/go/ap" +
+      "ollo/frequencyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_frequency_Frequency_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -3115,7 +3119,13 @@ public final class FrequencyOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_frequency_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

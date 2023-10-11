@@ -21,7 +21,6 @@ import (
 	"google.golang.org/grpc/metadata"
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/proto"
-	"google.golang.org/protobuf/types/known/emptypb"
 )
 
 // Suppress "imported and not used" errors
@@ -32,15 +31,18 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
+var (
+	filter_MedicineDiagnosisService_List_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_MedicineDiagnosisService_List_0(ctx context.Context, marshaler runtime.Marshaler, client MedicineDiagnosisServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq emptypb.Empty
+	var protoReq ListRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MedicineDiagnosisService_List_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -50,14 +52,13 @@ func request_MedicineDiagnosisService_List_0(ctx context.Context, marshaler runt
 }
 
 func local_request_MedicineDiagnosisService_List_0(ctx context.Context, marshaler runtime.Marshaler, server MedicineDiagnosisServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq emptypb.Empty
+	var protoReq ListRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MedicineDiagnosisService_List_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -138,12 +139,21 @@ func request_MedicineDiagnosisService_Delete_0(ctx context.Context, marshaler ru
 	var protoReq DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := client.Delete(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -155,12 +165,21 @@ func local_request_MedicineDiagnosisService_Delete_0(ctx context.Context, marsha
 	var protoReq DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := server.Delete(ctx, &protoReq)
@@ -174,7 +193,7 @@ func local_request_MedicineDiagnosisService_Delete_0(ctx context.Context, marsha
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterMedicineDiagnosisServiceHandlerFromEndpoint instead.
 func RegisterMedicineDiagnosisServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server MedicineDiagnosisServiceServer) error {
 
-	mux.Handle("POST", pattern_MedicineDiagnosisService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MedicineDiagnosisService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -182,7 +201,7 @@ func RegisterMedicineDiagnosisServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/List", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/List"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/List", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -207,7 +226,7 @@ func RegisterMedicineDiagnosisServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Create", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/Create"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Create", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -224,7 +243,7 @@ func RegisterMedicineDiagnosisServiceHandlerServer(ctx context.Context, mux *run
 
 	})
 
-	mux.Handle("POST", pattern_MedicineDiagnosisService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_MedicineDiagnosisService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -232,7 +251,7 @@ func RegisterMedicineDiagnosisServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Update", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/Update"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Update", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -249,7 +268,7 @@ func RegisterMedicineDiagnosisServiceHandlerServer(ctx context.Context, mux *run
 
 	})
 
-	mux.Handle("POST", pattern_MedicineDiagnosisService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_MedicineDiagnosisService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -257,7 +276,7 @@ func RegisterMedicineDiagnosisServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Delete", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/Delete"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Delete", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -315,13 +334,13 @@ func RegisterMedicineDiagnosisServiceHandler(ctx context.Context, mux *runtime.S
 // "MedicineDiagnosisServiceClient" to call the correct interceptors.
 func RegisterMedicineDiagnosisServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client MedicineDiagnosisServiceClient) error {
 
-	mux.Handle("POST", pattern_MedicineDiagnosisService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MedicineDiagnosisService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/List", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/List"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/List", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -343,7 +362,7 @@ func RegisterMedicineDiagnosisServiceHandlerClient(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Create", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/Create"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Create", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -359,13 +378,13 @@ func RegisterMedicineDiagnosisServiceHandlerClient(ctx context.Context, mux *run
 
 	})
 
-	mux.Handle("POST", pattern_MedicineDiagnosisService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_MedicineDiagnosisService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Update", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/Update"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Update", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -381,13 +400,13 @@ func RegisterMedicineDiagnosisServiceHandlerClient(ctx context.Context, mux *run
 
 	})
 
-	mux.Handle("POST", pattern_MedicineDiagnosisService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_MedicineDiagnosisService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Delete", runtime.WithHTTPPathPattern("/apollo.medicine_diagnosis.MedicineDiagnosisService/Delete"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicine_diagnosis.MedicineDiagnosisService/Delete", runtime.WithHTTPPathPattern("/v1/medicine_diagnosis/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -407,13 +426,13 @@ func RegisterMedicineDiagnosisServiceHandlerClient(ctx context.Context, mux *run
 }
 
 var (
-	pattern_MedicineDiagnosisService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.medicine_diagnosis.MedicineDiagnosisService", "List"}, ""))
+	pattern_MedicineDiagnosisService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "medicine_diagnosis"}, ""))
 
-	pattern_MedicineDiagnosisService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.medicine_diagnosis.MedicineDiagnosisService", "Create"}, ""))
+	pattern_MedicineDiagnosisService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "medicine_diagnosis"}, ""))
 
-	pattern_MedicineDiagnosisService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.medicine_diagnosis.MedicineDiagnosisService", "Update"}, ""))
+	pattern_MedicineDiagnosisService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "medicine_diagnosis"}, ""))
 
-	pattern_MedicineDiagnosisService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.medicine_diagnosis.MedicineDiagnosisService", "Delete"}, ""))
+	pattern_MedicineDiagnosisService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medicine_diagnosis", "id"}, ""))
 )
 
 var (

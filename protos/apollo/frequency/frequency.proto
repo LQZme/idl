@@ -6,16 +6,35 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/frequency";
 option java_package = "apollo.frequency";
 option java_outer_classname = "FrequencyOuterClass";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service FrequencyService {
   // 获取列表
-  rpc List(google.protobuf.Empty) returns(ListResponse) {};
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/frequency"
+    };
+  };
   // 创建
-  rpc Create(Frequency) returns(Frequency) {};
+  rpc Create(Frequency) returns(Frequency) {
+    option (google.api.http) = {
+      post: "/v1/frequency"
+      body: "*"
+    };
+  };
   // 更新
-  rpc Update(Frequency) returns(Frequency) {};
+  rpc Update(Frequency) returns(Frequency) {
+    option (google.api.http) = {
+      put: "/v1/frequency"
+      body: "*"
+    };
+  };
   // 删除
-  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/frequency/{id}"
+    };
+  };
 }
 
 // 频次表

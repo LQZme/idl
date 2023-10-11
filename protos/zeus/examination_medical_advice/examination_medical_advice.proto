@@ -20,7 +20,7 @@ service ExaminationMedicalAdviceService {
   // 删除
   rpc Delete(apollo.examination_medical_advice.DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/examination_medical_advice/{id}"
+      delete: "/v1/examination_medical_advice"
     };
   };
 }

@@ -6,16 +6,35 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/inspection_item";
 option java_package = "apollo.inspection_item";
 option java_outer_classname = "InspectionItemOuterClass";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service InspectionItemService {
   // 获取列表
-  rpc List(google.protobuf.Empty) returns(ListResponse) {};
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/inspection_item"
+    };
+  };
   // 创建
-  rpc Create(InspectionItem) returns(InspectionItem) {};
+  rpc Create(InspectionItem) returns(InspectionItem) {
+    option (google.api.http) = {
+      post: "/v1/inspection_item"
+      body: "*"
+    };
+  };
   // 更新
-  rpc Update(InspectionItem) returns(InspectionItem) {};
+  rpc Update(InspectionItem) returns(InspectionItem) {
+    option (google.api.http) = {
+      put: "/v1/inspection_item"
+      body: "*"
+    };
+  };
   // 删除
-  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/inspection_item/{id}"
+    };
+  };
 }
 
 // 检查项目表
