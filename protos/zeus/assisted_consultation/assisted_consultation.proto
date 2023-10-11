@@ -30,18 +30,9 @@ service AssistedConsultationService {
     };
   };
   // 多诊合参接口
-  rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
+  rpc MultipleDiagnosticMerging(apollo.assisted_consultation.MultipleDiagnosticMergingRequest)returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
     option (google.api.http) = {
       post: "/v1/assisted_consultation/multiple_diagnostic_merging"
     };
   };
 }
-message MultipleDiagnosticMergingRequest {
-  repeated string infrared_symptom_gb_codes = 1;//红外算法证候编码集合
-  map<string, float> inquiry_scores = 2;//问诊算法得分集合
-  string check_id = 3;//检查id 用于日志
-}
-//message MultipleDiagnosticMergingResponse{
-//  repeated string reverse_syndromes = 1;//反推出症候编码集合
-//  map<string, float> inquiry_scores = 2;//问诊算法得分集合
-//}
