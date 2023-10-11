@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package zeus.medicine_diagnosis;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/medicine_diagnosis";
+option java_package = "zeus.medicine_diagnosis";
+option java_outer_classname = "MedicineDiagnosisOuterClass";
+import "google/protobuf/empty.proto";
+import "apollo/medicine_diagnosis/medicine_diagnosis.proto";
+import "google/api/annotations.proto";
+
+
+service MedicineDiagnosisService {
+  // 获取列表
+  rpc List(apollo.medicine_diagnosis.ListRequest) returns(apollo.medicine_diagnosis.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicine_diagnosis"
+    };
+  };
+  // 创建
+  rpc Create(apollo.medicine_diagnosis.MedicineDiagnosis) returns(apollo.medicine_diagnosis.MedicineDiagnosis) {
+    option (google.api.http) = {
+      post: "/v1/medicine_diagnosis"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(apollo.medicine_diagnosis.MedicineDiagnosis) returns(apollo.medicine_diagnosis.MedicineDiagnosis) {
+    option (google.api.http) = {
+      put: "/v1/medicine_diagnosis"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(apollo.medicine_diagnosis.DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/medicine_diagnosis/{id}"
+    };
+  };
+}
