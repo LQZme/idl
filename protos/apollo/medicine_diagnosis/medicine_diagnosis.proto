@@ -25,7 +25,7 @@ message MedicineDiagnosis {
   string shorthand_code = 3; // 速记码
   string name = 4; // 诊断名称
   int64 classification = 5; // 诊断分类 默认为0
-  int64 type = 6; // 诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
+  int64 type = 6; // 诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
   string medical_insurance_code = 7; // 医保诊断码
   string medical_insurance_name = 8; // 医保诊断名称
   int64 status = 9; // 状态 1启用 -1停用
