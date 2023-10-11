@@ -673,25 +673,9 @@
           "type": "string",
           "title": "检查id"
         },
-        "originParam": {
-          "type": "string",
-          "title": "原始请求参数"
-        },
-        "requestParam": {
-          "type": "string",
-          "title": "请求参数"
-        },
         "responseParam": {
-          "type": "string",
+          "$ref": "#/definitions/medicalReceiveTAlgoRecordRequest",
           "title": "响应参数"
-        },
-        "createTime": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "updateTime": {
-          "type": "string",
-          "title": "更新时间"
         }
       }
     },

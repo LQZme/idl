@@ -60,103 +60,30 @@ public final class AlgoRecord {
 
     /**
      * <pre>
-     * 原始请求参数
+     * 响应参数
      * </pre>
      *
-     * <code>string originParam = 4;</code>
-     * @return The originParam.
+     * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
+     * @return Whether the responseParam field is set.
      */
-    java.lang.String getOriginParam();
-    /**
-     * <pre>
-     * 原始请求参数
-     * </pre>
-     *
-     * <code>string originParam = 4;</code>
-     * @return The bytes for originParam.
-     */
-    com.google.protobuf.ByteString
-        getOriginParamBytes();
-
-    /**
-     * <pre>
-     * 请求参数
-     * </pre>
-     *
-     * <code>string requestParam = 5;</code>
-     * @return The requestParam.
-     */
-    java.lang.String getRequestParam();
-    /**
-     * <pre>
-     * 请求参数
-     * </pre>
-     *
-     * <code>string requestParam = 5;</code>
-     * @return The bytes for requestParam.
-     */
-    com.google.protobuf.ByteString
-        getRequestParamBytes();
-
+    boolean hasResponseParam();
     /**
      * <pre>
      * 响应参数
      * </pre>
      *
-     * <code>string responseParam = 6;</code>
+     * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
      * @return The responseParam.
      */
-    java.lang.String getResponseParam();
+    data.medical.AlgoRecord.ReceiveTAlgoRecordRequest getResponseParam();
     /**
      * <pre>
      * 响应参数
      * </pre>
      *
-     * <code>string responseParam = 6;</code>
-     * @return The bytes for responseParam.
+     * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
      */
-    com.google.protobuf.ByteString
-        getResponseParamBytes();
-
-    /**
-     * <pre>
-     * 创建时间
-     * </pre>
-     *
-     * <code>string createTime = 7;</code>
-     * @return The createTime.
-     */
-    java.lang.String getCreateTime();
-    /**
-     * <pre>
-     * 创建时间
-     * </pre>
-     *
-     * <code>string createTime = 7;</code>
-     * @return The bytes for createTime.
-     */
-    com.google.protobuf.ByteString
-        getCreateTimeBytes();
-
-    /**
-     * <pre>
-     * 更新时间
-     * </pre>
-     *
-     * <code>string updateTime = 8;</code>
-     * @return The updateTime.
-     */
-    java.lang.String getUpdateTime();
-    /**
-     * <pre>
-     * 更新时间
-     * </pre>
-     *
-     * <code>string updateTime = 8;</code>
-     * @return The bytes for updateTime.
-     */
-    com.google.protobuf.ByteString
-        getUpdateTimeBytes();
+    data.medical.AlgoRecord.ReceiveTAlgoRecordRequestOrBuilder getResponseParamOrBuilder();
   }
   /**
    * Protobuf type {@code data.medical.TAlgoRecord}
@@ -172,11 +99,6 @@ public final class AlgoRecord {
     }
     private TAlgoRecord() {
       checkId_ = "";
-      originParam_ = "";
-      requestParam_ = "";
-      responseParam_ = "";
-      createTime_ = "";
-      updateTime_ = "";
     }
 
     @java.lang.Override
@@ -276,239 +198,42 @@ public final class AlgoRecord {
       }
     }
 
-    public static final int ORIGINPARAM_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object originParam_ = "";
-    /**
-     * <pre>
-     * 原始请求参数
-     * </pre>
-     *
-     * <code>string originParam = 4;</code>
-     * @return The originParam.
-     */
-    @java.lang.Override
-    public java.lang.String getOriginParam() {
-      java.lang.Object ref = originParam_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        originParam_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 原始请求参数
-     * </pre>
-     *
-     * <code>string originParam = 4;</code>
-     * @return The bytes for originParam.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOriginParamBytes() {
-      java.lang.Object ref = originParam_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        originParam_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int REQUESTPARAM_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object requestParam_ = "";
-    /**
-     * <pre>
-     * 请求参数
-     * </pre>
-     *
-     * <code>string requestParam = 5;</code>
-     * @return The requestParam.
-     */
-    @java.lang.Override
-    public java.lang.String getRequestParam() {
-      java.lang.Object ref = requestParam_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        requestParam_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 请求参数
-     * </pre>
-     *
-     * <code>string requestParam = 5;</code>
-     * @return The bytes for requestParam.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRequestParamBytes() {
-      java.lang.Object ref = requestParam_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        requestParam_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int RESPONSEPARAM_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object responseParam_ = "";
+    public static final int RESPONSEPARAM_FIELD_NUMBER = 4;
+    private data.medical.AlgoRecord.ReceiveTAlgoRecordRequest responseParam_;
     /**
      * <pre>
      * 响应参数
      * </pre>
      *
-     * <code>string responseParam = 6;</code>
+     * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
+     * @return Whether the responseParam field is set.
+     */
+    @java.lang.Override
+    public boolean hasResponseParam() {
+      return responseParam_ != null;
+    }
+    /**
+     * <pre>
+     * 响应参数
+     * </pre>
+     *
+     * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
      * @return The responseParam.
      */
     @java.lang.Override
-    public java.lang.String getResponseParam() {
-      java.lang.Object ref = responseParam_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        responseParam_ = s;
-        return s;
-      }
+    public data.medical.AlgoRecord.ReceiveTAlgoRecordRequest getResponseParam() {
+      return responseParam_ == null ? data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.getDefaultInstance() : responseParam_;
     }
     /**
      * <pre>
      * 响应参数
      * </pre>
      *
-     * <code>string responseParam = 6;</code>
-     * @return The bytes for responseParam.
+     * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getResponseParamBytes() {
-      java.lang.Object ref = responseParam_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        responseParam_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CREATETIME_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object createTime_ = "";
-    /**
-     * <pre>
-     * 创建时间
-     * </pre>
-     *
-     * <code>string createTime = 7;</code>
-     * @return The createTime.
-     */
-    @java.lang.Override
-    public java.lang.String getCreateTime() {
-      java.lang.Object ref = createTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        createTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 创建时间
-     * </pre>
-     *
-     * <code>string createTime = 7;</code>
-     * @return The bytes for createTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCreateTimeBytes() {
-      java.lang.Object ref = createTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        createTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int UPDATETIME_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object updateTime_ = "";
-    /**
-     * <pre>
-     * 更新时间
-     * </pre>
-     *
-     * <code>string updateTime = 8;</code>
-     * @return The updateTime.
-     */
-    @java.lang.Override
-    public java.lang.String getUpdateTime() {
-      java.lang.Object ref = updateTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        updateTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 更新时间
-     * </pre>
-     *
-     * <code>string updateTime = 8;</code>
-     * @return The bytes for updateTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getUpdateTimeBytes() {
-      java.lang.Object ref = updateTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        updateTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public data.medical.AlgoRecord.ReceiveTAlgoRecordRequestOrBuilder getResponseParamOrBuilder() {
+      return responseParam_ == null ? data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.getDefaultInstance() : responseParam_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -534,20 +259,8 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(originParam_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, originParam_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestParam_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, requestParam_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(responseParam_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, responseParam_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, createTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, updateTime_);
+      if (responseParam_ != null) {
+        output.writeMessage(4, getResponseParam());
       }
       getUnknownFields().writeTo(output);
     }
@@ -569,20 +282,9 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(originParam_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, originParam_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestParam_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, requestParam_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(responseParam_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, responseParam_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, createTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, updateTime_);
+      if (responseParam_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getResponseParam());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -605,16 +307,11 @@ public final class AlgoRecord {
           != other.getAlgoId()) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
-      if (!getOriginParam()
-          .equals(other.getOriginParam())) return false;
-      if (!getRequestParam()
-          .equals(other.getRequestParam())) return false;
-      if (!getResponseParam()
-          .equals(other.getResponseParam())) return false;
-      if (!getCreateTime()
-          .equals(other.getCreateTime())) return false;
-      if (!getUpdateTime()
-          .equals(other.getUpdateTime())) return false;
+      if (hasResponseParam() != other.hasResponseParam()) return false;
+      if (hasResponseParam()) {
+        if (!getResponseParam()
+            .equals(other.getResponseParam())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -634,16 +331,10 @@ public final class AlgoRecord {
           getAlgoId());
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
-      hash = (37 * hash) + ORIGINPARAM_FIELD_NUMBER;
-      hash = (53 * hash) + getOriginParam().hashCode();
-      hash = (37 * hash) + REQUESTPARAM_FIELD_NUMBER;
-      hash = (53 * hash) + getRequestParam().hashCode();
-      hash = (37 * hash) + RESPONSEPARAM_FIELD_NUMBER;
-      hash = (53 * hash) + getResponseParam().hashCode();
-      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreateTime().hashCode();
-      hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
-      hash = (53 * hash) + getUpdateTime().hashCode();
+      if (hasResponseParam()) {
+        hash = (37 * hash) + RESPONSEPARAM_FIELD_NUMBER;
+        hash = (53 * hash) + getResponseParam().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -778,11 +469,11 @@ public final class AlgoRecord {
         id_ = 0L;
         algoId_ = 0L;
         checkId_ = "";
-        originParam_ = "";
-        requestParam_ = "";
-        responseParam_ = "";
-        createTime_ = "";
-        updateTime_ = "";
+        responseParam_ = null;
+        if (responseParamBuilder_ != null) {
+          responseParamBuilder_.dispose();
+          responseParamBuilder_ = null;
+        }
         return this;
       }
 
@@ -826,19 +517,9 @@ public final class AlgoRecord {
           result.checkId_ = checkId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.originParam_ = originParam_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.requestParam_ = requestParam_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.responseParam_ = responseParam_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.createTime_ = createTime_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.updateTime_ = updateTime_;
+          result.responseParam_ = responseParamBuilder_ == null
+              ? responseParam_
+              : responseParamBuilder_.build();
         }
       }
 
@@ -897,30 +578,8 @@ public final class AlgoRecord {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getOriginParam().isEmpty()) {
-          originParam_ = other.originParam_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        if (!other.getRequestParam().isEmpty()) {
-          requestParam_ = other.requestParam_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        if (!other.getResponseParam().isEmpty()) {
-          responseParam_ = other.responseParam_;
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        if (!other.getCreateTime().isEmpty()) {
-          createTime_ = other.createTime_;
-          bitField0_ |= 0x00000040;
-          onChanged();
-        }
-        if (!other.getUpdateTime().isEmpty()) {
-          updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000080;
-          onChanged();
+        if (other.hasResponseParam()) {
+          mergeResponseParam(other.getResponseParam());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -964,30 +623,12 @@ public final class AlgoRecord {
                 break;
               } // case 26
               case 34: {
-                originParam_ = input.readStringRequireUtf8();
+                input.readMessage(
+                    getResponseParamFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 42: {
-                requestParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 42
-              case 50: {
-                responseParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 50
-              case 58: {
-                createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 58
-              case 66: {
-                updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1185,209 +826,33 @@ public final class AlgoRecord {
         return this;
       }
 
-      private java.lang.Object originParam_ = "";
-      /**
-       * <pre>
-       * 原始请求参数
-       * </pre>
-       *
-       * <code>string originParam = 4;</code>
-       * @return The originParam.
-       */
-      public java.lang.String getOriginParam() {
-        java.lang.Object ref = originParam_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          originParam_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 原始请求参数
-       * </pre>
-       *
-       * <code>string originParam = 4;</code>
-       * @return The bytes for originParam.
-       */
-      public com.google.protobuf.ByteString
-          getOriginParamBytes() {
-        java.lang.Object ref = originParam_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          originParam_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 原始请求参数
-       * </pre>
-       *
-       * <code>string originParam = 4;</code>
-       * @param value The originParam to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOriginParam(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        originParam_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 原始请求参数
-       * </pre>
-       *
-       * <code>string originParam = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOriginParam() {
-        originParam_ = getDefaultInstance().getOriginParam();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 原始请求参数
-       * </pre>
-       *
-       * <code>string originParam = 4;</code>
-       * @param value The bytes for originParam to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOriginParamBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        originParam_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object requestParam_ = "";
-      /**
-       * <pre>
-       * 请求参数
-       * </pre>
-       *
-       * <code>string requestParam = 5;</code>
-       * @return The requestParam.
-       */
-      public java.lang.String getRequestParam() {
-        java.lang.Object ref = requestParam_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          requestParam_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 请求参数
-       * </pre>
-       *
-       * <code>string requestParam = 5;</code>
-       * @return The bytes for requestParam.
-       */
-      public com.google.protobuf.ByteString
-          getRequestParamBytes() {
-        java.lang.Object ref = requestParam_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          requestParam_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 请求参数
-       * </pre>
-       *
-       * <code>string requestParam = 5;</code>
-       * @param value The requestParam to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRequestParam(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        requestParam_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 请求参数
-       * </pre>
-       *
-       * <code>string requestParam = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRequestParam() {
-        requestParam_ = getDefaultInstance().getRequestParam();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 请求参数
-       * </pre>
-       *
-       * <code>string requestParam = 5;</code>
-       * @param value The bytes for requestParam to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRequestParamBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        requestParam_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object responseParam_ = "";
+      private data.medical.AlgoRecord.ReceiveTAlgoRecordRequest responseParam_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.AlgoRecord.ReceiveTAlgoRecordRequest, data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.Builder, data.medical.AlgoRecord.ReceiveTAlgoRecordRequestOrBuilder> responseParamBuilder_;
       /**
        * <pre>
        * 响应参数
        * </pre>
        *
-       * <code>string responseParam = 6;</code>
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
+       * @return Whether the responseParam field is set.
+       */
+      public boolean hasResponseParam() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 响应参数
+       * </pre>
+       *
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
        * @return The responseParam.
        */
-      public java.lang.String getResponseParam() {
-        java.lang.Object ref = responseParam_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          responseParam_ = s;
-          return s;
+      public data.medical.AlgoRecord.ReceiveTAlgoRecordRequest getResponseParam() {
+        if (responseParamBuilder_ == null) {
+          return responseParam_ == null ? data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.getDefaultInstance() : responseParam_;
         } else {
-          return (java.lang.String) ref;
+          return responseParamBuilder_.getMessage();
         }
       }
       /**
@@ -1395,36 +860,36 @@ public final class AlgoRecord {
        * 响应参数
        * </pre>
        *
-       * <code>string responseParam = 6;</code>
-       * @return The bytes for responseParam.
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
        */
-      public com.google.protobuf.ByteString
-          getResponseParamBytes() {
-        java.lang.Object ref = responseParam_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          responseParam_ = b;
-          return b;
+      public Builder setResponseParam(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest value) {
+        if (responseParamBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          responseParam_ = value;
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          responseParamBuilder_.setMessage(value);
         }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
       }
       /**
        * <pre>
        * 响应参数
        * </pre>
        *
-       * <code>string responseParam = 6;</code>
-       * @param value The responseParam to set.
-       * @return This builder for chaining.
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
        */
       public Builder setResponseParam(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        responseParam_ = value;
-        bitField0_ |= 0x00000020;
+          data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.Builder builderForValue) {
+        if (responseParamBuilder_ == null) {
+          responseParam_ = builderForValue.build();
+        } else {
+          responseParamBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1433,12 +898,38 @@ public final class AlgoRecord {
        * 响应参数
        * </pre>
        *
-       * <code>string responseParam = 6;</code>
-       * @return This builder for chaining.
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
+       */
+      public Builder mergeResponseParam(data.medical.AlgoRecord.ReceiveTAlgoRecordRequest value) {
+        if (responseParamBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            responseParam_ != null &&
+            responseParam_ != data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.getDefaultInstance()) {
+            getResponseParamBuilder().mergeFrom(value);
+          } else {
+            responseParam_ = value;
+          }
+        } else {
+          responseParamBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 响应参数
+       * </pre>
+       *
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
        */
       public Builder clearResponseParam() {
-        responseParam_ = getDefaultInstance().getResponseParam();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000008);
+        responseParam_ = null;
+        if (responseParamBuilder_ != null) {
+          responseParamBuilder_.dispose();
+          responseParamBuilder_ = null;
+        }
         onChanged();
         return this;
       }
@@ -1447,202 +938,47 @@ public final class AlgoRecord {
        * 响应参数
        * </pre>
        *
-       * <code>string responseParam = 6;</code>
-       * @param value The bytes for responseParam to set.
-       * @return This builder for chaining.
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
        */
-      public Builder setResponseParamBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        responseParam_ = value;
-        bitField0_ |= 0x00000020;
+      public data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.Builder getResponseParamBuilder() {
+        bitField0_ |= 0x00000008;
         onChanged();
-        return this;
+        return getResponseParamFieldBuilder().getBuilder();
       }
-
-      private java.lang.Object createTime_ = "";
       /**
        * <pre>
-       * 创建时间
+       * 响应参数
        * </pre>
        *
-       * <code>string createTime = 7;</code>
-       * @return The createTime.
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
        */
-      public java.lang.String getCreateTime() {
-        java.lang.Object ref = createTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          createTime_ = s;
-          return s;
+      public data.medical.AlgoRecord.ReceiveTAlgoRecordRequestOrBuilder getResponseParamOrBuilder() {
+        if (responseParamBuilder_ != null) {
+          return responseParamBuilder_.getMessageOrBuilder();
         } else {
-          return (java.lang.String) ref;
+          return responseParam_ == null ?
+              data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.getDefaultInstance() : responseParam_;
         }
       }
       /**
        * <pre>
-       * 创建时间
+       * 响应参数
        * </pre>
        *
-       * <code>string createTime = 7;</code>
-       * @return The bytes for createTime.
+       * <code>.data.medical.ReceiveTAlgoRecordRequest responseParam = 4;</code>
        */
-      public com.google.protobuf.ByteString
-          getCreateTimeBytes() {
-        java.lang.Object ref = createTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          createTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.AlgoRecord.ReceiveTAlgoRecordRequest, data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.Builder, data.medical.AlgoRecord.ReceiveTAlgoRecordRequestOrBuilder> 
+          getResponseParamFieldBuilder() {
+        if (responseParamBuilder_ == null) {
+          responseParamBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.AlgoRecord.ReceiveTAlgoRecordRequest, data.medical.AlgoRecord.ReceiveTAlgoRecordRequest.Builder, data.medical.AlgoRecord.ReceiveTAlgoRecordRequestOrBuilder>(
+                  getResponseParam(),
+                  getParentForChildren(),
+                  isClean());
+          responseParam_ = null;
         }
-      }
-      /**
-       * <pre>
-       * 创建时间
-       * </pre>
-       *
-       * <code>string createTime = 7;</code>
-       * @param value The createTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreateTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        createTime_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 创建时间
-       * </pre>
-       *
-       * <code>string createTime = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCreateTime() {
-        createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 创建时间
-       * </pre>
-       *
-       * <code>string createTime = 7;</code>
-       * @param value The bytes for createTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreateTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        createTime_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object updateTime_ = "";
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @return The updateTime.
-       */
-      public java.lang.String getUpdateTime() {
-        java.lang.Object ref = updateTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          updateTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @return The bytes for updateTime.
-       */
-      public com.google.protobuf.ByteString
-          getUpdateTimeBytes() {
-        java.lang.Object ref = updateTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          updateTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @param value The updateTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUpdateTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        updateTime_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUpdateTime() {
-        updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @param value The bytes for updateTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUpdateTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        updateTime_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
+        return responseParamBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -25886,97 +25222,96 @@ public final class AlgoRecord {
   static {
     java.lang.String[] descriptorData = {
       "\n\026data/TAlgoRecord.proto\022\014data.medical\032\034" +
-      "google/api/annotations.proto\"\245\001\n\013TAlgoRe" +
-      "cord\022\n\n\002id\030\001 \001(\003\022\017\n\007algo_id\030\002 \001(\003\022\017\n\007che" +
-      "ckId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014reque" +
-      "stParam\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n\n" +
-      "createTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\"=\n\025" +
-      "GetTAlgoRecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023" +
-      "\n\013algoVersion\030\002 \001(\t\"~\n\030CreateTAlgoRecord" +
-      "Request\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(" +
-      "\t\022\023\n\013originParam\030\003 \001(\t\022\024\n\014requestParam\030\004" +
-      " \001(\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031CreateTAl" +
-      "goRecordResponse\022\016\n\006result\030\001 \001(\005\"\262\001\n\030Upd" +
-      "ateTAlgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007alg" +
-      "o_id\030\002 \001(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013originPar" +
-      "am\030\004 \001(\t\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rrespon" +
-      "seParam\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n\nupd" +
-      "ateTime\030\010 \001(\t\"+\n\031UpdateTAlgoRecordRespon" +
-      "se\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoRecordRe" +
-      "quest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021\n\tst" +
-      "artTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNu" +
-      "m\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgoRec" +
-      "ordResponse\022(\n\005items\030\001 \003(\0132\031.data.medica" +
-      "l.TAlgoRecord\",\n\032ReceiveTAlgoRecordRespo" +
-      "nse\022\016\n\006result\030\001 \001(\005\"q\n\031ReceiveTAlgoRecor" +
-      "dRequest\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005m" +
-      "sgId\030\003 \001(\t\022*\n\004data\030\004 \001(\0132\034.data.medical." +
-      "AlgoRecordData\"\213\002\n\016AlgoRecordData\022\022\n\nreq" +
-      "uest_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_" +
-      "version\030\003 \001(\t\022.\n\006result\030\004 \001(\0132\036.data.med" +
-      "ical.AlgoRecordResult\022+\n\nmask_array\030\005 \003(" +
-      "\0132\027.data.medical.MaskArray\022-\n\013point_arra" +
-      "y\030\006 \003(\0132\030.data.medical.PointArray\0221\n\rjin" +
-      "gluo_array\030\007 \003(\0132\032.data.medical.JingluoA" +
-      "rray\"\337\001\n\020AlgoRecordResult\0220\n\014constitutio" +
-      "n\030\001 \003(\0132\032.data.medical.Constitution\022(\n\010s" +
-      "yndrome\030\002 \003(\0132\026.data.medical.Syndrome\022\027\n" +
-      "\017syndrome_status\030\003 \003(\t\022\027\n\017yin_yang_statu" +
-      "s\030\004 \003(\t\022\024\n\014status_score\030\005 \001(\001\022\'\n\010hb_temp" +
-      "s\030\006 \003(\0132\025.data.medical.HbTemps\"<\n\014Consti" +
-      "tution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n" +
-      "\005score\030\003 \001(\001\"q\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017" +
-      "\n\007GB_Code\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022" +
-      ".\n\007content\030\004 \003(\0132\035.data.medical.Syndrome" +
-      "Content\"|\n\017SyndromeContent\022\020\n\010img_type\030\001" +
-      " \001(\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(" +
-      "\0132%.data.medical.SyndromeContentLocation" +
-      "\022\013\n\003res\030\004 \001(\t\"]\n\027SyndromeContentLocation" +
-      "\022\024\n\014region_label\030\001 \001(\t\022\023\n\013region_name\030\002 " +
-      "\001(\t\022\027\n\017region_location\030\003 \003(\t\"@\n\007HbTemps\022" +
-      "\014\n\004name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medic" +
-      "al.HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001" +
-      "(\001\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 " +
-      "\001(\001\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tma" +
-      "sk_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regio" +
-      "ns\030\004 \003(\0132\036.data.medical.MaskArrayRegions" +
-      "\"\202\001\n\020MaskArrayRegions\022\024\n\014label_number\030\001 " +
-      "\001(\003\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003" +
-      "min\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r" +
-      "\n\005ratio\030\007 \001(\001\"N\n\nPointArray\022\020\n\010img_type\030" +
-      "\001 \001(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.Poi" +
-      "ntArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004na" +
-      "me\030\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001" +
-      "\022\016\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status" +
-      "\030\006 \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030" +
-      "\010 \001(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014J" +
-      "ingluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022" +
-      "\026\n\016jingluo_status\030\003 \001(\003\022\031\n\021jingluo_devia" +
-      "tion\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020cir" +
-      "cle_deviation\030\006 \001(\0012\315\006\n\021AlgoRecordServic" +
-      "e\022s\n\016GetTAlgoRecord\022#.data.medical.GetTA" +
-      "lgoRecordRequest\032\031.data.medical.TAlgoRec" +
-      "ord\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200" +
-      "\001\n\021CreateTAlgoRecord\022&.data.medical.Crea" +
-      "teTAlgoRecordRequest\032\'.data.medical.Crea" +
-      "teTAlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/" +
-      "record:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.m" +
-      "edical.UpdateTAlgoRecordRequest\032\'.data.m" +
-      "edical.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024" +
-      "\032\017/v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecor" +
-      "dInfo\022%.data.medical.QueryTAlgoRecordReq" +
-      "uest\032$.data.medical.ListAlgoRecordRespon" +
-      "se\"\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030" +
-      "ReceiveFaceV2TAlgoRecord\022\'.data.medical." +
-      "ReceiveTAlgoRecordRequest\032(.data.medical" +
-      ".ReceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1" +
-      "/algo/record/receive/face/v2:\001*\022\231\001\n\030Rece" +
-      "iveBodyV2TAlgoRecord\022\'.data.medical.Rece" +
-      "iveTAlgoRecordRequest\032(.data.medical.Rec" +
-      "eiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/alg" +
-      "o/record/receive/body/v2:\001*BB\n\014data.medi" +
-      "calB\nAlgoRecordZ&gitlab.yzygs.com/physic" +
-      "ian/idl/go/datab\006proto3"
+      "google/api/annotations.proto\"{\n\013TAlgoRec" +
+      "ord\022\n\n\002id\030\001 \001(\003\022\017\n\007algo_id\030\002 \001(\003\022\017\n\007chec" +
+      "kId\030\003 \001(\t\022>\n\rresponseParam\030\004 \001(\0132\'.data." +
+      "medical.ReceiveTAlgoRecordRequest\"=\n\025Get" +
+      "TAlgoRecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013a" +
+      "lgoVersion\030\002 \001(\t\"~\n\030CreateTAlgoRecordReq" +
+      "uest\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\023" +
+      "\n\013originParam\030\003 \001(\t\022\024\n\014requestParam\030\004 \001(" +
+      "\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031CreateTAlgoR" +
+      "ecordResponse\022\016\n\006result\030\001 \001(\005\"\262\001\n\030Update" +
+      "TAlgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007algo_i" +
+      "d\030\002 \001(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013originParam\030" +
+      "\004 \001(\t\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rresponseP" +
+      "aram\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n\nupdate" +
+      "Time\030\010 \001(\t\"+\n\031UpdateTAlgoRecordResponse\022" +
+      "\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoRecordReque" +
+      "st\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021\n\tstart" +
+      "Time\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005" +
+      " \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgoRecord" +
+      "Response\022(\n\005items\030\001 \003(\0132\031.data.medical.T" +
+      "AlgoRecord\",\n\032ReceiveTAlgoRecordResponse" +
+      "\022\016\n\006result\030\001 \001(\005\"q\n\031ReceiveTAlgoRecordRe" +
+      "quest\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msgI" +
+      "d\030\003 \001(\t\022*\n\004data\030\004 \001(\0132\034.data.medical.Alg" +
+      "oRecordData\"\213\002\n\016AlgoRecordData\022\022\n\nreques" +
+      "t_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_ver" +
+      "sion\030\003 \001(\t\022.\n\006result\030\004 \001(\0132\036.data.medica" +
+      "l.AlgoRecordResult\022+\n\nmask_array\030\005 \003(\0132\027" +
+      ".data.medical.MaskArray\022-\n\013point_array\030\006" +
+      " \003(\0132\030.data.medical.PointArray\0221\n\rjinglu" +
+      "o_array\030\007 \003(\0132\032.data.medical.JingluoArra" +
+      "y\"\337\001\n\020AlgoRecordResult\0220\n\014constitution\030\001" +
+      " \003(\0132\032.data.medical.Constitution\022(\n\010synd" +
+      "rome\030\002 \003(\0132\026.data.medical.Syndrome\022\027\n\017sy" +
+      "ndrome_status\030\003 \003(\t\022\027\n\017yin_yang_status\030\004" +
+      " \003(\t\022\024\n\014status_score\030\005 \001(\001\022\'\n\010hb_temps\030\006" +
+      " \003(\0132\025.data.medical.HbTemps\"<\n\014Constitut" +
+      "ion\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005sc" +
+      "ore\030\003 \001(\001\"q\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017\n\007G" +
+      "B_Code\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\022.\n\007" +
+      "content\030\004 \003(\0132\035.data.medical.SyndromeCon" +
+      "tent\"|\n\017SyndromeContent\022\020\n\010img_type\030\001 \001(" +
+      "\t\022\021\n\tmask_code\030\002 \001(\t\0227\n\010location\030\003 \001(\0132%" +
+      ".data.medical.SyndromeContentLocation\022\013\n" +
+      "\003res\030\004 \001(\t\"]\n\027SyndromeContentLocation\022\024\n" +
+      "\014region_label\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t" +
+      "\022\027\n\017region_location\030\003 \003(\t\"@\n\007HbTemps\022\014\n\004" +
+      "name\030\001 \001(\t\022\'\n\004temp\030\002 \001(\0132\031.data.medical." +
+      "HbTempsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\001\022" +
+      "\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 \001(\001" +
+      "\"s\n\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_" +
+      "code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\022/\n\007regions\030" +
+      "\004 \003(\0132\036.data.medical.MaskArrayRegions\"\202\001" +
+      "\n\020MaskArrayRegions\022\024\n\014label_number\030\001 \001(\003" +
+      "\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003min" +
+      "\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n\005r" +
+      "atio\030\007 \001(\001\"N\n\nPointArray\022\020\n\010img_type\030\001 \001" +
+      "(\t\022.\n\006points\030\002 \003(\0132\036.data.medical.PointA" +
+      "rrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004name\030" +
+      "\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001\022\016\n" +
+      "\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006 " +
+      "\001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010 \001" +
+      "(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014Jing" +
+      "luoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016" +
+      "jingluo_status\030\003 \001(\003\022\031\n\021jingluo_deviatio" +
+      "n\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circle" +
+      "_deviation\030\006 \001(\0012\315\006\n\021AlgoRecordService\022s" +
+      "\n\016GetTAlgoRecord\022#.data.medical.GetTAlgo" +
+      "RecordRequest\032\031.data.medical.TAlgoRecord" +
+      "\"!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001\n\021" +
+      "CreateTAlgoRecord\022&.data.medical.CreateT" +
+      "AlgoRecordRequest\032\'.data.medical.CreateT" +
+      "AlgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/rec" +
+      "ord:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.medi" +
+      "cal.UpdateTAlgoRecordRequest\032\'.data.medi" +
+      "cal.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/" +
+      "v1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordIn" +
+      "fo\022%.data.medical.QueryTAlgoRecordReques" +
+      "t\032$.data.medical.ListAlgoRecordResponse\"" +
+      "\037\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030Rec" +
+      "eiveFaceV2TAlgoRecord\022\'.data.medical.Rec" +
+      "eiveTAlgoRecordRequest\032(.data.medical.Re" +
+      "ceiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/al" +
+      "go/record/receive/face/v2:\001*\022\231\001\n\030Receive" +
+      "BodyV2TAlgoRecord\022\'.data.medical.Receive" +
+      "TAlgoRecordRequest\032(.data.medical.Receiv" +
+      "eTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/r" +
+      "ecord/receive/body/v2:\001*BB\n\014data.medical" +
+      "B\nAlgoRecordZ&gitlab.yzygs.com/physician" +
+      "/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25988,7 +25323,7 @@ public final class AlgoRecord {
     internal_static_data_medical_TAlgoRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TAlgoRecord_descriptor,
-        new java.lang.String[] { "Id", "AlgoId", "CheckId", "OriginParam", "RequestParam", "ResponseParam", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "AlgoId", "CheckId", "ResponseParam", });
     internal_static_data_medical_GetTAlgoRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTAlgoRecordRequest_fieldAccessorTable = new
