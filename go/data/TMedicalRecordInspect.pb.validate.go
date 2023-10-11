@@ -35,6 +35,214 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on InspectSubRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *InspectSubRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InspectSubRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InspectSubRequestMultiError, or nil if none found.
+func (m *InspectSubRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InspectSubRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for RequestId
+
+	if len(errors) > 0 {
+		return InspectSubRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// InspectSubRequestMultiError is an error wrapping multiple validation errors
+// returned by InspectSubRequest.ValidateAll() if the designated constraints
+// aren't met.
+type InspectSubRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InspectSubRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InspectSubRequestMultiError) AllErrors() []error { return m }
+
+// InspectSubRequestValidationError is the validation error returned by
+// InspectSubRequest.Validate if the designated constraints aren't met.
+type InspectSubRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InspectSubRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InspectSubRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InspectSubRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InspectSubRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InspectSubRequestValidationError) ErrorName() string {
+	return "InspectSubRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e InspectSubRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInspectSubRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InspectSubRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InspectSubRequestValidationError{}
+
+// Validate checks the field values on InspectSubResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InspectSubResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InspectSubResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InspectSubResponseMultiError, or nil if none found.
+func (m *InspectSubResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InspectSubResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Data
+
+	if len(errors) > 0 {
+		return InspectSubResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// InspectSubResponseMultiError is an error wrapping multiple validation errors
+// returned by InspectSubResponse.ValidateAll() if the designated constraints
+// aren't met.
+type InspectSubResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InspectSubResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InspectSubResponseMultiError) AllErrors() []error { return m }
+
+// InspectSubResponseValidationError is the validation error returned by
+// InspectSubResponse.Validate if the designated constraints aren't met.
+type InspectSubResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InspectSubResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InspectSubResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InspectSubResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InspectSubResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InspectSubResponseValidationError) ErrorName() string {
+	return "InspectSubResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e InspectSubResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInspectSubResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InspectSubResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InspectSubResponseValidationError{}
+
 // Validate checks the field values on TMedicalRecordInspect with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -69,9 +277,9 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
-	// no validation rules for UserType
+	// no validation rules for PatientType
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
 	// no validation rules for Sex
 
@@ -188,6 +396,16 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime
+
+	// no validation rules for QuantityUnit
+
+	// no validation rules for Remark
+
+	// no validation rules for DiseaseAbstract
+
+	// no validation rules for Objective
+
+	// no validation rules for OutpatientNo
 
 	if len(errors) > 0 {
 		return TMedicalRecordInspectMultiError(errors)
@@ -407,9 +625,9 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
-	// no validation rules for UserType
+	// no validation rules for PatientType
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
 	// no validation rules for Sex
 
@@ -522,6 +740,16 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for NarcotismResult
 
 	// no validation rules for Description
+
+	// no validation rules for QuantityUnit
+
+	// no validation rules for Remark
+
+	// no validation rules for DiseaseAbstract
+
+	// no validation rules for Objective
+
+	// no validation rules for OutpatientNo
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordInspectRequestMultiError(errors)
@@ -747,9 +975,9 @@ func (m *UpdateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
-	// no validation rules for UserType
+	// no validation rules for PatientType
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
 	// no validation rules for Sex
 
@@ -862,6 +1090,16 @@ func (m *UpdateTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for NarcotismResult
 
 	// no validation rules for Description
+
+	// no validation rules for QuantityUnit
+
+	// no validation rules for Remark
+
+	// no validation rules for DiseaseAbstract
+
+	// no validation rules for Objective
+
+	// no validation rules for OutpatientNo
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordInspectRequestMultiError(errors)
@@ -1086,6 +1324,8 @@ func (m *QueryTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for PageNum
 
 	// no validation rules for PageSize
+
+	// no validation rules for OutpatientNo
 
 	if len(errors) > 0 {
 		return QueryTMedicalRecordInspectRequestMultiError(errors)

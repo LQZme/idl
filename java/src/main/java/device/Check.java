@@ -23,7 +23,16 @@ public final class Check {
      *搜索条件 姓名，手机号或就诊号
      * </pre>
      *
-     * <code>string search = 1;</code>
+     * <code>optional string search = 1;</code>
+     * @return Whether the search field is set.
+     */
+    boolean hasSearch();
+    /**
+     * <pre>
+     *搜索条件 姓名，手机号或就诊号
+     * </pre>
+     *
+     * <code>optional string search = 1;</code>
      * @return The search.
      */
     java.lang.String getSearch();
@@ -32,7 +41,7 @@ public final class Check {
      *搜索条件 姓名，手机号或就诊号
      * </pre>
      *
-     * <code>string search = 1;</code>
+     * <code>optional string search = 1;</code>
      * @return The bytes for search.
      */
     com.google.protobuf.ByteString
@@ -43,7 +52,16 @@ public final class Check {
      *检查id
      * </pre>
      *
-     * <code>string checkId = 2;</code>
+     * <code>optional string checkId = 2;</code>
+     * @return Whether the checkId field is set.
+     */
+    boolean hasCheckId();
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>optional string checkId = 2;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
@@ -52,7 +70,7 @@ public final class Check {
      *检查id
      * </pre>
      *
-     * <code>string checkId = 2;</code>
+     * <code>optional string checkId = 2;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
@@ -60,10 +78,38 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *患者id
      * </pre>
      *
-     * <code>int64 checkStatus = 3;</code>
+     * <code>optional int64 patientId = 3;</code>
+     * @return Whether the patientId field is set.
+     */
+    boolean hasPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional int64 patientId = 3;</code>
+     * @return The patientId.
+     */
+    long getPatientId();
+
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 4;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    boolean hasCheckStatus();
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 4;</code>
      * @return The checkStatus.
      */
     long getCheckStatus();
@@ -73,7 +119,16 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 5;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    boolean hasClinicCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 5;</code>
      * @return The clinicCode.
      */
     java.lang.String getClinicCode();
@@ -82,7 +137,7 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 5;</code>
      * @return The bytes for clinicCode.
      */
     com.google.protobuf.ByteString
@@ -93,7 +148,16 @@ public final class Check {
      *检查类别 0.全部  1.红外检查  2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 5;</code>
+     * <code>optional int64 checkType = 6;</code>
+     * @return Whether the checkType field is set.
+     */
+    boolean hasCheckType();
+    /**
+     * <pre>
+     *检查类别 0.全部  1.红外检查  2.舌面检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 6;</code>
      * @return The checkType.
      */
     long getCheckType();
@@ -103,7 +167,16 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 7;</code>
+     * @return Whether the startTime field is set.
+     */
+    boolean hasStartTime();
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 7;</code>
      * @return The startTime.
      */
     java.lang.String getStartTime();
@@ -112,7 +185,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 7;</code>
      * @return The bytes for startTime.
      */
     com.google.protobuf.ByteString
@@ -123,7 +196,16 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 8;</code>
+     * @return Whether the endTime field is set.
+     */
+    boolean hasEndTime();
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 8;</code>
      * @return The endTime.
      */
     java.lang.String getEndTime();
@@ -132,7 +214,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 8;</code>
      * @return The bytes for endTime.
      */
     com.google.protobuf.ByteString
@@ -143,7 +225,7 @@ public final class Check {
      * 当前页
      * </pre>
      *
-     * <code>int32 current = 8;</code>
+     * <code>int32 current = 9;</code>
      * @return The current.
      */
     int getCurrent();
@@ -153,7 +235,7 @@ public final class Check {
      * 每页显示条数
      * </pre>
      *
-     * <code>int32 size = 9;</code>
+     * <code>int32 size = 10;</code>
      * @return The size.
      */
     int getSize();
@@ -202,6 +284,7 @@ public final class Check {
               device.Check.ClinicCheckQueryDtoRequest.class, device.Check.ClinicCheckQueryDtoRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int SEARCH_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object search_ = "";
@@ -210,7 +293,19 @@ public final class Check {
      *搜索条件 姓名，手机号或就诊号
      * </pre>
      *
-     * <code>string search = 1;</code>
+     * <code>optional string search = 1;</code>
+     * @return Whether the search field is set.
+     */
+    @java.lang.Override
+    public boolean hasSearch() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     *搜索条件 姓名，手机号或就诊号
+     * </pre>
+     *
+     * <code>optional string search = 1;</code>
      * @return The search.
      */
     @java.lang.Override
@@ -231,7 +326,7 @@ public final class Check {
      *搜索条件 姓名，手机号或就诊号
      * </pre>
      *
-     * <code>string search = 1;</code>
+     * <code>optional string search = 1;</code>
      * @return The bytes for search.
      */
     @java.lang.Override
@@ -257,7 +352,19 @@ public final class Check {
      *检查id
      * </pre>
      *
-     * <code>string checkId = 2;</code>
+     * <code>optional string checkId = 2;</code>
+     * @return Whether the checkId field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckId() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>optional string checkId = 2;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -278,7 +385,7 @@ public final class Check {
      *检查id
      * </pre>
      *
-     * <code>string checkId = 2;</code>
+     * <code>optional string checkId = 2;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -296,14 +403,53 @@ public final class Check {
       }
     }
 
-    public static final int CHECKSTATUS_FIELD_NUMBER = 3;
+    public static final int PATIENTID_FIELD_NUMBER = 3;
+    private long patientId_ = 0L;
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional int64 patientId = 3;</code>
+     * @return Whether the patientId field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatientId() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional int64 patientId = 3;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public long getPatientId() {
+      return patientId_;
+    }
+
+    public static final int CHECKSTATUS_FIELD_NUMBER = 4;
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
-     * <code>int64 checkStatus = 3;</code>
+     * <code>optional int64 checkStatus = 4;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckStatus() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 4;</code>
      * @return The checkStatus.
      */
     @java.lang.Override
@@ -311,7 +457,7 @@ public final class Check {
       return checkStatus_;
     }
 
-    public static final int CLINICCODE_FIELD_NUMBER = 4;
+    public static final int CLINICCODE_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object clinicCode_ = "";
     /**
@@ -319,7 +465,19 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 5;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicCode() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 5;</code>
      * @return The clinicCode.
      */
     @java.lang.Override
@@ -340,7 +498,7 @@ public final class Check {
      *机构code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 5;</code>
      * @return The bytes for clinicCode.
      */
     @java.lang.Override
@@ -358,14 +516,26 @@ public final class Check {
       }
     }
 
-    public static final int CHECKTYPE_FIELD_NUMBER = 5;
+    public static final int CHECKTYPE_FIELD_NUMBER = 6;
     private long checkType_ = 0L;
     /**
      * <pre>
      *检查类别 0.全部  1.红外检查  2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 5;</code>
+     * <code>optional int64 checkType = 6;</code>
+     * @return Whether the checkType field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckType() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     *检查类别 0.全部  1.红外检查  2.舌面检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 6;</code>
      * @return The checkType.
      */
     @java.lang.Override
@@ -373,7 +543,7 @@ public final class Check {
       return checkType_;
     }
 
-    public static final int STARTTIME_FIELD_NUMBER = 6;
+    public static final int STARTTIME_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object startTime_ = "";
     /**
@@ -381,7 +551,19 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 7;</code>
+     * @return Whether the startTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasStartTime() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 7;</code>
      * @return The startTime.
      */
     @java.lang.Override
@@ -402,7 +584,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 7;</code>
      * @return The bytes for startTime.
      */
     @java.lang.Override
@@ -420,7 +602,7 @@ public final class Check {
       }
     }
 
-    public static final int ENDTIME_FIELD_NUMBER = 7;
+    public static final int ENDTIME_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object endTime_ = "";
     /**
@@ -428,7 +610,19 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 8;</code>
+     * @return Whether the endTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasEndTime() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 8;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -449,7 +643,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 8;</code>
      * @return The bytes for endTime.
      */
     @java.lang.Override
@@ -467,14 +661,14 @@ public final class Check {
       }
     }
 
-    public static final int CURRENT_FIELD_NUMBER = 8;
+    public static final int CURRENT_FIELD_NUMBER = 9;
     private int current_ = 0;
     /**
      * <pre>
      * 当前页
      * </pre>
      *
-     * <code>int32 current = 8;</code>
+     * <code>int32 current = 9;</code>
      * @return The current.
      */
     @java.lang.Override
@@ -482,14 +676,14 @@ public final class Check {
       return current_;
     }
 
-    public static final int SIZE_FIELD_NUMBER = 9;
+    public static final int SIZE_FIELD_NUMBER = 10;
     private int size_ = 0;
     /**
      * <pre>
      * 每页显示条数
      * </pre>
      *
-     * <code>int32 size = 9;</code>
+     * <code>int32 size = 10;</code>
      * @return The size.
      */
     @java.lang.Override
@@ -511,32 +705,35 @@ public final class Check {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(search_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, search_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
       }
-      if (checkStatus_ != 0L) {
-        output.writeInt64(3, checkStatus_);
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeInt64(3, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, clinicCode_);
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeInt64(4, checkStatus_);
       }
-      if (checkType_ != 0L) {
-        output.writeInt64(5, checkType_);
+      if (((bitField0_ & 0x00000010) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, clinicCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, startTime_);
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeInt64(6, checkType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, endTime_);
+      if (((bitField0_ & 0x00000040) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, startTime_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, endTime_);
       }
       if (current_ != 0) {
-        output.writeInt32(8, current_);
+        output.writeInt32(9, current_);
       }
       if (size_ != 0) {
-        output.writeInt32(9, size_);
+        output.writeInt32(10, size_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -547,36 +744,40 @@ public final class Check {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(search_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, search_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
       }
-      if (checkStatus_ != 0L) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, checkStatus_);
+          .computeInt64Size(3, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, clinicCode_);
-      }
-      if (checkType_ != 0L) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, checkType_);
+          .computeInt64Size(4, checkStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, startTime_);
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, clinicCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, endTime_);
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, checkType_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, startTime_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, endTime_);
       }
       if (current_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, current_);
+          .computeInt32Size(9, current_);
       }
       if (size_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, size_);
+          .computeInt32Size(10, size_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -593,20 +794,46 @@ public final class Check {
       }
       device.Check.ClinicCheckQueryDtoRequest other = (device.Check.ClinicCheckQueryDtoRequest) obj;
 
-      if (!getSearch()
-          .equals(other.getSearch())) return false;
-      if (!getCheckId()
-          .equals(other.getCheckId())) return false;
-      if (getCheckStatus()
-          != other.getCheckStatus()) return false;
-      if (!getClinicCode()
-          .equals(other.getClinicCode())) return false;
-      if (getCheckType()
-          != other.getCheckType()) return false;
-      if (!getStartTime()
-          .equals(other.getStartTime())) return false;
-      if (!getEndTime()
-          .equals(other.getEndTime())) return false;
+      if (hasSearch() != other.hasSearch()) return false;
+      if (hasSearch()) {
+        if (!getSearch()
+            .equals(other.getSearch())) return false;
+      }
+      if (hasCheckId() != other.hasCheckId()) return false;
+      if (hasCheckId()) {
+        if (!getCheckId()
+            .equals(other.getCheckId())) return false;
+      }
+      if (hasPatientId() != other.hasPatientId()) return false;
+      if (hasPatientId()) {
+        if (getPatientId()
+            != other.getPatientId()) return false;
+      }
+      if (hasCheckStatus() != other.hasCheckStatus()) return false;
+      if (hasCheckStatus()) {
+        if (getCheckStatus()
+            != other.getCheckStatus()) return false;
+      }
+      if (hasClinicCode() != other.hasClinicCode()) return false;
+      if (hasClinicCode()) {
+        if (!getClinicCode()
+            .equals(other.getClinicCode())) return false;
+      }
+      if (hasCheckType() != other.hasCheckType()) return false;
+      if (hasCheckType()) {
+        if (getCheckType()
+            != other.getCheckType()) return false;
+      }
+      if (hasStartTime() != other.hasStartTime()) return false;
+      if (hasStartTime()) {
+        if (!getStartTime()
+            .equals(other.getStartTime())) return false;
+      }
+      if (hasEndTime() != other.hasEndTime()) return false;
+      if (hasEndTime()) {
+        if (!getEndTime()
+            .equals(other.getEndTime())) return false;
+      }
       if (getCurrent()
           != other.getCurrent()) return false;
       if (getSize()
@@ -622,22 +849,41 @@ public final class Check {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SEARCH_FIELD_NUMBER;
-      hash = (53 * hash) + getSearch().hashCode();
-      hash = (37 * hash) + CHECKID_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckId().hashCode();
-      hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckStatus());
-      hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getClinicCode().hashCode();
-      hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckType());
-      hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartTime().hashCode();
-      hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getEndTime().hashCode();
+      if (hasSearch()) {
+        hash = (37 * hash) + SEARCH_FIELD_NUMBER;
+        hash = (53 * hash) + getSearch().hashCode();
+      }
+      if (hasCheckId()) {
+        hash = (37 * hash) + CHECKID_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckId().hashCode();
+      }
+      if (hasPatientId()) {
+        hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getPatientId());
+      }
+      if (hasCheckStatus()) {
+        hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckStatus());
+      }
+      if (hasClinicCode()) {
+        hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicCode().hashCode();
+      }
+      if (hasCheckType()) {
+        hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckType());
+      }
+      if (hasStartTime()) {
+        hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getStartTime().hashCode();
+      }
+      if (hasEndTime()) {
+        hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getEndTime().hashCode();
+      }
       hash = (37 * hash) + CURRENT_FIELD_NUMBER;
       hash = (53 * hash) + getCurrent();
       hash = (37 * hash) + SIZE_FIELD_NUMBER;
@@ -779,6 +1025,7 @@ public final class Check {
         bitField0_ = 0;
         search_ = "";
         checkId_ = "";
+        patientId_ = 0L;
         checkStatus_ = 0L;
         clinicCode_ = "";
         checkType_ = 0L;
@@ -819,33 +1066,46 @@ public final class Check {
 
       private void buildPartial0(device.Check.ClinicCheckQueryDtoRequest result) {
         int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.search_ = search_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkId_ = checkId_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.checkStatus_ = checkStatus_;
+          result.patientId_ = patientId_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.clinicCode_ = clinicCode_;
+          result.checkStatus_ = checkStatus_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.checkType_ = checkType_;
+          result.clinicCode_ = clinicCode_;
+          to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.startTime_ = startTime_;
+          result.checkType_ = checkType_;
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.endTime_ = endTime_;
+          result.startTime_ = startTime_;
+          to_bitField0_ |= 0x00000040;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.current_ = current_;
+          result.endTime_ = endTime_;
+          to_bitField0_ |= 0x00000080;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.current_ = current_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.size_ = size_;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -892,35 +1152,38 @@ public final class Check {
 
       public Builder mergeFrom(device.Check.ClinicCheckQueryDtoRequest other) {
         if (other == device.Check.ClinicCheckQueryDtoRequest.getDefaultInstance()) return this;
-        if (!other.getSearch().isEmpty()) {
+        if (other.hasSearch()) {
           search_ = other.search_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getCheckId().isEmpty()) {
+        if (other.hasCheckId()) {
           checkId_ = other.checkId_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getCheckStatus() != 0L) {
+        if (other.hasPatientId()) {
+          setPatientId(other.getPatientId());
+        }
+        if (other.hasCheckStatus()) {
           setCheckStatus(other.getCheckStatus());
         }
-        if (!other.getClinicCode().isEmpty()) {
+        if (other.hasClinicCode()) {
           clinicCode_ = other.clinicCode_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (other.getCheckType() != 0L) {
+        if (other.hasCheckType()) {
           setCheckType(other.getCheckType());
         }
-        if (!other.getStartTime().isEmpty()) {
+        if (other.hasStartTime()) {
           startTime_ = other.startTime_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (!other.getEndTime().isEmpty()) {
+        if (other.hasEndTime()) {
           endTime_ = other.endTime_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (other.getCurrent() != 0) {
@@ -966,40 +1229,45 @@ public final class Check {
                 break;
               } // case 18
               case 24: {
-                checkStatus_ = input.readInt64();
+                patientId_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
-              case 34: {
-                clinicCode_ = input.readStringRequireUtf8();
+              case 32: {
+                checkStatus_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
-              case 40: {
-                checkType_ = input.readInt64();
+              } // case 32
+              case 42: {
+                clinicCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
-              case 50: {
-                startTime_ = input.readStringRequireUtf8();
+              } // case 42
+              case 48: {
+                checkType_ = input.readInt64();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
+              } // case 48
               case 58: {
-                endTime_ = input.readStringRequireUtf8();
+                startTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
-              case 64: {
-                current_ = input.readInt32();
+              case 66: {
+                endTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 64
+              } // case 66
               case 72: {
-                size_ = input.readInt32();
+                current_ = input.readInt32();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
+              case 80: {
+                size_ = input.readInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1023,7 +1291,18 @@ public final class Check {
        *搜索条件 姓名，手机号或就诊号
        * </pre>
        *
-       * <code>string search = 1;</code>
+       * <code>optional string search = 1;</code>
+       * @return Whether the search field is set.
+       */
+      public boolean hasSearch() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       *搜索条件 姓名，手机号或就诊号
+       * </pre>
+       *
+       * <code>optional string search = 1;</code>
        * @return The search.
        */
       public java.lang.String getSearch() {
@@ -1043,7 +1322,7 @@ public final class Check {
        *搜索条件 姓名，手机号或就诊号
        * </pre>
        *
-       * <code>string search = 1;</code>
+       * <code>optional string search = 1;</code>
        * @return The bytes for search.
        */
       public com.google.protobuf.ByteString
@@ -1064,7 +1343,7 @@ public final class Check {
        *搜索条件 姓名，手机号或就诊号
        * </pre>
        *
-       * <code>string search = 1;</code>
+       * <code>optional string search = 1;</code>
        * @param value The search to set.
        * @return This builder for chaining.
        */
@@ -1081,7 +1360,7 @@ public final class Check {
        *搜索条件 姓名，手机号或就诊号
        * </pre>
        *
-       * <code>string search = 1;</code>
+       * <code>optional string search = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSearch() {
@@ -1095,7 +1374,7 @@ public final class Check {
        *搜索条件 姓名，手机号或就诊号
        * </pre>
        *
-       * <code>string search = 1;</code>
+       * <code>optional string search = 1;</code>
        * @param value The bytes for search to set.
        * @return This builder for chaining.
        */
@@ -1115,7 +1394,18 @@ public final class Check {
        *检查id
        * </pre>
        *
-       * <code>string checkId = 2;</code>
+       * <code>optional string checkId = 2;</code>
+       * @return Whether the checkId field is set.
+       */
+      public boolean hasCheckId() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>optional string checkId = 2;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -1135,7 +1425,7 @@ public final class Check {
        *检查id
        * </pre>
        *
-       * <code>string checkId = 2;</code>
+       * <code>optional string checkId = 2;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -1156,7 +1446,7 @@ public final class Check {
        *检查id
        * </pre>
        *
-       * <code>string checkId = 2;</code>
+       * <code>optional string checkId = 2;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -1173,7 +1463,7 @@ public final class Check {
        *检查id
        * </pre>
        *
-       * <code>string checkId = 2;</code>
+       * <code>optional string checkId = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
@@ -1187,7 +1477,7 @@ public final class Check {
        *检查id
        * </pre>
        *
-       * <code>string checkId = 2;</code>
+       * <code>optional string checkId = 2;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -1201,13 +1491,81 @@ public final class Check {
         return this;
       }
 
+      private long patientId_ ;
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int64 patientId = 3;</code>
+       * @return Whether the patientId field is set.
+       */
+      @java.lang.Override
+      public boolean hasPatientId() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int64 patientId = 3;</code>
+       * @return The patientId.
+       */
+      @java.lang.Override
+      public long getPatientId() {
+        return patientId_;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int64 patientId = 3;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(long value) {
+
+        patientId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int64 patientId = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        patientId_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 3;</code>
+       * <code>optional int64 checkStatus = 4;</code>
+       * @return Whether the checkStatus field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckStatus() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
+       * <code>optional int64 checkStatus = 4;</code>
        * @return The checkStatus.
        */
       @java.lang.Override
@@ -1216,30 +1574,30 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 3;</code>
+       * <code>optional int64 checkStatus = 4;</code>
        * @param value The checkStatus to set.
        * @return This builder for chaining.
        */
       public Builder setCheckStatus(long value) {
 
         checkStatus_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 3;</code>
+       * <code>optional int64 checkStatus = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckStatus() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         checkStatus_ = 0L;
         onChanged();
         return this;
@@ -1251,7 +1609,18 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 5;</code>
+       * @return Whether the clinicCode field is set.
+       */
+      public boolean hasClinicCode() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 5;</code>
        * @return The clinicCode.
        */
       public java.lang.String getClinicCode() {
@@ -1271,7 +1640,7 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 5;</code>
        * @return The bytes for clinicCode.
        */
       public com.google.protobuf.ByteString
@@ -1292,7 +1661,7 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 5;</code>
        * @param value The clinicCode to set.
        * @return This builder for chaining.
        */
@@ -1300,7 +1669,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         clinicCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1309,12 +1678,12 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearClinicCode() {
         clinicCode_ = getDefaultInstance().getClinicCode();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -1323,7 +1692,7 @@ public final class Check {
        *机构code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 5;</code>
        * @param value The bytes for clinicCode to set.
        * @return This builder for chaining.
        */
@@ -1332,7 +1701,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         clinicCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1343,7 +1712,19 @@ public final class Check {
        *检查类别 0.全部  1.红外检查  2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 5;</code>
+       * <code>optional int64 checkType = 6;</code>
+       * @return Whether the checkType field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckType() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       *检查类别 0.全部  1.红外检查  2.舌面检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 6;</code>
        * @return The checkType.
        */
       @java.lang.Override
@@ -1355,14 +1736,14 @@ public final class Check {
        *检查类别 0.全部  1.红外检查  2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 5;</code>
+       * <code>optional int64 checkType = 6;</code>
        * @param value The checkType to set.
        * @return This builder for chaining.
        */
       public Builder setCheckType(long value) {
 
         checkType_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1371,11 +1752,11 @@ public final class Check {
        *检查类别 0.全部  1.红外检查  2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 5;</code>
+       * <code>optional int64 checkType = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckType() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         checkType_ = 0L;
         onChanged();
         return this;
@@ -1387,7 +1768,18 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 7;</code>
+       * @return Whether the startTime field is set.
+       */
+      public boolean hasStartTime() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 7;</code>
        * @return The startTime.
        */
       public java.lang.String getStartTime() {
@@ -1407,7 +1799,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 7;</code>
        * @return The bytes for startTime.
        */
       public com.google.protobuf.ByteString
@@ -1428,7 +1820,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 7;</code>
        * @param value The startTime to set.
        * @return This builder for chaining.
        */
@@ -1436,7 +1828,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         startTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1445,12 +1837,12 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearStartTime() {
         startTime_ = getDefaultInstance().getStartTime();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -1459,7 +1851,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 7;</code>
        * @param value The bytes for startTime to set.
        * @return This builder for chaining.
        */
@@ -1468,7 +1860,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         startTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1479,7 +1871,18 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 8;</code>
+       * @return Whether the endTime field is set.
+       */
+      public boolean hasEndTime() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 8;</code>
        * @return The endTime.
        */
       public java.lang.String getEndTime() {
@@ -1499,7 +1902,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 8;</code>
        * @return The bytes for endTime.
        */
       public com.google.protobuf.ByteString
@@ -1520,7 +1923,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 8;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -1528,7 +1931,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         endTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1537,12 +1940,12 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
         endTime_ = getDefaultInstance().getEndTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -1551,7 +1954,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 8;</code>
        * @param value The bytes for endTime to set.
        * @return This builder for chaining.
        */
@@ -1560,7 +1963,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         endTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1571,7 +1974,7 @@ public final class Check {
        * 当前页
        * </pre>
        *
-       * <code>int32 current = 8;</code>
+       * <code>int32 current = 9;</code>
        * @return The current.
        */
       @java.lang.Override
@@ -1583,14 +1986,14 @@ public final class Check {
        * 当前页
        * </pre>
        *
-       * <code>int32 current = 8;</code>
+       * <code>int32 current = 9;</code>
        * @param value The current to set.
        * @return This builder for chaining.
        */
       public Builder setCurrent(int value) {
 
         current_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1599,11 +2002,11 @@ public final class Check {
        * 当前页
        * </pre>
        *
-       * <code>int32 current = 8;</code>
+       * <code>int32 current = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurrent() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         current_ = 0;
         onChanged();
         return this;
@@ -1615,7 +2018,7 @@ public final class Check {
        * 每页显示条数
        * </pre>
        *
-       * <code>int32 size = 9;</code>
+       * <code>int32 size = 10;</code>
        * @return The size.
        */
       @java.lang.Override
@@ -1627,14 +2030,14 @@ public final class Check {
        * 每页显示条数
        * </pre>
        *
-       * <code>int32 size = 9;</code>
+       * <code>int32 size = 10;</code>
        * @param value The size to set.
        * @return This builder for chaining.
        */
       public Builder setSize(int value) {
 
         size_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1643,11 +2046,11 @@ public final class Check {
        * 每页显示条数
        * </pre>
        *
-       * <code>int32 size = 9;</code>
+       * <code>int32 size = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSize() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         size_ = 0;
         onChanged();
         return this;
@@ -1745,7 +2148,16 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 2;</code>
+     * <code>optional string username = 2;</code>
+     * @return Whether the username field is set.
+     */
+    boolean hasUsername();
+    /**
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>optional string username = 2;</code>
      * @return The username.
      */
     java.lang.String getUsername();
@@ -1754,7 +2166,7 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 2;</code>
+     * <code>optional string username = 2;</code>
      * @return The bytes for username.
      */
     com.google.protobuf.ByteString
@@ -1765,7 +2177,16 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>optional string phone = 3;</code>
+     * @return Whether the phone field is set.
+     */
+    boolean hasPhone();
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>optional string phone = 3;</code>
      * @return The phone.
      */
     java.lang.String getPhone();
@@ -1774,7 +2195,7 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>optional string phone = 3;</code>
      * @return The bytes for phone.
      */
     com.google.protobuf.ByteString
@@ -1785,17 +2206,35 @@ public final class Check {
      *检查类别 1.红外检查 2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 4;</code>
+     * <code>optional int64 checkType = 4;</code>
+     * @return Whether the checkType field is set.
+     */
+    boolean hasCheckType();
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 4;</code>
      * @return The checkType.
      */
     long getCheckType();
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
-     * <code>int64 checkStatus = 5;</code>
+     * <code>optional int64 checkStatus = 5;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    boolean hasCheckStatus();
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 5;</code>
      * @return The checkStatus.
      */
     long getCheckStatus();
@@ -1805,7 +2244,16 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 6;</code>
+     * @return Whether the startTime field is set.
+     */
+    boolean hasStartTime();
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 6;</code>
      * @return The startTime.
      */
     java.lang.String getStartTime();
@@ -1814,7 +2262,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 6;</code>
      * @return The bytes for startTime.
      */
     com.google.protobuf.ByteString
@@ -1825,7 +2273,16 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 7;</code>
+     * @return Whether the endTime field is set.
+     */
+    boolean hasEndTime();
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 7;</code>
      * @return The endTime.
      */
     java.lang.String getEndTime();
@@ -1834,7 +2291,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 7;</code>
      * @return The bytes for endTime.
      */
     com.google.protobuf.ByteString
@@ -1904,6 +2361,7 @@ public final class Check {
               device.Check.DeviceCheckQueryDtoRequest.class, device.Check.DeviceCheckQueryDtoRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int SN_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sn_ = "";
@@ -1959,7 +2417,19 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 2;</code>
+     * <code>optional string username = 2;</code>
+     * @return Whether the username field is set.
+     */
+    @java.lang.Override
+    public boolean hasUsername() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>optional string username = 2;</code>
      * @return The username.
      */
     @java.lang.Override
@@ -1980,7 +2450,7 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 2;</code>
+     * <code>optional string username = 2;</code>
      * @return The bytes for username.
      */
     @java.lang.Override
@@ -2006,7 +2476,19 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>optional string phone = 3;</code>
+     * @return Whether the phone field is set.
+     */
+    @java.lang.Override
+    public boolean hasPhone() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>optional string phone = 3;</code>
      * @return The phone.
      */
     @java.lang.Override
@@ -2027,7 +2509,7 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 3;</code>
+     * <code>optional string phone = 3;</code>
      * @return The bytes for phone.
      */
     @java.lang.Override
@@ -2052,7 +2534,19 @@ public final class Check {
      *检查类别 1.红外检查 2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 4;</code>
+     * <code>optional int64 checkType = 4;</code>
+     * @return Whether the checkType field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckType() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 4;</code>
      * @return The checkType.
      */
     @java.lang.Override
@@ -2064,10 +2558,22 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
-     * <code>int64 checkStatus = 5;</code>
+     * <code>optional int64 checkStatus = 5;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckStatus() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 5;</code>
      * @return The checkStatus.
      */
     @java.lang.Override
@@ -2083,7 +2589,19 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 6;</code>
+     * @return Whether the startTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasStartTime() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 6;</code>
      * @return The startTime.
      */
     @java.lang.Override
@@ -2104,7 +2622,7 @@ public final class Check {
      *开始时间  2023-09-11 15:33
      * </pre>
      *
-     * <code>string startTime = 6;</code>
+     * <code>optional string startTime = 6;</code>
      * @return The bytes for startTime.
      */
     @java.lang.Override
@@ -2130,7 +2648,19 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 7;</code>
+     * @return Whether the endTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasEndTime() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 7;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -2151,7 +2681,7 @@ public final class Check {
      * 结束时间  2023-09-11 19:33
      * </pre>
      *
-     * <code>string endTime = 7;</code>
+     * <code>optional string endTime = 7;</code>
      * @return The bytes for endTime.
      */
     @java.lang.Override
@@ -2216,22 +2746,22 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sn_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, username_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
       }
-      if (checkType_ != 0L) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeInt64(4, checkType_);
       }
-      if (checkStatus_ != 0L) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         output.writeInt64(5, checkStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, startTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, endTime_);
       }
       if (current_ != 0) {
@@ -2252,24 +2782,24 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sn_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, username_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
       }
-      if (checkType_ != 0L) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, checkType_);
       }
-      if (checkStatus_ != 0L) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, checkStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, startTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, endTime_);
       }
       if (current_ != 0) {
@@ -2297,18 +2827,36 @@ public final class Check {
 
       if (!getSn()
           .equals(other.getSn())) return false;
-      if (!getUsername()
-          .equals(other.getUsername())) return false;
-      if (!getPhone()
-          .equals(other.getPhone())) return false;
-      if (getCheckType()
-          != other.getCheckType()) return false;
-      if (getCheckStatus()
-          != other.getCheckStatus()) return false;
-      if (!getStartTime()
-          .equals(other.getStartTime())) return false;
-      if (!getEndTime()
-          .equals(other.getEndTime())) return false;
+      if (hasUsername() != other.hasUsername()) return false;
+      if (hasUsername()) {
+        if (!getUsername()
+            .equals(other.getUsername())) return false;
+      }
+      if (hasPhone() != other.hasPhone()) return false;
+      if (hasPhone()) {
+        if (!getPhone()
+            .equals(other.getPhone())) return false;
+      }
+      if (hasCheckType() != other.hasCheckType()) return false;
+      if (hasCheckType()) {
+        if (getCheckType()
+            != other.getCheckType()) return false;
+      }
+      if (hasCheckStatus() != other.hasCheckStatus()) return false;
+      if (hasCheckStatus()) {
+        if (getCheckStatus()
+            != other.getCheckStatus()) return false;
+      }
+      if (hasStartTime() != other.hasStartTime()) return false;
+      if (hasStartTime()) {
+        if (!getStartTime()
+            .equals(other.getStartTime())) return false;
+      }
+      if (hasEndTime() != other.hasEndTime()) return false;
+      if (hasEndTime()) {
+        if (!getEndTime()
+            .equals(other.getEndTime())) return false;
+      }
       if (getCurrent()
           != other.getCurrent()) return false;
       if (getSize()
@@ -2326,20 +2874,32 @@ public final class Check {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SN_FIELD_NUMBER;
       hash = (53 * hash) + getSn().hashCode();
-      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getUsername().hashCode();
-      hash = (37 * hash) + PHONE_FIELD_NUMBER;
-      hash = (53 * hash) + getPhone().hashCode();
-      hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckType());
-      hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckStatus());
-      hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartTime().hashCode();
-      hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getEndTime().hashCode();
+      if (hasUsername()) {
+        hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getUsername().hashCode();
+      }
+      if (hasPhone()) {
+        hash = (37 * hash) + PHONE_FIELD_NUMBER;
+        hash = (53 * hash) + getPhone().hashCode();
+      }
+      if (hasCheckType()) {
+        hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckType());
+      }
+      if (hasCheckStatus()) {
+        hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckStatus());
+      }
+      if (hasStartTime()) {
+        hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getStartTime().hashCode();
+      }
+      if (hasEndTime()) {
+        hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getEndTime().hashCode();
+      }
       hash = (37 * hash) + CURRENT_FIELD_NUMBER;
       hash = (53 * hash) + getCurrent();
       hash = (37 * hash) + SIZE_FIELD_NUMBER;
@@ -2524,23 +3084,30 @@ public final class Check {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.sn_ = sn_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.username_ = username_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.phone_ = phone_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.checkType_ = checkType_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.checkStatus_ = checkStatus_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.startTime_ = startTime_;
+          to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.endTime_ = endTime_;
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.current_ = current_;
@@ -2548,6 +3115,7 @@ public final class Check {
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.size_ = size_;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -2599,28 +3167,28 @@ public final class Check {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getUsername().isEmpty()) {
+        if (other.hasUsername()) {
           username_ = other.username_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getPhone().isEmpty()) {
+        if (other.hasPhone()) {
           phone_ = other.phone_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getCheckType() != 0L) {
+        if (other.hasCheckType()) {
           setCheckType(other.getCheckType());
         }
-        if (other.getCheckStatus() != 0L) {
+        if (other.hasCheckStatus()) {
           setCheckStatus(other.getCheckStatus());
         }
-        if (!other.getStartTime().isEmpty()) {
+        if (other.hasStartTime()) {
           startTime_ = other.startTime_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getEndTime().isEmpty()) {
+        if (other.hasEndTime()) {
           endTime_ = other.endTime_;
           bitField0_ |= 0x00000040;
           onChanged();
@@ -2817,7 +3385,18 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 2;</code>
+       * <code>optional string username = 2;</code>
+       * @return Whether the username field is set.
+       */
+      public boolean hasUsername() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *用户名
+       * </pre>
+       *
+       * <code>optional string username = 2;</code>
        * @return The username.
        */
       public java.lang.String getUsername() {
@@ -2837,7 +3416,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 2;</code>
+       * <code>optional string username = 2;</code>
        * @return The bytes for username.
        */
       public com.google.protobuf.ByteString
@@ -2858,7 +3437,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 2;</code>
+       * <code>optional string username = 2;</code>
        * @param value The username to set.
        * @return This builder for chaining.
        */
@@ -2875,7 +3454,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 2;</code>
+       * <code>optional string username = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearUsername() {
@@ -2889,7 +3468,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 2;</code>
+       * <code>optional string username = 2;</code>
        * @param value The bytes for username to set.
        * @return This builder for chaining.
        */
@@ -2909,7 +3488,18 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>optional string phone = 3;</code>
+       * @return Whether the phone field is set.
+       */
+      public boolean hasPhone() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       *电话号
+       * </pre>
+       *
+       * <code>optional string phone = 3;</code>
        * @return The phone.
        */
       public java.lang.String getPhone() {
@@ -2929,7 +3519,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>optional string phone = 3;</code>
        * @return The bytes for phone.
        */
       public com.google.protobuf.ByteString
@@ -2950,7 +3540,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>optional string phone = 3;</code>
        * @param value The phone to set.
        * @return This builder for chaining.
        */
@@ -2967,7 +3557,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>optional string phone = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPhone() {
@@ -2981,7 +3571,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 3;</code>
+       * <code>optional string phone = 3;</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
        */
@@ -3001,7 +3591,19 @@ public final class Check {
        *检查类别 1.红外检查 2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 4;</code>
+       * <code>optional int64 checkType = 4;</code>
+       * @return Whether the checkType field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckType() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 4;</code>
        * @return The checkType.
        */
       @java.lang.Override
@@ -3013,7 +3615,7 @@ public final class Check {
        *检查类别 1.红外检查 2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 4;</code>
+       * <code>optional int64 checkType = 4;</code>
        * @param value The checkType to set.
        * @return This builder for chaining.
        */
@@ -3029,7 +3631,7 @@ public final class Check {
        *检查类别 1.红外检查 2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 4;</code>
+       * <code>optional int64 checkType = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckType() {
@@ -3042,10 +3644,22 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 5;</code>
+       * <code>optional int64 checkStatus = 5;</code>
+       * @return Whether the checkStatus field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckStatus() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
+       * <code>optional int64 checkStatus = 5;</code>
        * @return The checkStatus.
        */
       @java.lang.Override
@@ -3054,10 +3668,10 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 5;</code>
+       * <code>optional int64 checkStatus = 5;</code>
        * @param value The checkStatus to set.
        * @return This builder for chaining.
        */
@@ -3070,10 +3684,10 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 5;</code>
+       * <code>optional int64 checkStatus = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckStatus() {
@@ -3089,7 +3703,18 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 6;</code>
+       * @return Whether the startTime field is set.
+       */
+      public boolean hasStartTime() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 6;</code>
        * @return The startTime.
        */
       public java.lang.String getStartTime() {
@@ -3109,7 +3734,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 6;</code>
        * @return The bytes for startTime.
        */
       public com.google.protobuf.ByteString
@@ -3130,7 +3755,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 6;</code>
        * @param value The startTime to set.
        * @return This builder for chaining.
        */
@@ -3147,7 +3772,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearStartTime() {
@@ -3161,7 +3786,7 @@ public final class Check {
        *开始时间  2023-09-11 15:33
        * </pre>
        *
-       * <code>string startTime = 6;</code>
+       * <code>optional string startTime = 6;</code>
        * @param value The bytes for startTime to set.
        * @return This builder for chaining.
        */
@@ -3181,7 +3806,18 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 7;</code>
+       * @return Whether the endTime field is set.
+       */
+      public boolean hasEndTime() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 7;</code>
        * @return The endTime.
        */
       public java.lang.String getEndTime() {
@@ -3201,7 +3837,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 7;</code>
        * @return The bytes for endTime.
        */
       public com.google.protobuf.ByteString
@@ -3222,7 +3858,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 7;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -3239,7 +3875,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -3253,7 +3889,7 @@ public final class Check {
        * 结束时间  2023-09-11 19:33
        * </pre>
        *
-       * <code>string endTime = 7;</code>
+       * <code>optional string endTime = 7;</code>
        * @param value The bytes for endTime to set.
        * @return This builder for chaining.
        */
@@ -4608,7 +5244,16 @@ public final class Check {
      * 消息id，不能为空
      * </pre>
      *
-     * <code>string msgId = 1;</code>
+     * <code>optional string msgId = 1;</code>
+     * @return Whether the msgId field is set.
+     */
+    boolean hasMsgId();
+    /**
+     * <pre>
+     * 消息id，不能为空
+     * </pre>
+     *
+     * <code>optional string msgId = 1;</code>
      * @return The msgId.
      */
     java.lang.String getMsgId();
@@ -4617,7 +5262,7 @@ public final class Check {
      * 消息id，不能为空
      * </pre>
      *
-     * <code>string msgId = 1;</code>
+     * <code>optional string msgId = 1;</code>
      * @return The bytes for msgId.
      */
     com.google.protobuf.ByteString
@@ -4687,7 +5332,16 @@ public final class Check {
      *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
      * </pre>
      *
-     * <code>string positionType = 6;</code>
+     * <code>optional string positionType = 6;</code>
+     * @return Whether the positionType field is set.
+     */
+    boolean hasPositionType();
+    /**
+     * <pre>
+     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     * </pre>
+     *
+     * <code>optional string positionType = 6;</code>
      * @return The positionType.
      */
     java.lang.String getPositionType();
@@ -4696,7 +5350,7 @@ public final class Check {
      *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
      * </pre>
      *
-     * <code>string positionType = 6;</code>
+     * <code>optional string positionType = 6;</code>
      * @return The bytes for positionType.
      */
     com.google.protobuf.ByteString
@@ -4707,7 +5361,16 @@ public final class Check {
      * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
      * </pre>
      *
-     * <code>string acquisitionTime = 7;</code>
+     * <code>optional string acquisitionTime = 7;</code>
+     * @return Whether the acquisitionTime field is set.
+     */
+    boolean hasAcquisitionTime();
+    /**
+     * <pre>
+     * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
+     * </pre>
+     *
+     * <code>optional string acquisitionTime = 7;</code>
      * @return The acquisitionTime.
      */
     java.lang.String getAcquisitionTime();
@@ -4716,7 +5379,7 @@ public final class Check {
      * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
      * </pre>
      *
-     * <code>string acquisitionTime = 7;</code>
+     * <code>optional string acquisitionTime = 7;</code>
      * @return The bytes for acquisitionTime.
      */
     com.google.protobuf.ByteString
@@ -4852,6 +5515,7 @@ public final class Check {
               device.Check.InfraredDataRequest.class, device.Check.InfraredDataRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int MSGID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object msgId_ = "";
@@ -4860,7 +5524,19 @@ public final class Check {
      * 消息id，不能为空
      * </pre>
      *
-     * <code>string msgId = 1;</code>
+     * <code>optional string msgId = 1;</code>
+     * @return Whether the msgId field is set.
+     */
+    @java.lang.Override
+    public boolean hasMsgId() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 消息id，不能为空
+     * </pre>
+     *
+     * <code>optional string msgId = 1;</code>
      * @return The msgId.
      */
     @java.lang.Override
@@ -4881,7 +5557,7 @@ public final class Check {
      * 消息id，不能为空
      * </pre>
      *
-     * <code>string msgId = 1;</code>
+     * <code>optional string msgId = 1;</code>
      * @return The bytes for msgId.
      */
     @java.lang.Override
@@ -4993,7 +5669,19 @@ public final class Check {
      *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
      * </pre>
      *
-     * <code>string positionType = 6;</code>
+     * <code>optional string positionType = 6;</code>
+     * @return Whether the positionType field is set.
+     */
+    @java.lang.Override
+    public boolean hasPositionType() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     * </pre>
+     *
+     * <code>optional string positionType = 6;</code>
      * @return The positionType.
      */
     @java.lang.Override
@@ -5014,7 +5702,7 @@ public final class Check {
      *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
      * </pre>
      *
-     * <code>string positionType = 6;</code>
+     * <code>optional string positionType = 6;</code>
      * @return The bytes for positionType.
      */
     @java.lang.Override
@@ -5040,7 +5728,19 @@ public final class Check {
      * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
      * </pre>
      *
-     * <code>string acquisitionTime = 7;</code>
+     * <code>optional string acquisitionTime = 7;</code>
+     * @return Whether the acquisitionTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasAcquisitionTime() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
+     * </pre>
+     *
+     * <code>optional string acquisitionTime = 7;</code>
      * @return The acquisitionTime.
      */
     @java.lang.Override
@@ -5061,7 +5761,7 @@ public final class Check {
      * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
      * </pre>
      *
-     * <code>string acquisitionTime = 7;</code>
+     * <code>optional string acquisitionTime = 7;</code>
      * @return The bytes for acquisitionTime.
      */
     @java.lang.Override
@@ -5249,7 +5949,7 @@ public final class Check {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msgId_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, msgId_);
       }
       if (getTemperaturesList().size() > 0) {
@@ -5268,10 +5968,10 @@ public final class Check {
       if (imageHeight_ != 0L) {
         output.writeInt64(5, imageHeight_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, positionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acquisitionTime_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, acquisitionTime_);
       }
       for (int i = 0; i < environParams_.size(); i++) {
@@ -5292,7 +5992,7 @@ public final class Check {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msgId_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, msgId_);
       }
       {
@@ -5321,10 +6021,10 @@ public final class Check {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, imageHeight_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, positionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(acquisitionTime_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, acquisitionTime_);
       }
       for (int i = 0; i < environParams_.size(); i++) {
@@ -5352,8 +6052,11 @@ public final class Check {
       }
       device.Check.InfraredDataRequest other = (device.Check.InfraredDataRequest) obj;
 
-      if (!getMsgId()
-          .equals(other.getMsgId())) return false;
+      if (hasMsgId() != other.hasMsgId()) return false;
+      if (hasMsgId()) {
+        if (!getMsgId()
+            .equals(other.getMsgId())) return false;
+      }
       if (!getTemperaturesList()
           .equals(other.getTemperaturesList())) return false;
       if (getTemperatureCoefficient()
@@ -5362,10 +6065,16 @@ public final class Check {
           != other.getImageWidth()) return false;
       if (getImageHeight()
           != other.getImageHeight()) return false;
-      if (!getPositionType()
-          .equals(other.getPositionType())) return false;
-      if (!getAcquisitionTime()
-          .equals(other.getAcquisitionTime())) return false;
+      if (hasPositionType() != other.hasPositionType()) return false;
+      if (hasPositionType()) {
+        if (!getPositionType()
+            .equals(other.getPositionType())) return false;
+      }
+      if (hasAcquisitionTime() != other.hasAcquisitionTime()) return false;
+      if (hasAcquisitionTime()) {
+        if (!getAcquisitionTime()
+            .equals(other.getAcquisitionTime())) return false;
+      }
       if (!getEnvironParamsList()
           .equals(other.getEnvironParamsList())) return false;
       if (!getSn()
@@ -5383,8 +6092,10 @@ public final class Check {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MSGID_FIELD_NUMBER;
-      hash = (53 * hash) + getMsgId().hashCode();
+      if (hasMsgId()) {
+        hash = (37 * hash) + MSGID_FIELD_NUMBER;
+        hash = (53 * hash) + getMsgId().hashCode();
+      }
       if (getTemperaturesCount() > 0) {
         hash = (37 * hash) + TEMPERATURES_FIELD_NUMBER;
         hash = (53 * hash) + getTemperaturesList().hashCode();
@@ -5398,10 +6109,14 @@ public final class Check {
       hash = (37 * hash) + IMAGEHEIGHT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getImageHeight());
-      hash = (37 * hash) + POSITIONTYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPositionType().hashCode();
-      hash = (37 * hash) + ACQUISITIONTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getAcquisitionTime().hashCode();
+      if (hasPositionType()) {
+        hash = (37 * hash) + POSITIONTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + getPositionType().hashCode();
+      }
+      if (hasAcquisitionTime()) {
+        hash = (37 * hash) + ACQUISITIONTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getAcquisitionTime().hashCode();
+      }
       if (getEnvironParamsCount() > 0) {
         hash = (37 * hash) + ENVIRONPARAMS_FIELD_NUMBER;
         hash = (53 * hash) + getEnvironParamsList().hashCode();
@@ -5612,8 +6327,10 @@ public final class Check {
 
       private void buildPartial0(device.Check.InfraredDataRequest result) {
         int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.msgId_ = msgId_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.temperatureCoefficient_ = temperatureCoefficient_;
@@ -5626,9 +6343,11 @@ public final class Check {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.positionType_ = positionType_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.acquisitionTime_ = acquisitionTime_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.sn_ = sn_;
@@ -5636,6 +6355,7 @@ public final class Check {
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.checkId_ = checkId_;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -5682,7 +6402,7 @@ public final class Check {
 
       public Builder mergeFrom(device.Check.InfraredDataRequest other) {
         if (other == device.Check.InfraredDataRequest.getDefaultInstance()) return this;
-        if (!other.getMsgId().isEmpty()) {
+        if (other.hasMsgId()) {
           msgId_ = other.msgId_;
           bitField0_ |= 0x00000001;
           onChanged();
@@ -5706,12 +6426,12 @@ public final class Check {
         if (other.getImageHeight() != 0L) {
           setImageHeight(other.getImageHeight());
         }
-        if (!other.getPositionType().isEmpty()) {
+        if (other.hasPositionType()) {
           positionType_ = other.positionType_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getAcquisitionTime().isEmpty()) {
+        if (other.hasAcquisitionTime()) {
           acquisitionTime_ = other.acquisitionTime_;
           bitField0_ |= 0x00000040;
           onChanged();
@@ -5870,7 +6590,18 @@ public final class Check {
        * 消息id，不能为空
        * </pre>
        *
-       * <code>string msgId = 1;</code>
+       * <code>optional string msgId = 1;</code>
+       * @return Whether the msgId field is set.
+       */
+      public boolean hasMsgId() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 消息id，不能为空
+       * </pre>
+       *
+       * <code>optional string msgId = 1;</code>
        * @return The msgId.
        */
       public java.lang.String getMsgId() {
@@ -5890,7 +6621,7 @@ public final class Check {
        * 消息id，不能为空
        * </pre>
        *
-       * <code>string msgId = 1;</code>
+       * <code>optional string msgId = 1;</code>
        * @return The bytes for msgId.
        */
       public com.google.protobuf.ByteString
@@ -5911,7 +6642,7 @@ public final class Check {
        * 消息id，不能为空
        * </pre>
        *
-       * <code>string msgId = 1;</code>
+       * <code>optional string msgId = 1;</code>
        * @param value The msgId to set.
        * @return This builder for chaining.
        */
@@ -5928,7 +6659,7 @@ public final class Check {
        * 消息id，不能为空
        * </pre>
        *
-       * <code>string msgId = 1;</code>
+       * <code>optional string msgId = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgId() {
@@ -5942,7 +6673,7 @@ public final class Check {
        * 消息id，不能为空
        * </pre>
        *
-       * <code>string msgId = 1;</code>
+       * <code>optional string msgId = 1;</code>
        * @param value The bytes for msgId to set.
        * @return This builder for chaining.
        */
@@ -6203,7 +6934,18 @@ public final class Check {
        *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
        * </pre>
        *
-       * <code>string positionType = 6;</code>
+       * <code>optional string positionType = 6;</code>
+       * @return Whether the positionType field is set.
+       */
+      public boolean hasPositionType() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+       * </pre>
+       *
+       * <code>optional string positionType = 6;</code>
        * @return The positionType.
        */
       public java.lang.String getPositionType() {
@@ -6223,7 +6965,7 @@ public final class Check {
        *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
        * </pre>
        *
-       * <code>string positionType = 6;</code>
+       * <code>optional string positionType = 6;</code>
        * @return The bytes for positionType.
        */
       public com.google.protobuf.ByteString
@@ -6244,7 +6986,7 @@ public final class Check {
        *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
        * </pre>
        *
-       * <code>string positionType = 6;</code>
+       * <code>optional string positionType = 6;</code>
        * @param value The positionType to set.
        * @return This builder for chaining.
        */
@@ -6261,7 +7003,7 @@ public final class Check {
        *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
        * </pre>
        *
-       * <code>string positionType = 6;</code>
+       * <code>optional string positionType = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPositionType() {
@@ -6275,7 +7017,7 @@ public final class Check {
        *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
        * </pre>
        *
-       * <code>string positionType = 6;</code>
+       * <code>optional string positionType = 6;</code>
        * @param value The bytes for positionType to set.
        * @return This builder for chaining.
        */
@@ -6295,7 +7037,18 @@ public final class Check {
        * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
        * </pre>
        *
-       * <code>string acquisitionTime = 7;</code>
+       * <code>optional string acquisitionTime = 7;</code>
+       * @return Whether the acquisitionTime field is set.
+       */
+      public boolean hasAcquisitionTime() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
+       * </pre>
+       *
+       * <code>optional string acquisitionTime = 7;</code>
        * @return The acquisitionTime.
        */
       public java.lang.String getAcquisitionTime() {
@@ -6315,7 +7068,7 @@ public final class Check {
        * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
        * </pre>
        *
-       * <code>string acquisitionTime = 7;</code>
+       * <code>optional string acquisitionTime = 7;</code>
        * @return The bytes for acquisitionTime.
        */
       public com.google.protobuf.ByteString
@@ -6336,7 +7089,7 @@ public final class Check {
        * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
        * </pre>
        *
-       * <code>string acquisitionTime = 7;</code>
+       * <code>optional string acquisitionTime = 7;</code>
        * @param value The acquisitionTime to set.
        * @return This builder for chaining.
        */
@@ -6353,7 +7106,7 @@ public final class Check {
        * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
        * </pre>
        *
-       * <code>string acquisitionTime = 7;</code>
+       * <code>optional string acquisitionTime = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAcquisitionTime() {
@@ -6367,7 +7120,7 @@ public final class Check {
        * 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
        * </pre>
        *
-       * <code>string acquisitionTime = 7;</code>
+       * <code>optional string acquisitionTime = 7;</code>
        * @param value The bytes for acquisitionTime to set.
        * @return This builder for chaining.
        */
@@ -11402,7 +12155,7 @@ public final class Check {
 
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>int64 gender = 8;</code>
@@ -11462,7 +12215,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 13;</code>
@@ -11868,7 +12621,7 @@ public final class Check {
     private long gender_ = 0L;
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
      * <code>int64 gender = 8;</code>
@@ -11975,7 +12728,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 13;</code>
@@ -13439,7 +14192,7 @@ public final class Check {
       private long gender_ ;
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>int64 gender = 8;</code>
@@ -13451,7 +14204,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>int64 gender = 8;</code>
@@ -13467,7 +14220,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
        * <code>int64 gender = 8;</code>
@@ -13707,7 +14460,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 13;</code>
@@ -13719,7 +14472,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 13;</code>
@@ -13735,7 +14488,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 13;</code>
@@ -14208,31 +14961,31 @@ public final class Check {
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return Whether the request field is set.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return Whether the checkRecord field is set.
      */
-    boolean hasRequest();
+    boolean hasCheckRecord();
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return The request.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return The checkRecord.
      */
-    device.Check.CreateCheckRecordRequest getRequest();
+    device.Check.CheckRecord getCheckRecord();
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
+     * <code>.device.CheckRecord checkRecord = 2;</code>
      */
-    device.Check.CreateCheckRecordRequestOrBuilder getRequestOrBuilder();
+    device.Check.CheckRecordOrBuilder getCheckRecordOrBuilder();
   }
   /**
    * <pre>
-   * 外部his,素问检查创建实体
+   * 设备检查创建实体
    * </pre>
    *
    * Protobuf type {@code device.CreateCheckRecordInsertDtoRequest}
@@ -14317,42 +15070,42 @@ public final class Check {
       }
     }
 
-    public static final int REQUEST_FIELD_NUMBER = 2;
-    private device.Check.CreateCheckRecordRequest request_;
+    public static final int CHECKRECORD_FIELD_NUMBER = 2;
+    private device.Check.CheckRecord checkRecord_;
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return Whether the request field is set.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return Whether the checkRecord field is set.
      */
     @java.lang.Override
-    public boolean hasRequest() {
-      return request_ != null;
+    public boolean hasCheckRecord() {
+      return checkRecord_ != null;
     }
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
-     * @return The request.
+     * <code>.device.CheckRecord checkRecord = 2;</code>
+     * @return The checkRecord.
      */
     @java.lang.Override
-    public device.Check.CreateCheckRecordRequest getRequest() {
-      return request_ == null ? device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+    public device.Check.CheckRecord getCheckRecord() {
+      return checkRecord_ == null ? device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
     }
     /**
      * <pre>
      *创建实体
      * </pre>
      *
-     * <code>.device.CreateCheckRecordRequest request = 2;</code>
+     * <code>.device.CheckRecord checkRecord = 2;</code>
      */
     @java.lang.Override
-    public device.Check.CreateCheckRecordRequestOrBuilder getRequestOrBuilder() {
-      return request_ == null ? device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+    public device.Check.CheckRecordOrBuilder getCheckRecordOrBuilder() {
+      return checkRecord_ == null ? device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -14372,8 +15125,8 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sn_);
       }
-      if (request_ != null) {
-        output.writeMessage(2, getRequest());
+      if (checkRecord_ != null) {
+        output.writeMessage(2, getCheckRecord());
       }
       getUnknownFields().writeTo(output);
     }
@@ -14387,9 +15140,9 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sn_);
       }
-      if (request_ != null) {
+      if (checkRecord_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getRequest());
+          .computeMessageSize(2, getCheckRecord());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14408,10 +15161,10 @@ public final class Check {
 
       if (!getSn()
           .equals(other.getSn())) return false;
-      if (hasRequest() != other.hasRequest()) return false;
-      if (hasRequest()) {
-        if (!getRequest()
-            .equals(other.getRequest())) return false;
+      if (hasCheckRecord() != other.hasCheckRecord()) return false;
+      if (hasCheckRecord()) {
+        if (!getCheckRecord()
+            .equals(other.getCheckRecord())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -14426,9 +15179,9 @@ public final class Check {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SN_FIELD_NUMBER;
       hash = (53 * hash) + getSn().hashCode();
-      if (hasRequest()) {
-        hash = (37 * hash) + REQUEST_FIELD_NUMBER;
-        hash = (53 * hash) + getRequest().hashCode();
+      if (hasCheckRecord()) {
+        hash = (37 * hash) + CHECKRECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckRecord().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -14529,7 +15282,7 @@ public final class Check {
     }
     /**
      * <pre>
-     * 外部his,素问检查创建实体
+     * 设备检查创建实体
      * </pre>
      *
      * Protobuf type {@code device.CreateCheckRecordInsertDtoRequest}
@@ -14566,10 +15319,10 @@ public final class Check {
         super.clear();
         bitField0_ = 0;
         sn_ = "";
-        request_ = null;
-        if (requestBuilder_ != null) {
-          requestBuilder_.dispose();
-          requestBuilder_ = null;
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
         }
         return this;
       }
@@ -14608,9 +15361,9 @@ public final class Check {
           result.sn_ = sn_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.request_ = requestBuilder_ == null
-              ? request_
-              : requestBuilder_.build();
+          result.checkRecord_ = checkRecordBuilder_ == null
+              ? checkRecord_
+              : checkRecordBuilder_.build();
         }
       }
 
@@ -14663,8 +15416,8 @@ public final class Check {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.hasRequest()) {
-          mergeRequest(other.getRequest());
+        if (other.hasCheckRecord()) {
+          mergeCheckRecord(other.getCheckRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -14699,7 +15452,7 @@ public final class Check {
               } // case 10
               case 18: {
                 input.readMessage(
-                    getRequestFieldBuilder().getBuilder(),
+                    getCheckRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
@@ -14813,18 +15566,18 @@ public final class Check {
         return this;
       }
 
-      private device.Check.CreateCheckRecordRequest request_;
+      private device.Check.CheckRecord checkRecord_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          device.Check.CreateCheckRecordRequest, device.Check.CreateCheckRecordRequest.Builder, device.Check.CreateCheckRecordRequestOrBuilder> requestBuilder_;
+          device.Check.CheckRecord, device.Check.CheckRecord.Builder, device.Check.CheckRecordOrBuilder> checkRecordBuilder_;
       /**
        * <pre>
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
-       * @return Whether the request field is set.
+       * <code>.device.CheckRecord checkRecord = 2;</code>
+       * @return Whether the checkRecord field is set.
        */
-      public boolean hasRequest() {
+      public boolean hasCheckRecord() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
@@ -14832,14 +15585,14 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
-       * @return The request.
+       * <code>.device.CheckRecord checkRecord = 2;</code>
+       * @return The checkRecord.
        */
-      public device.Check.CreateCheckRecordRequest getRequest() {
-        if (requestBuilder_ == null) {
-          return request_ == null ? device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+      public device.Check.CheckRecord getCheckRecord() {
+        if (checkRecordBuilder_ == null) {
+          return checkRecord_ == null ? device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
         } else {
-          return requestBuilder_.getMessage();
+          return checkRecordBuilder_.getMessage();
         }
       }
       /**
@@ -14847,16 +15600,16 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder setRequest(device.Check.CreateCheckRecordRequest value) {
-        if (requestBuilder_ == null) {
+      public Builder setCheckRecord(device.Check.CheckRecord value) {
+        if (checkRecordBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          request_ = value;
+          checkRecord_ = value;
         } else {
-          requestBuilder_.setMessage(value);
+          checkRecordBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
@@ -14867,14 +15620,14 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder setRequest(
-          device.Check.CreateCheckRecordRequest.Builder builderForValue) {
-        if (requestBuilder_ == null) {
-          request_ = builderForValue.build();
+      public Builder setCheckRecord(
+          device.Check.CheckRecord.Builder builderForValue) {
+        if (checkRecordBuilder_ == null) {
+          checkRecord_ = builderForValue.build();
         } else {
-          requestBuilder_.setMessage(builderForValue.build());
+          checkRecordBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000002;
         onChanged();
@@ -14885,19 +15638,19 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder mergeRequest(device.Check.CreateCheckRecordRequest value) {
-        if (requestBuilder_ == null) {
+      public Builder mergeCheckRecord(device.Check.CheckRecord value) {
+        if (checkRecordBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
-            request_ != null &&
-            request_ != device.Check.CreateCheckRecordRequest.getDefaultInstance()) {
-            getRequestBuilder().mergeFrom(value);
+            checkRecord_ != null &&
+            checkRecord_ != device.Check.CheckRecord.getDefaultInstance()) {
+            getCheckRecordBuilder().mergeFrom(value);
           } else {
-            request_ = value;
+            checkRecord_ = value;
           }
         } else {
-          requestBuilder_.mergeFrom(value);
+          checkRecordBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
@@ -14908,14 +15661,14 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public Builder clearRequest() {
+      public Builder clearCheckRecord() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        request_ = null;
-        if (requestBuilder_ != null) {
-          requestBuilder_.dispose();
-          requestBuilder_ = null;
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
         }
         onChanged();
         return this;
@@ -14925,26 +15678,26 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public device.Check.CreateCheckRecordRequest.Builder getRequestBuilder() {
+      public device.Check.CheckRecord.Builder getCheckRecordBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
-        return getRequestFieldBuilder().getBuilder();
+        return getCheckRecordFieldBuilder().getBuilder();
       }
       /**
        * <pre>
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
-      public device.Check.CreateCheckRecordRequestOrBuilder getRequestOrBuilder() {
-        if (requestBuilder_ != null) {
-          return requestBuilder_.getMessageOrBuilder();
+      public device.Check.CheckRecordOrBuilder getCheckRecordOrBuilder() {
+        if (checkRecordBuilder_ != null) {
+          return checkRecordBuilder_.getMessageOrBuilder();
         } else {
-          return request_ == null ?
-              device.Check.CreateCheckRecordRequest.getDefaultInstance() : request_;
+          return checkRecord_ == null ?
+              device.Check.CheckRecord.getDefaultInstance() : checkRecord_;
         }
       }
       /**
@@ -14952,20 +15705,20 @@ public final class Check {
        *创建实体
        * </pre>
        *
-       * <code>.device.CreateCheckRecordRequest request = 2;</code>
+       * <code>.device.CheckRecord checkRecord = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          device.Check.CreateCheckRecordRequest, device.Check.CreateCheckRecordRequest.Builder, device.Check.CreateCheckRecordRequestOrBuilder> 
-          getRequestFieldBuilder() {
-        if (requestBuilder_ == null) {
-          requestBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              device.Check.CreateCheckRecordRequest, device.Check.CreateCheckRecordRequest.Builder, device.Check.CreateCheckRecordRequestOrBuilder>(
-                  getRequest(),
+          device.Check.CheckRecord, device.Check.CheckRecord.Builder, device.Check.CheckRecordOrBuilder> 
+          getCheckRecordFieldBuilder() {
+        if (checkRecordBuilder_ == null) {
+          checkRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              device.Check.CheckRecord, device.Check.CheckRecord.Builder, device.Check.CheckRecordOrBuilder>(
+                  getCheckRecord(),
                   getParentForChildren(),
                   isClean());
-          request_ = null;
+          checkRecord_ = null;
         }
-        return requestBuilder_;
+        return checkRecordBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -15031,8 +15784,8 @@ public final class Check {
 
   }
 
-  public interface CreateCheckRecordRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:device.CreateCheckRecordRequest)
+  public interface CheckRecordOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:device.CheckRecord)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -15040,7 +15793,16 @@ public final class Check {
      * id
      * </pre>
      *
-     * <code>int64 id = 1;</code>
+     * <code>optional int64 id = 1;</code>
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
+    /**
+     * <pre>
+     * id
+     * </pre>
+     *
+     * <code>optional int64 id = 1;</code>
      * @return The id.
      */
     long getId();
@@ -15080,7 +15842,16 @@ public final class Check {
      * 检查id
      * </pre>
      *
-     * <code>string checkId = 4;</code>
+     * <code>optional string checkId = 4;</code>
+     * @return Whether the checkId field is set.
+     */
+    boolean hasCheckId();
+    /**
+     * <pre>
+     * 检查id
+     * </pre>
+     *
+     * <code>optional string checkId = 4;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
@@ -15089,7 +15860,7 @@ public final class Check {
      * 检查id
      * </pre>
      *
-     * <code>string checkId = 4;</code>
+     * <code>optional string checkId = 4;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
@@ -15100,7 +15871,16 @@ public final class Check {
      *就诊单号
      * </pre>
      *
-     * <code>string visitNo = 5;</code>
+     * <code>optional string visitNo = 5;</code>
+     * @return Whether the visitNo field is set.
+     */
+    boolean hasVisitNo();
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 5;</code>
      * @return The visitNo.
      */
     java.lang.String getVisitNo();
@@ -15109,7 +15889,7 @@ public final class Check {
      *就诊单号
      * </pre>
      *
-     * <code>string visitNo = 5;</code>
+     * <code>optional string visitNo = 5;</code>
      * @return The bytes for visitNo.
      */
     com.google.protobuf.ByteString
@@ -15120,7 +15900,16 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 6;</code>
+     * <code>optional string username = 6;</code>
+     * @return Whether the username field is set.
+     */
+    boolean hasUsername();
+    /**
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>optional string username = 6;</code>
      * @return The username.
      */
     java.lang.String getUsername();
@@ -15129,7 +15918,7 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 6;</code>
+     * <code>optional string username = 6;</code>
      * @return The bytes for username.
      */
     com.google.protobuf.ByteString
@@ -15140,7 +15929,16 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 7;</code>
+     * <code>optional string phone = 7;</code>
+     * @return Whether the phone field is set.
+     */
+    boolean hasPhone();
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>optional string phone = 7;</code>
      * @return The phone.
      */
     java.lang.String getPhone();
@@ -15149,7 +15947,7 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 7;</code>
+     * <code>optional string phone = 7;</code>
      * @return The bytes for phone.
      */
     com.google.protobuf.ByteString
@@ -15157,10 +15955,19 @@ public final class Check {
 
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
-     * <code>int64 gender = 8;</code>
+     * <code>optional int64 gender = 8;</code>
+     * @return Whether the gender field is set.
+     */
+    boolean hasGender();
+    /**
+     * <pre>
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+     * </pre>
+     *
+     * <code>optional int64 gender = 8;</code>
      * @return The gender.
      */
     long getGender();
@@ -15170,7 +15977,16 @@ public final class Check {
      *年龄
      * </pre>
      *
-     * <code>int64 age = 9;</code>
+     * <code>optional int64 age = 9;</code>
+     * @return Whether the age field is set.
+     */
+    boolean hasAge();
+    /**
+     * <pre>
+     *年龄
+     * </pre>
+     *
+     * <code>optional int64 age = 9;</code>
      * @return The age.
      */
     long getAge();
@@ -15180,7 +15996,16 @@ public final class Check {
      *检查类别 1.红外检查 2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 10;</code>
+     * <code>optional int64 checkType = 10;</code>
+     * @return Whether the checkType field is set.
+     */
+    boolean hasCheckType();
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 10;</code>
      * @return The checkType.
      */
     long getCheckType();
@@ -15190,149 +16015,84 @@ public final class Check {
      *检查项目 1.全身红外检查 2.头面红外检查
      * </pre>
      *
-     * <code>int64 project = 11;</code>
+     * <code>optional int64 project = 11;</code>
+     * @return Whether the project field is set.
+     */
+    boolean hasProject();
+    /**
+     * <pre>
+     *检查项目 1.全身红外检查 2.头面红外检查
+     * </pre>
+     *
+     * <code>optional int64 project = 11;</code>
      * @return The project.
      */
     long getProject();
 
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
-     * <code>int64 checkStatus = 12;</code>
+     * <code>optional int64 checkStatus = 12;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    boolean hasCheckStatus();
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 12;</code>
      * @return The checkStatus.
      */
     long getCheckStatus();
-
-    /**
-     * <pre>
-     *申请时间
-     * </pre>
-     *
-     * <code>string applicationTime = 13;</code>
-     * @return The applicationTime.
-     */
-    java.lang.String getApplicationTime();
-    /**
-     * <pre>
-     *申请时间
-     * </pre>
-     *
-     * <code>string applicationTime = 13;</code>
-     * @return The bytes for applicationTime.
-     */
-    com.google.protobuf.ByteString
-        getApplicationTimeBytes();
-
-    /**
-     * <pre>
-     *检查时间
-     * </pre>
-     *
-     * <code>string checkTime = 14;</code>
-     * @return The checkTime.
-     */
-    java.lang.String getCheckTime();
-    /**
-     * <pre>
-     *检查时间
-     * </pre>
-     *
-     * <code>string checkTime = 14;</code>
-     * @return The bytes for checkTime.
-     */
-    com.google.protobuf.ByteString
-        getCheckTimeBytes();
-
-    /**
-     * <pre>
-     *创建时间
-     * </pre>
-     *
-     * <code>string createTime = 15;</code>
-     * @return The createTime.
-     */
-    java.lang.String getCreateTime();
-    /**
-     * <pre>
-     *创建时间
-     * </pre>
-     *
-     * <code>string createTime = 15;</code>
-     * @return The bytes for createTime.
-     */
-    com.google.protobuf.ByteString
-        getCreateTimeBytes();
-
-    /**
-     * <pre>
-     *修改时间
-     * </pre>
-     *
-     * <code>string updateTime = 16;</code>
-     * @return The updateTime.
-     */
-    java.lang.String getUpdateTime();
-    /**
-     * <pre>
-     *修改时间
-     * </pre>
-     *
-     * <code>string updateTime = 16;</code>
-     * @return The bytes for updateTime.
-     */
-    com.google.protobuf.ByteString
-        getUpdateTimeBytes();
   }
   /**
    * <pre>
    * 外部his,素问检查创建实体
    * </pre>
    *
-   * Protobuf type {@code device.CreateCheckRecordRequest}
+   * Protobuf type {@code device.CheckRecord}
    */
-  public static final class CreateCheckRecordRequest extends
+  public static final class CheckRecord extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:device.CreateCheckRecordRequest)
-      CreateCheckRecordRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:device.CheckRecord)
+      CheckRecordOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use CreateCheckRecordRequest.newBuilder() to construct.
-    private CreateCheckRecordRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use CheckRecord.newBuilder() to construct.
+    private CheckRecord(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private CreateCheckRecordRequest() {
+    private CheckRecord() {
       clinicCode_ = "";
       checkId_ = "";
       visitNo_ = "";
       username_ = "";
       phone_ = "";
-      applicationTime_ = "";
-      checkTime_ = "";
-      createTime_ = "";
-      updateTime_ = "";
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new CreateCheckRecordRequest();
+      return new CheckRecord();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return device.Check.internal_static_device_CreateCheckRecordRequest_descriptor;
+      return device.Check.internal_static_device_CheckRecord_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return device.Check.internal_static_device_CreateCheckRecordRequest_fieldAccessorTable
+      return device.Check.internal_static_device_CheckRecord_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              device.Check.CreateCheckRecordRequest.class, device.Check.CreateCheckRecordRequest.Builder.class);
+              device.Check.CheckRecord.class, device.Check.CheckRecord.Builder.class);
     }
 
+    private int bitField0_;
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
@@ -15340,7 +16100,19 @@ public final class Check {
      * id
      * </pre>
      *
-     * <code>int64 id = 1;</code>
+     * <code>optional int64 id = 1;</code>
+     * @return Whether the id field is set.
+     */
+    @java.lang.Override
+    public boolean hasId() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * id
+     * </pre>
+     *
+     * <code>optional int64 id = 1;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -15418,7 +16190,19 @@ public final class Check {
      * 检查id
      * </pre>
      *
-     * <code>string checkId = 4;</code>
+     * <code>optional string checkId = 4;</code>
+     * @return Whether the checkId field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckId() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * 检查id
+     * </pre>
+     *
+     * <code>optional string checkId = 4;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -15439,7 +16223,7 @@ public final class Check {
      * 检查id
      * </pre>
      *
-     * <code>string checkId = 4;</code>
+     * <code>optional string checkId = 4;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -15465,7 +16249,19 @@ public final class Check {
      *就诊单号
      * </pre>
      *
-     * <code>string visitNo = 5;</code>
+     * <code>optional string visitNo = 5;</code>
+     * @return Whether the visitNo field is set.
+     */
+    @java.lang.Override
+    public boolean hasVisitNo() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 5;</code>
      * @return The visitNo.
      */
     @java.lang.Override
@@ -15486,7 +16282,7 @@ public final class Check {
      *就诊单号
      * </pre>
      *
-     * <code>string visitNo = 5;</code>
+     * <code>optional string visitNo = 5;</code>
      * @return The bytes for visitNo.
      */
     @java.lang.Override
@@ -15512,7 +16308,19 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 6;</code>
+     * <code>optional string username = 6;</code>
+     * @return Whether the username field is set.
+     */
+    @java.lang.Override
+    public boolean hasUsername() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>optional string username = 6;</code>
      * @return The username.
      */
     @java.lang.Override
@@ -15533,7 +16341,7 @@ public final class Check {
      *用户名
      * </pre>
      *
-     * <code>string username = 6;</code>
+     * <code>optional string username = 6;</code>
      * @return The bytes for username.
      */
     @java.lang.Override
@@ -15559,7 +16367,19 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 7;</code>
+     * <code>optional string phone = 7;</code>
+     * @return Whether the phone field is set.
+     */
+    @java.lang.Override
+    public boolean hasPhone() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>optional string phone = 7;</code>
      * @return The phone.
      */
     @java.lang.Override
@@ -15580,7 +16400,7 @@ public final class Check {
      *电话号
      * </pre>
      *
-     * <code>string phone = 7;</code>
+     * <code>optional string phone = 7;</code>
      * @return The bytes for phone.
      */
     @java.lang.Override
@@ -15602,10 +16422,22 @@ public final class Check {
     private long gender_ = 0L;
     /**
      * <pre>
-     *性别 1.男 2.女
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
      * </pre>
      *
-     * <code>int64 gender = 8;</code>
+     * <code>optional int64 gender = 8;</code>
+     * @return Whether the gender field is set.
+     */
+    @java.lang.Override
+    public boolean hasGender() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+     * </pre>
+     *
+     * <code>optional int64 gender = 8;</code>
      * @return The gender.
      */
     @java.lang.Override
@@ -15620,7 +16452,19 @@ public final class Check {
      *年龄
      * </pre>
      *
-     * <code>int64 age = 9;</code>
+     * <code>optional int64 age = 9;</code>
+     * @return Whether the age field is set.
+     */
+    @java.lang.Override
+    public boolean hasAge() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     *年龄
+     * </pre>
+     *
+     * <code>optional int64 age = 9;</code>
      * @return The age.
      */
     @java.lang.Override
@@ -15635,7 +16479,19 @@ public final class Check {
      *检查类别 1.红外检查 2.舌面检查
      * </pre>
      *
-     * <code>int64 checkType = 10;</code>
+     * <code>optional int64 checkType = 10;</code>
+     * @return Whether the checkType field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckType() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     *检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int64 checkType = 10;</code>
      * @return The checkType.
      */
     @java.lang.Override
@@ -15650,7 +16506,19 @@ public final class Check {
      *检查项目 1.全身红外检查 2.头面红外检查
      * </pre>
      *
-     * <code>int64 project = 11;</code>
+     * <code>optional int64 project = 11;</code>
+     * @return Whether the project field is set.
+     */
+    @java.lang.Override
+    public boolean hasProject() {
+      return ((bitField0_ & 0x00000100) != 0);
+    }
+    /**
+     * <pre>
+     *检查项目 1.全身红外检查 2.头面红外检查
+     * </pre>
+     *
+     * <code>optional int64 project = 11;</code>
      * @return The project.
      */
     @java.lang.Override
@@ -15662,203 +16530,27 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
-     * <code>int64 checkStatus = 12;</code>
+     * <code>optional int64 checkStatus = 12;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckStatus() {
+      return ((bitField0_ & 0x00000200) != 0);
+    }
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 12;</code>
      * @return The checkStatus.
      */
     @java.lang.Override
     public long getCheckStatus() {
       return checkStatus_;
-    }
-
-    public static final int APPLICATIONTIME_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object applicationTime_ = "";
-    /**
-     * <pre>
-     *申请时间
-     * </pre>
-     *
-     * <code>string applicationTime = 13;</code>
-     * @return The applicationTime.
-     */
-    @java.lang.Override
-    public java.lang.String getApplicationTime() {
-      java.lang.Object ref = applicationTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        applicationTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *申请时间
-     * </pre>
-     *
-     * <code>string applicationTime = 13;</code>
-     * @return The bytes for applicationTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getApplicationTimeBytes() {
-      java.lang.Object ref = applicationTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        applicationTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CHECKTIME_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object checkTime_ = "";
-    /**
-     * <pre>
-     *检查时间
-     * </pre>
-     *
-     * <code>string checkTime = 14;</code>
-     * @return The checkTime.
-     */
-    @java.lang.Override
-    public java.lang.String getCheckTime() {
-      java.lang.Object ref = checkTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        checkTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *检查时间
-     * </pre>
-     *
-     * <code>string checkTime = 14;</code>
-     * @return The bytes for checkTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCheckTimeBytes() {
-      java.lang.Object ref = checkTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        checkTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CREATETIME_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object createTime_ = "";
-    /**
-     * <pre>
-     *创建时间
-     * </pre>
-     *
-     * <code>string createTime = 15;</code>
-     * @return The createTime.
-     */
-    @java.lang.Override
-    public java.lang.String getCreateTime() {
-      java.lang.Object ref = createTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        createTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *创建时间
-     * </pre>
-     *
-     * <code>string createTime = 15;</code>
-     * @return The bytes for createTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCreateTimeBytes() {
-      java.lang.Object ref = createTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        createTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int UPDATETIME_FIELD_NUMBER = 16;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object updateTime_ = "";
-    /**
-     * <pre>
-     *修改时间
-     * </pre>
-     *
-     * <code>string updateTime = 16;</code>
-     * @return The updateTime.
-     */
-    @java.lang.Override
-    public java.lang.String getUpdateTime() {
-      java.lang.Object ref = updateTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        updateTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *修改时间
-     * </pre>
-     *
-     * <code>string updateTime = 16;</code>
-     * @return The bytes for updateTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getUpdateTimeBytes() {
-      java.lang.Object ref = updateTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        updateTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -15875,7 +16567,7 @@ public final class Check {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeInt64(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
@@ -15884,44 +16576,32 @@ public final class Check {
       if (patientId_ != 0L) {
         output.writeInt64(3, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitNo_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, visitNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, username_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, phone_);
       }
-      if (gender_ != 0L) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         output.writeInt64(8, gender_);
       }
-      if (age_ != 0L) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         output.writeInt64(9, age_);
       }
-      if (checkType_ != 0L) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         output.writeInt64(10, checkType_);
       }
-      if (project_ != 0L) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         output.writeInt64(11, project_);
       }
-      if (checkStatus_ != 0L) {
+      if (((bitField0_ & 0x00000200) != 0)) {
         output.writeInt64(12, checkStatus_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applicationTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, applicationTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, checkTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, createTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -15932,7 +16612,7 @@ public final class Check {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
@@ -15943,49 +16623,37 @@ public final class Check {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(3, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitNo_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, visitNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, username_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, phone_);
       }
-      if (gender_ != 0L) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, gender_);
       }
-      if (age_ != 0L) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(9, age_);
       }
-      if (checkType_ != 0L) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(10, checkType_);
       }
-      if (project_ != 0L) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(11, project_);
       }
-      if (checkStatus_ != 0L) {
+      if (((bitField0_ & 0x00000200) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(12, checkStatus_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applicationTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, applicationTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, checkTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, createTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, updateTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15997,43 +16665,65 @@ public final class Check {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof device.Check.CreateCheckRecordRequest)) {
+      if (!(obj instanceof device.Check.CheckRecord)) {
         return super.equals(obj);
       }
-      device.Check.CreateCheckRecordRequest other = (device.Check.CreateCheckRecordRequest) obj;
+      device.Check.CheckRecord other = (device.Check.CheckRecord) obj;
 
-      if (getId()
-          != other.getId()) return false;
+      if (hasId() != other.hasId()) return false;
+      if (hasId()) {
+        if (getId()
+            != other.getId()) return false;
+      }
       if (!getClinicCode()
           .equals(other.getClinicCode())) return false;
       if (getPatientId()
           != other.getPatientId()) return false;
-      if (!getCheckId()
-          .equals(other.getCheckId())) return false;
-      if (!getVisitNo()
-          .equals(other.getVisitNo())) return false;
-      if (!getUsername()
-          .equals(other.getUsername())) return false;
-      if (!getPhone()
-          .equals(other.getPhone())) return false;
-      if (getGender()
-          != other.getGender()) return false;
-      if (getAge()
-          != other.getAge()) return false;
-      if (getCheckType()
-          != other.getCheckType()) return false;
-      if (getProject()
-          != other.getProject()) return false;
-      if (getCheckStatus()
-          != other.getCheckStatus()) return false;
-      if (!getApplicationTime()
-          .equals(other.getApplicationTime())) return false;
-      if (!getCheckTime()
-          .equals(other.getCheckTime())) return false;
-      if (!getCreateTime()
-          .equals(other.getCreateTime())) return false;
-      if (!getUpdateTime()
-          .equals(other.getUpdateTime())) return false;
+      if (hasCheckId() != other.hasCheckId()) return false;
+      if (hasCheckId()) {
+        if (!getCheckId()
+            .equals(other.getCheckId())) return false;
+      }
+      if (hasVisitNo() != other.hasVisitNo()) return false;
+      if (hasVisitNo()) {
+        if (!getVisitNo()
+            .equals(other.getVisitNo())) return false;
+      }
+      if (hasUsername() != other.hasUsername()) return false;
+      if (hasUsername()) {
+        if (!getUsername()
+            .equals(other.getUsername())) return false;
+      }
+      if (hasPhone() != other.hasPhone()) return false;
+      if (hasPhone()) {
+        if (!getPhone()
+            .equals(other.getPhone())) return false;
+      }
+      if (hasGender() != other.hasGender()) return false;
+      if (hasGender()) {
+        if (getGender()
+            != other.getGender()) return false;
+      }
+      if (hasAge() != other.hasAge()) return false;
+      if (hasAge()) {
+        if (getAge()
+            != other.getAge()) return false;
+      }
+      if (hasCheckType() != other.hasCheckType()) return false;
+      if (hasCheckType()) {
+        if (getCheckType()
+            != other.getCheckType()) return false;
+      }
+      if (hasProject() != other.hasProject()) return false;
+      if (hasProject()) {
+        if (getProject()
+            != other.getProject()) return false;
+      }
+      if (hasCheckStatus() != other.hasCheckStatus()) return false;
+      if (hasCheckStatus()) {
+        if (getCheckStatus()
+            != other.getCheckStatus()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16045,88 +16735,100 @@ public final class Check {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
+      if (hasId()) {
+        hash = (37 * hash) + ID_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getId());
+      }
       hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
       hash = (53 * hash) + getClinicCode().hashCode();
       hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPatientId());
-      hash = (37 * hash) + CHECKID_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckId().hashCode();
-      hash = (37 * hash) + VISITNO_FIELD_NUMBER;
-      hash = (53 * hash) + getVisitNo().hashCode();
-      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getUsername().hashCode();
-      hash = (37 * hash) + PHONE_FIELD_NUMBER;
-      hash = (53 * hash) + getPhone().hashCode();
-      hash = (37 * hash) + GENDER_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getGender());
-      hash = (37 * hash) + AGE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAge());
-      hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckType());
-      hash = (37 * hash) + PROJECT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getProject());
-      hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCheckStatus());
-      hash = (37 * hash) + APPLICATIONTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getApplicationTime().hashCode();
-      hash = (37 * hash) + CHECKTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckTime().hashCode();
-      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreateTime().hashCode();
-      hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
-      hash = (53 * hash) + getUpdateTime().hashCode();
+      if (hasCheckId()) {
+        hash = (37 * hash) + CHECKID_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckId().hashCode();
+      }
+      if (hasVisitNo()) {
+        hash = (37 * hash) + VISITNO_FIELD_NUMBER;
+        hash = (53 * hash) + getVisitNo().hashCode();
+      }
+      if (hasUsername()) {
+        hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getUsername().hashCode();
+      }
+      if (hasPhone()) {
+        hash = (37 * hash) + PHONE_FIELD_NUMBER;
+        hash = (53 * hash) + getPhone().hashCode();
+      }
+      if (hasGender()) {
+        hash = (37 * hash) + GENDER_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getGender());
+      }
+      if (hasAge()) {
+        hash = (37 * hash) + AGE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getAge());
+      }
+      if (hasCheckType()) {
+        hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckType());
+      }
+      if (hasProject()) {
+        hash = (37 * hash) + PROJECT_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getProject());
+      }
+      if (hasCheckStatus()) {
+        hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckStatus());
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(byte[] data)
+    public static device.Check.CheckRecord parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(java.io.InputStream input)
+    public static device.Check.CheckRecord parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -16134,26 +16836,26 @@ public final class Check {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static device.Check.CreateCheckRecordRequest parseDelimitedFrom(java.io.InputStream input)
+    public static device.Check.CheckRecord parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static device.Check.CreateCheckRecordRequest parseDelimitedFrom(
+    public static device.Check.CheckRecord parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.Check.CreateCheckRecordRequest parseFrom(
+    public static device.Check.CheckRecord parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -16166,7 +16868,7 @@ public final class Check {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(device.Check.CreateCheckRecordRequest prototype) {
+    public static Builder newBuilder(device.Check.CheckRecord prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -16186,26 +16888,26 @@ public final class Check {
      * 外部his,素问检查创建实体
      * </pre>
      *
-     * Protobuf type {@code device.CreateCheckRecordRequest}
+     * Protobuf type {@code device.CheckRecord}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:device.CreateCheckRecordRequest)
-        device.Check.CreateCheckRecordRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:device.CheckRecord)
+        device.Check.CheckRecordOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return device.Check.internal_static_device_CreateCheckRecordRequest_descriptor;
+        return device.Check.internal_static_device_CheckRecord_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return device.Check.internal_static_device_CreateCheckRecordRequest_fieldAccessorTable
+        return device.Check.internal_static_device_CheckRecord_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                device.Check.CreateCheckRecordRequest.class, device.Check.CreateCheckRecordRequest.Builder.class);
+                device.Check.CheckRecord.class, device.Check.CheckRecord.Builder.class);
       }
 
-      // Construct using device.Check.CreateCheckRecordRequest.newBuilder()
+      // Construct using device.Check.CheckRecord.newBuilder()
       private Builder() {
 
       }
@@ -16231,27 +16933,23 @@ public final class Check {
         checkType_ = 0L;
         project_ = 0L;
         checkStatus_ = 0L;
-        applicationTime_ = "";
-        checkTime_ = "";
-        createTime_ = "";
-        updateTime_ = "";
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return device.Check.internal_static_device_CreateCheckRecordRequest_descriptor;
+        return device.Check.internal_static_device_CheckRecord_descriptor;
       }
 
       @java.lang.Override
-      public device.Check.CreateCheckRecordRequest getDefaultInstanceForType() {
-        return device.Check.CreateCheckRecordRequest.getDefaultInstance();
+      public device.Check.CheckRecord getDefaultInstanceForType() {
+        return device.Check.CheckRecord.getDefaultInstance();
       }
 
       @java.lang.Override
-      public device.Check.CreateCheckRecordRequest build() {
-        device.Check.CreateCheckRecordRequest result = buildPartial();
+      public device.Check.CheckRecord build() {
+        device.Check.CheckRecord result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -16259,17 +16957,19 @@ public final class Check {
       }
 
       @java.lang.Override
-      public device.Check.CreateCheckRecordRequest buildPartial() {
-        device.Check.CreateCheckRecordRequest result = new device.Check.CreateCheckRecordRequest(this);
+      public device.Check.CheckRecord buildPartial() {
+        device.Check.CheckRecord result = new device.Check.CheckRecord(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(device.Check.CreateCheckRecordRequest result) {
+      private void buildPartial0(device.Check.CheckRecord result) {
         int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.clinicCode_ = clinicCode_;
@@ -16279,43 +16979,41 @@ public final class Check {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.checkId_ = checkId_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.visitNo_ = visitNo_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.username_ = username_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.phone_ = phone_;
+          to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.gender_ = gender_;
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.age_ = age_;
+          to_bitField0_ |= 0x00000040;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.checkType_ = checkType_;
+          to_bitField0_ |= 0x00000080;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.project_ = project_;
+          to_bitField0_ |= 0x00000100;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.checkStatus_ = checkStatus_;
+          to_bitField0_ |= 0x00000200;
         }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.applicationTime_ = applicationTime_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.checkTime_ = checkTime_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.createTime_ = createTime_;
-        }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.updateTime_ = updateTime_;
-        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -16352,17 +17050,17 @@ public final class Check {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof device.Check.CreateCheckRecordRequest) {
-          return mergeFrom((device.Check.CreateCheckRecordRequest)other);
+        if (other instanceof device.Check.CheckRecord) {
+          return mergeFrom((device.Check.CheckRecord)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(device.Check.CreateCheckRecordRequest other) {
-        if (other == device.Check.CreateCheckRecordRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
+      public Builder mergeFrom(device.Check.CheckRecord other) {
+        if (other == device.Check.CheckRecord.getDefaultInstance()) return this;
+        if (other.hasId()) {
           setId(other.getId());
         }
         if (!other.getClinicCode().isEmpty()) {
@@ -16373,60 +17071,40 @@ public final class Check {
         if (other.getPatientId() != 0L) {
           setPatientId(other.getPatientId());
         }
-        if (!other.getCheckId().isEmpty()) {
+        if (other.hasCheckId()) {
           checkId_ = other.checkId_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getVisitNo().isEmpty()) {
+        if (other.hasVisitNo()) {
           visitNo_ = other.visitNo_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getUsername().isEmpty()) {
+        if (other.hasUsername()) {
           username_ = other.username_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getPhone().isEmpty()) {
+        if (other.hasPhone()) {
           phone_ = other.phone_;
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (other.getGender() != 0L) {
+        if (other.hasGender()) {
           setGender(other.getGender());
         }
-        if (other.getAge() != 0L) {
+        if (other.hasAge()) {
           setAge(other.getAge());
         }
-        if (other.getCheckType() != 0L) {
+        if (other.hasCheckType()) {
           setCheckType(other.getCheckType());
         }
-        if (other.getProject() != 0L) {
+        if (other.hasProject()) {
           setProject(other.getProject());
         }
-        if (other.getCheckStatus() != 0L) {
+        if (other.hasCheckStatus()) {
           setCheckStatus(other.getCheckStatus());
-        }
-        if (!other.getApplicationTime().isEmpty()) {
-          applicationTime_ = other.applicationTime_;
-          bitField0_ |= 0x00001000;
-          onChanged();
-        }
-        if (!other.getCheckTime().isEmpty()) {
-          checkTime_ = other.checkTime_;
-          bitField0_ |= 0x00002000;
-          onChanged();
-        }
-        if (!other.getCreateTime().isEmpty()) {
-          createTime_ = other.createTime_;
-          bitField0_ |= 0x00004000;
-          onChanged();
-        }
-        if (!other.getUpdateTime().isEmpty()) {
-          updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00008000;
-          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -16514,26 +17192,6 @@ public final class Check {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 96
-              case 106: {
-                applicationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 106
-              case 114: {
-                checkTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 114
-              case 122: {
-                createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
-                break;
-              } // case 122
-              case 130: {
-                updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
-                break;
-              } // case 130
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16557,7 +17215,19 @@ public final class Check {
        * id
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>optional int64 id = 1;</code>
+       * @return Whether the id field is set.
+       */
+      @java.lang.Override
+      public boolean hasId() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * id
+       * </pre>
+       *
+       * <code>optional int64 id = 1;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -16569,7 +17239,7 @@ public final class Check {
        * id
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>optional int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -16585,7 +17255,7 @@ public final class Check {
        * id
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>optional int64 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -16737,7 +17407,18 @@ public final class Check {
        * 检查id
        * </pre>
        *
-       * <code>string checkId = 4;</code>
+       * <code>optional string checkId = 4;</code>
+       * @return Whether the checkId field is set.
+       */
+      public boolean hasCheckId() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 检查id
+       * </pre>
+       *
+       * <code>optional string checkId = 4;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -16757,7 +17438,7 @@ public final class Check {
        * 检查id
        * </pre>
        *
-       * <code>string checkId = 4;</code>
+       * <code>optional string checkId = 4;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -16778,7 +17459,7 @@ public final class Check {
        * 检查id
        * </pre>
        *
-       * <code>string checkId = 4;</code>
+       * <code>optional string checkId = 4;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -16795,7 +17476,7 @@ public final class Check {
        * 检查id
        * </pre>
        *
-       * <code>string checkId = 4;</code>
+       * <code>optional string checkId = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
@@ -16809,7 +17490,7 @@ public final class Check {
        * 检查id
        * </pre>
        *
-       * <code>string checkId = 4;</code>
+       * <code>optional string checkId = 4;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -16829,7 +17510,18 @@ public final class Check {
        *就诊单号
        * </pre>
        *
-       * <code>string visitNo = 5;</code>
+       * <code>optional string visitNo = 5;</code>
+       * @return Whether the visitNo field is set.
+       */
+      public boolean hasVisitNo() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       *就诊单号
+       * </pre>
+       *
+       * <code>optional string visitNo = 5;</code>
        * @return The visitNo.
        */
       public java.lang.String getVisitNo() {
@@ -16849,7 +17541,7 @@ public final class Check {
        *就诊单号
        * </pre>
        *
-       * <code>string visitNo = 5;</code>
+       * <code>optional string visitNo = 5;</code>
        * @return The bytes for visitNo.
        */
       public com.google.protobuf.ByteString
@@ -16870,7 +17562,7 @@ public final class Check {
        *就诊单号
        * </pre>
        *
-       * <code>string visitNo = 5;</code>
+       * <code>optional string visitNo = 5;</code>
        * @param value The visitNo to set.
        * @return This builder for chaining.
        */
@@ -16887,7 +17579,7 @@ public final class Check {
        *就诊单号
        * </pre>
        *
-       * <code>string visitNo = 5;</code>
+       * <code>optional string visitNo = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearVisitNo() {
@@ -16901,7 +17593,7 @@ public final class Check {
        *就诊单号
        * </pre>
        *
-       * <code>string visitNo = 5;</code>
+       * <code>optional string visitNo = 5;</code>
        * @param value The bytes for visitNo to set.
        * @return This builder for chaining.
        */
@@ -16921,7 +17613,18 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 6;</code>
+       * <code>optional string username = 6;</code>
+       * @return Whether the username field is set.
+       */
+      public boolean hasUsername() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       *用户名
+       * </pre>
+       *
+       * <code>optional string username = 6;</code>
        * @return The username.
        */
       public java.lang.String getUsername() {
@@ -16941,7 +17644,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 6;</code>
+       * <code>optional string username = 6;</code>
        * @return The bytes for username.
        */
       public com.google.protobuf.ByteString
@@ -16962,7 +17665,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 6;</code>
+       * <code>optional string username = 6;</code>
        * @param value The username to set.
        * @return This builder for chaining.
        */
@@ -16979,7 +17682,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 6;</code>
+       * <code>optional string username = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearUsername() {
@@ -16993,7 +17696,7 @@ public final class Check {
        *用户名
        * </pre>
        *
-       * <code>string username = 6;</code>
+       * <code>optional string username = 6;</code>
        * @param value The bytes for username to set.
        * @return This builder for chaining.
        */
@@ -17013,7 +17716,18 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 7;</code>
+       * <code>optional string phone = 7;</code>
+       * @return Whether the phone field is set.
+       */
+      public boolean hasPhone() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       *电话号
+       * </pre>
+       *
+       * <code>optional string phone = 7;</code>
        * @return The phone.
        */
       public java.lang.String getPhone() {
@@ -17033,7 +17747,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 7;</code>
+       * <code>optional string phone = 7;</code>
        * @return The bytes for phone.
        */
       public com.google.protobuf.ByteString
@@ -17054,7 +17768,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 7;</code>
+       * <code>optional string phone = 7;</code>
        * @param value The phone to set.
        * @return This builder for chaining.
        */
@@ -17071,7 +17785,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 7;</code>
+       * <code>optional string phone = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPhone() {
@@ -17085,7 +17799,7 @@ public final class Check {
        *电话号
        * </pre>
        *
-       * <code>string phone = 7;</code>
+       * <code>optional string phone = 7;</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
        */
@@ -17102,10 +17816,22 @@ public final class Check {
       private long gender_ ;
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
-       * <code>int64 gender = 8;</code>
+       * <code>optional int64 gender = 8;</code>
+       * @return Whether the gender field is set.
+       */
+      @java.lang.Override
+      public boolean hasGender() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+       * </pre>
+       *
+       * <code>optional int64 gender = 8;</code>
        * @return The gender.
        */
       @java.lang.Override
@@ -17114,10 +17840,10 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
-       * <code>int64 gender = 8;</code>
+       * <code>optional int64 gender = 8;</code>
        * @param value The gender to set.
        * @return This builder for chaining.
        */
@@ -17130,10 +17856,10 @@ public final class Check {
       }
       /**
        * <pre>
-       *性别 1.男 2.女
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
        * </pre>
        *
-       * <code>int64 gender = 8;</code>
+       * <code>optional int64 gender = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearGender() {
@@ -17149,7 +17875,19 @@ public final class Check {
        *年龄
        * </pre>
        *
-       * <code>int64 age = 9;</code>
+       * <code>optional int64 age = 9;</code>
+       * @return Whether the age field is set.
+       */
+      @java.lang.Override
+      public boolean hasAge() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       *年龄
+       * </pre>
+       *
+       * <code>optional int64 age = 9;</code>
        * @return The age.
        */
       @java.lang.Override
@@ -17161,7 +17899,7 @@ public final class Check {
        *年龄
        * </pre>
        *
-       * <code>int64 age = 9;</code>
+       * <code>optional int64 age = 9;</code>
        * @param value The age to set.
        * @return This builder for chaining.
        */
@@ -17177,7 +17915,7 @@ public final class Check {
        *年龄
        * </pre>
        *
-       * <code>int64 age = 9;</code>
+       * <code>optional int64 age = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearAge() {
@@ -17193,7 +17931,19 @@ public final class Check {
        *检查类别 1.红外检查 2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 10;</code>
+       * <code>optional int64 checkType = 10;</code>
+       * @return Whether the checkType field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckType() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       *检查类别 1.红外检查 2.舌面检查
+       * </pre>
+       *
+       * <code>optional int64 checkType = 10;</code>
        * @return The checkType.
        */
       @java.lang.Override
@@ -17205,7 +17955,7 @@ public final class Check {
        *检查类别 1.红外检查 2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 10;</code>
+       * <code>optional int64 checkType = 10;</code>
        * @param value The checkType to set.
        * @return This builder for chaining.
        */
@@ -17221,7 +17971,7 @@ public final class Check {
        *检查类别 1.红外检查 2.舌面检查
        * </pre>
        *
-       * <code>int64 checkType = 10;</code>
+       * <code>optional int64 checkType = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckType() {
@@ -17237,7 +17987,19 @@ public final class Check {
        *检查项目 1.全身红外检查 2.头面红外检查
        * </pre>
        *
-       * <code>int64 project = 11;</code>
+       * <code>optional int64 project = 11;</code>
+       * @return Whether the project field is set.
+       */
+      @java.lang.Override
+      public boolean hasProject() {
+        return ((bitField0_ & 0x00000400) != 0);
+      }
+      /**
+       * <pre>
+       *检查项目 1.全身红外检查 2.头面红外检查
+       * </pre>
+       *
+       * <code>optional int64 project = 11;</code>
        * @return The project.
        */
       @java.lang.Override
@@ -17249,7 +18011,7 @@ public final class Check {
        *检查项目 1.全身红外检查 2.头面红外检查
        * </pre>
        *
-       * <code>int64 project = 11;</code>
+       * <code>optional int64 project = 11;</code>
        * @param value The project to set.
        * @return This builder for chaining.
        */
@@ -17265,7 +18027,7 @@ public final class Check {
        *检查项目 1.全身红外检查 2.头面红外检查
        * </pre>
        *
-       * <code>int64 project = 11;</code>
+       * <code>optional int64 project = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearProject() {
@@ -17278,10 +18040,22 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 12;</code>
+       * <code>optional int64 checkStatus = 12;</code>
+       * @return Whether the checkStatus field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckStatus() {
+        return ((bitField0_ & 0x00000800) != 0);
+      }
+      /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
+       * <code>optional int64 checkStatus = 12;</code>
        * @return The checkStatus.
        */
       @java.lang.Override
@@ -17290,10 +18064,10 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 12;</code>
+       * <code>optional int64 checkStatus = 12;</code>
        * @param value The checkStatus to set.
        * @return This builder for chaining.
        */
@@ -17306,383 +18080,15 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态 0 待检查 10 已检查 20 已出报告 30 已取消
+       *检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
-       * <code>int64 checkStatus = 12;</code>
+       * <code>optional int64 checkStatus = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckStatus() {
         bitField0_ = (bitField0_ & ~0x00000800);
         checkStatus_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object applicationTime_ = "";
-      /**
-       * <pre>
-       *申请时间
-       * </pre>
-       *
-       * <code>string applicationTime = 13;</code>
-       * @return The applicationTime.
-       */
-      public java.lang.String getApplicationTime() {
-        java.lang.Object ref = applicationTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          applicationTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *申请时间
-       * </pre>
-       *
-       * <code>string applicationTime = 13;</code>
-       * @return The bytes for applicationTime.
-       */
-      public com.google.protobuf.ByteString
-          getApplicationTimeBytes() {
-        java.lang.Object ref = applicationTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          applicationTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *申请时间
-       * </pre>
-       *
-       * <code>string applicationTime = 13;</code>
-       * @param value The applicationTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setApplicationTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        applicationTime_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *申请时间
-       * </pre>
-       *
-       * <code>string applicationTime = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearApplicationTime() {
-        applicationTime_ = getDefaultInstance().getApplicationTime();
-        bitField0_ = (bitField0_ & ~0x00001000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *申请时间
-       * </pre>
-       *
-       * <code>string applicationTime = 13;</code>
-       * @param value The bytes for applicationTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setApplicationTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        applicationTime_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object checkTime_ = "";
-      /**
-       * <pre>
-       *检查时间
-       * </pre>
-       *
-       * <code>string checkTime = 14;</code>
-       * @return The checkTime.
-       */
-      public java.lang.String getCheckTime() {
-        java.lang.Object ref = checkTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          checkTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *检查时间
-       * </pre>
-       *
-       * <code>string checkTime = 14;</code>
-       * @return The bytes for checkTime.
-       */
-      public com.google.protobuf.ByteString
-          getCheckTimeBytes() {
-        java.lang.Object ref = checkTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          checkTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *检查时间
-       * </pre>
-       *
-       * <code>string checkTime = 14;</code>
-       * @param value The checkTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCheckTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkTime_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *检查时间
-       * </pre>
-       *
-       * <code>string checkTime = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCheckTime() {
-        checkTime_ = getDefaultInstance().getCheckTime();
-        bitField0_ = (bitField0_ & ~0x00002000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *检查时间
-       * </pre>
-       *
-       * <code>string checkTime = 14;</code>
-       * @param value The bytes for checkTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCheckTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        checkTime_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object createTime_ = "";
-      /**
-       * <pre>
-       *创建时间
-       * </pre>
-       *
-       * <code>string createTime = 15;</code>
-       * @return The createTime.
-       */
-      public java.lang.String getCreateTime() {
-        java.lang.Object ref = createTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          createTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *创建时间
-       * </pre>
-       *
-       * <code>string createTime = 15;</code>
-       * @return The bytes for createTime.
-       */
-      public com.google.protobuf.ByteString
-          getCreateTimeBytes() {
-        java.lang.Object ref = createTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          createTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *创建时间
-       * </pre>
-       *
-       * <code>string createTime = 15;</code>
-       * @param value The createTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreateTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        createTime_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *创建时间
-       * </pre>
-       *
-       * <code>string createTime = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCreateTime() {
-        createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00004000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *创建时间
-       * </pre>
-       *
-       * <code>string createTime = 15;</code>
-       * @param value The bytes for createTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreateTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        createTime_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object updateTime_ = "";
-      /**
-       * <pre>
-       *修改时间
-       * </pre>
-       *
-       * <code>string updateTime = 16;</code>
-       * @return The updateTime.
-       */
-      public java.lang.String getUpdateTime() {
-        java.lang.Object ref = updateTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          updateTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *修改时间
-       * </pre>
-       *
-       * <code>string updateTime = 16;</code>
-       * @return The bytes for updateTime.
-       */
-      public com.google.protobuf.ByteString
-          getUpdateTimeBytes() {
-        java.lang.Object ref = updateTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          updateTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *修改时间
-       * </pre>
-       *
-       * <code>string updateTime = 16;</code>
-       * @param value The updateTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUpdateTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        updateTime_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *修改时间
-       * </pre>
-       *
-       * <code>string updateTime = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUpdateTime() {
-        updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00008000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *修改时间
-       * </pre>
-       *
-       * <code>string updateTime = 16;</code>
-       * @param value The bytes for updateTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUpdateTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        updateTime_ = value;
-        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -17699,23 +18105,23 @@ public final class Check {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:device.CreateCheckRecordRequest)
+      // @@protoc_insertion_point(builder_scope:device.CheckRecord)
     }
 
-    // @@protoc_insertion_point(class_scope:device.CreateCheckRecordRequest)
-    private static final device.Check.CreateCheckRecordRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:device.CheckRecord)
+    private static final device.Check.CheckRecord DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new device.Check.CreateCheckRecordRequest();
+      DEFAULT_INSTANCE = new device.Check.CheckRecord();
     }
 
-    public static device.Check.CreateCheckRecordRequest getDefaultInstance() {
+    public static device.Check.CheckRecord getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<CreateCheckRecordRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreateCheckRecordRequest>() {
+    private static final com.google.protobuf.Parser<CheckRecord>
+        PARSER = new com.google.protobuf.AbstractParser<CheckRecord>() {
       @java.lang.Override
-      public CreateCheckRecordRequest parsePartialFrom(
+      public CheckRecord parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -17734,17 +18140,17 @@ public final class Check {
       }
     };
 
-    public static com.google.protobuf.Parser<CreateCheckRecordRequest> parser() {
+    public static com.google.protobuf.Parser<CheckRecord> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<CreateCheckRecordRequest> getParserForType() {
+    public com.google.protobuf.Parser<CheckRecord> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public device.Check.CreateCheckRecordRequest getDefaultInstanceForType() {
+    public device.Check.CheckRecord getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -21080,7 +21486,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查状态
+     *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 2;</code>
@@ -21175,7 +21581,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
-     *检查状态
+     *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
      * <code>int64 checkStatus = 2;</code>
@@ -21631,7 +22037,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
-       *检查状态
+       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -21643,7 +22049,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态
+       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -21659,7 +22065,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查状态
+       *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
        * <code>int64 checkStatus = 2;</code>
@@ -22273,10 +22679,10 @@ public final class Check {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_device_CreateCheckRecordInsertDtoRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_device_CreateCheckRecordRequest_descriptor;
+    internal_static_device_CheckRecord_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_device_CreateCheckRecordRequest_fieldAccessorTable;
+      internal_static_device_CheckRecord_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_device_CreateCheckResponse_descriptor;
   private static final 
@@ -22317,92 +22723,102 @@ public final class Check {
   static {
     java.lang.String[] descriptorData = {
       "\n\022device/check.proto\022\006device\032\034google/api" +
-      "/annotations.proto\"\274\001\n\032ClinicCheckQueryD" +
-      "toRequest\022\016\n\006search\030\001 \001(\t\022\017\n\007checkId\030\002 \001" +
-      "(\t\022\023\n\013checkStatus\030\003 \001(\003\022\022\n\nclinicCode\030\004 " +
-      "\001(\t\022\021\n\tcheckType\030\005 \001(\003\022\021\n\tstartTime\030\006 \001(" +
-      "\t\022\017\n\007endTime\030\007 \001(\t\022\017\n\007current\030\010 \001(\005\022\014\n\004s" +
-      "ize\030\t \001(\005\"\264\001\n\032DeviceCheckQueryDtoRequest" +
-      "\022\n\n\002sn\030\001 \001(\t\022\020\n\010username\030\002 \001(\t\022\r\n\005phone\030" +
-      "\003 \001(\t\022\021\n\tcheckType\030\004 \001(\003\022\023\n\013checkStatus\030" +
-      "\005 \001(\003\022\021\n\tstartTime\030\006 \001(\t\022\017\n\007endTime\030\007 \001(" +
-      "\t\022\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t \001(\005\"q\n\033Chec" +
-      "kInfoListVoPageResponse\022\017\n\007current\030\001 \001(\003" +
-      "\022\014\n\004size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022$\n\005items\030\004" +
-      " \003(\0132\025.device.CheckRecordVo\"\203\002\n\023Infrared" +
-      "DataRequest\022\r\n\005msgId\030\001 \001(\t\022\024\n\014temperatur" +
-      "es\030\002 \003(\003\022\036\n\026temperatureCoefficient\030\003 \001(\003" +
-      "\022\022\n\nimageWidth\030\004 \001(\003\022\023\n\013imageHeight\030\005 \001(" +
-      "\003\022\024\n\014positionType\030\006 \001(\t\022\027\n\017acquisitionTi" +
-      "me\030\007 \001(\t\0222\n\renvironParams\030\010 \003(\0132\033.device" +
-      ".EnvironParamRequest\022\n\n\002sn\030\t \001(\t\022\017\n\007chec" +
-      "kId\030\n \001(\t\"o\n\023EnvironParamRequest\022\014\n\004type" +
-      "\030\001 \001(\003\022\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName\030\003 " +
-      "\001(\t\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDefault\030\005 \001" +
-      "(\010\"\206\003\n\022InfraredVoResponse\022\n\n\002id\030\001 \001(\003\022\r\n" +
-      "\005msgId\030\002 \001(\t\022\027\n\017temperaturesUrl\030\003 \001(\t\022\024\n" +
-      "\014grayscaleUrl\030\004 \001(\t\022\020\n\010imageUrl\030\005 \001(\t\022\022\n" +
-      "\nimageWidth\030\006 \001(\003\022\023\n\013imageHeight\030\007 \001(\003\022\024" +
-      "\n\014positionType\030\010 \001(\t\022\024\n\014positionName\030\t \001" +
-      "(\t\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026temperatureCoe" +
-      "fficient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001(\t\022\027\n\017acqu" +
-      "isitionTime\030\r \001(\t\0222\n\renvironParams\030\016 \003(\013" +
-      "2\033.device.EnvironParamRequest\022,\n\rcheckRe" +
-      "cordVo\030\017 \001(\0132\025.device.CheckRecordVo\"\302\002\n\r" +
-      "CheckRecordVo\022\n\n\002id\030\001 \001(\003\022\022\n\nclinicCode\030" +
-      "\002 \001(\t\022\021\n\tpatientId\030\003 \001(\003\022\017\n\007checkId\030\004 \001(" +
-      "\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010username\030\006 \001(\t\022\r\n\005" +
-      "phone\030\007 \001(\t\022\016\n\006gender\030\010 \001(\003\022\013\n\003age\030\t \001(\003" +
-      "\022\021\n\tcheckType\030\n \001(\003\022\017\n\007project\030\013 \001(\003\022\023\n\013" +
-      "projectName\030\014 \001(\t\022\023\n\013checkStatus\030\r \001(\003\022\027" +
-      "\n\017applicationTime\030\016 \001(\t\022\021\n\tcheckTime\030\017 \001" +
-      "(\t\022\021\n\taliasCode\030\020 \001(\t\022\021\n\taliasName\030\021 \001(\t" +
-      "\"b\n!CreateCheckRecordInsertDtoRequest\022\n\n" +
-      "\002sn\030\001 \001(\t\0221\n\007request\030\002 \001(\0132 .device.Crea" +
-      "teCheckRecordRequest\"\272\002\n\030CreateCheckReco" +
-      "rdRequest\022\n\n\002id\030\001 \001(\003\022\022\n\nclinicCode\030\002 \001(" +
-      "\t\022\021\n\tpatientId\030\003 \001(\003\022\017\n\007checkId\030\004 \001(\t\022\017\n" +
-      "\007visitNo\030\005 \001(\t\022\020\n\010username\030\006 \001(\t\022\r\n\005phon" +
-      "e\030\007 \001(\t\022\016\n\006gender\030\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\t" +
-      "checkType\030\n \001(\003\022\017\n\007project\030\013 \001(\003\022\023\n\013chec" +
-      "kStatus\030\014 \001(\003\022\027\n\017applicationTime\030\r \001(\t\022\021" +
-      "\n\tcheckTime\030\016 \001(\t\022\022\n\ncreateTime\030\017 \001(\t\022\022\n" +
-      "\nupdateTime\030\020 \001(\t\"#\n\023CreateCheckResponse" +
-      "\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002sn\030" +
-      "\001 \001(\t\"B\n\024CheckAliasVoResponse\022*\n\014checkAl" +
-      "iasVo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014Che" +
-      "ckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 \001(" +
-      "\t\022\017\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(\t\022" +
-      "\021\n\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n" +
-      "\024CheckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023" +
-      "\n\013checkStatus\030\002 \001(\003\"%\n\025CheckIdStatusResp" +
-      "onse\022\014\n\004flag\030\001 \001(\0102\326\007\n\014CheckService\022u\n\016U" +
-      "ploadInfrared\022\033.device.InfraredDataReque" +
-      "st\032\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037" +
-      "/infrared-check/infrared/upload:\001*\022\214\001\n\024Q" +
-      "ueryClinicCheckList\022\".device.ClinicCheck" +
-      "QueryDtoRequest\032#.device.CheckInfoListVo" +
-      "PageResponse\"+\202\323\344\223\002%\" /infrared-check/cl" +
-      "inicCheck/list:\001*\022\214\001\n\024QueryDeviceCheckLi" +
-      "st\022\".device.DeviceCheckQueryDtoRequest\032#" +
-      ".device.CheckInfoListVoPageResponse\"+\202\323\344" +
-      "\223\002%\" /infrared-check/deviceCheck/list:\001*" +
-      "\022\215\001\n\027CreateClinicCheckRecord\022 .device.Cr" +
-      "eateCheckRecordRequest\032\033.device.CreateCh" +
-      "eckResponse\"3\202\323\344\223\002-\"(/infrared-check/cli" +
-      "nicCheck/createRecord:\001*\022\226\001\n\027CreateDevic" +
-      "eCheckRecord\022).device.CreateCheckRecordI" +
-      "nsertDtoRequest\032\033.device.CreateCheckResp" +
-      "onse\"3\202\323\344\223\002-\"(/infrared-check/deviceChec" +
-      "k/createRecord:\001*\022\177\n\023GetDeviceCheckAlias" +
-      "\022\027.device.DeviceSnRequest\032\034.device.Check" +
-      "AliasVoResponse\"1\202\323\344\223\002+\022)/infrared-check" +
-      "/deviceCheck/getCheckAlias\022\206\001\n\025UpdateSta" +
-      "tusByCheckId\022\034.device.CheckIdStatusReque" +
-      "st\032\035.device.CheckIdStatusResponse\"0\202\323\344\223\002" +
-      "*\"%/infrared-check/updateStatusByCheckId" +
-      ":\001*B9\n\006deviceB\005CheckZ(gitlab.yzygs.com/p" +
-      "hysician/idl/go/deviceb\006proto3"
+      "/annotations.proto\"\343\002\n\032ClinicCheckQueryD" +
+      "toRequest\022\023\n\006search\030\001 \001(\tH\000\210\001\001\022\024\n\007checkI" +
+      "d\030\002 \001(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(\003H\002\210\001\001\022\030\n\013" +
+      "checkStatus\030\004 \001(\003H\003\210\001\001\022\027\n\nclinicCode\030\005 \001" +
+      "(\tH\004\210\001\001\022\026\n\tcheckType\030\006 \001(\003H\005\210\001\001\022\026\n\tstart" +
+      "Time\030\007 \001(\tH\006\210\001\001\022\024\n\007endTime\030\010 \001(\tH\007\210\001\001\022\017\n" +
+      "\007current\030\t \001(\005\022\014\n\004size\030\n \001(\005B\t\n\007_searchB" +
+      "\n\n\010_checkIdB\014\n\n_patientIdB\016\n\014_checkStatu" +
+      "sB\r\n\013_clinicCodeB\014\n\n_checkTypeB\014\n\n_start" +
+      "TimeB\n\n\010_endTime\"\241\002\n\032DeviceCheckQueryDto" +
+      "Request\022\n\n\002sn\030\001 \001(\t\022\025\n\010username\030\002 \001(\tH\000\210" +
+      "\001\001\022\022\n\005phone\030\003 \001(\tH\001\210\001\001\022\026\n\tcheckType\030\004 \001(" +
+      "\003H\002\210\001\001\022\030\n\013checkStatus\030\005 \001(\003H\003\210\001\001\022\026\n\tstar" +
+      "tTime\030\006 \001(\tH\004\210\001\001\022\024\n\007endTime\030\007 \001(\tH\005\210\001\001\022\017" +
+      "\n\007current\030\010 \001(\005\022\014\n\004size\030\t \001(\005B\013\n\t_userna" +
+      "meB\010\n\006_phoneB\014\n\n_checkTypeB\016\n\014_checkStat" +
+      "usB\014\n\n_startTimeB\n\n\010_endTime\"q\n\033CheckInf" +
+      "oListVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004" +
+      "size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022$\n\005items\030\004 \003(\013" +
+      "2\025.device.CheckRecordVo\"\301\002\n\023InfraredData" +
+      "Request\022\022\n\005msgId\030\001 \001(\tH\000\210\001\001\022\024\n\014temperatu" +
+      "res\030\002 \003(\003\022\036\n\026temperatureCoefficient\030\003 \001(" +
+      "\003\022\022\n\nimageWidth\030\004 \001(\003\022\023\n\013imageHeight\030\005 \001" +
+      "(\003\022\031\n\014positionType\030\006 \001(\tH\001\210\001\001\022\034\n\017acquisi" +
+      "tionTime\030\007 \001(\tH\002\210\001\001\0222\n\renvironParams\030\010 \003" +
+      "(\0132\033.device.EnvironParamRequest\022\n\n\002sn\030\t " +
+      "\001(\t\022\017\n\007checkId\030\n \001(\tB\010\n\006_msgIdB\017\n\r_posit" +
+      "ionTypeB\022\n\020_acquisitionTime\"o\n\023EnvironPa" +
+      "ramRequest\022\014\n\004type\030\001 \001(\003\022\020\n\010typeText\030\002 \001" +
+      "(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(" +
+      "\t\022\021\n\tasDefault\030\005 \001(\010\"\206\003\n\022InfraredVoRespo" +
+      "nse\022\n\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017temper" +
+      "aturesUrl\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020\n" +
+      "\010imageUrl\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013i" +
+      "mageHeight\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024" +
+      "\n\014positionName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t" +
+      "\022\036\n\026temperatureCoefficient\030\013 \001(\003\022\020\n\010uniq" +
+      "ueId\030\014 \001(\t\022\027\n\017acquisitionTime\030\r \001(\t\0222\n\re" +
+      "nvironParams\030\016 \003(\0132\033.device.EnvironParam" +
+      "Request\022,\n\rcheckRecordVo\030\017 \001(\0132\025.device." +
+      "CheckRecordVo\"\302\002\n\rCheckRecordVo\022\n\n\002id\030\001 " +
+      "\001(\003\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientId\030\003 \001" +
+      "(\003\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010" +
+      "username\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender\030" +
+      "\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\tcheckType\030\n \001(\003\022\017\n" +
+      "\007project\030\013 \001(\003\022\023\n\013projectName\030\014 \001(\t\022\023\n\013c" +
+      "heckStatus\030\r \001(\003\022\027\n\017applicationTime\030\016 \001(" +
+      "\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode\030\020 \001(\t\022" +
+      "\021\n\taliasName\030\021 \001(\t\"Y\n!CreateCheckRecordI" +
+      "nsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013checkReco" +
+      "rd\030\002 \001(\0132\023.device.CheckRecord\"\376\002\n\013CheckR" +
+      "ecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001" +
+      "(\t\022\021\n\tpatientId\030\003 \001(\003\022\024\n\007checkId\030\004 \001(\tH\001" +
+      "\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 " +
+      "\001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010" +
+      " \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\026\n\tcheckType" +
+      "\030\n \001(\003H\007\210\001\001\022\024\n\007project\030\013 \001(\003H\010\210\001\001\022\030\n\013che" +
+      "ckStatus\030\014 \001(\003H\t\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n" +
+      "\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_ge" +
+      "nderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_projectB\016" +
+      "\n\014_checkStatus\"#\n\023CreateCheckResponse\022\014\n" +
+      "\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002sn\030\001 \001" +
+      "(\t\"B\n\024CheckAliasVoResponse\022*\n\014checkAlias" +
+      "Vo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014CheckA" +
+      "liasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 \001(\t\022\017" +
+      "\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(\t\022\021\n\t" +
+      "aliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024Ch" +
+      "eckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013c" +
+      "heckStatus\030\002 \001(\003\"%\n\025CheckIdStatusRespons" +
+      "e\022\014\n\004flag\030\001 \001(\0102\303\007\n\014CheckService\022u\n\016Uplo" +
+      "adInfrared\022\033.device.InfraredDataRequest\032" +
+      "\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037/in" +
+      "frared-check/infrared/upload:\001*\022\214\001\n\024Quer" +
+      "yClinicCheckList\022\".device.ClinicCheckQue" +
+      "ryDtoRequest\032#.device.CheckInfoListVoPag" +
+      "eResponse\"+\202\323\344\223\002%\" /infrared-check/clini" +
+      "cCheck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022" +
+      "\".device.DeviceCheckQueryDtoRequest\032#.de" +
+      "vice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%" +
+      "\" /infrared-check/deviceCheck/list:\001*\022\200\001" +
+      "\n\027CreateClinicCheckRecord\022\023.device.Check" +
+      "Record\032\033.device.CreateCheckResponse\"3\202\323\344" +
+      "\223\002-\"(/infrared-check/clinicCheck/createR" +
+      "ecord:\001*\022\220\001\n\027CreateDeviceCheckRecord\022).d" +
+      "evice.CreateCheckRecordInsertDtoRequest\032" +
+      "\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(/infrare" +
+      "d-check/deviceCheck/createRecord:\001*\022\177\n\023G" +
+      "etDeviceCheckAlias\022\027.device.DeviceSnRequ" +
+      "est\032\034.device.CheckAliasVoResponse\"1\202\323\344\223\002" +
+      "+\022)/infrared-check/deviceCheck/getCheckA" +
+      "lias\022\206\001\n\025UpdateStatusByCheckId\022\034.device." +
+      "CheckIdStatusRequest\032\035.device.CheckIdSta" +
+      "tusResponse\"0\202\323\344\223\002*\"%/infrared-check/upd" +
+      "ateStatusByCheckId:\001*B9\n\006deviceB\005CheckZ(" +
+      "gitlab.yzygs.com/physician/idl/go/device" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22414,13 +22830,13 @@ public final class Check {
     internal_static_device_ClinicCheckQueryDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_ClinicCheckQueryDtoRequest_descriptor,
-        new java.lang.String[] { "Search", "CheckId", "CheckStatus", "ClinicCode", "CheckType", "StartTime", "EndTime", "Current", "Size", });
+        new java.lang.String[] { "Search", "CheckId", "PatientId", "CheckStatus", "ClinicCode", "CheckType", "StartTime", "EndTime", "Current", "Size", "Search", "CheckId", "PatientId", "CheckStatus", "ClinicCode", "CheckType", "StartTime", "EndTime", });
     internal_static_device_DeviceCheckQueryDtoRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_device_DeviceCheckQueryDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceCheckQueryDtoRequest_descriptor,
-        new java.lang.String[] { "Sn", "Username", "Phone", "CheckType", "CheckStatus", "StartTime", "EndTime", "Current", "Size", });
+        new java.lang.String[] { "Sn", "Username", "Phone", "CheckType", "CheckStatus", "StartTime", "EndTime", "Current", "Size", "Username", "Phone", "CheckType", "CheckStatus", "StartTime", "EndTime", });
     internal_static_device_CheckInfoListVoPageResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_device_CheckInfoListVoPageResponse_fieldAccessorTable = new
@@ -22432,7 +22848,7 @@ public final class Check {
     internal_static_device_InfraredDataRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_InfraredDataRequest_descriptor,
-        new java.lang.String[] { "MsgId", "Temperatures", "TemperatureCoefficient", "ImageWidth", "ImageHeight", "PositionType", "AcquisitionTime", "EnvironParams", "Sn", "CheckId", });
+        new java.lang.String[] { "MsgId", "Temperatures", "TemperatureCoefficient", "ImageWidth", "ImageHeight", "PositionType", "AcquisitionTime", "EnvironParams", "Sn", "CheckId", "MsgId", "PositionType", "AcquisitionTime", });
     internal_static_device_EnvironParamRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_device_EnvironParamRequest_fieldAccessorTable = new
@@ -22456,13 +22872,13 @@ public final class Check {
     internal_static_device_CreateCheckRecordInsertDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateCheckRecordInsertDtoRequest_descriptor,
-        new java.lang.String[] { "Sn", "Request", });
-    internal_static_device_CreateCheckRecordRequest_descriptor =
+        new java.lang.String[] { "Sn", "CheckRecord", });
+    internal_static_device_CheckRecord_descriptor =
       getDescriptor().getMessageTypes().get(8);
-    internal_static_device_CreateCheckRecordRequest_fieldAccessorTable = new
+    internal_static_device_CheckRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_device_CreateCheckRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "CheckStatus", "ApplicationTime", "CheckTime", "CreateTime", "UpdateTime", });
+        internal_static_device_CheckRecord_descriptor,
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "CheckStatus", "Id", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "CheckStatus", });
     internal_static_device_CreateCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_device_CreateCheckResponse_fieldAccessorTable = new

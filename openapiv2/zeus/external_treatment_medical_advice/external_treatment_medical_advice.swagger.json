@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail"
+              "$ref": "#/definitions/external_treatment_medical_adviceCreateUpdateResponse"
             }
           },
           "default": {
@@ -84,6 +84,23 @@
     }
   },
   "definitions": {
+    "external_treatment_medical_adviceCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "title": "外治医嘱详情信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
       "type": "object",
       "properties": {
@@ -91,12 +108,12 @@
           "type": "string",
           "format": "int64"
         },
-        "medicalRecordId": {
+        "medical_record_id": {
           "type": "string",
           "format": "int64",
           "title": "病历id"
         },
-        "medicalAdvice": {
+        "medical_advice": {
           "type": "string",
           "title": "医嘱事项"
         },
@@ -118,7 +135,7 @@
     "external_treatment_medical_adviceExternalTreatmentPlanRequest": {
       "type": "object",
       "properties": {
-        "externalTreatmentProject": {
+        "external_treatment_project": {
           "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentProject",
           "title": "外治项目"
         },
@@ -139,12 +156,12 @@
           "type": "string",
           "format": "int64"
         },
-        "externalTreatmentMedicalAdviceId": {
+        "external_treatment_medical_advice_id": {
           "type": "string",
           "format": "int64",
           "title": "外治医嘱id"
         },
-        "projectId": {
+        "project_id": {
           "type": "string",
           "title": "项目id"
         },
@@ -180,10 +197,14 @@
           "type": "string",
           "format": "int64"
         },
-        "externalTreatmentProjectId": {
+        "external_treatment_project_id": {
           "type": "string",
           "format": "int64",
           "title": "外治项目id"
+        },
+        "code": {
+          "type": "string",
+          "title": "材料编码"
         },
         "name": {
           "type": "string",

@@ -29,40 +29,50 @@ public final class ExternalTreatmentPlanOuterClass {
      * 项目名称
      * </pre>
      *
-     * <code>string name = 2;</code>
-     * @return The name.
+     * <code>string plan_name = 2;</code>
+     * @return The planName.
      */
-    java.lang.String getName();
+    java.lang.String getPlanName();
     /**
      * <pre>
      * 项目名称
      * </pre>
      *
-     * <code>string name = 2;</code>
-     * @return The bytes for name.
+     * <code>string plan_name = 2;</code>
+     * @return The bytes for planName.
      */
     com.google.protobuf.ByteString
-        getNameBytes();
+        getPlanNameBytes();
 
     /**
      * <pre>
-     * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+     * 项目编码
      * </pre>
      *
-     * <code>int64 type = 3;</code>
+     * <code>string plan_code = 3;</code>
+     * @return The planCode.
+     */
+    java.lang.String getPlanCode();
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 3;</code>
+     * @return The bytes for planCode.
+     */
+    com.google.protobuf.ByteString
+        getPlanCodeBytes();
+
+    /**
+     * <pre>
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+     * </pre>
+     *
+     * <code>int64 type = 4;</code>
      * @return The type.
      */
     long getType();
-
-    /**
-     * <pre>
-     * 价格(分)
-     * </pre>
-     *
-     * <code>int64 price = 4;</code>
-     * @return The price.
-     */
-    long getPrice();
 
     /**
      * <pre>
@@ -76,43 +86,43 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The creator.
+     * <code>string operator = 6;</code>
+     * @return The operator.
      */
-    java.lang.String getCreator();
+    java.lang.String getOperator();
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The bytes for creator.
+     * <code>string operator = 6;</code>
+     * @return The bytes for operator.
      */
     com.google.protobuf.ByteString
-        getCreatorBytes();
+        getOperatorBytes();
 
     /**
      * <pre>
-     * 创建时间
+     * 操作时间
      * </pre>
      *
-     * <code>string create_time = 7;</code>
-     * @return The createTime.
+     * <code>string operation_time = 7;</code>
+     * @return The operationTime.
      */
-    java.lang.String getCreateTime();
+    java.lang.String getOperationTime();
     /**
      * <pre>
-     * 创建时间
+     * 操作时间
      * </pre>
      *
-     * <code>string create_time = 7;</code>
-     * @return The bytes for createTime.
+     * <code>string operation_time = 7;</code>
+     * @return The bytes for operationTime.
      */
     com.google.protobuf.ByteString
-        getCreateTimeBytes();
+        getOperationTimeBytes();
 
     /**
      * <pre>
@@ -126,25 +136,59 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The mechanismCode.
      */
-    java.lang.String getMechanismId();
+    java.lang.String getMechanismCode();
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The bytes for mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The bytes for mechanismCode.
      */
     com.google.protobuf.ByteString
-        getMechanismIdBytes();
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <pre>
+     * 项目属性， 1官方 2机构自定义
+     * </pre>
+     *
+     * <code>int64 attribute = 11;</code>
+     * @return The attribute.
+     */
+    long getAttribute();
   }
   /**
+   * <pre>
+   * 外治方案机构授权表
+   * </pre>
+   *
    * Protobuf type {@code apollo.external_treatment_plan.ExternalTreatmentPlanAllocation}
    */
   public static final class ExternalTreatmentPlanAllocation extends
@@ -157,10 +201,12 @@ public final class ExternalTreatmentPlanOuterClass {
       super(builder);
     }
     private ExternalTreatmentPlanAllocation() {
-      name_ = "";
-      creator_ = "";
-      createTime_ = "";
-      mechanismId_ = "";
+      planName_ = "";
+      planCode_ = "";
+      operator_ = "";
+      operationTime_ = "";
+      mechanismCode_ = "";
+      mechanismName_ = "";
     }
 
     @java.lang.Override
@@ -194,27 +240,27 @@ public final class ExternalTreatmentPlanOuterClass {
       return id_;
     }
 
-    public static final int NAME_FIELD_NUMBER = 2;
+    public static final int PLAN_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
+    private volatile java.lang.Object planName_ = "";
     /**
      * <pre>
      * 项目名称
      * </pre>
      *
-     * <code>string name = 2;</code>
-     * @return The name.
+     * <code>string plan_name = 2;</code>
+     * @return The planName.
      */
     @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
+    public java.lang.String getPlanName() {
+      java.lang.Object ref = planName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        name_ = s;
+        planName_ = s;
         return s;
       }
     }
@@ -223,52 +269,84 @@ public final class ExternalTreatmentPlanOuterClass {
      * 项目名称
      * </pre>
      *
-     * <code>string name = 2;</code>
-     * @return The bytes for name.
+     * <code>string plan_name = 2;</code>
+     * @return The bytes for planName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
+        getPlanNameBytes() {
+      java.lang.Object ref = planName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        name_ = b;
+        planName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int TYPE_FIELD_NUMBER = 3;
+    public static final int PLAN_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planCode_ = "";
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 3;</code>
+     * @return The planCode.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanCode() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 3;</code>
+     * @return The bytes for planCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanCodeBytes() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 4;
     private long type_ = 0L;
     /**
      * <pre>
-     * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
      * </pre>
      *
-     * <code>int64 type = 3;</code>
+     * <code>int64 type = 4;</code>
      * @return The type.
      */
     @java.lang.Override
     public long getType() {
       return type_;
-    }
-
-    public static final int PRICE_FIELD_NUMBER = 4;
-    private long price_ = 0L;
-    /**
-     * <pre>
-     * 价格(分)
-     * </pre>
-     *
-     * <code>int64 price = 4;</code>
-     * @return The price.
-     */
-    @java.lang.Override
-    public long getPrice() {
-      return price_;
     }
 
     public static final int DURATION_FIELD_NUMBER = 5;
@@ -286,94 +364,94 @@ public final class ExternalTreatmentPlanOuterClass {
       return duration_;
     }
 
-    public static final int CREATOR_FIELD_NUMBER = 6;
+    public static final int OPERATOR_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object creator_ = "";
+    private volatile java.lang.Object operator_ = "";
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The creator.
+     * <code>string operator = 6;</code>
+     * @return The operator.
      */
     @java.lang.Override
-    public java.lang.String getCreator() {
-      java.lang.Object ref = creator_;
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        creator_ = s;
+        operator_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The bytes for creator.
+     * <code>string operator = 6;</code>
+     * @return The bytes for operator.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCreatorBytes() {
-      java.lang.Object ref = creator_;
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        creator_ = b;
+        operator_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CREATE_TIME_FIELD_NUMBER = 7;
+    public static final int OPERATION_TIME_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object createTime_ = "";
+    private volatile java.lang.Object operationTime_ = "";
     /**
      * <pre>
-     * 创建时间
+     * 操作时间
      * </pre>
      *
-     * <code>string create_time = 7;</code>
-     * @return The createTime.
+     * <code>string operation_time = 7;</code>
+     * @return The operationTime.
      */
     @java.lang.Override
-    public java.lang.String getCreateTime() {
-      java.lang.Object ref = createTime_;
+    public java.lang.String getOperationTime() {
+      java.lang.Object ref = operationTime_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        createTime_ = s;
+        operationTime_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 创建时间
+     * 操作时间
      * </pre>
      *
-     * <code>string create_time = 7;</code>
-     * @return The bytes for createTime.
+     * <code>string operation_time = 7;</code>
+     * @return The bytes for operationTime.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCreateTimeBytes() {
-      java.lang.Object ref = createTime_;
+        getOperationTimeBytes() {
+      java.lang.Object ref = operationTime_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        createTime_ = b;
+        operationTime_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -395,51 +473,113 @@ public final class ExternalTreatmentPlanOuterClass {
       return status_;
     }
 
-    public static final int MECHANISM_ID_FIELD_NUMBER = 9;
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object mechanismId_ = "";
+    private volatile java.lang.Object mechanismCode_ = "";
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The mechanismCode.
      */
     @java.lang.Override
-    public java.lang.String getMechanismId() {
-      java.lang.Object ref = mechanismId_;
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        mechanismId_ = s;
+        mechanismCode_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The bytes for mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The bytes for mechanismCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getMechanismIdBytes() {
-      java.lang.Object ref = mechanismId_;
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        mechanismId_ = b;
+        mechanismCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ATTRIBUTE_FIELD_NUMBER = 11;
+    private long attribute_ = 0L;
+    /**
+     * <pre>
+     * 项目属性， 1官方 2机构自定义
+     * </pre>
+     *
+     * <code>int64 attribute = 11;</code>
+     * @return The attribute.
+     */
+    @java.lang.Override
+    public long getAttribute() {
+      return attribute_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -459,29 +599,35 @@ public final class ExternalTreatmentPlanOuterClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, planName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, planCode_);
       }
       if (type_ != 0L) {
-        output.writeInt64(3, type_);
-      }
-      if (price_ != 0L) {
-        output.writeInt64(4, price_);
+        output.writeInt64(4, type_);
       }
       if (duration_ != 0L) {
         output.writeInt64(5, duration_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, creator_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operator_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, createTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, operationTime_);
       }
       if (status_ != 0L) {
         output.writeInt64(8, status_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, mechanismName_);
+      }
+      if (attribute_ != 0L) {
+        output.writeInt64(11, attribute_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -496,33 +642,39 @@ public final class ExternalTreatmentPlanOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, planName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, planCode_);
       }
       if (type_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, type_);
-      }
-      if (price_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, price_);
+          .computeInt64Size(4, type_);
       }
       if (duration_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, duration_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, creator_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operator_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, createTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, operationTime_);
       }
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, status_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, mechanismName_);
+      }
+      if (attribute_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, attribute_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -541,22 +693,26 @@ public final class ExternalTreatmentPlanOuterClass {
 
       if (getId()
           != other.getId()) return false;
-      if (!getName()
-          .equals(other.getName())) return false;
+      if (!getPlanName()
+          .equals(other.getPlanName())) return false;
+      if (!getPlanCode()
+          .equals(other.getPlanCode())) return false;
       if (getType()
           != other.getType()) return false;
-      if (getPrice()
-          != other.getPrice()) return false;
       if (getDuration()
           != other.getDuration()) return false;
-      if (!getCreator()
-          .equals(other.getCreator())) return false;
-      if (!getCreateTime()
-          .equals(other.getCreateTime())) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
+      if (!getOperationTime()
+          .equals(other.getOperationTime())) return false;
       if (getStatus()
           != other.getStatus()) return false;
-      if (!getMechanismId()
-          .equals(other.getMechanismId())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (getAttribute()
+          != other.getAttribute()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -571,26 +727,30 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanName().hashCode();
+      hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanCode().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getType());
-      hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPrice());
       hash = (37 * hash) + DURATION_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDuration());
-      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
-      hash = (53 * hash) + getCreator().hashCode();
-      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
+      hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOperationTime().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
-      hash = (37 * hash) + MECHANISM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMechanismId().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (37 * hash) + ATTRIBUTE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAttribute());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -689,6 +849,10 @@ public final class ExternalTreatmentPlanOuterClass {
       return builder;
     }
     /**
+     * <pre>
+     * 外治方案机构授权表
+     * </pre>
+     *
      * Protobuf type {@code apollo.external_treatment_plan.ExternalTreatmentPlanAllocation}
      */
     public static final class Builder extends
@@ -723,14 +887,16 @@ public final class ExternalTreatmentPlanOuterClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        name_ = "";
+        planName_ = "";
+        planCode_ = "";
         type_ = 0L;
-        price_ = 0L;
         duration_ = 0L;
-        creator_ = "";
-        createTime_ = "";
+        operator_ = "";
+        operationTime_ = "";
         status_ = 0L;
-        mechanismId_ = "";
+        mechanismCode_ = "";
+        mechanismName_ = "";
+        attribute_ = 0L;
         return this;
       }
 
@@ -768,28 +934,34 @@ public final class ExternalTreatmentPlanOuterClass {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.name_ = name_;
+          result.planName_ = planName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.type_ = type_;
+          result.planCode_ = planCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.price_ = price_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.duration_ = duration_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.creator_ = creator_;
+          result.operator_ = operator_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.createTime_ = createTime_;
+          result.operationTime_ = operationTime_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.mechanismId_ = mechanismId_;
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.attribute_ = attribute_;
         }
       }
 
@@ -840,37 +1012,47 @@ public final class ExternalTreatmentPlanOuterClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
+        if (!other.getPlanName().isEmpty()) {
+          planName_ = other.planName_;
           bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getPlanCode().isEmpty()) {
+          planCode_ = other.planCode_;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (other.getType() != 0L) {
           setType(other.getType());
         }
-        if (other.getPrice() != 0L) {
-          setPrice(other.getPrice());
-        }
         if (other.getDuration() != 0L) {
           setDuration(other.getDuration());
         }
-        if (!other.getCreator().isEmpty()) {
-          creator_ = other.creator_;
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getCreateTime().isEmpty()) {
-          createTime_ = other.createTime_;
+        if (!other.getOperationTime().isEmpty()) {
+          operationTime_ = other.operationTime_;
           bitField0_ |= 0x00000040;
           onChanged();
         }
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
-        if (!other.getMechanismId().isEmpty()) {
-          mechanismId_ = other.mechanismId_;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
           bitField0_ |= 0x00000100;
           onChanged();
+        }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (other.getAttribute() != 0L) {
+          setAttribute(other.getAttribute());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -904,17 +1086,17 @@ public final class ExternalTreatmentPlanOuterClass {
                 break;
               } // case 8
               case 18: {
-                name_ = input.readStringRequireUtf8();
+                planName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                type_ = input.readInt64();
+              case 26: {
+                planCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 32: {
-                price_ = input.readInt64();
+                type_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
@@ -924,12 +1106,12 @@ public final class ExternalTreatmentPlanOuterClass {
                 break;
               } // case 40
               case 50: {
-                creator_ = input.readStringRequireUtf8();
+                operator_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 58: {
-                createTime_ = input.readStringRequireUtf8();
+                operationTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
@@ -939,10 +1121,20 @@ public final class ExternalTreatmentPlanOuterClass {
                 break;
               } // case 64
               case 74: {
-                mechanismId_ = input.readStringRequireUtf8();
+                mechanismCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 88: {
+                attribute_ = input.readInt64();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -992,22 +1184,22 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private java.lang.Object name_ = "";
+      private java.lang.Object planName_ = "";
       /**
        * <pre>
        * 项目名称
        * </pre>
        *
-       * <code>string name = 2;</code>
-       * @return The name.
+       * <code>string plan_name = 2;</code>
+       * @return The planName.
        */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
+      public java.lang.String getPlanName() {
+        java.lang.Object ref = planName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          name_ = s;
+          planName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1018,17 +1210,17 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 2;</code>
-       * @return The bytes for name.
+       * <code>string plan_name = 2;</code>
+       * @return The bytes for planName.
        */
       public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
+          getPlanNameBytes() {
+        java.lang.Object ref = planName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          name_ = b;
+          planName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1039,14 +1231,14 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 2;</code>
-       * @param value The name to set.
+       * <code>string plan_name = 2;</code>
+       * @param value The planName to set.
        * @return This builder for chaining.
        */
-      public Builder setName(
+      public Builder setPlanName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        name_ = value;
+        planName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -1056,11 +1248,11 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 2;</code>
+       * <code>string plan_name = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
+      public Builder clearPlanName() {
+        planName_ = getDefaultInstance().getPlanName();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -1070,16 +1262,108 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 2;</code>
-       * @param value The bytes for name to set.
+       * <code>string plan_name = 2;</code>
+       * @param value The bytes for planName to set.
        * @return This builder for chaining.
        */
-      public Builder setNameBytes(
+      public Builder setPlanNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        name_ = value;
+        planName_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object planCode_ = "";
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @return The planCode.
+       */
+      public java.lang.String getPlanCode() {
+        java.lang.Object ref = planCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @return The bytes for planCode.
+       */
+      public com.google.protobuf.ByteString
+          getPlanCodeBytes() {
+        java.lang.Object ref = planCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @param value The planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanCode() {
+        planCode_ = getDefaultInstance().getPlanCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @param value The bytes for planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planCode_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1087,10 +1371,10 @@ public final class ExternalTreatmentPlanOuterClass {
       private long type_ ;
       /**
        * <pre>
-       * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
-       * <code>int64 type = 3;</code>
+       * <code>int64 type = 4;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -1099,75 +1383,31 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
-       * <code>int64 type = 3;</code>
+       * <code>int64 type = 4;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
       public Builder setType(long value) {
 
         type_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-       * </pre>
-       *
-       * <code>int64 type = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        type_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long price_ ;
-      /**
-       * <pre>
-       * 价格(分)
-       * </pre>
-       *
-       * <code>int64 price = 4;</code>
-       * @return The price.
-       */
-      @java.lang.Override
-      public long getPrice() {
-        return price_;
-      }
-      /**
-       * <pre>
-       * 价格(分)
-       * </pre>
-       *
-       * <code>int64 price = 4;</code>
-       * @param value The price to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPrice(long value) {
-
-        price_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 价格(分)
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
-       * <code>int64 price = 4;</code>
+       * <code>int64 type = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPrice() {
+      public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        price_ = 0L;
+        type_ = 0L;
         onChanged();
         return this;
       }
@@ -1216,22 +1456,22 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private java.lang.Object creator_ = "";
+      private java.lang.Object operator_ = "";
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @return The creator.
+       * <code>string operator = 6;</code>
+       * @return The operator.
        */
-      public java.lang.String getCreator() {
-        java.lang.Object ref = creator_;
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          creator_ = s;
+          operator_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1239,20 +1479,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @return The bytes for creator.
+       * <code>string operator = 6;</code>
+       * @return The bytes for operator.
        */
       public com.google.protobuf.ByteString
-          getCreatorBytes() {
-        java.lang.Object ref = creator_;
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          creator_ = b;
+          operator_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1260,70 +1500,70 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @param value The creator to set.
+       * <code>string operator = 6;</code>
+       * @param value The operator to set.
        * @return This builder for chaining.
        */
-      public Builder setCreator(
+      public Builder setOperator(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        creator_ = value;
+        operator_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
+       * <code>string operator = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCreator() {
-        creator_ = getDefaultInstance().getCreator();
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @param value The bytes for creator to set.
+       * <code>string operator = 6;</code>
+       * @param value The bytes for operator to set.
        * @return This builder for chaining.
        */
-      public Builder setCreatorBytes(
+      public Builder setOperatorBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        creator_ = value;
+        operator_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
 
-      private java.lang.Object createTime_ = "";
+      private java.lang.Object operationTime_ = "";
       /**
        * <pre>
-       * 创建时间
+       * 操作时间
        * </pre>
        *
-       * <code>string create_time = 7;</code>
-       * @return The createTime.
+       * <code>string operation_time = 7;</code>
+       * @return The operationTime.
        */
-      public java.lang.String getCreateTime() {
-        java.lang.Object ref = createTime_;
+      public java.lang.String getOperationTime() {
+        java.lang.Object ref = operationTime_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          createTime_ = s;
+          operationTime_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1331,20 +1571,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 创建时间
+       * 操作时间
        * </pre>
        *
-       * <code>string create_time = 7;</code>
-       * @return The bytes for createTime.
+       * <code>string operation_time = 7;</code>
+       * @return The bytes for operationTime.
        */
       public com.google.protobuf.ByteString
-          getCreateTimeBytes() {
-        java.lang.Object ref = createTime_;
+          getOperationTimeBytes() {
+        java.lang.Object ref = operationTime_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          createTime_ = b;
+          operationTime_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1352,49 +1592,49 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 创建时间
+       * 操作时间
        * </pre>
        *
-       * <code>string create_time = 7;</code>
-       * @param value The createTime to set.
+       * <code>string operation_time = 7;</code>
+       * @param value The operationTime to set.
        * @return This builder for chaining.
        */
-      public Builder setCreateTime(
+      public Builder setOperationTime(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        createTime_ = value;
+        operationTime_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 创建时间
+       * 操作时间
        * </pre>
        *
-       * <code>string create_time = 7;</code>
+       * <code>string operation_time = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCreateTime() {
-        createTime_ = getDefaultInstance().getCreateTime();
+      public Builder clearOperationTime() {
+        operationTime_ = getDefaultInstance().getOperationTime();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 创建时间
+       * 操作时间
        * </pre>
        *
-       * <code>string create_time = 7;</code>
-       * @param value The bytes for createTime to set.
+       * <code>string operation_time = 7;</code>
+       * @param value The bytes for operationTime to set.
        * @return This builder for chaining.
        */
-      public Builder setCreateTimeBytes(
+      public Builder setOperationTimeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        createTime_ = value;
+        operationTime_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
@@ -1444,22 +1684,22 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private java.lang.Object mechanismId_ = "";
+      private java.lang.Object mechanismCode_ = "";
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @return The mechanismId.
+       * <code>string mechanism_code = 9;</code>
+       * @return The mechanismCode.
        */
-      public java.lang.String getMechanismId() {
-        java.lang.Object ref = mechanismId_;
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          mechanismId_ = s;
+          mechanismCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1467,20 +1707,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @return The bytes for mechanismId.
+       * <code>string mechanism_code = 9;</code>
+       * @return The bytes for mechanismCode.
        */
       public com.google.protobuf.ByteString
-          getMechanismIdBytes() {
-        java.lang.Object ref = mechanismId_;
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          mechanismId_ = b;
+          mechanismCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1488,50 +1728,186 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @param value The mechanismId to set.
+       * <code>string mechanism_code = 9;</code>
+       * @param value The mechanismCode to set.
        * @return This builder for chaining.
        */
-      public Builder setMechanismId(
+      public Builder setMechanismCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        mechanismId_ = value;
+        mechanismCode_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
+       * <code>string mechanism_code = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMechanismId() {
-        mechanismId_ = getDefaultInstance().getMechanismId();
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @param value The bytes for mechanismId to set.
+       * <code>string mechanism_code = 9;</code>
+       * @param value The bytes for mechanismCode to set.
        * @return This builder for chaining.
        */
-      public Builder setMechanismIdBytes(
+      public Builder setMechanismCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        mechanismId_ = value;
+        mechanismCode_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private long attribute_ ;
+      /**
+       * <pre>
+       * 项目属性， 1官方 2机构自定义
+       * </pre>
+       *
+       * <code>int64 attribute = 11;</code>
+       * @return The attribute.
+       */
+      @java.lang.Override
+      public long getAttribute() {
+        return attribute_;
+      }
+      /**
+       * <pre>
+       * 项目属性， 1官方 2机构自定义
+       * </pre>
+       *
+       * <code>int64 attribute = 11;</code>
+       * @param value The attribute to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAttribute(long value) {
+
+        attribute_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目属性， 1官方 2机构自定义
+       * </pre>
+       *
+       * <code>int64 attribute = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAttribute() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        attribute_ = 0L;
         onChanged();
         return this;
       }
@@ -1599,279 +1975,136 @@ public final class ExternalTreatmentPlanOuterClass {
 
   }
 
-  public interface CreateUpdatePlanAllocationRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest)
+  public interface UpdatePlanAllocationRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.UpdatePlanAllocationRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
      * <pre>
-     * 项目名称
+     * 项目编码
      * </pre>
      *
-     * <code>string name = 1;</code>
-     * @return The name.
+     * <code>string plan_code = 1;</code>
+     * @return The planCode.
      */
-    java.lang.String getName();
+    java.lang.String getPlanCode();
     /**
      * <pre>
-     * 项目名称
+     * 项目编码
      * </pre>
      *
-     * <code>string name = 1;</code>
-     * @return The bytes for name.
+     * <code>string plan_code = 1;</code>
+     * @return The bytes for planCode.
      */
     com.google.protobuf.ByteString
-        getNameBytes();
-
-    /**
-     * <pre>
-     * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-     * </pre>
-     *
-     * <code>int64 type = 2;</code>
-     * @return The type.
-     */
-    long getType();
-
-    /**
-     * <pre>
-     * 价格(分)
-     * </pre>
-     *
-     * <code>int64 price = 3;</code>
-     * @return The price.
-     */
-    long getPrice();
+        getPlanCodeBytes();
 
     /**
      * <pre>
      * 时长(分钟)
      * </pre>
      *
-     * <code>int64 duration = 4;</code>
+     * <code>int64 duration = 2;</code>
      * @return The duration.
      */
     long getDuration();
-
-    /**
-     * <pre>
-     * 状态 1启用 -1停用
-     * </pre>
-     *
-     * <code>int64 status = 5;</code>
-     * @return The status.
-     */
-    long getStatus();
-
-    /**
-     * <pre>
-     * 机构id
-     * </pre>
-     *
-     * <code>string mechanism_id = 9;</code>
-     * @return The mechanismId.
-     */
-    java.lang.String getMechanismId();
-    /**
-     * <pre>
-     * 机构id
-     * </pre>
-     *
-     * <code>string mechanism_id = 9;</code>
-     * @return The bytes for mechanismId.
-     */
-    com.google.protobuf.ByteString
-        getMechanismIdBytes();
   }
   /**
-   * Protobuf type {@code apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest}
+   * Protobuf type {@code apollo.external_treatment_plan.UpdatePlanAllocationRequest}
    */
-  public static final class CreateUpdatePlanAllocationRequest extends
+  public static final class UpdatePlanAllocationRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest)
-      CreateUpdatePlanAllocationRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_plan.UpdatePlanAllocationRequest)
+      UpdatePlanAllocationRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use CreateUpdatePlanAllocationRequest.newBuilder() to construct.
-    private CreateUpdatePlanAllocationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use UpdatePlanAllocationRequest.newBuilder() to construct.
+    private UpdatePlanAllocationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private CreateUpdatePlanAllocationRequest() {
-      name_ = "";
-      mechanismId_ = "";
+    private UpdatePlanAllocationRequest() {
+      planCode_ = "";
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new CreateUpdatePlanAllocationRequest();
+      return new UpdatePlanAllocationRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_descriptor;
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_fieldAccessorTable
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest.Builder.class);
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest.Builder.class);
     }
 
-    public static final int NAME_FIELD_NUMBER = 1;
+    public static final int PLAN_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
+    private volatile java.lang.Object planCode_ = "";
     /**
      * <pre>
-     * 项目名称
+     * 项目编码
      * </pre>
      *
-     * <code>string name = 1;</code>
-     * @return The name.
+     * <code>string plan_code = 1;</code>
+     * @return The planCode.
      */
     @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
+    public java.lang.String getPlanCode() {
+      java.lang.Object ref = planCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        name_ = s;
+        planCode_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 项目名称
+     * 项目编码
      * </pre>
      *
-     * <code>string name = 1;</code>
-     * @return The bytes for name.
+     * <code>string plan_code = 1;</code>
+     * @return The bytes for planCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
+        getPlanCodeBytes() {
+      java.lang.Object ref = planCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        name_ = b;
+        planCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int TYPE_FIELD_NUMBER = 2;
-    private long type_ = 0L;
-    /**
-     * <pre>
-     * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-     * </pre>
-     *
-     * <code>int64 type = 2;</code>
-     * @return The type.
-     */
-    @java.lang.Override
-    public long getType() {
-      return type_;
-    }
-
-    public static final int PRICE_FIELD_NUMBER = 3;
-    private long price_ = 0L;
-    /**
-     * <pre>
-     * 价格(分)
-     * </pre>
-     *
-     * <code>int64 price = 3;</code>
-     * @return The price.
-     */
-    @java.lang.Override
-    public long getPrice() {
-      return price_;
-    }
-
-    public static final int DURATION_FIELD_NUMBER = 4;
+    public static final int DURATION_FIELD_NUMBER = 2;
     private long duration_ = 0L;
     /**
      * <pre>
      * 时长(分钟)
      * </pre>
      *
-     * <code>int64 duration = 4;</code>
+     * <code>int64 duration = 2;</code>
      * @return The duration.
      */
     @java.lang.Override
     public long getDuration() {
       return duration_;
-    }
-
-    public static final int STATUS_FIELD_NUMBER = 5;
-    private long status_ = 0L;
-    /**
-     * <pre>
-     * 状态 1启用 -1停用
-     * </pre>
-     *
-     * <code>int64 status = 5;</code>
-     * @return The status.
-     */
-    @java.lang.Override
-    public long getStatus() {
-      return status_;
-    }
-
-    public static final int MECHANISM_ID_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object mechanismId_ = "";
-    /**
-     * <pre>
-     * 机构id
-     * </pre>
-     *
-     * <code>string mechanism_id = 9;</code>
-     * @return The mechanismId.
-     */
-    @java.lang.Override
-    public java.lang.String getMechanismId() {
-      java.lang.Object ref = mechanismId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        mechanismId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 机构id
-     * </pre>
-     *
-     * <code>string mechanism_id = 9;</code>
-     * @return The bytes for mechanismId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMechanismIdBytes() {
-      java.lang.Object ref = mechanismId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        mechanismId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1888,23 +2121,11 @@ public final class ExternalTreatmentPlanOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
-      }
-      if (type_ != 0L) {
-        output.writeInt64(2, type_);
-      }
-      if (price_ != 0L) {
-        output.writeInt64(3, price_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, planCode_);
       }
       if (duration_ != 0L) {
-        output.writeInt64(4, duration_);
-      }
-      if (status_ != 0L) {
-        output.writeInt64(5, status_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismId_);
+        output.writeInt64(2, duration_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1915,27 +2136,12 @@ public final class ExternalTreatmentPlanOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
-      }
-      if (type_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, type_);
-      }
-      if (price_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, price_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, planCode_);
       }
       if (duration_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, duration_);
-      }
-      if (status_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, status_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismId_);
+          .computeInt64Size(2, duration_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1947,23 +2153,15 @@ public final class ExternalTreatmentPlanOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest)) {
+      if (!(obj instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest)) {
         return super.equals(obj);
       }
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest) obj;
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest) obj;
 
-      if (!getName()
-          .equals(other.getName())) return false;
-      if (getType()
-          != other.getType()) return false;
-      if (getPrice()
-          != other.getPrice()) return false;
+      if (!getPlanCode()
+          .equals(other.getPlanCode())) return false;
       if (getDuration()
           != other.getDuration()) return false;
-      if (getStatus()
-          != other.getStatus()) return false;
-      if (!getMechanismId()
-          .equals(other.getMechanismId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1975,65 +2173,54 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getType());
-      hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPrice());
+      hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanCode().hashCode();
       hash = (37 * hash) + DURATION_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDuration());
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
-      hash = (37 * hash) + MECHANISM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMechanismId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(byte[] data)
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(java.io.InputStream input)
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2041,26 +2228,26 @@ public final class ExternalTreatmentPlanOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseDelimitedFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest parseFrom(
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2073,7 +2260,7 @@ public final class ExternalTreatmentPlanOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest prototype) {
+    public static Builder newBuilder(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -2089,26 +2276,26 @@ public final class ExternalTreatmentPlanOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest}
+     * Protobuf type {@code apollo.external_treatment_plan.UpdatePlanAllocationRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest)
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_plan.UpdatePlanAllocationRequest)
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_descriptor;
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_fieldAccessorTable
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest.Builder.class);
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest.Builder.class);
       }
 
-      // Construct using apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest.newBuilder()
+      // Construct using apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest.newBuilder()
       private Builder() {
 
       }
@@ -2122,29 +2309,25 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        name_ = "";
-        type_ = 0L;
-        price_ = 0L;
+        planCode_ = "";
         duration_ = 0L;
-        status_ = 0L;
-        mechanismId_ = "";
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_descriptor;
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_descriptor;
       }
 
       @java.lang.Override
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest getDefaultInstanceForType() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest.getDefaultInstance();
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest getDefaultInstanceForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest build() {
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest result = buildPartial();
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest build() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -2152,32 +2335,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
 
       @java.lang.Override
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest buildPartial() {
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest result = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest(this);
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest buildPartial() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest result = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest result) {
+      private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.name_ = name_;
+          result.planCode_ = planCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.type_ = type_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.price_ = price_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.duration_ = duration_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.status_ = status_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.mechanismId_ = mechanismId_;
         }
       }
 
@@ -2215,37 +2386,23 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest) {
-          return mergeFrom((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest)other);
+        if (other instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest) {
+          return mergeFrom((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest other) {
-        if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest.getDefaultInstance()) return this;
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
+      public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest other) {
+        if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest.getDefaultInstance()) return this;
+        if (!other.getPlanCode().isEmpty()) {
+          planCode_ = other.planCode_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getType() != 0L) {
-          setType(other.getType());
-        }
-        if (other.getPrice() != 0L) {
-          setPrice(other.getPrice());
-        }
         if (other.getDuration() != 0L) {
           setDuration(other.getDuration());
-        }
-        if (other.getStatus() != 0L) {
-          setStatus(other.getStatus());
-        }
-        if (!other.getMechanismId().isEmpty()) {
-          mechanismId_ = other.mechanismId_;
-          bitField0_ |= 0x00000020;
-          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2274,35 +2431,15 @@ public final class ExternalTreatmentPlanOuterClass {
                 done = true;
                 break;
               case 10: {
-                name_ = input.readStringRequireUtf8();
+                planCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 16: {
-                type_ = input.readInt64();
+                duration_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 24: {
-                price_ = input.readInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 32: {
-                duration_ = input.readInt64();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 40: {
-                status_ = input.readInt64();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 40
-              case 74: {
-                mechanismId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2320,22 +2457,22 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object name_ = "";
+      private java.lang.Object planCode_ = "";
       /**
        * <pre>
-       * 项目名称
+       * 项目编码
        * </pre>
        *
-       * <code>string name = 1;</code>
-       * @return The name.
+       * <code>string plan_code = 1;</code>
+       * @return The planCode.
        */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
+      public java.lang.String getPlanCode() {
+        java.lang.Object ref = planCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          name_ = s;
+          planCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -2343,20 +2480,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目名称
+       * 项目编码
        * </pre>
        *
-       * <code>string name = 1;</code>
-       * @return The bytes for name.
+       * <code>string plan_code = 1;</code>
+       * @return The bytes for planCode.
        */
       public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
+          getPlanCodeBytes() {
+        java.lang.Object ref = planCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          name_ = b;
+          planCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -2364,138 +2501,50 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目名称
+       * 项目编码
        * </pre>
        *
-       * <code>string name = 1;</code>
-       * @param value The name to set.
+       * <code>string plan_code = 1;</code>
+       * @param value The planCode to set.
        * @return This builder for chaining.
        */
-      public Builder setName(
+      public Builder setPlanCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        name_ = value;
+        planCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 项目名称
+       * 项目编码
        * </pre>
        *
-       * <code>string name = 1;</code>
+       * <code>string plan_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
+      public Builder clearPlanCode() {
+        planCode_ = getDefaultInstance().getPlanCode();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 项目名称
+       * 项目编码
        * </pre>
        *
-       * <code>string name = 1;</code>
-       * @param value The bytes for name to set.
+       * <code>string plan_code = 1;</code>
+       * @param value The bytes for planCode to set.
        * @return This builder for chaining.
        */
-      public Builder setNameBytes(
+      public Builder setPlanCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        name_ = value;
+        planCode_ = value;
         bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private long type_ ;
-      /**
-       * <pre>
-       * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-       * </pre>
-       *
-       * <code>int64 type = 2;</code>
-       * @return The type.
-       */
-      @java.lang.Override
-      public long getType() {
-        return type_;
-      }
-      /**
-       * <pre>
-       * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-       * </pre>
-       *
-       * <code>int64 type = 2;</code>
-       * @param value The type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setType(long value) {
-
-        type_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 项目类型 1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
-       * </pre>
-       *
-       * <code>int64 type = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        type_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long price_ ;
-      /**
-       * <pre>
-       * 价格(分)
-       * </pre>
-       *
-       * <code>int64 price = 3;</code>
-       * @return The price.
-       */
-      @java.lang.Override
-      public long getPrice() {
-        return price_;
-      }
-      /**
-       * <pre>
-       * 价格(分)
-       * </pre>
-       *
-       * <code>int64 price = 3;</code>
-       * @param value The price to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPrice(long value) {
-
-        price_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 价格(分)
-       * </pre>
-       *
-       * <code>int64 price = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPrice() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        price_ = 0L;
         onChanged();
         return this;
       }
@@ -2506,7 +2555,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * 时长(分钟)
        * </pre>
        *
-       * <code>int64 duration = 4;</code>
+       * <code>int64 duration = 2;</code>
        * @return The duration.
        */
       @java.lang.Override
@@ -2518,14 +2567,14 @@ public final class ExternalTreatmentPlanOuterClass {
        * 时长(分钟)
        * </pre>
        *
-       * <code>int64 duration = 4;</code>
+       * <code>int64 duration = 2;</code>
        * @param value The duration to set.
        * @return This builder for chaining.
        */
       public Builder setDuration(long value) {
 
         duration_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2534,148 +2583,12 @@ public final class ExternalTreatmentPlanOuterClass {
        * 时长(分钟)
        * </pre>
        *
-       * <code>int64 duration = 4;</code>
+       * <code>int64 duration = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearDuration() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
         duration_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long status_ ;
-      /**
-       * <pre>
-       * 状态 1启用 -1停用
-       * </pre>
-       *
-       * <code>int64 status = 5;</code>
-       * @return The status.
-       */
-      @java.lang.Override
-      public long getStatus() {
-        return status_;
-      }
-      /**
-       * <pre>
-       * 状态 1启用 -1停用
-       * </pre>
-       *
-       * <code>int64 status = 5;</code>
-       * @param value The status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatus(long value) {
-
-        status_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 状态 1启用 -1停用
-       * </pre>
-       *
-       * <code>int64 status = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        status_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object mechanismId_ = "";
-      /**
-       * <pre>
-       * 机构id
-       * </pre>
-       *
-       * <code>string mechanism_id = 9;</code>
-       * @return The mechanismId.
-       */
-      public java.lang.String getMechanismId() {
-        java.lang.Object ref = mechanismId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          mechanismId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 机构id
-       * </pre>
-       *
-       * <code>string mechanism_id = 9;</code>
-       * @return The bytes for mechanismId.
-       */
-      public com.google.protobuf.ByteString
-          getMechanismIdBytes() {
-        java.lang.Object ref = mechanismId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          mechanismId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 机构id
-       * </pre>
-       *
-       * <code>string mechanism_id = 9;</code>
-       * @param value The mechanismId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMechanismId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        mechanismId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 机构id
-       * </pre>
-       *
-       * <code>string mechanism_id = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMechanismId() {
-        mechanismId_ = getDefaultInstance().getMechanismId();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 机构id
-       * </pre>
-       *
-       * <code>string mechanism_id = 9;</code>
-       * @param value The bytes for mechanismId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMechanismIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        mechanismId_ = value;
-        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -2692,23 +2605,23 @@ public final class ExternalTreatmentPlanOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_plan.UpdatePlanAllocationRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest)
-    private static final apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_plan.UpdatePlanAllocationRequest)
+    private static final apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest();
+      DEFAULT_INSTANCE = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest();
     }
 
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest getDefaultInstance() {
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<CreateUpdatePlanAllocationRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreateUpdatePlanAllocationRequest>() {
+    private static final com.google.protobuf.Parser<UpdatePlanAllocationRequest>
+        PARSER = new com.google.protobuf.AbstractParser<UpdatePlanAllocationRequest>() {
       @java.lang.Override
-      public CreateUpdatePlanAllocationRequest parsePartialFrom(
+      public UpdatePlanAllocationRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2727,17 +2640,1369 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<CreateUpdatePlanAllocationRequest> parser() {
+    public static com.google.protobuf.Parser<UpdatePlanAllocationRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<CreateUpdatePlanAllocationRequest> getParserForType() {
+    public com.google.protobuf.Parser<UpdatePlanAllocationRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreateUpdatePlanAllocationRequest getDefaultInstanceForType() {
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.UpdatePlanAllocationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CreatePlanAllocationRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.CreatePlanAllocationRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation> 
+        getItemsList();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation getItems(int index);
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_plan.CreatePlanAllocationRequest}
+   */
+  public static final class CreatePlanAllocationRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_plan.CreatePlanAllocationRequest)
+      CreatePlanAllocationRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreatePlanAllocationRequest.newBuilder() to construct.
+    private CreatePlanAllocationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreatePlanAllocationRequest() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreatePlanAllocationRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation> items_;
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_plan.CreatePlanAllocationRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_plan.CreatePlanAllocationRequest)
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstanceForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest build() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest buildPartial() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) {
+          return mergeFrom((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest other) {
+        if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder addItems(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder addItems(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlanAllocation items = 1;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocation.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanAllocationOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_plan.CreatePlanAllocationRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_plan.CreatePlanAllocationRequest)
+    private static final apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest();
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreatePlanAllocationRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CreatePlanAllocationRequest>() {
+      @java.lang.Override
+      public CreatePlanAllocationRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreatePlanAllocationRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreatePlanAllocationRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ChangeStatusRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.ChangeStatusRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    long getStatus();
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_plan.ChangeStatusRequest}
+   */
+  public static final class ChangeStatusRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_plan.ChangeStatusRequest)
+      ChangeStatusRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ChangeStatusRequest.newBuilder() to construct.
+    private ChangeStatusRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ChangeStatusRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ChangeStatusRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ChangeStatusRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ChangeStatusRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 2;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (status_ != 0L) {
+        output.writeInt64(2, status_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, status_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_plan.ChangeStatusRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_plan.ChangeStatusRequest)
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ChangeStatusRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ChangeStatusRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        status_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ChangeStatusRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest getDefaultInstanceForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest build() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest buildPartial() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest result = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.status_ = status_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest) {
+          return mergeFrom((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest other) {
+        if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_plan.ChangeStatusRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_plan.ChangeStatusRequest)
+    private static final apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest();
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ChangeStatusRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ChangeStatusRequest>() {
+      @java.lang.Override
+      public ChangeStatusRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ChangeStatusRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ChangeStatusRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -2760,30 +4025,44 @@ public final class ExternalTreatmentPlanOuterClass {
     long getPageSize();
 
     /**
-     * <code>int64 id = 3;</code>
-     * @return The id.
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 3;</code>
+     * @return The planCode.
      */
-    long getId();
+    java.lang.String getPlanCode();
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 3;</code>
+     * @return The bytes for planCode.
+     */
+    com.google.protobuf.ByteString
+        getPlanCodeBytes();
 
     /**
      * <pre>
      * 项目名称
      * </pre>
      *
-     * <code>string name = 4;</code>
-     * @return The name.
+     * <code>string plan_name = 4;</code>
+     * @return The planName.
      */
-    java.lang.String getName();
+    java.lang.String getPlanName();
     /**
      * <pre>
      * 项目名称
      * </pre>
      *
-     * <code>string name = 4;</code>
-     * @return The bytes for name.
+     * <code>string plan_name = 4;</code>
+     * @return The bytes for planName.
      */
     com.google.protobuf.ByteString
-        getNameBytes();
+        getPlanNameBytes();
 
     /**
      * <pre>
@@ -2797,53 +4076,123 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The creator.
+     * <code>string operator = 6;</code>
+     * @return The operator.
      */
-    java.lang.String getCreator();
+    java.lang.String getOperator();
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The bytes for creator.
+     * <code>string operator = 6;</code>
+     * @return The bytes for operator.
      */
     com.google.protobuf.ByteString
-        getCreatorBytes();
+        getOperatorBytes();
+
+    /**
+     * <pre>
+     * 开始时间（操作时间）
+     * </pre>
+     *
+     * <code>string start_time = 7;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     * 开始时间（操作时间）
+     * </pre>
+     *
+     * <code>string start_time = 7;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     * 结束时间（操作时间）
+     * </pre>
+     *
+     * <code>string end_time = 12;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     * 结束时间（操作时间）
+     * </pre>
+     *
+     * <code>string end_time = 12;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
 
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 7;</code>
+     * <code>int64 status = 8;</code>
      * @return The status.
      */
     long getStatus();
 
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The mechanismCode.
      */
-    java.lang.String getMechanismId();
+    java.lang.String getMechanismCode();
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The bytes for mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The bytes for mechanismCode.
      */
     com.google.protobuf.ByteString
-        getMechanismIdBytes();
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <pre>
+     * 来源，1运营后台 2机构自定义
+     * </pre>
+     *
+     * <code>int64 source = 11;</code>
+     * @return The source.
+     */
+    long getSource();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_plan.ListPlanAllocationRequest}
@@ -2858,9 +4207,13 @@ public final class ExternalTreatmentPlanOuterClass {
       super(builder);
     }
     private ListPlanAllocationRequest() {
-      name_ = "";
-      creator_ = "";
-      mechanismId_ = "";
+      planCode_ = "";
+      planName_ = "";
+      operator_ = "";
+      startTime_ = "";
+      endTime_ = "";
+      mechanismCode_ = "";
+      mechanismName_ = "";
     }
 
     @java.lang.Override
@@ -2905,38 +4258,74 @@ public final class ExternalTreatmentPlanOuterClass {
       return pageSize_;
     }
 
-    public static final int ID_FIELD_NUMBER = 3;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 3;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
-    }
-
-    public static final int NAME_FIELD_NUMBER = 4;
+    public static final int PLAN_CODE_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
+    private volatile java.lang.Object planCode_ = "";
     /**
      * <pre>
-     * 项目名称
+     * 项目编码
      * </pre>
      *
-     * <code>string name = 4;</code>
-     * @return The name.
+     * <code>string plan_code = 3;</code>
+     * @return The planCode.
      */
     @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
+    public java.lang.String getPlanCode() {
+      java.lang.Object ref = planCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        name_ = s;
+        planCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 3;</code>
+     * @return The bytes for planCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanCodeBytes() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLAN_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planName_ = "";
+    /**
+     * <pre>
+     * 项目名称
+     * </pre>
+     *
+     * <code>string plan_name = 4;</code>
+     * @return The planName.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanName() {
+      java.lang.Object ref = planName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planName_ = s;
         return s;
       }
     }
@@ -2945,18 +4334,18 @@ public final class ExternalTreatmentPlanOuterClass {
      * 项目名称
      * </pre>
      *
-     * <code>string name = 4;</code>
-     * @return The bytes for name.
+     * <code>string plan_name = 4;</code>
+     * @return The bytes for planName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
+        getPlanNameBytes() {
+      java.lang.Object ref = planName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        name_ = b;
+        planName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -2978,61 +4367,155 @@ public final class ExternalTreatmentPlanOuterClass {
       return type_;
     }
 
-    public static final int CREATOR_FIELD_NUMBER = 6;
+    public static final int OPERATOR_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object creator_ = "";
+    private volatile java.lang.Object operator_ = "";
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The creator.
+     * <code>string operator = 6;</code>
+     * @return The operator.
      */
     @java.lang.Override
-    public java.lang.String getCreator() {
-      java.lang.Object ref = creator_;
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        creator_ = s;
+        operator_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 创建人
+     * 操作人
      * </pre>
      *
-     * <code>string creator = 6;</code>
-     * @return The bytes for creator.
+     * <code>string operator = 6;</code>
+     * @return The bytes for operator.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCreatorBytes() {
-      java.lang.Object ref = creator_;
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        creator_ = b;
+        operator_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int STATUS_FIELD_NUMBER = 7;
+    public static final int START_TIME_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     * 开始时间（操作时间）
+     * </pre>
+     *
+     * <code>string start_time = 7;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 开始时间（操作时间）
+     * </pre>
+     *
+     * <code>string start_time = 7;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     * 结束时间（操作时间）
+     * </pre>
+     *
+     * <code>string end_time = 12;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 结束时间（操作时间）
+     * </pre>
+     *
+     * <code>string end_time = 12;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 8;
     private long status_ = 0L;
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 7;</code>
+     * <code>int64 status = 8;</code>
      * @return The status.
      */
     @java.lang.Override
@@ -3040,51 +4523,113 @@ public final class ExternalTreatmentPlanOuterClass {
       return status_;
     }
 
-    public static final int MECHANISM_ID_FIELD_NUMBER = 9;
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object mechanismId_ = "";
+    private volatile java.lang.Object mechanismCode_ = "";
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The mechanismCode.
      */
     @java.lang.Override
-    public java.lang.String getMechanismId() {
-      java.lang.Object ref = mechanismId_;
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        mechanismId_ = s;
+        mechanismCode_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 机构id
+     * 机构code
      * </pre>
      *
-     * <code>string mechanism_id = 9;</code>
-     * @return The bytes for mechanismId.
+     * <code>string mechanism_code = 9;</code>
+     * @return The bytes for mechanismCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getMechanismIdBytes() {
-      java.lang.Object ref = mechanismId_;
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        mechanismId_ = b;
+        mechanismCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 10;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SOURCE_FIELD_NUMBER = 11;
+    private long source_ = 0L;
+    /**
+     * <pre>
+     * 来源，1运营后台 2机构自定义
+     * </pre>
+     *
+     * <code>int64 source = 11;</code>
+     * @return The source.
+     */
+    @java.lang.Override
+    public long getSource() {
+      return source_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3107,23 +4652,35 @@ public final class ExternalTreatmentPlanOuterClass {
       if (pageSize_ != 0L) {
         output.writeInt64(2, pageSize_);
       }
-      if (id_ != 0L) {
-        output.writeInt64(3, id_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, planCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, planName_);
       }
       if (type_ != 0L) {
         output.writeInt64(5, type_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, creator_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, startTime_);
       }
       if (status_ != 0L) {
-        output.writeInt64(7, status_);
+        output.writeInt64(8, status_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, mechanismName_);
+      }
+      if (source_ != 0L) {
+        output.writeInt64(11, source_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, endTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3142,26 +4699,38 @@ public final class ExternalTreatmentPlanOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, pageSize_);
       }
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, id_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, planCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, planName_);
       }
       if (type_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, type_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, creator_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, startTime_);
       }
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, status_);
+          .computeInt64Size(8, status_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, mechanismName_);
+      }
+      if (source_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, source_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, endTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3182,18 +4751,26 @@ public final class ExternalTreatmentPlanOuterClass {
           != other.getPage()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
-      if (getId()
-          != other.getId()) return false;
-      if (!getName()
-          .equals(other.getName())) return false;
+      if (!getPlanCode()
+          .equals(other.getPlanCode())) return false;
+      if (!getPlanName()
+          .equals(other.getPlanName())) return false;
       if (getType()
           != other.getType()) return false;
-      if (!getCreator()
-          .equals(other.getCreator())) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
       if (getStatus()
           != other.getStatus()) return false;
-      if (!getMechanismId()
-          .equals(other.getMechanismId())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (getSource()
+          != other.getSource()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3211,21 +4788,29 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPageSize());
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanCode().hashCode();
+      hash = (37 * hash) + PLAN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanName().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getType());
-      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
-      hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
-      hash = (37 * hash) + MECHANISM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMechanismId().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSource());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3359,12 +4944,16 @@ public final class ExternalTreatmentPlanOuterClass {
         bitField0_ = 0;
         page_ = 0L;
         pageSize_ = 0L;
-        id_ = 0L;
-        name_ = "";
+        planCode_ = "";
+        planName_ = "";
         type_ = 0L;
-        creator_ = "";
+        operator_ = "";
+        startTime_ = "";
+        endTime_ = "";
         status_ = 0L;
-        mechanismId_ = "";
+        mechanismCode_ = "";
+        mechanismName_ = "";
+        source_ = 0L;
         return this;
       }
 
@@ -3405,22 +4994,34 @@ public final class ExternalTreatmentPlanOuterClass {
           result.pageSize_ = pageSize_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.id_ = id_;
+          result.planCode_ = planCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.name_ = name_;
+          result.planName_ = planName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.creator_ = creator_;
+          result.operator_ = operator_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.status_ = status_;
+          result.startTime_ = startTime_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.mechanismId_ = mechanismId_;
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.source_ = source_;
         }
       }
 
@@ -3474,29 +5075,49 @@ public final class ExternalTreatmentPlanOuterClass {
         if (other.getPageSize() != 0L) {
           setPageSize(other.getPageSize());
         }
-        if (other.getId() != 0L) {
-          setId(other.getId());
+        if (!other.getPlanCode().isEmpty()) {
+          planCode_ = other.planCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
+        if (!other.getPlanName().isEmpty()) {
+          planName_ = other.planName_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
         if (other.getType() != 0L) {
           setType(other.getType());
         }
-        if (!other.getCreator().isEmpty()) {
-          creator_ = other.creator_;
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
           bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
-        if (!other.getMechanismId().isEmpty()) {
-          mechanismId_ = other.mechanismId_;
-          bitField0_ |= 0x00000080;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000200;
           onChanged();
+        }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (other.getSource() != 0L) {
+          setSource(other.getSource());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3534,13 +5155,13 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 24: {
-                id_ = input.readInt64();
+              case 26: {
+                planCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 34: {
-                name_ = input.readStringRequireUtf8();
+                planName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
@@ -3550,20 +5171,40 @@ public final class ExternalTreatmentPlanOuterClass {
                 break;
               } // case 40
               case 50: {
-                creator_ = input.readStringRequireUtf8();
+                operator_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
-              case 56: {
-                status_ = input.readInt64();
+              case 58: {
+                startTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 56
+              } // case 58
+              case 64: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 64
               case 74: {
-                mechanismId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
                 break;
               } // case 74
+              case 82: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 82
+              case 88: {
+                source_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 88
+              case 98: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3645,54 +5286,114 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private long id_ ;
+      private java.lang.Object planCode_ = "";
       /**
-       * <code>int64 id = 3;</code>
-       * @return The id.
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @return The planCode.
        */
-      @java.lang.Override
-      public long getId() {
-        return id_;
+      public java.lang.String getPlanCode() {
+        java.lang.Object ref = planCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 id = 3;</code>
-       * @param value The id to set.
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @return The bytes for planCode.
+       */
+      public com.google.protobuf.ByteString
+          getPlanCodeBytes() {
+        java.lang.Object ref = planCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @param value The planCode to set.
        * @return This builder for chaining.
        */
-      public Builder setId(long value) {
-
-        id_ = value;
+      public Builder setPlanCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planCode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 id = 3;</code>
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearPlanCode() {
+        planCode_ = getDefaultInstance().getPlanCode();
         bitField0_ = (bitField0_ & ~0x00000004);
-        id_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 3;</code>
+       * @param value The bytes for planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planCode_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
 
-      private java.lang.Object name_ = "";
+      private java.lang.Object planName_ = "";
       /**
        * <pre>
        * 项目名称
        * </pre>
        *
-       * <code>string name = 4;</code>
-       * @return The name.
+       * <code>string plan_name = 4;</code>
+       * @return The planName.
        */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
+      public java.lang.String getPlanName() {
+        java.lang.Object ref = planName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          name_ = s;
+          planName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -3703,17 +5404,17 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 4;</code>
-       * @return The bytes for name.
+       * <code>string plan_name = 4;</code>
+       * @return The bytes for planName.
        */
       public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
+          getPlanNameBytes() {
+        java.lang.Object ref = planName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          name_ = b;
+          planName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -3724,14 +5425,14 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 4;</code>
-       * @param value The name to set.
+       * <code>string plan_name = 4;</code>
+       * @param value The planName to set.
        * @return This builder for chaining.
        */
-      public Builder setName(
+      public Builder setPlanName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        name_ = value;
+        planName_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -3741,11 +5442,11 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 4;</code>
+       * <code>string plan_name = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
+      public Builder clearPlanName() {
+        planName_ = getDefaultInstance().getPlanName();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -3755,15 +5456,15 @@ public final class ExternalTreatmentPlanOuterClass {
        * 项目名称
        * </pre>
        *
-       * <code>string name = 4;</code>
-       * @param value The bytes for name to set.
+       * <code>string plan_name = 4;</code>
+       * @param value The bytes for planName to set.
        * @return This builder for chaining.
        */
-      public Builder setNameBytes(
+      public Builder setPlanNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        name_ = value;
+        planName_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -3813,22 +5514,22 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private java.lang.Object creator_ = "";
+      private java.lang.Object operator_ = "";
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @return The creator.
+       * <code>string operator = 6;</code>
+       * @return The operator.
        */
-      public java.lang.String getCreator() {
-        java.lang.Object ref = creator_;
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          creator_ = s;
+          operator_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -3836,20 +5537,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @return The bytes for creator.
+       * <code>string operator = 6;</code>
+       * @return The bytes for operator.
        */
       public com.google.protobuf.ByteString
-          getCreatorBytes() {
-        java.lang.Object ref = creator_;
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          creator_ = b;
+          operator_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -3857,50 +5558,234 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @param value The creator to set.
+       * <code>string operator = 6;</code>
+       * @param value The operator to set.
        * @return This builder for chaining.
        */
-      public Builder setCreator(
+      public Builder setOperator(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        creator_ = value;
+        operator_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
+       * <code>string operator = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCreator() {
-        creator_ = getDefaultInstance().getCreator();
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 创建人
+       * 操作人
        * </pre>
        *
-       * <code>string creator = 6;</code>
-       * @param value The bytes for creator to set.
+       * <code>string operator = 6;</code>
+       * @param value The bytes for operator to set.
        * @return This builder for chaining.
        */
-      public Builder setCreatorBytes(
+      public Builder setOperatorBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        creator_ = value;
+        operator_ = value;
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       * 开始时间（操作时间）
+       * </pre>
+       *
+       * <code>string start_time = 7;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开始时间（操作时间）
+       * </pre>
+       *
+       * <code>string start_time = 7;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开始时间（操作时间）
+       * </pre>
+       *
+       * <code>string start_time = 7;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开始时间（操作时间）
+       * </pre>
+       *
+       * <code>string start_time = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开始时间（操作时间）
+       * </pre>
+       *
+       * <code>string start_time = 7;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       * 结束时间（操作时间）
+       * </pre>
+       *
+       * <code>string end_time = 12;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间（操作时间）
+       * </pre>
+       *
+       * <code>string end_time = 12;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间（操作时间）
+       * </pre>
+       *
+       * <code>string end_time = 12;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间（操作时间）
+       * </pre>
+       *
+       * <code>string end_time = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间（操作时间）
+       * </pre>
+       *
+       * <code>string end_time = 12;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -3911,7 +5796,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 7;</code>
+       * <code>int64 status = 8;</code>
        * @return The status.
        */
       @java.lang.Override
@@ -3923,14 +5808,14 @@ public final class ExternalTreatmentPlanOuterClass {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 7;</code>
+       * <code>int64 status = 8;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -3939,32 +5824,32 @@ public final class ExternalTreatmentPlanOuterClass {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 7;</code>
+       * <code>int64 status = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000100);
         status_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object mechanismId_ = "";
+      private java.lang.Object mechanismCode_ = "";
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @return The mechanismId.
+       * <code>string mechanism_code = 9;</code>
+       * @return The mechanismCode.
        */
-      public java.lang.String getMechanismId() {
-        java.lang.Object ref = mechanismId_;
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          mechanismId_ = s;
+          mechanismCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -3972,20 +5857,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @return The bytes for mechanismId.
+       * <code>string mechanism_code = 9;</code>
+       * @return The bytes for mechanismCode.
        */
       public com.google.protobuf.ByteString
-          getMechanismIdBytes() {
-        java.lang.Object ref = mechanismId_;
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          mechanismId_ = b;
+          mechanismCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -3993,50 +5878,186 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @param value The mechanismId to set.
+       * <code>string mechanism_code = 9;</code>
+       * @param value The mechanismCode to set.
        * @return This builder for chaining.
        */
-      public Builder setMechanismId(
+      public Builder setMechanismCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        mechanismId_ = value;
-        bitField0_ |= 0x00000080;
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
+       * <code>string mechanism_code = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMechanismId() {
-        mechanismId_ = getDefaultInstance().getMechanismId();
-        bitField0_ = (bitField0_ & ~0x00000080);
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 机构id
+       * 机构code
        * </pre>
        *
-       * <code>string mechanism_id = 9;</code>
-       * @param value The bytes for mechanismId to set.
+       * <code>string mechanism_code = 9;</code>
+       * @param value The bytes for mechanismCode to set.
        * @return This builder for chaining.
        */
-      public Builder setMechanismIdBytes(
+      public Builder setMechanismCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        mechanismId_ = value;
-        bitField0_ |= 0x00000080;
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 10;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private long source_ ;
+      /**
+       * <pre>
+       * 来源，1运营后台 2机构自定义
+       * </pre>
+       *
+       * <code>int64 source = 11;</code>
+       * @return The source.
+       */
+      @java.lang.Override
+      public long getSource() {
+        return source_;
+      }
+      /**
+       * <pre>
+       * 来源，1运营后台 2机构自定义
+       * </pre>
+       *
+       * <code>int64 source = 11;</code>
+       * @param value The source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(long value) {
+
+        source_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 来源，1运营后台 2机构自定义
+       * </pre>
+       *
+       * <code>int64 source = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        source_ = 0L;
         onChanged();
         return this;
       }
@@ -5091,483 +7112,6 @@ public final class ExternalTreatmentPlanOuterClass {
 
   }
 
-  public interface GetPlanAllocationRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.GetPlanAllocationRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-  }
-  /**
-   * Protobuf type {@code apollo.external_treatment_plan.GetPlanAllocationRequest}
-   */
-  public static final class GetPlanAllocationRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.external_treatment_plan.GetPlanAllocationRequest)
-      GetPlanAllocationRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use GetPlanAllocationRequest.newBuilder() to construct.
-    private GetPlanAllocationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private GetPlanAllocationRequest() {
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new GetPlanAllocationRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest)) {
-        return super.equals(obj);
-      }
-      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest) obj;
-
-      if (getId()
-          != other.getId()) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.external_treatment_plan.GetPlanAllocationRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_plan.GetPlanAllocationRequest)
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest.Builder.class);
-      }
-
-      // Construct using apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        id_ = 0L;
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest getDefaultInstanceForType() {
-        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest build() {
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest buildPartial() {
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest result = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest) {
-          return mergeFrom((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest other) {
-        if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_plan.GetPlanAllocationRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.external_treatment_plan.GetPlanAllocationRequest)
-    private static final apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest();
-    }
-
-    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<GetPlanAllocationRequest>
-        PARSER = new com.google.protobuf.AbstractParser<GetPlanAllocationRequest>() {
-      @java.lang.Override
-      public GetPlanAllocationRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<GetPlanAllocationRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<GetPlanAllocationRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanAllocationRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   public interface ListPlanRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.ListPlanRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -5606,7 +7150,7 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
      * </pre>
      *
      * <code>int64 type = 4;</code>
@@ -5643,6 +7187,36 @@ public final class ExternalTreatmentPlanOuterClass {
      */
     com.google.protobuf.ByteString
         getCreatorBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 7;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 7;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 来源，1运营后台 2机构自定义
+     * </pre>
+     *
+     * <code>int64 source = 8;</code>
+     * @return The source.
+     */
+    long getSource();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_plan.ListPlanRequest}
@@ -5659,6 +7233,7 @@ public final class ExternalTreatmentPlanOuterClass {
     private ListPlanRequest() {
       name_ = "";
       creator_ = "";
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -5754,7 +7329,7 @@ public final class ExternalTreatmentPlanOuterClass {
     private long type_ = 0L;
     /**
      * <pre>
-     * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
      * </pre>
      *
      * <code>int64 type = 4;</code>
@@ -5827,6 +7402,68 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
 
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 7;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 7;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SOURCE_FIELD_NUMBER = 8;
+    private long source_ = 0L;
+    /**
+     * <pre>
+     * 来源，1运营后台 2机构自定义
+     * </pre>
+     *
+     * <code>int64 source = 8;</code>
+     * @return The source.
+     */
+    @java.lang.Override
+    public long getSource() {
+      return source_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5859,6 +7496,12 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, mechanismCode_);
+      }
+      if (source_ != 0L) {
+        output.writeInt64(8, source_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5890,6 +7533,13 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, mechanismCode_);
+      }
+      if (source_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, source_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5917,6 +7567,10 @@ public final class ExternalTreatmentPlanOuterClass {
           != other.getStatus()) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (getSource()
+          != other.getSource()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5944,6 +7598,11 @@ public final class ExternalTreatmentPlanOuterClass {
           getStatus());
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSource());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6081,6 +7740,8 @@ public final class ExternalTreatmentPlanOuterClass {
         type_ = 0L;
         status_ = 0L;
         creator_ = "";
+        mechanismCode_ = "";
+        source_ = 0L;
         return this;
       }
 
@@ -6131,6 +7792,12 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.source_ = source_;
         }
       }
 
@@ -6200,6 +7867,14 @@ public final class ExternalTreatmentPlanOuterClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (other.getSource() != 0L) {
+          setSource(other.getSource());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6256,6 +7931,16 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
+              case 58: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 64: {
+                source_ = input.readInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6432,7 +8117,7 @@ public final class ExternalTreatmentPlanOuterClass {
       private long type_ ;
       /**
        * <pre>
-       * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
        * <code>int64 type = 4;</code>
@@ -6444,7 +8129,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
        * <code>int64 type = 4;</code>
@@ -6460,7 +8145,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
        * <code>int64 type = 4;</code>
@@ -6605,6 +8290,142 @@ public final class ExternalTreatmentPlanOuterClass {
         checkByteStringIsUtf8(value);
         creator_ = value;
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 7;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 7;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 7;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 7;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private long source_ ;
+      /**
+       * <pre>
+       * 来源，1运营后台 2机构自定义
+       * </pre>
+       *
+       * <code>int64 source = 8;</code>
+       * @return The source.
+       */
+      @java.lang.Override
+      public long getSource() {
+        return source_;
+      }
+      /**
+       * <pre>
+       * 来源，1运营后台 2机构自定义
+       * </pre>
+       *
+       * <code>int64 source = 8;</code>
+       * @param value The source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(long value) {
+
+        source_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 来源，1运营后台 2机构自定义
+       * </pre>
+       *
+       * <code>int64 source = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        source_ = 0L;
         onChanged();
         return this;
       }
@@ -10278,13 +12099,23 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 速记码
+     * 编码
      * </pre>
      *
-     * <code>int64 shorthand_code = 2;</code>
-     * @return The shorthandCode.
+     * <code>string code = 2;</code>
+     * @return The code.
      */
-    long getShorthandCode();
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
 
     /**
      * <pre>
@@ -10308,7 +12139,7 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 项目介绍
+     * 项目介绍(方法)
      * </pre>
      *
      * <code>string desc = 4;</code>
@@ -10317,7 +12148,7 @@ public final class ExternalTreatmentPlanOuterClass {
     java.lang.String getDesc();
     /**
      * <pre>
-     * 项目介绍
+     * 项目介绍(方法)
      * </pre>
      *
      * <code>string desc = 4;</code>
@@ -10328,23 +12159,143 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 适用证型
+     * 病症编码
      * </pre>
      *
-     * <code>string applicable_syndrome = 5;</code>
-     * @return The applicableSyndrome.
+     * <code>string disease_code = 23;</code>
+     * @return The diseaseCode.
      */
-    java.lang.String getApplicableSyndrome();
+    java.lang.String getDiseaseCode();
     /**
      * <pre>
-     * 适用证型
+     * 病症编码
      * </pre>
      *
-     * <code>string applicable_syndrome = 5;</code>
-     * @return The bytes for applicableSyndrome.
+     * <code>string disease_code = 23;</code>
+     * @return The bytes for diseaseCode.
      */
     com.google.protobuf.ByteString
-        getApplicableSyndromeBytes();
+        getDiseaseCodeBytes();
+
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 13;</code>
+     * @return The disease.
+     */
+    java.lang.String getDisease();
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 13;</code>
+     * @return The bytes for disease.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseBytes();
+
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The dialecticalClassification.
+     */
+    java.lang.String getDialecticalClassification();
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The bytes for dialecticalClassification.
+     */
+    com.google.protobuf.ByteString
+        getDialecticalClassificationBytes();
+
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 15;</code>
+     * @return The mainAcupoint.
+     */
+    java.lang.String getMainAcupoint();
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 15;</code>
+     * @return The bytes for mainAcupoint.
+     */
+    com.google.protobuf.ByteString
+        getMainAcupointBytes();
+
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 16;</code>
+     * @return The matchingAcupoint.
+     */
+    java.lang.String getMatchingAcupoint();
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 16;</code>
+     * @return The bytes for matchingAcupoint.
+     */
+    com.google.protobuf.ByteString
+        getMatchingAcupointBytes();
+
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 17;</code>
+     * @return The physique.
+     */
+    java.lang.String getPhysique();
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 17;</code>
+     * @return The bytes for physique.
+     */
+    com.google.protobuf.ByteString
+        getPhysiqueBytes();
+
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 18;</code>
+     * @return The syndrome.
+     */
+    java.lang.String getSyndrome();
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 18;</code>
+     * @return The bytes for syndrome.
+     */
+    com.google.protobuf.ByteString
+        getSyndromeBytes();
 
     /**
      * <pre>
@@ -10378,7 +12329,7 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
-     * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
      * </pre>
      *
      * <code>int64 type = 8;</code>
@@ -10455,6 +12406,76 @@ public final class ExternalTreatmentPlanOuterClass {
      */
     com.google.protobuf.ByteString
         getPicturesBytes();
+
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 19;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 19;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 20;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 20;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 项目属性， 1官方 2机构自定义 3知识库
+     * </pre>
+     *
+     * <code>int64 attribute = 21;</code>
+     * @return The attribute.
+     */
+    long getAttribute();
+
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 22;</code>
+     * @return The therapeuticMethod.
+     */
+    java.lang.String getTherapeuticMethod();
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 22;</code>
+     * @return The bytes for therapeuticMethod.
+     */
+    com.google.protobuf.ByteString
+        getTherapeuticMethodBytes();
   }
   /**
    * <pre>
@@ -10473,13 +12494,23 @@ public final class ExternalTreatmentPlanOuterClass {
       super(builder);
     }
     private ExternalTreat() {
+      code_ = "";
       name_ = "";
       desc_ = "";
-      applicableSyndrome_ = "";
+      diseaseCode_ = "";
+      disease_ = "";
+      dialecticalClassification_ = "";
+      mainAcupoint_ = "";
+      matchingAcupoint_ = "";
+      physique_ = "";
+      syndrome_ = "";
       classicOriginal_ = "";
       creator_ = "";
       createTime_ = "";
       pictures_ = "";
+      remark_ = "";
+      mechanismCode_ = "";
+      therapeuticMethod_ = "";
     }
 
     @java.lang.Override
@@ -10513,19 +12544,51 @@ public final class ExternalTreatmentPlanOuterClass {
       return id_;
     }
 
-    public static final int SHORTHAND_CODE_FIELD_NUMBER = 2;
-    private long shorthandCode_ = 0L;
+    public static final int CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
     /**
      * <pre>
-     * 速记码
+     * 编码
      * </pre>
      *
-     * <code>int64 shorthand_code = 2;</code>
-     * @return The shorthandCode.
+     * <code>string code = 2;</code>
+     * @return The code.
      */
     @java.lang.Override
-    public long getShorthandCode() {
-      return shorthandCode_;
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int NAME_FIELD_NUMBER = 3;
@@ -10580,7 +12643,7 @@ public final class ExternalTreatmentPlanOuterClass {
     private volatile java.lang.Object desc_ = "";
     /**
      * <pre>
-     * 项目介绍
+     * 项目介绍(方法)
      * </pre>
      *
      * <code>string desc = 4;</code>
@@ -10601,7 +12664,7 @@ public final class ExternalTreatmentPlanOuterClass {
     }
     /**
      * <pre>
-     * 项目介绍
+     * 项目介绍(方法)
      * </pre>
      *
      * <code>string desc = 4;</code>
@@ -10622,47 +12685,329 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
 
-    public static final int APPLICABLE_SYNDROME_FIELD_NUMBER = 5;
+    public static final int DISEASE_CODE_FIELD_NUMBER = 23;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object applicableSyndrome_ = "";
+    private volatile java.lang.Object diseaseCode_ = "";
     /**
      * <pre>
-     * 适用证型
+     * 病症编码
      * </pre>
      *
-     * <code>string applicable_syndrome = 5;</code>
-     * @return The applicableSyndrome.
+     * <code>string disease_code = 23;</code>
+     * @return The diseaseCode.
      */
     @java.lang.Override
-    public java.lang.String getApplicableSyndrome() {
-      java.lang.Object ref = applicableSyndrome_;
+    public java.lang.String getDiseaseCode() {
+      java.lang.Object ref = diseaseCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        applicableSyndrome_ = s;
+        diseaseCode_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 适用证型
+     * 病症编码
      * </pre>
      *
-     * <code>string applicable_syndrome = 5;</code>
-     * @return The bytes for applicableSyndrome.
+     * <code>string disease_code = 23;</code>
+     * @return The bytes for diseaseCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getApplicableSyndromeBytes() {
-      java.lang.Object ref = applicableSyndrome_;
+        getDiseaseCodeBytes() {
+      java.lang.Object ref = diseaseCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        applicableSyndrome_ = b;
+        diseaseCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASE_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object disease_ = "";
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 13;</code>
+     * @return The disease.
+     */
+    @java.lang.Override
+    public java.lang.String getDisease() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        disease_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
+     * <code>string disease = 13;</code>
+     * @return The bytes for disease.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseBytes() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        disease_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIALECTICAL_CLASSIFICATION_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dialecticalClassification_ = "";
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The dialecticalClassification.
+     */
+    @java.lang.Override
+    public java.lang.String getDialecticalClassification() {
+      java.lang.Object ref = dialecticalClassification_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dialecticalClassification_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 辩证分型
+     * </pre>
+     *
+     * <code>string dialectical_classification = 14;</code>
+     * @return The bytes for dialecticalClassification.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDialecticalClassificationBytes() {
+      java.lang.Object ref = dialecticalClassification_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dialecticalClassification_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MAIN_ACUPOINT_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mainAcupoint_ = "";
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 15;</code>
+     * @return The mainAcupoint.
+     */
+    @java.lang.Override
+    public java.lang.String getMainAcupoint() {
+      java.lang.Object ref = mainAcupoint_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mainAcupoint_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 主穴
+     * </pre>
+     *
+     * <code>string main_acupoint = 15;</code>
+     * @return The bytes for mainAcupoint.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMainAcupointBytes() {
+      java.lang.Object ref = mainAcupoint_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mainAcupoint_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MATCHING_ACUPOINT_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object matchingAcupoint_ = "";
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 16;</code>
+     * @return The matchingAcupoint.
+     */
+    @java.lang.Override
+    public java.lang.String getMatchingAcupoint() {
+      java.lang.Object ref = matchingAcupoint_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        matchingAcupoint_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 配穴
+     * </pre>
+     *
+     * <code>string matching_acupoint = 16;</code>
+     * @return The bytes for matchingAcupoint.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMatchingAcupointBytes() {
+      java.lang.Object ref = matchingAcupoint_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        matchingAcupoint_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHYSIQUE_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object physique_ = "";
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 17;</code>
+     * @return The physique.
+     */
+    @java.lang.Override
+    public java.lang.String getPhysique() {
+      java.lang.Object ref = physique_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        physique_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 体质
+     * </pre>
+     *
+     * <code>string physique = 17;</code>
+     * @return The bytes for physique.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhysiqueBytes() {
+      java.lang.Object ref = physique_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        physique_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SYNDROME_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object syndrome_ = "";
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 18;</code>
+     * @return The syndrome.
+     */
+    @java.lang.Override
+    public java.lang.String getSyndrome() {
+      java.lang.Object ref = syndrome_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        syndrome_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 证候
+     * </pre>
+     *
+     * <code>string syndrome = 18;</code>
+     * @return The bytes for syndrome.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSyndromeBytes() {
+      java.lang.Object ref = syndrome_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        syndrome_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -10735,7 +13080,7 @@ public final class ExternalTreatmentPlanOuterClass {
     private long type_ = 0L;
     /**
      * <pre>
-     * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+     * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
      * </pre>
      *
      * <code>int64 type = 8;</code>
@@ -10902,6 +13247,162 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
 
+    public static final int REMARK_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 19;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 19;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 20;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 20;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 20;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ATTRIBUTE_FIELD_NUMBER = 21;
+    private long attribute_ = 0L;
+    /**
+     * <pre>
+     * 项目属性， 1官方 2机构自定义 3知识库
+     * </pre>
+     *
+     * <code>int64 attribute = 21;</code>
+     * @return The attribute.
+     */
+    @java.lang.Override
+    public long getAttribute() {
+      return attribute_;
+    }
+
+    public static final int THERAPEUTIC_METHOD_FIELD_NUMBER = 22;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object therapeuticMethod_ = "";
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 22;</code>
+     * @return The therapeuticMethod.
+     */
+    @java.lang.Override
+    public java.lang.String getTherapeuticMethod() {
+      java.lang.Object ref = therapeuticMethod_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        therapeuticMethod_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 治法
+     * </pre>
+     *
+     * <code>string therapeutic_method = 22;</code>
+     * @return The bytes for therapeuticMethod.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTherapeuticMethodBytes() {
+      java.lang.Object ref = therapeuticMethod_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        therapeuticMethod_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10919,17 +13420,14 @@ public final class ExternalTreatmentPlanOuterClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (shorthandCode_ != 0L) {
-        output.writeInt64(2, shorthandCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, desc_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applicableSyndrome_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, applicableSyndrome_);
       }
       if (totalDuration_ != 0L) {
         output.writeInt64(6, totalDuration_);
@@ -10952,6 +13450,39 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pictures_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, pictures_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassification_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, dialecticalClassification_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, mainAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, matchingAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physique_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, physique_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, syndrome_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 20, mechanismCode_);
+      }
+      if (attribute_ != 0L) {
+        output.writeInt64(21, attribute_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(therapeuticMethod_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 22, therapeuticMethod_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 23, diseaseCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10965,18 +13496,14 @@ public final class ExternalTreatmentPlanOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (shorthandCode_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, shorthandCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, desc_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applicableSyndrome_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, applicableSyndrome_);
       }
       if (totalDuration_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -11002,6 +13529,40 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pictures_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, pictures_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassification_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, dialecticalClassification_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, mainAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, matchingAcupoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physique_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, physique_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, syndrome_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(20, mechanismCode_);
+      }
+      if (attribute_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(21, attribute_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(therapeuticMethod_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, therapeuticMethod_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(23, diseaseCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -11019,14 +13580,26 @@ public final class ExternalTreatmentPlanOuterClass {
 
       if (getId()
           != other.getId()) return false;
-      if (getShorthandCode()
-          != other.getShorthandCode()) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
       if (!getDesc()
           .equals(other.getDesc())) return false;
-      if (!getApplicableSyndrome()
-          .equals(other.getApplicableSyndrome())) return false;
+      if (!getDiseaseCode()
+          .equals(other.getDiseaseCode())) return false;
+      if (!getDisease()
+          .equals(other.getDisease())) return false;
+      if (!getDialecticalClassification()
+          .equals(other.getDialecticalClassification())) return false;
+      if (!getMainAcupoint()
+          .equals(other.getMainAcupoint())) return false;
+      if (!getMatchingAcupoint()
+          .equals(other.getMatchingAcupoint())) return false;
+      if (!getPhysique()
+          .equals(other.getPhysique())) return false;
+      if (!getSyndrome()
+          .equals(other.getSyndrome())) return false;
       if (getTotalDuration()
           != other.getTotalDuration()) return false;
       if (!getClassicOriginal()
@@ -11041,6 +13614,14 @@ public final class ExternalTreatmentPlanOuterClass {
           != other.getStatus()) return false;
       if (!getPictures()
           .equals(other.getPictures())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (getAttribute()
+          != other.getAttribute()) return false;
+      if (!getTherapeuticMethod()
+          .equals(other.getTherapeuticMethod())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11055,15 +13636,26 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + SHORTHAND_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getShorthandCode());
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + DESC_FIELD_NUMBER;
       hash = (53 * hash) + getDesc().hashCode();
-      hash = (37 * hash) + APPLICABLE_SYNDROME_FIELD_NUMBER;
-      hash = (53 * hash) + getApplicableSyndrome().hashCode();
+      hash = (37 * hash) + DISEASE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseCode().hashCode();
+      hash = (37 * hash) + DISEASE_FIELD_NUMBER;
+      hash = (53 * hash) + getDisease().hashCode();
+      hash = (37 * hash) + DIALECTICAL_CLASSIFICATION_FIELD_NUMBER;
+      hash = (53 * hash) + getDialecticalClassification().hashCode();
+      hash = (37 * hash) + MAIN_ACUPOINT_FIELD_NUMBER;
+      hash = (53 * hash) + getMainAcupoint().hashCode();
+      hash = (37 * hash) + MATCHING_ACUPOINT_FIELD_NUMBER;
+      hash = (53 * hash) + getMatchingAcupoint().hashCode();
+      hash = (37 * hash) + PHYSIQUE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhysique().hashCode();
+      hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
+      hash = (53 * hash) + getSyndrome().hashCode();
       hash = (37 * hash) + TOTAL_DURATION_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getTotalDuration());
@@ -11081,6 +13673,15 @@ public final class ExternalTreatmentPlanOuterClass {
           getStatus());
       hash = (37 * hash) + PICTURES_FIELD_NUMBER;
       hash = (53 * hash) + getPictures().hashCode();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + ATTRIBUTE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAttribute());
+      hash = (37 * hash) + THERAPEUTIC_METHOD_FIELD_NUMBER;
+      hash = (53 * hash) + getTherapeuticMethod().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11217,10 +13818,16 @@ public final class ExternalTreatmentPlanOuterClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        shorthandCode_ = 0L;
+        code_ = "";
         name_ = "";
         desc_ = "";
-        applicableSyndrome_ = "";
+        diseaseCode_ = "";
+        disease_ = "";
+        dialecticalClassification_ = "";
+        mainAcupoint_ = "";
+        matchingAcupoint_ = "";
+        physique_ = "";
+        syndrome_ = "";
         totalDuration_ = 0L;
         classicOriginal_ = "";
         type_ = 0L;
@@ -11228,6 +13835,10 @@ public final class ExternalTreatmentPlanOuterClass {
         createTime_ = "";
         status_ = 0L;
         pictures_ = "";
+        remark_ = "";
+        mechanismCode_ = "";
+        attribute_ = 0L;
+        therapeuticMethod_ = "";
         return this;
       }
 
@@ -11265,7 +13876,7 @@ public final class ExternalTreatmentPlanOuterClass {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.shorthandCode_ = shorthandCode_;
+          result.code_ = code_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.name_ = name_;
@@ -11274,28 +13885,58 @@ public final class ExternalTreatmentPlanOuterClass {
           result.desc_ = desc_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.applicableSyndrome_ = applicableSyndrome_;
+          result.diseaseCode_ = diseaseCode_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.totalDuration_ = totalDuration_;
+          result.disease_ = disease_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.classicOriginal_ = classicOriginal_;
+          result.dialecticalClassification_ = dialecticalClassification_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.type_ = type_;
+          result.mainAcupoint_ = mainAcupoint_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.creator_ = creator_;
+          result.matchingAcupoint_ = matchingAcupoint_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.createTime_ = createTime_;
+          result.physique_ = physique_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.status_ = status_;
+          result.syndrome_ = syndrome_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.totalDuration_ = totalDuration_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.classicOriginal_ = classicOriginal_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
           result.pictures_ = pictures_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          result.attribute_ = attribute_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.therapeuticMethod_ = therapeuticMethod_;
         }
       }
 
@@ -11346,8 +13987,10 @@ public final class ExternalTreatmentPlanOuterClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        if (other.getShorthandCode() != 0L) {
-          setShorthandCode(other.getShorthandCode());
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
         }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
@@ -11359,9 +14002,39 @@ public final class ExternalTreatmentPlanOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getApplicableSyndrome().isEmpty()) {
-          applicableSyndrome_ = other.applicableSyndrome_;
+        if (!other.getDiseaseCode().isEmpty()) {
+          diseaseCode_ = other.diseaseCode_;
           bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getDisease().isEmpty()) {
+          disease_ = other.disease_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getDialecticalClassification().isEmpty()) {
+          dialecticalClassification_ = other.dialecticalClassification_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getMainAcupoint().isEmpty()) {
+          mainAcupoint_ = other.mainAcupoint_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getMatchingAcupoint().isEmpty()) {
+          matchingAcupoint_ = other.matchingAcupoint_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getPhysique().isEmpty()) {
+          physique_ = other.physique_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getSyndrome().isEmpty()) {
+          syndrome_ = other.syndrome_;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (other.getTotalDuration() != 0L) {
@@ -11369,7 +14042,7 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (!other.getClassicOriginal().isEmpty()) {
           classicOriginal_ = other.classicOriginal_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         if (other.getType() != 0L) {
@@ -11377,12 +14050,12 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (other.getStatus() != 0L) {
@@ -11390,7 +14063,25 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (!other.getPictures().isEmpty()) {
           pictures_ = other.pictures_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00020000;
+          onChanged();
+        }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00080000;
+          onChanged();
+        }
+        if (other.getAttribute() != 0L) {
+          setAttribute(other.getAttribute());
+        }
+        if (!other.getTherapeuticMethod().isEmpty()) {
+          therapeuticMethod_ = other.therapeuticMethod_;
+          bitField0_ |= 0x00200000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -11424,11 +14115,11 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 16: {
-                shorthandCode_ = input.readInt64();
+              case 18: {
+                code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 18
               case 26: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
@@ -11439,46 +14130,96 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 42: {
-                applicableSyndrome_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 42
               case 48: {
                 totalDuration_ = input.readInt64();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 48
               case 58: {
                 classicOriginal_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 58
               case 64: {
                 type_ = input.readInt64();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 64
               case 74: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 74
               case 82: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 82
               case 88: {
                 status_ = input.readInt64();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 88
               case 98: {
                 pictures_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00020000;
                 break;
               } // case 98
+              case 106: {
+                disease_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 106
+              case 114: {
+                dialecticalClassification_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 114
+              case 122: {
+                mainAcupoint_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 122
+              case 130: {
+                matchingAcupoint_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 130
+              case 138: {
+                physique_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 138
+              case 146: {
+                syndrome_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 146
+              case 154: {
+                remark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 154
+              case 162: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 162
+              case 168: {
+                attribute_ = input.readInt64();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 168
+              case 178: {
+                therapeuticMethod_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 178
+              case 186: {
+                diseaseCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 186
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11528,46 +14269,94 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private long shorthandCode_ ;
+      private java.lang.Object code_ = "";
       /**
        * <pre>
-       * 速记码
+       * 编码
        * </pre>
        *
-       * <code>int64 shorthand_code = 2;</code>
-       * @return The shorthandCode.
+       * <code>string code = 2;</code>
+       * @return The code.
        */
-      @java.lang.Override
-      public long getShorthandCode() {
-        return shorthandCode_;
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 速记码
+       * 编码
        * </pre>
        *
-       * <code>int64 shorthand_code = 2;</code>
-       * @param value The shorthandCode to set.
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The code to set.
        * @return This builder for chaining.
        */
-      public Builder setShorthandCode(long value) {
-
-        shorthandCode_ = value;
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 速记码
+       * 编码
        * </pre>
        *
-       * <code>int64 shorthand_code = 2;</code>
+       * <code>string code = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearShorthandCode() {
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
         bitField0_ = (bitField0_ & ~0x00000002);
-        shorthandCode_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -11667,7 +14456,7 @@ public final class ExternalTreatmentPlanOuterClass {
       private java.lang.Object desc_ = "";
       /**
        * <pre>
-       * 项目介绍
+       * 项目介绍(方法)
        * </pre>
        *
        * <code>string desc = 4;</code>
@@ -11687,7 +14476,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目介绍
+       * 项目介绍(方法)
        * </pre>
        *
        * <code>string desc = 4;</code>
@@ -11708,7 +14497,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目介绍
+       * 项目介绍(方法)
        * </pre>
        *
        * <code>string desc = 4;</code>
@@ -11725,7 +14514,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目介绍
+       * 项目介绍(方法)
        * </pre>
        *
        * <code>string desc = 4;</code>
@@ -11739,7 +14528,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目介绍
+       * 项目介绍(方法)
        * </pre>
        *
        * <code>string desc = 4;</code>
@@ -11756,22 +14545,22 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private java.lang.Object applicableSyndrome_ = "";
+      private java.lang.Object diseaseCode_ = "";
       /**
        * <pre>
-       * 适用证型
+       * 病症编码
        * </pre>
        *
-       * <code>string applicable_syndrome = 5;</code>
-       * @return The applicableSyndrome.
+       * <code>string disease_code = 23;</code>
+       * @return The diseaseCode.
        */
-      public java.lang.String getApplicableSyndrome() {
-        java.lang.Object ref = applicableSyndrome_;
+      public java.lang.String getDiseaseCode() {
+        java.lang.Object ref = diseaseCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          applicableSyndrome_ = s;
+          diseaseCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -11779,20 +14568,20 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 适用证型
+       * 病症编码
        * </pre>
        *
-       * <code>string applicable_syndrome = 5;</code>
-       * @return The bytes for applicableSyndrome.
+       * <code>string disease_code = 23;</code>
+       * @return The bytes for diseaseCode.
        */
       public com.google.protobuf.ByteString
-          getApplicableSyndromeBytes() {
-        java.lang.Object ref = applicableSyndrome_;
+          getDiseaseCodeBytes() {
+        java.lang.Object ref = diseaseCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          applicableSyndrome_ = b;
+          diseaseCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -11800,50 +14589,602 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 适用证型
+       * 病症编码
        * </pre>
        *
-       * <code>string applicable_syndrome = 5;</code>
-       * @param value The applicableSyndrome to set.
+       * <code>string disease_code = 23;</code>
+       * @param value The diseaseCode to set.
        * @return This builder for chaining.
        */
-      public Builder setApplicableSyndrome(
+      public Builder setDiseaseCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        applicableSyndrome_ = value;
+        diseaseCode_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 适用证型
+       * 病症编码
        * </pre>
        *
-       * <code>string applicable_syndrome = 5;</code>
+       * <code>string disease_code = 23;</code>
        * @return This builder for chaining.
        */
-      public Builder clearApplicableSyndrome() {
-        applicableSyndrome_ = getDefaultInstance().getApplicableSyndrome();
+      public Builder clearDiseaseCode() {
+        diseaseCode_ = getDefaultInstance().getDiseaseCode();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 适用证型
+       * 病症编码
        * </pre>
        *
-       * <code>string applicable_syndrome = 5;</code>
-       * @param value The bytes for applicableSyndrome to set.
+       * <code>string disease_code = 23;</code>
+       * @param value The bytes for diseaseCode to set.
        * @return This builder for chaining.
        */
-      public Builder setApplicableSyndromeBytes(
+      public Builder setDiseaseCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        applicableSyndrome_ = value;
+        diseaseCode_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object disease_ = "";
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 13;</code>
+       * @return The disease.
+       */
+      public java.lang.String getDisease() {
+        java.lang.Object ref = disease_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          disease_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 13;</code>
+       * @return The bytes for disease.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseBytes() {
+        java.lang.Object ref = disease_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          disease_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 13;</code>
+       * @param value The disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDisease(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        disease_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDisease() {
+        disease_ = getDefaultInstance().getDisease();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
+       * <code>string disease = 13;</code>
+       * @param value The bytes for disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        disease_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dialecticalClassification_ = "";
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @return The dialecticalClassification.
+       */
+      public java.lang.String getDialecticalClassification() {
+        java.lang.Object ref = dialecticalClassification_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dialecticalClassification_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @return The bytes for dialecticalClassification.
+       */
+      public com.google.protobuf.ByteString
+          getDialecticalClassificationBytes() {
+        java.lang.Object ref = dialecticalClassification_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dialecticalClassification_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @param value The dialecticalClassification to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassification(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dialecticalClassification_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDialecticalClassification() {
+        dialecticalClassification_ = getDefaultInstance().getDialecticalClassification();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证分型
+       * </pre>
+       *
+       * <code>string dialectical_classification = 14;</code>
+       * @param value The bytes for dialecticalClassification to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassificationBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dialecticalClassification_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mainAcupoint_ = "";
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 15;</code>
+       * @return The mainAcupoint.
+       */
+      public java.lang.String getMainAcupoint() {
+        java.lang.Object ref = mainAcupoint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mainAcupoint_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 15;</code>
+       * @return The bytes for mainAcupoint.
+       */
+      public com.google.protobuf.ByteString
+          getMainAcupointBytes() {
+        java.lang.Object ref = mainAcupoint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mainAcupoint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 15;</code>
+       * @param value The mainAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainAcupoint(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mainAcupoint_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMainAcupoint() {
+        mainAcupoint_ = getDefaultInstance().getMainAcupoint();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 主穴
+       * </pre>
+       *
+       * <code>string main_acupoint = 15;</code>
+       * @param value The bytes for mainAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainAcupointBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mainAcupoint_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object matchingAcupoint_ = "";
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 16;</code>
+       * @return The matchingAcupoint.
+       */
+      public java.lang.String getMatchingAcupoint() {
+        java.lang.Object ref = matchingAcupoint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          matchingAcupoint_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 16;</code>
+       * @return The bytes for matchingAcupoint.
+       */
+      public com.google.protobuf.ByteString
+          getMatchingAcupointBytes() {
+        java.lang.Object ref = matchingAcupoint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          matchingAcupoint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 16;</code>
+       * @param value The matchingAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMatchingAcupoint(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        matchingAcupoint_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMatchingAcupoint() {
+        matchingAcupoint_ = getDefaultInstance().getMatchingAcupoint();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配穴
+       * </pre>
+       *
+       * <code>string matching_acupoint = 16;</code>
+       * @param value The bytes for matchingAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMatchingAcupointBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        matchingAcupoint_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object physique_ = "";
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 17;</code>
+       * @return The physique.
+       */
+      public java.lang.String getPhysique() {
+        java.lang.Object ref = physique_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          physique_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 17;</code>
+       * @return The bytes for physique.
+       */
+      public com.google.protobuf.ByteString
+          getPhysiqueBytes() {
+        java.lang.Object ref = physique_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          physique_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 17;</code>
+       * @param value The physique to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysique(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        physique_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhysique() {
+        physique_ = getDefaultInstance().getPhysique();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 体质
+       * </pre>
+       *
+       * <code>string physique = 17;</code>
+       * @param value The bytes for physique to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysiqueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        physique_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object syndrome_ = "";
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 18;</code>
+       * @return The syndrome.
+       */
+      public java.lang.String getSyndrome() {
+        java.lang.Object ref = syndrome_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          syndrome_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 18;</code>
+       * @return The bytes for syndrome.
+       */
+      public com.google.protobuf.ByteString
+          getSyndromeBytes() {
+        java.lang.Object ref = syndrome_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          syndrome_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 18;</code>
+       * @param value The syndrome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndrome(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        syndrome_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSyndrome() {
+        syndrome_ = getDefaultInstance().getSyndrome();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证候
+       * </pre>
+       *
+       * <code>string syndrome = 18;</code>
+       * @param value The bytes for syndrome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndromeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        syndrome_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -11873,7 +15214,7 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder setTotalDuration(long value) {
 
         totalDuration_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -11886,7 +15227,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearTotalDuration() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000800);
         totalDuration_ = 0L;
         onChanged();
         return this;
@@ -11947,7 +15288,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         classicOriginal_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -11961,7 +15302,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearClassicOriginal() {
         classicOriginal_ = getDefaultInstance().getClassicOriginal();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
       }
@@ -11979,7 +15320,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         classicOriginal_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -11987,7 +15328,7 @@ public final class ExternalTreatmentPlanOuterClass {
       private long type_ ;
       /**
        * <pre>
-       * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
        * <code>int64 type = 8;</code>
@@ -11999,7 +15340,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       /**
        * <pre>
-       * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
        * <code>int64 type = 8;</code>
@@ -12009,20 +15350,20 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder setType(long value) {
 
         type_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 项目类型，1推拿 2罐 3灸 5刮痧 6能量舱 75s疗法 8其他
+       * 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
        * </pre>
        *
        * <code>int64 type = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00002000);
         type_ = 0L;
         onChanged();
         return this;
@@ -12083,7 +15424,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -12097,7 +15438,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
@@ -12115,7 +15456,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -12175,7 +15516,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -12189,7 +15530,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -12207,7 +15548,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -12237,7 +15578,7 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -12250,7 +15591,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00010000);
         status_ = 0L;
         onChanged();
         return this;
@@ -12311,7 +15652,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pictures_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -12325,7 +15666,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearPictures() {
         pictures_ = getDefaultInstance().getPictures();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
       }
@@ -12343,7 +15684,327 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         pictures_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 19;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 19;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 19;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField0_ = (bitField0_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 19;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 20;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 20;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 20;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 20;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+
+      private long attribute_ ;
+      /**
+       * <pre>
+       * 项目属性， 1官方 2机构自定义 3知识库
+       * </pre>
+       *
+       * <code>int64 attribute = 21;</code>
+       * @return The attribute.
+       */
+      @java.lang.Override
+      public long getAttribute() {
+        return attribute_;
+      }
+      /**
+       * <pre>
+       * 项目属性， 1官方 2机构自定义 3知识库
+       * </pre>
+       *
+       * <code>int64 attribute = 21;</code>
+       * @param value The attribute to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAttribute(long value) {
+
+        attribute_ = value;
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目属性， 1官方 2机构自定义 3知识库
+       * </pre>
+       *
+       * <code>int64 attribute = 21;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAttribute() {
+        bitField0_ = (bitField0_ & ~0x00100000);
+        attribute_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object therapeuticMethod_ = "";
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 22;</code>
+       * @return The therapeuticMethod.
+       */
+      public java.lang.String getTherapeuticMethod() {
+        java.lang.Object ref = therapeuticMethod_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          therapeuticMethod_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 22;</code>
+       * @return The bytes for therapeuticMethod.
+       */
+      public com.google.protobuf.ByteString
+          getTherapeuticMethodBytes() {
+        java.lang.Object ref = therapeuticMethod_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          therapeuticMethod_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 22;</code>
+       * @param value The therapeuticMethod to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTherapeuticMethod(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        therapeuticMethod_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTherapeuticMethod() {
+        therapeuticMethod_ = getDefaultInstance().getTherapeuticMethod();
+        bitField0_ = (bitField0_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法
+       * </pre>
+       *
+       * <code>string therapeutic_method = 22;</code>
+       * @param value The bytes for therapeuticMethod to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTherapeuticMethodBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        therapeuticMethod_ = value;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -21665,16 +25326,2273 @@ public final class ExternalTreatmentPlanOuterClass {
 
   }
 
+  public interface ExternalTreatExecPlanOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.ExternalTreatExecPlan)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>string exec_info = 4;</code>
+     * @return The execInfo.
+     */
+    java.lang.String getExecInfo();
+    /**
+     * <code>string exec_info = 4;</code>
+     * @return The bytes for execInfo.
+     */
+    com.google.protobuf.ByteString
+        getExecInfoBytes();
+
+    /**
+     * <code>int64 total_duration = 5;</code>
+     * @return The totalDuration.
+     */
+    long getTotalDuration();
+
+    /**
+     * <code>string disease = 6;</code>
+     * @return The disease.
+     */
+    java.lang.String getDisease();
+    /**
+     * <code>string disease = 6;</code>
+     * @return The bytes for disease.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseBytes();
+
+    /**
+     * <code>string creator = 7;</code>
+     * @return The creator.
+     */
+    java.lang.String getCreator();
+    /**
+     * <code>string creator = 7;</code>
+     * @return The bytes for creator.
+     */
+    com.google.protobuf.ByteString
+        getCreatorBytes();
+
+    /**
+     * <code>string create_time = 8;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <code>string create_time = 8;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <code>int64 frequency = 9;</code>
+     * @return The frequency.
+     */
+    long getFrequency();
+
+    /**
+     * <code>string his_code = 10;</code>
+     * @return The hisCode.
+     */
+    java.lang.String getHisCode();
+    /**
+     * <code>string his_code = 10;</code>
+     * @return The bytes for hisCode.
+     */
+    com.google.protobuf.ByteString
+        getHisCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_plan.ExternalTreatExecPlan}
+   */
+  public static final class ExternalTreatExecPlan extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_plan.ExternalTreatExecPlan)
+      ExternalTreatExecPlanOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ExternalTreatExecPlan.newBuilder() to construct.
+    private ExternalTreatExecPlan(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ExternalTreatExecPlan() {
+      code_ = "";
+      name_ = "";
+      execInfo_ = "";
+      disease_ = "";
+      creator_ = "";
+      createTime_ = "";
+      hisCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ExternalTreatExecPlan();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EXEC_INFO_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object execInfo_ = "";
+    /**
+     * <code>string exec_info = 4;</code>
+     * @return The execInfo.
+     */
+    @java.lang.Override
+    public java.lang.String getExecInfo() {
+      java.lang.Object ref = execInfo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        execInfo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string exec_info = 4;</code>
+     * @return The bytes for execInfo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExecInfoBytes() {
+      java.lang.Object ref = execInfo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        execInfo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TOTAL_DURATION_FIELD_NUMBER = 5;
+    private long totalDuration_ = 0L;
+    /**
+     * <code>int64 total_duration = 5;</code>
+     * @return The totalDuration.
+     */
+    @java.lang.Override
+    public long getTotalDuration() {
+      return totalDuration_;
+    }
+
+    public static final int DISEASE_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object disease_ = "";
+    /**
+     * <code>string disease = 6;</code>
+     * @return The disease.
+     */
+    @java.lang.Override
+    public java.lang.String getDisease() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        disease_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string disease = 6;</code>
+     * @return The bytes for disease.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseBytes() {
+      java.lang.Object ref = disease_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        disease_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creator_ = "";
+    /**
+     * <code>string creator = 7;</code>
+     * @return The creator.
+     */
+    @java.lang.Override
+    public java.lang.String getCreator() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string creator = 7;</code>
+     * @return The bytes for creator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreatorBytes() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <code>string create_time = 8;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string create_time = 8;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int FREQUENCY_FIELD_NUMBER = 9;
+    private long frequency_ = 0L;
+    /**
+     * <code>int64 frequency = 9;</code>
+     * @return The frequency.
+     */
+    @java.lang.Override
+    public long getFrequency() {
+      return frequency_;
+    }
+
+    public static final int HIS_CODE_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hisCode_ = "";
+    /**
+     * <code>string his_code = 10;</code>
+     * @return The hisCode.
+     */
+    @java.lang.Override
+    public java.lang.String getHisCode() {
+      java.lang.Object ref = hisCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hisCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string his_code = 10;</code>
+     * @return The bytes for hisCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHisCodeBytes() {
+      java.lang.Object ref = hisCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hisCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(execInfo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, execInfo_);
+      }
+      if (totalDuration_ != 0L) {
+        output.writeInt64(5, totalDuration_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, creator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, createTime_);
+      }
+      if (frequency_ != 0L) {
+        output.writeInt64(9, frequency_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, hisCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(execInfo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, execInfo_);
+      }
+      if (totalDuration_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, totalDuration_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(disease_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, disease_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, creator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, createTime_);
+      }
+      if (frequency_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, frequency_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, hisCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getExecInfo()
+          .equals(other.getExecInfo())) return false;
+      if (getTotalDuration()
+          != other.getTotalDuration()) return false;
+      if (!getDisease()
+          .equals(other.getDisease())) return false;
+      if (!getCreator()
+          .equals(other.getCreator())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (getFrequency()
+          != other.getFrequency()) return false;
+      if (!getHisCode()
+          .equals(other.getHisCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + EXEC_INFO_FIELD_NUMBER;
+      hash = (53 * hash) + getExecInfo().hashCode();
+      hash = (37 * hash) + TOTAL_DURATION_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotalDuration());
+      hash = (37 * hash) + DISEASE_FIELD_NUMBER;
+      hash = (53 * hash) + getDisease().hashCode();
+      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + FREQUENCY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getFrequency());
+      hash = (37 * hash) + HIS_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getHisCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_plan.ExternalTreatExecPlan}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_plan.ExternalTreatExecPlan)
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlanOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        code_ = "";
+        name_ = "";
+        execInfo_ = "";
+        totalDuration_ = 0L;
+        disease_ = "";
+        creator_ = "";
+        createTime_ = "";
+        frequency_ = 0L;
+        hisCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan getDefaultInstanceForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan build() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan buildPartial() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan result = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.execInfo_ = execInfo_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.totalDuration_ = totalDuration_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.disease_ = disease_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.frequency_ = frequency_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.hisCode_ = hisCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan) {
+          return mergeFrom((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan other) {
+        if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getExecInfo().isEmpty()) {
+          execInfo_ = other.execInfo_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getTotalDuration() != 0L) {
+          setTotalDuration(other.getTotalDuration());
+        }
+        if (!other.getDisease().isEmpty()) {
+          disease_ = other.disease_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getCreator().isEmpty()) {
+          creator_ = other.creator_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (other.getFrequency() != 0L) {
+          setFrequency(other.getFrequency());
+        }
+        if (!other.getHisCode().isEmpty()) {
+          hisCode_ = other.hisCode_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                execInfo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                totalDuration_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 50: {
+                disease_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 72: {
+                frequency_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
+              case 82: {
+                hisCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 2;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 3;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object execInfo_ = "";
+      /**
+       * <code>string exec_info = 4;</code>
+       * @return The execInfo.
+       */
+      public java.lang.String getExecInfo() {
+        java.lang.Object ref = execInfo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          execInfo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string exec_info = 4;</code>
+       * @return The bytes for execInfo.
+       */
+      public com.google.protobuf.ByteString
+          getExecInfoBytes() {
+        java.lang.Object ref = execInfo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          execInfo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string exec_info = 4;</code>
+       * @param value The execInfo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExecInfo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        execInfo_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string exec_info = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExecInfo() {
+        execInfo_ = getDefaultInstance().getExecInfo();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string exec_info = 4;</code>
+       * @param value The bytes for execInfo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExecInfoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        execInfo_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long totalDuration_ ;
+      /**
+       * <code>int64 total_duration = 5;</code>
+       * @return The totalDuration.
+       */
+      @java.lang.Override
+      public long getTotalDuration() {
+        return totalDuration_;
+      }
+      /**
+       * <code>int64 total_duration = 5;</code>
+       * @param value The totalDuration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalDuration(long value) {
+
+        totalDuration_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 total_duration = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalDuration() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        totalDuration_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object disease_ = "";
+      /**
+       * <code>string disease = 6;</code>
+       * @return The disease.
+       */
+      public java.lang.String getDisease() {
+        java.lang.Object ref = disease_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          disease_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string disease = 6;</code>
+       * @return The bytes for disease.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseBytes() {
+        java.lang.Object ref = disease_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          disease_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string disease = 6;</code>
+       * @param value The disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDisease(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        disease_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string disease = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDisease() {
+        disease_ = getDefaultInstance().getDisease();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string disease = 6;</code>
+       * @param value The bytes for disease to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        disease_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object creator_ = "";
+      /**
+       * <code>string creator = 7;</code>
+       * @return The creator.
+       */
+      public java.lang.String getCreator() {
+        java.lang.Object ref = creator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string creator = 7;</code>
+       * @return The bytes for creator.
+       */
+      public com.google.protobuf.ByteString
+          getCreatorBytes() {
+        java.lang.Object ref = creator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string creator = 7;</code>
+       * @param value The creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        creator_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string creator = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreator() {
+        creator_ = getDefaultInstance().getCreator();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string creator = 7;</code>
+       * @param value The bytes for creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        creator_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <code>string create_time = 8;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string create_time = 8;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string create_time = 8;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string create_time = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string create_time = 8;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private long frequency_ ;
+      /**
+       * <code>int64 frequency = 9;</code>
+       * @return The frequency.
+       */
+      @java.lang.Override
+      public long getFrequency() {
+        return frequency_;
+      }
+      /**
+       * <code>int64 frequency = 9;</code>
+       * @param value The frequency to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFrequency(long value) {
+
+        frequency_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 frequency = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFrequency() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        frequency_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hisCode_ = "";
+      /**
+       * <code>string his_code = 10;</code>
+       * @return The hisCode.
+       */
+      public java.lang.String getHisCode() {
+        java.lang.Object ref = hisCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hisCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string his_code = 10;</code>
+       * @return The bytes for hisCode.
+       */
+      public com.google.protobuf.ByteString
+          getHisCodeBytes() {
+        java.lang.Object ref = hisCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hisCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string his_code = 10;</code>
+       * @param value The hisCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hisCode_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string his_code = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHisCode() {
+        hisCode_ = getDefaultInstance().getHisCode();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string his_code = 10;</code>
+       * @param value The bytes for hisCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hisCode_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_plan.ExternalTreatExecPlan)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_plan.ExternalTreatExecPlan)
+    private static final apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan();
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ExternalTreatExecPlan>
+        PARSER = new com.google.protobuf.AbstractParser<ExternalTreatExecPlan>() {
+      @java.lang.Override
+      public ExternalTreatExecPlan parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ExternalTreatExecPlan> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ExternalTreatExecPlan> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatExecPlan getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetPlanByCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_plan.GetPlanByCodeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 1;</code>
+     * @return The planCode.
+     */
+    java.lang.String getPlanCode();
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 1;</code>
+     * @return The bytes for planCode.
+     */
+    com.google.protobuf.ByteString
+        getPlanCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_plan.GetPlanByCodeRequest}
+   */
+  public static final class GetPlanByCodeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_plan.GetPlanByCodeRequest)
+      GetPlanByCodeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetPlanByCodeRequest.newBuilder() to construct.
+    private GetPlanByCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetPlanByCodeRequest() {
+      planCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetPlanByCodeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest.Builder.class);
+    }
+
+    public static final int PLAN_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object planCode_ = "";
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 1;</code>
+     * @return The planCode.
+     */
+    @java.lang.Override
+    public java.lang.String getPlanCode() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        planCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 项目编码
+     * </pre>
+     *
+     * <code>string plan_code = 1;</code>
+     * @return The bytes for planCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlanCodeBytes() {
+      java.lang.Object ref = planCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        planCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, planCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, planCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest other = (apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest) obj;
+
+      if (!getPlanCode()
+          .equals(other.getPlanCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PLAN_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_plan.GetPlanByCodeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_plan.GetPlanByCodeRequest)
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest.class, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        planCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest getDefaultInstanceForType() {
+        return apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest build() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest buildPartial() {
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest result = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.planCode_ = planCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest) {
+          return mergeFrom((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest other) {
+        if (other == apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest.getDefaultInstance()) return this;
+        if (!other.getPlanCode().isEmpty()) {
+          planCode_ = other.planCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                planCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object planCode_ = "";
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 1;</code>
+       * @return The planCode.
+       */
+      public java.lang.String getPlanCode() {
+        java.lang.Object ref = planCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          planCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 1;</code>
+       * @return The bytes for planCode.
+       */
+      public com.google.protobuf.ByteString
+          getPlanCodeBytes() {
+        java.lang.Object ref = planCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          planCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 1;</code>
+       * @param value The planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        planCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanCode() {
+        planCode_ = getDefaultInstance().getPlanCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 项目编码
+       * </pre>
+       *
+       * <code>string plan_code = 1;</code>
+       * @param value The bytes for planCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        planCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_plan.GetPlanByCodeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_plan.GetPlanByCodeRequest)
+    private static final apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest();
+    }
+
+    public static apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetPlanByCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetPlanByCodeRequest>() {
+      @java.lang.Override
+      public GetPlanByCodeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetPlanByCodeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetPlanByCodeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.GetPlanByCodeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanAllocation_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanAllocation_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_descriptor;
+    internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_fieldAccessorTable;
+      internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_plan_ChangeStatusRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_plan_ChangeStatusRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_external_treatment_plan_ListPlanAllocationRequest_descriptor;
   private static final 
@@ -21685,11 +27603,6 @@ public final class ExternalTreatmentPlanOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_external_treatment_plan_ListPlanAllocationResponse_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_external_treatment_plan_ListPlanRequest_descriptor;
   private static final 
@@ -21750,6 +27663,16 @@ public final class ExternalTreatmentPlanOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_external_treatment_plan_DeletePlanRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -21762,100 +27685,133 @@ public final class ExternalTreatmentPlanOuterClass {
       "\n<apollo/external_treatment_plan/externa" +
       "l_treatment_plan.proto\022\036apollo.external_" +
       "treatment_plan\032\033google/protobuf/empty.pr" +
-      "oto\"\266\001\n\037ExternalTreatmentPlanAllocation\022" +
-      "\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\014\n\004type\030\003 \001(\003\022" +
-      "\r\n\005price\030\004 \001(\003\022\020\n\010duration\030\005 \001(\003\022\017\n\007crea" +
-      "tor\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\016\n\006status" +
-      "\030\010 \001(\003\022\024\n\014mechanism_id\030\t \001(\t\"\206\001\n!CreateU" +
-      "pdatePlanAllocationRequest\022\014\n\004name\030\001 \001(\t" +
-      "\022\014\n\004type\030\002 \001(\003\022\r\n\005price\030\003 \001(\003\022\020\n\010duratio" +
-      "n\030\004 \001(\003\022\016\n\006status\030\005 \001(\003\022\024\n\014mechanism_id\030" +
-      "\t \001(\t\"\233\001\n\031ListPlanAllocationRequest\022\014\n\004p" +
-      "age\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\n\n\002id\030\003 \001(\003" +
-      "\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\017\n\007creator\030" +
-      "\006 \001(\t\022\016\n\006status\030\007 \001(\003\022\024\n\014mechanism_id\030\t " +
-      "\001(\t\"{\n\032ListPlanAllocationResponse\022\r\n\005tot" +
-      "al\030\001 \001(\003\022N\n\005items\030\002 \003(\0132?.apollo.externa" +
-      "l_treatment_plan.ExternalTreatmentPlanAl" +
-      "location\"&\n\030GetPlanAllocationRequest\022\n\n\002" +
-      "id\030\001 \001(\003\"o\n\017ListPlanRequest\022\014\n\004page\030\001 \001(" +
-      "\003\022\021\n\tpage_size\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004ty" +
-      "pe\030\004 \001(\003\022\016\n\006status\030\005 \001(\003\022\017\n\007creator\030\006 \001(" +
-      "\t\"_\n\020ListPlanResponse\022\r\n\005total\030\001 \001(\003\022<\n\005" +
-      "items\030\002 \003(\0132-.apollo.external_treatment_" +
-      "plan.ExternalTreat\"\034\n\016GetPlanRequest\022\n\n\002" +
-      "id\030\001 \001(\003\"\233\002\n\017GetPlanResponse\022<\n\005basis\030\001 " +
-      "\001(\0132-.apollo.external_treatment_plan.Ext" +
-      "ernalTreat\022B\n\rmassage_steps\030\002 \003(\0132+.apol" +
-      "lo.external_treatment_plan.MassageStep\022:" +
-      "\n\tpot_steps\030\003 \003(\0132\'.apollo.external_trea" +
-      "tment_plan.PotStep\022J\n\021moxibustion_steps\030" +
-      "\004 \003(\0132/.apollo.external_treatment_plan.M" +
-      "oxibustionStep\"\364\001\n\rExternalTreat\022\n\n\002id\030\001" +
-      " \001(\003\022\026\n\016shorthand_code\030\002 \001(\003\022\014\n\004name\030\003 \001" +
-      "(\t\022\014\n\004desc\030\004 \001(\t\022\033\n\023applicable_syndrome\030" +
-      "\005 \001(\t\022\026\n\016total_duration\030\006 \001(\003\022\030\n\020classic" +
-      "_original\030\007 \001(\t\022\014\n\004type\030\010 \001(\003\022\017\n\007creator" +
-      "\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\016\n\006status\030\013 " +
-      "\001(\003\022\020\n\010pictures\030\014 \001(\t\"\337\001\n\013MassageStep\022\n\n" +
-      "\002id\030\001 \001(\003\022\031\n\021external_treat_id\030\002 \001(\003\022\n\n\002" +
-      "no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoin" +
-      "t\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\021\n\ttechnique\030\007" +
-      " \001(\t\022\033\n\023operation_direction\030\010 \001(\t\022\020\n\010dur" +
-      "ation\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022\020\n\010picture" +
-      "s\030\013 \001(\t\"\263\001\n\007PotStep\022\n\n\002id\030\001 \001(\003\022\031\n\021exter" +
-      "nal_treat_id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007conten" +
-      "t\030\004 \001(\t\022\033\n\023acupoint_extraction\030\005 \001(\t\022\021\n\t" +
-      "technique\030\006 \001(\t\022\020\n\010duration\030\007 \001(\003\022\020\n\010eff" +
-      "icacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"\232\001\n\017Moxibu" +
-      "stionStep\022\n\n\002id\030\001 \001(\003\022\031\n\021external_treat_" +
-      "id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\014\n" +
-      "\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010effica" +
-      "cy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"\210\001\n\014MassageTr" +
-      "eat\022<\n\005basic\030\001 \001(\0132-.apollo.external_tre" +
-      "atment_plan.ExternalTreat\022:\n\005steps\030\002 \003(\013" +
-      "2+.apollo.external_treatment_plan.Massag" +
-      "eStep\"\200\001\n\010PotTreat\022<\n\005basic\030\001 \001(\0132-.apol" +
-      "lo.external_treatment_plan.ExternalTreat" +
-      "\0226\n\005steps\030\002 \003(\0132\'.apollo.external_treatm" +
-      "ent_plan.PotStep\"\220\001\n\020MoxibustionTreat\022<\n" +
-      "\005basic\030\001 \001(\0132-.apollo.external_treatment" +
-      "_plan.ExternalTreat\022>\n\005steps\030\002 \003(\0132/.apo" +
-      "llo.external_treatment_plan.MoxibustionS" +
-      "tep\"\037\n\021DeletePlanRequest\022\n\n\002id\030\001 \001(\0032\274\005\n" +
-      "\034ExternalTreatmentPlanService\022w\n\027CreateU" +
-      "pdateMassagePlan\022,.apollo.external_treat" +
-      "ment_plan.MassageTreat\032,.apollo.external" +
-      "_treatment_plan.MassageTreat\"\000\022k\n\023Create" +
-      "UpdatePotPlan\022(.apollo.external_treatmen" +
-      "t_plan.PotTreat\032(.apollo.external_treatm" +
-      "ent_plan.PotTreat\"\000\022\203\001\n\033CreateUpdateMoxi" +
-      "bustionPlan\0220.apollo.external_treatment_" +
-      "plan.MoxibustionTreat\0320.apollo.external_" +
-      "treatment_plan.MoxibustionTreat\"\000\022h\n\003Get" +
-      "\022..apollo.external_treatment_plan.GetPla" +
-      "nRequest\032/.apollo.external_treatment_pla" +
-      "n.GetPlanResponse\"\000\022k\n\004List\022/.apollo.ext" +
-      "ernal_treatment_plan.ListPlanRequest\0320.a" +
-      "pollo.external_treatment_plan.ListPlanRe" +
-      "sponse\"\000\022Y\n\nDeletePlan\0221.apollo.external" +
-      "_treatment_plan.DeletePlanRequest\032\026.goog" +
-      "le.protobuf.Empty\"\0002\305\003\n&ExternalTreatmen" +
-      "tPlanAllocationService\022\224\001\n\014CreateUpdate\022" +
-      "A.apollo.external_treatment_plan.CreateU" +
-      "pdatePlanAllocationRequest\032?.apollo.exte" +
-      "rnal_treatment_plan.ExternalTreatmentPla" +
-      "nAllocation\"\000\022\177\n\004List\0229.apollo.external_" +
-      "treatment_plan.ListPlanAllocationRequest" +
-      "\032:.apollo.external_treatment_plan.ListPl" +
-      "anAllocationResponse\"\000\022\202\001\n\003Get\0228.apollo." +
-      "external_treatment_plan.GetPlanAllocatio" +
-      "nRequest\032?.apollo.external_treatment_pla" +
-      "n.ExternalTreatmentPlanAllocation\"\000B\203\001\n\036" +
-      "apollo.external_treatment_planB\037External" +
-      "TreatmentPlanOuterClassZ@gitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/external_treat" +
-      "ment_planb\006proto3"
+      "oto\"\360\001\n\037ExternalTreatmentPlanAllocation\022" +
+      "\n\n\002id\030\001 \001(\003\022\021\n\tplan_name\030\002 \001(\t\022\021\n\tplan_c" +
+      "ode\030\003 \001(\t\022\014\n\004type\030\004 \001(\003\022\020\n\010duration\030\005 \001(" +
+      "\003\022\020\n\010operator\030\006 \001(\t\022\026\n\016operation_time\030\007 " +
+      "\001(\t\022\016\n\006status\030\010 \001(\003\022\026\n\016mechanism_code\030\t " +
+      "\001(\t\022\026\n\016mechanism_name\030\n \001(\t\022\021\n\tattribute" +
+      "\030\013 \001(\003\"B\n\033UpdatePlanAllocationRequest\022\021\n" +
+      "\tplan_code\030\001 \001(\t\022\020\n\010duration\030\002 \001(\003\"m\n\033Cr" +
+      "eatePlanAllocationRequest\022N\n\005items\030\001 \003(\013" +
+      "2?.apollo.external_treatment_plan.Extern" +
+      "alTreatmentPlanAllocation\"1\n\023ChangeStatu" +
+      "sRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\"\370\001\n" +
+      "\031ListPlanAllocationRequest\022\014\n\004page\030\001 \001(\003" +
+      "\022\021\n\tpage_size\030\002 \001(\003\022\021\n\tplan_code\030\003 \001(\t\022\021" +
+      "\n\tplan_name\030\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\020\n\010opera" +
+      "tor\030\006 \001(\t\022\022\n\nstart_time\030\007 \001(\t\022\020\n\010end_tim" +
+      "e\030\014 \001(\t\022\016\n\006status\030\010 \001(\003\022\026\n\016mechanism_cod" +
+      "e\030\t \001(\t\022\026\n\016mechanism_name\030\n \001(\t\022\016\n\006sourc" +
+      "e\030\013 \001(\003\"{\n\032ListPlanAllocationResponse\022\r\n" +
+      "\005total\030\001 \001(\003\022N\n\005items\030\002 \003(\0132?.apollo.ext" +
+      "ernal_treatment_plan.ExternalTreatmentPl" +
+      "anAllocation\"\227\001\n\017ListPlanRequest\022\014\n\004page" +
+      "\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022" +
+      "\014\n\004type\030\004 \001(\003\022\016\n\006status\030\005 \001(\003\022\017\n\007creator" +
+      "\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006source" +
+      "\030\010 \001(\003\"_\n\020ListPlanResponse\022\r\n\005total\030\001 \001(" +
+      "\003\022<\n\005items\030\002 \003(\0132-.apollo.external_treat" +
+      "ment_plan.ExternalTreat\"\034\n\016GetPlanReques" +
+      "t\022\n\n\002id\030\001 \001(\003\"\233\002\n\017GetPlanResponse\022<\n\005bas" +
+      "is\030\001 \001(\0132-.apollo.external_treatment_pla" +
+      "n.ExternalTreat\022B\n\rmassage_steps\030\002 \003(\0132+" +
+      ".apollo.external_treatment_plan.MassageS" +
+      "tep\022:\n\tpot_steps\030\003 \003(\0132\'.apollo.external" +
+      "_treatment_plan.PotStep\022J\n\021moxibustion_s" +
+      "teps\030\004 \003(\0132/.apollo.external_treatment_p" +
+      "lan.MoxibustionStep\"\305\003\n\rExternalTreat\022\n\n" +
+      "\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n" +
+      "\004desc\030\004 \001(\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007dis" +
+      "ease\030\r \001(\t\022\"\n\032dialectical_classification" +
+      "\030\016 \001(\t\022\025\n\rmain_acupoint\030\017 \001(\t\022\031\n\021matchin" +
+      "g_acupoint\030\020 \001(\t\022\020\n\010physique\030\021 \001(\t\022\020\n\010sy" +
+      "ndrome\030\022 \001(\t\022\026\n\016total_duration\030\006 \001(\003\022\030\n\020" +
+      "classic_original\030\007 \001(\t\022\014\n\004type\030\010 \001(\003\022\017\n\007" +
+      "creator\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\016\n\006st" +
+      "atus\030\013 \001(\003\022\020\n\010pictures\030\014 \001(\t\022\016\n\006remark\030\023" +
+      " \001(\t\022\026\n\016mechanism_code\030\024 \001(\t\022\021\n\tattribut" +
+      "e\030\025 \001(\003\022\032\n\022therapeutic_method\030\026 \001(\t\"\337\001\n\013" +
+      "MassageStep\022\n\n\002id\030\001 \001(\003\022\031\n\021external_trea" +
+      "t_id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022" +
+      "\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022" +
+      "\021\n\ttechnique\030\007 \001(\t\022\033\n\023operation_directio" +
+      "n\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n " +
+      "\001(\t\022\020\n\010pictures\030\013 \001(\t\"\263\001\n\007PotStep\022\n\n\002id\030" +
+      "\001 \001(\003\022\031\n\021external_treat_id\030\002 \001(\003\022\n\n\002no\030\003" +
+      " \001(\003\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extrac" +
+      "tion\030\005 \001(\t\022\021\n\ttechnique\030\006 \001(\t\022\020\n\010duratio" +
+      "n\030\007 \001(\003\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t " +
+      "\001(\t\"\232\001\n\017MoxibustionStep\022\n\n\002id\030\001 \001(\003\022\031\n\021e" +
+      "xternal_treat_id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007co" +
+      "ntent\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006" +
+      " \001(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t" +
+      "\"\210\001\n\014MassageTreat\022<\n\005basic\030\001 \001(\0132-.apoll" +
+      "o.external_treatment_plan.ExternalTreat\022" +
+      ":\n\005steps\030\002 \003(\0132+.apollo.external_treatme" +
+      "nt_plan.MassageStep\"\200\001\n\010PotTreat\022<\n\005basi" +
+      "c\030\001 \001(\0132-.apollo.external_treatment_plan" +
+      ".ExternalTreat\0226\n\005steps\030\002 \003(\0132\'.apollo.e" +
+      "xternal_treatment_plan.PotStep\"\220\001\n\020Moxib" +
+      "ustionTreat\022<\n\005basic\030\001 \001(\0132-.apollo.exte" +
+      "rnal_treatment_plan.ExternalTreat\022>\n\005ste" +
+      "ps\030\002 \003(\0132/.apollo.external_treatment_pla" +
+      "n.MoxibustionStep\"\037\n\021DeletePlanRequest\022\n" +
+      "\n\002id\030\001 \001(\003\"\306\001\n\025ExternalTreatExecPlan\022\n\n\002" +
+      "id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\t" +
+      "exec_info\030\004 \001(\t\022\026\n\016total_duration\030\005 \001(\003\022" +
+      "\017\n\007disease\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013cre" +
+      "ate_time\030\010 \001(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010his" +
+      "_code\030\n \001(\t\")\n\024GetPlanByCodeRequest\022\021\n\tp" +
+      "lan_code\030\001 \001(\t2\201\010\n\034ExternalTreatmentPlan" +
+      "Service\022w\n\027CreateUpdateMassagePlan\022,.apo" +
+      "llo.external_treatment_plan.MassageTreat" +
+      "\032,.apollo.external_treatment_plan.Massag" +
+      "eTreat\"\000\022k\n\023CreateUpdatePotPlan\022(.apollo" +
+      ".external_treatment_plan.PotTreat\032(.apol" +
+      "lo.external_treatment_plan.PotTreat\"\000\022\203\001" +
+      "\n\033CreateUpdateMoxibustionPlan\0220.apollo.e" +
+      "xternal_treatment_plan.MoxibustionTreat\032" +
+      "0.apollo.external_treatment_plan.Moxibus" +
+      "tionTreat\"\000\022n\n\014CreateUpdate\022-.apollo.ext" +
+      "ernal_treatment_plan.ExternalTreat\032-.apo" +
+      "llo.external_treatment_plan.ExternalTrea" +
+      "t\"\000\022h\n\003Get\022..apollo.external_treatment_p" +
+      "lan.GetPlanRequest\032/.apollo.external_tre" +
+      "atment_plan.GetPlanResponse\"\000\022t\n\tGetByCo" +
+      "de\0224.apollo.external_treatment_plan.GetP" +
+      "lanByCodeRequest\032/.apollo.external_treat" +
+      "ment_plan.GetPlanResponse\"\000\022k\n\004List\022/.ap" +
+      "ollo.external_treatment_plan.ListPlanReq" +
+      "uest\0320.apollo.external_treatment_plan.Li" +
+      "stPlanResponse\"\000\022Y\n\nDeletePlan\0221.apollo." +
+      "external_treatment_plan.DeletePlanReques" +
+      "t\032\026.google.protobuf.Empty\"\000\022]\n\014ChangeSta" +
+      "tus\0223.apollo.external_treatment_plan.Cha" +
+      "ngeStatusRequest\032\026.google.protobuf.Empty" +
+      "\"\0002\376\003\n&ExternalTreatmentPlanAllocationSe" +
+      "rvice\022\204\001\n\006Create\022;.apollo.external_treat" +
+      "ment_plan.CreatePlanAllocationRequest\032;." +
+      "apollo.external_treatment_plan.CreatePla" +
+      "nAllocationRequest\"\000\022\177\n\004List\0229.apollo.ex" +
+      "ternal_treatment_plan.ListPlanAllocation" +
+      "Request\032:.apollo.external_treatment_plan" +
+      ".ListPlanAllocationResponse\"\000\022]\n\014ChangeS" +
+      "tatus\0223.apollo.external_treatment_plan.C" +
+      "hangeStatusRequest\032\026.google.protobuf.Emp" +
+      "ty\"\000\022m\n\024UpdatePlanAllocation\022;.apollo.ex" +
+      "ternal_treatment_plan.UpdatePlanAllocati" +
+      "onRequest\032\026.google.protobuf.Empty\"\0002\335\001\n " +
+      "ExternalTreatmentExecPlanService\022\\\n\013AddE" +
+      "xecPlan\0225.apollo.external_treatment_plan" +
+      ".ExternalTreatExecPlan\032\026.google.protobuf" +
+      ".Empty\022[\n\016RemoveExecPlan\0221.apollo.extern" +
+      "al_treatment_plan.DeletePlanRequest\032\026.go" +
+      "ogle.protobuf.EmptyB\203\001\n\036apollo.external_" +
+      "treatment_planB\037ExternalTreatmentPlanOut" +
+      "erClassZ@gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/external_treatment_planb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -21867,103 +27823,121 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanAllocation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanAllocation_descriptor,
-        new java.lang.String[] { "Id", "Name", "Type", "Price", "Duration", "Creator", "CreateTime", "Status", "MechanismId", });
-    internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_descriptor =
+        new java.lang.String[] { "Id", "PlanName", "PlanCode", "Type", "Duration", "Operator", "OperationTime", "Status", "MechanismCode", "MechanismName", "Attribute", });
+    internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_fieldAccessorTable = new
+    internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_external_treatment_plan_CreateUpdatePlanAllocationRequest_descriptor,
-        new java.lang.String[] { "Name", "Type", "Price", "Duration", "Status", "MechanismId", });
-    internal_static_apollo_external_treatment_plan_ListPlanAllocationRequest_descriptor =
+        internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_descriptor,
+        new java.lang.String[] { "PlanCode", "Duration", });
+    internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_plan_CreatePlanAllocationRequest_descriptor,
+        new java.lang.String[] { "Items", });
+    internal_static_apollo_external_treatment_plan_ChangeStatusRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_apollo_external_treatment_plan_ChangeStatusRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_plan_ChangeStatusRequest_descriptor,
+        new java.lang.String[] { "Id", "Status", });
+    internal_static_apollo_external_treatment_plan_ListPlanAllocationRequest_descriptor =
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_external_treatment_plan_ListPlanAllocationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ListPlanAllocationRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Id", "Name", "Type", "Creator", "Status", "MechanismId", });
+        new java.lang.String[] { "Page", "PageSize", "PlanCode", "PlanName", "Type", "Operator", "StartTime", "EndTime", "Status", "MechanismCode", "MechanismName", "Source", });
     internal_static_apollo_external_treatment_plan_ListPlanAllocationResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_external_treatment_plan_ListPlanAllocationResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ListPlanAllocationResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
-    internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
-    internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_external_treatment_plan_GetPlanAllocationRequest_descriptor,
-        new java.lang.String[] { "Id", });
     internal_static_apollo_external_treatment_plan_ListPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_external_treatment_plan_ListPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ListPlanRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Name", "Type", "Status", "Creator", });
+        new java.lang.String[] { "Page", "PageSize", "Name", "Type", "Status", "Creator", "MechanismCode", "Source", });
     internal_static_apollo_external_treatment_plan_ListPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_external_treatment_plan_ListPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ListPlanResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_apollo_external_treatment_plan_GetPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_external_treatment_plan_GetPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_GetPlanRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_apollo_external_treatment_plan_GetPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_external_treatment_plan_GetPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_GetPlanResponse_descriptor,
         new java.lang.String[] { "Basis", "MassageSteps", "PotSteps", "MoxibustionSteps", });
     internal_static_apollo_external_treatment_plan_ExternalTreat_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_external_treatment_plan_ExternalTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ExternalTreat_descriptor,
-        new java.lang.String[] { "Id", "ShorthandCode", "Name", "Desc", "ApplicableSyndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", });
+        new java.lang.String[] { "Id", "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", });
     internal_static_apollo_external_treatment_plan_MassageStep_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_external_treatment_plan_MassageStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_MassageStep_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatId", "No", "Content", "KeyAcupoint", "Position", "Technique", "OperationDirection", "Duration", "Efficacy", "Pictures", });
     internal_static_apollo_external_treatment_plan_PotStep_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_external_treatment_plan_PotStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_PotStep_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatId", "No", "Content", "AcupointExtraction", "Technique", "Duration", "Efficacy", "Pictures", });
     internal_static_apollo_external_treatment_plan_MoxibustionStep_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_external_treatment_plan_MoxibustionStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_MoxibustionStep_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatId", "No", "Content", "Part", "Operation", "Efficacy", "Pictures", });
     internal_static_apollo_external_treatment_plan_MassageTreat_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_external_treatment_plan_MassageTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_MassageTreat_descriptor,
         new java.lang.String[] { "Basic", "Steps", });
     internal_static_apollo_external_treatment_plan_PotTreat_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_external_treatment_plan_PotTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_PotTreat_descriptor,
         new java.lang.String[] { "Basic", "Steps", });
     internal_static_apollo_external_treatment_plan_MoxibustionTreat_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_external_treatment_plan_MoxibustionTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_MoxibustionTreat_descriptor,
         new java.lang.String[] { "Basic", "Steps", });
     internal_static_apollo_external_treatment_plan_DeletePlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_external_treatment_plan_DeletePlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_DeletePlanRequest_descriptor,
         new java.lang.String[] { "Id", });
+    internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_descriptor =
+      getDescriptor().getMessageTypes().get(18);
+    internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_plan_ExternalTreatExecPlan_descriptor,
+        new java.lang.String[] { "Id", "Code", "Name", "ExecInfo", "TotalDuration", "Disease", "Creator", "CreateTime", "Frequency", "HisCode", });
+    internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(19);
+    internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_plan_GetPlanByCodeRequest_descriptor,
+        new java.lang.String[] { "PlanCode", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 

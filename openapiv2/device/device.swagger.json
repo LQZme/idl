@@ -137,6 +137,72 @@
         ]
       }
     },
+    "/device-manage/device-all-info": {
+      "post": {
+        "summary": "通过设备编码集合获取设备相应信息",
+        "operationId": "DeviceService_QueryDeviceAllInfoBySn",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceDeviceInfoListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceSnCodesQueryRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
+    "/device-manage/heartbeat": {
+      "post": {
+        "summary": "设备心跳",
+        "operationId": "DeviceService_Heartbeat",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceHeartbeatResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceHeartbeatRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
     "/device-manage/info": {
       "get": {
         "summary": "通过SN码获取设备详情接口",
@@ -317,11 +383,10 @@
           "type": "string",
           "title": "机构编号"
         },
-        "items": {
+        "snCodes": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/deviceDeviceSnCodes"
+            "type": "string"
           },
           "title": "设备编号-数组"
         }
@@ -427,6 +492,18 @@
         }
       }
     },
+    "deviceDeviceInfoListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceDeviceInfoResponse"
+          }
+        }
+      }
+    },
     "deviceDeviceInfoListVoPageResponse": {
       "type": "object",
       "properties": {
@@ -480,7 +557,7 @@
         },
         "activateStatusStr": {
           "type": "string",
-          "title": "激活状态"
+          "title": "激活状态-汉字"
         },
         "activateDate": {
           "type": "string",
@@ -492,7 +569,12 @@
         },
         "deviceStatusStr": {
           "type": "string",
-          "title": "设备状态"
+          "title": "设备状态-汉字"
+        },
+        "deviceStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备状态 1:在线；2:离线;3:停用"
         }
       }
     },
@@ -534,6 +616,56 @@
       },
       "title": "查询设备信息"
     },
+    "deviceDeviceInfoResponse": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备编码"
+        },
+        "softwareVersion": {
+          "type": "string",
+          "title": "软件版本"
+        },
+        "hardwareVersion": {
+          "type": "string",
+          "title": "硬件版本"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "门店机构Code"
+        },
+        "clinicName": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "deviceStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备状态 1:在线；2:离线;3:停用"
+        },
+        "activateDate": {
+          "type": "string",
+          "title": "激活日期"
+        },
+        "model": {
+          "type": "string",
+          "title": "型号"
+        },
+        "productionNo": {
+          "type": "string",
+          "title": "生产编号"
+        },
+        "bindDate": {
+          "type": "string",
+          "title": "绑定日期"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        }
+      }
+    },
     "deviceDeviceInfoVoResponse": {
       "type": "object",
       "properties": {
@@ -571,7 +703,12 @@
         },
         "deviceStatusStr": {
           "type": "string",
-          "title": "设备状态"
+          "title": "设备状态-汉字"
+        },
+        "deviceStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备状态 1:在线；2:离线;3:停用"
         }
       }
     },
@@ -665,12 +802,44 @@
         }
       }
     },
-    "deviceDeviceSnCodes": {
+    "deviceHeartbeatRequest": {
       "type": "object",
       "properties": {
         "sn": {
           "type": "string",
           "title": "设备编码"
+        },
+        "softwareVersion": {
+          "type": "string",
+          "title": "软件版本"
+        },
+        "hardwareVersion": {
+          "type": "string",
+          "title": "硬件版本"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "门店机构Code"
+        }
+      }
+    },
+    "deviceHeartbeatResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean"
+        }
+      }
+    },
+    "deviceSnCodesQueryRequest": {
+      "type": "object",
+      "properties": {
+        "snCodes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "设备编码集合"
         }
       }
     },

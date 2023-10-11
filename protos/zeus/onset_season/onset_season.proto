@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package zeus.onset_season;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/onset_season";
+option java_package = "zeus.onset_season";
+option java_outer_classname = "OnsetSeasonOuterClass";
+import "google/protobuf/empty.proto";
+import "apollo/onset_season/onset_season.proto";
+import "google/api/annotations.proto";
+
+
+service OnsetSeasonService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(apollo.onset_season.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/onset_season"
+    };
+  };
+  // 创建
+  rpc Create(apollo.onset_season.OnsetSeason) returns(apollo.onset_season.OnsetSeason) {
+    option (google.api.http) = {
+      post: "/v1/onset_season"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(apollo.onset_season.OnsetSeason) returns(apollo.onset_season.OnsetSeason) {
+    option (google.api.http) = {
+      put: "/v1/onset_season"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(apollo.onset_season.DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/onset_season/{id}"
+    };
+  };
+}

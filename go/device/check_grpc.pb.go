@@ -29,9 +29,9 @@ type CheckServiceClient interface {
 	// 设备端红外检查列表
 	QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 外部his,素问检查创建接口
-	CreateClinicCheckRecord(ctx context.Context, in *CreateCheckRecordRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error)
+	CreateClinicCheckRecord(ctx context.Context, in *CheckRecord, opts ...grpc.CallOption) (*CreateCheckResponse, error)
 	// 设备检查创建接口
-	CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error)
+	CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 	// 设备端拉取所属机构服务别名列表接口
 	GetDeviceCheckAlias(ctx context.Context, in *DeviceSnRequest, opts ...grpc.CallOption) (*CheckAliasVoResponse, error)
 	// 根据检查id修改检查状态
@@ -73,7 +73,7 @@ func (c *checkServiceClient) QueryDeviceCheckList(ctx context.Context, in *Devic
 	return out, nil
 }
 
-func (c *checkServiceClient) CreateClinicCheckRecord(ctx context.Context, in *CreateCheckRecordRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error) {
+func (c *checkServiceClient) CreateClinicCheckRecord(ctx context.Context, in *CheckRecord, opts ...grpc.CallOption) (*CreateCheckResponse, error) {
 	out := new(CreateCheckResponse)
 	err := c.cc.Invoke(ctx, "/device.CheckService/CreateClinicCheckRecord", in, out, opts...)
 	if err != nil {
@@ -82,8 +82,8 @@ func (c *checkServiceClient) CreateClinicCheckRecord(ctx context.Context, in *Cr
 	return out, nil
 }
 
-func (c *checkServiceClient) CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CreateCheckResponse, error) {
-	out := new(CreateCheckResponse)
+func (c *checkServiceClient) CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CheckRecordVo, error) {
+	out := new(CheckRecordVo)
 	err := c.cc.Invoke(ctx, "/device.CheckService/CreateDeviceCheckRecord", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -120,9 +120,9 @@ type CheckServiceServer interface {
 	// 设备端红外检查列表
 	QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
 	// 外部his,素问检查创建接口
-	CreateClinicCheckRecord(context.Context, *CreateCheckRecordRequest) (*CreateCheckResponse, error)
+	CreateClinicCheckRecord(context.Context, *CheckRecord) (*CreateCheckResponse, error)
 	// 设备检查创建接口
-	CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CreateCheckResponse, error)
+	CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CheckRecordVo, error)
 	// 设备端拉取所属机构服务别名列表接口
 	GetDeviceCheckAlias(context.Context, *DeviceSnRequest) (*CheckAliasVoResponse, error)
 	// 根据检查id修改检查状态
@@ -143,10 +143,10 @@ func (UnimplementedCheckServiceServer) QueryClinicCheckList(context.Context, *Cl
 func (UnimplementedCheckServiceServer) QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceCheckList not implemented")
 }
-func (UnimplementedCheckServiceServer) CreateClinicCheckRecord(context.Context, *CreateCheckRecordRequest) (*CreateCheckResponse, error) {
+func (UnimplementedCheckServiceServer) CreateClinicCheckRecord(context.Context, *CheckRecord) (*CreateCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateClinicCheckRecord not implemented")
 }
-func (UnimplementedCheckServiceServer) CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CreateCheckResponse, error) {
+func (UnimplementedCheckServiceServer) CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CheckRecordVo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateDeviceCheckRecord not implemented")
 }
 func (UnimplementedCheckServiceServer) GetDeviceCheckAlias(context.Context, *DeviceSnRequest) (*CheckAliasVoResponse, error) {
@@ -223,7 +223,7 @@ func _CheckService_QueryDeviceCheckList_Handler(srv interface{}, ctx context.Con
 }
 
 func _CheckService_CreateClinicCheckRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateCheckRecordRequest)
+	in := new(CheckRecord)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -235,7 +235,7 @@ func _CheckService_CreateClinicCheckRecord_Handler(srv interface{}, ctx context.
 		FullMethod: "/device.CheckService/CreateClinicCheckRecord",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(CheckServiceServer).CreateClinicCheckRecord(ctx, req.(*CreateCheckRecordRequest))
+		return srv.(CheckServiceServer).CreateClinicCheckRecord(ctx, req.(*CheckRecord))
 	}
 	return interceptor(ctx, in, info, handler)
 }

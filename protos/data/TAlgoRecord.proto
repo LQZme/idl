@@ -72,11 +72,7 @@ message TAlgoRecord {
   string createTime = 7;
   // 更新时间
   string updateTime = 8;
-
-
 }
-
-
 
 
 message GetTAlgoRecordRequest {

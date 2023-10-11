@@ -10,6 +10,7 @@ import "google/api/annotations.proto";
 import "apollo/prescription/prescription.proto";
 import "apollo/medical_record/medical_record.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
+import "apollo/examination_medical_advice/examination_medical_advice.proto";
 import "apollo/patient/patient.proto";
 
 service MedicalRecordService {
@@ -56,65 +57,24 @@ message CreateMedicalRecordRequest {
 }
 
 message GetMedicalRecordResponse {
-  MedicalRecord medical_record = 1; // 病历基础信息
+  apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
   repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
   apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息
+  apollo.examination_medical_advice.GetResponse examinations = 5; // 检查项目列表
 }
 
 message UpdateMedicalRecordRequest {
   int64 id = 3; // 病历id
-  MedicalRecord medical_record = 1; // 病历基础信息
+  apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
   repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
   apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 4; // 外治方案
   apollo.patient.Patient patient = 5; // 患者信息
 }
 
 message UpdateMedicalRecordResponse {
-  MedicalRecord medical_record = 1; // 病历基础信息
-  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处理后的处方列表(展示用)
-  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
+  apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
+  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
+  apollo.external_treatment_medical_advice.CreateUpdateResponse external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息
-}
-
-// 病历
-message MedicalRecord {
-  int64 id = 21; // 主键
-  int64 patient_id = 2; // 患者id
-  string name = 3; // 姓名
-  string phone = 4; // 手机号
-  int64 gender = 5; // 性别, 1男 2女
-  string birthday = 6; // 生日（出生日期）
-  int64 height = 27; // 身高(cm)
-  float weight = 28; // 体重(kg)
-  float temperature = 29; // 体温(°C)
-  float blood_sugar = 30; // 血糖(mmo/L)
-  float systolic_pressure = 31; // 收缩压(mmHg)
-  float diastolic_pressure = 32; // 舒张压(mmHg)
-  int64 breath = 33; // 呼吸(次)
-  repeated string family_history = 34; // 家族史
-  repeated string marital_reproductive_history = 35; // 婚育史
-  repeated string allergy_history = 36; // 过敏史
-  int64 diagnosis_treatment_sign = 37; // 诊疗标识 1初诊 2复诊
-  string onset_solar_term = 38; // 发病节气
-  repeated string treatment_recommendations = 39; // 治疗建议
-  string doctor = 11; // 医生
-  repeated string chief_complaint = 12; // 主诉
-  repeated string current_medical_history = 7; // 现病史
-  repeated string past_history = 8; // 既往史
-  repeated string pulse_condition = 9; // 脉象
-  repeated string tongue_image = 10; // 舌象
-  int64 heart_rate = 13; // 心率(次/分)
-  repeated string physical_examination = 14; // 体格检查
-  repeated string auxiliary_examination = 40; // 辅助检查
-  repeated string western_medicine_diagnosis = 15; // 西医诊断
-  string western_medicine_main_diagnosis = 41; // 西医主要诊断
-  repeated string chinese_medicine_diagnosis = 16; // 中医诊断
-  string chinese_medicine_main_diagnosis = 42; // 中医主要诊断
-  string syndrome_type = 17; // 证型
-  repeated string therapeutic_method = 18; // 治法
-  string visit_time = 19; // 就诊时间
-  int64 status = 20; // 状态, 1待诊 2接诊中 3已完成
-  int64 age = 22; // 年龄
-  string create_time = 43; // 创建时间
 }

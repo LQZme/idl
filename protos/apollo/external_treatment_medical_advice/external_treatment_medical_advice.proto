@@ -9,11 +9,17 @@ import "google/protobuf/empty.proto";
 
 service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
-  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(ExternalTreatmentMedicalAdviceDetail) {};
+  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(CreateUpdateResponse) {};
   // 删除外治方案
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
   // 获取外治方案
   rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {};
+}
+
+message CreateUpdateResponse {
+  ExternalTreatmentMedicalAdviceDetail detail = 1; // 外治医嘱详情信息
+  string create_time = 2; // 创建时间
+  string update_time = 3; // 更新时间
 }
 
 message ExternalTreatmentMedicalAdviceDetail {
@@ -36,6 +42,7 @@ message ExternalTreatmentMedicalAdvice {
   string medical_advice = 3; // 医嘱事项
   int64 price = 4; // 总价(分)
   string create_time = 5; // 创建时间
+  string update_time = 6; // 更新时间
 }
 
 // 外治项目表
@@ -54,6 +61,7 @@ message ExternalTreatmentProject {
 message ProjectMaterial {
   int64 id = 1;
   int64 external_treatment_project_id = 2; // 外治项目id
+  string code = 8; // 材料编码
   string name = 3; // 材料名称
   string type = 4; // 类型
   int64 dosage = 5; // 用量

@@ -171,11 +171,11 @@
           "type": "string",
           "title": "住院号"
         },
-        "userType": {
+        "patientType": {
           "type": "string",
           "title": "患者类型代码CV09.00.404"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
@@ -409,6 +409,26 @@
         "description": {
           "type": "string",
           "title": "诊疗过程描述"
+        },
+        "quantity_unit": {
+          "type": "string",
+          "title": "数量单位"
+        },
+        "remark": {
+          "type": "string",
+          "title": "检查部位备注"
+        },
+        "disease_abstract": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "objective": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -468,6 +488,10 @@
           "type": "integer",
           "format": "int32",
           "title": "条数"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -500,11 +524,11 @@
           "type": "string",
           "title": "住院号"
         },
-        "userType": {
+        "patientType": {
           "type": "string",
           "title": "患者类型代码CV09.00.404"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
@@ -746,6 +770,26 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "quantity_unit": {
+          "type": "string",
+          "title": "数量单位"
+        },
+        "remark": {
+          "type": "string",
+          "title": "检查部位备注"
+        },
+        "disease_abstract": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "objective": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -778,11 +822,11 @@
           "type": "string",
           "title": "住院号"
         },
-        "userType": {
+        "patientType": {
           "type": "string",
           "title": "患者类型代码CV09.00.404"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
@@ -1016,6 +1060,26 @@
         "description": {
           "type": "string",
           "title": "诊疗过程描述"
+        },
+        "quantity_unit": {
+          "type": "string",
+          "title": "数量单位"
+        },
+        "remark": {
+          "type": "string",
+          "title": "检查部位备注"
+        },
+        "disease_abstract": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "objective": {
+          "type": "string",
+          "title": "检查目的"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -1026,6 +1090,14 @@
           "type": "integer",
           "format": "int32",
           "title": "更新结果"
+        }
+      }
+    },
+    "medicalinspectSubResponse": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "string"
         }
       }
     },

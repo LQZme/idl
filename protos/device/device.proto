@@ -76,20 +76,36 @@ service DeviceService {
       body: "*"
     };
   }
+
+  // 设备心跳
+  rpc Heartbeat(HeartbeatRequest) returns(HeartbeatResponse){
+    option (google.api.http) = {
+      post: "/device-manage/heartbeat"
+      body: "*"
+    };
+  }
+
+  // 通过设备编码集合获取设备相应信息
+  rpc QueryDeviceAllInfoBySn(SnCodesQueryRequest) returns (DeviceInfoListResponse){
+    option (google.api.http) = {
+      post: "/device-manage/device-all-info"
+      body: "*"
+    };
+  }
 }
 
 // 查询设备信息
 message DeviceInfoQueryDto{
   // 设备编号
-  string sn = 1;
+  optional string sn = 1;
   // 设备名称
-  string deviceName = 2;
+  optional string deviceName = 2;
   // 所属机构Id
-  string bindClinicCode =3;
+  optional string bindClinicCode =3;
   // 激活状态 1：已激活 ； 2：未激活
-  int32 activateStatus = 4;
+  optional int32 activateStatus = 4;
   // 设备状态 （1:在线；2:离线;3:停用）
-  int32 deviceStatus = 5;
+  optional int32 deviceStatus = 5;
   // 当前页
   int32 current = 6;
   // 每页显示条数
@@ -119,14 +135,16 @@ message DeviceInfoListVoResponse {
   string typeStr = 4;
   // 所属机构名称
   string clinicName = 5;
-  // 激活状态
+  // 激活状态-汉字
   string activateStatusStr = 6;
   // 激活日期
   string activateDate = 7;
   // 最后上传时间
   string lastUploadTime = 8;
-  // 设备状态
+  // 设备状态-汉字
   string deviceStatusStr = 9;
+  // 设备状态 1:在线；2:离线;3:停用
+  int32 deviceStatus = 11;
 }
 
 message QueryDeviceCountRequest {
@@ -169,8 +187,10 @@ message DeviceInfoVoResponse {
   string activateDate = 7;
   // 绑定日期
   string bindDate = 8;
-  // 设备状态
+  // 设备状态-汉字
   string deviceStatusStr = 9;
+  // 设备状态 1:在线；2:离线;3:停用
+  int32 deviceStatus = 10;
 }
 
 message QueryDeviceServiceNumRequest {
@@ -196,11 +216,11 @@ message DeviceLogQueryDtoRequest {
   // 设备编号
   string sn = 1;
   // 事件类型 1：上线;2:离线;3:数据上传
-  int32 eventType = 2;
+  optional int32 eventType = 2 ;
   // 开始时间 (2023-09-11 19:30)
-  string startTime = 3;
+  optional string startTime = 3;
   // 结束时间 (2023-09-11 23:30)
-  string endTime = 4;
+  optional string endTime = 4;
 }
 
 message DeviceLogVoPageResponse {
@@ -270,15 +290,59 @@ message BindDeviceRequest {
   // 机构编号
   string clinicCode = 1;
   // 设备编号-数组
-  repeated DeviceSnCodes items = 2;
-}
-
-message DeviceSnCodes {
-  // 设备编码
-  string sn = 1;
+  repeated string snCodes = 2;
 }
 
 message BindDeviceResponse {
   // 绑定成功与否
   bool flag = 1;
+}
+
+message HeartbeatRequest {
+  // 设备编码
+  string sn = 1;
+  // 软件版本
+  string softwareVersion = 2;
+  // 硬件版本
+  optional string hardwareVersion = 3;
+  // 门店机构Code
+  optional string clinicCode = 4;
+}
+
+message HeartbeatResponse {
+  bool flag = 1;
+}
+
+message SnCodesQueryRequest {
+  // 设备编码集合
+  repeated string snCodes = 1;
+}
+
+message DeviceInfoListResponse {
+  repeated DeviceInfoResponse items = 1;
+}
+
+message DeviceInfoResponse{
+  // 设备编码
+  string sn = 1;
+  // 软件版本
+  string softwareVersion = 2;
+  // 硬件版本
+  string hardwareVersion = 3;
+  // 门店机构Code
+  string clinicCode = 4;
+  // 机构名称
+  string clinicName = 5;
+  // 设备状态 1:在线；2:离线;3:停用
+  int32 deviceStatus = 6;
+  // 激活日期
+  string activateDate = 7;
+  // 型号
+  string model = 8;
+  // 生产编号
+  string productionNo = 9;
+  // 绑定日期
+  string bindDate = 10;
+  // 设备名称
+  string deviceName = 11;
 }

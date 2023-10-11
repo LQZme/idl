@@ -108,7 +108,7 @@
             "format": "int64"
           },
           {
-            "name": "userMap",
+            "name": "userMap[string]",
             "description": "测试map 后期删除\n\nThis is a request variable of the map type. The query format is \"map_name[key]=value\", e.g. If the map name is Age, the key type is string, and the value type is integer, the query parameter is expressed as Age[\"bob\"]=18",
             "in": "query",
             "required": false,
@@ -277,6 +277,10 @@
         "inpatientNumber": {
           "type": "string",
           "title": "住院号"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
         }
       }
     },
@@ -480,6 +484,10 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
         }
       }
     },
@@ -610,6 +618,10 @@
         "inpatientNumber": {
           "type": "string",
           "title": "住院号"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
         }
       }
     },

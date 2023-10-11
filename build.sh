@@ -5,6 +5,8 @@ JAVA_OUT_DIR=java/src/main/java
 GO_OUT_DIR=go
 OPENAPI_V2_OUT_DIR=openapiv2
 
+rm -rf ${JAVA_OUT_DIR}/* ${GO_OUT_DIR}/*
+
 mkdir -p "${GO_OUT_DIR}"
 mkdir -p ./openapiv2
 
@@ -35,6 +37,7 @@ for PROTOFILE in $(find ${PROTO_DIR} -name *.proto); do
     --grpc-gateway_opt generate_unbound_methods=true \
     --openapiv2_out ${OPENAPI_V2_OUT_DIR} \
     --openapiv2_opt logtostderr=true \
+    --openapiv2_opt json_names_for_fields=false \
     --validate_out="lang=go:./${GO_OUT_DIR}" \
     --validate_opt=paths=source_relative \
     "${PROTOFILE}"

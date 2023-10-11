@@ -31,10 +31,23 @@ service ExternalTreatmentPlanService {
       body: "*"
     };
   };
+  // 创建/更新自定义/30病30症方案
+  rpc CreateUpdate(apollo.external_treatment_plan.ExternalTreat) returns(apollo.external_treatment_plan.ExternalTreat) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan"
+      body: "*"
+    };
+  };
   // 获取方案详情
   rpc Get(apollo.external_treatment_plan.GetPlanRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_plan/{id}"
+    };
+  };
+  // 根据方案编码获取方案详情
+  rpc GetByCode(apollo.external_treatment_plan.GetPlanByCodeRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/{plan_code}"
     };
   };
   // 获取方案列表
@@ -49,27 +62,81 @@ service ExternalTreatmentPlanService {
       delete: "/v1/external_treatment_plan/{id}"
     };
   };
+  // 启用、停用
+  rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan/{id}"
+      body: "*"
+    };
+  };
 }
 
 // 外治方案配置
 service ExternalTreatmentAllocationService {
-  // 创建更新外治方案配置
-  rpc CreateUpdate(apollo.external_treatment_plan.CreateUpdatePlanAllocationRequest) returns(apollo.external_treatment_plan.ExternalTreatmentPlanAllocation) {
+  // 创建外治方案配置
+  rpc Create(apollo.external_treatment_plan.CreatePlanAllocationRequest) returns(apollo.external_treatment_plan.CreatePlanAllocationRequest) {
     option (google.api.http) = {
       post: "/v1/external_treatment_plan_allocation"
       body: "*"
     };
   };
   // 获取列表
-  rpc List(apollo.external_treatment_plan.ListPlanAllocationRequest) returns(apollo.external_treatment_plan.ListPlanAllocationResponse) {
+  rpc List(ListPlanAllocationRequest) returns(apollo.external_treatment_plan.ListPlanAllocationResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_plan_allocation"
     };
   };
-  // 获取详情
-  rpc Get(apollo.external_treatment_plan.GetPlanAllocationRequest) returns(apollo.external_treatment_plan.ExternalTreatmentPlanAllocation) {
+  // 启用、停用
+  rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_plan_allocation/{id}"
+      put: "/v1/external_treatment_plan_allocation/{id}"
+      body: "*"
     };
   };
+
+  //上传方案的图片
+  rpc UploadImage(UploadImageParam) returns(UploadImageResp) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan_allocation/upload"
+      body: "*"
+    };
+  }
+}
+
+service ExternalTreatmentExecPlanService {
+  // 增加执行计划
+  rpc AddExecPlan(apollo.external_treatment_plan.ExternalTreatExecPlan) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/exec_plan"
+      body: "*"
+    };
+  };
+
+  // 删除执行计划
+  rpc RemoveExecPlan(apollo.external_treatment_plan.DeletePlanRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/exec_plan/{id}"
+    };
+  };
+}
+
+
+message ListPlanAllocationRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+  string plan_code = 3;
+  string plan_name = 4; // 项目名称
+  int64 type = 5;  // 分类
+  string creator = 6; // 创建人
+  int64 status = 7; // 状态 1启用 -1停用
+  string mechanism_code = 9; // 机构code
+}
+
+message UploadImageParam {
+  string object_name = 1;
+  bytes body = 2;
+}
+
+message UploadImageResp {
+  string url = 1;
 }

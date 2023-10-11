@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+              "$ref": "#/definitions/prescriptionCreateUpdateResponse"
             }
           },
           "default": {
@@ -69,7 +69,7 @@
         },
         "parameters": [
           {
-            "name": "doctorId",
+            "name": "doctor_id",
             "description": "医生（唯一标识）",
             "in": "query",
             "required": false,
@@ -152,7 +152,7 @@
     "prescriptionCollectPrescriptionRequest": {
       "type": "object",
       "properties": {
-        "doctorId": {
+        "doctor_id": {
           "type": "string",
           "title": "医生（唯一标识）"
         },
@@ -160,22 +160,22 @@
           "type": "string",
           "title": "处方名称"
         },
-        "machiningType": {
+        "machining_type": {
           "type": "string",
           "format": "int64",
           "title": "加工类型, 1无 2代煎 3打粉"
         },
-        "dosageTotal": {
+        "dosage_total": {
           "type": "string",
           "format": "int64",
           "title": "总剂数"
         },
-        "dailyDosage": {
+        "daily_dosage": {
           "type": "string",
           "format": "int64",
           "title": "每日剂数"
         },
-        "dailyFrequency": {
+        "daily_frequency": {
           "type": "string",
           "format": "int64",
           "title": "分几次服用"
@@ -197,7 +197,7 @@
     "prescriptionCollectedPrescriptionInfo": {
       "type": "object",
       "properties": {
-        "doctorId": {
+        "doctor_id": {
           "type": "string",
           "title": "医生（唯一标识）"
         },
@@ -205,22 +205,22 @@
           "type": "string",
           "title": "处方名称"
         },
-        "machiningType": {
+        "machining_type": {
           "type": "string",
           "format": "int64",
           "title": "加工类型, 1无 2代煎 3打粉"
         },
-        "dosageTotal": {
+        "dosage_total": {
           "type": "string",
           "format": "int64",
           "title": "总剂数"
         },
-        "dailyDosage": {
+        "daily_dosage": {
           "type": "string",
           "format": "int64",
           "title": "每日剂数"
         },
-        "dailyFrequency": {
+        "daily_frequency": {
           "type": "string",
           "format": "int64",
           "title": "分几次服用"
@@ -237,9 +237,26 @@
           },
           "title": "药材信息"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "收藏时间"
+        }
+      }
+    },
+    "prescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+          "title": "处方和药材信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
         }
       }
     },
@@ -250,24 +267,24 @@
           "type": "string",
           "format": "int64"
         },
-        "prescriptionId": {
+        "prescription_id": {
           "type": "string",
           "format": "int64",
           "title": "处方id"
         },
-        "hisDrugId": {
+        "his_drug_id": {
           "type": "string",
           "title": "药材id(his)"
         },
-        "hisDrugName": {
+        "his_drug_name": {
           "type": "string",
           "title": "药材名称(his)"
         },
-        "centerDrugId": {
+        "center_drug_id": {
           "type": "string",
           "title": "药材id(算法中台)"
         },
-        "centerDrugName": {
+        "center_drug_name": {
           "type": "string",
           "title": "药材名称(算法中台)"
         },
@@ -280,7 +297,7 @@
           "format": "int64",
           "title": "数量"
         },
-        "machiningType": {
+        "machining_type": {
           "type": "string",
           "format": "int64",
           "title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备"
@@ -308,31 +325,31 @@
           "type": "string",
           "format": "int64"
         },
-        "medicalRecordId": {
+        "medical_record_id": {
           "type": "string",
           "format": "int64",
           "title": "病历id"
         },
-        "prescriptionName": {
+        "prescription_name": {
           "type": "string",
           "title": "处方名称"
         },
-        "machiningType": {
+        "machining_type": {
           "type": "string",
           "format": "int64",
-          "title": "加工类型, 1无 2代煎 3打粉"
+          "title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备"
         },
-        "dosageTotal": {
+        "dosage_total": {
           "type": "string",
           "format": "int64",
           "title": "总剂数"
         },
-        "dailyDosage": {
+        "daily_dosage": {
           "type": "string",
           "format": "int64",
           "title": "每日剂数"
         },
-        "dailyFrequency": {
+        "daily_frequency": {
           "type": "string",
           "format": "int64",
           "title": "分几次服用"

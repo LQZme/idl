@@ -50,7 +50,7 @@
           "format": "int64",
           "title": "性别, 1男 2女"
         },
-        "idCard": {
+        "id_card": {
           "type": "string",
           "title": "身份证号"
         },
@@ -70,17 +70,17 @@
           "type": "string",
           "title": "县"
         },
-        "provinceId": {
+        "province_id": {
           "type": "string",
           "format": "int64",
           "title": "省id"
         },
-        "cityId": {
+        "city_id": {
           "type": "string",
           "format": "int64",
           "title": "市id"
         },
-        "countyId": {
+        "county_id": {
           "type": "string",
           "format": "int64",
           "title": "县id"
@@ -93,7 +93,7 @@
           "type": "string",
           "title": "生日（出生日期）"
         },
-        "createTime": {
+        "create_time": {
           "type": "string",
           "title": "创建时间"
         }
