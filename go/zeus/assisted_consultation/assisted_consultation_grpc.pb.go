@@ -30,6 +30,8 @@ type AssistedConsultationServiceClient interface {
 	GetConsultationList(ctx context.Context, in *assisted_consultation.Disease, opts ...grpc.CallOption) (*assisted_consultation.ConsultationListResponse, error)
 	// 获取证型结果及治疗方案
 	GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
+	// 多诊合参接口
+	MultipleDiagnosticMerging(ctx context.Context, in *assisted_consultation.MultipleDiagnosticMergingRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 }
 
 type assistedConsultationServiceClient struct {
@@ -67,6 +69,15 @@ func (c *assistedConsultationServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx c
 	return out, nil
 }
 
+func (c *assistedConsultationServiceClient) MultipleDiagnosticMerging(ctx context.Context, in *assisted_consultation.MultipleDiagnosticMergingRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
+	out := new(assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse)
+	err := c.cc.Invoke(ctx, "/zeus.assisted_consultation.AssistedConsultationService/MultipleDiagnosticMerging", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // AssistedConsultationServiceServer is the server API for AssistedConsultationService service.
 // All implementations must embed UnimplementedAssistedConsultationServiceServer
 // for forward compatibility
@@ -77,6 +88,8 @@ type AssistedConsultationServiceServer interface {
 	GetConsultationList(context.Context, *assisted_consultation.Disease) (*assisted_consultation.ConsultationListResponse, error)
 	// 获取证型结果及治疗方案
 	GetDiseaseInfoAndTreatmentPlan(context.Context, *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
+	// 多诊合参接口
+	MultipleDiagnosticMerging(context.Context, *assisted_consultation.MultipleDiagnosticMergingRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	mustEmbedUnimplementedAssistedConsultationServiceServer()
 }
 
@@ -92,6 +105,9 @@ func (UnimplementedAssistedConsultationServiceServer) GetConsultationList(contex
 }
 func (UnimplementedAssistedConsultationServiceServer) GetDiseaseInfoAndTreatmentPlan(context.Context, *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfoAndTreatmentPlan not implemented")
+}
+func (UnimplementedAssistedConsultationServiceServer) MultipleDiagnosticMerging(context.Context, *assisted_consultation.MultipleDiagnosticMergingRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MultipleDiagnosticMerging not implemented")
 }
 func (UnimplementedAssistedConsultationServiceServer) mustEmbedUnimplementedAssistedConsultationServiceServer() {
 }
@@ -161,6 +177,24 @@ func _AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_Handler(srv int
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AssistedConsultationService_MultipleDiagnosticMerging_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(assisted_consultation.MultipleDiagnosticMergingRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AssistedConsultationServiceServer).MultipleDiagnosticMerging(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.assisted_consultation.AssistedConsultationService/MultipleDiagnosticMerging",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AssistedConsultationServiceServer).MultipleDiagnosticMerging(ctx, req.(*assisted_consultation.MultipleDiagnosticMergingRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // AssistedConsultationService_ServiceDesc is the grpc.ServiceDesc for AssistedConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -179,6 +213,10 @@ var AssistedConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetDiseaseInfoAndTreatmentPlan",
 			Handler:    _AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_Handler,
+		},
+		{
+			MethodName: "MultipleDiagnosticMerging",
+			Handler:    _AssistedConsultationService_MultipleDiagnosticMerging_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

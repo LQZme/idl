@@ -28,7 +28,7 @@ public final class AssistedConsultationOuterClass {
       "tion\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032\027validate/valida" +
       "te.proto\0328apollo/assisted_consultation/a" +
-      "ssisted_consultation.proto2\271\004\n\033AssistedC" +
+      "ssisted_consultation.proto2\234\006\n\033AssistedC" +
       "onsultationService\022\206\001\n\016GetDiseaseList\022\026." +
       "google.protobuf.Empty\0321.apollo.assisted_" +
       "consultation.DiseaseListResponse\")\202\323\344\223\002#" +
@@ -42,11 +42,16 @@ public final class AssistedConsultationOuterClass {
       "nfoAndTreatmentPlanRequest\032D.apollo.assi" +
       "sted_consultation.GetDiseaseInfoAndTreat" +
       "mentPlanResponse\"<\202\323\344\223\0026\0224/v1/assisted_c" +
-      "onsultation/disease_and_treatment_planBz" +
-      "\n\032zeus.assisted_consultationB\036AssistedCo" +
-      "nsultationOuterClassZ<gitlab.yzygs.com/p" +
-      "hysician/idl/go/zeus/assisted_consultati" +
-      "onb\006proto3"
+      "onsultation/disease_and_treatment_plan\022\340" +
+      "\001\n\031MultipleDiagnosticMerging\022>.apollo.as" +
+      "sisted_consultation.MultipleDiagnosticMe" +
+      "rgingRequest\032D.apollo.assisted_consultat" +
+      "ion.GetDiseaseInfoAndTreatmentPlanRespon" +
+      "se\"=\202\323\344\223\0027\"5/v1/assisted_consultation/mu" +
+      "ltiple_diagnostic_mergingBz\n\032zeus.assist" +
+      "ed_consultationB\036AssistedConsultationOut" +
+      "erClassZ<gitlab.yzygs.com/physician/idl/" +
+      "go/zeus/assisted_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

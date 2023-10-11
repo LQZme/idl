@@ -14,6 +14,1247 @@ public final class AssistedConsultationOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface MultipleDiagnosticMergingRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.MultipleDiagnosticMergingRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @return A list containing the infraredSymptomGbCodes.
+     */
+    java.util.List<java.lang.String>
+        getInfraredSymptomGbCodesList();
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @return The count of infraredSymptomGbCodes.
+     */
+    int getInfraredSymptomGbCodesCount();
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @param index The index of the element to return.
+     * @return The infraredSymptomGbCodes at the given index.
+     */
+    java.lang.String getInfraredSymptomGbCodes(int index);
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the infraredSymptomGbCodes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getInfraredSymptomGbCodesBytes(int index);
+
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    int getInquiryScoresCount();
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    boolean containsInquiryScores(
+        java.lang.String key);
+    /**
+     * Use {@link #getInquiryScoresMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, java.lang.Float>
+    getInquiryScores();
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    java.util.Map<java.lang.String, java.lang.Float>
+    getInquiryScoresMap();
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    float getInquiryScoresOrDefault(
+        java.lang.String key,
+        float defaultValue);
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    float getInquiryScoresOrThrow(
+        java.lang.String key);
+
+    /**
+     * <pre>
+     *检查id 用于日志
+     * </pre>
+     *
+     * <code>string check_id = 3;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <pre>
+     *检查id 用于日志
+     * </pre>
+     *
+     * <code>string check_id = 3;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.assisted_consultation.MultipleDiagnosticMergingRequest}
+   */
+  public static final class MultipleDiagnosticMergingRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.assisted_consultation.MultipleDiagnosticMergingRequest)
+      MultipleDiagnosticMergingRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MultipleDiagnosticMergingRequest.newBuilder() to construct.
+    private MultipleDiagnosticMergingRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MultipleDiagnosticMergingRequest() {
+      infraredSymptomGbCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      checkId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MultipleDiagnosticMergingRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor;
+    }
+
+    @SuppressWarnings({"rawtypes"})
+    @java.lang.Override
+    protected com.google.protobuf.MapField internalGetMapField(
+        int number) {
+      switch (number) {
+        case 2:
+          return internalGetInquiryScores();
+        default:
+          throw new RuntimeException(
+              "Invalid map field number: " + number);
+      }
+    }
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.class, apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.Builder.class);
+    }
+
+    public static final int INFRARED_SYMPTOM_GB_CODES_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList infraredSymptomGbCodes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @return A list containing the infraredSymptomGbCodes.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getInfraredSymptomGbCodesList() {
+      return infraredSymptomGbCodes_;
+    }
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @return The count of infraredSymptomGbCodes.
+     */
+    public int getInfraredSymptomGbCodesCount() {
+      return infraredSymptomGbCodes_.size();
+    }
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @param index The index of the element to return.
+     * @return The infraredSymptomGbCodes at the given index.
+     */
+    public java.lang.String getInfraredSymptomGbCodes(int index) {
+      return infraredSymptomGbCodes_.get(index);
+    }
+    /**
+     * <pre>
+     *红外算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the infraredSymptomGbCodes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getInfraredSymptomGbCodesBytes(int index) {
+      return infraredSymptomGbCodes_.getByteString(index);
+    }
+
+    public static final int INQUIRY_SCORES_FIELD_NUMBER = 2;
+    private static final class InquiryScoresDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.String, java.lang.Float> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.String, java.lang.Float>newDefaultInstance(
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_InquiryScoresEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "",
+                  com.google.protobuf.WireFormat.FieldType.FLOAT,
+                  0F);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.String, java.lang.Float> inquiryScores_;
+    private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
+    internalGetInquiryScores() {
+      if (inquiryScores_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            InquiryScoresDefaultEntryHolder.defaultEntry);
+      }
+      return inquiryScores_;
+    }
+    public int getInquiryScoresCount() {
+      return internalGetInquiryScores().getMap().size();
+    }
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    @java.lang.Override
+    public boolean containsInquiryScores(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      return internalGetInquiryScores().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getInquiryScoresMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.String, java.lang.Float> getInquiryScores() {
+      return getInquiryScoresMap();
+    }
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.String, java.lang.Float> getInquiryScoresMap() {
+      return internalGetInquiryScores().getMap();
+    }
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    @java.lang.Override
+    public float getInquiryScoresOrDefault(
+        java.lang.String key,
+        float defaultValue) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.Float> map =
+          internalGetInquiryScores().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <pre>
+     *问诊算法得分集合
+     * </pre>
+     *
+     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+     */
+    @java.lang.Override
+    public float getInquiryScoresOrThrow(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.Float> map =
+          internalGetInquiryScores().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <pre>
+     *检查id 用于日志
+     * </pre>
+     *
+     * <code>string check_id = 3;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查id 用于日志
+     * </pre>
+     *
+     * <code>string check_id = 3;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < infraredSymptomGbCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, infraredSymptomGbCodes_.getRaw(i));
+      }
+      com.google.protobuf.GeneratedMessageV3
+        .serializeStringMapTo(
+          output,
+          internalGetInquiryScores(),
+          InquiryScoresDefaultEntryHolder.defaultEntry,
+          2);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, checkId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < infraredSymptomGbCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(infraredSymptomGbCodes_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getInfraredSymptomGbCodesList().size();
+      }
+      for (java.util.Map.Entry<java.lang.String, java.lang.Float> entry
+           : internalGetInquiryScores().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.String, java.lang.Float>
+        inquiryScores__ = InquiryScoresDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .build();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(2, inquiryScores__);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, checkId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest)) {
+        return super.equals(obj);
+      }
+      apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest other = (apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest) obj;
+
+      if (!getInfraredSymptomGbCodesList()
+          .equals(other.getInfraredSymptomGbCodesList())) return false;
+      if (!internalGetInquiryScores().equals(
+          other.internalGetInquiryScores())) return false;
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getInfraredSymptomGbCodesCount() > 0) {
+        hash = (37 * hash) + INFRARED_SYMPTOM_GB_CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getInfraredSymptomGbCodesList().hashCode();
+      }
+      if (!internalGetInquiryScores().getMap().isEmpty()) {
+        hash = (37 * hash) + INQUIRY_SCORES_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetInquiryScores().hashCode();
+      }
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.assisted_consultation.MultipleDiagnosticMergingRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.assisted_consultation.MultipleDiagnosticMergingRequest)
+        apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor;
+      }
+
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMapField(
+          int number) {
+        switch (number) {
+          case 2:
+            return internalGetInquiryScores();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMutableMapField(
+          int number) {
+        switch (number) {
+          case 2:
+            return internalGetMutableInquiryScores();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.class, apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.Builder.class);
+      }
+
+      // Construct using apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        infraredSymptomGbCodes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        internalGetMutableInquiryScores().clear();
+        checkId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest getDefaultInstanceForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest build() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest buildPartial() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest result = new apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          infraredSymptomGbCodes_.makeImmutable();
+          result.infraredSymptomGbCodes_ = infraredSymptomGbCodes_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.inquiryScores_ = internalGetInquiryScores();
+          result.inquiryScores_.makeImmutable();
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.checkId_ = checkId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest) {
+          return mergeFrom((apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest other) {
+        if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.getDefaultInstance()) return this;
+        if (!other.infraredSymptomGbCodes_.isEmpty()) {
+          if (infraredSymptomGbCodes_.isEmpty()) {
+            infraredSymptomGbCodes_ = other.infraredSymptomGbCodes_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureInfraredSymptomGbCodesIsMutable();
+            infraredSymptomGbCodes_.addAll(other.infraredSymptomGbCodes_);
+          }
+          onChanged();
+        }
+        internalGetMutableInquiryScores().mergeFrom(
+            other.internalGetInquiryScores());
+        bitField0_ |= 0x00000002;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureInfraredSymptomGbCodesIsMutable();
+                infraredSymptomGbCodes_.add(s);
+                break;
+              } // case 10
+              case 18: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.Float>
+                inquiryScores__ = input.readMessage(
+                    InquiryScoresDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableInquiryScores().getMutableMap().put(
+                    inquiryScores__.getKey(), inquiryScores__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.LazyStringArrayList infraredSymptomGbCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureInfraredSymptomGbCodesIsMutable() {
+        if (!infraredSymptomGbCodes_.isModifiable()) {
+          infraredSymptomGbCodes_ = new com.google.protobuf.LazyStringArrayList(infraredSymptomGbCodes_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @return A list containing the infraredSymptomGbCodes.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getInfraredSymptomGbCodesList() {
+        infraredSymptomGbCodes_.makeImmutable();
+        return infraredSymptomGbCodes_;
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @return The count of infraredSymptomGbCodes.
+       */
+      public int getInfraredSymptomGbCodesCount() {
+        return infraredSymptomGbCodes_.size();
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @param index The index of the element to return.
+       * @return The infraredSymptomGbCodes at the given index.
+       */
+      public java.lang.String getInfraredSymptomGbCodes(int index) {
+        return infraredSymptomGbCodes_.get(index);
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the infraredSymptomGbCodes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getInfraredSymptomGbCodesBytes(int index) {
+        return infraredSymptomGbCodes_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The infraredSymptomGbCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInfraredSymptomGbCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureInfraredSymptomGbCodesIsMutable();
+        infraredSymptomGbCodes_.set(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @param value The infraredSymptomGbCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addInfraredSymptomGbCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureInfraredSymptomGbCodesIsMutable();
+        infraredSymptomGbCodes_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @param values The infraredSymptomGbCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllInfraredSymptomGbCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureInfraredSymptomGbCodesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, infraredSymptomGbCodes_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInfraredSymptomGbCodes() {
+        infraredSymptomGbCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *红外算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string infrared_symptom_gb_codes = 1;</code>
+       * @param value The bytes of the infraredSymptomGbCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addInfraredSymptomGbCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureInfraredSymptomGbCodesIsMutable();
+        infraredSymptomGbCodes_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.String, java.lang.Float> inquiryScores_;
+      private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
+          internalGetInquiryScores() {
+        if (inquiryScores_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              InquiryScoresDefaultEntryHolder.defaultEntry);
+        }
+        return inquiryScores_;
+      }
+      private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
+          internalGetMutableInquiryScores() {
+        if (inquiryScores_ == null) {
+          inquiryScores_ = com.google.protobuf.MapField.newMapField(
+              InquiryScoresDefaultEntryHolder.defaultEntry);
+        }
+        if (!inquiryScores_.isMutable()) {
+          inquiryScores_ = inquiryScores_.copy();
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return inquiryScores_;
+      }
+      public int getInquiryScoresCount() {
+        return internalGetInquiryScores().getMap().size();
+      }
+      /**
+       * <pre>
+       *问诊算法得分集合
+       * </pre>
+       *
+       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+       */
+      @java.lang.Override
+      public boolean containsInquiryScores(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        return internalGetInquiryScores().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getInquiryScoresMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.Float> getInquiryScores() {
+        return getInquiryScoresMap();
+      }
+      /**
+       * <pre>
+       *问诊算法得分集合
+       * </pre>
+       *
+       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.String, java.lang.Float> getInquiryScoresMap() {
+        return internalGetInquiryScores().getMap();
+      }
+      /**
+       * <pre>
+       *问诊算法得分集合
+       * </pre>
+       *
+       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+       */
+      @java.lang.Override
+      public float getInquiryScoresOrDefault(
+          java.lang.String key,
+          float defaultValue) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.Float> map =
+            internalGetInquiryScores().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <pre>
+       *问诊算法得分集合
+       * </pre>
+       *
+       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+       */
+      @java.lang.Override
+      public float getInquiryScoresOrThrow(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.Float> map =
+            internalGetInquiryScores().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearInquiryScores() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        internalGetMutableInquiryScores().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <pre>
+       *问诊算法得分集合
+       * </pre>
+       *
+       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+       */
+      public Builder removeInquiryScores(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        internalGetMutableInquiryScores().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.Float>
+          getMutableInquiryScores() {
+        bitField0_ |= 0x00000002;
+        return internalGetMutableInquiryScores().getMutableMap();
+      }
+      /**
+       * <pre>
+       *问诊算法得分集合
+       * </pre>
+       *
+       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+       */
+      public Builder putInquiryScores(
+          java.lang.String key,
+          float value) {
+        if (key == null) { throw new NullPointerException("map key"); }
+
+        internalGetMutableInquiryScores().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+      /**
+       * <pre>
+       *问诊算法得分集合
+       * </pre>
+       *
+       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
+       */
+      public Builder putAllInquiryScores(
+          java.util.Map<java.lang.String, java.lang.Float> values) {
+        internalGetMutableInquiryScores().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <pre>
+       *检查id 用于日志
+       * </pre>
+       *
+       * <code>string check_id = 3;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id 用于日志
+       * </pre>
+       *
+       * <code>string check_id = 3;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id 用于日志
+       * </pre>
+       *
+       * <code>string check_id = 3;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id 用于日志
+       * </pre>
+       *
+       * <code>string check_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id 用于日志
+       * </pre>
+       *
+       * <code>string check_id = 3;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.assisted_consultation.MultipleDiagnosticMergingRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.assisted_consultation.MultipleDiagnosticMergingRequest)
+    private static final apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest();
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MultipleDiagnosticMergingRequest>
+        PARSER = new com.google.protobuf.AbstractParser<MultipleDiagnosticMergingRequest>() {
+      @java.lang.Override
+      public MultipleDiagnosticMergingRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MultipleDiagnosticMergingRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MultipleDiagnosticMergingRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface DiseaseListResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.DiseaseListResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -15005,6 +16246,16 @@ public final class AssistedConsultationOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_InquiryScoresEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_InquiryScoresEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -15071,65 +16322,76 @@ public final class AssistedConsultationOuterClass {
       "\n8apollo/assisted_consultation/assisted_" +
       "consultation.proto\022\034apollo.assisted_cons" +
       "ultation\032\033google/protobuf/empty.proto\032\027v" +
-      "alidate/validate.proto\"K\n\023DiseaseListRes" +
-      "ponse\0224\n\005items\030\001 \003(\0132%.apollo.assisted_c" +
-      "onsultation.Disease\"i\n\007Disease\022\036\n\014diseas" +
-      "e_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002" +
-      " \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_type\030\003 \001(\tB\010\372B" +
-      "\005r\003\320\001\001\"\252\001\n\030ConsultationListResponse\022\024\n\014d" +
-      "isease_name\030\001 \001(\t\022\024\n\014disease_code\030\002 \001(\t\022" +
-      "\024\n\014disease_type\030\003 \001(\t\022L\n\023disease_option_" +
-      "info\030\004 \003(\0132/.apollo.assisted_consultatio" +
-      "n.DiseaseOptionInfo\"6\n\nOptionName\022\023\n\013opt" +
-      "ion_name\030\001 \001(\t\022\023\n\013option_code\030\002 \001(\t\"\267\001\n\021" +
-      "DiseaseOptionInfo\022\036\n\026symptom_classificat" +
-      "ion\030\001 \001(\003\022\020\n\010question\030\002 \001(\t\022\025\n\rquestion_" +
-      "code\030\003 \001(\t\022\025\n\rquestion_type\030\004 \001(\003\022B\n\020opt" +
-      "ion_name_list\030\005 \003(\0132(.apollo.assisted_co" +
-      "nsultation.OptionName\"\213\001\n%GetDiseaseInfo" +
-      "AndTreatmentPlanRequest\022\036\n\014disease_name\030" +
-      "\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372" +
-      "B\005r\003\320\001\001\022\"\n\020option_code_list\030\003 \003(\tB\010\372B\005\222\001" +
-      "\002(\001\"q\n&GetDiseaseInfoAndTreatmentPlanRes" +
-      "ponse\022G\n\004data\030\001 \003(\01329.apollo.assisted_co" +
-      "nsultation.DiseaseInfoAndTreatmentPlan\"\347" +
-      "\002\n\033DiseaseInfoAndTreatmentPlan\022\024\n\014diseas" +
-      "e_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result" +
-      "_score\030\003 \001(\003\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsy" +
-      "ndrome_code\030\005 \001(\t\022\034\n\024symptoms_explanatio" +
-      "n\030\006 \001(\t\022!\n\031etiology_and_pathogenesis\030\007 \001" +
-      "(\t\022\036\n\026clinical_manifestation\030\010 \001(\t\022\035\n\025th" +
-      "erapeutic_principle\030\t \001(\t\022\027\n\017reference_f" +
-      "iles\030\n \001(\t\022D\n\017treatment_plans\030\013 \003(\0132+.ap" +
-      "ollo.assisted_consultation.TreatmentPlan" +
-      "\"\340\002\n\rTreatmentPlan\022Z\n\032granular_prescript" +
-      "ion_info\030\001 \001(\01326.apollo.assisted_consult" +
-      "ation.GranularPrescriptionInfo\022\026\n\016tea_su" +
-      "bstitute\030\002 \001(\t\022\026\n\016medicated_food\030\003 \001(\t\022\020" +
-      "\n\010ointment\030\004 \001(\t\022\032\n\022electroacupuncture\030\005" +
-      " \001(\t\022\034\n\024cupping_and_scraping\030\006 \001(\t\022\023\n\013mo" +
-      "xibustion\030\007 \001(\t\022\031\n\021acupoint_sticking\030\010 \001" +
-      "(\t\022\026\n\016energy_chamber\030\t \001(\t\022\026\n\016manual_mas" +
-      "sage\030\n \001(\t\022\027\n\017reference_files\030\013 \001(\t\"E\n\004D" +
-      "ata\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004un" +
-      "it\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\003\"\177\n\030GranularPr" +
-      "escriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
-      "\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004data\030\004 \003(\0132" +
-      "\".apollo.assisted_consultation.Data2\244\003\n\033" +
-      "AssistedConsultationService\022]\n\016GetDiseas" +
-      "eList\022\026.google.protobuf.Empty\0321.apollo.a" +
-      "ssisted_consultation.DiseaseListResponse" +
-      "\"\000\022v\n\023GetConsultationList\022%.apollo.assis" +
-      "ted_consultation.Disease\0326.apollo.assist" +
-      "ed_consultation.ConsultationListResponse" +
-      "\"\000\022\255\001\n\036GetDiseaseInfoAndTreatmentPlan\022C." +
+      "alidate/validate.proto\"\370\001\n MultipleDiagn" +
+      "osticMergingRequest\022!\n\031infrared_symptom_" +
+      "gb_codes\030\001 \003(\t\022i\n\016inquiry_scores\030\002 \003(\0132Q" +
+      ".apollo.assisted_consultation.MultipleDi" +
+      "agnosticMergingRequest.InquiryScoresEntr" +
+      "y\022\020\n\010check_id\030\003 \001(\t\0324\n\022InquiryScoresEntr" +
+      "y\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\002:\0028\001\"K\n\023Dis" +
+      "easeListResponse\0224\n\005items\030\001 \003(\0132%.apollo" +
+      ".assisted_consultation.Disease\"i\n\007Diseas" +
+      "e\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014dis" +
+      "ease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_typ" +
+      "e\030\003 \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030ConsultationListRe" +
+      "sponse\022\024\n\014disease_name\030\001 \001(\t\022\024\n\014disease_" +
+      "code\030\002 \001(\t\022\024\n\014disease_type\030\003 \001(\t\022L\n\023dise" +
+      "ase_option_info\030\004 \003(\0132/.apollo.assisted_" +
+      "consultation.DiseaseOptionInfo\"6\n\nOption" +
+      "Name\022\023\n\013option_name\030\001 \001(\t\022\023\n\013option_code" +
+      "\030\002 \001(\t\"\267\001\n\021DiseaseOptionInfo\022\036\n\026symptom_" +
+      "classification\030\001 \001(\003\022\020\n\010question\030\002 \001(\t\022\025" +
+      "\n\rquestion_code\030\003 \001(\t\022\025\n\rquestion_type\030\004" +
+      " \001(\003\022B\n\020option_name_list\030\005 \003(\0132(.apollo." +
+      "assisted_consultation.OptionName\"\213\001\n%Get" +
+      "DiseaseInfoAndTreatmentPlanRequest\022\036\n\014di" +
+      "sease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_co" +
+      "de\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option_code_list\030\003" +
+      " \003(\tB\010\372B\005\222\001\002(\001\"q\n&GetDiseaseInfoAndTreat" +
+      "mentPlanResponse\022G\n\004data\030\001 \003(\01329.apollo." +
+      "assisted_consultation.DiseaseInfoAndTrea" +
+      "tmentPlan\"\347\002\n\033DiseaseInfoAndTreatmentPla" +
+      "n\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(" +
+      "\t\022\024\n\014result_score\030\003 \001(\003\022\024\n\014disease_code\030" +
+      "\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n\024symptoms" +
+      "_explanation\030\006 \001(\t\022!\n\031etiology_and_patho" +
+      "genesis\030\007 \001(\t\022\036\n\026clinical_manifestation\030" +
+      "\010 \001(\t\022\035\n\025therapeutic_principle\030\t \001(\t\022\027\n\017" +
+      "reference_files\030\n \001(\t\022D\n\017treatment_plans" +
+      "\030\013 \003(\0132+.apollo.assisted_consultation.Tr" +
+      "eatmentPlan\"\340\002\n\rTreatmentPlan\022Z\n\032granula" +
+      "r_prescription_info\030\001 \001(\01326.apollo.assis" +
+      "ted_consultation.GranularPrescriptionInf" +
+      "o\022\026\n\016tea_substitute\030\002 \001(\t\022\026\n\016medicated_f" +
+      "ood\030\003 \001(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n\022electroac" +
+      "upuncture\030\005 \001(\t\022\034\n\024cupping_and_scraping\030" +
+      "\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t\022\031\n\021acupoint_s" +
+      "ticking\030\010 \001(\t\022\026\n\016energy_chamber\030\t \001(\t\022\026\n" +
+      "\016manual_massage\030\n \001(\t\022\027\n\017reference_files" +
+      "\030\013 \001(\t\"E\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004name\030" +
+      "\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\003\"\177\n" +
+      "\030GranularPrescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n" +
+      "\004name\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004" +
+      "data\030\004 \003(\0132\".apollo.assisted_consultatio" +
+      "n.Data2\312\004\n\033AssistedConsultationService\022]" +
+      "\n\016GetDiseaseList\022\026.google.protobuf.Empty" +
+      "\0321.apollo.assisted_consultation.DiseaseL" +
+      "istResponse\"\000\022v\n\023GetConsultationList\022%.a" +
+      "pollo.assisted_consultation.Disease\0326.ap" +
+      "ollo.assisted_consultation.ConsultationL" +
+      "istResponse\"\000\022\255\001\n\036GetDiseaseInfoAndTreat" +
+      "mentPlan\022C.apollo.assisted_consultation." +
+      "GetDiseaseInfoAndTreatmentPlanRequest\032D." +
       "apollo.assisted_consultation.GetDiseaseI" +
-      "nfoAndTreatmentPlanRequest\032D.apollo.assi" +
-      "sted_consultation.GetDiseaseInfoAndTreat" +
-      "mentPlanResponse\"\000B~\n\034apollo.assisted_co" +
-      "nsultationB\036AssistedConsultationOuterCla" +
-      "ssZ>gitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/assisted_consultationb\006proto3"
+      "nfoAndTreatmentPlanResponse\"\000\022\243\001\n\031Multip" +
+      "leDiagnosticMerging\022>.apollo.assisted_co" +
+      "nsultation.MultipleDiagnosticMergingRequ" +
+      "est\032D.apollo.assisted_consultation.GetDi" +
+      "seaseInfoAndTreatmentPlanResponse\"\000B~\n\034a" +
+      "pollo.assisted_consultationB\036AssistedCon" +
+      "sultationOuterClassZ>gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/assisted_consultat" +
+      "ionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15137,68 +16399,80 @@ public final class AssistedConsultationOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
         });
-    internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor =
+    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor,
+        new java.lang.String[] { "InfraredSymptomGbCodes", "InquiryScores", "CheckId", });
+    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_InquiryScoresEntry_descriptor =
+      internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor.getNestedTypes().get(0);
+    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_InquiryScoresEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_InquiryScoresEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_assisted_consultation_DiseaseListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_assisted_consultation_Disease_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_assisted_consultation_Disease_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Disease_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", });
     internal_static_apollo_assisted_consultation_ConsultationListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_assisted_consultation_ConsultationListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_ConsultationListResponse_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", "DiseaseOptionInfo", });
     internal_static_apollo_assisted_consultation_OptionName_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_assisted_consultation_OptionName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_OptionName_descriptor,
         new java.lang.String[] { "OptionName", "OptionCode", });
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseOptionInfo_descriptor,
         new java.lang.String[] { "SymptomClassification", "Question", "QuestionCode", "QuestionType", "OptionNameList", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanRequest_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "OptionCodeList", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_descriptor,
         new java.lang.String[] { "Data", });
     internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_descriptor,
         new java.lang.String[] { "DiseaseName", "Syndrome", "ResultScore", "DiseaseCode", "SyndromeCode", "SymptomsExplanation", "EtiologyAndPathogenesis", "ClinicalManifestation", "TherapeuticPrinciple", "ReferenceFiles", "TreatmentPlans", });
     internal_static_apollo_assisted_consultation_TreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_assisted_consultation_TreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_TreatmentPlan_descriptor,
         new java.lang.String[] { "GranularPrescriptionInfo", "TeaSubstitute", "MedicatedFood", "Ointment", "Electroacupuncture", "CuppingAndScraping", "Moxibustion", "AcupointSticking", "EnergyChamber", "ManualMassage", "ReferenceFiles", });
     internal_static_apollo_assisted_consultation_Data_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_assisted_consultation_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Data_descriptor,
         new java.lang.String[] { "DrugId", "Name", "Unit", "Quantity", });
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor,

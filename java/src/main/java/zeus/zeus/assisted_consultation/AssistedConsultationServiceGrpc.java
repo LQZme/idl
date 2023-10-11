@@ -108,6 +108,37 @@ public final class AssistedConsultationServiceGrpc {
     return getGetDiseaseInfoAndTreatmentPlanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest,
+      apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getMultipleDiagnosticMergingMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "MultipleDiagnosticMerging",
+      requestType = apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.class,
+      responseType = apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest,
+      apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getMultipleDiagnosticMergingMethod() {
+    io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getMultipleDiagnosticMergingMethod;
+    if ((getMultipleDiagnosticMergingMethod = AssistedConsultationServiceGrpc.getMultipleDiagnosticMergingMethod) == null) {
+      synchronized (AssistedConsultationServiceGrpc.class) {
+        if ((getMultipleDiagnosticMergingMethod = AssistedConsultationServiceGrpc.getMultipleDiagnosticMergingMethod) == null) {
+          AssistedConsultationServiceGrpc.getMultipleDiagnosticMergingMethod = getMultipleDiagnosticMergingMethod =
+              io.grpc.MethodDescriptor.<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MultipleDiagnosticMerging"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AssistedConsultationServiceMethodDescriptorSupplier("MultipleDiagnosticMerging"))
+              .build();
+        }
+      }
+    }
+    return getMultipleDiagnosticMergingMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -186,6 +217,16 @@ public final class AssistedConsultationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseInfoAndTreatmentPlanMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 多诊合参接口
+     * </pre>
+     */
+    public void multipleDiagnosticMerging(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMultipleDiagnosticMergingMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -209,6 +250,13 @@ public final class AssistedConsultationServiceGrpc {
                 apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest,
                 apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
                   this, METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN)))
+          .addMethod(
+            getMultipleDiagnosticMergingMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest,
+                apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
+                  this, METHODID_MULTIPLE_DIAGNOSTIC_MERGING)))
           .build();
     }
   }
@@ -259,6 +307,17 @@ public final class AssistedConsultationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 多诊合参接口
+     * </pre>
+     */
+    public void multipleDiagnosticMerging(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMultipleDiagnosticMergingMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -303,6 +362,16 @@ public final class AssistedConsultationServiceGrpc {
     public apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse getDiseaseInfoAndTreatmentPlan(apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 多诊合参接口
+     * </pre>
+     */
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse multipleDiagnosticMerging(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMultipleDiagnosticMergingMethod(), getCallOptions(), request);
     }
   }
 
@@ -352,11 +421,23 @@ public final class AssistedConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDiseaseInfoAndTreatmentPlanMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 多诊合参接口
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> multipleDiagnosticMerging(
+        apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMultipleDiagnosticMergingMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_DISEASE_LIST = 0;
   private static final int METHODID_GET_CONSULTATION_LIST = 1;
   private static final int METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN = 2;
+  private static final int METHODID_MULTIPLE_DIAGNOSTIC_MERGING = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -385,6 +466,10 @@ public final class AssistedConsultationServiceGrpc {
           break;
         case METHODID_GET_DISEASE_INFO_AND_TREATMENT_PLAN:
           serviceImpl.getDiseaseInfoAndTreatmentPlan((apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
+          break;
+        case METHODID_MULTIPLE_DIAGNOSTIC_MERGING:
+          serviceImpl.multipleDiagnosticMerging((apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest) request,
               (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
           break;
         default:
@@ -451,6 +536,7 @@ public final class AssistedConsultationServiceGrpc {
               .addMethod(getGetDiseaseListMethod())
               .addMethod(getGetConsultationListMethod())
               .addMethod(getGetDiseaseInfoAndTreatmentPlanMethod())
+              .addMethod(getMultipleDiagnosticMergingMethod())
               .build();
         }
       }
