@@ -114,10 +114,13 @@ message ListExecRecordRequest {
   string plan_name = 5; // 项目名称
   string physiotherapist = 6; // 理疗师
   int64 source = 7; // 来源 1订单管理 2外治屏
+  int64 page = 8;
+  int64 page_size = 9;
 }
 
 message ListExecRecordResponse {
   repeated ExternalTreatmentOrderExecRecord records = 1; // 执行记录列表
+  int64 total = 2; // 总数
 }
 
 message ExecRequest {

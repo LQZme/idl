@@ -338,6 +338,11 @@
             "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderExecRecord"
           },
           "title": "执行记录列表"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
         }
       }
     },

@@ -183,6 +183,20 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
@@ -742,6 +756,11 @@
             "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderExecRecord"
           },
           "title": "执行记录列表"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
         }
       }
     },

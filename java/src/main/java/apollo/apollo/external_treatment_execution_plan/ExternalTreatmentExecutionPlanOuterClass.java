@@ -12867,6 +12867,18 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
      * @return The source.
      */
     long getSource();
+
+    /**
+     * <code>int64 page = 8;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 9;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_execution_plan.ListExecRecordRequest}
@@ -13140,6 +13152,28 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       return source_;
     }
 
+    public static final int PAGE_FIELD_NUMBER = 8;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 8;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 9;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 9;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -13175,6 +13209,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (source_ != 0L) {
         output.writeInt64(7, source_);
       }
+      if (page_ != 0L) {
+        output.writeInt64(8, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(9, pageSize_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -13208,6 +13248,14 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(7, source_);
       }
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, pageSize_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -13237,6 +13285,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           .equals(other.getPhysiotherapist())) return false;
       if (getSource()
           != other.getSource()) return false;
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13265,6 +13317,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       hash = (37 * hash) + SOURCE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getSource());
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13403,6 +13461,8 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         planName_ = "";
         physiotherapist_ = "";
         source_ = 0L;
+        page_ = 0L;
+        pageSize_ = 0L;
         return this;
       }
 
@@ -13456,6 +13516,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.source_ = source_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -13532,6 +13598,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         if (other.getSource() != 0L) {
           setSource(other.getSource());
         }
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13593,6 +13665,16 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
+              case 64: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 72: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14109,6 +14191,70 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         onChanged();
         return this;
       }
+
+      private long page_ ;
+      /**
+       * <code>int64 page = 8;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 8;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 9;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 9;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -14220,6 +14366,16 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
      */
     apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ExternalTreatmentOrderExecRecordOrBuilder getRecordsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 总数
+     * </pre>
+     *
+     * <code>int64 total = 2;</code>
+     * @return The total.
+     */
+    long getTotal();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_execution_plan.ListExecRecordResponse}
@@ -14318,6 +14474,21 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       return records_.get(index);
     }
 
+    public static final int TOTAL_FIELD_NUMBER = 2;
+    private long total_ = 0L;
+    /**
+     * <pre>
+     * 总数
+     * </pre>
+     *
+     * <code>int64 total = 2;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public long getTotal() {
+      return total_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14335,6 +14506,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       for (int i = 0; i < records_.size(); i++) {
         output.writeMessage(1, records_.get(i));
       }
+      if (total_ != 0L) {
+        output.writeInt64(2, total_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14347,6 +14521,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       for (int i = 0; i < records_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, records_.get(i));
+      }
+      if (total_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, total_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14365,6 +14543,8 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
       if (!getRecordsList()
           .equals(other.getRecordsList())) return false;
+      if (getTotal()
+          != other.getTotal()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14380,6 +14560,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         hash = (37 * hash) + RECORDS_FIELD_NUMBER;
         hash = (53 * hash) + getRecordsList().hashCode();
       }
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14518,6 +14701,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           recordsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        total_ = 0L;
         return this;
       }
 
@@ -14564,6 +14748,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
       private void buildPartial0(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.ListExecRecordResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.total_ = total_;
+        }
       }
 
       @java.lang.Override
@@ -14636,6 +14823,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
             }
           }
         }
+        if (other.getTotal() != 0L) {
+          setTotal(other.getTotal());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14675,6 +14865,11 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 }
                 break;
               } // case 10
+              case 16: {
+                total_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15002,6 +15197,50 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           records_ = null;
         }
         return recordsBuilder_;
+      }
+
+      private long total_ ;
+      /**
+       * <pre>
+       * 总数
+       * </pre>
+       *
+       * <code>int64 total = 2;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public long getTotal() {
+        return total_;
+      }
+      /**
+       * <pre>
+       * 总数
+       * </pre>
+       *
+       * <code>int64 total = 2;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(long value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 总数
+       * </pre>
+       *
+       * <code>int64 total = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        total_ = 0L;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -24313,68 +24552,69 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\007 \001(\t\022\020\n\010end_time\030\010 \001(\t\022\026\n\016mechanism_cod" +
       "e\030\t \001(\t\"c\n\014ListResponse\022\r\n\005total\030\001 \001(\003\022D" +
       "\n\005items\030\002 \003(\01325.apollo.external_treatmen" +
-      "t_execution_plan.OrderDetail\"\235\001\n\025ListExe" +
+      "t_execution_plan.OrderDetail\"\276\001\n\025ListExe" +
       "cRecordRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001" +
       "(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014patient_na" +
       "me\030\004 \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\027\n\017physiothe" +
-      "rapist\030\006 \001(\t\022\016\n\006source\030\007 \001(\003\"u\n\026ListExec" +
-      "RecordResponse\022[\n\007records\030\001 \003(\0132J.apollo" +
-      ".external_treatment_execution_plan.Exter" +
-      "nalTreatmentOrderExecRecord\",\n\013ExecReque" +
-      "st\022\n\n\002id\030\001 \001(\003\022\021\n\toperation\030\002 \001(\003\"#\n\025Pri" +
-      "ntSituationRequest\022\n\n\002id\030\001 \001(\003\"y\n\026PrintS" +
-      "ituationResponse\022_\n\010projects\030\001 \003(\0132M.apo" +
-      "llo.external_treatment_execution_plan.Ex" +
-      "ternalTreatmentOrderProjectDetail\"\"\n\024Get" +
-      "ExecRecordRequest\022\n\n\002id\030\001 \001(\003\"\302\005\n\025GetExe" +
-      "cRecordResponse\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030" +
-      "\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 " +
-      "\001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 " +
-      "\001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration" +
-      "\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013create_time\030\t " +
-      "\001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001" +
-      "(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechanism_code\030\020" +
-      " \001(\t\022\024\n\014patient_name\030\021 \001(\t\022\014\n\004desc\030\022 \001(\t" +
-      "\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disease\030\023 \001(\t\022" +
-      "\"\n\032dialectical_classification\030\016 \001(\t\022\025\n\rm" +
-      "ain_acupoint\030\024 \001(\t\022\031\n\021matching_acupoint\030" +
-      "\025 \001(\t\022\020\n\010physique\030\026 \001(\t\022\020\n\010syndrome\030\035 \001(" +
-      "\t\022\030\n\020classic_original\030\030 \001(\t\022\014\n\004type\030\031 \001(" +
-      "\003\022\020\n\010pictures\030\032 \001(\t\022\016\n\006remark\030\033 \001(\t\022\032\n\022t" +
-      "herapeutic_method\030\034 \001(\t\022E\n\tacupoints\030\' \003" +
-      "(\01322.apollo.external_treatment_execution" +
-      "_plan.Acupoint\022\016\n\006gender\030( \001(\003\022\013\n\003age\030) " +
-      "\001(\003\022\r\n\005phone\030* \001(\t\"8\n\010Acupoint\022\025\n\racupoi" +
-      "nt_code\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t2\274\007\n" +
-      "%ExternalTreatmentExecutionPlanService\022\205" +
-      "\001\n\006Create\0227.apollo.external_treatment_ex" +
-      "ecution_plan.CreateRequest\032@.apollo.exte" +
-      "rnal_treatment_execution_plan.ExternalTr" +
-      "eatmentOrder\"\000\022t\n\003Get\0224.apollo.external_" +
-      "treatment_execution_plan.GetRequest\0325.ap" +
-      "ollo.external_treatment_execution_plan.O" +
-      "rderDetail\"\000\022w\n\004List\0225.apollo.external_t" +
-      "reatment_execution_plan.ListRequest\0326.ap" +
-      "ollo.external_treatment_execution_plan.L" +
-      "istResponse\"\000\022\225\001\n\016ListExecRecord\022?.apoll" +
-      "o.external_treatment_execution_plan.List" +
-      "ExecRecordRequest\032@.apollo.external_trea" +
-      "tment_execution_plan.ListExecRecordRespo" +
-      "nse\"\000\022W\n\004Exec\0225.apollo.external_treatmen" +
-      "t_execution_plan.ExecRequest\032\026.google.pr" +
-      "otobuf.Empty\"\000\022\225\001\n\016PrintSituation\022?.apol" +
-      "lo.external_treatment_execution_plan.Pri" +
-      "ntSituationRequest\032@.apollo.external_tre" +
-      "atment_execution_plan.PrintSituationResp" +
-      "onse\"\000\022\222\001\n\rGetExecRecord\022>.apollo.extern" +
-      "al_treatment_execution_plan.GetExecRecor" +
-      "dRequest\032?.apollo.external_treatment_exe" +
-      "cution_plan.GetExecRecordResponse\"\000B\240\001\n(" +
-      "apollo.external_treatment_execution_plan" +
-      "B(ExternalTreatmentExecutionPlanOuterCla" +
-      "ssZJgitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/external_treatment_execution_planb\006" +
-      "proto3"
+      "rapist\030\006 \001(\t\022\016\n\006source\030\007 \001(\003\022\014\n\004page\030\010 \001" +
+      "(\003\022\021\n\tpage_size\030\t \001(\003\"\204\001\n\026ListExecRecord" +
+      "Response\022[\n\007records\030\001 \003(\0132J.apollo.exter" +
+      "nal_treatment_execution_plan.ExternalTre" +
+      "atmentOrderExecRecord\022\r\n\005total\030\002 \001(\003\",\n\013" +
+      "ExecRequest\022\n\n\002id\030\001 \001(\003\022\021\n\toperation\030\002 \001" +
+      "(\003\"#\n\025PrintSituationRequest\022\n\n\002id\030\001 \001(\003\"" +
+      "y\n\026PrintSituationResponse\022_\n\010projects\030\001 " +
+      "\003(\0132M.apollo.external_treatment_executio" +
+      "n_plan.ExternalTreatmentOrderProjectDeta" +
+      "il\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001 \001(\003\"\302" +
+      "\005\n\025GetExecRecordResponse\022\n\n\002id\030\001 \001(\003\022\020\n\010" +
+      "order_id\030\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tpla" +
+      "n_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006" +
+      "doctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n" +
+      "\010duration\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013creat" +
+      "e_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart" +
+      "_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechani" +
+      "sm_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(\t\022\014\n\004d" +
+      "esc\030\022 \001(\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disea" +
+      "se\030\023 \001(\t\022\"\n\032dialectical_classification\030\016" +
+      " \001(\t\022\025\n\rmain_acupoint\030\024 \001(\t\022\031\n\021matching_" +
+      "acupoint\030\025 \001(\t\022\020\n\010physique\030\026 \001(\t\022\020\n\010synd" +
+      "rome\030\035 \001(\t\022\030\n\020classic_original\030\030 \001(\t\022\014\n\004" +
+      "type\030\031 \001(\003\022\020\n\010pictures\030\032 \001(\t\022\016\n\006remark\030\033" +
+      " \001(\t\022\032\n\022therapeutic_method\030\034 \001(\t\022E\n\tacup" +
+      "oints\030\' \003(\01322.apollo.external_treatment_" +
+      "execution_plan.Acupoint\022\016\n\006gender\030( \001(\003\022" +
+      "\013\n\003age\030) \001(\003\022\r\n\005phone\030* \001(\t\"8\n\010Acupoint\022" +
+      "\025\n\racupoint_code\030\001 \001(\t\022\025\n\racupoint_name\030" +
+      "\002 \001(\t2\274\007\n%ExternalTreatmentExecutionPlan" +
+      "Service\022\205\001\n\006Create\0227.apollo.external_tre" +
+      "atment_execution_plan.CreateRequest\032@.ap" +
+      "ollo.external_treatment_execution_plan.E" +
+      "xternalTreatmentOrder\"\000\022t\n\003Get\0224.apollo." +
+      "external_treatment_execution_plan.GetReq" +
+      "uest\0325.apollo.external_treatment_executi" +
+      "on_plan.OrderDetail\"\000\022w\n\004List\0225.apollo.e" +
+      "xternal_treatment_execution_plan.ListReq" +
+      "uest\0326.apollo.external_treatment_executi" +
+      "on_plan.ListResponse\"\000\022\225\001\n\016ListExecRecor" +
+      "d\022?.apollo.external_treatment_execution_" +
+      "plan.ListExecRecordRequest\032@.apollo.exte" +
+      "rnal_treatment_execution_plan.ListExecRe" +
+      "cordResponse\"\000\022W\n\004Exec\0225.apollo.external" +
+      "_treatment_execution_plan.ExecRequest\032\026." +
+      "google.protobuf.Empty\"\000\022\225\001\n\016PrintSituati" +
+      "on\022?.apollo.external_treatment_execution" +
+      "_plan.PrintSituationRequest\032@.apollo.ext" +
+      "ernal_treatment_execution_plan.PrintSitu" +
+      "ationResponse\"\000\022\222\001\n\rGetExecRecord\022>.apol" +
+      "lo.external_treatment_execution_plan.Get" +
+      "ExecRecordRequest\032?.apollo.external_trea" +
+      "tment_execution_plan.GetExecRecordRespon" +
+      "se\"\000B\240\001\n(apollo.external_treatment_execu" +
+      "tion_planB(ExternalTreatmentExecutionPla" +
+      "nOuterClassZJgitlab.yzygs.com/physician/" +
+      "idl/go/apollo/external_treatment_executi" +
+      "on_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -24434,13 +24674,13 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_apollo_external_treatment_execution_plan_ListExecRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_ListExecRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", "MechanismCode", "PatientName", "PlanName", "Physiotherapist", "Source", });
+        new java.lang.String[] { "Id", "Status", "MechanismCode", "PatientName", "PlanName", "Physiotherapist", "Source", "Page", "PageSize", });
     internal_static_apollo_external_treatment_execution_plan_ListExecRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_external_treatment_execution_plan_ListExecRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_ListExecRecordResponse_descriptor,
-        new java.lang.String[] { "Records", });
+        new java.lang.String[] { "Records", "Total", });
     internal_static_apollo_external_treatment_execution_plan_ExecRequest_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_external_treatment_execution_plan_ExecRequest_fieldAccessorTable = new

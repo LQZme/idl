@@ -171,6 +171,10 @@ func (m *ListAllRecordRequest) validate(all bool) error {
 
 	// no validation rules for Mine
 
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return ListAllRecordRequestMultiError(errors)
 	}

@@ -72,4 +72,6 @@ message ListAllRecordRequest {
   string patient_name =3; // 患者姓名
   string plan_name = 4; // 项目名称
   int64 mine = 5; // 是否仅看我的，1是 2否
+  int64 page = 6;
+  int64 page_size = 7;
 }
