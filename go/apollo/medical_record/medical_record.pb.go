@@ -379,7 +379,7 @@ type MedicalRecord struct {
 	InpatientId                  string  `protobuf:"bytes,23,opt,name=inpatient_id,json=inpatientId,proto3" json:"inpatient_id,omitempty"`                                                        //住院ID
 	OutpatientNo                 string  `protobuf:"bytes,24,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`                                                     //门诊流水号
 	MedicalRecordId              string  `protobuf:"bytes,25,opt,name=medical_record_id,json=medicalRecordId,proto3" json:"medical_record_id,omitempty"`                                          //病历ID
-	PatientId                    int64   `protobuf:"varint,2,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                                                              // 患者id
+	PatientId                    string  `protobuf:"bytes,2,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                                                               // 患者id
 	Name                         string  `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`                                                                                          // 姓名
 	Phone                        string  `protobuf:"bytes,4,opt,name=phone,proto3" json:"phone,omitempty"`                                                                                        // 手机号
 	Gender                       int64   `protobuf:"varint,5,opt,name=gender,proto3" json:"gender,omitempty"`                                                                                     // 性别, 1男 2女
@@ -486,11 +486,11 @@ func (x *MedicalRecord) GetMedicalRecordId() string {
 	return ""
 }
 
-func (x *MedicalRecord) GetPatientId() int64 {
+func (x *MedicalRecord) GetPatientId() string {
 	if x != nil {
 		return x.PatientId
 	}
-	return 0
+	return ""
 }
 
 func (x *MedicalRecord) GetName() string {
@@ -816,7 +816,7 @@ var file_apollo_medical_record_medical_record_proto_rawDesc = []byte{
 	0x2a, 0x0a, 0x11, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x72, 0x65, 0x63, 0x6f, 0x72,
 	0x64, 0x5f, 0x69, 0x64, 0x18, 0x19, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0f, 0x6d, 0x65, 0x64, 0x69,
 	0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x49, 0x64, 0x12, 0x1d, 0x0a, 0x0a, 0x70,
-	0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52,
+	0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52,
 	0x09, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x12, 0x12, 0x0a, 0x04, 0x6e, 0x61,
 	0x6d, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6e, 0x61, 0x6d, 0x65, 0x12, 0x14,
 	0x0a, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x70,
