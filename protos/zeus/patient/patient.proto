@@ -25,7 +25,7 @@ service PatientService {
     };
   };
   // 获取患者门诊病历详情
-  rpc OutpatientMedicalRecordInfo(OutpatientMedicalRecordInfoRequest) returns(OutpatientMedicalRecordInfo) {
+  rpc OutpatientMedicalRecordInfo(OutpatientMedicalRecordInfoRequest) returns(OutpatientMedicalRecord) {
     option (google.api.http) = {
       get: "/v1/outpatient/medical_record/{id}"
     };
@@ -65,7 +65,7 @@ message OutpatientMedicalRecordListRequest {
 }
 
 message OutpatientMedicalRecordListResponse {
-  repeated OutpatientMedicalRecordInfo items =1;
+  repeated OutpatientMedicalRecord items =1;
   int64 total = 2;
 }
 
@@ -74,7 +74,7 @@ message OutpatientMedicalRecordInfoRequest{
   string outpatient_id = 2;//门诊id
 }
 
-message OutpatientMedicalRecordInfo{
+message OutpatientMedicalRecord{
   string medical_record_id = 1;//病历id
   string patient_id = 2;//患者id
   string outpatient_id = 3;//门诊id
