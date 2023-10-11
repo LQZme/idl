@@ -342,10 +342,12 @@
           "title": "条数"
         },
         "idCardCode": {
-          "type": "string"
+          "type": "string",
+          "title": "身份证"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "姓名"
         }
       }
     },
