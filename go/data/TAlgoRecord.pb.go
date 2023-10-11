@@ -961,8 +961,9 @@ type Syndrome struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Name          string             `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
-	GB_Code       string             `protobuf:"bytes,2,opt,name=GB_Code,json=GBCode,proto3" json:"GB_Code,omitempty"`
+	Name    string `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
+	GB_Code string `protobuf:"bytes,2,opt,name=GB_Code,json=GBCode,proto3" json:"GB_Code,omitempty"`
+	// 体质得分
 	SeverityScore float64            `protobuf:"fixed64,3,opt,name=severity_score,json=severityScore,proto3" json:"severity_score,omitempty"`
 	Content       []*SyndromeContent `protobuf:"bytes,4,rep,name=content,proto3" json:"content,omitempty"`
 }
@@ -1032,8 +1033,11 @@ type SyndromeContent struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	ImgType  string                   `protobuf:"bytes,1,opt,name=img_type,json=imgType,proto3" json:"img_type,omitempty"`
-	MaskCode string                   `protobuf:"bytes,2,opt,name=mask_code,json=maskCode,proto3" json:"mask_code,omitempty"`
+	// 图片类型（体位）
+	ImgType string `protobuf:"bytes,1,opt,name=img_type,json=imgType,proto3" json:"img_type,omitempty"`
+	// 图片所在mask编码
+	MaskCode string `protobuf:"bytes,2,opt,name=mask_code,json=maskCode,proto3" json:"mask_code,omitempty"`
+	// 坐标信息
 	Location *SyndromeContentLocation `protobuf:"bytes,3,opt,name=location,proto3" json:"location,omitempty"`
 	Res      string                   `protobuf:"bytes,4,opt,name=res,proto3" json:"res,omitempty"`
 }
@@ -1103,8 +1107,11 @@ type SyndromeContentLocation struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	RegionLabel    string   `protobuf:"bytes,1,opt,name=region_label,json=regionLabel,proto3" json:"region_label,omitempty"`
-	RegionName     string   `protobuf:"bytes,2,opt,name=region_name,json=regionName,proto3" json:"region_name,omitempty"`
+	// 区域字典编码
+	RegionLabel string `protobuf:"bytes,1,opt,name=region_label,json=regionLabel,proto3" json:"region_label,omitempty"`
+	// 区域名称
+	RegionName string `protobuf:"bytes,2,opt,name=region_name,json=regionName,proto3" json:"region_name,omitempty"`
+	// index0为x轴 1为y轴
 	RegionLocation []string `protobuf:"bytes,3,rep,name=region_location,json=regionLocation,proto3" json:"region_location,omitempty"`
 }
 
@@ -1166,7 +1173,9 @@ type HbTemps struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Name string       `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
+	// 脏腑区域名称
+	Name string `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
+	// 脏腑区域温度
 	Temp *HbTempsTemp `protobuf:"bytes,2,opt,name=temp,proto3" json:"temp,omitempty"`
 }
 
@@ -1221,9 +1230,13 @@ type HbTempsTemp struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Max   float64 `protobuf:"fixed64,1,opt,name=max,proto3" json:"max,omitempty"`
-	Min   float64 `protobuf:"fixed64,2,opt,name=min,proto3" json:"min,omitempty"`
-	Avg   float64 `protobuf:"fixed64,3,opt,name=avg,proto3" json:"avg,omitempty"`
+	// 脏腑区域温度最大值
+	Max float64 `protobuf:"fixed64,1,opt,name=max,proto3" json:"max,omitempty"`
+	// 脏腑区域温度最小值
+	Min float64 `protobuf:"fixed64,2,opt,name=min,proto3" json:"min,omitempty"`
+	// 脏腑区域温度平均值
+	Avg float64 `protobuf:"fixed64,3,opt,name=avg,proto3" json:"avg,omitempty"`
+	// 脏腑区域温度△T
 	Delta float64 `protobuf:"fixed64,4,opt,name=delta,proto3" json:"delta,omitempty"`
 }
 
@@ -1292,10 +1305,14 @@ type MaskArray struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	ImgType  string              `protobuf:"bytes,1,opt,name=img_type,json=imgType,proto3" json:"img_type,omitempty"`
-	MaskCode string              `protobuf:"bytes,2,opt,name=mask_code,json=maskCode,proto3" json:"mask_code,omitempty"`
-	MaskImg  string              `protobuf:"bytes,3,opt,name=mask_img,json=maskImg,proto3" json:"mask_img,omitempty"`
-	Regions  []*MaskArrayRegions `protobuf:"bytes,4,rep,name=regions,proto3" json:"regions,omitempty"`
+	// 图片类型（体位）
+	ImgType string `protobuf:"bytes,1,opt,name=img_type,json=imgType,proto3" json:"img_type,omitempty"`
+	// mask编码
+	MaskCode string `protobuf:"bytes,2,opt,name=mask_code,json=maskCode,proto3" json:"mask_code,omitempty"`
+	// 标注的图片地址
+	MaskImg string `protobuf:"bytes,3,opt,name=mask_img,json=maskImg,proto3" json:"mask_img,omitempty"`
+	// 标注区域信息集合
+	Regions []*MaskArrayRegions `protobuf:"bytes,4,rep,name=regions,proto3" json:"regions,omitempty"`
 }
 
 func (x *MaskArray) Reset() {
@@ -1363,13 +1380,18 @@ type MaskArrayRegions struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	LabelNumber int64   `protobuf:"varint,1,opt,name=label_number,json=labelNumber,proto3" json:"label_number,omitempty"`
-	LabelName   string  `protobuf:"bytes,2,opt,name=label_name,json=labelName,proto3" json:"label_name,omitempty"`
-	Max         float64 `protobuf:"fixed64,3,opt,name=max,proto3" json:"max,omitempty"`
-	Min         float64 `protobuf:"fixed64,4,opt,name=min,proto3" json:"min,omitempty"`
-	Avg         float64 `protobuf:"fixed64,5,opt,name=avg,proto3" json:"avg,omitempty"`
-	Deltat      float64 `protobuf:"fixed64,6,opt,name=deltat,proto3" json:"deltat,omitempty"`
-	Ratio       float64 `protobuf:"fixed64,7,opt,name=ratio,proto3" json:"ratio,omitempty"`
+	// 区域编码
+	LabelNumber int64 `protobuf:"varint,1,opt,name=label_number,json=labelNumber,proto3" json:"label_number,omitempty"`
+	// 区域名称
+	LabelName string `protobuf:"bytes,2,opt,name=label_name,json=labelName,proto3" json:"label_name,omitempty"`
+	// 最大温度
+	Max float64 `protobuf:"fixed64,3,opt,name=max,proto3" json:"max,omitempty"`
+	// 最小温度
+	Min float64 `protobuf:"fixed64,4,opt,name=min,proto3" json:"min,omitempty"`
+	// 平均温度
+	Avg    float64 `protobuf:"fixed64,5,opt,name=avg,proto3" json:"avg,omitempty"`
+	Deltat float64 `protobuf:"fixed64,6,opt,name=deltat,proto3" json:"deltat,omitempty"`
+	Ratio  float64 `protobuf:"fixed64,7,opt,name=ratio,proto3" json:"ratio,omitempty"`
 }
 
 func (x *MaskArrayRegions) Reset() {
@@ -1513,14 +1535,20 @@ type PointArrayPoints struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Name               string  `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
-	Location           []int64 `protobuf:"varint,2,rep,packed,name=location,proto3" json:"location,omitempty"`
-	Temp               float64 `protobuf:"fixed64,3,opt,name=temp,proto3" json:"temp,omitempty"`
-	Deltat             float64 `protobuf:"fixed64,4,opt,name=deltat,proto3" json:"deltat,omitempty"`
-	Code               string  `protobuf:"bytes,5,opt,name=code,proto3" json:"code,omitempty"`
-	Status             int64   `protobuf:"varint,6,opt,name=status,proto3" json:"status,omitempty"`
-	Deviation          float64 `protobuf:"fixed64,7,opt,name=deviation,proto3" json:"deviation,omitempty"`
-	Difference         float64 `protobuf:"fixed64,8,opt,name=difference,proto3" json:"difference,omitempty"`
+	// 穴位编码
+	Name string `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
+	// index0为x轴 1为y轴
+	Location []int64 `protobuf:"varint,2,rep,packed,name=location,proto3" json:"location,omitempty"`
+	// 穴位温度
+	Temp   float64 `protobuf:"fixed64,3,opt,name=temp,proto3" json:"temp,omitempty"`
+	Deltat float64 `protobuf:"fixed64,4,opt,name=deltat,proto3" json:"deltat,omitempty"`
+	Code   string  `protobuf:"bytes,5,opt,name=code,proto3" json:"code,omitempty"`
+	Status int64   `protobuf:"varint,6,opt,name=status,proto3" json:"status,omitempty"`
+	// 偏离值
+	Deviation float64 `protobuf:"fixed64,7,opt,name=deviation,proto3" json:"deviation,omitempty"`
+	// 差值
+	Difference float64 `protobuf:"fixed64,8,opt,name=difference,proto3" json:"difference,omitempty"`
+	// 当前穴位温度
 	CurrentTemperature float64 `protobuf:"fixed64,9,opt,name=current_temperature,json=currentTemperature,proto3" json:"current_temperature,omitempty"`
 }
 
@@ -1624,12 +1652,16 @@ type JingluoArray struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Name             string  `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
-	Code             string  `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"`
-	JingluoStatus    int64   `protobuf:"varint,3,opt,name=jingluo_status,json=jingluoStatus,proto3" json:"jingluo_status,omitempty"`
+	Name string `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
+	Code string `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"`
+	// 经络状态
+	JingluoStatus int64 `protobuf:"varint,3,opt,name=jingluo_status,json=jingluoStatus,proto3" json:"jingluo_status,omitempty"`
+	// 经络偏离值
 	JingluoDeviation float64 `protobuf:"fixed64,4,opt,name=jingluo_deviation,json=jingluoDeviation,proto3" json:"jingluo_deviation,omitempty"`
-	CircleStatus     int64   `protobuf:"varint,5,opt,name=circle_status,json=circleStatus,proto3" json:"circle_status,omitempty"`
-	CircleDeviation  float64 `protobuf:"fixed64,6,opt,name=circle_deviation,json=circleDeviation,proto3" json:"circle_deviation,omitempty"`
+	// 经络偏离值
+	CircleStatus int64 `protobuf:"varint,5,opt,name=circle_status,json=circleStatus,proto3" json:"circle_status,omitempty"`
+	// 经络循环偏离值
+	CircleDeviation float64 `protobuf:"fixed64,6,opt,name=circle_deviation,json=circleDeviation,proto3" json:"circle_deviation,omitempty"`
 }
 
 func (x *JingluoArray) Reset() {

@@ -18,7 +18,7 @@
   "paths": {
     "/v1/algo/record": {
       "get": {
-        "summary": "通过主键id获取医疗机构信息数据",
+        "summary": "查询算法记录",
         "operationId": "AlgoRecordService_GetTAlgoRecord",
         "responses": {
           "200": {
@@ -53,7 +53,7 @@
         ]
       },
       "post": {
-        "summary": "添加医疗机构信息数据",
+        "summary": "添加算法记录",
         "operationId": "AlgoRecordService_CreateTAlgoRecord",
         "responses": {
           "200": {
@@ -84,7 +84,7 @@
         ]
       },
       "put": {
-        "summary": "更新医疗机构信息数据",
+        "summary": "更新算法记录",
         "operationId": "AlgoRecordService_UpdateTAlgoRecord",
         "responses": {
           "200": {
@@ -117,7 +117,7 @@
     },
     "/v1/algo/record/list": {
       "post": {
-        "summary": "分页时间维度查询医疗机构信息数据",
+        "summary": "分页查询算法记录",
         "operationId": "AlgoRecordService_QueryTAlgoRecordInfo",
         "responses": {
           "200": {
@@ -360,10 +360,12 @@
       "type": "object",
       "properties": {
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "脏腑区域名称"
         },
         "temp": {
-          "$ref": "#/definitions/medicalHbTempsTemp"
+          "$ref": "#/definitions/medicalHbTempsTemp",
+          "title": "脏腑区域温度"
         }
       }
     },
@@ -372,19 +374,23 @@
       "properties": {
         "max": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "脏腑区域温度最大值"
         },
         "min": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "脏腑区域温度最小值"
         },
         "avg": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "脏腑区域温度平均值"
         },
         "delta": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "脏腑区域温度△T"
         }
       }
     },
@@ -399,19 +405,23 @@
         },
         "jingluo_status": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "经络状态"
         },
         "jingluo_deviation": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "经络偏离值"
         },
         "circle_status": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "经络偏离值"
         },
         "circle_deviation": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "经络循环偏离值"
         }
       }
     },
@@ -432,20 +442,24 @@
       "type": "object",
       "properties": {
         "img_type": {
-          "type": "string"
+          "type": "string",
+          "title": "图片类型（体位）"
         },
         "mask_code": {
-          "type": "string"
+          "type": "string",
+          "title": "mask编码"
         },
         "mask_img": {
-          "type": "string"
+          "type": "string",
+          "title": "标注的图片地址"
         },
         "regions": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/medicalMaskArrayRegions"
-          }
+          },
+          "title": "标注区域信息集合"
         }
       }
     },
@@ -454,22 +468,27 @@
       "properties": {
         "label_number": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "区域编码"
         },
         "label_name": {
-          "type": "string"
+          "type": "string",
+          "title": "区域名称"
         },
         "max": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "最大温度"
         },
         "min": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "最小温度"
         },
         "avg": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "平均温度"
         },
         "deltat": {
           "type": "number",
@@ -500,18 +519,21 @@
       "type": "object",
       "properties": {
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "穴位编码"
         },
         "location": {
           "type": "array",
           "items": {
             "type": "string",
             "format": "int64"
-          }
+          },
+          "title": "index0为x轴 1为y轴"
         },
         "temp": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "穴位温度"
         },
         "deltat": {
           "type": "number",
@@ -526,15 +548,18 @@
         },
         "deviation": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "偏离值"
         },
         "difference": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "差值"
         },
         "current_temperature": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "当前穴位温度"
         }
       }
     },
@@ -609,7 +634,8 @@
         },
         "severity_score": {
           "type": "number",
-          "format": "double"
+          "format": "double",
+          "title": "体质得分"
         },
         "content": {
           "type": "array",
@@ -624,13 +650,16 @@
       "type": "object",
       "properties": {
         "img_type": {
-          "type": "string"
+          "type": "string",
+          "title": "图片类型（体位）"
         },
         "mask_code": {
-          "type": "string"
+          "type": "string",
+          "title": "图片所在mask编码"
         },
         "location": {
-          "$ref": "#/definitions/medicalSyndromeContentLocation"
+          "$ref": "#/definitions/medicalSyndromeContentLocation",
+          "title": "坐标信息"
         },
         "res": {
           "type": "string"
@@ -641,16 +670,19 @@
       "type": "object",
       "properties": {
         "region_label": {
-          "type": "string"
+          "type": "string",
+          "title": "区域字典编码"
         },
         "region_name": {
-          "type": "string"
+          "type": "string",
+          "title": "区域名称"
         },
         "region_location": {
           "type": "array",
           "items": {
             "type": "string"
-          }
+          },
+          "title": "index0为x轴 1为y轴"
         }
       }
     },

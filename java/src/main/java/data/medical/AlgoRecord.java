@@ -15016,6 +15016,10 @@ public final class AlgoRecord {
         getGBCodeBytes();
 
     /**
+     * <pre>
+     * 体质得分
+     * </pre>
+     *
      * <code>double severity_score = 3;</code>
      * @return The severityScore.
      */
@@ -15164,6 +15168,10 @@ public final class AlgoRecord {
     public static final int SEVERITY_SCORE_FIELD_NUMBER = 3;
     private double severityScore_ = 0D;
     /**
+     * <pre>
+     * 体质得分
+     * </pre>
+     *
      * <code>double severity_score = 3;</code>
      * @return The severityScore.
      */
@@ -15806,6 +15814,10 @@ public final class AlgoRecord {
 
       private double severityScore_ ;
       /**
+       * <pre>
+       * 体质得分
+       * </pre>
+       *
        * <code>double severity_score = 3;</code>
        * @return The severityScore.
        */
@@ -15814,6 +15826,10 @@ public final class AlgoRecord {
         return severityScore_;
       }
       /**
+       * <pre>
+       * 体质得分
+       * </pre>
+       *
        * <code>double severity_score = 3;</code>
        * @param value The severityScore to set.
        * @return This builder for chaining.
@@ -15826,6 +15842,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 体质得分
+       * </pre>
+       *
        * <code>double severity_score = 3;</code>
        * @return This builder for chaining.
        */
@@ -16144,11 +16164,19 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     java.lang.String getImgType();
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
@@ -16156,11 +16184,19 @@ public final class AlgoRecord {
         getImgTypeBytes();
 
     /**
+     * <pre>
+     * 图片所在mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
     java.lang.String getMaskCode();
     /**
+     * <pre>
+     * 图片所在mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
@@ -16168,16 +16204,28 @@ public final class AlgoRecord {
         getMaskCodeBytes();
 
     /**
+     * <pre>
+     * 坐标信息
+     * </pre>
+     *
      * <code>.data.medical.SyndromeContentLocation location = 3;</code>
      * @return Whether the location field is set.
      */
     boolean hasLocation();
     /**
+     * <pre>
+     * 坐标信息
+     * </pre>
+     *
      * <code>.data.medical.SyndromeContentLocation location = 3;</code>
      * @return The location.
      */
     data.medical.AlgoRecord.SyndromeContentLocation getLocation();
     /**
+     * <pre>
+     * 坐标信息
+     * </pre>
+     *
      * <code>.data.medical.SyndromeContentLocation location = 3;</code>
      */
     data.medical.AlgoRecord.SyndromeContentLocationOrBuilder getLocationOrBuilder();
@@ -16236,6 +16284,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object imgType_ = "";
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The imgType.
      */
@@ -16253,6 +16305,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
@@ -16275,6 +16331,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object maskCode_ = "";
     /**
+     * <pre>
+     * 图片所在mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
@@ -16292,6 +16352,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 图片所在mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
@@ -16313,6 +16377,10 @@ public final class AlgoRecord {
     public static final int LOCATION_FIELD_NUMBER = 3;
     private data.medical.AlgoRecord.SyndromeContentLocation location_;
     /**
+     * <pre>
+     * 坐标信息
+     * </pre>
+     *
      * <code>.data.medical.SyndromeContentLocation location = 3;</code>
      * @return Whether the location field is set.
      */
@@ -16321,6 +16389,10 @@ public final class AlgoRecord {
       return location_ != null;
     }
     /**
+     * <pre>
+     * 坐标信息
+     * </pre>
+     *
      * <code>.data.medical.SyndromeContentLocation location = 3;</code>
      * @return The location.
      */
@@ -16329,6 +16401,10 @@ public final class AlgoRecord {
       return location_ == null ? data.medical.AlgoRecord.SyndromeContentLocation.getDefaultInstance() : location_;
     }
     /**
+     * <pre>
+     * 坐标信息
+     * </pre>
+     *
      * <code>.data.medical.SyndromeContentLocation location = 3;</code>
      */
     @java.lang.Override
@@ -16787,6 +16863,10 @@ public final class AlgoRecord {
 
       private java.lang.Object imgType_ = "";
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @return The imgType.
        */
@@ -16803,6 +16883,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @return The bytes for imgType.
        */
@@ -16820,6 +16904,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @param value The imgType to set.
        * @return This builder for chaining.
@@ -16833,6 +16921,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @return This builder for chaining.
        */
@@ -16843,6 +16935,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @param value The bytes for imgType to set.
        * @return This builder for chaining.
@@ -16859,6 +16955,10 @@ public final class AlgoRecord {
 
       private java.lang.Object maskCode_ = "";
       /**
+       * <pre>
+       * 图片所在mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @return The maskCode.
        */
@@ -16875,6 +16975,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 图片所在mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @return The bytes for maskCode.
        */
@@ -16892,6 +16996,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 图片所在mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @param value The maskCode to set.
        * @return This builder for chaining.
@@ -16905,6 +17013,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 图片所在mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @return This builder for chaining.
        */
@@ -16915,6 +17027,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 图片所在mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @param value The bytes for maskCode to set.
        * @return This builder for chaining.
@@ -16933,6 +17049,10 @@ public final class AlgoRecord {
       private com.google.protobuf.SingleFieldBuilderV3<
           data.medical.AlgoRecord.SyndromeContentLocation, data.medical.AlgoRecord.SyndromeContentLocation.Builder, data.medical.AlgoRecord.SyndromeContentLocationOrBuilder> locationBuilder_;
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        * @return Whether the location field is set.
        */
@@ -16940,6 +17060,10 @@ public final class AlgoRecord {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        * @return The location.
        */
@@ -16951,6 +17075,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        */
       public Builder setLocation(data.medical.AlgoRecord.SyndromeContentLocation value) {
@@ -16967,6 +17095,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        */
       public Builder setLocation(
@@ -16981,6 +17113,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        */
       public Builder mergeLocation(data.medical.AlgoRecord.SyndromeContentLocation value) {
@@ -17000,6 +17136,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        */
       public Builder clearLocation() {
@@ -17013,6 +17153,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        */
       public data.medical.AlgoRecord.SyndromeContentLocation.Builder getLocationBuilder() {
@@ -17021,6 +17165,10 @@ public final class AlgoRecord {
         return getLocationFieldBuilder().getBuilder();
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        */
       public data.medical.AlgoRecord.SyndromeContentLocationOrBuilder getLocationOrBuilder() {
@@ -17032,6 +17180,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 坐标信息
+       * </pre>
+       *
        * <code>.data.medical.SyndromeContentLocation location = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
@@ -17188,11 +17340,19 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 区域字典编码
+     * </pre>
+     *
      * <code>string region_label = 1;</code>
      * @return The regionLabel.
      */
     java.lang.String getRegionLabel();
     /**
+     * <pre>
+     * 区域字典编码
+     * </pre>
+     *
      * <code>string region_label = 1;</code>
      * @return The bytes for regionLabel.
      */
@@ -17200,11 +17360,19 @@ public final class AlgoRecord {
         getRegionLabelBytes();
 
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string region_name = 2;</code>
      * @return The regionName.
      */
     java.lang.String getRegionName();
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string region_name = 2;</code>
      * @return The bytes for regionName.
      */
@@ -17212,23 +17380,39 @@ public final class AlgoRecord {
         getRegionNameBytes();
 
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @return A list containing the regionLocation.
      */
     java.util.List<java.lang.String>
         getRegionLocationList();
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @return The count of regionLocation.
      */
     int getRegionLocationCount();
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @param index The index of the element to return.
      * @return The regionLocation at the given index.
      */
     java.lang.String getRegionLocation(int index);
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @param index The index of the value to return.
      * @return The bytes of the regionLocation at the given index.
@@ -17279,6 +17463,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object regionLabel_ = "";
     /**
+     * <pre>
+     * 区域字典编码
+     * </pre>
+     *
      * <code>string region_label = 1;</code>
      * @return The regionLabel.
      */
@@ -17296,6 +17484,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 区域字典编码
+     * </pre>
+     *
      * <code>string region_label = 1;</code>
      * @return The bytes for regionLabel.
      */
@@ -17318,6 +17510,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object regionName_ = "";
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string region_name = 2;</code>
      * @return The regionName.
      */
@@ -17335,6 +17531,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string region_name = 2;</code>
      * @return The bytes for regionName.
      */
@@ -17358,6 +17558,10 @@ public final class AlgoRecord {
     private com.google.protobuf.LazyStringArrayList regionLocation_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @return A list containing the regionLocation.
      */
@@ -17366,6 +17570,10 @@ public final class AlgoRecord {
       return regionLocation_;
     }
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @return The count of regionLocation.
      */
@@ -17373,6 +17581,10 @@ public final class AlgoRecord {
       return regionLocation_.size();
     }
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @param index The index of the element to return.
      * @return The regionLocation at the given index.
@@ -17381,6 +17593,10 @@ public final class AlgoRecord {
       return regionLocation_.get(index);
     }
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated string region_location = 3;</code>
      * @param index The index of the value to return.
      * @return The bytes of the regionLocation at the given index.
@@ -17781,6 +17997,10 @@ public final class AlgoRecord {
 
       private java.lang.Object regionLabel_ = "";
       /**
+       * <pre>
+       * 区域字典编码
+       * </pre>
+       *
        * <code>string region_label = 1;</code>
        * @return The regionLabel.
        */
@@ -17797,6 +18017,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 区域字典编码
+       * </pre>
+       *
        * <code>string region_label = 1;</code>
        * @return The bytes for regionLabel.
        */
@@ -17814,6 +18038,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 区域字典编码
+       * </pre>
+       *
        * <code>string region_label = 1;</code>
        * @param value The regionLabel to set.
        * @return This builder for chaining.
@@ -17827,6 +18055,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 区域字典编码
+       * </pre>
+       *
        * <code>string region_label = 1;</code>
        * @return This builder for chaining.
        */
@@ -17837,6 +18069,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 区域字典编码
+       * </pre>
+       *
        * <code>string region_label = 1;</code>
        * @param value The bytes for regionLabel to set.
        * @return This builder for chaining.
@@ -17853,6 +18089,10 @@ public final class AlgoRecord {
 
       private java.lang.Object regionName_ = "";
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string region_name = 2;</code>
        * @return The regionName.
        */
@@ -17869,6 +18109,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string region_name = 2;</code>
        * @return The bytes for regionName.
        */
@@ -17886,6 +18130,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string region_name = 2;</code>
        * @param value The regionName to set.
        * @return This builder for chaining.
@@ -17899,6 +18147,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string region_name = 2;</code>
        * @return This builder for chaining.
        */
@@ -17909,6 +18161,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string region_name = 2;</code>
        * @param value The bytes for regionName to set.
        * @return This builder for chaining.
@@ -17932,6 +18188,10 @@ public final class AlgoRecord {
         bitField0_ |= 0x00000004;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @return A list containing the regionLocation.
        */
@@ -17941,6 +18201,10 @@ public final class AlgoRecord {
         return regionLocation_;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @return The count of regionLocation.
        */
@@ -17948,6 +18212,10 @@ public final class AlgoRecord {
         return regionLocation_.size();
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @param index The index of the element to return.
        * @return The regionLocation at the given index.
@@ -17956,6 +18224,10 @@ public final class AlgoRecord {
         return regionLocation_.get(index);
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @param index The index of the value to return.
        * @return The bytes of the regionLocation at the given index.
@@ -17965,6 +18237,10 @@ public final class AlgoRecord {
         return regionLocation_.getByteString(index);
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @param index The index to set the value at.
        * @param value The regionLocation to set.
@@ -17980,6 +18256,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @param value The regionLocation to add.
        * @return This builder for chaining.
@@ -17994,6 +18274,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @param values The regionLocation to add.
        * @return This builder for chaining.
@@ -18008,6 +18292,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @return This builder for chaining.
        */
@@ -18019,6 +18307,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated string region_location = 3;</code>
        * @param value The bytes of the regionLocation to add.
        * @return This builder for chaining.
@@ -18102,11 +18394,19 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 脏腑区域名称
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     * 脏腑区域名称
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The bytes for name.
      */
@@ -18114,16 +18414,28 @@ public final class AlgoRecord {
         getNameBytes();
 
     /**
+     * <pre>
+     * 脏腑区域温度
+     * </pre>
+     *
      * <code>.data.medical.HbTempsTemp temp = 2;</code>
      * @return Whether the temp field is set.
      */
     boolean hasTemp();
     /**
+     * <pre>
+     * 脏腑区域温度
+     * </pre>
+     *
      * <code>.data.medical.HbTempsTemp temp = 2;</code>
      * @return The temp.
      */
     data.medical.AlgoRecord.HbTempsTemp getTemp();
     /**
+     * <pre>
+     * 脏腑区域温度
+     * </pre>
+     *
      * <code>.data.medical.HbTempsTemp temp = 2;</code>
      */
     data.medical.AlgoRecord.HbTempsTempOrBuilder getTempOrBuilder();
@@ -18168,6 +18480,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     * 脏腑区域名称
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The name.
      */
@@ -18185,6 +18501,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 脏腑区域名称
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The bytes for name.
      */
@@ -18206,6 +18526,10 @@ public final class AlgoRecord {
     public static final int TEMP_FIELD_NUMBER = 2;
     private data.medical.AlgoRecord.HbTempsTemp temp_;
     /**
+     * <pre>
+     * 脏腑区域温度
+     * </pre>
+     *
      * <code>.data.medical.HbTempsTemp temp = 2;</code>
      * @return Whether the temp field is set.
      */
@@ -18214,6 +18538,10 @@ public final class AlgoRecord {
       return temp_ != null;
     }
     /**
+     * <pre>
+     * 脏腑区域温度
+     * </pre>
+     *
      * <code>.data.medical.HbTempsTemp temp = 2;</code>
      * @return The temp.
      */
@@ -18222,6 +18550,10 @@ public final class AlgoRecord {
       return temp_ == null ? data.medical.AlgoRecord.HbTempsTemp.getDefaultInstance() : temp_;
     }
     /**
+     * <pre>
+     * 脏腑区域温度
+     * </pre>
+     *
      * <code>.data.medical.HbTempsTemp temp = 2;</code>
      */
     @java.lang.Override
@@ -18593,6 +18925,10 @@ public final class AlgoRecord {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       * 脏腑区域名称
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @return The name.
        */
@@ -18609,6 +18945,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 脏腑区域名称
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @return The bytes for name.
        */
@@ -18626,6 +18966,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 脏腑区域名称
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -18639,6 +18983,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域名称
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @return This builder for chaining.
        */
@@ -18649,6 +18997,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域名称
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -18667,6 +19019,10 @@ public final class AlgoRecord {
       private com.google.protobuf.SingleFieldBuilderV3<
           data.medical.AlgoRecord.HbTempsTemp, data.medical.AlgoRecord.HbTempsTemp.Builder, data.medical.AlgoRecord.HbTempsTempOrBuilder> tempBuilder_;
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        * @return Whether the temp field is set.
        */
@@ -18674,6 +19030,10 @@ public final class AlgoRecord {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        * @return The temp.
        */
@@ -18685,6 +19045,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        */
       public Builder setTemp(data.medical.AlgoRecord.HbTempsTemp value) {
@@ -18701,6 +19065,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        */
       public Builder setTemp(
@@ -18715,6 +19083,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        */
       public Builder mergeTemp(data.medical.AlgoRecord.HbTempsTemp value) {
@@ -18734,6 +19106,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        */
       public Builder clearTemp() {
@@ -18747,6 +19123,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        */
       public data.medical.AlgoRecord.HbTempsTemp.Builder getTempBuilder() {
@@ -18755,6 +19135,10 @@ public final class AlgoRecord {
         return getTempFieldBuilder().getBuilder();
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        */
       public data.medical.AlgoRecord.HbTempsTempOrBuilder getTempOrBuilder() {
@@ -18766,6 +19150,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 脏腑区域温度
+       * </pre>
+       *
        * <code>.data.medical.HbTempsTemp temp = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
@@ -18850,24 +19238,40 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 脏腑区域温度最大值
+     * </pre>
+     *
      * <code>double max = 1;</code>
      * @return The max.
      */
     double getMax();
 
     /**
+     * <pre>
+     * 脏腑区域温度最小值
+     * </pre>
+     *
      * <code>double min = 2;</code>
      * @return The min.
      */
     double getMin();
 
     /**
+     * <pre>
+     * 脏腑区域温度平均值
+     * </pre>
+     *
      * <code>double avg = 3;</code>
      * @return The avg.
      */
     double getAvg();
 
     /**
+     * <pre>
+     * 脏腑区域温度△T
+     * </pre>
+     *
      * <code>double delta = 4;</code>
      * @return The delta.
      */
@@ -18911,6 +19315,10 @@ public final class AlgoRecord {
     public static final int MAX_FIELD_NUMBER = 1;
     private double max_ = 0D;
     /**
+     * <pre>
+     * 脏腑区域温度最大值
+     * </pre>
+     *
      * <code>double max = 1;</code>
      * @return The max.
      */
@@ -18922,6 +19330,10 @@ public final class AlgoRecord {
     public static final int MIN_FIELD_NUMBER = 2;
     private double min_ = 0D;
     /**
+     * <pre>
+     * 脏腑区域温度最小值
+     * </pre>
+     *
      * <code>double min = 2;</code>
      * @return The min.
      */
@@ -18933,6 +19345,10 @@ public final class AlgoRecord {
     public static final int AVG_FIELD_NUMBER = 3;
     private double avg_ = 0D;
     /**
+     * <pre>
+     * 脏腑区域温度平均值
+     * </pre>
+     *
      * <code>double avg = 3;</code>
      * @return The avg.
      */
@@ -18944,6 +19360,10 @@ public final class AlgoRecord {
     public static final int DELTA_FIELD_NUMBER = 4;
     private double delta_ = 0D;
     /**
+     * <pre>
+     * 脏腑区域温度△T
+     * </pre>
+     *
      * <code>double delta = 4;</code>
      * @return The delta.
      */
@@ -19356,6 +19776,10 @@ public final class AlgoRecord {
 
       private double max_ ;
       /**
+       * <pre>
+       * 脏腑区域温度最大值
+       * </pre>
+       *
        * <code>double max = 1;</code>
        * @return The max.
        */
@@ -19364,6 +19788,10 @@ public final class AlgoRecord {
         return max_;
       }
       /**
+       * <pre>
+       * 脏腑区域温度最大值
+       * </pre>
+       *
        * <code>double max = 1;</code>
        * @param value The max to set.
        * @return This builder for chaining.
@@ -19376,6 +19804,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度最大值
+       * </pre>
+       *
        * <code>double max = 1;</code>
        * @return This builder for chaining.
        */
@@ -19388,6 +19820,10 @@ public final class AlgoRecord {
 
       private double min_ ;
       /**
+       * <pre>
+       * 脏腑区域温度最小值
+       * </pre>
+       *
        * <code>double min = 2;</code>
        * @return The min.
        */
@@ -19396,6 +19832,10 @@ public final class AlgoRecord {
         return min_;
       }
       /**
+       * <pre>
+       * 脏腑区域温度最小值
+       * </pre>
+       *
        * <code>double min = 2;</code>
        * @param value The min to set.
        * @return This builder for chaining.
@@ -19408,6 +19848,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度最小值
+       * </pre>
+       *
        * <code>double min = 2;</code>
        * @return This builder for chaining.
        */
@@ -19420,6 +19864,10 @@ public final class AlgoRecord {
 
       private double avg_ ;
       /**
+       * <pre>
+       * 脏腑区域温度平均值
+       * </pre>
+       *
        * <code>double avg = 3;</code>
        * @return The avg.
        */
@@ -19428,6 +19876,10 @@ public final class AlgoRecord {
         return avg_;
       }
       /**
+       * <pre>
+       * 脏腑区域温度平均值
+       * </pre>
+       *
        * <code>double avg = 3;</code>
        * @param value The avg to set.
        * @return This builder for chaining.
@@ -19440,6 +19892,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度平均值
+       * </pre>
+       *
        * <code>double avg = 3;</code>
        * @return This builder for chaining.
        */
@@ -19452,6 +19908,10 @@ public final class AlgoRecord {
 
       private double delta_ ;
       /**
+       * <pre>
+       * 脏腑区域温度△T
+       * </pre>
+       *
        * <code>double delta = 4;</code>
        * @return The delta.
        */
@@ -19460,6 +19920,10 @@ public final class AlgoRecord {
         return delta_;
       }
       /**
+       * <pre>
+       * 脏腑区域温度△T
+       * </pre>
+       *
        * <code>double delta = 4;</code>
        * @param value The delta to set.
        * @return This builder for chaining.
@@ -19472,6 +19936,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 脏腑区域温度△T
+       * </pre>
+       *
        * <code>double delta = 4;</code>
        * @return This builder for chaining.
        */
@@ -19550,11 +20018,19 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The imgType.
      */
     java.lang.String getImgType();
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
@@ -19562,11 +20038,19 @@ public final class AlgoRecord {
         getImgTypeBytes();
 
     /**
+     * <pre>
+     * mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
     java.lang.String getMaskCode();
     /**
+     * <pre>
+     * mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
@@ -19574,11 +20058,19 @@ public final class AlgoRecord {
         getMaskCodeBytes();
 
     /**
+     * <pre>
+     * 标注的图片地址
+     * </pre>
+     *
      * <code>string mask_img = 3;</code>
      * @return The maskImg.
      */
     java.lang.String getMaskImg();
     /**
+     * <pre>
+     * 标注的图片地址
+     * </pre>
+     *
      * <code>string mask_img = 3;</code>
      * @return The bytes for maskImg.
      */
@@ -19586,24 +20078,44 @@ public final class AlgoRecord {
         getMaskImgBytes();
 
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     java.util.List<data.medical.AlgoRecord.MaskArrayRegions> 
         getRegionsList();
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     data.medical.AlgoRecord.MaskArrayRegions getRegions(int index);
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     int getRegionsCount();
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     java.util.List<? extends data.medical.AlgoRecord.MaskArrayRegionsOrBuilder> 
         getRegionsOrBuilderList();
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     data.medical.AlgoRecord.MaskArrayRegionsOrBuilder getRegionsOrBuilder(
@@ -19652,6 +20164,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object imgType_ = "";
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The imgType.
      */
@@ -19669,6 +20185,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 图片类型（体位）
+     * </pre>
+     *
      * <code>string img_type = 1;</code>
      * @return The bytes for imgType.
      */
@@ -19691,6 +20211,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object maskCode_ = "";
     /**
+     * <pre>
+     * mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The maskCode.
      */
@@ -19708,6 +20232,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * mask编码
+     * </pre>
+     *
      * <code>string mask_code = 2;</code>
      * @return The bytes for maskCode.
      */
@@ -19730,6 +20258,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object maskImg_ = "";
     /**
+     * <pre>
+     * 标注的图片地址
+     * </pre>
+     *
      * <code>string mask_img = 3;</code>
      * @return The maskImg.
      */
@@ -19747,6 +20279,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 标注的图片地址
+     * </pre>
+     *
      * <code>string mask_img = 3;</code>
      * @return The bytes for maskImg.
      */
@@ -19769,6 +20305,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private java.util.List<data.medical.AlgoRecord.MaskArrayRegions> regions_;
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     @java.lang.Override
@@ -19776,6 +20316,10 @@ public final class AlgoRecord {
       return regions_;
     }
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     @java.lang.Override
@@ -19784,6 +20328,10 @@ public final class AlgoRecord {
       return regions_;
     }
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     @java.lang.Override
@@ -19791,6 +20339,10 @@ public final class AlgoRecord {
       return regions_.size();
     }
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     @java.lang.Override
@@ -19798,6 +20350,10 @@ public final class AlgoRecord {
       return regions_.get(index);
     }
     /**
+     * <pre>
+     * 标注区域信息集合
+     * </pre>
+     *
      * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
      */
     @java.lang.Override
@@ -20254,6 +20810,10 @@ public final class AlgoRecord {
 
       private java.lang.Object imgType_ = "";
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @return The imgType.
        */
@@ -20270,6 +20830,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @return The bytes for imgType.
        */
@@ -20287,6 +20851,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @param value The imgType to set.
        * @return This builder for chaining.
@@ -20300,6 +20868,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @return This builder for chaining.
        */
@@ -20310,6 +20882,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 图片类型（体位）
+       * </pre>
+       *
        * <code>string img_type = 1;</code>
        * @param value The bytes for imgType to set.
        * @return This builder for chaining.
@@ -20326,6 +20902,10 @@ public final class AlgoRecord {
 
       private java.lang.Object maskCode_ = "";
       /**
+       * <pre>
+       * mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @return The maskCode.
        */
@@ -20342,6 +20922,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @return The bytes for maskCode.
        */
@@ -20359,6 +20943,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @param value The maskCode to set.
        * @return This builder for chaining.
@@ -20372,6 +20960,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @return This builder for chaining.
        */
@@ -20382,6 +20974,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * mask编码
+       * </pre>
+       *
        * <code>string mask_code = 2;</code>
        * @param value The bytes for maskCode to set.
        * @return This builder for chaining.
@@ -20398,6 +20994,10 @@ public final class AlgoRecord {
 
       private java.lang.Object maskImg_ = "";
       /**
+       * <pre>
+       * 标注的图片地址
+       * </pre>
+       *
        * <code>string mask_img = 3;</code>
        * @return The maskImg.
        */
@@ -20414,6 +21014,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 标注的图片地址
+       * </pre>
+       *
        * <code>string mask_img = 3;</code>
        * @return The bytes for maskImg.
        */
@@ -20431,6 +21035,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 标注的图片地址
+       * </pre>
+       *
        * <code>string mask_img = 3;</code>
        * @param value The maskImg to set.
        * @return This builder for chaining.
@@ -20444,6 +21052,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注的图片地址
+       * </pre>
+       *
        * <code>string mask_img = 3;</code>
        * @return This builder for chaining.
        */
@@ -20454,6 +21066,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注的图片地址
+       * </pre>
+       *
        * <code>string mask_img = 3;</code>
        * @param value The bytes for maskImg to set.
        * @return This builder for chaining.
@@ -20481,6 +21097,10 @@ public final class AlgoRecord {
           data.medical.AlgoRecord.MaskArrayRegions, data.medical.AlgoRecord.MaskArrayRegions.Builder, data.medical.AlgoRecord.MaskArrayRegionsOrBuilder> regionsBuilder_;
 
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public java.util.List<data.medical.AlgoRecord.MaskArrayRegions> getRegionsList() {
@@ -20491,6 +21111,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public int getRegionsCount() {
@@ -20501,6 +21125,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public data.medical.AlgoRecord.MaskArrayRegions getRegions(int index) {
@@ -20511,6 +21139,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder setRegions(
@@ -20528,6 +21160,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder setRegions(
@@ -20542,6 +21178,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder addRegions(data.medical.AlgoRecord.MaskArrayRegions value) {
@@ -20558,6 +21198,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder addRegions(
@@ -20575,6 +21219,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder addRegions(
@@ -20589,6 +21237,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder addRegions(
@@ -20603,6 +21255,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder addAllRegions(
@@ -20618,6 +21274,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder clearRegions() {
@@ -20631,6 +21291,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public Builder removeRegions(int index) {
@@ -20644,6 +21308,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public data.medical.AlgoRecord.MaskArrayRegions.Builder getRegionsBuilder(
@@ -20651,6 +21319,10 @@ public final class AlgoRecord {
         return getRegionsFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public data.medical.AlgoRecord.MaskArrayRegionsOrBuilder getRegionsOrBuilder(
@@ -20661,6 +21333,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public java.util.List<? extends data.medical.AlgoRecord.MaskArrayRegionsOrBuilder> 
@@ -20672,6 +21348,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public data.medical.AlgoRecord.MaskArrayRegions.Builder addRegionsBuilder() {
@@ -20679,6 +21359,10 @@ public final class AlgoRecord {
             data.medical.AlgoRecord.MaskArrayRegions.getDefaultInstance());
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public data.medical.AlgoRecord.MaskArrayRegions.Builder addRegionsBuilder(
@@ -20687,6 +21371,10 @@ public final class AlgoRecord {
             index, data.medical.AlgoRecord.MaskArrayRegions.getDefaultInstance());
       }
       /**
+       * <pre>
+       * 标注区域信息集合
+       * </pre>
+       *
        * <code>repeated .data.medical.MaskArrayRegions regions = 4;</code>
        */
       public java.util.List<data.medical.AlgoRecord.MaskArrayRegions.Builder> 
@@ -20776,17 +21464,29 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 区域编码
+     * </pre>
+     *
      * <code>int64 label_number = 1;</code>
      * @return The labelNumber.
      */
     long getLabelNumber();
 
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string label_name = 2;</code>
      * @return The labelName.
      */
     java.lang.String getLabelName();
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string label_name = 2;</code>
      * @return The bytes for labelName.
      */
@@ -20794,18 +21494,30 @@ public final class AlgoRecord {
         getLabelNameBytes();
 
     /**
+     * <pre>
+     * 	最大温度
+     * </pre>
+     *
      * <code>double max = 3;</code>
      * @return The max.
      */
     double getMax();
 
     /**
+     * <pre>
+     * 最小温度
+     * </pre>
+     *
      * <code>double min = 4;</code>
      * @return The min.
      */
     double getMin();
 
     /**
+     * <pre>
+     * 平均温度
+     * </pre>
+     *
      * <code>double avg = 5;</code>
      * @return The avg.
      */
@@ -20862,6 +21574,10 @@ public final class AlgoRecord {
     public static final int LABEL_NUMBER_FIELD_NUMBER = 1;
     private long labelNumber_ = 0L;
     /**
+     * <pre>
+     * 区域编码
+     * </pre>
+     *
      * <code>int64 label_number = 1;</code>
      * @return The labelNumber.
      */
@@ -20874,6 +21590,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object labelName_ = "";
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string label_name = 2;</code>
      * @return The labelName.
      */
@@ -20891,6 +21611,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 区域名称
+     * </pre>
+     *
      * <code>string label_name = 2;</code>
      * @return The bytes for labelName.
      */
@@ -20912,6 +21636,10 @@ public final class AlgoRecord {
     public static final int MAX_FIELD_NUMBER = 3;
     private double max_ = 0D;
     /**
+     * <pre>
+     * 	最大温度
+     * </pre>
+     *
      * <code>double max = 3;</code>
      * @return The max.
      */
@@ -20923,6 +21651,10 @@ public final class AlgoRecord {
     public static final int MIN_FIELD_NUMBER = 4;
     private double min_ = 0D;
     /**
+     * <pre>
+     * 最小温度
+     * </pre>
+     *
      * <code>double min = 4;</code>
      * @return The min.
      */
@@ -20934,6 +21666,10 @@ public final class AlgoRecord {
     public static final int AVG_FIELD_NUMBER = 5;
     private double avg_ = 0D;
     /**
+     * <pre>
+     * 平均温度
+     * </pre>
+     *
      * <code>double avg = 5;</code>
      * @return The avg.
      */
@@ -21441,6 +22177,10 @@ public final class AlgoRecord {
 
       private long labelNumber_ ;
       /**
+       * <pre>
+       * 区域编码
+       * </pre>
+       *
        * <code>int64 label_number = 1;</code>
        * @return The labelNumber.
        */
@@ -21449,6 +22189,10 @@ public final class AlgoRecord {
         return labelNumber_;
       }
       /**
+       * <pre>
+       * 区域编码
+       * </pre>
+       *
        * <code>int64 label_number = 1;</code>
        * @param value The labelNumber to set.
        * @return This builder for chaining.
@@ -21461,6 +22205,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 区域编码
+       * </pre>
+       *
        * <code>int64 label_number = 1;</code>
        * @return This builder for chaining.
        */
@@ -21473,6 +22221,10 @@ public final class AlgoRecord {
 
       private java.lang.Object labelName_ = "";
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string label_name = 2;</code>
        * @return The labelName.
        */
@@ -21489,6 +22241,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string label_name = 2;</code>
        * @return The bytes for labelName.
        */
@@ -21506,6 +22262,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string label_name = 2;</code>
        * @param value The labelName to set.
        * @return This builder for chaining.
@@ -21519,6 +22279,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string label_name = 2;</code>
        * @return This builder for chaining.
        */
@@ -21529,6 +22293,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 区域名称
+       * </pre>
+       *
        * <code>string label_name = 2;</code>
        * @param value The bytes for labelName to set.
        * @return This builder for chaining.
@@ -21545,6 +22313,10 @@ public final class AlgoRecord {
 
       private double max_ ;
       /**
+       * <pre>
+       * 	最大温度
+       * </pre>
+       *
        * <code>double max = 3;</code>
        * @return The max.
        */
@@ -21553,6 +22325,10 @@ public final class AlgoRecord {
         return max_;
       }
       /**
+       * <pre>
+       * 	最大温度
+       * </pre>
+       *
        * <code>double max = 3;</code>
        * @param value The max to set.
        * @return This builder for chaining.
@@ -21565,6 +22341,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 	最大温度
+       * </pre>
+       *
        * <code>double max = 3;</code>
        * @return This builder for chaining.
        */
@@ -21577,6 +22357,10 @@ public final class AlgoRecord {
 
       private double min_ ;
       /**
+       * <pre>
+       * 最小温度
+       * </pre>
+       *
        * <code>double min = 4;</code>
        * @return The min.
        */
@@ -21585,6 +22369,10 @@ public final class AlgoRecord {
         return min_;
       }
       /**
+       * <pre>
+       * 最小温度
+       * </pre>
+       *
        * <code>double min = 4;</code>
        * @param value The min to set.
        * @return This builder for chaining.
@@ -21597,6 +22385,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 最小温度
+       * </pre>
+       *
        * <code>double min = 4;</code>
        * @return This builder for chaining.
        */
@@ -21609,6 +22401,10 @@ public final class AlgoRecord {
 
       private double avg_ ;
       /**
+       * <pre>
+       * 平均温度
+       * </pre>
+       *
        * <code>double avg = 5;</code>
        * @return The avg.
        */
@@ -21617,6 +22413,10 @@ public final class AlgoRecord {
         return avg_;
       }
       /**
+       * <pre>
+       * 平均温度
+       * </pre>
+       *
        * <code>double avg = 5;</code>
        * @param value The avg to set.
        * @return This builder for chaining.
@@ -21629,6 +22429,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 平均温度
+       * </pre>
+       *
        * <code>double avg = 5;</code>
        * @return This builder for chaining.
        */
@@ -22701,11 +23505,19 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 	穴位编码
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     * 	穴位编码
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The bytes for name.
      */
@@ -22713,16 +23525,28 @@ public final class AlgoRecord {
         getNameBytes();
 
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated int64 location = 2;</code>
      * @return A list containing the location.
      */
     java.util.List<java.lang.Long> getLocationList();
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated int64 location = 2;</code>
      * @return The count of location.
      */
     int getLocationCount();
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated int64 location = 2;</code>
      * @param index The index of the element to return.
      * @return The location at the given index.
@@ -22730,6 +23554,10 @@ public final class AlgoRecord {
     long getLocation(int index);
 
     /**
+     * <pre>
+     * 穴位温度
+     * </pre>
+     *
      * <code>double temp = 3;</code>
      * @return The temp.
      */
@@ -22760,18 +23588,30 @@ public final class AlgoRecord {
     long getStatus();
 
     /**
+     * <pre>
+     * 偏离值
+     * </pre>
+     *
      * <code>double deviation = 7;</code>
      * @return The deviation.
      */
     double getDeviation();
 
     /**
+     * <pre>
+     * 差值
+     * </pre>
+     *
      * <code>double difference = 8;</code>
      * @return The difference.
      */
     double getDifference();
 
     /**
+     * <pre>
+     * 当前穴位温度
+     * </pre>
+     *
      * <code>double current_temperature = 9;</code>
      * @return The currentTemperature.
      */
@@ -22819,6 +23659,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     * 	穴位编码
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The name.
      */
@@ -22836,6 +23680,10 @@ public final class AlgoRecord {
       }
     }
     /**
+     * <pre>
+     * 	穴位编码
+     * </pre>
+     *
      * <code>string name = 1;</code>
      * @return The bytes for name.
      */
@@ -22858,6 +23706,10 @@ public final class AlgoRecord {
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList location_;
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated int64 location = 2;</code>
      * @return A list containing the location.
      */
@@ -22867,6 +23719,10 @@ public final class AlgoRecord {
       return location_;
     }
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated int64 location = 2;</code>
      * @return The count of location.
      */
@@ -22874,6 +23730,10 @@ public final class AlgoRecord {
       return location_.size();
     }
     /**
+     * <pre>
+     * index0为x轴 1为y轴
+     * </pre>
+     *
      * <code>repeated int64 location = 2;</code>
      * @param index The index of the element to return.
      * @return The location at the given index.
@@ -22886,6 +23746,10 @@ public final class AlgoRecord {
     public static final int TEMP_FIELD_NUMBER = 3;
     private double temp_ = 0D;
     /**
+     * <pre>
+     * 穴位温度
+     * </pre>
+     *
      * <code>double temp = 3;</code>
      * @return The temp.
      */
@@ -22958,6 +23822,10 @@ public final class AlgoRecord {
     public static final int DEVIATION_FIELD_NUMBER = 7;
     private double deviation_ = 0D;
     /**
+     * <pre>
+     * 偏离值
+     * </pre>
+     *
      * <code>double deviation = 7;</code>
      * @return The deviation.
      */
@@ -22969,6 +23837,10 @@ public final class AlgoRecord {
     public static final int DIFFERENCE_FIELD_NUMBER = 8;
     private double difference_ = 0D;
     /**
+     * <pre>
+     * 差值
+     * </pre>
+     *
      * <code>double difference = 8;</code>
      * @return The difference.
      */
@@ -22980,6 +23852,10 @@ public final class AlgoRecord {
     public static final int CURRENT_TEMPERATURE_FIELD_NUMBER = 9;
     private double currentTemperature_ = 0D;
     /**
+     * <pre>
+     * 当前穴位温度
+     * </pre>
+     *
      * <code>double current_temperature = 9;</code>
      * @return The currentTemperature.
      */
@@ -23553,6 +24429,10 @@ public final class AlgoRecord {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       * 	穴位编码
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @return The name.
        */
@@ -23569,6 +24449,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 	穴位编码
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @return The bytes for name.
        */
@@ -23586,6 +24470,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * 	穴位编码
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -23599,6 +24487,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 	穴位编码
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @return This builder for chaining.
        */
@@ -23609,6 +24501,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 	穴位编码
+       * </pre>
+       *
        * <code>string name = 1;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -23631,6 +24527,10 @@ public final class AlgoRecord {
         }
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated int64 location = 2;</code>
        * @return A list containing the location.
        */
@@ -23640,6 +24540,10 @@ public final class AlgoRecord {
                  java.util.Collections.unmodifiableList(location_) : location_;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated int64 location = 2;</code>
        * @return The count of location.
        */
@@ -23647,6 +24551,10 @@ public final class AlgoRecord {
         return location_.size();
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated int64 location = 2;</code>
        * @param index The index of the element to return.
        * @return The location at the given index.
@@ -23655,6 +24563,10 @@ public final class AlgoRecord {
         return location_.getLong(index);
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated int64 location = 2;</code>
        * @param index The index to set the value at.
        * @param value The location to set.
@@ -23669,6 +24581,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated int64 location = 2;</code>
        * @param value The location to add.
        * @return This builder for chaining.
@@ -23681,6 +24597,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated int64 location = 2;</code>
        * @param values The location to add.
        * @return This builder for chaining.
@@ -23694,6 +24614,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * index0为x轴 1为y轴
+       * </pre>
+       *
        * <code>repeated int64 location = 2;</code>
        * @return This builder for chaining.
        */
@@ -23706,6 +24630,10 @@ public final class AlgoRecord {
 
       private double temp_ ;
       /**
+       * <pre>
+       * 穴位温度
+       * </pre>
+       *
        * <code>double temp = 3;</code>
        * @return The temp.
        */
@@ -23714,6 +24642,10 @@ public final class AlgoRecord {
         return temp_;
       }
       /**
+       * <pre>
+       * 穴位温度
+       * </pre>
+       *
        * <code>double temp = 3;</code>
        * @param value The temp to set.
        * @return This builder for chaining.
@@ -23726,6 +24658,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 穴位温度
+       * </pre>
+       *
        * <code>double temp = 3;</code>
        * @return This builder for chaining.
        */
@@ -23874,6 +24810,10 @@ public final class AlgoRecord {
 
       private double deviation_ ;
       /**
+       * <pre>
+       * 偏离值
+       * </pre>
+       *
        * <code>double deviation = 7;</code>
        * @return The deviation.
        */
@@ -23882,6 +24822,10 @@ public final class AlgoRecord {
         return deviation_;
       }
       /**
+       * <pre>
+       * 偏离值
+       * </pre>
+       *
        * <code>double deviation = 7;</code>
        * @param value The deviation to set.
        * @return This builder for chaining.
@@ -23894,6 +24838,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 偏离值
+       * </pre>
+       *
        * <code>double deviation = 7;</code>
        * @return This builder for chaining.
        */
@@ -23906,6 +24854,10 @@ public final class AlgoRecord {
 
       private double difference_ ;
       /**
+       * <pre>
+       * 差值
+       * </pre>
+       *
        * <code>double difference = 8;</code>
        * @return The difference.
        */
@@ -23914,6 +24866,10 @@ public final class AlgoRecord {
         return difference_;
       }
       /**
+       * <pre>
+       * 差值
+       * </pre>
+       *
        * <code>double difference = 8;</code>
        * @param value The difference to set.
        * @return This builder for chaining.
@@ -23926,6 +24882,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 差值
+       * </pre>
+       *
        * <code>double difference = 8;</code>
        * @return This builder for chaining.
        */
@@ -23938,6 +24898,10 @@ public final class AlgoRecord {
 
       private double currentTemperature_ ;
       /**
+       * <pre>
+       * 当前穴位温度
+       * </pre>
+       *
        * <code>double current_temperature = 9;</code>
        * @return The currentTemperature.
        */
@@ -23946,6 +24910,10 @@ public final class AlgoRecord {
         return currentTemperature_;
       }
       /**
+       * <pre>
+       * 当前穴位温度
+       * </pre>
+       *
        * <code>double current_temperature = 9;</code>
        * @param value The currentTemperature to set.
        * @return This builder for chaining.
@@ -23958,6 +24926,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 当前穴位温度
+       * </pre>
+       *
        * <code>double current_temperature = 9;</code>
        * @return This builder for chaining.
        */
@@ -24060,24 +25032,40 @@ public final class AlgoRecord {
         getCodeBytes();
 
     /**
+     * <pre>
+     * 经络状态
+     * </pre>
+     *
      * <code>int64 jingluo_status = 3;</code>
      * @return The jingluoStatus.
      */
     long getJingluoStatus();
 
     /**
+     * <pre>
+     * 经络偏离值
+     * </pre>
+     *
      * <code>double jingluo_deviation = 4;</code>
      * @return The jingluoDeviation.
      */
     double getJingluoDeviation();
 
     /**
+     * <pre>
+     * 经络偏离值
+     * </pre>
+     *
      * <code>int64 circle_status = 5;</code>
      * @return The circleStatus.
      */
     long getCircleStatus();
 
     /**
+     * <pre>
+     * 	经络循环偏离值
+     * </pre>
+     *
      * <code>double circle_deviation = 6;</code>
      * @return The circleDeviation.
      */
@@ -24201,6 +25189,10 @@ public final class AlgoRecord {
     public static final int JINGLUO_STATUS_FIELD_NUMBER = 3;
     private long jingluoStatus_ = 0L;
     /**
+     * <pre>
+     * 经络状态
+     * </pre>
+     *
      * <code>int64 jingluo_status = 3;</code>
      * @return The jingluoStatus.
      */
@@ -24212,6 +25204,10 @@ public final class AlgoRecord {
     public static final int JINGLUO_DEVIATION_FIELD_NUMBER = 4;
     private double jingluoDeviation_ = 0D;
     /**
+     * <pre>
+     * 经络偏离值
+     * </pre>
+     *
      * <code>double jingluo_deviation = 4;</code>
      * @return The jingluoDeviation.
      */
@@ -24223,6 +25219,10 @@ public final class AlgoRecord {
     public static final int CIRCLE_STATUS_FIELD_NUMBER = 5;
     private long circleStatus_ = 0L;
     /**
+     * <pre>
+     * 经络偏离值
+     * </pre>
+     *
      * <code>int64 circle_status = 5;</code>
      * @return The circleStatus.
      */
@@ -24234,6 +25234,10 @@ public final class AlgoRecord {
     public static final int CIRCLE_DEVIATION_FIELD_NUMBER = 6;
     private double circleDeviation_ = 0D;
     /**
+     * <pre>
+     * 	经络循环偏离值
+     * </pre>
+     *
      * <code>double circle_deviation = 6;</code>
      * @return The circleDeviation.
      */
@@ -24836,6 +25840,10 @@ public final class AlgoRecord {
 
       private long jingluoStatus_ ;
       /**
+       * <pre>
+       * 经络状态
+       * </pre>
+       *
        * <code>int64 jingluo_status = 3;</code>
        * @return The jingluoStatus.
        */
@@ -24844,6 +25852,10 @@ public final class AlgoRecord {
         return jingluoStatus_;
       }
       /**
+       * <pre>
+       * 经络状态
+       * </pre>
+       *
        * <code>int64 jingluo_status = 3;</code>
        * @param value The jingluoStatus to set.
        * @return This builder for chaining.
@@ -24856,6 +25868,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 经络状态
+       * </pre>
+       *
        * <code>int64 jingluo_status = 3;</code>
        * @return This builder for chaining.
        */
@@ -24868,6 +25884,10 @@ public final class AlgoRecord {
 
       private double jingluoDeviation_ ;
       /**
+       * <pre>
+       * 经络偏离值
+       * </pre>
+       *
        * <code>double jingluo_deviation = 4;</code>
        * @return The jingluoDeviation.
        */
@@ -24876,6 +25896,10 @@ public final class AlgoRecord {
         return jingluoDeviation_;
       }
       /**
+       * <pre>
+       * 经络偏离值
+       * </pre>
+       *
        * <code>double jingluo_deviation = 4;</code>
        * @param value The jingluoDeviation to set.
        * @return This builder for chaining.
@@ -24888,6 +25912,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 经络偏离值
+       * </pre>
+       *
        * <code>double jingluo_deviation = 4;</code>
        * @return This builder for chaining.
        */
@@ -24900,6 +25928,10 @@ public final class AlgoRecord {
 
       private long circleStatus_ ;
       /**
+       * <pre>
+       * 经络偏离值
+       * </pre>
+       *
        * <code>int64 circle_status = 5;</code>
        * @return The circleStatus.
        */
@@ -24908,6 +25940,10 @@ public final class AlgoRecord {
         return circleStatus_;
       }
       /**
+       * <pre>
+       * 经络偏离值
+       * </pre>
+       *
        * <code>int64 circle_status = 5;</code>
        * @param value The circleStatus to set.
        * @return This builder for chaining.
@@ -24920,6 +25956,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 经络偏离值
+       * </pre>
+       *
        * <code>int64 circle_status = 5;</code>
        * @return This builder for chaining.
        */
@@ -24932,6 +25972,10 @@ public final class AlgoRecord {
 
       private double circleDeviation_ ;
       /**
+       * <pre>
+       * 	经络循环偏离值
+       * </pre>
+       *
        * <code>double circle_deviation = 6;</code>
        * @return The circleDeviation.
        */
@@ -24940,6 +25984,10 @@ public final class AlgoRecord {
         return circleDeviation_;
       }
       /**
+       * <pre>
+       * 	经络循环偏离值
+       * </pre>
+       *
        * <code>double circle_deviation = 6;</code>
        * @param value The circleDeviation to set.
        * @return This builder for chaining.
@@ -24952,6 +26000,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
+       * <pre>
+       * 	经络循环偏离值
+       * </pre>
+       *
        * <code>double circle_deviation = 6;</code>
        * @return This builder for chaining.
        */
