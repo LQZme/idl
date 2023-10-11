@@ -1455,12 +1455,12 @@ public final class ExternalTreatmentPlanOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string objectName = 1;</code>
+     * <code>string object_name = 1;</code>
      * @return The objectName.
      */
     java.lang.String getObjectName();
     /**
-     * <code>string objectName = 1;</code>
+     * <code>string object_name = 1;</code>
      * @return The bytes for objectName.
      */
     com.google.protobuf.ByteString
@@ -1509,11 +1509,11 @@ public final class ExternalTreatmentPlanOuterClass {
               zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam.Builder.class);
     }
 
-    public static final int OBJECTNAME_FIELD_NUMBER = 1;
+    public static final int OBJECT_NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object objectName_ = "";
     /**
-     * <code>string objectName = 1;</code>
+     * <code>string object_name = 1;</code>
      * @return The objectName.
      */
     @java.lang.Override
@@ -1530,7 +1530,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
-     * <code>string objectName = 1;</code>
+     * <code>string object_name = 1;</code>
      * @return The bytes for objectName.
      */
     @java.lang.Override
@@ -1625,7 +1625,7 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (37 * hash) + OBJECT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getObjectName().hashCode();
       hash = (37 * hash) + BODY_FIELD_NUMBER;
       hash = (53 * hash) + getBody().hashCode();
@@ -1910,7 +1910,7 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private java.lang.Object objectName_ = "";
       /**
-       * <code>string objectName = 1;</code>
+       * <code>string object_name = 1;</code>
        * @return The objectName.
        */
       public java.lang.String getObjectName() {
@@ -1926,7 +1926,7 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
-       * <code>string objectName = 1;</code>
+       * <code>string object_name = 1;</code>
        * @return The bytes for objectName.
        */
       public com.google.protobuf.ByteString
@@ -1943,7 +1943,7 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
-       * <code>string objectName = 1;</code>
+       * <code>string object_name = 1;</code>
        * @param value The objectName to set.
        * @return This builder for chaining.
        */
@@ -1956,7 +1956,7 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
-       * <code>string objectName = 1;</code>
+       * <code>string object_name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearObjectName() {
@@ -1966,7 +1966,7 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
-       * <code>string objectName = 1;</code>
+       * <code>string object_name = 1;</code>
        * @param value The bytes for objectName to set.
        * @return This builder for chaining.
        */
@@ -2660,73 +2660,73 @@ public final class ExternalTreatmentPlanOuterClass {
       "t\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\021\n\tpl" +
       "an_code\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004type" +
       "\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\016\n\006status\030\007 \001(\003\022" +
-      "\026\n\016mechanism_code\030\t \001(\t\"4\n\020UploadImagePa" +
-      "ram\022\022\n\nobjectName\030\001 \001(\t\022\014\n\004body\030\002 \001(\014\"\036\n" +
-      "\017UploadImageResp\022\013\n\003url\030\001 \001(\t2\206\013\n\034Extern" +
-      "alTreatmentPlanService\022\245\001\n\027CreateUpdateM" +
-      "assagePlan\022,.apollo.external_treatment_p" +
-      "lan.MassageTreat\032,.apollo.external_treat" +
-      "ment_plan.MassageTreat\".\202\323\344\223\002(\"#/v1/exte" +
-      "rnal_treatment_plan/massage:\001*\022\225\001\n\023Creat" +
-      "eUpdatePotPlan\022(.apollo.external_treatme" +
-      "nt_plan.PotTreat\032(.apollo.external_treat" +
-      "ment_plan.PotTreat\"*\202\323\344\223\002$\"\037/v1/external" +
-      "_treatment_plan/pot:\001*\022\265\001\n\033CreateUpdateM" +
-      "oxibustionPlan\0220.apollo.external_treatme" +
-      "nt_plan.MoxibustionTreat\0320.apollo.extern" +
-      "al_treatment_plan.MoxibustionTreat\"2\202\323\344\223" +
-      "\002,\"\'/v1/external_treatment_plan/moxibust" +
-      "ion:\001*\022\224\001\n\014CreateUpdate\022-.apollo.externa" +
-      "l_treatment_plan.ExternalTreat\032-.apollo." +
-      "external_treatment_plan.ExternalTreat\"&\202" +
-      "\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022\220\001" +
-      "\n\003Get\022..apollo.external_treatment_plan.G" +
-      "etPlanRequest\032/.apollo.external_treatmen" +
-      "t_plan.GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/exte" +
-      "rnal_treatment_plan/{id}\022\243\001\n\tGetByCode\0224" +
-      ".apollo.external_treatment_plan.GetPlanB" +
-      "yCodeRequest\032/.apollo.external_treatment" +
-      "_plan.GetPlanResponse\"/\202\323\344\223\002)\022\'/v1/exter" +
-      "nal_treatment_plan/{plan_code}\022\216\001\n\004List\022" +
-      "/.apollo.external_treatment_plan.ListPla" +
-      "nRequest\0320.apollo.external_treatment_pla" +
-      "n.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external" +
-      "_treatment_plan\022\201\001\n\nDeletePlan\0221.apollo." +
-      "external_treatment_plan.DeletePlanReques" +
-      "t\032\026.google.protobuf.Empty\"(\202\323\344\223\002\"* /v1/e" +
-      "xternal_treatment_plan/{id}\022\210\001\n\014ChangeSt" +
-      "atus\0223.apollo.external_treatment_plan.Ch" +
-      "angeStatusRequest\032\026.google.protobuf.Empt" +
-      "y\"+\202\323\344\223\002%\032 /v1/external_treatment_plan/{" +
-      "id}:\001*2\311\005\n\"ExternalTreatmentAllocationSe" +
-      "rvice\022\265\001\n\006Create\022;.apollo.external_treat" +
-      "ment_plan.CreatePlanAllocationRequest\032;." +
-      "apollo.external_treatment_plan.CreatePla" +
-      "nAllocationRequest\"1\202\323\344\223\002+\"&/v1/external" +
-      "_treatment_plan_allocation:\001*\022\253\001\n\004List\0227" +
-      ".zeus.external_treatment_plan.ListPlanAl" +
-      "locationRequest\032:.apollo.external_treatm" +
-      "ent_plan.ListPlanAllocationResponse\".\202\323\344" +
-      "\223\002(\022&/v1/external_treatment_plan_allocat" +
-      "ion\022\223\001\n\014ChangeStatus\0223.apollo.external_t" +
-      "reatment_plan.ChangeStatusRequest\032\026.goog" +
-      "le.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_" +
-      "treatment_plan_allocation/{id}:\001*\022\246\001\n\013Up" +
-      "loadImage\022..zeus.external_treatment_plan" +
-      ".UploadImageParam\032-.zeus.external_treatm" +
-      "ent_plan.UploadImageResp\"8\202\323\344\223\0022\"-/v1/ex" +
-      "ternal_treatment_plan_allocation/upload:" +
-      "\001*2\223\002\n ExternalTreatmentExecPlanService\022" +
-      "v\n\013AddExecPlan\0225.apollo.external_treatme" +
-      "nt_plan.ExternalTreatExecPlan\032\026.google.p" +
-      "rotobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1/exec_plan:\001*\022" +
-      "w\n\016RemoveExecPlan\0221.apollo.external_trea" +
-      "tment_plan.DeletePlanRequest\032\026.google.pr" +
-      "otobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/exec_plan/{id}" +
-      "B\177\n\034zeus.external_treatment_planB\037Extern" +
-      "alTreatmentPlanOuterClassZ>gitlab.yzygs." +
-      "com/physician/idl/go/zeus/external_treat" +
-      "ment_planb\006proto3"
+      "\026\n\016mechanism_code\030\t \001(\t\"5\n\020UploadImagePa" +
+      "ram\022\023\n\013object_name\030\001 \001(\t\022\014\n\004body\030\002 \001(\014\"\036" +
+      "\n\017UploadImageResp\022\013\n\003url\030\001 \001(\t2\206\013\n\034Exter" +
+      "nalTreatmentPlanService\022\245\001\n\027CreateUpdate" +
+      "MassagePlan\022,.apollo.external_treatment_" +
+      "plan.MassageTreat\032,.apollo.external_trea" +
+      "tment_plan.MassageTreat\".\202\323\344\223\002(\"#/v1/ext" +
+      "ernal_treatment_plan/massage:\001*\022\225\001\n\023Crea" +
+      "teUpdatePotPlan\022(.apollo.external_treatm" +
+      "ent_plan.PotTreat\032(.apollo.external_trea" +
+      "tment_plan.PotTreat\"*\202\323\344\223\002$\"\037/v1/externa" +
+      "l_treatment_plan/pot:\001*\022\265\001\n\033CreateUpdate" +
+      "MoxibustionPlan\0220.apollo.external_treatm" +
+      "ent_plan.MoxibustionTreat\0320.apollo.exter" +
+      "nal_treatment_plan.MoxibustionTreat\"2\202\323\344" +
+      "\223\002,\"\'/v1/external_treatment_plan/moxibus" +
+      "tion:\001*\022\224\001\n\014CreateUpdate\022-.apollo.extern" +
+      "al_treatment_plan.ExternalTreat\032-.apollo" +
+      ".external_treatment_plan.ExternalTreat\"&" +
+      "\202\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022\220" +
+      "\001\n\003Get\022..apollo.external_treatment_plan." +
+      "GetPlanRequest\032/.apollo.external_treatme" +
+      "nt_plan.GetPlanResponse\"(\202\323\344\223\002\"\022 /v1/ext" +
+      "ernal_treatment_plan/{id}\022\243\001\n\tGetByCode\022" +
+      "4.apollo.external_treatment_plan.GetPlan" +
+      "ByCodeRequest\032/.apollo.external_treatmen" +
+      "t_plan.GetPlanResponse\"/\202\323\344\223\002)\022\'/v1/exte" +
+      "rnal_treatment_plan/{plan_code}\022\216\001\n\004List" +
+      "\022/.apollo.external_treatment_plan.ListPl" +
+      "anRequest\0320.apollo.external_treatment_pl" +
+      "an.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/externa" +
+      "l_treatment_plan\022\201\001\n\nDeletePlan\0221.apollo" +
+      ".external_treatment_plan.DeletePlanReque" +
+      "st\032\026.google.protobuf.Empty\"(\202\323\344\223\002\"* /v1/" +
+      "external_treatment_plan/{id}\022\210\001\n\014ChangeS" +
+      "tatus\0223.apollo.external_treatment_plan.C" +
+      "hangeStatusRequest\032\026.google.protobuf.Emp" +
+      "ty\"+\202\323\344\223\002%\032 /v1/external_treatment_plan/" +
+      "{id}:\001*2\311\005\n\"ExternalTreatmentAllocationS" +
+      "ervice\022\265\001\n\006Create\022;.apollo.external_trea" +
+      "tment_plan.CreatePlanAllocationRequest\032;" +
+      ".apollo.external_treatment_plan.CreatePl" +
+      "anAllocationRequest\"1\202\323\344\223\002+\"&/v1/externa" +
+      "l_treatment_plan_allocation:\001*\022\253\001\n\004List\022" +
+      "7.zeus.external_treatment_plan.ListPlanA" +
+      "llocationRequest\032:.apollo.external_treat" +
+      "ment_plan.ListPlanAllocationResponse\".\202\323" +
+      "\344\223\002(\022&/v1/external_treatment_plan_alloca" +
+      "tion\022\223\001\n\014ChangeStatus\0223.apollo.external_" +
+      "treatment_plan.ChangeStatusRequest\032\026.goo" +
+      "gle.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/external" +
+      "_treatment_plan_allocation/{id}:\001*\022\246\001\n\013U" +
+      "ploadImage\022..zeus.external_treatment_pla" +
+      "n.UploadImageParam\032-.zeus.external_treat" +
+      "ment_plan.UploadImageResp\"8\202\323\344\223\0022\"-/v1/e" +
+      "xternal_treatment_plan_allocation/upload" +
+      ":\001*2\223\002\n ExternalTreatmentExecPlanService" +
+      "\022v\n\013AddExecPlan\0225.apollo.external_treatm" +
+      "ent_plan.ExternalTreatExecPlan\032\026.google." +
+      "protobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1/exec_plan:\001*" +
+      "\022w\n\016RemoveExecPlan\0221.apollo.external_tre" +
+      "atment_plan.DeletePlanRequest\032\026.google.p" +
+      "rotobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/exec_plan/{id" +
+      "}B\177\n\034zeus.external_treatment_planB\037Exter" +
+      "nalTreatmentPlanOuterClassZ>gitlab.yzygs" +
+      ".com/physician/idl/go/zeus/external_trea" +
+      "tment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
