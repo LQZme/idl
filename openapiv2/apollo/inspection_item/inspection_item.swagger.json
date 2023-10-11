@@ -15,7 +15,126 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/inspection_item": {
+      "get": {
+        "summary": "获取列表",
+        "operationId": "InspectionItemService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/inspection_itemListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "InspectionItemService"
+        ]
+      },
+      "post": {
+        "summary": "创建",
+        "operationId": "InspectionItemService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/inspection_itemInspectionItem"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/inspection_itemInspectionItem"
+            }
+          }
+        ],
+        "tags": [
+          "InspectionItemService"
+        ]
+      },
+      "put": {
+        "summary": "更新",
+        "operationId": "InspectionItemService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/inspection_itemInspectionItem"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/inspection_itemInspectionItem"
+            }
+          }
+        ],
+        "tags": [
+          "InspectionItemService"
+        ]
+      }
+    },
+    "/v1/inspection_item/{id}": {
+      "delete": {
+        "summary": "删除",
+        "operationId": "InspectionItemService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "InspectionItemService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "inspection_itemInspectionItem": {
       "type": "object",

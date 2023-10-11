@@ -3165,32 +3165,37 @@ public final class TherapeuticMethodOuterClass {
     java.lang.String[] descriptorData = {
       "\n2apollo/therapeutic_method/therapeutic_" +
       "method.proto\022\031apollo.therapeutic_method\032" +
-      "\033google/protobuf/empty.proto\"\242\001\n\021Therape" +
-      "uticMethod\022\n\n\002id\030\001 \001(\003\022\014\n\004type\030\002 \001(\t\022\014\n\004" +
-      "code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\r\n\005alias\030\005 \001(\t\022" +
-      "\016\n\006status\030\006 \001(\003\022\016\n\006remark\030\007 \001(\t\022\023\n\013creat" +
-      "e_time\030\010 \001(\t\022\023\n\013update_time\030\t \001(\t\"K\n\014Lis" +
-      "tResponse\022;\n\005items\030\001 \003(\0132,.apollo.therap" +
-      "eutic_method.TherapeuticMethod\"\033\n\rDelete" +
-      "Request\022\n\n\002id\030\001 \001(\0032\203\003\n\030TherapeuticMetho" +
-      "dService\022I\n\004List\022\026.google.protobuf.Empty" +
-      "\032\'.apollo.therapeutic_method.ListRespons" +
-      "e\"\000\022f\n\006Create\022,.apollo.therapeutic_metho" +
-      "d.TherapeuticMethod\032,.apollo.therapeutic" +
-      "_method.TherapeuticMethod\"\000\022f\n\006Update\022,." +
-      "apollo.therapeutic_method.TherapeuticMet" +
-      "hod\032,.apollo.therapeutic_method.Therapeu" +
-      "ticMethod\"\000\022L\n\006Delete\022(.apollo.therapeut" +
-      "ic_method.DeleteRequest\032\026.google.protobu" +
-      "f.Empty\"\000Bu\n\031apollo.therapeutic_methodB\033" +
-      "TherapeuticMethodOuterClassZ;gitlab.yzyg" +
-      "s.com/physician/idl/go/apollo/therapeuti" +
-      "c_methodb\006proto3"
+      "\033google/protobuf/empty.proto\032\034google/api" +
+      "/annotations.proto\"\242\001\n\021TherapeuticMethod" +
+      "\022\n\n\002id\030\001 \001(\003\022\014\n\004type\030\002 \001(\t\022\014\n\004code\030\003 \001(\t" +
+      "\022\014\n\004name\030\004 \001(\t\022\r\n\005alias\030\005 \001(\t\022\016\n\006status\030" +
+      "\006 \001(\003\022\016\n\006remark\030\007 \001(\t\022\023\n\013create_time\030\010 \001" +
+      "(\t\022\023\n\013update_time\030\t \001(\t\"K\n\014ListResponse\022" +
+      ";\n\005items\030\001 \003(\0132,.apollo.therapeutic_meth" +
+      "od.TherapeuticMethod\"\033\n\rDeleteRequest\022\n\n" +
+      "\002id\030\001 \001(\0032\210\004\n\030TherapeuticMethodService\022g" +
+      "\n\004List\022\026.google.protobuf.Empty\032\'.apollo." +
+      "therapeutic_method.ListResponse\"\036\202\323\344\223\002\030\022" +
+      "\026/v1/therapeutic_method\022\207\001\n\006Create\022,.apo" +
+      "llo.therapeutic_method.TherapeuticMethod" +
+      "\032,.apollo.therapeutic_method.Therapeutic" +
+      "Method\"!\202\323\344\223\002\033\"\026/v1/therapeutic_method:\001" +
+      "*\022\207\001\n\006Update\022,.apollo.therapeutic_method" +
+      ".TherapeuticMethod\032,.apollo.therapeutic_" +
+      "method.TherapeuticMethod\"!\202\323\344\223\002\033\032\026/v1/th" +
+      "erapeutic_method:\001*\022o\n\006Delete\022(.apollo.t" +
+      "herapeutic_method.DeleteRequest\032\026.google" +
+      ".protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/therapeutic" +
+      "_method/{id}Bu\n\031apollo.therapeutic_metho" +
+      "dB\033TherapeuticMethodOuterClassZ;gitlab.y" +
+      "zygs.com/physician/idl/go/apollo/therape" +
+      "utic_methodb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_therapeutic_method_TherapeuticMethod_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -3210,7 +3215,13 @@ public final class TherapeuticMethodOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_therapeutic_method_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

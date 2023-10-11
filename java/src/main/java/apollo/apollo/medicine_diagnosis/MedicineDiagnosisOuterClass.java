@@ -4037,35 +4037,41 @@ public final class MedicineDiagnosisOuterClass {
     java.lang.String[] descriptorData = {
       "\n2apollo/medicine_diagnosis/medicine_dia" +
       "gnosis.proto\022\031apollo.medicine_diagnosis\032" +
-      "\033google/protobuf/empty.proto\"\203\002\n\021Medicin" +
-      "eDiagnosis\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\026\n\016" +
-      "shorthand_code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\026\n\016cl" +
-      "assification\030\005 \001(\003\022\014\n\004type\030\006 \001(\003\022\036\n\026medi" +
-      "cal_insurance_code\030\007 \001(\t\022\036\n\026medical_insu" +
-      "rance_name\030\010 \001(\t\022\016\n\006status\030\t \001(\003\022\016\n\006rema" +
-      "rk\030\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_" +
-      "time\030\014 \001(\t\"\033\n\013ListRequest\022\014\n\004type\030\001 \001(\003\"" +
-      "K\n\014ListResponse\022;\n\005items\030\001 \003(\0132,.apollo." +
-      "medicine_diagnosis.MedicineDiagnosis\"\033\n\r" +
-      "DeleteRequest\022\n\n\002id\030\001 \001(\0032\203\003\n\030MedicineDi" +
-      "agnosisService\022I\n\004List\022\026.google.protobuf" +
-      ".Empty\032\'.apollo.medicine_diagnosis.ListR" +
-      "esponse\"\000\022f\n\006Create\022,.apollo.medicine_di" +
-      "agnosis.MedicineDiagnosis\032,.apollo.medic" +
-      "ine_diagnosis.MedicineDiagnosis\"\000\022f\n\006Upd" +
-      "ate\022,.apollo.medicine_diagnosis.Medicine" +
-      "Diagnosis\032,.apollo.medicine_diagnosis.Me" +
-      "dicineDiagnosis\"\000\022L\n\006Delete\022(.apollo.med" +
-      "icine_diagnosis.DeleteRequest\032\026.google.p" +
-      "rotobuf.Empty\"\000Bu\n\031apollo.medicine_diagn" +
-      "osisB\033MedicineDiagnosisOuterClassZ;gitla" +
-      "b.yzygs.com/physician/idl/go/apollo/medi" +
-      "cine_diagnosisb\006proto3"
+      "\033google/protobuf/empty.proto\032\034google/api" +
+      "/annotations.proto\"\203\002\n\021MedicineDiagnosis" +
+      "\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\026\n\016shorthand_" +
+      "code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\026\n\016classificati" +
+      "on\030\005 \001(\003\022\014\n\004type\030\006 \001(\003\022\036\n\026medical_insura" +
+      "nce_code\030\007 \001(\t\022\036\n\026medical_insurance_name" +
+      "\030\010 \001(\t\022\016\n\006status\030\t \001(\003\022\016\n\006remark\030\n \001(\t\022\023" +
+      "\n\013create_time\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t" +
+      "\"\033\n\013ListRequest\022\014\n\004type\030\001 \001(\003\"K\n\014ListRes" +
+      "ponse\022;\n\005items\030\001 \003(\0132,.apollo.medicine_d" +
+      "iagnosis.MedicineDiagnosis\"\033\n\rDeleteRequ" +
+      "est\022\n\n\002id\030\001 \001(\0032\230\004\n\030MedicineDiagnosisSer" +
+      "vice\022w\n\004List\022&.apollo.medicine_diagnosis" +
+      ".ListRequest\032\'.apollo.medicine_diagnosis" +
+      ".ListResponse\"\036\202\323\344\223\002\030\022\026/v1/medicine_diag" +
+      "nosis\022\207\001\n\006Create\022,.apollo.medicine_diagn" +
+      "osis.MedicineDiagnosis\032,.apollo.medicine" +
+      "_diagnosis.MedicineDiagnosis\"!\202\323\344\223\002\033\"\026/v" +
+      "1/medicine_diagnosis:\001*\022\207\001\n\006Update\022,.apo" +
+      "llo.medicine_diagnosis.MedicineDiagnosis" +
+      "\032,.apollo.medicine_diagnosis.MedicineDia" +
+      "gnosis\"!\202\323\344\223\002\033\032\026/v1/medicine_diagnosis:\001" +
+      "*\022o\n\006Delete\022(.apollo.medicine_diagnosis." +
+      "DeleteRequest\032\026.google.protobuf.Empty\"#\202" +
+      "\323\344\223\002\035*\033/v1/medicine_diagnosis/{id}Bu\n\031ap" +
+      "ollo.medicine_diagnosisB\033MedicineDiagnos" +
+      "isOuterClassZ;gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/medicine_diagnosisb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_medicine_diagnosis_MedicineDiagnosis_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -4091,7 +4097,13 @@ public final class MedicineDiagnosisOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medicine_diagnosis_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

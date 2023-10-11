@@ -602,8 +602,6 @@ func (m *DeleteRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
-
 	if len(errors) > 0 {
 		return DeleteRequestMultiError(errors)
 	}

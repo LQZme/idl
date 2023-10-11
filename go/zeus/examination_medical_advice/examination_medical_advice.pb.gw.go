@@ -66,25 +66,19 @@ func local_request_ExaminationMedicalAdviceService_CreateUpdate_0(ctx context.Co
 
 }
 
+var (
+	filter_ExaminationMedicalAdviceService_Delete_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_ExaminationMedicalAdviceService_Delete_0(ctx context.Context, marshaler runtime.Marshaler, client ExaminationMedicalAdviceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq examination_medical_advice.DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExaminationMedicalAdviceService_Delete_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := client.Delete(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -96,21 +90,11 @@ func local_request_ExaminationMedicalAdviceService_Delete_0(ctx context.Context,
 	var protoReq examination_medical_advice.DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExaminationMedicalAdviceService_Delete_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
 	msg, err := server.Delete(ctx, &protoReq)
@@ -157,7 +141,7 @@ func RegisterExaminationMedicalAdviceServiceHandlerServer(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/Delete", runtime.WithHTTPPathPattern("/v1/examination_medical_advice/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/Delete", runtime.WithHTTPPathPattern("/v1/examination_medical_advice"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -243,7 +227,7 @@ func RegisterExaminationMedicalAdviceServiceHandlerClient(ctx context.Context, m
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/Delete", runtime.WithHTTPPathPattern("/v1/examination_medical_advice/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/Delete", runtime.WithHTTPPathPattern("/v1/examination_medical_advice"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -265,7 +249,7 @@ func RegisterExaminationMedicalAdviceServiceHandlerClient(ctx context.Context, m
 var (
 	pattern_ExaminationMedicalAdviceService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "examination_medical_advice"}, ""))
 
-	pattern_ExaminationMedicalAdviceService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "examination_medical_advice", "id"}, ""))
+	pattern_ExaminationMedicalAdviceService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "examination_medical_advice"}, ""))
 )
 
 var (

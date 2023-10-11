@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicineDiagnosisServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *MedicineDiagnosis, opts ...grpc.CallOption) (*MedicineDiagnosis, error)
 	// 更新
@@ -41,7 +41,7 @@ func NewMedicineDiagnosisServiceClient(cc grpc.ClientConnInterface) MedicineDiag
 	return &medicineDiagnosisServiceClient{cc}
 }
 
-func (c *medicineDiagnosisServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
+func (c *medicineDiagnosisServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.medicine_diagnosis.MedicineDiagnosisService/List", in, out, opts...)
 	if err != nil {
@@ -82,7 +82,7 @@ func (c *medicineDiagnosisServiceClient) Delete(ctx context.Context, in *DeleteR
 // for forward compatibility
 type MedicineDiagnosisServiceServer interface {
 	// 获取列表
-	List(context.Context, *emptypb.Empty) (*ListResponse, error)
+	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *MedicineDiagnosis) (*MedicineDiagnosis, error)
 	// 更新
@@ -96,7 +96,7 @@ type MedicineDiagnosisServiceServer interface {
 type UnimplementedMedicineDiagnosisServiceServer struct {
 }
 
-func (UnimplementedMedicineDiagnosisServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
+func (UnimplementedMedicineDiagnosisServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedMedicineDiagnosisServiceServer) Create(context.Context, *MedicineDiagnosis) (*MedicineDiagnosis, error) {
@@ -123,7 +123,7 @@ func RegisterMedicineDiagnosisServiceServer(s grpc.ServiceRegistrar, srv Medicin
 }
 
 func _MedicineDiagnosisService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+	in := new(ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -135,7 +135,7 @@ func _MedicineDiagnosisService_List_Handler(srv interface{}, ctx context.Context
 		FullMethod: "/apollo.medicine_diagnosis.MedicineDiagnosisService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicineDiagnosisServiceServer).List(ctx, req.(*emptypb.Empty))
+		return srv.(MedicineDiagnosisServiceServer).List(ctx, req.(*ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

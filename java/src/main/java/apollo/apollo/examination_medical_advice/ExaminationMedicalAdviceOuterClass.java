@@ -5707,10 +5707,21 @@ public final class ExaminationMedicalAdviceOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
+     * <code>repeated int64 ids = 1;</code>
+     * @return A list containing the ids.
      */
-    long getId();
+    java.util.List<java.lang.Long> getIdsList();
+    /**
+     * <code>repeated int64 ids = 1;</code>
+     * @return The count of ids.
+     */
+    int getIdsCount();
+    /**
+     * <code>repeated int64 ids = 1;</code>
+     * @param index The index of the element to return.
+     * @return The ids at the given index.
+     */
+    long getIds(int index);
   }
   /**
    * Protobuf type {@code apollo.examination_medical_advice.DeleteRequest}
@@ -5725,6 +5736,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       super(builder);
     }
     private DeleteRequest() {
+      ids_ = emptyLongList();
     }
 
     @java.lang.Override
@@ -5747,16 +5759,34 @@ public final class ExaminationMedicalAdviceOuterClass {
               apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest.class, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest.Builder.class);
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
+    public static final int IDS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.LongList ids_;
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
+     * <code>repeated int64 ids = 1;</code>
+     * @return A list containing the ids.
      */
     @java.lang.Override
-    public long getId() {
-      return id_;
+    public java.util.List<java.lang.Long>
+        getIdsList() {
+      return ids_;
     }
+    /**
+     * <code>repeated int64 ids = 1;</code>
+     * @return The count of ids.
+     */
+    public int getIdsCount() {
+      return ids_.size();
+    }
+    /**
+     * <code>repeated int64 ids = 1;</code>
+     * @param index The index of the element to return.
+     * @return The ids at the given index.
+     */
+    public long getIds(int index) {
+      return ids_.getLong(index);
+    }
+    private int idsMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -5772,8 +5802,13 @@ public final class ExaminationMedicalAdviceOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
+      getSerializedSize();
+      if (getIdsList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(idsMemoizedSerializedSize);
+      }
+      for (int i = 0; i < ids_.size(); i++) {
+        output.writeInt64NoTag(ids_.getLong(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -5784,9 +5819,19 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < ids_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt64SizeNoTag(ids_.getLong(i));
+        }
+        size += dataSize;
+        if (!getIdsList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        idsMemoizedSerializedSize = dataSize;
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5803,8 +5848,8 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest other = (apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest) obj;
 
-      if (getId()
-          != other.getId()) return false;
+      if (!getIdsList()
+          .equals(other.getIdsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5816,9 +5861,10 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
+      if (getIdsCount() > 0) {
+        hash = (37 * hash) + IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getIdsList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5950,7 +5996,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
+        ids_ = emptyLongList();
         return this;
       }
 
@@ -5977,16 +6023,22 @@ public final class ExaminationMedicalAdviceOuterClass {
       @java.lang.Override
       public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest buildPartial() {
         apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest result = new apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest result) {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          ids_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.ids_ = ids_;
+      }
+
       private void buildPartial0(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
       }
 
       @java.lang.Override
@@ -6033,8 +6085,15 @@ public final class ExaminationMedicalAdviceOuterClass {
 
       public Builder mergeFrom(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest other) {
         if (other == apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
+        if (!other.ids_.isEmpty()) {
+          if (ids_.isEmpty()) {
+            ids_ = other.ids_;
+            bitField0_ = (bitField0_ & ~0x00000001);
+          } else {
+            ensureIdsIsMutable();
+            ids_.addAll(other.ids_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -6063,10 +6122,21 @@ public final class ExaminationMedicalAdviceOuterClass {
                 done = true;
                 break;
               case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
+                long v = input.readInt64();
+                ensureIdsIsMutable();
+                ids_.addLong(v);
                 break;
               } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureIdsIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  ids_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6084,34 +6154,83 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       private int bitField0_;
 
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
+      private com.google.protobuf.Internal.LongList ids_ = emptyLongList();
+      private void ensureIdsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          ids_ = mutableCopy(ids_);
+          bitField0_ |= 0x00000001;
+        }
       }
       /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
+       * <code>repeated int64 ids = 1;</code>
+       * @return A list containing the ids.
+       */
+      public java.util.List<java.lang.Long>
+          getIdsList() {
+        return ((bitField0_ & 0x00000001) != 0) ?
+                 java.util.Collections.unmodifiableList(ids_) : ids_;
+      }
+      /**
+       * <code>repeated int64 ids = 1;</code>
+       * @return The count of ids.
+       */
+      public int getIdsCount() {
+        return ids_.size();
+      }
+      /**
+       * <code>repeated int64 ids = 1;</code>
+       * @param index The index of the element to return.
+       * @return The ids at the given index.
+       */
+      public long getIds(int index) {
+        return ids_.getLong(index);
+      }
+      /**
+       * <code>repeated int64 ids = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The ids to set.
        * @return This builder for chaining.
        */
-      public Builder setId(long value) {
+      public Builder setIds(
+          int index, long value) {
 
-        id_ = value;
-        bitField0_ |= 0x00000001;
+        ensureIdsIsMutable();
+        ids_.setLong(index, value);
         onChanged();
         return this;
       }
       /**
-       * <code>int64 id = 1;</code>
+       * <code>repeated int64 ids = 1;</code>
+       * @param value The ids to add.
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder addIds(long value) {
+
+        ensureIdsIsMutable();
+        ids_.addLong(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 ids = 1;</code>
+       * @param values The ids to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllIds(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, ids_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 ids = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIds() {
+        ids_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
         onChanged();
         return this;
       }
@@ -6736,21 +6855,21 @@ public final class ExaminationMedicalAdviceOuterClass {
       "\007creator\030\020 \001(\t\"n\n\013GetResponse\022J\n\005items\030\001" +
       " \003(\0132;.apollo.examination_medical_advice" +
       ".ExaminationMedicalAdvice\022\023\n\013update_time" +
-      "\030\002 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nG" +
-      "etRequest\022\031\n\021medical_record_id\030\001 \001(\0032\343\002\n" +
-      "\037ExaminationMedicalAdviceService\022\201\001\n\014Cre" +
-      "ateUpdate\0226.apollo.examination_medical_a" +
-      "dvice.CreateUpdateRequest\0327.apollo.exami" +
-      "nation_medical_advice.CreateUpdateRespon" +
-      "se\"\000\022T\n\006Delete\0220.apollo.examination_medi" +
-      "cal_advice.DeleteRequest\032\026.google.protob" +
-      "uf.Empty\"\000\022f\n\003Get\022-.apollo.examination_m" +
-      "edical_advice.GetRequest\032..apollo.examin" +
-      "ation_medical_advice.GetResponse\"\000B\214\001\n!a" +
-      "pollo.examination_medical_adviceB\"Examin" +
-      "ationMedicalAdviceOuterClassZCgitlab.yzy" +
-      "gs.com/physician/idl/go/apollo/examinati" +
-      "on_medical_adviceb\006proto3"
+      "\030\002 \001(\t\"\034\n\rDeleteRequest\022\013\n\003ids\030\001 \003(\003\"\'\n\n" +
+      "GetRequest\022\031\n\021medical_record_id\030\001 \001(\0032\343\002" +
+      "\n\037ExaminationMedicalAdviceService\022\201\001\n\014Cr" +
+      "eateUpdate\0226.apollo.examination_medical_" +
+      "advice.CreateUpdateRequest\0327.apollo.exam" +
+      "ination_medical_advice.CreateUpdateRespo" +
+      "nse\"\000\022T\n\006Delete\0220.apollo.examination_med" +
+      "ical_advice.DeleteRequest\032\026.google.proto" +
+      "buf.Empty\"\000\022f\n\003Get\022-.apollo.examination_" +
+      "medical_advice.GetRequest\032..apollo.exami" +
+      "nation_medical_advice.GetResponse\"\000B\214\001\n!" +
+      "apollo.examination_medical_adviceB\"Exami" +
+      "nationMedicalAdviceOuterClassZCgitlab.yz" +
+      "ygs.com/physician/idl/go/apollo/examinat" +
+      "ion_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6786,7 +6905,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_DeleteRequest_descriptor,
-        new java.lang.String[] { "Id", });
+        new java.lang.String[] { "Ids", });
     internal_static_apollo_examination_medical_advice_GetRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_examination_medical_advice_GetRequest_fieldAccessorTable = new
