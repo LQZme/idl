@@ -5,54 +5,157 @@ package zeus.patient;
 option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/patient";
 option java_package = "zeus.patient";
 option java_outer_classname = "PatientOuterClass";
-import "google/protobuf/empty.proto";
-import "data/TMedicalRecordOutpatient.proto";
+
+import "data/TMedicalRecordOutpatientChinesePrescription.proto";
+import "data/TMedicalRecordInspect.proto";
 import "google/api/annotations.proto";
 
 service PatientService {
   // 获取患者列表
-  rpc List(ListParam) returns(ListResp) {
+  rpc PatientList(PatientListRequest) returns(PatientListResponse) {
     option (google.api.http) = {
       get: "/v1/patient/list"
     };
   };
 
   // 获取患者门诊病历列表
-  rpc OutpatientList(OutpatientParam) returns(data.medical.ListMedicalRecordOutpatientResponse) {
+  rpc OutpatientMedicalRecordList(OutpatientMedicalRecordListRequest) returns(OutpatientMedicalRecordListResponse) {
     option (google.api.http) = {
-      get: "/v1/outpatient/list"
+      get: "/v1/outpatient/medical_record/{patient_id}"
+    };
+  };
+  // 获取患者门诊病历详情
+  rpc OutpatientMedicalRecordInfo(OutpatientMedicalRecordInfoRequest) returns(OutpatientMedicalRecord) {
+    option (google.api.http) = {
+      get: "/v1/outpatient/medical_record/{patient_id}/{medical_record_id}"
     };
   };
 }
 
-message ListParam {
-  string patient_id = 1;
+message PatientListRequest {
+  string patient_id = 1;//患者id
   string id_card =2; //身份证号
-  string name = 3;
+  string name = 3;//患者名字
   int64 page = 4;
   int64 page_size = 5;
 }
 
-message ListResp {
-  repeated patient item =1;
+message PatientListResponse {
+  repeated patient items =1;
   int64 total = 2;
 }
 
 message patient {
-  string patient_id = 1;
-  string name = 2;
-  string sex = 3;
-  int64 age = 4;
-  string birthday = 5;
+  string patient_id = 1;//患者id
+  string name = 2;//患者名字
+  string sex = 3;//患者性别
+  int64 age = 4;//患者年龄
+  string birthday = 5;//患者出生日期 年月日
   string health_card = 6; //医保卡号
   string id_card =7; //身份证号
-  string phone = 8;
-  string employment = 9; //职业
-  string Permanent_residence =10; //常住地
+  string phone = 8;//患者手机号
+  string employment = 9; //患者职业编码
+  string Permanent_residence = 10; //常住地
 }
 
-message OutpatientParam {
-  int64 patient_id = 1;
-  int64 page = 4;
-  int64 page_size = 5;
+message OutpatientMedicalRecordListRequest {
+  string patient_id = 1;//患者id
+  int64 page = 2;
+  int64 page_size = 3;
+}
+
+message OutpatientMedicalRecordListResponse {
+  repeated OutpatientMedicalRecord items =1;
+  int64 total = 2;
+}
+
+message OutpatientMedicalRecordInfoRequest{
+  string patient_id = 1;//患者id
+  string medical_record_id = 2;//病历id
+}
+
+message OutpatientMedicalRecord{
+  string medical_record_id = 1;//病历id
+  string patient_id = 2;//患者id
+  string outpatient_id = 3;//门诊id
+  string name = 4;//患者姓名
+  string age = 5;//患者年龄
+  string sex = 6;//患者性别 0 未知的性别 1男性 2女性 3未说明的性别
+  string birthday = 7;//患者生日
+  string visiting_institution_name = 8;//就诊机构
+  string visiting_institution_code = 9;//就诊机构编码
+  string visiting_department_name = 10;//就诊科室
+  string visiting_department_code = 11;//就诊科室编码
+  string visiting_doctor_name = 12;//接诊医生
+  string visiting_doctor_code = 13;//接诊医生编码
+  string visiting_time = 14;//就诊时间
+  string chief_complaint = 15;//主诉
+  string present_illness_history = 16;//现病史
+  string past_history = 17;//既往史
+  string physical_examination = 18;//体格检查
+  string auxiliary_examination = 19;//辅助检查
+  string four_diagnosis = 20;//中医四诊
+  string chinese_diagnosis = 21;//中医诊断
+  string syndrome_type = 22;//证型
+  string treatment = 23;//治法
+  string western_diagnosis = 24;//西医诊断
+  string outpatientNo = 25;//门诊流水号
+  repeated ChinesePrescription chinese_prescriptions = 26;//中药处方
+  repeated data.medical.TMedicalRecordInspect inspects = 27;//检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
+}
+
+message ChinesePrescription{
+  //门诊流水号
+  string outpatientNo = 1;
+  //医疗机构组织机构代码WS218-2002
+  string medical_organization_code = 2;
+  //门急诊号
+  string outpatient_number = 3;
+  //处方编号
+  string prescription_number = 4;
+  //处方类别代码 1 中药饮片处方 2 中成药处方
+  string prescription_type = 5;
+  //处方开立日期
+  string prescription_create_date = 6;
+  //处方有效天数
+  int32 prescription_days = 7;
+  //处方开立科室名称
+  string prescription_department_name = 8;
+  //处方开立科室id
+  int32 prescription_department_id = 9;
+  //患者姓名
+  string patient_name = 10;
+  //患者id
+  string patient_id = 11;
+  //性别代码 GB/T2261.1
+  string sex = 12;
+  //年龄(岁)
+  string age_year = 13;
+  //中医病名代码GB/T15657
+  string tmcDisease_code = 16;
+  //中医症候代码GB/T15657
+  string tmcSymptoms_code = 17;
+  //中药饮片剂数
+  string tmc_decoction_count = 27;
+  //中药饮片煎煮法
+  string tmc_decoction_method = 28;
+  //中药用药方法
+  string tmc_use_method = 29;
+  //治则治法GB/T16751.3
+  string method = 30;
+  //处方开立医师签名
+  string prescription_drugs_doctor = 31;
+  //处方审核药剂师签名
+  string prescription_examine_doctor = 32;
+  //处方调配药剂师签名
+  string prescription_formula_doctor = 33;
+  //处方核对药剂师签名
+  string prescription_check_doctor = 34;
+  //处方发药药剂师签名
+  string prescription_grant_doctor = 35;
+  //处方备注信息
+  string prescription_note = 36;
+
+  //处方药品详情
+  repeated data.medical.TMedicalRecordOutpatientChinesePrescription items = 37;
 }

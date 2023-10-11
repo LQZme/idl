@@ -19,24 +19,24 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     java.lang.String getBucketName();
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     com.google.protobuf.ByteString
         getBucketNameBytes();
 
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The objectName.
      */
     java.lang.String getObjectName();
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The bytes for objectName.
      */
     com.google.protobuf.ByteString
@@ -89,11 +89,11 @@ public final class StorageClass {
               storage.StorageClass.SignObjectRequest.class, storage.StorageClass.SignObjectRequest.Builder.class);
     }
 
-    public static final int BUCKETNAME_FIELD_NUMBER = 1;
+    public static final int BUCKET_NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bucketName_ = "";
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     @java.lang.Override
@@ -110,7 +110,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     @java.lang.Override
@@ -128,11 +128,11 @@ public final class StorageClass {
       }
     }
 
-    public static final int OBJECTNAME_FIELD_NUMBER = 2;
+    public static final int OBJECT_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object objectName_ = "";
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The objectName.
      */
     @java.lang.Override
@@ -149,7 +149,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The bytes for objectName.
      */
     @java.lang.Override
@@ -256,9 +256,9 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (37 * hash) + BUCKET_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getBucketName().hashCode();
-      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (37 * hash) + OBJECT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getObjectName().hashCode();
       hash = (37 * hash) + EXPIRESECONDS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -558,7 +558,7 @@ public final class StorageClass {
 
       private java.lang.Object bucketName_ = "";
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bucketName.
        */
       public java.lang.String getBucketName() {
@@ -574,7 +574,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bytes for bucketName.
        */
       public com.google.protobuf.ByteString
@@ -591,7 +591,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bucketName to set.
        * @return This builder for chaining.
        */
@@ -604,7 +604,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearBucketName() {
@@ -614,7 +614,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bytes for bucketName to set.
        * @return This builder for chaining.
        */
@@ -630,7 +630,7 @@ public final class StorageClass {
 
       private java.lang.Object objectName_ = "";
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return The objectName.
        */
       public java.lang.String getObjectName() {
@@ -646,7 +646,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return The bytes for objectName.
        */
       public com.google.protobuf.ByteString
@@ -663,7 +663,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @param value The objectName to set.
        * @return This builder for chaining.
        */
@@ -676,7 +676,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearObjectName() {
@@ -686,7 +686,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @param value The bytes for objectName to set.
        * @return This builder for chaining.
        */
@@ -1364,24 +1364,24 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     java.lang.String getBucketName();
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     com.google.protobuf.ByteString
         getBucketNameBytes();
 
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The objectName.
      */
     java.lang.String getObjectName();
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The bytes for objectName.
      */
     com.google.protobuf.ByteString
@@ -1422,7 +1422,7 @@ public final class StorageClass {
      *生成的访问链接签名有效时间/秒
      * </pre>
      *
-     * <code>int64 expireSeconds = 6;</code>
+     * <code>int64 expire_seconds = 6;</code>
      * @return The expireSeconds.
      */
     long getExpireSeconds();
@@ -1467,11 +1467,11 @@ public final class StorageClass {
               storage.StorageClass.PutObjectRequest.class, storage.StorageClass.PutObjectRequest.Builder.class);
     }
 
-    public static final int BUCKETNAME_FIELD_NUMBER = 1;
+    public static final int BUCKET_NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bucketName_ = "";
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     @java.lang.Override
@@ -1488,7 +1488,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     @java.lang.Override
@@ -1506,11 +1506,11 @@ public final class StorageClass {
       }
     }
 
-    public static final int OBJECTNAME_FIELD_NUMBER = 2;
+    public static final int OBJECT_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object objectName_ = "";
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The objectName.
      */
     @java.lang.Override
@@ -1527,7 +1527,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The bytes for objectName.
      */
     @java.lang.Override
@@ -1634,14 +1634,14 @@ public final class StorageClass {
       }
     }
 
-    public static final int EXPIRESECONDS_FIELD_NUMBER = 6;
+    public static final int EXPIRE_SECONDS_FIELD_NUMBER = 6;
     private long expireSeconds_ = 0L;
     /**
      * <pre>
      *生成的访问链接签名有效时间/秒
      * </pre>
      *
-     * <code>int64 expireSeconds = 6;</code>
+     * <code>int64 expire_seconds = 6;</code>
      * @return The expireSeconds.
      */
     @java.lang.Override
@@ -1748,9 +1748,9 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (37 * hash) + BUCKET_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getBucketName().hashCode();
-      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (37 * hash) + OBJECT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getObjectName().hashCode();
       hash = (37 * hash) + BODY_FIELD_NUMBER;
       hash = (53 * hash) + getBody().hashCode();
@@ -1758,7 +1758,7 @@ public final class StorageClass {
       hash = (53 * hash) + getContentType().hashCode();
       hash = (37 * hash) + CONTENT_ENCODING_FIELD_NUMBER;
       hash = (53 * hash) + getContentEncoding().hashCode();
-      hash = (37 * hash) + EXPIRESECONDS_FIELD_NUMBER;
+      hash = (37 * hash) + EXPIRE_SECONDS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getExpireSeconds());
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -2096,7 +2096,7 @@ public final class StorageClass {
 
       private java.lang.Object bucketName_ = "";
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bucketName.
        */
       public java.lang.String getBucketName() {
@@ -2112,7 +2112,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bytes for bucketName.
        */
       public com.google.protobuf.ByteString
@@ -2129,7 +2129,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bucketName to set.
        * @return This builder for chaining.
        */
@@ -2142,7 +2142,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearBucketName() {
@@ -2152,7 +2152,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bytes for bucketName to set.
        * @return This builder for chaining.
        */
@@ -2168,7 +2168,7 @@ public final class StorageClass {
 
       private java.lang.Object objectName_ = "";
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return The objectName.
        */
       public java.lang.String getObjectName() {
@@ -2184,7 +2184,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return The bytes for objectName.
        */
       public com.google.protobuf.ByteString
@@ -2201,7 +2201,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @param value The objectName to set.
        * @return This builder for chaining.
        */
@@ -2214,7 +2214,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearObjectName() {
@@ -2224,7 +2224,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @param value The bytes for objectName to set.
        * @return This builder for chaining.
        */
@@ -2420,7 +2420,7 @@ public final class StorageClass {
        *生成的访问链接签名有效时间/秒
        * </pre>
        *
-       * <code>int64 expireSeconds = 6;</code>
+       * <code>int64 expire_seconds = 6;</code>
        * @return The expireSeconds.
        */
       @java.lang.Override
@@ -2432,7 +2432,7 @@ public final class StorageClass {
        *生成的访问链接签名有效时间/秒
        * </pre>
        *
-       * <code>int64 expireSeconds = 6;</code>
+       * <code>int64 expire_seconds = 6;</code>
        * @param value The expireSeconds to set.
        * @return This builder for chaining.
        */
@@ -2448,7 +2448,7 @@ public final class StorageClass {
        *生成的访问链接签名有效时间/秒
        * </pre>
        *
-       * <code>int64 expireSeconds = 6;</code>
+       * <code>int64 expire_seconds = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpireSeconds() {
@@ -3078,24 +3078,24 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     java.lang.String getBucketName();
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     com.google.protobuf.ByteString
         getBucketNameBytes();
 
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The objectName.
      */
     java.lang.String getObjectName();
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The bytes for objectName.
      */
     com.google.protobuf.ByteString
@@ -3138,11 +3138,11 @@ public final class StorageClass {
               storage.StorageClass.GetObjectRequest.class, storage.StorageClass.GetObjectRequest.Builder.class);
     }
 
-    public static final int BUCKETNAME_FIELD_NUMBER = 1;
+    public static final int BUCKET_NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bucketName_ = "";
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     @java.lang.Override
@@ -3159,7 +3159,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     @java.lang.Override
@@ -3177,11 +3177,11 @@ public final class StorageClass {
       }
     }
 
-    public static final int OBJECTNAME_FIELD_NUMBER = 2;
+    public static final int OBJECT_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object objectName_ = "";
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The objectName.
      */
     @java.lang.Override
@@ -3198,7 +3198,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string objectName = 2;</code>
+     * <code>string object_name = 2;</code>
      * @return The bytes for objectName.
      */
     @java.lang.Override
@@ -3281,9 +3281,9 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (37 * hash) + BUCKET_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getBucketName().hashCode();
-      hash = (37 * hash) + OBJECTNAME_FIELD_NUMBER;
+      hash = (37 * hash) + OBJECT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getObjectName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3568,7 +3568,7 @@ public final class StorageClass {
 
       private java.lang.Object bucketName_ = "";
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bucketName.
        */
       public java.lang.String getBucketName() {
@@ -3584,7 +3584,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bytes for bucketName.
        */
       public com.google.protobuf.ByteString
@@ -3601,7 +3601,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bucketName to set.
        * @return This builder for chaining.
        */
@@ -3614,7 +3614,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearBucketName() {
@@ -3624,7 +3624,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bytes for bucketName to set.
        * @return This builder for chaining.
        */
@@ -3640,7 +3640,7 @@ public final class StorageClass {
 
       private java.lang.Object objectName_ = "";
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return The objectName.
        */
       public java.lang.String getObjectName() {
@@ -3656,7 +3656,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return The bytes for objectName.
        */
       public com.google.protobuf.ByteString
@@ -3673,7 +3673,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @param value The objectName to set.
        * @return This builder for chaining.
        */
@@ -3686,7 +3686,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearObjectName() {
@@ -3696,7 +3696,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string objectName = 2;</code>
+       * <code>string object_name = 2;</code>
        * @param value The bytes for objectName to set.
        * @return This builder for chaining.
        */
@@ -4255,12 +4255,12 @@ public final class StorageClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     java.lang.String getBucketName();
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     com.google.protobuf.ByteString
@@ -4321,11 +4321,11 @@ public final class StorageClass {
               storage.StorageClass.ListObjectsRequest.class, storage.StorageClass.ListObjectsRequest.Builder.class);
     }
 
-    public static final int BUCKETNAME_FIELD_NUMBER = 1;
+    public static final int BUCKET_NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bucketName_ = "";
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bucketName.
      */
     @java.lang.Override
@@ -4342,7 +4342,7 @@ public final class StorageClass {
       }
     }
     /**
-     * <code>string bucketName = 1;</code>
+     * <code>string bucket_name = 1;</code>
      * @return The bytes for bucketName.
      */
     @java.lang.Override
@@ -4484,7 +4484,7 @@ public final class StorageClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BUCKETNAME_FIELD_NUMBER;
+      hash = (37 * hash) + BUCKET_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getBucketName().hashCode();
       hash = (37 * hash) + PREFIX_FIELD_NUMBER;
       hash = (53 * hash) + getPrefix().hashCode();
@@ -4786,7 +4786,7 @@ public final class StorageClass {
 
       private java.lang.Object bucketName_ = "";
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bucketName.
        */
       public java.lang.String getBucketName() {
@@ -4802,7 +4802,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return The bytes for bucketName.
        */
       public com.google.protobuf.ByteString
@@ -4819,7 +4819,7 @@ public final class StorageClass {
         }
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bucketName to set.
        * @return This builder for chaining.
        */
@@ -4832,7 +4832,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearBucketName() {
@@ -4842,7 +4842,7 @@ public final class StorageClass {
         return this;
       }
       /**
-       * <code>string bucketName = 1;</code>
+       * <code>string bucket_name = 1;</code>
        * @param value The bytes for bucketName to set.
        * @return This builder for chaining.
        */
@@ -6781,36 +6781,36 @@ public final class StorageClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025storage/storage.proto\022\035storage.assiste" +
-      "d_consultation\"R\n\021SignObjectRequest\022\022\n\nb" +
-      "ucketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\022\025\n\re" +
-      "xpireSeconds\030\003 \001(\003\"!\n\022SignObjectResponse" +
-      "\022\013\n\003url\030\001 \001(\t\"\217\001\n\020PutObjectRequest\022\022\n\nbu" +
-      "cketName\030\001 \001(\t\022\022\n\nobjectName\030\002 \001(\t\022\014\n\004bo" +
-      "dy\030\003 \001(\014\022\024\n\014content_type\030\004 \001(\t\022\030\n\020conten" +
-      "t_encoding\030\005 \001(\t\022\025\n\rexpireSeconds\030\006 \001(\003\"" +
-      " \n\021PutObjectResponse\022\013\n\003url\030\001 \001(\t\":\n\020Get" +
-      "ObjectRequest\022\022\n\nbucketName\030\001 \001(\t\022\022\n\nobj" +
-      "ectName\030\002 \001(\t\"!\n\021GetObjectResponse\022\014\n\004bo" +
-      "dy\030\001 \001(\014\"J\n\022ListObjectsRequest\022\022\n\nbucket" +
-      "Name\030\001 \001(\t\022\016\n\006prefix\030\002 \001(\t\022\020\n\010max_keys\030\003" +
-      " \001(\003\"M\n\023ListObjectsResponse\0226\n\007objects\030\001" +
-      " \003(\0132%.storage.assisted_consultation.Obj" +
-      "ect\"H\n\006Object\022\013\n\003key\030\001 \001(\t\022\014\n\004size\030\002 \001(\003" +
-      "\022\014\n\004etag\030\003 \001(\t\022\025\n\rstorage_class\030\004 \001(\t2\331\003" +
-      "\n\016StorageService\022n\n\tPutObject\022/.storage." +
-      "assisted_consultation.PutObjectRequest\0320" +
-      ".storage.assisted_consultation.PutObject" +
-      "Response\022n\n\tGetObject\022/.storage.assisted" +
-      "_consultation.GetObjectRequest\0320.storage" +
-      ".assisted_consultation.GetObjectResponse" +
-      "\022q\n\nSignObject\0220.storage.assisted_consul" +
-      "tation.SignObjectRequest\0321.storage.assis" +
-      "ted_consultation.SignObjectResponse\022t\n\013L" +
-      "istObjects\0221.storage.assisted_consultati" +
-      "on.ListObjectsRequest\0322.storage.assisted" +
-      "_consultation.ListObjectsResponseBB\n\007sto" +
-      "rageB\014StorageClassZ)gitlab.yzygs.com/phy" +
-      "sician/idl/go/storageb\006proto3"
+      "d_consultation\"T\n\021SignObjectRequest\022\023\n\013b" +
+      "ucket_name\030\001 \001(\t\022\023\n\013object_name\030\002 \001(\t\022\025\n" +
+      "\rexpireSeconds\030\003 \001(\003\"!\n\022SignObjectRespon" +
+      "se\022\013\n\003url\030\001 \001(\t\"\222\001\n\020PutObjectRequest\022\023\n\013" +
+      "bucket_name\030\001 \001(\t\022\023\n\013object_name\030\002 \001(\t\022\014" +
+      "\n\004body\030\003 \001(\014\022\024\n\014content_type\030\004 \001(\t\022\030\n\020co" +
+      "ntent_encoding\030\005 \001(\t\022\026\n\016expire_seconds\030\006" +
+      " \001(\003\" \n\021PutObjectResponse\022\013\n\003url\030\001 \001(\t\"<" +
+      "\n\020GetObjectRequest\022\023\n\013bucket_name\030\001 \001(\t\022" +
+      "\023\n\013object_name\030\002 \001(\t\"!\n\021GetObjectRespons" +
+      "e\022\014\n\004body\030\001 \001(\014\"K\n\022ListObjectsRequest\022\023\n" +
+      "\013bucket_name\030\001 \001(\t\022\016\n\006prefix\030\002 \001(\t\022\020\n\010ma" +
+      "x_keys\030\003 \001(\003\"M\n\023ListObjectsResponse\0226\n\007o" +
+      "bjects\030\001 \003(\0132%.storage.assisted_consulta" +
+      "tion.Object\"H\n\006Object\022\013\n\003key\030\001 \001(\t\022\014\n\004si" +
+      "ze\030\002 \001(\003\022\014\n\004etag\030\003 \001(\t\022\025\n\rstorage_class\030" +
+      "\004 \001(\t2\331\003\n\016StorageService\022n\n\tPutObject\022/." +
+      "storage.assisted_consultation.PutObjectR" +
+      "equest\0320.storage.assisted_consultation.P" +
+      "utObjectResponse\022n\n\tGetObject\022/.storage." +
+      "assisted_consultation.GetObjectRequest\0320" +
+      ".storage.assisted_consultation.GetObject" +
+      "Response\022q\n\nSignObject\0220.storage.assiste" +
+      "d_consultation.SignObjectRequest\0321.stora" +
+      "ge.assisted_consultation.SignObjectRespo" +
+      "nse\022t\n\013ListObjects\0221.storage.assisted_co" +
+      "nsultation.ListObjectsRequest\0322.storage." +
+      "assisted_consultation.ListObjectsRespons" +
+      "eBB\n\007storageB\014StorageClassZ)gitlab.yzygs" +
+      ".com/physician/idl/go/storageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

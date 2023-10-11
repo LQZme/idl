@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on ListParam with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *ListParam) Validate() error {
+// Validate checks the field values on PatientListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PatientListRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListParam with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ListParamMultiError, or nil
-// if none found.
-func (m *ListParam) ValidateAll() error {
+// ValidateAll checks the field values on PatientListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PatientListRequestMultiError, or nil if none found.
+func (m *PatientListRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListParam) validate(all bool) error {
+func (m *PatientListRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -68,18 +68,19 @@ func (m *ListParam) validate(all bool) error {
 	// no validation rules for PageSize
 
 	if len(errors) > 0 {
-		return ListParamMultiError(errors)
+		return PatientListRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListParamMultiError is an error wrapping multiple validation errors returned
-// by ListParam.ValidateAll() if the designated constraints aren't met.
-type ListParamMultiError []error
+// PatientListRequestMultiError is an error wrapping multiple validation errors
+// returned by PatientListRequest.ValidateAll() if the designated constraints
+// aren't met.
+type PatientListRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListParamMultiError) Error() string {
+func (m PatientListRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -88,11 +89,11 @@ func (m ListParamMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListParamMultiError) AllErrors() []error { return m }
+func (m PatientListRequestMultiError) AllErrors() []error { return m }
 
-// ListParamValidationError is the validation error returned by
-// ListParam.Validate if the designated constraints aren't met.
-type ListParamValidationError struct {
+// PatientListRequestValidationError is the validation error returned by
+// PatientListRequest.Validate if the designated constraints aren't met.
+type PatientListRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -100,22 +101,24 @@ type ListParamValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListParamValidationError) Field() string { return e.field }
+func (e PatientListRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListParamValidationError) Reason() string { return e.reason }
+func (e PatientListRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListParamValidationError) Cause() error { return e.cause }
+func (e PatientListRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListParamValidationError) Key() bool { return e.key }
+func (e PatientListRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListParamValidationError) ErrorName() string { return "ListParamValidationError" }
+func (e PatientListRequestValidationError) ErrorName() string {
+	return "PatientListRequestValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e ListParamValidationError) Error() string {
+func (e PatientListRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -127,14 +130,14 @@ func (e ListParamValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListParam.%s: %s%s",
+		"invalid %sPatientListRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListParamValidationError{}
+var _ error = PatientListRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -142,47 +145,47 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListParamValidationError{}
+} = PatientListRequestValidationError{}
 
-// Validate checks the field values on ListResp with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *ListResp) Validate() error {
+// Validate checks the field values on PatientListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PatientListResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListResp with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ListRespMultiError, or nil
-// if none found.
-func (m *ListResp) ValidateAll() error {
+// ValidateAll checks the field values on PatientListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PatientListResponseMultiError, or nil if none found.
+func (m *PatientListResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListResp) validate(all bool) error {
+func (m *PatientListResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	for idx, item := range m.GetItem() {
+	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
 		if all {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ListRespValidationError{
-						field:  fmt.Sprintf("Item[%v]", idx),
+					errors = append(errors, PatientListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, ListRespValidationError{
-						field:  fmt.Sprintf("Item[%v]", idx),
+					errors = append(errors, PatientListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -190,8 +193,8 @@ func (m *ListResp) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return ListRespValidationError{
-					field:  fmt.Sprintf("Item[%v]", idx),
+				return PatientListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -203,18 +206,19 @@ func (m *ListResp) validate(all bool) error {
 	// no validation rules for Total
 
 	if len(errors) > 0 {
-		return ListRespMultiError(errors)
+		return PatientListResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListRespMultiError is an error wrapping multiple validation errors returned
-// by ListResp.ValidateAll() if the designated constraints aren't met.
-type ListRespMultiError []error
+// PatientListResponseMultiError is an error wrapping multiple validation
+// errors returned by PatientListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type PatientListResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListRespMultiError) Error() string {
+func (m PatientListResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -223,11 +227,11 @@ func (m ListRespMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListRespMultiError) AllErrors() []error { return m }
+func (m PatientListResponseMultiError) AllErrors() []error { return m }
 
-// ListRespValidationError is the validation error returned by
-// ListResp.Validate if the designated constraints aren't met.
-type ListRespValidationError struct {
+// PatientListResponseValidationError is the validation error returned by
+// PatientListResponse.Validate if the designated constraints aren't met.
+type PatientListResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -235,22 +239,24 @@ type ListRespValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListRespValidationError) Field() string { return e.field }
+func (e PatientListResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListRespValidationError) Reason() string { return e.reason }
+func (e PatientListResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListRespValidationError) Cause() error { return e.cause }
+func (e PatientListResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListRespValidationError) Key() bool { return e.key }
+func (e PatientListResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListRespValidationError) ErrorName() string { return "ListRespValidationError" }
+func (e PatientListResponseValidationError) ErrorName() string {
+	return "PatientListResponseValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e ListRespValidationError) Error() string {
+func (e PatientListResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -262,14 +268,14 @@ func (e ListRespValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListResp.%s: %s%s",
+		"invalid %sPatientListResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListRespValidationError{}
+var _ error = PatientListResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -277,7 +283,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListRespValidationError{}
+} = PatientListResponseValidationError{}
 
 // Validate checks the field values on Patient with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
@@ -397,22 +403,23 @@ var _ interface {
 	ErrorName() string
 } = PatientValidationError{}
 
-// Validate checks the field values on OutpatientParam with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *OutpatientParam) Validate() error {
+// Validate checks the field values on OutpatientMedicalRecordListRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *OutpatientMedicalRecordListRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on OutpatientParam with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// OutpatientParamMultiError, or nil if none found.
-func (m *OutpatientParam) ValidateAll() error {
+// ValidateAll checks the field values on OutpatientMedicalRecordListRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// OutpatientMedicalRecordListRequestMultiError, or nil if none found.
+func (m *OutpatientMedicalRecordListRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *OutpatientParam) validate(all bool) error {
+func (m *OutpatientMedicalRecordListRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -426,19 +433,20 @@ func (m *OutpatientParam) validate(all bool) error {
 	// no validation rules for PageSize
 
 	if len(errors) > 0 {
-		return OutpatientParamMultiError(errors)
+		return OutpatientMedicalRecordListRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// OutpatientParamMultiError is an error wrapping multiple validation errors
-// returned by OutpatientParam.ValidateAll() if the designated constraints
-// aren't met.
-type OutpatientParamMultiError []error
+// OutpatientMedicalRecordListRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// OutpatientMedicalRecordListRequest.ValidateAll() if the designated
+// constraints aren't met.
+type OutpatientMedicalRecordListRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m OutpatientParamMultiError) Error() string {
+func (m OutpatientMedicalRecordListRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -447,11 +455,12 @@ func (m OutpatientParamMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m OutpatientParamMultiError) AllErrors() []error { return m }
+func (m OutpatientMedicalRecordListRequestMultiError) AllErrors() []error { return m }
 
-// OutpatientParamValidationError is the validation error returned by
-// OutpatientParam.Validate if the designated constraints aren't met.
-type OutpatientParamValidationError struct {
+// OutpatientMedicalRecordListRequestValidationError is the validation error
+// returned by OutpatientMedicalRecordListRequest.Validate if the designated
+// constraints aren't met.
+type OutpatientMedicalRecordListRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -459,22 +468,24 @@ type OutpatientParamValidationError struct {
 }
 
 // Field function returns field value.
-func (e OutpatientParamValidationError) Field() string { return e.field }
+func (e OutpatientMedicalRecordListRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e OutpatientParamValidationError) Reason() string { return e.reason }
+func (e OutpatientMedicalRecordListRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e OutpatientParamValidationError) Cause() error { return e.cause }
+func (e OutpatientMedicalRecordListRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e OutpatientParamValidationError) Key() bool { return e.key }
+func (e OutpatientMedicalRecordListRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e OutpatientParamValidationError) ErrorName() string { return "OutpatientParamValidationError" }
+func (e OutpatientMedicalRecordListRequestValidationError) ErrorName() string {
+	return "OutpatientMedicalRecordListRequestValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e OutpatientParamValidationError) Error() string {
+func (e OutpatientMedicalRecordListRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -486,14 +497,14 @@ func (e OutpatientParamValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sOutpatientParam.%s: %s%s",
+		"invalid %sOutpatientMedicalRecordListRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = OutpatientParamValidationError{}
+var _ error = OutpatientMedicalRecordListRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -501,4 +512,660 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = OutpatientParamValidationError{}
+} = OutpatientMedicalRecordListRequestValidationError{}
+
+// Validate checks the field values on OutpatientMedicalRecordListResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *OutpatientMedicalRecordListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OutpatientMedicalRecordListResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// OutpatientMedicalRecordListResponseMultiError, or nil if none found.
+func (m *OutpatientMedicalRecordListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OutpatientMedicalRecordListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OutpatientMedicalRecordListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OutpatientMedicalRecordListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OutpatientMedicalRecordListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Total
+
+	if len(errors) > 0 {
+		return OutpatientMedicalRecordListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// OutpatientMedicalRecordListResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// OutpatientMedicalRecordListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type OutpatientMedicalRecordListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OutpatientMedicalRecordListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OutpatientMedicalRecordListResponseMultiError) AllErrors() []error { return m }
+
+// OutpatientMedicalRecordListResponseValidationError is the validation error
+// returned by OutpatientMedicalRecordListResponse.Validate if the designated
+// constraints aren't met.
+type OutpatientMedicalRecordListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OutpatientMedicalRecordListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OutpatientMedicalRecordListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OutpatientMedicalRecordListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OutpatientMedicalRecordListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OutpatientMedicalRecordListResponseValidationError) ErrorName() string {
+	return "OutpatientMedicalRecordListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OutpatientMedicalRecordListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOutpatientMedicalRecordListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OutpatientMedicalRecordListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OutpatientMedicalRecordListResponseValidationError{}
+
+// Validate checks the field values on OutpatientMedicalRecordInfoRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *OutpatientMedicalRecordInfoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OutpatientMedicalRecordInfoRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// OutpatientMedicalRecordInfoRequestMultiError, or nil if none found.
+func (m *OutpatientMedicalRecordInfoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OutpatientMedicalRecordInfoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	// no validation rules for MedicalRecordId
+
+	if len(errors) > 0 {
+		return OutpatientMedicalRecordInfoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// OutpatientMedicalRecordInfoRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// OutpatientMedicalRecordInfoRequest.ValidateAll() if the designated
+// constraints aren't met.
+type OutpatientMedicalRecordInfoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OutpatientMedicalRecordInfoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OutpatientMedicalRecordInfoRequestMultiError) AllErrors() []error { return m }
+
+// OutpatientMedicalRecordInfoRequestValidationError is the validation error
+// returned by OutpatientMedicalRecordInfoRequest.Validate if the designated
+// constraints aren't met.
+type OutpatientMedicalRecordInfoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OutpatientMedicalRecordInfoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OutpatientMedicalRecordInfoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OutpatientMedicalRecordInfoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OutpatientMedicalRecordInfoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OutpatientMedicalRecordInfoRequestValidationError) ErrorName() string {
+	return "OutpatientMedicalRecordInfoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OutpatientMedicalRecordInfoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOutpatientMedicalRecordInfoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OutpatientMedicalRecordInfoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OutpatientMedicalRecordInfoRequestValidationError{}
+
+// Validate checks the field values on OutpatientMedicalRecord with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OutpatientMedicalRecord) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OutpatientMedicalRecord with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OutpatientMedicalRecordMultiError, or nil if none found.
+func (m *OutpatientMedicalRecord) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OutpatientMedicalRecord) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for PatientId
+
+	// no validation rules for OutpatientId
+
+	// no validation rules for Name
+
+	// no validation rules for Age
+
+	// no validation rules for Sex
+
+	// no validation rules for Birthday
+
+	// no validation rules for VisitingInstitutionName
+
+	// no validation rules for VisitingInstitutionCode
+
+	// no validation rules for VisitingDepartmentName
+
+	// no validation rules for VisitingDepartmentCode
+
+	// no validation rules for VisitingDoctorName
+
+	// no validation rules for VisitingDoctorCode
+
+	// no validation rules for VisitingTime
+
+	// no validation rules for ChiefComplaint
+
+	// no validation rules for PresentIllnessHistory
+
+	// no validation rules for PastHistory
+
+	// no validation rules for PhysicalExamination
+
+	// no validation rules for AuxiliaryExamination
+
+	// no validation rules for FourDiagnosis
+
+	// no validation rules for ChineseDiagnosis
+
+	// no validation rules for SyndromeType
+
+	// no validation rules for Treatment
+
+	// no validation rules for WesternDiagnosis
+
+	// no validation rules for OutpatientNo
+
+	for idx, item := range m.GetChinesePrescriptions() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OutpatientMedicalRecordValidationError{
+						field:  fmt.Sprintf("ChinesePrescriptions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OutpatientMedicalRecordValidationError{
+						field:  fmt.Sprintf("ChinesePrescriptions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OutpatientMedicalRecordValidationError{
+					field:  fmt.Sprintf("ChinesePrescriptions[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetInspects() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OutpatientMedicalRecordValidationError{
+						field:  fmt.Sprintf("Inspects[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OutpatientMedicalRecordValidationError{
+						field:  fmt.Sprintf("Inspects[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OutpatientMedicalRecordValidationError{
+					field:  fmt.Sprintf("Inspects[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return OutpatientMedicalRecordMultiError(errors)
+	}
+
+	return nil
+}
+
+// OutpatientMedicalRecordMultiError is an error wrapping multiple validation
+// errors returned by OutpatientMedicalRecord.ValidateAll() if the designated
+// constraints aren't met.
+type OutpatientMedicalRecordMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OutpatientMedicalRecordMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OutpatientMedicalRecordMultiError) AllErrors() []error { return m }
+
+// OutpatientMedicalRecordValidationError is the validation error returned by
+// OutpatientMedicalRecord.Validate if the designated constraints aren't met.
+type OutpatientMedicalRecordValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OutpatientMedicalRecordValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OutpatientMedicalRecordValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OutpatientMedicalRecordValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OutpatientMedicalRecordValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OutpatientMedicalRecordValidationError) ErrorName() string {
+	return "OutpatientMedicalRecordValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OutpatientMedicalRecordValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOutpatientMedicalRecord.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OutpatientMedicalRecordValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OutpatientMedicalRecordValidationError{}
+
+// Validate checks the field values on ChinesePrescription with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ChinesePrescription) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ChinesePrescription with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ChinesePrescriptionMultiError, or nil if none found.
+func (m *ChinesePrescription) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ChinesePrescription) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for OutpatientNo
+
+	// no validation rules for MedicalOrganizationCode
+
+	// no validation rules for OutpatientNumber
+
+	// no validation rules for PrescriptionNumber
+
+	// no validation rules for PrescriptionType
+
+	// no validation rules for PrescriptionCreateDate
+
+	// no validation rules for PrescriptionDays
+
+	// no validation rules for PrescriptionDepartmentName
+
+	// no validation rules for PrescriptionDepartmentId
+
+	// no validation rules for PatientName
+
+	// no validation rules for PatientId
+
+	// no validation rules for Sex
+
+	// no validation rules for AgeYear
+
+	// no validation rules for TmcDiseaseCode
+
+	// no validation rules for TmcSymptomsCode
+
+	// no validation rules for TmcDecoctionCount
+
+	// no validation rules for TmcDecoctionMethod
+
+	// no validation rules for TmcUseMethod
+
+	// no validation rules for Method
+
+	// no validation rules for PrescriptionDrugsDoctor
+
+	// no validation rules for PrescriptionExamineDoctor
+
+	// no validation rules for PrescriptionFormulaDoctor
+
+	// no validation rules for PrescriptionCheckDoctor
+
+	// no validation rules for PrescriptionGrantDoctor
+
+	// no validation rules for PrescriptionNote
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ChinesePrescriptionValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ChinesePrescriptionValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ChinesePrescriptionValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ChinesePrescriptionMultiError(errors)
+	}
+
+	return nil
+}
+
+// ChinesePrescriptionMultiError is an error wrapping multiple validation
+// errors returned by ChinesePrescription.ValidateAll() if the designated
+// constraints aren't met.
+type ChinesePrescriptionMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ChinesePrescriptionMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ChinesePrescriptionMultiError) AllErrors() []error { return m }
+
+// ChinesePrescriptionValidationError is the validation error returned by
+// ChinesePrescription.Validate if the designated constraints aren't met.
+type ChinesePrescriptionValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ChinesePrescriptionValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ChinesePrescriptionValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ChinesePrescriptionValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ChinesePrescriptionValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ChinesePrescriptionValidationError) ErrorName() string {
+	return "ChinesePrescriptionValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ChinesePrescriptionValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sChinesePrescription.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ChinesePrescriptionValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ChinesePrescriptionValidationError{}
