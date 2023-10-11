@@ -281,9 +281,9 @@ message QueryTMedicalRecordUserInfoRequest {
   int32 pageNum = 5;
   //条数
   int32 pageSize = 6;
-
+  //身份证
   string idCardCode = 7;
-
+  //姓名
   string name = 8;
 }
 

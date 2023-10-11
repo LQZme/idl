@@ -15,66 +15,97 @@ public final class PatientServiceGrpc {
   public static final String SERVICE_NAME = "zeus.patient.PatientService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.ListParam,
-      zeus.patient.PatientOuterClass.ListResp> getListMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.PatientListRequest,
+      zeus.patient.PatientOuterClass.PatientListResponse> getPatientListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = zeus.patient.PatientOuterClass.ListParam.class,
-      responseType = zeus.patient.PatientOuterClass.ListResp.class,
+      fullMethodName = SERVICE_NAME + '/' + "PatientList",
+      requestType = zeus.patient.PatientOuterClass.PatientListRequest.class,
+      responseType = zeus.patient.PatientOuterClass.PatientListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.ListParam,
-      zeus.patient.PatientOuterClass.ListResp> getListMethod() {
-    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.ListParam, zeus.patient.PatientOuterClass.ListResp> getListMethod;
-    if ((getListMethod = PatientServiceGrpc.getListMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.PatientListRequest,
+      zeus.patient.PatientOuterClass.PatientListResponse> getPatientListMethod() {
+    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.PatientListRequest, zeus.patient.PatientOuterClass.PatientListResponse> getPatientListMethod;
+    if ((getPatientListMethod = PatientServiceGrpc.getPatientListMethod) == null) {
       synchronized (PatientServiceGrpc.class) {
-        if ((getListMethod = PatientServiceGrpc.getListMethod) == null) {
-          PatientServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.ListParam, zeus.patient.PatientOuterClass.ListResp>newBuilder()
+        if ((getPatientListMethod = PatientServiceGrpc.getPatientListMethod) == null) {
+          PatientServiceGrpc.getPatientListMethod = getPatientListMethod =
+              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.PatientListRequest, zeus.patient.PatientOuterClass.PatientListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PatientList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.patient.PatientOuterClass.ListParam.getDefaultInstance()))
+                  zeus.patient.PatientOuterClass.PatientListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.patient.PatientOuterClass.ListResp.getDefaultInstance()))
-              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("List"))
+                  zeus.patient.PatientOuterClass.PatientListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("PatientList"))
               .build();
         }
       }
     }
-    return getListMethod;
+    return getPatientListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientParam,
-      data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> getOutpatientListMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest,
+      zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse> getOutpatientMedicalRecordListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "OutpatientList",
-      requestType = zeus.patient.PatientOuterClass.OutpatientParam.class,
-      responseType = data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "OutpatientMedicalRecordList",
+      requestType = zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest.class,
+      responseType = zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientParam,
-      data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> getOutpatientListMethod() {
-    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientParam, data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> getOutpatientListMethod;
-    if ((getOutpatientListMethod = PatientServiceGrpc.getOutpatientListMethod) == null) {
+  public static io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest,
+      zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse> getOutpatientMedicalRecordListMethod() {
+    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest, zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse> getOutpatientMedicalRecordListMethod;
+    if ((getOutpatientMedicalRecordListMethod = PatientServiceGrpc.getOutpatientMedicalRecordListMethod) == null) {
       synchronized (PatientServiceGrpc.class) {
-        if ((getOutpatientListMethod = PatientServiceGrpc.getOutpatientListMethod) == null) {
-          PatientServiceGrpc.getOutpatientListMethod = getOutpatientListMethod =
-              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.OutpatientParam, data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>newBuilder()
+        if ((getOutpatientMedicalRecordListMethod = PatientServiceGrpc.getOutpatientMedicalRecordListMethod) == null) {
+          PatientServiceGrpc.getOutpatientMedicalRecordListMethod = getOutpatientMedicalRecordListMethod =
+              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest, zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OutpatientList"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OutpatientMedicalRecordList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.patient.PatientOuterClass.OutpatientParam.getDefaultInstance()))
+                  zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("OutpatientList"))
+                  zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("OutpatientMedicalRecordList"))
               .build();
         }
       }
     }
-    return getOutpatientListMethod;
+    return getOutpatientMedicalRecordListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest,
+      zeus.patient.PatientOuterClass.OutpatientMedicalRecord> getOutpatientMedicalRecordInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "OutpatientMedicalRecordInfo",
+      requestType = zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest.class,
+      responseType = zeus.patient.PatientOuterClass.OutpatientMedicalRecord.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest,
+      zeus.patient.PatientOuterClass.OutpatientMedicalRecord> getOutpatientMedicalRecordInfoMethod() {
+    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest, zeus.patient.PatientOuterClass.OutpatientMedicalRecord> getOutpatientMedicalRecordInfoMethod;
+    if ((getOutpatientMedicalRecordInfoMethod = PatientServiceGrpc.getOutpatientMedicalRecordInfoMethod) == null) {
+      synchronized (PatientServiceGrpc.class) {
+        if ((getOutpatientMedicalRecordInfoMethod = PatientServiceGrpc.getOutpatientMedicalRecordInfoMethod) == null) {
+          PatientServiceGrpc.getOutpatientMedicalRecordInfoMethod = getOutpatientMedicalRecordInfoMethod =
+              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest, zeus.patient.PatientOuterClass.OutpatientMedicalRecord>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OutpatientMedicalRecordInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.patient.PatientOuterClass.OutpatientMedicalRecord.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("OutpatientMedicalRecordInfo"))
+              .build();
+        }
+      }
+    }
+    return getOutpatientMedicalRecordInfoMethod;
   }
 
   /**
@@ -130,9 +161,9 @@ public final class PatientServiceGrpc {
      * 获取患者列表
      * </pre>
      */
-    public void list(zeus.patient.PatientOuterClass.ListParam request,
-        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.ListResp> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
+    public void patientList(zeus.patient.PatientOuterClass.PatientListRequest request,
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.PatientListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPatientListMethod(), responseObserver);
     }
 
     /**
@@ -140,27 +171,44 @@ public final class PatientServiceGrpc {
      * 获取患者门诊病历列表
      * </pre>
      */
-    public void outpatientList(zeus.patient.PatientOuterClass.OutpatientParam request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOutpatientListMethod(), responseObserver);
+    public void outpatientMedicalRecordList(zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest request,
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOutpatientMedicalRecordListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取患者门诊病历详情
+     * </pre>
+     */
+    public void outpatientMedicalRecordInfo(zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest request,
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecord> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOutpatientMedicalRecordInfoMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
-            getListMethod(),
+            getPatientListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.patient.PatientOuterClass.ListParam,
-                zeus.patient.PatientOuterClass.ListResp>(
-                  this, METHODID_LIST)))
+                zeus.patient.PatientOuterClass.PatientListRequest,
+                zeus.patient.PatientOuterClass.PatientListResponse>(
+                  this, METHODID_PATIENT_LIST)))
           .addMethod(
-            getOutpatientListMethod(),
+            getOutpatientMedicalRecordListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.patient.PatientOuterClass.OutpatientParam,
-                data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>(
-                  this, METHODID_OUTPATIENT_LIST)))
+                zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest,
+                zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse>(
+                  this, METHODID_OUTPATIENT_MEDICAL_RECORD_LIST)))
+          .addMethod(
+            getOutpatientMedicalRecordInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest,
+                zeus.patient.PatientOuterClass.OutpatientMedicalRecord>(
+                  this, METHODID_OUTPATIENT_MEDICAL_RECORD_INFO)))
           .build();
     }
   }
@@ -184,10 +232,10 @@ public final class PatientServiceGrpc {
      * 获取患者列表
      * </pre>
      */
-    public void list(zeus.patient.PatientOuterClass.ListParam request,
-        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.ListResp> responseObserver) {
+    public void patientList(zeus.patient.PatientOuterClass.PatientListRequest request,
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.PatientListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getPatientListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -195,10 +243,21 @@ public final class PatientServiceGrpc {
      * 获取患者门诊病历列表
      * </pre>
      */
-    public void outpatientList(zeus.patient.PatientOuterClass.OutpatientParam request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> responseObserver) {
+    public void outpatientMedicalRecordList(zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest request,
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getOutpatientListMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getOutpatientMedicalRecordListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取患者门诊病历详情
+     * </pre>
+     */
+    public void outpatientMedicalRecordInfo(zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest request,
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecord> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOutpatientMedicalRecordInfoMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -221,9 +280,9 @@ public final class PatientServiceGrpc {
      * 获取患者列表
      * </pre>
      */
-    public zeus.patient.PatientOuterClass.ListResp list(zeus.patient.PatientOuterClass.ListParam request) {
+    public zeus.patient.PatientOuterClass.PatientListResponse patientList(zeus.patient.PatientOuterClass.PatientListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getListMethod(), getCallOptions(), request);
+          getChannel(), getPatientListMethod(), getCallOptions(), request);
     }
 
     /**
@@ -231,9 +290,19 @@ public final class PatientServiceGrpc {
      * 获取患者门诊病历列表
      * </pre>
      */
-    public data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse outpatientList(zeus.patient.PatientOuterClass.OutpatientParam request) {
+    public zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse outpatientMedicalRecordList(zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getOutpatientListMethod(), getCallOptions(), request);
+          getChannel(), getOutpatientMedicalRecordListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取患者门诊病历详情
+     * </pre>
+     */
+    public zeus.patient.PatientOuterClass.OutpatientMedicalRecord outpatientMedicalRecordInfo(zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOutpatientMedicalRecordInfoMethod(), getCallOptions(), request);
     }
   }
 
@@ -256,10 +325,10 @@ public final class PatientServiceGrpc {
      * 获取患者列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.patient.PatientOuterClass.ListResp> list(
-        zeus.patient.PatientOuterClass.ListParam request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.patient.PatientOuterClass.PatientListResponse> patientList(
+        zeus.patient.PatientOuterClass.PatientListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getListMethod(), getCallOptions()), request);
+          getChannel().newCall(getPatientListMethod(), getCallOptions()), request);
     }
 
     /**
@@ -267,15 +336,27 @@ public final class PatientServiceGrpc {
      * 获取患者门诊病历列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse> outpatientList(
-        zeus.patient.PatientOuterClass.OutpatientParam request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse> outpatientMedicalRecordList(
+        zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getOutpatientListMethod(), getCallOptions()), request);
+          getChannel().newCall(getOutpatientMedicalRecordListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 获取患者门诊病历详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus.patient.PatientOuterClass.OutpatientMedicalRecord> outpatientMedicalRecordInfo(
+        zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOutpatientMedicalRecordInfoMethod(), getCallOptions()), request);
     }
   }
 
-  private static final int METHODID_LIST = 0;
-  private static final int METHODID_OUTPATIENT_LIST = 1;
+  private static final int METHODID_PATIENT_LIST = 0;
+  private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_LIST = 1;
+  private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_INFO = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -294,13 +375,17 @@ public final class PatientServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_LIST:
-          serviceImpl.list((zeus.patient.PatientOuterClass.ListParam) request,
-              (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.ListResp>) responseObserver);
+        case METHODID_PATIENT_LIST:
+          serviceImpl.patientList((zeus.patient.PatientOuterClass.PatientListRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.PatientListResponse>) responseObserver);
           break;
-        case METHODID_OUTPATIENT_LIST:
-          serviceImpl.outpatientList((zeus.patient.PatientOuterClass.OutpatientParam) request,
-              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>) responseObserver);
+        case METHODID_OUTPATIENT_MEDICAL_RECORD_LIST:
+          serviceImpl.outpatientMedicalRecordList((zeus.patient.PatientOuterClass.OutpatientMedicalRecordListRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecordListResponse>) responseObserver);
+          break;
+        case METHODID_OUTPATIENT_MEDICAL_RECORD_INFO:
+          serviceImpl.outpatientMedicalRecordInfo((zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecord>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -363,8 +448,9 @@ public final class PatientServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new PatientServiceFileDescriptorSupplier())
-              .addMethod(getListMethod())
-              .addMethod(getOutpatientListMethod())
+              .addMethod(getPatientListMethod())
+              .addMethod(getOutpatientMedicalRecordListMethod())
+              .addMethod(getOutpatientMedicalRecordInfoMethod())
               .build();
         }
       }

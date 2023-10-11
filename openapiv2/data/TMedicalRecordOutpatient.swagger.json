@@ -140,7 +140,7 @@
             "format": "int64"
           },
           {
-            "name": "userId",
+            "name": "patientId",
             "in": "query",
             "required": false,
             "type": "string"
@@ -168,11 +168,11 @@
           "type": "string",
           "title": "科室编号代码"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
-        "userId": {
+        "patientId": {
           "type": "string",
           "title": "患者id"
         },
@@ -211,8 +211,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
@@ -401,7 +400,7 @@
           "format": "int64",
           "title": "主键"
         },
-        "userId": {
+        "patientId": {
           "type": "string",
           "title": "患者id"
         },
@@ -436,7 +435,7 @@
           "format": "int32",
           "title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
@@ -455,6 +454,10 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "OutpatientId": {
+          "type": "string",
+          "title": "病历号"
         }
       }
     },
@@ -478,11 +481,11 @@
           "type": "string",
           "title": "科室编号代码"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
-        "userId": {
+        "patientId": {
           "type": "string",
           "title": "患者id"
         },
@@ -521,8 +524,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
@@ -704,11 +706,11 @@
           "type": "string",
           "title": "科室编号代码"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
-        "userId": {
+        "patientId": {
           "type": "string",
           "title": "患者id"
         },
@@ -747,8 +749,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {

@@ -171,11 +171,11 @@
           "type": "string",
           "title": "住院号"
         },
-        "userType": {
+        "patientType": {
           "type": "string",
           "title": "患者类型代码CV09.00.404"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
@@ -524,11 +524,11 @@
           "type": "string",
           "title": "住院号"
         },
-        "userType": {
+        "patientType": {
           "type": "string",
           "title": "患者类型代码CV09.00.404"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },
@@ -822,11 +822,11 @@
           "type": "string",
           "title": "住院号"
         },
-        "userType": {
+        "patientType": {
           "type": "string",
           "title": "患者类型代码CV09.00.404"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者姓名"
         },

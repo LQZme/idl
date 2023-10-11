@@ -157,10 +157,6 @@
           "type": "string",
           "title": "脉象"
         },
-        "tongue_image": {
-          "type": "string",
-          "title": "舌象"
-        },
         "heart_rate": {
           "type": "string",
           "format": "int64",

@@ -68,7 +68,7 @@ message TMedicalRecordOutpatient {
   //接诊医生名称
   string receptionDoctorName = 14;
   //接诊医生id
-  int32 receptionDoctorId = 15;
+  string receptionDoctorId = 15;
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 16;
   //主诉
@@ -182,7 +182,7 @@ message CreateTMedicalRecordOutpatientRequest {
   //接诊医生名称
   string receptionDoctorName = 13;
   //接诊医生id
-  int32 receptionDoctorId = 14;
+  string receptionDoctorId = 14;
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 15;
   //主诉
@@ -295,7 +295,7 @@ message UpdateTMedicalRecordOutpatientRequest {
   //接诊医生名称
   string receptionDoctorName = 14;
   //接诊医生id
-  int32 receptionDoctorId = 15;
+  string receptionDoctorId = 15;
   //接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束
   int32 receptionStatus = 16;
   //主诉
@@ -409,6 +409,8 @@ message QueryTMedicalRecordOutpatientRequest {
   string diagnosisEndTime = 13;
   //门诊流水号
   string outpatientNo = 14;
+  //病历号
+  string OutpatientId = 15;
 
 }
 
