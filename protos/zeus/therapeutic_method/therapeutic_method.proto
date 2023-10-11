@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package zeus.therapeutic_method;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/therapeutic_method";
+option java_package = "zeus.therapeutic_method";
+option java_outer_classname = "TherapeuticMethodOuterClass";
+import "google/protobuf/empty.proto";
+import "apollo/therapeutic_method/therapeutic_method.proto";
+import "google/api/annotations.proto";
+
+
+service TherapeuticMethodService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(apollo.therapeutic_method.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/therapeutic_method"
+    };
+  };
+  // 创建
+  rpc Create(apollo.therapeutic_method.TherapeuticMethod) returns(apollo.therapeutic_method.TherapeuticMethod) {
+    option (google.api.http) = {
+      post: "/v1/therapeutic_method"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(apollo.therapeutic_method.TherapeuticMethod) returns(apollo.therapeutic_method.TherapeuticMethod) {
+    option (google.api.http) = {
+      put: "/v1/therapeutic_method"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(apollo.therapeutic_method.DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/therapeutic_method/{id}"
+    };
+  };
+}

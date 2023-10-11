@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+package apollo.therapeutic_method;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/therapeutic_method";
+option java_package = "apollo.therapeutic_method";
+option java_outer_classname = "TherapeuticMethodOuterClass";
+import "google/protobuf/empty.proto";
+
+service TherapeuticMethodService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {};
+  // 创建
+  rpc Create(TherapeuticMethod) returns(TherapeuticMethod) {};
+  // 更新
+  rpc Update(TherapeuticMethod) returns(TherapeuticMethod) {};
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
+}
+
+// 中医治则治法字典表
+message TherapeuticMethod {
+  int64 id = 1;
+  string type = 2; // 治法分类
+  string code = 3; // 编码
+  string name = 4; // 治法名称
+  string alias = 5; // 治法别名
+  int64 status = 6; // 状态 1启用 -1停用
+  string remark = 7; // 备注
+  string create_time = 8; // 创建时间
+  string update_time = 9; // 更新时间
+}
+
+message ListResponse {
+  repeated TherapeuticMethod items = 1;
+}
+
+
+message DeleteRequest {
+  int64 id = 1;
+}
