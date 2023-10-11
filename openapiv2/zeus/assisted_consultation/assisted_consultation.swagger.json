@@ -134,6 +134,56 @@
           "AssistedConsultationService"
         ]
       }
+    },
+    "/v1/assisted_consultation/multiple_diagnostic_merging": {
+      "post": {
+        "summary": "多诊合参接口",
+        "operationId": "AssistedConsultationService_MultipleDiagnosticMerging",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "infrared_symptom_gb_codes",
+            "description": "红外算法证候编码集合",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          },
+          {
+            "name": "inquiry_scores[string]",
+            "description": "问诊算法得分集合\n\nThis is a request variable of the map type. The query format is \"map_name[key]=value\", e.g. If the map name is Age, the key type is string, and the value type is integer, the query parameter is expressed as Age[\"bob\"]=18",
+            "in": "query",
+            "required": false,
+            "type": "number"
+          },
+          {
+            "name": "check_id",
+            "description": "检查id 用于日志",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AssistedConsultationService"
+        ]
+      }
     }
   },
   "definitions": {
