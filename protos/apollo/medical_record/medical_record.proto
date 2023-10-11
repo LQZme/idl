@@ -32,6 +32,7 @@ message CreateMedicalRecordRequest {
   string doctor = 5; // 医生
   int64 patient_id = 6; // 患者id
   string outpatient_no = 7; //门诊流水号
+  string outpatient_id = 8; //门诊号
 }
 
 message GetMedicalRecordListRequest {
