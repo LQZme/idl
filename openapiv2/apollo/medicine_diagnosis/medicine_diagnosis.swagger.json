@@ -56,7 +56,7 @@
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断"
+          "title": "诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断"
         },
         "medical_insurance_code": {
           "type": "string",
