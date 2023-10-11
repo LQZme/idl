@@ -12741,6 +12741,14 @@
 					"title": "既往史",
 					"type": "string"
 				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者名称",
+					"type": "string"
+				},
 				"phone": {
 					"title": "手机号",
 					"type": "string"
@@ -12785,14 +12793,6 @@
 				},
 				"updateTime": {
 					"title": "更新时间",
-					"type": "string"
-				},
-				"userId": {
-					"title": "患者id",
-					"type": "string"
-				},
-				"userName": {
-					"title": "患者名称",
 					"type": "string"
 				}
 			},
@@ -17629,10 +17629,6 @@
 				},
 				"therapeutic_method": {
 					"title": "治法",
-					"type": "string"
-				},
-				"tongue_image": {
-					"title": "舌象",
 					"type": "string"
 				},
 				"treatment_recommendations": {

@@ -159,11 +159,11 @@
           "type": "string",
           "title": "科室编号代码"
         },
-        "userName": {
+        "patientName": {
           "type": "string",
           "title": "患者名称"
         },
-        "userId": {
+        "patientId": {
           "type": "string",
           "title": "患者id"
         },

@@ -65,9 +65,9 @@ func (m *TMedicalRecordOutpatient) validate(all bool) error {
 
 	// no validation rules for MedicalDepartmentId
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for Sex
 
@@ -270,7 +270,7 @@ func (m *GetTMedicalRecordOutpatientRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	if len(errors) > 0 {
 		return GetTMedicalRecordOutpatientRequestMultiError(errors)
@@ -383,9 +383,9 @@ func (m *CreateTMedicalRecordOutpatientRequest) validate(all bool) error {
 
 	// no validation rules for MedicalDepartmentId
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for Sex
 
@@ -700,9 +700,9 @@ func (m *UpdateTMedicalRecordOutpatientRequest) validate(all bool) error {
 
 	// no validation rules for MedicalDepartmentId
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for Sex
 
@@ -1013,7 +1013,7 @@ func (m *QueryTMedicalRecordOutpatientRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for StartTime
 
@@ -1029,7 +1029,7 @@ func (m *QueryTMedicalRecordOutpatientRequest) validate(all bool) error {
 
 	// no validation rules for ReceptionStatus
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
 	// no validation rules for Phone
 
