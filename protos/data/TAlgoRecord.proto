@@ -63,7 +63,7 @@ message TAlgoRecord {
   // 检查id
   string checkId = 3;
   // 响应参数
-  ReceiveTAlgoRecordRequest responseParam = 4;
+  string responseParam = 4;
 }
 
 
