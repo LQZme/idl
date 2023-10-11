@@ -2272,6 +2272,124 @@
 				]
 			}
 		},
+		"/v1/frequency": {
+			"get": {
+				"operationId": "FrequencyService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/frequencyListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"FrequencyService"
+				]
+			},
+			"post": {
+				"operationId": "FrequencyService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/frequencyFrequency"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/frequencyFrequency"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"FrequencyService"
+				]
+			},
+			"put": {
+				"operationId": "FrequencyService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/frequencyFrequency"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/frequencyFrequency"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"FrequencyService"
+				]
+			}
+		},
+		"/v1/frequency/{id}": {
+			"delete": {
+				"operationId": "FrequencyService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"FrequencyService"
+				]
+			}
+		},
 		"/v1/global/external_treatment_plan": {
 			"get": {
 				"operationId": "GlobalExternalTreatmentPlanService_List",
@@ -2880,6 +2998,124 @@
 				"summary": "查询红外检查影像数据",
 				"tags": [
 					"InfraredCheckService"
+				]
+			}
+		},
+		"/v1/inspection_item": {
+			"get": {
+				"operationId": "InspectionItemService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/inspection_itemListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"InspectionItemService"
+				]
+			},
+			"post": {
+				"operationId": "InspectionItemService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/inspection_itemInspectionItem"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/inspection_itemInspectionItem"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"InspectionItemService"
+				]
+			},
+			"put": {
+				"operationId": "InspectionItemService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/inspection_itemInspectionItem"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/inspection_itemInspectionItem"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"InspectionItemService"
+				]
+			}
+		},
+		"/v1/inspection_item/{id}": {
+			"delete": {
+				"operationId": "InspectionItemService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"InspectionItemService"
 				]
 			}
 		},
@@ -4543,6 +4779,134 @@
 				]
 			}
 		},
+		"/v1/medicine_diagnosis": {
+			"get": {
+				"operationId": "MedicineDiagnosisService_List",
+				"parameters": [
+					{
+						"description": "诊断类型",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"MedicineDiagnosisService"
+				]
+			},
+			"post": {
+				"operationId": "MedicineDiagnosisService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"MedicineDiagnosisService"
+				]
+			},
+			"put": {
+				"operationId": "MedicineDiagnosisService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"MedicineDiagnosisService"
+				]
+			}
+		},
+		"/v1/medicine_diagnosis/{id}": {
+			"delete": {
+				"operationId": "MedicineDiagnosisService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"MedicineDiagnosisService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
@@ -5624,6 +5988,124 @@
 				"summary": "获取所有病症的树行结构",
 				"tags": [
 					"MultipleSymptomsService"
+				]
+			}
+		},
+		"/v1/therapeutic_method": {
+			"get": {
+				"operationId": "TherapeuticMethodService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"TherapeuticMethodService"
+				]
+			},
+			"post": {
+				"operationId": "TherapeuticMethodService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodTherapeuticMethod"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodTherapeuticMethod"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"TherapeuticMethodService"
+				]
+			},
+			"put": {
+				"operationId": "TherapeuticMethodService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodTherapeuticMethod"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/therapeutic_methodTherapeuticMethod"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"TherapeuticMethodService"
+				]
+			}
+		},
+		"/v1/therapeutic_method/{id}": {
+			"delete": {
+				"operationId": "TherapeuticMethodService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"TherapeuticMethodService"
 				]
 			}
 		}
@@ -8258,6 +8740,62 @@
 			},
 			"type": "object"
 		},
+		"frequencyFrequency": {
+			"properties": {
+				"code": {
+					"title": "助记码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"daily_usage_times": {
+					"format": "int64",
+					"title": "日用次数",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"lx_type": {
+					"format": "int64",
+					"title": "LX类型 0：每天执行 1：隔天执行 2：按周执行  时间：当类型为0，时间为（8,），每天八点执行；当类型为2，时间为（3,），每周三执行",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"time": {
+					"title": "时间",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "频次表",
+			"type": "object"
+		},
+		"frequencyListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/frequencyFrequency",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"heraexternal_treatment_planCreatePlanAllocationRequest": {
 			"properties": {
 				"mechanisms": {
@@ -8271,6 +8809,62 @@
 					"items": {
 						"format": "int64",
 						"type": "string"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"inspection_itemInspectionItem": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"price": {
+					"format": "int64",
+					"title": "单价（分）",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"type": {
+					"title": "项目类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "检查项目表",
+			"type": "object"
+		},
+		"inspection_itemListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/inspection_itemInspectionItem",
+						"type": "object"
 					},
 					"type": "array"
 				}
@@ -17795,6 +18389,75 @@
 			},
 			"type": "object"
 		},
+		"medicine_diagnosisListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicine_diagnosisMedicineDiagnosis": {
+			"properties": {
+				"classification": {
+					"format": "int64",
+					"title": "诊断分类 默认为0",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"medical_insurance_code": {
+					"title": "医保诊断码",
+					"type": "string"
+				},
+				"medical_insurance_name": {
+					"title": "医保诊断名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "诊断名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"shorthand_code": {
+					"title": "速记码",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "诊断字典表",
+			"type": "object"
+		},
 		"multiple_symptomsDiseaseNode": {
 			"properties": {
 				"code": {
@@ -18616,6 +19279,61 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"therapeutic_methodListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/therapeutic_methodTherapeuticMethod",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"therapeutic_methodTherapeuticMethod": {
+			"properties": {
+				"alias": {
+					"title": "治法别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "治法名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"type": {
+					"title": "治法分类",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "中医治则治法字典表",
 			"type": "object"
 		},
 		"zeusmedical_recordCreateMedicalRecordRequest": {

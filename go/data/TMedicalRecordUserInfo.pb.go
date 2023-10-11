@@ -1236,9 +1236,11 @@ type QueryTMedicalRecordUserInfoRequest struct {
 	// 页数
 	PageNum int32 `protobuf:"varint,5,opt,name=pageNum,proto3" json:"pageNum,omitempty"`
 	// 条数
-	PageSize   int32  `protobuf:"varint,6,opt,name=pageSize,proto3" json:"pageSize,omitempty"`
+	PageSize int32 `protobuf:"varint,6,opt,name=pageSize,proto3" json:"pageSize,omitempty"`
+	// 身份证
 	IdCardCode string `protobuf:"bytes,7,opt,name=idCardCode,proto3" json:"idCardCode,omitempty"`
-	Name       string `protobuf:"bytes,8,opt,name=name,proto3" json:"name,omitempty"`
+	// 姓名
+	Name string `protobuf:"bytes,8,opt,name=name,proto3" json:"name,omitempty"`
 }
 
 func (x *QueryTMedicalRecordUserInfoRequest) Reset() {
