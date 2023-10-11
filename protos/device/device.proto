@@ -238,7 +238,7 @@ message DeviceLogVoResponse {
   // 事件类型
   string eventTypeStr = 1;
   // 事件备注详情
-  string eventInfo = 2;
+  optional string eventInfo = 2;
 }
 
 message DeactivateDeviceRequest {
