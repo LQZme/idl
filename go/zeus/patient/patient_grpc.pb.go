@@ -8,7 +8,6 @@ package patient
 
 import (
 	context "context"
-	data "gitlab.yzygs.com/physician/idl/go/data"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -24,9 +23,11 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PatientServiceClient interface {
 	// 获取患者列表
-	List(ctx context.Context, in *ListParam, opts ...grpc.CallOption) (*ListResp, error)
+	PatientList(ctx context.Context, in *PatientListRequest, opts ...grpc.CallOption) (*PatientListResponse, error)
 	// 获取患者门诊病历列表
-	OutpatientList(ctx context.Context, in *OutpatientParam, opts ...grpc.CallOption) (*data.ListMedicalRecordOutpatientResponse, error)
+	OutpatientMedicalRecordList(ctx context.Context, in *OutpatientMedicalRecordListRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecordListResponse, error)
+	// 获取患者门诊病历详情
+	OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error)
 }
 
 type patientServiceClient struct {
@@ -37,18 +38,27 @@ func NewPatientServiceClient(cc grpc.ClientConnInterface) PatientServiceClient {
 	return &patientServiceClient{cc}
 }
 
-func (c *patientServiceClient) List(ctx context.Context, in *ListParam, opts ...grpc.CallOption) (*ListResp, error) {
-	out := new(ListResp)
-	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/List", in, out, opts...)
+func (c *patientServiceClient) PatientList(ctx context.Context, in *PatientListRequest, opts ...grpc.CallOption) (*PatientListResponse, error) {
+	out := new(PatientListResponse)
+	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/PatientList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *patientServiceClient) OutpatientList(ctx context.Context, in *OutpatientParam, opts ...grpc.CallOption) (*data.ListMedicalRecordOutpatientResponse, error) {
-	out := new(data.ListMedicalRecordOutpatientResponse)
-	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/OutpatientList", in, out, opts...)
+func (c *patientServiceClient) OutpatientMedicalRecordList(ctx context.Context, in *OutpatientMedicalRecordListRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecordListResponse, error) {
+	out := new(OutpatientMedicalRecordListResponse)
+	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/OutpatientMedicalRecordList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *patientServiceClient) OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error) {
+	out := new(OutpatientMedicalRecord)
+	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/OutpatientMedicalRecordInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -60,9 +70,11 @@ func (c *patientServiceClient) OutpatientList(ctx context.Context, in *Outpatien
 // for forward compatibility
 type PatientServiceServer interface {
 	// 获取患者列表
-	List(context.Context, *ListParam) (*ListResp, error)
+	PatientList(context.Context, *PatientListRequest) (*PatientListResponse, error)
 	// 获取患者门诊病历列表
-	OutpatientList(context.Context, *OutpatientParam) (*data.ListMedicalRecordOutpatientResponse, error)
+	OutpatientMedicalRecordList(context.Context, *OutpatientMedicalRecordListRequest) (*OutpatientMedicalRecordListResponse, error)
+	// 获取患者门诊病历详情
+	OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -70,11 +82,14 @@ type PatientServiceServer interface {
 type UnimplementedPatientServiceServer struct {
 }
 
-func (UnimplementedPatientServiceServer) List(context.Context, *ListParam) (*ListResp, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+func (UnimplementedPatientServiceServer) PatientList(context.Context, *PatientListRequest) (*PatientListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method PatientList not implemented")
 }
-func (UnimplementedPatientServiceServer) OutpatientList(context.Context, *OutpatientParam) (*data.ListMedicalRecordOutpatientResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method OutpatientList not implemented")
+func (UnimplementedPatientServiceServer) OutpatientMedicalRecordList(context.Context, *OutpatientMedicalRecordListRequest) (*OutpatientMedicalRecordListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OutpatientMedicalRecordList not implemented")
+}
+func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OutpatientMedicalRecordInfo not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -89,38 +104,56 @@ func RegisterPatientServiceServer(s grpc.ServiceRegistrar, srv PatientServiceSer
 	s.RegisterService(&PatientService_ServiceDesc, srv)
 }
 
-func _PatientService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListParam)
+func _PatientService_PatientList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PatientListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PatientServiceServer).List(ctx, in)
+		return srv.(PatientServiceServer).PatientList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.patient.PatientService/List",
+		FullMethod: "/zeus.patient.PatientService/PatientList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).List(ctx, req.(*ListParam))
+		return srv.(PatientServiceServer).PatientList(ctx, req.(*PatientListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PatientService_OutpatientList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(OutpatientParam)
+func _PatientService_OutpatientMedicalRecordList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OutpatientMedicalRecordListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PatientServiceServer).OutpatientList(ctx, in)
+		return srv.(PatientServiceServer).OutpatientMedicalRecordList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/zeus.patient.PatientService/OutpatientList",
+		FullMethod: "/zeus.patient.PatientService/OutpatientMedicalRecordList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).OutpatientList(ctx, req.(*OutpatientParam))
+		return srv.(PatientServiceServer).OutpatientMedicalRecordList(ctx, req.(*OutpatientMedicalRecordListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PatientService_OutpatientMedicalRecordInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OutpatientMedicalRecordInfoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientServiceServer).OutpatientMedicalRecordInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.patient.PatientService/OutpatientMedicalRecordInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientServiceServer).OutpatientMedicalRecordInfo(ctx, req.(*OutpatientMedicalRecordInfoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -133,12 +166,16 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*PatientServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "List",
-			Handler:    _PatientService_List_Handler,
+			MethodName: "PatientList",
+			Handler:    _PatientService_PatientList_Handler,
 		},
 		{
-			MethodName: "OutpatientList",
-			Handler:    _PatientService_OutpatientList_Handler,
+			MethodName: "OutpatientMedicalRecordList",
+			Handler:    _PatientService_OutpatientMedicalRecordList_Handler,
+		},
+		{
+			MethodName: "OutpatientMedicalRecordInfo",
+			Handler:    _PatientService_OutpatientMedicalRecordInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

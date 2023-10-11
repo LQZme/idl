@@ -123,6 +123,8 @@ func (m *TMedicalRecordUserInfo) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for Address
+
 	if len(errors) > 0 {
 		return TMedicalRecordUserInfoMultiError(errors)
 	}
@@ -498,6 +500,8 @@ func (m *CreateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
+	// no validation rules for Address
+
 	if len(errors) > 0 {
 		return CreateTMedicalRecordUserInfoRequestMultiError(errors)
 	}
@@ -771,6 +775,8 @@ func (m *UpdateTMedicalRecordUserInfoRequest) validate(all bool) error {
 	// no validation rules for OutpatientNumber
 
 	// no validation rules for InpatientNumber
+
+	// no validation rules for Address
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordUserInfoRequestMultiError(errors)
