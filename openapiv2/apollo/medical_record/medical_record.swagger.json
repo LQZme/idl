@@ -55,6 +55,10 @@
           "type": "string",
           "title": "门诊流水号"
         },
+        "medical_record_id": {
+          "type": "string",
+          "title": "病历ID"
+        },
         "patient_id": {
           "type": "string",
           "format": "int64",

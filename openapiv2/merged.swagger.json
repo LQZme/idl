@@ -11767,6 +11767,38 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"medicalHbTemps": {
+			"properties": {
+				"name": {
+					"type": "string"
+				},
+				"temp": {
+					"$ref": "#/definitions/medicalHbTempsTemp"
+				}
+			},
+			"type": "object"
+		},
+		"medicalHbTempsTemp": {
+			"properties": {
+				"avg": {
+					"format": "double",
+					"type": "number"
+				},
+				"delta": {
+					"format": "double",
+					"type": "number"
+				},
+				"max": {
+					"format": "double",
+					"type": "number"
+				},
+				"min": {
+					"format": "double",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
 		"medicalInfraredCheckFinishRequest": {
 			"properties": {
 				"checkId": {
@@ -11780,6 +11812,33 @@
 				"result": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalJingluoArray": {
+			"properties": {
+				"circle_deviation": {
+					"format": "double",
+					"type": "number"
+				},
+				"circle_status": {
+					"format": "int64",
+					"type": "string"
+				},
+				"code": {
+					"type": "string"
+				},
+				"jingluo_deviation": {
+					"format": "double",
+					"type": "number"
+				},
+				"jingluo_status": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -12044,6 +12103,116 @@
 					},
 					"title": "list",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalMaskArray": {
+			"properties": {
+				"img_type": {
+					"type": "string"
+				},
+				"mask_code": {
+					"type": "string"
+				},
+				"mask_img": {
+					"type": "string"
+				},
+				"regions": {
+					"items": {
+						"$ref": "#/definitions/medicalMaskArrayRegions",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalMaskArrayRegions": {
+			"properties": {
+				"avg": {
+					"format": "double",
+					"type": "number"
+				},
+				"deltat": {
+					"format": "double",
+					"type": "number"
+				},
+				"label_name": {
+					"type": "string"
+				},
+				"label_number": {
+					"format": "int64",
+					"type": "string"
+				},
+				"max": {
+					"format": "double",
+					"type": "number"
+				},
+				"min": {
+					"format": "double",
+					"type": "number"
+				},
+				"ratio": {
+					"format": "double",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"medicalPointArray": {
+			"properties": {
+				"img_type": {
+					"type": "string"
+				},
+				"points": {
+					"items": {
+						"$ref": "#/definitions/medicalPointArrayPoints",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalPointArrayPoints": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"current_temperature": {
+					"format": "double",
+					"type": "number"
+				},
+				"deltat": {
+					"format": "double",
+					"type": "number"
+				},
+				"deviation": {
+					"format": "double",
+					"type": "number"
+				},
+				"difference": {
+					"format": "double",
+					"type": "number"
+				},
+				"location": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"type": "array"
+				},
+				"name": {
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"type": "string"
+				},
+				"temp": {
+					"format": "double",
+					"type": "number"
 				}
 			},
 			"type": "object"
@@ -12602,6 +12771,40 @@
 					"type": "string"
 				},
 				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalSyndromeContent": {
+			"properties": {
+				"img_type": {
+					"type": "string"
+				},
+				"location": {
+					"$ref": "#/definitions/medicalSyndromeContentLocation"
+				},
+				"mask_code": {
+					"type": "string"
+				},
+				"res": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalSyndromeContentLocation": {
+			"properties": {
+				"region_label": {
+					"type": "string"
+				},
+				"region_location": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				},
+				"region_name": {
 					"type": "string"
 				}
 			},
@@ -18259,6 +18462,10 @@
 					"title": "机构code",
 					"type": "string"
 				},
+				"medical_record_id": {
+					"title": "病历ID",
+					"type": "string"
+				},
 				"name": {
 					"title": "姓名",
 					"type": "string"
@@ -18447,7 +18654,7 @@
 				},
 				"type": {
 					"format": "int64",
-					"title": "诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断",
+					"title": "诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断",
 					"type": "string"
 				},
 				"update_time": {
@@ -18900,12 +19107,24 @@
 					"title": "身份证号",
 					"type": "string"
 				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
 				"name": {
 					"title": "姓名",
 					"type": "string"
 				},
 				"occupation": {
 					"title": "职业",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊ID",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
 					"type": "string"
 				},
 				"phone": {

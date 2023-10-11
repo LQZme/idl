@@ -51,7 +51,7 @@
     },
     "/v1/infrared/check/notify/finish": {
       "post": {
-        "summary": "接收红外检查数据",
+        "summary": "接收红外检查完成通知",
         "operationId": "InfraredCheckService_NotifyInfraredCheckFinish",
         "responses": {
           "200": {

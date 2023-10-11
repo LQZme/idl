@@ -32,7 +32,7 @@ type MedicineDiagnosis struct {
 	ShorthandCode        string `protobuf:"bytes,3,opt,name=shorthand_code,json=shorthandCode,proto3" json:"shorthand_code,omitempty"`                        // 速记码
 	Name                 string `protobuf:"bytes,4,opt,name=name,proto3" json:"name,omitempty"`                                                               // 诊断名称
 	Classification       int64  `protobuf:"varint,5,opt,name=classification,proto3" json:"classification,omitempty"`                                          // 诊断分类 默认为0
-	Type                 int64  `protobuf:"varint,6,opt,name=type,proto3" json:"type,omitempty"`                                                              // 诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
+	Type                 int64  `protobuf:"varint,6,opt,name=type,proto3" json:"type,omitempty"`                                                              // 诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
 	MedicalInsuranceCode string `protobuf:"bytes,7,opt,name=medical_insurance_code,json=medicalInsuranceCode,proto3" json:"medical_insurance_code,omitempty"` // 医保诊断码
 	MedicalInsuranceName string `protobuf:"bytes,8,opt,name=medical_insurance_name,json=medicalInsuranceName,proto3" json:"medical_insurance_name,omitempty"` // 医保诊断名称
 	Status               int64  `protobuf:"varint,9,opt,name=status,proto3" json:"status,omitempty"`                                                          // 状态 1启用 -1停用

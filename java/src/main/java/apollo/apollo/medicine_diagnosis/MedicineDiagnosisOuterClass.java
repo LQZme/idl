@@ -96,7 +96,7 @@ public final class MedicineDiagnosisOuterClass {
 
     /**
      * <pre>
-     * 诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
+     * 诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
      * </pre>
      *
      * <code>int64 type = 6;</code>
@@ -432,7 +432,7 @@ public final class MedicineDiagnosisOuterClass {
     private long type_ = 0L;
     /**
      * <pre>
-     * 诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
+     * 诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
      * </pre>
      *
      * <code>int64 type = 6;</code>
@@ -1642,7 +1642,7 @@ public final class MedicineDiagnosisOuterClass {
       private long type_ ;
       /**
        * <pre>
-       * 诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
+       * 诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
        * </pre>
        *
        * <code>int64 type = 6;</code>
@@ -1654,7 +1654,7 @@ public final class MedicineDiagnosisOuterClass {
       }
       /**
        * <pre>
-       * 诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
+       * 诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
        * </pre>
        *
        * <code>int64 type = 6;</code>
@@ -1670,7 +1670,7 @@ public final class MedicineDiagnosisOuterClass {
       }
       /**
        * <pre>
-       * 诊断类型 0：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
+       * 诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断
        * </pre>
        *
        * <code>int64 type = 6;</code>

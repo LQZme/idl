@@ -26,7 +26,7 @@ type InfraredCheckServiceClient interface {
 	GetTInfraredCheck(ctx context.Context, in *GetTInfraredCheckRequest, opts ...grpc.CallOption) (*ListInfraredCheckResponse, error)
 	// 接收红外检查数据
 	CreateTInfraredCheck(ctx context.Context, in *CreateTInfraredCheckRequest, opts ...grpc.CallOption) (*CreateTInfraredCheckResponse, error)
-	// 接收红外检查数据
+	// 接收红外检查完成通知
 	NotifyInfraredCheckFinish(ctx context.Context, in *InfraredCheckFinishRequest, opts ...grpc.CallOption) (*InfraredCheckFinishResponse, error)
 }
 
@@ -73,7 +73,7 @@ type InfraredCheckServiceServer interface {
 	GetTInfraredCheck(context.Context, *GetTInfraredCheckRequest) (*ListInfraredCheckResponse, error)
 	// 接收红外检查数据
 	CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error)
-	// 接收红外检查数据
+	// 接收红外检查完成通知
 	NotifyInfraredCheckFinish(context.Context, *InfraredCheckFinishRequest) (*InfraredCheckFinishResponse, error)
 	mustEmbedUnimplementedInfraredCheckServiceServer()
 }

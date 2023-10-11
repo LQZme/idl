@@ -552,15 +552,25 @@ func (m *DeviceCountVoResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for CountNum
+	if m.CountNum != nil {
+		// no validation rules for CountNum
+	}
 
-	// no validation rules for OnLineNum
+	if m.OnLineNum != nil {
+		// no validation rules for OnLineNum
+	}
 
-	// no validation rules for OffLineNum
+	if m.OffLineNum != nil {
+		// no validation rules for OffLineNum
+	}
 
-	// no validation rules for UnUseNum
+	if m.UnUseNum != nil {
+		// no validation rules for UnUseNum
+	}
 
-	// no validation rules for UnActivateNum
+	if m.UnActivateNum != nil {
+		// no validation rules for UnActivateNum
+	}
 
 	if len(errors) > 0 {
 		return DeviceCountVoResponseMultiError(errors)
@@ -1133,9 +1143,11 @@ func (m *DeviceServiceNumVo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for UseNumCount
-
 	// no validation rules for DateStr
+
+	if m.UseNumCount != nil {
+		// no validation rules for UseNumCount
+	}
 
 	if len(errors) > 0 {
 		return DeviceServiceNumVoMultiError(errors)
@@ -1359,8 +1371,6 @@ func (m *DeviceLogVoPageResponse) validate(all bool) error {
 
 	// no validation rules for Size
 
-	// no validation rules for Total
-
 	for idx, item := range m.GetItem() {
 		_, _ = idx, item
 
@@ -1393,6 +1403,10 @@ func (m *DeviceLogVoPageResponse) validate(all bool) error {
 			}
 		}
 
+	}
+
+	if m.Total != nil {
+		// no validation rules for Total
 	}
 
 	if len(errors) > 0 {
@@ -1499,7 +1513,9 @@ func (m *DeviceLogVoResponse) validate(all bool) error {
 
 	// no validation rules for EventTypeStr
 
-	// no validation rules for EventInfo
+	if m.EventInfo != nil {
+		// no validation rules for EventInfo
+	}
 
 	if len(errors) > 0 {
 		return DeviceLogVoResponseMultiError(errors)
