@@ -1513,7 +1513,9 @@ func (m *DeviceLogVoResponse) validate(all bool) error {
 
 	// no validation rules for EventTypeStr
 
-	// no validation rules for EventInfo
+	if m.EventInfo != nil {
+		// no validation rules for EventInfo
+	}
 
 	if len(errors) > 0 {
 		return DeviceLogVoResponseMultiError(errors)

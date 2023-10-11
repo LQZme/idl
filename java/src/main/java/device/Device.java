@@ -13968,7 +13968,16 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
+     * @return Whether the eventInfo field is set.
+     */
+    boolean hasEventInfo();
+    /**
+     * <pre>
+     * 事件备注详情
+     * </pre>
+     *
+     * <code>optional string eventInfo = 2;</code>
      * @return The eventInfo.
      */
     java.lang.String getEventInfo();
@@ -13977,7 +13986,7 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
      * @return The bytes for eventInfo.
      */
     com.google.protobuf.ByteString
@@ -14020,6 +14029,7 @@ public final class Device {
               device.Device.DeviceLogVoResponse.class, device.Device.DeviceLogVoResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int EVENTTYPESTR_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object eventTypeStr_ = "";
@@ -14075,7 +14085,19 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
+     * @return Whether the eventInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasEventInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 事件备注详情
+     * </pre>
+     *
+     * <code>optional string eventInfo = 2;</code>
      * @return The eventInfo.
      */
     @java.lang.Override
@@ -14096,7 +14118,7 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
      * @return The bytes for eventInfo.
      */
     @java.lang.Override
@@ -14131,7 +14153,7 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventTypeStr_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, eventTypeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventInfo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, eventInfo_);
       }
       getUnknownFields().writeTo(output);
@@ -14146,7 +14168,7 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventTypeStr_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, eventTypeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventInfo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, eventInfo_);
       }
       size += getUnknownFields().getSerializedSize();
@@ -14166,8 +14188,11 @@ public final class Device {
 
       if (!getEventTypeStr()
           .equals(other.getEventTypeStr())) return false;
-      if (!getEventInfo()
-          .equals(other.getEventInfo())) return false;
+      if (hasEventInfo() != other.hasEventInfo()) return false;
+      if (hasEventInfo()) {
+        if (!getEventInfo()
+            .equals(other.getEventInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14181,8 +14206,10 @@ public final class Device {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + EVENTTYPESTR_FIELD_NUMBER;
       hash = (53 * hash) + getEventTypeStr().hashCode();
-      hash = (37 * hash) + EVENTINFO_FIELD_NUMBER;
-      hash = (53 * hash) + getEventInfo().hashCode();
+      if (hasEventInfo()) {
+        hash = (37 * hash) + EVENTINFO_FIELD_NUMBER;
+        hash = (53 * hash) + getEventInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14352,9 +14379,12 @@ public final class Device {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.eventTypeStr_ = eventTypeStr_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.eventInfo_ = eventInfo_;
+          to_bitField0_ |= 0x00000001;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -14406,7 +14436,7 @@ public final class Device {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getEventInfo().isEmpty()) {
+        if (other.hasEventInfo()) {
           eventInfo_ = other.eventInfo_;
           bitField0_ |= 0x00000002;
           onChanged();
@@ -14562,7 +14592,18 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
+       * @return Whether the eventInfo field is set.
+       */
+      public boolean hasEventInfo() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 事件备注详情
+       * </pre>
+       *
+       * <code>optional string eventInfo = 2;</code>
        * @return The eventInfo.
        */
       public java.lang.String getEventInfo() {
@@ -14582,7 +14623,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @return The bytes for eventInfo.
        */
       public com.google.protobuf.ByteString
@@ -14603,7 +14644,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @param value The eventInfo to set.
        * @return This builder for chaining.
        */
@@ -14620,7 +14661,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventInfo() {
@@ -14634,7 +14675,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @param value The bytes for eventInfo to set.
        * @return This builder for chaining.
        */
@@ -27428,70 +27469,70 @@ public final class Device {
       "eB\n\n\010_endTime\"\201\001\n\027DeviceLogVoPageRespons" +
       "e\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\022\n\005tota" +
       "l\030\003 \001(\003H\000\210\001\001\022)\n\004item\030\004 \003(\0132\033.device.Devi" +
-      "ceLogVoResponseB\010\n\006_total\">\n\023DeviceLogVo" +
-      "Response\022\024\n\014eventTypeStr\030\001 \001(\t\022\021\n\teventI" +
-      "nfo\030\002 \001(\t\"%\n\027DeactivateDeviceRequest\022\n\n\002" +
-      "sn\030\001 \001(\t\"(\n\030DeactivateDeviceResponse\022\014\n\004" +
-      "flag\030\001 \001(\010\"\023\n\021ClinicListRequest\"6\n\022Clini" +
-      "cListResponse\022 \n\004item\030\001 \003(\0132\022.device.Cli" +
-      "nicInfo\"4\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(" +
-      "\t\022\022\n\nclinicName\030\002 \001(\t\":\n\030UnboundDeviceLi" +
-      "stRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(" +
-      "\t\">\n\031UnboundDeviceListResponse\022!\n\005items\030" +
-      "\001 \003(\0132\022.device.DeviceInfo\";\n\nDeviceInfo\022" +
-      "\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model" +
-      "\030\003 \001(\t\"8\n\021BindDeviceRequest\022\022\n\nclinicCod" +
-      "e\030\001 \001(\t\022\017\n\007snCodes\030\002 \003(\t\"\"\n\022BindDeviceRe" +
-      "sponse\022\014\n\004flag\030\001 \001(\010\"\221\001\n\020HeartbeatReques" +
-      "t\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022\034" +
-      "\n\017hardwareVersion\030\003 \001(\tH\000\210\001\001\022\027\n\nclinicCo" +
-      "de\030\004 \001(\tH\001\210\001\001B\022\n\020_hardwareVersionB\r\n\013_cl" +
-      "inicCode\"!\n\021HeartbeatResponse\022\014\n\004flag\030\001 " +
-      "\001(\010\"&\n\023SnCodesQueryRequest\022\017\n\007snCodes\030\001 " +
-      "\003(\t\"C\n\026DeviceInfoListResponse\022)\n\005items\030\001" +
-      " \003(\0132\032.device.DeviceInfoResponse\"\361\001\n\022Dev" +
-      "iceInfoResponse\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareV" +
-      "ersion\030\002 \001(\t\022\027\n\017hardwareVersion\030\003 \001(\t\022\022\n" +
-      "\nclinicCode\030\004 \001(\t\022\022\n\nclinicName\030\005 \001(\t\022\024\n" +
-      "\014deviceStatus\030\006 \001(\005\022\024\n\014activateDate\030\007 \001(" +
-      "\t\022\r\n\005model\030\010 \001(\t\022\024\n\014productionNo\030\t \001(\t\022\020" +
-      "\n\010bindDate\030\n \001(\t\022\022\n\ndeviceName\030\013 \001(\t2\267\n\n" +
-      "\rDeviceService\022s\n\017QueryDeviceList\022\032.devi" +
-      "ce.DeviceInfoQueryDto\032$.device.DeviceInf" +
-      "oListVoPageResponse\"\036\202\323\344\223\002\030\"\023/device-man" +
-      "age/list:\001*\022p\n\020QueryDeviceCount\022\037.device" +
-      ".QueryDeviceCountRequest\032\035.device.Device" +
-      "CountVoResponse\"\034\202\323\344\223\002\026\022\024/device-manage/" +
-      "count\022p\n\023QueryDeviceInfoBySn\022\036.device.Qu" +
-      "eryDeviceInfoRequest\032\034.device.DeviceInfo" +
-      "VoResponse\"\033\202\323\344\223\002\025\022\023/device-manage/info\022" +
-      "\214\001\n\032QueryServiceNumByTimeRange\022$.device." +
-      "QueryDeviceServiceNumRequest\032\".device.De" +
-      "viceServiceNumVoResponse\"$\202\323\344\223\002\036\022\034/devic" +
-      "e-manage/service-count\022|\n\016QueryDeviceLog" +
-      "\022 .device.DeviceLogQueryDtoRequest\032\037.dev" +
-      "ice.DeviceLogVoPageResponse\"\'\202\323\344\223\002!\"\034/de" +
-      "vice-manage/usage-history:\001*\022{\n\020Deactiva" +
-      "teDevice\022\037.device.DeactivateDeviceReques" +
-      "t\032 .device.DeactivateDeviceResponse\"$\202\323\344" +
-      "\223\002\036\"\031/device-manage/deactivate:\001*\022l\n\017Que" +
-      "ryClinicList\022\031.device.ClinicListRequest\032" +
-      "\032.device.ClinicListResponse\"\"\202\323\344\223\002\034\022\032/de" +
-      "vice-manage/clinic-list\022\205\001\n\026QueryUnbound" +
-      "DeviceList\022 .device.UnboundDeviceListReq" +
-      "uest\032!.device.UnboundDeviceListResponse\"" +
-      "&\202\323\344\223\002 \"\033/device-manage/unbound-list:\001*\022" +
-      "c\n\nBindDevice\022\031.device.BindDeviceRequest" +
-      "\032\032.device.BindDeviceResponse\"\036\202\323\344\223\002\030\"\023/d" +
-      "evice-manage/bind:\001*\022e\n\tHeartbeat\022\030.devi" +
-      "ce.HeartbeatRequest\032\031.device.HeartbeatRe" +
-      "sponse\"#\202\323\344\223\002\035\"\030/device-manage/heartbeat" +
-      ":\001*\022\200\001\n\026QueryDeviceAllInfoBySn\022\033.device." +
-      "SnCodesQueryRequest\032\036.device.DeviceInfoL" +
-      "istResponse\")\202\323\344\223\002#\"\036/device-manage/devi" +
-      "ce-all-info:\001*B:\n\006deviceB\006DeviceZ(gitlab" +
-      ".yzygs.com/physician/idl/go/deviceb\006prot" +
-      "o3"
+      "ceLogVoResponseB\010\n\006_total\"Q\n\023DeviceLogVo" +
+      "Response\022\024\n\014eventTypeStr\030\001 \001(\t\022\026\n\teventI" +
+      "nfo\030\002 \001(\tH\000\210\001\001B\014\n\n_eventInfo\"%\n\027Deactiva" +
+      "teDeviceRequest\022\n\n\002sn\030\001 \001(\t\"(\n\030Deactivat" +
+      "eDeviceResponse\022\014\n\004flag\030\001 \001(\010\"\023\n\021ClinicL" +
+      "istRequest\"6\n\022ClinicListResponse\022 \n\004item" +
+      "\030\001 \003(\0132\022.device.ClinicInfo\"4\n\nClinicInfo" +
+      "\022\022\n\nclinicCode\030\001 \001(\t\022\022\n\nclinicName\030\002 \001(\t" +
+      "\":\n\030UnboundDeviceListRequest\022\n\n\002sn\030\001 \001(\t" +
+      "\022\022\n\ndeviceName\030\002 \001(\t\">\n\031UnboundDeviceLis" +
+      "tResponse\022!\n\005items\030\001 \003(\0132\022.device.Device" +
+      "Info\";\n\nDeviceInfo\022\n\n\002sn\030\001 \001(\t\022\022\n\ndevice" +
+      "Name\030\002 \001(\t\022\r\n\005model\030\003 \001(\t\"8\n\021BindDeviceR" +
+      "equest\022\022\n\nclinicCode\030\001 \001(\t\022\017\n\007snCodes\030\002 " +
+      "\003(\t\"\"\n\022BindDeviceResponse\022\014\n\004flag\030\001 \001(\010\"" +
+      "\221\001\n\020HeartbeatRequest\022\n\n\002sn\030\001 \001(\t\022\027\n\017soft" +
+      "wareVersion\030\002 \001(\t\022\034\n\017hardwareVersion\030\003 \001" +
+      "(\tH\000\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH\001\210\001\001B\022\n\020_har" +
+      "dwareVersionB\r\n\013_clinicCode\"!\n\021Heartbeat" +
+      "Response\022\014\n\004flag\030\001 \001(\010\"&\n\023SnCodesQueryRe" +
+      "quest\022\017\n\007snCodes\030\001 \003(\t\"C\n\026DeviceInfoList" +
+      "Response\022)\n\005items\030\001 \003(\0132\032.device.DeviceI" +
+      "nfoResponse\"\361\001\n\022DeviceInfoResponse\022\n\n\002sn" +
+      "\030\001 \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022\027\n\017hardw" +
+      "areVersion\030\003 \001(\t\022\022\n\nclinicCode\030\004 \001(\t\022\022\n\n" +
+      "clinicName\030\005 \001(\t\022\024\n\014deviceStatus\030\006 \001(\005\022\024" +
+      "\n\014activateDate\030\007 \001(\t\022\r\n\005model\030\010 \001(\t\022\024\n\014p" +
+      "roductionNo\030\t \001(\t\022\020\n\010bindDate\030\n \001(\t\022\022\n\nd" +
+      "eviceName\030\013 \001(\t2\267\n\n\rDeviceService\022s\n\017Que" +
+      "ryDeviceList\022\032.device.DeviceInfoQueryDto" +
+      "\032$.device.DeviceInfoListVoPageResponse\"\036" +
+      "\202\323\344\223\002\030\"\023/device-manage/list:\001*\022p\n\020QueryD" +
+      "eviceCount\022\037.device.QueryDeviceCountRequ" +
+      "est\032\035.device.DeviceCountVoResponse\"\034\202\323\344\223" +
+      "\002\026\022\024/device-manage/count\022p\n\023QueryDeviceI" +
+      "nfoBySn\022\036.device.QueryDeviceInfoRequest\032" +
+      "\034.device.DeviceInfoVoResponse\"\033\202\323\344\223\002\025\022\023/" +
+      "device-manage/info\022\214\001\n\032QueryServiceNumBy" +
+      "TimeRange\022$.device.QueryDeviceServiceNum" +
+      "Request\032\".device.DeviceServiceNumVoRespo" +
+      "nse\"$\202\323\344\223\002\036\022\034/device-manage/service-coun" +
+      "t\022|\n\016QueryDeviceLog\022 .device.DeviceLogQu" +
+      "eryDtoRequest\032\037.device.DeviceLogVoPageRe" +
+      "sponse\"\'\202\323\344\223\002!\"\034/device-manage/usage-his" +
+      "tory:\001*\022{\n\020DeactivateDevice\022\037.device.Dea" +
+      "ctivateDeviceRequest\032 .device.Deactivate" +
+      "DeviceResponse\"$\202\323\344\223\002\036\"\031/device-manage/d" +
+      "eactivate:\001*\022l\n\017QueryClinicList\022\031.device" +
+      ".ClinicListRequest\032\032.device.ClinicListRe" +
+      "sponse\"\"\202\323\344\223\002\034\022\032/device-manage/clinic-li" +
+      "st\022\205\001\n\026QueryUnboundDeviceList\022 .device.U" +
+      "nboundDeviceListRequest\032!.device.Unbound" +
+      "DeviceListResponse\"&\202\323\344\223\002 \"\033/device-mana" +
+      "ge/unbound-list:\001*\022c\n\nBindDevice\022\031.devic" +
+      "e.BindDeviceRequest\032\032.device.BindDeviceR" +
+      "esponse\"\036\202\323\344\223\002\030\"\023/device-manage/bind:\001*\022" +
+      "e\n\tHeartbeat\022\030.device.HeartbeatRequest\032\031" +
+      ".device.HeartbeatResponse\"#\202\323\344\223\002\035\"\030/devi" +
+      "ce-manage/heartbeat:\001*\022\200\001\n\026QueryDeviceAl" +
+      "lInfoBySn\022\033.device.SnCodesQueryRequest\032\036" +
+      ".device.DeviceInfoListResponse\")\202\323\344\223\002#\"\036" +
+      "/device-manage/device-all-info:\001*B:\n\006dev" +
+      "iceB\006DeviceZ(gitlab.yzygs.com/physician/" +
+      "idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27576,7 +27617,7 @@ public final class Device {
     internal_static_device_DeviceLogVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogVoResponse_descriptor,
-        new java.lang.String[] { "EventTypeStr", "EventInfo", });
+        new java.lang.String[] { "EventTypeStr", "EventInfo", "EventInfo", });
     internal_static_device_DeactivateDeviceRequest_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_device_DeactivateDeviceRequest_fieldAccessorTable = new
