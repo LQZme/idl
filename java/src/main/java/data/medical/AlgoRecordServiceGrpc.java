@@ -257,7 +257,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *通过主键id获取医疗机构信息数据
+     * 查询算法记录
      * </pre>
      */
     public void getTAlgoRecord(data.medical.AlgoRecord.GetTAlgoRecordRequest request,
@@ -267,7 +267,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *添加医疗机构信息数据
+     * 添加算法记录
      * </pre>
      */
     public void createTAlgoRecord(data.medical.AlgoRecord.CreateTAlgoRecordRequest request,
@@ -277,7 +277,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *更新医疗机构信息数据
+     * 更新算法记录
      * </pre>
      */
     public void updateTAlgoRecord(data.medical.AlgoRecord.UpdateTAlgoRecordRequest request,
@@ -287,7 +287,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *分页时间维度查询医疗机构信息数据
+     * 分页查询算法记录
      * </pre>
      */
     public void queryTAlgoRecordInfo(data.medical.AlgoRecord.QueryTAlgoRecordRequest request,
@@ -382,7 +382,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *通过主键id获取医疗机构信息数据
+     * 查询算法记录
      * </pre>
      */
     public void getTAlgoRecord(data.medical.AlgoRecord.GetTAlgoRecordRequest request,
@@ -393,7 +393,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *添加医疗机构信息数据
+     * 添加算法记录
      * </pre>
      */
     public void createTAlgoRecord(data.medical.AlgoRecord.CreateTAlgoRecordRequest request,
@@ -404,7 +404,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *更新医疗机构信息数据
+     * 更新算法记录
      * </pre>
      */
     public void updateTAlgoRecord(data.medical.AlgoRecord.UpdateTAlgoRecordRequest request,
@@ -415,7 +415,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *分页时间维度查询医疗机构信息数据
+     * 分页查询算法记录
      * </pre>
      */
     public void queryTAlgoRecordInfo(data.medical.AlgoRecord.QueryTAlgoRecordRequest request,
@@ -466,7 +466,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *通过主键id获取医疗机构信息数据
+     * 查询算法记录
      * </pre>
      */
     public data.medical.AlgoRecord.TAlgoRecord getTAlgoRecord(data.medical.AlgoRecord.GetTAlgoRecordRequest request) {
@@ -476,7 +476,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *添加医疗机构信息数据
+     * 添加算法记录
      * </pre>
      */
     public data.medical.AlgoRecord.CreateTAlgoRecordResponse createTAlgoRecord(data.medical.AlgoRecord.CreateTAlgoRecordRequest request) {
@@ -486,7 +486,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *更新医疗机构信息数据
+     * 更新算法记录
      * </pre>
      */
     public data.medical.AlgoRecord.UpdateTAlgoRecordResponse updateTAlgoRecord(data.medical.AlgoRecord.UpdateTAlgoRecordRequest request) {
@@ -496,7 +496,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *分页时间维度查询医疗机构信息数据
+     * 分页查询算法记录
      * </pre>
      */
     public data.medical.AlgoRecord.ListAlgoRecordResponse queryTAlgoRecordInfo(data.medical.AlgoRecord.QueryTAlgoRecordRequest request) {
@@ -544,7 +544,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *通过主键id获取医疗机构信息数据
+     * 查询算法记录
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.AlgoRecord.TAlgoRecord> getTAlgoRecord(
@@ -555,7 +555,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *添加医疗机构信息数据
+     * 添加算法记录
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.AlgoRecord.CreateTAlgoRecordResponse> createTAlgoRecord(
@@ -566,7 +566,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *更新医疗机构信息数据
+     * 更新算法记录
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.AlgoRecord.UpdateTAlgoRecordResponse> updateTAlgoRecord(
@@ -577,7 +577,7 @@ public final class AlgoRecordServiceGrpc {
 
     /**
      * <pre>
-     *分页时间维度查询医疗机构信息数据
+     * 分页查询算法记录
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.AlgoRecord.ListAlgoRecordResponse> queryTAlgoRecordInfo(

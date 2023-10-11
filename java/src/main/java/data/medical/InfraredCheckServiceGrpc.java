@@ -178,7 +178,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 接收红外检查完成通知
      * </pre>
      */
     public void notifyInfraredCheckFinish(data.medical.InfraredCheck.InfraredCheckFinishRequest request,
@@ -251,7 +251,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 接收红外检查完成通知
      * </pre>
      */
     public void notifyInfraredCheckFinish(data.medical.InfraredCheck.InfraredCheckFinishRequest request,
@@ -297,7 +297,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 接收红外检查完成通知
      * </pre>
      */
     public data.medical.InfraredCheck.InfraredCheckFinishResponse notifyInfraredCheckFinish(data.medical.InfraredCheck.InfraredCheckFinishRequest request) {
@@ -344,7 +344,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 接收红外检查完成通知
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredCheck.InfraredCheckFinishResponse> notifyInfraredCheckFinish(

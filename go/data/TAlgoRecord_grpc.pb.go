@@ -22,13 +22,13 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type AlgoRecordServiceClient interface {
-	// 通过主键id获取医疗机构信息数据
+	// 查询算法记录
 	GetTAlgoRecord(ctx context.Context, in *GetTAlgoRecordRequest, opts ...grpc.CallOption) (*TAlgoRecord, error)
-	// 添加医疗机构信息数据
+	// 添加算法记录
 	CreateTAlgoRecord(ctx context.Context, in *CreateTAlgoRecordRequest, opts ...grpc.CallOption) (*CreateTAlgoRecordResponse, error)
-	// 更新医疗机构信息数据
+	// 更新算法记录
 	UpdateTAlgoRecord(ctx context.Context, in *UpdateTAlgoRecordRequest, opts ...grpc.CallOption) (*UpdateTAlgoRecordResponse, error)
-	// 分页时间维度查询医疗机构信息数据
+	// 分页查询算法记录
 	QueryTAlgoRecordInfo(ctx context.Context, in *QueryTAlgoRecordRequest, opts ...grpc.CallOption) (*ListAlgoRecordResponse, error)
 	// 接收头面2.0算法推送数据
 	ReceiveFaceV2TAlgoRecord(ctx context.Context, in *ReceiveTAlgoRecordRequest, opts ...grpc.CallOption) (*ReceiveTAlgoRecordResponse, error)
@@ -102,13 +102,13 @@ func (c *algoRecordServiceClient) ReceiveBodyV2TAlgoRecord(ctx context.Context, 
 // All implementations must embed UnimplementedAlgoRecordServiceServer
 // for forward compatibility
 type AlgoRecordServiceServer interface {
-	// 通过主键id获取医疗机构信息数据
+	// 查询算法记录
 	GetTAlgoRecord(context.Context, *GetTAlgoRecordRequest) (*TAlgoRecord, error)
-	// 添加医疗机构信息数据
+	// 添加算法记录
 	CreateTAlgoRecord(context.Context, *CreateTAlgoRecordRequest) (*CreateTAlgoRecordResponse, error)
-	// 更新医疗机构信息数据
+	// 更新算法记录
 	UpdateTAlgoRecord(context.Context, *UpdateTAlgoRecordRequest) (*UpdateTAlgoRecordResponse, error)
-	// 分页时间维度查询医疗机构信息数据
+	// 分页查询算法记录
 	QueryTAlgoRecordInfo(context.Context, *QueryTAlgoRecordRequest) (*ListAlgoRecordResponse, error)
 	// 接收头面2.0算法推送数据
 	ReceiveFaceV2TAlgoRecord(context.Context, *ReceiveTAlgoRecordRequest) (*ReceiveTAlgoRecordResponse, error)
