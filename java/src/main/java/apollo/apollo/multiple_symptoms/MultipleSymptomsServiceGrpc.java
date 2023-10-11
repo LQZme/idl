@@ -46,6 +46,37 @@ public final class MultipleSymptomsServiceGrpc {
     return getGetDiseaseTreeMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam,
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp> getGetSymptomsElementScoreMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetSymptomsElementScore",
+      requestType = apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.class,
+      responseType = apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam,
+      apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp> getGetSymptomsElementScoreMethod() {
+    io.grpc.MethodDescriptor<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam, apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp> getGetSymptomsElementScoreMethod;
+    if ((getGetSymptomsElementScoreMethod = MultipleSymptomsServiceGrpc.getGetSymptomsElementScoreMethod) == null) {
+      synchronized (MultipleSymptomsServiceGrpc.class) {
+        if ((getGetSymptomsElementScoreMethod = MultipleSymptomsServiceGrpc.getGetSymptomsElementScoreMethod) == null) {
+          MultipleSymptomsServiceGrpc.getGetSymptomsElementScoreMethod = getGetSymptomsElementScoreMethod =
+              io.grpc.MethodDescriptor.<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam, apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSymptomsElementScore"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp.getDefaultInstance()))
+              .setSchemaDescriptor(new MultipleSymptomsServiceMethodDescriptorSupplier("GetSymptomsElementScore"))
+              .build();
+        }
+      }
+    }
+    return getGetSymptomsElementScoreMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -104,6 +135,16 @@ public final class MultipleSymptomsServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseTreeMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *获取症素分数
+     * </pre>
+     */
+    public void getSymptomsElementScore(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam request,
+        io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSymptomsElementScoreMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -113,6 +154,13 @@ public final class MultipleSymptomsServiceGrpc {
                 com.google.protobuf.Empty,
                 apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>(
                   this, METHODID_GET_DISEASE_TREE)))
+          .addMethod(
+            getGetSymptomsElementScoreMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam,
+                apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp>(
+                  this, METHODID_GET_SYMPTOMS_ELEMENT_SCORE)))
           .build();
     }
   }
@@ -141,6 +189,17 @@ public final class MultipleSymptomsServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDiseaseTreeMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *获取症素分数
+     * </pre>
+     */
+    public void getSymptomsElementScore(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam request,
+        io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetSymptomsElementScoreMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -165,6 +224,16 @@ public final class MultipleSymptomsServiceGrpc {
     public apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp getDiseaseTree(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDiseaseTreeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取症素分数
+     * </pre>
+     */
+    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp getSymptomsElementScore(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetSymptomsElementScoreMethod(), getCallOptions(), request);
     }
   }
 
@@ -192,9 +261,21 @@ public final class MultipleSymptomsServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDiseaseTreeMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *获取症素分数
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp> getSymptomsElementScore(
+        apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetSymptomsElementScoreMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_DISEASE_TREE = 0;
+  private static final int METHODID_GET_SYMPTOMS_ELEMENT_SCORE = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -216,6 +297,10 @@ public final class MultipleSymptomsServiceGrpc {
         case METHODID_GET_DISEASE_TREE:
           serviceImpl.getDiseaseTree((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>) responseObserver);
+          break;
+        case METHODID_GET_SYMPTOMS_ELEMENT_SCORE:
+          serviceImpl.getSymptomsElementScore((apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam) request,
+              (io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreResp>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -279,6 +364,7 @@ public final class MultipleSymptomsServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MultipleSymptomsServiceFileDescriptorSupplier())
               .addMethod(getGetDiseaseTreeMethod())
+              .addMethod(getGetSymptomsElementScoreMethod())
               .build();
         }
       }
