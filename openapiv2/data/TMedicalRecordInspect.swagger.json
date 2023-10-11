@@ -425,6 +425,10 @@
         "objective": {
           "type": "string",
           "title": "检查目的"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -484,6 +488,10 @@
           "type": "integer",
           "format": "int32",
           "title": "条数"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -778,6 +786,10 @@
         "objective": {
           "type": "string",
           "title": "检查目的"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
@@ -1064,6 +1076,10 @@
         "objective": {
           "type": "string",
           "title": "检查目的"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },

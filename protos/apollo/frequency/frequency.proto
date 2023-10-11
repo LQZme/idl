@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package apollo.frequency;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/frequency";
+option java_package = "apollo.frequency";
+option java_outer_classname = "FrequencyOuterClass";
+import "google/protobuf/empty.proto";
+
+service FrequencyService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {};
+  // 创建
+  rpc Create(Frequency) returns(Frequency) {};
+  // 更新
+  rpc Update(Frequency) returns(Frequency) {};
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
+}
+
+// 频次表
+message Frequency {
+  int64 id = 1;
+  string code = 2; // 助记码
+  string name = 3; // 名称
+  int64 daily_usage_times = 4; // 日用次数
+  string time = 5; // 时间
+  int64 lx_type = 6; // LX类型 0：每天执行 1：隔天执行 2：按周执行  时间：当类型为0，时间为（8,），每天八点执行；当类型为2，时间为（3,），每周三执行
+  string remark = 7; // 备注
+  string create_time = 8; // 创建时间
+  string update_time = 9; // 更新时间
+}
+
+message ListResponse {
+  repeated Frequency items = 1;
+}
+
+message DeleteRequest {
+  int64 id = 1;
+}

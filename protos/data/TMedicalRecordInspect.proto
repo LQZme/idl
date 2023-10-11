@@ -63,9 +63,9 @@ message TMedicalRecordInspect {
   //住院号
   string inpatientNumber = 6;
   //患者类型代码CV09.00.404
-  string userType = 7;
+  string patientType = 7;
   //患者姓名
-  string userName = 8;
+  string patientName = 8;
   //性别编码GB/T2261.1
   string sex = 9;
   //年龄(岁)
@@ -190,6 +190,8 @@ message TMedicalRecordInspect {
   string disease_abstract = 69;
   //检查目的
   string objective = 70;
+  //门诊流水号
+  string outpatientNo = 71;
 }
 
 
@@ -209,9 +211,9 @@ message CreateTMedicalRecordInspectRequest {
   //住院号
   string inpatientNumber = 5;
   //患者类型代码CV09.00.404
-  string userType = 6;
+  string patientType = 6;
   //患者姓名
-  string userName = 7;
+  string patientName = 7;
   //性别编码GB/T2261.1
   string sex = 8;
   //年龄(岁)
@@ -332,6 +334,8 @@ message CreateTMedicalRecordInspectRequest {
   string disease_abstract = 66;
   //检查目的
   string objective = 67;
+  //门诊流水号
+  string outpatientNo = 68;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -354,9 +358,9 @@ message UpdateTMedicalRecordInspectRequest {
   //住院号
   string inpatientNumber = 6;
   //患者类型代码CV09.00.404
-  string userType = 7;
+  string patientType = 7;
   //患者姓名
-  string userName = 8;
+  string patientName = 8;
   //性别编码GB/T2261.1
   string sex = 9;
   //年龄(岁)
@@ -477,6 +481,8 @@ message UpdateTMedicalRecordInspectRequest {
   string disease_abstract = 67;
   //检查目的
   string objective = 68;
+  //门诊流水号
+  string outpatientNo = 69;
 }
 
 message UpdateTMedicalRecordInspectResponse {
@@ -497,6 +503,8 @@ message QueryTMedicalRecordInspectRequest {
   int32 pageNum = 5;
   //条数
   int32 pageSize =6;
+  //门诊流水号
+  string outpatientNo = 7;
 }
 
 message ListMedicalRecordInspectResponse {
