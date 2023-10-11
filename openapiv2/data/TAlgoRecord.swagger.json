@@ -674,7 +674,7 @@
           "title": "检查id"
         },
         "responseParam": {
-          "$ref": "#/definitions/medicalReceiveTAlgoRecordRequest",
+          "type": "string",
           "title": "响应参数"
         }
       }
