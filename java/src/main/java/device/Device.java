@@ -5463,7 +5463,16 @@ public final class Device {
      * 设备总数
      * </pre>
      *
-     * <code>int64 countNum = 1;</code>
+     * <code>optional int64 countNum = 1;</code>
+     * @return Whether the countNum field is set.
+     */
+    boolean hasCountNum();
+    /**
+     * <pre>
+     * 设备总数
+     * </pre>
+     *
+     * <code>optional int64 countNum = 1;</code>
      * @return The countNum.
      */
     long getCountNum();
@@ -5473,7 +5482,16 @@ public final class Device {
      * 在线数量
      * </pre>
      *
-     * <code>int64 onLineNum = 2;</code>
+     * <code>optional int64 onLineNum = 2;</code>
+     * @return Whether the onLineNum field is set.
+     */
+    boolean hasOnLineNum();
+    /**
+     * <pre>
+     * 在线数量
+     * </pre>
+     *
+     * <code>optional int64 onLineNum = 2;</code>
      * @return The onLineNum.
      */
     long getOnLineNum();
@@ -5483,7 +5501,16 @@ public final class Device {
      * 离线数量
      * </pre>
      *
-     * <code>int64 offLineNum = 3;</code>
+     * <code>optional int64 offLineNum = 3;</code>
+     * @return Whether the offLineNum field is set.
+     */
+    boolean hasOffLineNum();
+    /**
+     * <pre>
+     * 离线数量
+     * </pre>
+     *
+     * <code>optional int64 offLineNum = 3;</code>
      * @return The offLineNum.
      */
     long getOffLineNum();
@@ -5493,7 +5520,16 @@ public final class Device {
      * 停用数量
      * </pre>
      *
-     * <code>int64 unUseNum = 4;</code>
+     * <code>optional int64 unUseNum = 4;</code>
+     * @return Whether the unUseNum field is set.
+     */
+    boolean hasUnUseNum();
+    /**
+     * <pre>
+     * 停用数量
+     * </pre>
+     *
+     * <code>optional int64 unUseNum = 4;</code>
      * @return The unUseNum.
      */
     long getUnUseNum();
@@ -5503,7 +5539,16 @@ public final class Device {
      * 未激活数量
      * </pre>
      *
-     * <code>int64 unActivateNum = 5;</code>
+     * <code>optional int64 unActivateNum = 5;</code>
+     * @return Whether the unActivateNum field is set.
+     */
+    boolean hasUnActivateNum();
+    /**
+     * <pre>
+     * 未激活数量
+     * </pre>
+     *
+     * <code>optional int64 unActivateNum = 5;</code>
      * @return The unActivateNum.
      */
     long getUnActivateNum();
@@ -5543,6 +5588,7 @@ public final class Device {
               device.Device.DeviceCountVoResponse.class, device.Device.DeviceCountVoResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int COUNTNUM_FIELD_NUMBER = 1;
     private long countNum_ = 0L;
     /**
@@ -5550,7 +5596,19 @@ public final class Device {
      * 设备总数
      * </pre>
      *
-     * <code>int64 countNum = 1;</code>
+     * <code>optional int64 countNum = 1;</code>
+     * @return Whether the countNum field is set.
+     */
+    @java.lang.Override
+    public boolean hasCountNum() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 设备总数
+     * </pre>
+     *
+     * <code>optional int64 countNum = 1;</code>
      * @return The countNum.
      */
     @java.lang.Override
@@ -5565,7 +5623,19 @@ public final class Device {
      * 在线数量
      * </pre>
      *
-     * <code>int64 onLineNum = 2;</code>
+     * <code>optional int64 onLineNum = 2;</code>
+     * @return Whether the onLineNum field is set.
+     */
+    @java.lang.Override
+    public boolean hasOnLineNum() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * 在线数量
+     * </pre>
+     *
+     * <code>optional int64 onLineNum = 2;</code>
      * @return The onLineNum.
      */
     @java.lang.Override
@@ -5580,7 +5650,19 @@ public final class Device {
      * 离线数量
      * </pre>
      *
-     * <code>int64 offLineNum = 3;</code>
+     * <code>optional int64 offLineNum = 3;</code>
+     * @return Whether the offLineNum field is set.
+     */
+    @java.lang.Override
+    public boolean hasOffLineNum() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 离线数量
+     * </pre>
+     *
+     * <code>optional int64 offLineNum = 3;</code>
      * @return The offLineNum.
      */
     @java.lang.Override
@@ -5595,7 +5677,19 @@ public final class Device {
      * 停用数量
      * </pre>
      *
-     * <code>int64 unUseNum = 4;</code>
+     * <code>optional int64 unUseNum = 4;</code>
+     * @return Whether the unUseNum field is set.
+     */
+    @java.lang.Override
+    public boolean hasUnUseNum() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 停用数量
+     * </pre>
+     *
+     * <code>optional int64 unUseNum = 4;</code>
      * @return The unUseNum.
      */
     @java.lang.Override
@@ -5610,7 +5704,19 @@ public final class Device {
      * 未激活数量
      * </pre>
      *
-     * <code>int64 unActivateNum = 5;</code>
+     * <code>optional int64 unActivateNum = 5;</code>
+     * @return Whether the unActivateNum field is set.
+     */
+    @java.lang.Override
+    public boolean hasUnActivateNum() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * 未激活数量
+     * </pre>
+     *
+     * <code>optional int64 unActivateNum = 5;</code>
      * @return The unActivateNum.
      */
     @java.lang.Override
@@ -5632,19 +5738,19 @@ public final class Device {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (countNum_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeInt64(1, countNum_);
       }
-      if (onLineNum_ != 0L) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeInt64(2, onLineNum_);
       }
-      if (offLineNum_ != 0L) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeInt64(3, offLineNum_);
       }
-      if (unUseNum_ != 0L) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         output.writeInt64(4, unUseNum_);
       }
-      if (unActivateNum_ != 0L) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         output.writeInt64(5, unActivateNum_);
       }
       getUnknownFields().writeTo(output);
@@ -5656,23 +5762,23 @@ public final class Device {
       if (size != -1) return size;
 
       size = 0;
-      if (countNum_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, countNum_);
       }
-      if (onLineNum_ != 0L) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, onLineNum_);
       }
-      if (offLineNum_ != 0L) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(3, offLineNum_);
       }
-      if (unUseNum_ != 0L) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, unUseNum_);
       }
-      if (unActivateNum_ != 0L) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, unActivateNum_);
       }
@@ -5691,16 +5797,31 @@ public final class Device {
       }
       device.Device.DeviceCountVoResponse other = (device.Device.DeviceCountVoResponse) obj;
 
-      if (getCountNum()
-          != other.getCountNum()) return false;
-      if (getOnLineNum()
-          != other.getOnLineNum()) return false;
-      if (getOffLineNum()
-          != other.getOffLineNum()) return false;
-      if (getUnUseNum()
-          != other.getUnUseNum()) return false;
-      if (getUnActivateNum()
-          != other.getUnActivateNum()) return false;
+      if (hasCountNum() != other.hasCountNum()) return false;
+      if (hasCountNum()) {
+        if (getCountNum()
+            != other.getCountNum()) return false;
+      }
+      if (hasOnLineNum() != other.hasOnLineNum()) return false;
+      if (hasOnLineNum()) {
+        if (getOnLineNum()
+            != other.getOnLineNum()) return false;
+      }
+      if (hasOffLineNum() != other.hasOffLineNum()) return false;
+      if (hasOffLineNum()) {
+        if (getOffLineNum()
+            != other.getOffLineNum()) return false;
+      }
+      if (hasUnUseNum() != other.hasUnUseNum()) return false;
+      if (hasUnUseNum()) {
+        if (getUnUseNum()
+            != other.getUnUseNum()) return false;
+      }
+      if (hasUnActivateNum() != other.hasUnActivateNum()) return false;
+      if (hasUnActivateNum()) {
+        if (getUnActivateNum()
+            != other.getUnActivateNum()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5712,21 +5833,31 @@ public final class Device {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COUNTNUM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCountNum());
-      hash = (37 * hash) + ONLINENUM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getOnLineNum());
-      hash = (37 * hash) + OFFLINENUM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getOffLineNum());
-      hash = (37 * hash) + UNUSENUM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUnUseNum());
-      hash = (37 * hash) + UNACTIVATENUM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUnActivateNum());
+      if (hasCountNum()) {
+        hash = (37 * hash) + COUNTNUM_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCountNum());
+      }
+      if (hasOnLineNum()) {
+        hash = (37 * hash) + ONLINENUM_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getOnLineNum());
+      }
+      if (hasOffLineNum()) {
+        hash = (37 * hash) + OFFLINENUM_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getOffLineNum());
+      }
+      if (hasUnUseNum()) {
+        hash = (37 * hash) + UNUSENUM_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getUnUseNum());
+      }
+      if (hasUnActivateNum()) {
+        hash = (37 * hash) + UNACTIVATENUM_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getUnActivateNum());
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5896,21 +6027,28 @@ public final class Device {
 
       private void buildPartial0(device.Device.DeviceCountVoResponse result) {
         int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.countNum_ = countNum_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.onLineNum_ = onLineNum_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.offLineNum_ = offLineNum_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.unUseNum_ = unUseNum_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.unActivateNum_ = unActivateNum_;
+          to_bitField0_ |= 0x00000010;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -5957,19 +6095,19 @@ public final class Device {
 
       public Builder mergeFrom(device.Device.DeviceCountVoResponse other) {
         if (other == device.Device.DeviceCountVoResponse.getDefaultInstance()) return this;
-        if (other.getCountNum() != 0L) {
+        if (other.hasCountNum()) {
           setCountNum(other.getCountNum());
         }
-        if (other.getOnLineNum() != 0L) {
+        if (other.hasOnLineNum()) {
           setOnLineNum(other.getOnLineNum());
         }
-        if (other.getOffLineNum() != 0L) {
+        if (other.hasOffLineNum()) {
           setOffLineNum(other.getOffLineNum());
         }
-        if (other.getUnUseNum() != 0L) {
+        if (other.hasUnUseNum()) {
           setUnUseNum(other.getUnUseNum());
         }
-        if (other.getUnActivateNum() != 0L) {
+        if (other.hasUnActivateNum()) {
           setUnActivateNum(other.getUnActivateNum());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -6046,7 +6184,19 @@ public final class Device {
        * 设备总数
        * </pre>
        *
-       * <code>int64 countNum = 1;</code>
+       * <code>optional int64 countNum = 1;</code>
+       * @return Whether the countNum field is set.
+       */
+      @java.lang.Override
+      public boolean hasCountNum() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 设备总数
+       * </pre>
+       *
+       * <code>optional int64 countNum = 1;</code>
        * @return The countNum.
        */
       @java.lang.Override
@@ -6058,7 +6208,7 @@ public final class Device {
        * 设备总数
        * </pre>
        *
-       * <code>int64 countNum = 1;</code>
+       * <code>optional int64 countNum = 1;</code>
        * @param value The countNum to set.
        * @return This builder for chaining.
        */
@@ -6074,7 +6224,7 @@ public final class Device {
        * 设备总数
        * </pre>
        *
-       * <code>int64 countNum = 1;</code>
+       * <code>optional int64 countNum = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountNum() {
@@ -6090,7 +6240,19 @@ public final class Device {
        * 在线数量
        * </pre>
        *
-       * <code>int64 onLineNum = 2;</code>
+       * <code>optional int64 onLineNum = 2;</code>
+       * @return Whether the onLineNum field is set.
+       */
+      @java.lang.Override
+      public boolean hasOnLineNum() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 在线数量
+       * </pre>
+       *
+       * <code>optional int64 onLineNum = 2;</code>
        * @return The onLineNum.
        */
       @java.lang.Override
@@ -6102,7 +6264,7 @@ public final class Device {
        * 在线数量
        * </pre>
        *
-       * <code>int64 onLineNum = 2;</code>
+       * <code>optional int64 onLineNum = 2;</code>
        * @param value The onLineNum to set.
        * @return This builder for chaining.
        */
@@ -6118,7 +6280,7 @@ public final class Device {
        * 在线数量
        * </pre>
        *
-       * <code>int64 onLineNum = 2;</code>
+       * <code>optional int64 onLineNum = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOnLineNum() {
@@ -6134,7 +6296,19 @@ public final class Device {
        * 离线数量
        * </pre>
        *
-       * <code>int64 offLineNum = 3;</code>
+       * <code>optional int64 offLineNum = 3;</code>
+       * @return Whether the offLineNum field is set.
+       */
+      @java.lang.Override
+      public boolean hasOffLineNum() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 离线数量
+       * </pre>
+       *
+       * <code>optional int64 offLineNum = 3;</code>
        * @return The offLineNum.
        */
       @java.lang.Override
@@ -6146,7 +6320,7 @@ public final class Device {
        * 离线数量
        * </pre>
        *
-       * <code>int64 offLineNum = 3;</code>
+       * <code>optional int64 offLineNum = 3;</code>
        * @param value The offLineNum to set.
        * @return This builder for chaining.
        */
@@ -6162,7 +6336,7 @@ public final class Device {
        * 离线数量
        * </pre>
        *
-       * <code>int64 offLineNum = 3;</code>
+       * <code>optional int64 offLineNum = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOffLineNum() {
@@ -6178,7 +6352,19 @@ public final class Device {
        * 停用数量
        * </pre>
        *
-       * <code>int64 unUseNum = 4;</code>
+       * <code>optional int64 unUseNum = 4;</code>
+       * @return Whether the unUseNum field is set.
+       */
+      @java.lang.Override
+      public boolean hasUnUseNum() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 停用数量
+       * </pre>
+       *
+       * <code>optional int64 unUseNum = 4;</code>
        * @return The unUseNum.
        */
       @java.lang.Override
@@ -6190,7 +6376,7 @@ public final class Device {
        * 停用数量
        * </pre>
        *
-       * <code>int64 unUseNum = 4;</code>
+       * <code>optional int64 unUseNum = 4;</code>
        * @param value The unUseNum to set.
        * @return This builder for chaining.
        */
@@ -6206,7 +6392,7 @@ public final class Device {
        * 停用数量
        * </pre>
        *
-       * <code>int64 unUseNum = 4;</code>
+       * <code>optional int64 unUseNum = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnUseNum() {
@@ -6222,7 +6408,19 @@ public final class Device {
        * 未激活数量
        * </pre>
        *
-       * <code>int64 unActivateNum = 5;</code>
+       * <code>optional int64 unActivateNum = 5;</code>
+       * @return Whether the unActivateNum field is set.
+       */
+      @java.lang.Override
+      public boolean hasUnActivateNum() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 未激活数量
+       * </pre>
+       *
+       * <code>optional int64 unActivateNum = 5;</code>
        * @return The unActivateNum.
        */
       @java.lang.Override
@@ -6234,7 +6432,7 @@ public final class Device {
        * 未激活数量
        * </pre>
        *
-       * <code>int64 unActivateNum = 5;</code>
+       * <code>optional int64 unActivateNum = 5;</code>
        * @param value The unActivateNum to set.
        * @return This builder for chaining.
        */
@@ -6250,7 +6448,7 @@ public final class Device {
        * 未激活数量
        * </pre>
        *
-       * <code>int64 unActivateNum = 5;</code>
+       * <code>optional int64 unActivateNum = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnActivateNum() {
@@ -10646,7 +10844,16 @@ public final class Device {
      * 使用次数
      * </pre>
      *
-     * <code>int64 useNumCount = 1;</code>
+     * <code>optional int64 useNumCount = 1;</code>
+     * @return Whether the useNumCount field is set.
+     */
+    boolean hasUseNumCount();
+    /**
+     * <pre>
+     * 使用次数
+     * </pre>
+     *
+     * <code>optional int64 useNumCount = 1;</code>
      * @return The useNumCount.
      */
     long getUseNumCount();
@@ -10707,6 +10914,7 @@ public final class Device {
               device.Device.DeviceServiceNumVo.class, device.Device.DeviceServiceNumVo.Builder.class);
     }
 
+    private int bitField0_;
     public static final int USENUMCOUNT_FIELD_NUMBER = 1;
     private long useNumCount_ = 0L;
     /**
@@ -10714,7 +10922,19 @@ public final class Device {
      * 使用次数
      * </pre>
      *
-     * <code>int64 useNumCount = 1;</code>
+     * <code>optional int64 useNumCount = 1;</code>
+     * @return Whether the useNumCount field is set.
+     */
+    @java.lang.Override
+    public boolean hasUseNumCount() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 使用次数
+     * </pre>
+     *
+     * <code>optional int64 useNumCount = 1;</code>
      * @return The useNumCount.
      */
     @java.lang.Override
@@ -10783,7 +11003,7 @@ public final class Device {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (useNumCount_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeInt64(1, useNumCount_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dateStr_)) {
@@ -10798,7 +11018,7 @@ public final class Device {
       if (size != -1) return size;
 
       size = 0;
-      if (useNumCount_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, useNumCount_);
       }
@@ -10820,8 +11040,11 @@ public final class Device {
       }
       device.Device.DeviceServiceNumVo other = (device.Device.DeviceServiceNumVo) obj;
 
-      if (getUseNumCount()
-          != other.getUseNumCount()) return false;
+      if (hasUseNumCount() != other.hasUseNumCount()) return false;
+      if (hasUseNumCount()) {
+        if (getUseNumCount()
+            != other.getUseNumCount()) return false;
+      }
       if (!getDateStr()
           .equals(other.getDateStr())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -10835,9 +11058,11 @@ public final class Device {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + USENUMCOUNT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUseNumCount());
+      if (hasUseNumCount()) {
+        hash = (37 * hash) + USENUMCOUNT_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getUseNumCount());
+      }
       hash = (37 * hash) + DATESTR_FIELD_NUMBER;
       hash = (53 * hash) + getDateStr().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -11006,12 +11231,15 @@ public final class Device {
 
       private void buildPartial0(device.Device.DeviceServiceNumVo result) {
         int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.useNumCount_ = useNumCount_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dateStr_ = dateStr_;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -11058,7 +11286,7 @@ public final class Device {
 
       public Builder mergeFrom(device.Device.DeviceServiceNumVo other) {
         if (other == device.Device.DeviceServiceNumVo.getDefaultInstance()) return this;
-        if (other.getUseNumCount() != 0L) {
+        if (other.hasUseNumCount()) {
           setUseNumCount(other.getUseNumCount());
         }
         if (!other.getDateStr().isEmpty()) {
@@ -11125,7 +11353,19 @@ public final class Device {
        * 使用次数
        * </pre>
        *
-       * <code>int64 useNumCount = 1;</code>
+       * <code>optional int64 useNumCount = 1;</code>
+       * @return Whether the useNumCount field is set.
+       */
+      @java.lang.Override
+      public boolean hasUseNumCount() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 使用次数
+       * </pre>
+       *
+       * <code>optional int64 useNumCount = 1;</code>
        * @return The useNumCount.
        */
       @java.lang.Override
@@ -11137,7 +11377,7 @@ public final class Device {
        * 使用次数
        * </pre>
        *
-       * <code>int64 useNumCount = 1;</code>
+       * <code>optional int64 useNumCount = 1;</code>
        * @param value The useNumCount to set.
        * @return This builder for chaining.
        */
@@ -11153,7 +11393,7 @@ public final class Device {
        * 使用次数
        * </pre>
        *
-       * <code>int64 useNumCount = 1;</code>
+       * <code>optional int64 useNumCount = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseNumCount() {
@@ -12513,7 +12753,16 @@ public final class Device {
      * 总数
      * </pre>
      *
-     * <code>int64 total = 3;</code>
+     * <code>optional int64 total = 3;</code>
+     * @return Whether the total field is set.
+     */
+    boolean hasTotal();
+    /**
+     * <pre>
+     * 总数
+     * </pre>
+     *
+     * <code>optional int64 total = 3;</code>
      * @return The total.
      */
     long getTotal();
@@ -12598,6 +12847,7 @@ public final class Device {
               device.Device.DeviceLogVoPageResponse.class, device.Device.DeviceLogVoPageResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int CURRENT_FIELD_NUMBER = 1;
     private long current_ = 0L;
     /**
@@ -12635,7 +12885,19 @@ public final class Device {
      * 总数
      * </pre>
      *
-     * <code>int64 total = 3;</code>
+     * <code>optional int64 total = 3;</code>
+     * @return Whether the total field is set.
+     */
+    @java.lang.Override
+    public boolean hasTotal() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 总数
+     * </pre>
+     *
+     * <code>optional int64 total = 3;</code>
      * @return The total.
      */
     @java.lang.Override
@@ -12724,7 +12986,7 @@ public final class Device {
       if (size_ != 0L) {
         output.writeInt64(2, size_);
       }
-      if (total_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeInt64(3, total_);
       }
       for (int i = 0; i < item_.size(); i++) {
@@ -12747,7 +13009,7 @@ public final class Device {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, size_);
       }
-      if (total_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(3, total_);
       }
@@ -12774,8 +13036,11 @@ public final class Device {
           != other.getCurrent()) return false;
       if (getSize()
           != other.getSize()) return false;
-      if (getTotal()
-          != other.getTotal()) return false;
+      if (hasTotal() != other.hasTotal()) return false;
+      if (hasTotal()) {
+        if (getTotal()
+            != other.getTotal()) return false;
+      }
       if (!getItemList()
           .equals(other.getItemList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -12795,9 +13060,11 @@ public final class Device {
       hash = (37 * hash) + SIZE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getSize());
-      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTotal());
+      if (hasTotal()) {
+        hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getTotal());
+      }
       if (getItemCount() > 0) {
         hash = (37 * hash) + ITEM_FIELD_NUMBER;
         hash = (53 * hash) + getItemList().hashCode();
@@ -12995,9 +13262,12 @@ public final class Device {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.size_ = size_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.total_ = total_;
+          to_bitField0_ |= 0x00000001;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -13050,7 +13320,7 @@ public final class Device {
         if (other.getSize() != 0L) {
           setSize(other.getSize());
         }
-        if (other.getTotal() != 0L) {
+        if (other.hasTotal()) {
           setTotal(other.getTotal());
         }
         if (itemBuilder_ == null) {
@@ -13244,7 +13514,19 @@ public final class Device {
        * 总数
        * </pre>
        *
-       * <code>int64 total = 3;</code>
+       * <code>optional int64 total = 3;</code>
+       * @return Whether the total field is set.
+       */
+      @java.lang.Override
+      public boolean hasTotal() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 总数
+       * </pre>
+       *
+       * <code>optional int64 total = 3;</code>
        * @return The total.
        */
       @java.lang.Override
@@ -13256,7 +13538,7 @@ public final class Device {
        * 总数
        * </pre>
        *
-       * <code>int64 total = 3;</code>
+       * <code>optional int64 total = 3;</code>
        * @param value The total to set.
        * @return This builder for chaining.
        */
@@ -13272,7 +13554,7 @@ public final class Device {
        * 总数
        * </pre>
        *
-       * <code>int64 total = 3;</code>
+       * <code>optional int64 total = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotal() {
@@ -13686,7 +13968,16 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
+     * @return Whether the eventInfo field is set.
+     */
+    boolean hasEventInfo();
+    /**
+     * <pre>
+     * 事件备注详情
+     * </pre>
+     *
+     * <code>optional string eventInfo = 2;</code>
      * @return The eventInfo.
      */
     java.lang.String getEventInfo();
@@ -13695,7 +13986,7 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
      * @return The bytes for eventInfo.
      */
     com.google.protobuf.ByteString
@@ -13738,6 +14029,7 @@ public final class Device {
               device.Device.DeviceLogVoResponse.class, device.Device.DeviceLogVoResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int EVENTTYPESTR_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object eventTypeStr_ = "";
@@ -13793,7 +14085,19 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
+     * @return Whether the eventInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasEventInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 事件备注详情
+     * </pre>
+     *
+     * <code>optional string eventInfo = 2;</code>
      * @return The eventInfo.
      */
     @java.lang.Override
@@ -13814,7 +14118,7 @@ public final class Device {
      * 事件备注详情
      * </pre>
      *
-     * <code>string eventInfo = 2;</code>
+     * <code>optional string eventInfo = 2;</code>
      * @return The bytes for eventInfo.
      */
     @java.lang.Override
@@ -13849,7 +14153,7 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventTypeStr_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, eventTypeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventInfo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, eventInfo_);
       }
       getUnknownFields().writeTo(output);
@@ -13864,7 +14168,7 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventTypeStr_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, eventTypeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eventInfo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, eventInfo_);
       }
       size += getUnknownFields().getSerializedSize();
@@ -13884,8 +14188,11 @@ public final class Device {
 
       if (!getEventTypeStr()
           .equals(other.getEventTypeStr())) return false;
-      if (!getEventInfo()
-          .equals(other.getEventInfo())) return false;
+      if (hasEventInfo() != other.hasEventInfo()) return false;
+      if (hasEventInfo()) {
+        if (!getEventInfo()
+            .equals(other.getEventInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13899,8 +14206,10 @@ public final class Device {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + EVENTTYPESTR_FIELD_NUMBER;
       hash = (53 * hash) + getEventTypeStr().hashCode();
-      hash = (37 * hash) + EVENTINFO_FIELD_NUMBER;
-      hash = (53 * hash) + getEventInfo().hashCode();
+      if (hasEventInfo()) {
+        hash = (37 * hash) + EVENTINFO_FIELD_NUMBER;
+        hash = (53 * hash) + getEventInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14070,9 +14379,12 @@ public final class Device {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.eventTypeStr_ = eventTypeStr_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.eventInfo_ = eventInfo_;
+          to_bitField0_ |= 0x00000001;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -14124,7 +14436,7 @@ public final class Device {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getEventInfo().isEmpty()) {
+        if (other.hasEventInfo()) {
           eventInfo_ = other.eventInfo_;
           bitField0_ |= 0x00000002;
           onChanged();
@@ -14280,7 +14592,18 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
+       * @return Whether the eventInfo field is set.
+       */
+      public boolean hasEventInfo() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 事件备注详情
+       * </pre>
+       *
+       * <code>optional string eventInfo = 2;</code>
        * @return The eventInfo.
        */
       public java.lang.String getEventInfo() {
@@ -14300,7 +14623,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @return The bytes for eventInfo.
        */
       public com.google.protobuf.ByteString
@@ -14321,7 +14644,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @param value The eventInfo to set.
        * @return This builder for chaining.
        */
@@ -14338,7 +14661,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventInfo() {
@@ -14352,7 +14675,7 @@ public final class Device {
        * 事件备注详情
        * </pre>
        *
-       * <code>string eventInfo = 2;</code>
+       * <code>optional string eventInfo = 2;</code>
        * @param value The bytes for eventInfo to set.
        * @return This builder for chaining.
        */
@@ -27104,112 +27427,118 @@ public final class Device {
   static {
     java.lang.String[] descriptorData = {
       "\n\023device/device.proto\022\006device\032\034google/ap" +
-      "i/annotations.proto\"\377\001\n\022DeviceInfoQueryD" +
-      "to\022\017\n\002sn\030\001 \001(\tH\000\210\001\001\022\027\n\ndeviceName\030\002 \001(\tH" +
-      "\001\210\001\001\022\033\n\016bindClinicCode\030\003 \001(\tH\002\210\001\001\022\033\n\016act" +
-      "ivateStatus\030\004 \001(\005H\003\210\001\001\022\031\n\014deviceStatus\030\005" +
-      " \001(\005H\004\210\001\001\022\017\n\007current\030\006 \001(\005\022\014\n\004size\030\007 \001(\005" +
-      "B\005\n\003_snB\r\n\013_deviceNameB\021\n\017_bindClinicCod" +
-      "eB\021\n\017_activateStatusB\017\n\r_deviceStatus\"}\n" +
-      "\034DeviceInfoListVoPageResponse\022\017\n\007current" +
-      "\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022/\n\005i" +
-      "tems\030\004 \003(\0132 .device.DeviceInfoListVoResp" +
-      "onse\"\346\001\n\030DeviceInfoListVoResponse\022\n\n\002sn\030" +
-      "\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model\030\003 \001(\t" +
-      "\022\017\n\007typeStr\030\004 \001(\t\022\022\n\nclinicName\030\005 \001(\t\022\031\n" +
-      "\021activateStatusStr\030\006 \001(\t\022\024\n\014activateDate" +
-      "\030\007 \001(\t\022\026\n\016lastUploadTime\030\010 \001(\t\022\027\n\017device" +
-      "StatusStr\030\t \001(\t\022\024\n\014deviceStatus\030\013 \001(\005\"-\n" +
-      "\027QueryDeviceCountRequest\022\022\n\nclinicCode\030\001" +
-      " \001(\t\"y\n\025DeviceCountVoResponse\022\020\n\010countNu" +
-      "m\030\001 \001(\003\022\021\n\tonLineNum\030\002 \001(\003\022\022\n\noffLineNum" +
-      "\030\003 \001(\003\022\020\n\010unUseNum\030\004 \001(\003\022\025\n\runActivateNu" +
-      "m\030\005 \001(\003\"$\n\026QueryDeviceInfoRequest\022\n\n\002sn\030" +
-      "\001 \001(\t\"\346\001\n\024DeviceInfoVoResponse\022\n\n\002sn\030\001 \001" +
-      "(\t\022\017\n\007typeStr\030\002 \001(\t\022\024\n\014productionNo\030\003 \001(" +
-      "\t\022\027\n\017softwareVersion\030\004 \001(\t\022\027\n\017hardwareVe" +
-      "rsion\030\005 \001(\t\022\022\n\nclinicName\030\006 \001(\t\022\024\n\014activ" +
-      "ateDate\030\007 \001(\t\022\020\n\010bindDate\030\010 \001(\t\022\027\n\017devic" +
-      "eStatusStr\030\t \001(\t\022\024\n\014deviceStatus\030\n \001(\005\":" +
-      "\n\034QueryDeviceServiceNumRequest\022\n\n\002sn\030\001 \001" +
-      "(\t\022\016\n\006offset\030\002 \001(\005\"F\n\032DeviceServiceNumVo" +
-      "Response\022(\n\004item\030\001 \003(\0132\032.device.DeviceSe" +
-      "rviceNumVo\":\n\022DeviceServiceNumVo\022\023\n\013useN" +
-      "umCount\030\001 \001(\003\022\017\n\007dateStr\030\002 \001(\t\"\224\001\n\030Devic" +
-      "eLogQueryDtoRequest\022\n\n\002sn\030\001 \001(\t\022\026\n\tevent" +
-      "Type\030\002 \001(\005H\000\210\001\001\022\026\n\tstartTime\030\003 \001(\tH\001\210\001\001\022" +
-      "\024\n\007endTime\030\004 \001(\tH\002\210\001\001B\014\n\n_eventTypeB\014\n\n_" +
-      "startTimeB\n\n\010_endTime\"r\n\027DeviceLogVoPage" +
-      "Response\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022" +
-      "\r\n\005total\030\003 \001(\003\022)\n\004item\030\004 \003(\0132\033.device.De" +
-      "viceLogVoResponse\">\n\023DeviceLogVoResponse" +
-      "\022\024\n\014eventTypeStr\030\001 \001(\t\022\021\n\teventInfo\030\002 \001(" +
-      "\t\"%\n\027DeactivateDeviceRequest\022\n\n\002sn\030\001 \001(\t" +
-      "\"(\n\030DeactivateDeviceResponse\022\014\n\004flag\030\001 \001" +
-      "(\010\"\023\n\021ClinicListRequest\"6\n\022ClinicListRes" +
-      "ponse\022 \n\004item\030\001 \003(\0132\022.device.ClinicInfo\"" +
-      "4\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(\t\022\022\n\ncli" +
-      "nicName\030\002 \001(\t\":\n\030UnboundDeviceListReques" +
-      "t\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\">\n\031Unb" +
-      "oundDeviceListResponse\022!\n\005items\030\001 \003(\0132\022." +
-      "device.DeviceInfo\";\n\nDeviceInfo\022\n\n\002sn\030\001 " +
-      "\001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model\030\003 \001(\t\"8" +
-      "\n\021BindDeviceRequest\022\022\n\nclinicCode\030\001 \001(\t\022" +
-      "\017\n\007snCodes\030\002 \003(\t\"\"\n\022BindDeviceResponse\022\014" +
-      "\n\004flag\030\001 \001(\010\"\221\001\n\020HeartbeatRequest\022\n\n\002sn\030" +
-      "\001 \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022\034\n\017hardwa" +
-      "reVersion\030\003 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\004 \001(\t" +
-      "H\001\210\001\001B\022\n\020_hardwareVersionB\r\n\013_clinicCode" +
-      "\"!\n\021HeartbeatResponse\022\014\n\004flag\030\001 \001(\010\"&\n\023S" +
-      "nCodesQueryRequest\022\017\n\007snCodes\030\001 \003(\t\"C\n\026D" +
-      "eviceInfoListResponse\022)\n\005items\030\001 \003(\0132\032.d" +
-      "evice.DeviceInfoResponse\"\361\001\n\022DeviceInfoR" +
-      "esponse\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareVersion\030\002" +
-      " \001(\t\022\027\n\017hardwareVersion\030\003 \001(\t\022\022\n\nclinicC" +
-      "ode\030\004 \001(\t\022\022\n\nclinicName\030\005 \001(\t\022\024\n\014deviceS" +
-      "tatus\030\006 \001(\005\022\024\n\014activateDate\030\007 \001(\t\022\r\n\005mod" +
-      "el\030\010 \001(\t\022\024\n\014productionNo\030\t \001(\t\022\020\n\010bindDa" +
-      "te\030\n \001(\t\022\022\n\ndeviceName\030\013 \001(\t2\267\n\n\rDeviceS" +
-      "ervice\022s\n\017QueryDeviceList\022\032.device.Devic" +
-      "eInfoQueryDto\032$.device.DeviceInfoListVoP" +
-      "ageResponse\"\036\202\323\344\223\002\030\"\023/device-manage/list" +
-      ":\001*\022p\n\020QueryDeviceCount\022\037.device.QueryDe" +
-      "viceCountRequest\032\035.device.DeviceCountVoR" +
-      "esponse\"\034\202\323\344\223\002\026\022\024/device-manage/count\022p\n" +
-      "\023QueryDeviceInfoBySn\022\036.device.QueryDevic" +
-      "eInfoRequest\032\034.device.DeviceInfoVoRespon" +
-      "se\"\033\202\323\344\223\002\025\022\023/device-manage/info\022\214\001\n\032Quer" +
-      "yServiceNumByTimeRange\022$.device.QueryDev" +
-      "iceServiceNumRequest\032\".device.DeviceServ" +
-      "iceNumVoResponse\"$\202\323\344\223\002\036\022\034/device-manage" +
-      "/service-count\022|\n\016QueryDeviceLog\022 .devic" +
-      "e.DeviceLogQueryDtoRequest\032\037.device.Devi" +
-      "ceLogVoPageResponse\"\'\202\323\344\223\002!\"\034/device-man" +
-      "age/usage-history:\001*\022{\n\020DeactivateDevice" +
-      "\022\037.device.DeactivateDeviceRequest\032 .devi" +
-      "ce.DeactivateDeviceResponse\"$\202\323\344\223\002\036\"\031/de" +
-      "vice-manage/deactivate:\001*\022l\n\017QueryClinic" +
-      "List\022\031.device.ClinicListRequest\032\032.device" +
-      ".ClinicListResponse\"\"\202\323\344\223\002\034\022\032/device-man" +
-      "age/clinic-list\022\205\001\n\026QueryUnboundDeviceLi" +
-      "st\022 .device.UnboundDeviceListRequest\032!.d" +
-      "evice.UnboundDeviceListResponse\"&\202\323\344\223\002 \"" +
-      "\033/device-manage/unbound-list:\001*\022c\n\nBindD" +
-      "evice\022\031.device.BindDeviceRequest\032\032.devic" +
-      "e.BindDeviceResponse\"\036\202\323\344\223\002\030\"\023/device-ma" +
-      "nage/bind:\001*\022e\n\tHeartbeat\022\030.device.Heart" +
-      "beatRequest\032\031.device.HeartbeatResponse\"#" +
-      "\202\323\344\223\002\035\"\030/device-manage/heartbeat:\001*\022\200\001\n\026" +
-      "QueryDeviceAllInfoBySn\022\033.device.SnCodesQ" +
-      "ueryRequest\032\036.device.DeviceInfoListRespo" +
-      "nse\")\202\323\344\223\002#\"\036/device-manage/device-all-i" +
-      "nfo:\001*B:\n\006deviceB\006DeviceZ(gitlab.yzygs.c" +
-      "om/physician/idl/go/deviceb\006proto3"
+      "i/annotations.proto\032\036google/protobuf/wra" +
+      "ppers.proto\"\377\001\n\022DeviceInfoQueryDto\022\017\n\002sn" +
+      "\030\001 \001(\tH\000\210\001\001\022\027\n\ndeviceName\030\002 \001(\tH\001\210\001\001\022\033\n\016" +
+      "bindClinicCode\030\003 \001(\tH\002\210\001\001\022\033\n\016activateSta" +
+      "tus\030\004 \001(\005H\003\210\001\001\022\031\n\014deviceStatus\030\005 \001(\005H\004\210\001" +
+      "\001\022\017\n\007current\030\006 \001(\005\022\014\n\004size\030\007 \001(\005B\005\n\003_snB" +
+      "\r\n\013_deviceNameB\021\n\017_bindClinicCodeB\021\n\017_ac" +
+      "tivateStatusB\017\n\r_deviceStatus\"}\n\034DeviceI" +
+      "nfoListVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014" +
+      "\n\004size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022/\n\005items\030\004 \003" +
+      "(\0132 .device.DeviceInfoListVoResponse\"\346\001\n" +
+      "\030DeviceInfoListVoResponse\022\n\n\002sn\030\001 \001(\t\022\022\n" +
+      "\ndeviceName\030\002 \001(\t\022\r\n\005model\030\003 \001(\t\022\017\n\007type" +
+      "Str\030\004 \001(\t\022\022\n\nclinicName\030\005 \001(\t\022\031\n\021activat" +
+      "eStatusStr\030\006 \001(\t\022\024\n\014activateDate\030\007 \001(\t\022\026" +
+      "\n\016lastUploadTime\030\010 \001(\t\022\027\n\017deviceStatusSt" +
+      "r\030\t \001(\t\022\024\n\014deviceStatus\030\013 \001(\005\"-\n\027QueryDe" +
+      "viceCountRequest\022\022\n\nclinicCode\030\001 \001(\t\"\333\001\n" +
+      "\025DeviceCountVoResponse\022\025\n\010countNum\030\001 \001(\003" +
+      "H\000\210\001\001\022\026\n\tonLineNum\030\002 \001(\003H\001\210\001\001\022\027\n\noffLine" +
+      "Num\030\003 \001(\003H\002\210\001\001\022\025\n\010unUseNum\030\004 \001(\003H\003\210\001\001\022\032\n" +
+      "\runActivateNum\030\005 \001(\003H\004\210\001\001B\013\n\t_countNumB\014" +
+      "\n\n_onLineNumB\r\n\013_offLineNumB\013\n\t_unUseNum" +
+      "B\020\n\016_unActivateNum\"$\n\026QueryDeviceInfoReq" +
+      "uest\022\n\n\002sn\030\001 \001(\t\"\346\001\n\024DeviceInfoVoRespons" +
+      "e\022\n\n\002sn\030\001 \001(\t\022\017\n\007typeStr\030\002 \001(\t\022\024\n\014produc" +
+      "tionNo\030\003 \001(\t\022\027\n\017softwareVersion\030\004 \001(\t\022\027\n" +
+      "\017hardwareVersion\030\005 \001(\t\022\022\n\nclinicName\030\006 \001" +
+      "(\t\022\024\n\014activateDate\030\007 \001(\t\022\020\n\010bindDate\030\010 \001" +
+      "(\t\022\027\n\017deviceStatusStr\030\t \001(\t\022\024\n\014deviceSta" +
+      "tus\030\n \001(\005\":\n\034QueryDeviceServiceNumReques" +
+      "t\022\n\n\002sn\030\001 \001(\t\022\016\n\006offset\030\002 \001(\005\"F\n\032DeviceS" +
+      "erviceNumVoResponse\022(\n\004item\030\001 \003(\0132\032.devi" +
+      "ce.DeviceServiceNumVo\"O\n\022DeviceServiceNu" +
+      "mVo\022\030\n\013useNumCount\030\001 \001(\003H\000\210\001\001\022\017\n\007dateStr" +
+      "\030\002 \001(\tB\016\n\014_useNumCount\"\224\001\n\030DeviceLogQuer" +
+      "yDtoRequest\022\n\n\002sn\030\001 \001(\t\022\026\n\teventType\030\002 \001" +
+      "(\005H\000\210\001\001\022\026\n\tstartTime\030\003 \001(\tH\001\210\001\001\022\024\n\007endTi" +
+      "me\030\004 \001(\tH\002\210\001\001B\014\n\n_eventTypeB\014\n\n_startTim" +
+      "eB\n\n\010_endTime\"\201\001\n\027DeviceLogVoPageRespons" +
+      "e\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\022\n\005tota" +
+      "l\030\003 \001(\003H\000\210\001\001\022)\n\004item\030\004 \003(\0132\033.device.Devi" +
+      "ceLogVoResponseB\010\n\006_total\"Q\n\023DeviceLogVo" +
+      "Response\022\024\n\014eventTypeStr\030\001 \001(\t\022\026\n\teventI" +
+      "nfo\030\002 \001(\tH\000\210\001\001B\014\n\n_eventInfo\"%\n\027Deactiva" +
+      "teDeviceRequest\022\n\n\002sn\030\001 \001(\t\"(\n\030Deactivat" +
+      "eDeviceResponse\022\014\n\004flag\030\001 \001(\010\"\023\n\021ClinicL" +
+      "istRequest\"6\n\022ClinicListResponse\022 \n\004item" +
+      "\030\001 \003(\0132\022.device.ClinicInfo\"4\n\nClinicInfo" +
+      "\022\022\n\nclinicCode\030\001 \001(\t\022\022\n\nclinicName\030\002 \001(\t" +
+      "\":\n\030UnboundDeviceListRequest\022\n\n\002sn\030\001 \001(\t" +
+      "\022\022\n\ndeviceName\030\002 \001(\t\">\n\031UnboundDeviceLis" +
+      "tResponse\022!\n\005items\030\001 \003(\0132\022.device.Device" +
+      "Info\";\n\nDeviceInfo\022\n\n\002sn\030\001 \001(\t\022\022\n\ndevice" +
+      "Name\030\002 \001(\t\022\r\n\005model\030\003 \001(\t\"8\n\021BindDeviceR" +
+      "equest\022\022\n\nclinicCode\030\001 \001(\t\022\017\n\007snCodes\030\002 " +
+      "\003(\t\"\"\n\022BindDeviceResponse\022\014\n\004flag\030\001 \001(\010\"" +
+      "\221\001\n\020HeartbeatRequest\022\n\n\002sn\030\001 \001(\t\022\027\n\017soft" +
+      "wareVersion\030\002 \001(\t\022\034\n\017hardwareVersion\030\003 \001" +
+      "(\tH\000\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH\001\210\001\001B\022\n\020_har" +
+      "dwareVersionB\r\n\013_clinicCode\"!\n\021Heartbeat" +
+      "Response\022\014\n\004flag\030\001 \001(\010\"&\n\023SnCodesQueryRe" +
+      "quest\022\017\n\007snCodes\030\001 \003(\t\"C\n\026DeviceInfoList" +
+      "Response\022)\n\005items\030\001 \003(\0132\032.device.DeviceI" +
+      "nfoResponse\"\361\001\n\022DeviceInfoResponse\022\n\n\002sn" +
+      "\030\001 \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022\027\n\017hardw" +
+      "areVersion\030\003 \001(\t\022\022\n\nclinicCode\030\004 \001(\t\022\022\n\n" +
+      "clinicName\030\005 \001(\t\022\024\n\014deviceStatus\030\006 \001(\005\022\024" +
+      "\n\014activateDate\030\007 \001(\t\022\r\n\005model\030\010 \001(\t\022\024\n\014p" +
+      "roductionNo\030\t \001(\t\022\020\n\010bindDate\030\n \001(\t\022\022\n\nd" +
+      "eviceName\030\013 \001(\t2\267\n\n\rDeviceService\022s\n\017Que" +
+      "ryDeviceList\022\032.device.DeviceInfoQueryDto" +
+      "\032$.device.DeviceInfoListVoPageResponse\"\036" +
+      "\202\323\344\223\002\030\"\023/device-manage/list:\001*\022p\n\020QueryD" +
+      "eviceCount\022\037.device.QueryDeviceCountRequ" +
+      "est\032\035.device.DeviceCountVoResponse\"\034\202\323\344\223" +
+      "\002\026\022\024/device-manage/count\022p\n\023QueryDeviceI" +
+      "nfoBySn\022\036.device.QueryDeviceInfoRequest\032" +
+      "\034.device.DeviceInfoVoResponse\"\033\202\323\344\223\002\025\022\023/" +
+      "device-manage/info\022\214\001\n\032QueryServiceNumBy" +
+      "TimeRange\022$.device.QueryDeviceServiceNum" +
+      "Request\032\".device.DeviceServiceNumVoRespo" +
+      "nse\"$\202\323\344\223\002\036\022\034/device-manage/service-coun" +
+      "t\022|\n\016QueryDeviceLog\022 .device.DeviceLogQu" +
+      "eryDtoRequest\032\037.device.DeviceLogVoPageRe" +
+      "sponse\"\'\202\323\344\223\002!\"\034/device-manage/usage-his" +
+      "tory:\001*\022{\n\020DeactivateDevice\022\037.device.Dea" +
+      "ctivateDeviceRequest\032 .device.Deactivate" +
+      "DeviceResponse\"$\202\323\344\223\002\036\"\031/device-manage/d" +
+      "eactivate:\001*\022l\n\017QueryClinicList\022\031.device" +
+      ".ClinicListRequest\032\032.device.ClinicListRe" +
+      "sponse\"\"\202\323\344\223\002\034\022\032/device-manage/clinic-li" +
+      "st\022\205\001\n\026QueryUnboundDeviceList\022 .device.U" +
+      "nboundDeviceListRequest\032!.device.Unbound" +
+      "DeviceListResponse\"&\202\323\344\223\002 \"\033/device-mana" +
+      "ge/unbound-list:\001*\022c\n\nBindDevice\022\031.devic" +
+      "e.BindDeviceRequest\032\032.device.BindDeviceR" +
+      "esponse\"\036\202\323\344\223\002\030\"\023/device-manage/bind:\001*\022" +
+      "e\n\tHeartbeat\022\030.device.HeartbeatRequest\032\031" +
+      ".device.HeartbeatResponse\"#\202\323\344\223\002\035\"\030/devi" +
+      "ce-manage/heartbeat:\001*\022\200\001\n\026QueryDeviceAl" +
+      "lInfoBySn\022\033.device.SnCodesQueryRequest\032\036" +
+      ".device.DeviceInfoListResponse\")\202\323\344\223\002#\"\036" +
+      "/device-manage/device-all-info:\001*B:\n\006dev" +
+      "iceB\006DeviceZ(gitlab.yzygs.com/physician/" +
+      "idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.protobuf.WrappersProto.getDescriptor(),
         });
     internal_static_device_DeviceInfoQueryDto_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -27240,7 +27569,7 @@ public final class Device {
     internal_static_device_DeviceCountVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceCountVoResponse_descriptor,
-        new java.lang.String[] { "CountNum", "OnLineNum", "OffLineNum", "UnUseNum", "UnActivateNum", });
+        new java.lang.String[] { "CountNum", "OnLineNum", "OffLineNum", "UnUseNum", "UnActivateNum", "CountNum", "OnLineNum", "OffLineNum", "UnUseNum", "UnActivateNum", });
     internal_static_device_QueryDeviceInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_device_QueryDeviceInfoRequest_fieldAccessorTable = new
@@ -27270,7 +27599,7 @@ public final class Device {
     internal_static_device_DeviceServiceNumVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceServiceNumVo_descriptor,
-        new java.lang.String[] { "UseNumCount", "DateStr", });
+        new java.lang.String[] { "UseNumCount", "DateStr", "UseNumCount", });
     internal_static_device_DeviceLogQueryDtoRequest_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_device_DeviceLogQueryDtoRequest_fieldAccessorTable = new
@@ -27282,13 +27611,13 @@ public final class Device {
     internal_static_device_DeviceLogVoPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogVoPageResponse_descriptor,
-        new java.lang.String[] { "Current", "Size", "Total", "Item", });
+        new java.lang.String[] { "Current", "Size", "Total", "Item", "Total", });
     internal_static_device_DeviceLogVoResponse_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_device_DeviceLogVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogVoResponse_descriptor,
-        new java.lang.String[] { "EventTypeStr", "EventInfo", });
+        new java.lang.String[] { "EventTypeStr", "EventInfo", "EventInfo", });
     internal_static_device_DeactivateDeviceRequest_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_device_DeactivateDeviceRequest_fieldAccessorTable = new
@@ -27385,6 +27714,7 @@ public final class Device {
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
+    com.google.protobuf.WrappersProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

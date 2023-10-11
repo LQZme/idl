@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/device";
 option java_package = "device";
 option java_outer_classname = "Device";
 import "google/api/annotations.proto";
+import "google/protobuf/wrappers.proto";
 
 // 设备管理
 service DeviceService {
@@ -154,15 +155,15 @@ message QueryDeviceCountRequest {
 
 message DeviceCountVoResponse {
   // 设备总数
-  int64 countNum = 1;
+  optional int64 countNum = 1;
   // 在线数量
-  int64 onLineNum = 2;
+  optional int64 onLineNum = 2;
   // 离线数量
-  int64 offLineNum = 3;
+  optional int64 offLineNum = 3;
   // 停用数量
-  int64 unUseNum = 4;
+  optional int64 unUseNum = 4;
   // 未激活数量
-  int64 unActivateNum = 5;
+  optional int64 unActivateNum = 5;
 }
 
 message QueryDeviceInfoRequest {
@@ -207,7 +208,7 @@ message DeviceServiceNumVoResponse {
 
 message DeviceServiceNumVo {
   // 使用次数
-  int64 useNumCount = 1;
+  optional int64 useNumCount = 1;
   // 时间 (2023-09-11)
   string dateStr = 2;
 }
@@ -229,7 +230,7 @@ message DeviceLogVoPageResponse {
   // 每页显示条数
   int64 size = 2;
   // 总数
-  int64 total = 3;
+  optional int64 total = 3;
   // 数据数组
   repeated DeviceLogVoResponse item = 4;
 }
@@ -237,7 +238,7 @@ message DeviceLogVoResponse {
   // 事件类型
   string eventTypeStr = 1;
   // 事件备注详情
-  string eventInfo = 2;
+  optional string eventInfo = 2;
 }
 
 message DeactivateDeviceRequest {
