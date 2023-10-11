@@ -5273,16 +5273,16 @@ public final class Check {
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
-     * <code>repeated int64 temperatures = 2;</code>
+     * <code>repeated int32 temperatures = 2;</code>
      * @return A list containing the temperatures.
      */
-    java.util.List<java.lang.Long> getTemperaturesList();
+    java.util.List<java.lang.Integer> getTemperaturesList();
     /**
      * <pre>
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
-     * <code>repeated int64 temperatures = 2;</code>
+     * <code>repeated int32 temperatures = 2;</code>
      * @return The count of temperatures.
      */
     int getTemperaturesCount();
@@ -5291,41 +5291,41 @@ public final class Check {
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
-     * <code>repeated int64 temperatures = 2;</code>
+     * <code>repeated int32 temperatures = 2;</code>
      * @param index The index of the element to return.
      * @return The temperatures at the given index.
      */
-    long getTemperatures(int index);
+    int getTemperatures(int index);
 
     /**
      * <pre>
      *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
      * </pre>
      *
-     * <code>int64 temperatureCoefficient = 3;</code>
+     * <code>int32 temperatureCoefficient = 3;</code>
      * @return The temperatureCoefficient.
      */
-    long getTemperatureCoefficient();
+    int getTemperatureCoefficient();
 
     /**
      * <pre>
      * 图像宽度，不能为空，单位为像素
      * </pre>
      *
-     * <code>int64 imageWidth = 4;</code>
+     * <code>int32 imageWidth = 4;</code>
      * @return The imageWidth.
      */
-    long getImageWidth();
+    int getImageWidth();
 
     /**
      * <pre>
      * 图像高度，不能为空，单位为像素
      * </pre>
      *
-     * <code>int64 imageHeight = 5;</code>
+     * <code>int32 imageHeight = 5;</code>
      * @return The imageHeight.
      */
-    long getImageHeight();
+    int getImageHeight();
 
     /**
      * <pre>
@@ -5487,7 +5487,7 @@ public final class Check {
     }
     private InfraredDataRequest() {
       msgId_ = "";
-      temperatures_ = emptyLongList();
+      temperatures_ = emptyIntList();
       positionType_ = "";
       acquisitionTime_ = "";
       environParams_ = java.util.Collections.emptyList();
@@ -5577,17 +5577,17 @@ public final class Check {
 
     public static final int TEMPERATURES_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList temperatures_;
+    private com.google.protobuf.Internal.IntList temperatures_;
     /**
      * <pre>
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
-     * <code>repeated int64 temperatures = 2;</code>
+     * <code>repeated int32 temperatures = 2;</code>
      * @return A list containing the temperatures.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Long>
+    public java.util.List<java.lang.Integer>
         getTemperaturesList() {
       return temperatures_;
     }
@@ -5596,7 +5596,7 @@ public final class Check {
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
-     * <code>repeated int64 temperatures = 2;</code>
+     * <code>repeated int32 temperatures = 2;</code>
      * @return The count of temperatures.
      */
     public int getTemperaturesCount() {
@@ -5607,57 +5607,57 @@ public final class Check {
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
-     * <code>repeated int64 temperatures = 2;</code>
+     * <code>repeated int32 temperatures = 2;</code>
      * @param index The index of the element to return.
      * @return The temperatures at the given index.
      */
-    public long getTemperatures(int index) {
-      return temperatures_.getLong(index);
+    public int getTemperatures(int index) {
+      return temperatures_.getInt(index);
     }
     private int temperaturesMemoizedSerializedSize = -1;
 
     public static final int TEMPERATURECOEFFICIENT_FIELD_NUMBER = 3;
-    private long temperatureCoefficient_ = 0L;
+    private int temperatureCoefficient_ = 0;
     /**
      * <pre>
      *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
      * </pre>
      *
-     * <code>int64 temperatureCoefficient = 3;</code>
+     * <code>int32 temperatureCoefficient = 3;</code>
      * @return The temperatureCoefficient.
      */
     @java.lang.Override
-    public long getTemperatureCoefficient() {
+    public int getTemperatureCoefficient() {
       return temperatureCoefficient_;
     }
 
     public static final int IMAGEWIDTH_FIELD_NUMBER = 4;
-    private long imageWidth_ = 0L;
+    private int imageWidth_ = 0;
     /**
      * <pre>
      * 图像宽度，不能为空，单位为像素
      * </pre>
      *
-     * <code>int64 imageWidth = 4;</code>
+     * <code>int32 imageWidth = 4;</code>
      * @return The imageWidth.
      */
     @java.lang.Override
-    public long getImageWidth() {
+    public int getImageWidth() {
       return imageWidth_;
     }
 
     public static final int IMAGEHEIGHT_FIELD_NUMBER = 5;
-    private long imageHeight_ = 0L;
+    private int imageHeight_ = 0;
     /**
      * <pre>
      * 图像高度，不能为空，单位为像素
      * </pre>
      *
-     * <code>int64 imageHeight = 5;</code>
+     * <code>int32 imageHeight = 5;</code>
      * @return The imageHeight.
      */
     @java.lang.Override
-    public long getImageHeight() {
+    public int getImageHeight() {
       return imageHeight_;
     }
 
@@ -5957,16 +5957,16 @@ public final class Check {
         output.writeUInt32NoTag(temperaturesMemoizedSerializedSize);
       }
       for (int i = 0; i < temperatures_.size(); i++) {
-        output.writeInt64NoTag(temperatures_.getLong(i));
+        output.writeInt32NoTag(temperatures_.getInt(i));
       }
-      if (temperatureCoefficient_ != 0L) {
-        output.writeInt64(3, temperatureCoefficient_);
+      if (temperatureCoefficient_ != 0) {
+        output.writeInt32(3, temperatureCoefficient_);
       }
-      if (imageWidth_ != 0L) {
-        output.writeInt64(4, imageWidth_);
+      if (imageWidth_ != 0) {
+        output.writeInt32(4, imageWidth_);
       }
-      if (imageHeight_ != 0L) {
-        output.writeInt64(5, imageHeight_);
+      if (imageHeight_ != 0) {
+        output.writeInt32(5, imageHeight_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, positionType_);
@@ -5999,7 +5999,7 @@ public final class Check {
         int dataSize = 0;
         for (int i = 0; i < temperatures_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt64SizeNoTag(temperatures_.getLong(i));
+            .computeInt32SizeNoTag(temperatures_.getInt(i));
         }
         size += dataSize;
         if (!getTemperaturesList().isEmpty()) {
@@ -6009,17 +6009,17 @@ public final class Check {
         }
         temperaturesMemoizedSerializedSize = dataSize;
       }
-      if (temperatureCoefficient_ != 0L) {
+      if (temperatureCoefficient_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, temperatureCoefficient_);
+          .computeInt32Size(3, temperatureCoefficient_);
       }
-      if (imageWidth_ != 0L) {
+      if (imageWidth_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, imageWidth_);
+          .computeInt32Size(4, imageWidth_);
       }
-      if (imageHeight_ != 0L) {
+      if (imageHeight_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, imageHeight_);
+          .computeInt32Size(5, imageHeight_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, positionType_);
@@ -6101,14 +6101,11 @@ public final class Check {
         hash = (53 * hash) + getTemperaturesList().hashCode();
       }
       hash = (37 * hash) + TEMPERATURECOEFFICIENT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTemperatureCoefficient());
+      hash = (53 * hash) + getTemperatureCoefficient();
       hash = (37 * hash) + IMAGEWIDTH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getImageWidth());
+      hash = (53 * hash) + getImageWidth();
       hash = (37 * hash) + IMAGEHEIGHT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getImageHeight());
+      hash = (53 * hash) + getImageHeight();
       if (hasPositionType()) {
         hash = (37 * hash) + POSITIONTYPE_FIELD_NUMBER;
         hash = (53 * hash) + getPositionType().hashCode();
@@ -6261,10 +6258,10 @@ public final class Check {
         super.clear();
         bitField0_ = 0;
         msgId_ = "";
-        temperatures_ = emptyLongList();
-        temperatureCoefficient_ = 0L;
-        imageWidth_ = 0L;
-        imageHeight_ = 0L;
+        temperatures_ = emptyIntList();
+        temperatureCoefficient_ = 0;
+        imageWidth_ = 0;
+        imageHeight_ = 0;
         positionType_ = "";
         acquisitionTime_ = "";
         if (environParamsBuilder_ == null) {
@@ -6417,13 +6414,13 @@ public final class Check {
           }
           onChanged();
         }
-        if (other.getTemperatureCoefficient() != 0L) {
+        if (other.getTemperatureCoefficient() != 0) {
           setTemperatureCoefficient(other.getTemperatureCoefficient());
         }
-        if (other.getImageWidth() != 0L) {
+        if (other.getImageWidth() != 0) {
           setImageWidth(other.getImageWidth());
         }
-        if (other.getImageHeight() != 0L) {
+        if (other.getImageHeight() != 0) {
           setImageHeight(other.getImageHeight());
         }
         if (other.hasPositionType()) {
@@ -6504,9 +6501,9 @@ public final class Check {
                 break;
               } // case 10
               case 16: {
-                long v = input.readInt64();
+                int v = input.readInt32();
                 ensureTemperaturesIsMutable();
-                temperatures_.addLong(v);
+                temperatures_.addInt(v);
                 break;
               } // case 16
               case 18: {
@@ -6514,23 +6511,23 @@ public final class Check {
                 int limit = input.pushLimit(length);
                 ensureTemperaturesIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  temperatures_.addLong(input.readInt64());
+                  temperatures_.addInt(input.readInt32());
                 }
                 input.popLimit(limit);
                 break;
               } // case 18
               case 24: {
-                temperatureCoefficient_ = input.readInt64();
+                temperatureCoefficient_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
-                imageWidth_ = input.readInt64();
+                imageWidth_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                imageHeight_ = input.readInt64();
+                imageHeight_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
@@ -6687,7 +6684,7 @@ public final class Check {
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList temperatures_ = emptyLongList();
+      private com.google.protobuf.Internal.IntList temperatures_ = emptyIntList();
       private void ensureTemperaturesIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
           temperatures_ = mutableCopy(temperatures_);
@@ -6699,10 +6696,10 @@ public final class Check {
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
-       * <code>repeated int64 temperatures = 2;</code>
+       * <code>repeated int32 temperatures = 2;</code>
        * @return A list containing the temperatures.
        */
-      public java.util.List<java.lang.Long>
+      public java.util.List<java.lang.Integer>
           getTemperaturesList() {
         return ((bitField0_ & 0x00000002) != 0) ?
                  java.util.Collections.unmodifiableList(temperatures_) : temperatures_;
@@ -6712,7 +6709,7 @@ public final class Check {
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
-       * <code>repeated int64 temperatures = 2;</code>
+       * <code>repeated int32 temperatures = 2;</code>
        * @return The count of temperatures.
        */
       public int getTemperaturesCount() {
@@ -6723,28 +6720,28 @@ public final class Check {
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
-       * <code>repeated int64 temperatures = 2;</code>
+       * <code>repeated int32 temperatures = 2;</code>
        * @param index The index of the element to return.
        * @return The temperatures at the given index.
        */
-      public long getTemperatures(int index) {
-        return temperatures_.getLong(index);
+      public int getTemperatures(int index) {
+        return temperatures_.getInt(index);
       }
       /**
        * <pre>
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
-       * <code>repeated int64 temperatures = 2;</code>
+       * <code>repeated int32 temperatures = 2;</code>
        * @param index The index to set the value at.
        * @param value The temperatures to set.
        * @return This builder for chaining.
        */
       public Builder setTemperatures(
-          int index, long value) {
+          int index, int value) {
 
         ensureTemperaturesIsMutable();
-        temperatures_.setLong(index, value);
+        temperatures_.setInt(index, value);
         onChanged();
         return this;
       }
@@ -6753,14 +6750,14 @@ public final class Check {
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
-       * <code>repeated int64 temperatures = 2;</code>
+       * <code>repeated int32 temperatures = 2;</code>
        * @param value The temperatures to add.
        * @return This builder for chaining.
        */
-      public Builder addTemperatures(long value) {
+      public Builder addTemperatures(int value) {
 
         ensureTemperaturesIsMutable();
-        temperatures_.addLong(value);
+        temperatures_.addInt(value);
         onChanged();
         return this;
       }
@@ -6769,12 +6766,12 @@ public final class Check {
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
-       * <code>repeated int64 temperatures = 2;</code>
+       * <code>repeated int32 temperatures = 2;</code>
        * @param values The temperatures to add.
        * @return This builder for chaining.
        */
       public Builder addAllTemperatures(
-          java.lang.Iterable<? extends java.lang.Long> values) {
+          java.lang.Iterable<? extends java.lang.Integer> values) {
         ensureTemperaturesIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, temperatures_);
@@ -6786,27 +6783,27 @@ public final class Check {
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
-       * <code>repeated int64 temperatures = 2;</code>
+       * <code>repeated int32 temperatures = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemperatures() {
-        temperatures_ = emptyLongList();
+        temperatures_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private long temperatureCoefficient_ ;
+      private int temperatureCoefficient_ ;
       /**
        * <pre>
        *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
        * </pre>
        *
-       * <code>int64 temperatureCoefficient = 3;</code>
+       * <code>int32 temperatureCoefficient = 3;</code>
        * @return The temperatureCoefficient.
        */
       @java.lang.Override
-      public long getTemperatureCoefficient() {
+      public int getTemperatureCoefficient() {
         return temperatureCoefficient_;
       }
       /**
@@ -6814,11 +6811,11 @@ public final class Check {
        *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
        * </pre>
        *
-       * <code>int64 temperatureCoefficient = 3;</code>
+       * <code>int32 temperatureCoefficient = 3;</code>
        * @param value The temperatureCoefficient to set.
        * @return This builder for chaining.
        */
-      public Builder setTemperatureCoefficient(long value) {
+      public Builder setTemperatureCoefficient(int value) {
 
         temperatureCoefficient_ = value;
         bitField0_ |= 0x00000004;
@@ -6830,27 +6827,27 @@ public final class Check {
        *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
        * </pre>
        *
-       * <code>int64 temperatureCoefficient = 3;</code>
+       * <code>int32 temperatureCoefficient = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemperatureCoefficient() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        temperatureCoefficient_ = 0L;
+        temperatureCoefficient_ = 0;
         onChanged();
         return this;
       }
 
-      private long imageWidth_ ;
+      private int imageWidth_ ;
       /**
        * <pre>
        * 图像宽度，不能为空，单位为像素
        * </pre>
        *
-       * <code>int64 imageWidth = 4;</code>
+       * <code>int32 imageWidth = 4;</code>
        * @return The imageWidth.
        */
       @java.lang.Override
-      public long getImageWidth() {
+      public int getImageWidth() {
         return imageWidth_;
       }
       /**
@@ -6858,11 +6855,11 @@ public final class Check {
        * 图像宽度，不能为空，单位为像素
        * </pre>
        *
-       * <code>int64 imageWidth = 4;</code>
+       * <code>int32 imageWidth = 4;</code>
        * @param value The imageWidth to set.
        * @return This builder for chaining.
        */
-      public Builder setImageWidth(long value) {
+      public Builder setImageWidth(int value) {
 
         imageWidth_ = value;
         bitField0_ |= 0x00000008;
@@ -6874,27 +6871,27 @@ public final class Check {
        * 图像宽度，不能为空，单位为像素
        * </pre>
        *
-       * <code>int64 imageWidth = 4;</code>
+       * <code>int32 imageWidth = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearImageWidth() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        imageWidth_ = 0L;
+        imageWidth_ = 0;
         onChanged();
         return this;
       }
 
-      private long imageHeight_ ;
+      private int imageHeight_ ;
       /**
        * <pre>
        * 图像高度，不能为空，单位为像素
        * </pre>
        *
-       * <code>int64 imageHeight = 5;</code>
+       * <code>int32 imageHeight = 5;</code>
        * @return The imageHeight.
        */
       @java.lang.Override
-      public long getImageHeight() {
+      public int getImageHeight() {
         return imageHeight_;
       }
       /**
@@ -6902,11 +6899,11 @@ public final class Check {
        * 图像高度，不能为空，单位为像素
        * </pre>
        *
-       * <code>int64 imageHeight = 5;</code>
+       * <code>int32 imageHeight = 5;</code>
        * @param value The imageHeight to set.
        * @return This builder for chaining.
        */
-      public Builder setImageHeight(long value) {
+      public Builder setImageHeight(int value) {
 
         imageHeight_ = value;
         bitField0_ |= 0x00000010;
@@ -6918,12 +6915,12 @@ public final class Check {
        * 图像高度，不能为空，单位为像素
        * </pre>
        *
-       * <code>int64 imageHeight = 5;</code>
+       * <code>int32 imageHeight = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearImageHeight() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        imageHeight_ = 0L;
+        imageHeight_ = 0;
         onChanged();
         return this;
       }
@@ -7702,10 +7699,10 @@ public final class Check {
      * 参数类型 0：温度，1：湿度
      * </pre>
      *
-     * <code>int64 type = 1;</code>
+     * <code>int32 type = 1;</code>
      * @return The type.
      */
-    long getType();
+    int getType();
 
     /**
      * <pre>
@@ -7820,17 +7817,17 @@ public final class Check {
     }
 
     public static final int TYPE_FIELD_NUMBER = 1;
-    private long type_ = 0L;
+    private int type_ = 0;
     /**
      * <pre>
      * 参数类型 0：温度，1：湿度
      * </pre>
      *
-     * <code>int64 type = 1;</code>
+     * <code>int32 type = 1;</code>
      * @return The type.
      */
     @java.lang.Override
-    public long getType() {
+    public int getType() {
       return type_;
     }
 
@@ -8004,8 +8001,8 @@ public final class Check {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (type_ != 0L) {
-        output.writeInt64(1, type_);
+      if (type_ != 0) {
+        output.writeInt32(1, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeText_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, typeText_);
@@ -8028,9 +8025,9 @@ public final class Check {
       if (size != -1) return size;
 
       size = 0;
-      if (type_ != 0L) {
+      if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, type_);
+          .computeInt32Size(1, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeText_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, typeText_);
@@ -8082,8 +8079,7 @@ public final class Check {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getType());
+      hash = (53 * hash) + getType();
       hash = (37 * hash) + TYPETEXT_FIELD_NUMBER;
       hash = (53 * hash) + getTypeText().hashCode();
       hash = (37 * hash) + PARAMNAME_FIELD_NUMBER;
@@ -8228,7 +8224,7 @@ public final class Check {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        type_ = 0L;
+        type_ = 0;
         typeText_ = "";
         paramName_ = "";
         paramValue_ = "";
@@ -8327,7 +8323,7 @@ public final class Check {
 
       public Builder mergeFrom(device.Check.EnvironParamRequest other) {
         if (other == device.Check.EnvironParamRequest.getDefaultInstance()) return this;
-        if (other.getType() != 0L) {
+        if (other.getType() != 0) {
           setType(other.getType());
         }
         if (!other.getTypeText().isEmpty()) {
@@ -8375,7 +8371,7 @@ public final class Check {
                 done = true;
                 break;
               case 8: {
-                type_ = input.readInt64();
+                type_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -8416,17 +8412,17 @@ public final class Check {
       }
       private int bitField0_;
 
-      private long type_ ;
+      private int type_ ;
       /**
        * <pre>
        * 参数类型 0：温度，1：湿度
        * </pre>
        *
-       * <code>int64 type = 1;</code>
+       * <code>int32 type = 1;</code>
        * @return The type.
        */
       @java.lang.Override
-      public long getType() {
+      public int getType() {
         return type_;
       }
       /**
@@ -8434,11 +8430,11 @@ public final class Check {
        * 参数类型 0：温度，1：湿度
        * </pre>
        *
-       * <code>int64 type = 1;</code>
+       * <code>int32 type = 1;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
-      public Builder setType(long value) {
+      public Builder setType(int value) {
 
         type_ = value;
         bitField0_ |= 0x00000001;
@@ -8450,12 +8446,12 @@ public final class Check {
        * 参数类型 0：温度，1：湿度
        * </pre>
        *
-       * <code>int64 type = 1;</code>
+       * <code>int32 type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        type_ = 0L;
+        type_ = 0;
         onChanged();
         return this;
       }
@@ -22744,14 +22740,14 @@ public final class Check {
       "size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022$\n\005items\030\004 \003(\013" +
       "2\025.device.CheckRecordVo\"\301\002\n\023InfraredData" +
       "Request\022\022\n\005msgId\030\001 \001(\tH\000\210\001\001\022\024\n\014temperatu" +
-      "res\030\002 \003(\003\022\036\n\026temperatureCoefficient\030\003 \001(" +
-      "\003\022\022\n\nimageWidth\030\004 \001(\003\022\023\n\013imageHeight\030\005 \001" +
-      "(\003\022\031\n\014positionType\030\006 \001(\tH\001\210\001\001\022\034\n\017acquisi" +
+      "res\030\002 \003(\005\022\036\n\026temperatureCoefficient\030\003 \001(" +
+      "\005\022\022\n\nimageWidth\030\004 \001(\005\022\023\n\013imageHeight\030\005 \001" +
+      "(\005\022\031\n\014positionType\030\006 \001(\tH\001\210\001\001\022\034\n\017acquisi" +
       "tionTime\030\007 \001(\tH\002\210\001\001\0222\n\renvironParams\030\010 \003" +
       "(\0132\033.device.EnvironParamRequest\022\n\n\002sn\030\t " +
       "\001(\t\022\017\n\007checkId\030\n \001(\tB\010\n\006_msgIdB\017\n\r_posit" +
       "ionTypeB\022\n\020_acquisitionTime\"o\n\023EnvironPa" +
-      "ramRequest\022\014\n\004type\030\001 \001(\003\022\020\n\010typeText\030\002 \001" +
+      "ramRequest\022\014\n\004type\030\001 \001(\005\022\020\n\010typeText\030\002 \001" +
       "(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(" +
       "\t\022\021\n\tasDefault\030\005 \001(\010\"\206\003\n\022InfraredVoRespo" +
       "nse\022\n\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017temper" +
