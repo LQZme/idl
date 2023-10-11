@@ -31,6 +31,7 @@ message CreateMedicalRecordRequest {
   string phone = 4; // 手机号
   string doctor = 5; // 医生
   int64 patient_id = 6; // 患者id
+  string outpatient_no = 7; //门诊流水号
 }
 
 message GetMedicalRecordListRequest {
@@ -80,7 +81,6 @@ message MedicalRecord {
   string current_medical_history = 7; // 现病史
   string past_history = 8; // 既往史
   string pulse_condition = 9; // 脉象
-  string tongue_image = 10; // 舌象
   int64 heart_rate = 13; // 心率(次/分)
   string physical_examination = 14; // 体格检查
   string auxiliary_examination = 40; // 辅助检查

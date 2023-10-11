@@ -9,6 +9,8 @@ import "google/protobuf/empty.proto";
 service MultipleSymptomsService {
   //获取所有病症的树行结构
   rpc GetDiseaseTree(google.protobuf.Empty) returns (DiseaseTreeResp) {};
+  //获取症素分数
+  rpc GetSymptomsElementScore(GetSymptomsElementScoreParam) returns (GetSymptomsElementScoreResp) {};
 }
 
 message DiseaseTreeResp {
@@ -37,4 +39,57 @@ message DiseaseTree {
   int64 sequence =4;
   int64  parent_id =5;
   int64 enable = 7;
+}
+
+message GetSymptomsElementScoreParam {
+  repeated string symptoms_code =1;
+}
+
+message GetSymptomsElementScoreResp {
+  map <string, float> score = 1;
+}
+
+message SymptomsElementScore {
+  int64 id =1;
+  string disease_name =2;//症候名
+  string disease_code =3;//症候code
+  float	mind	=	4;	//	心神
+  float	heart	=	5;	//	心
+  float	lungs	=	6;	//	肺
+  float	spleen	=	7;	//	脾
+  float	liver	=	8;	//	肝
+  float	kidney	=	9;	//	肾
+  float	smallIntestine	=	10;	//	小肠
+  float	largeIntestine	=	11;	//	大肠
+  float	stomach	=	12;	//	胃
+  float	gallBladder	=	13;	//	胆
+  float	bladder	=	14;	//	膀胱
+  float	chestDiaphragm	=	15;	//	胸膈
+  float	skin	=	16;	//	肌肤
+  float	meridian	=	17;	//	经络
+  float	physique	=	18;	//	筋骨
+  float	cellular	=	19;	//	胞宫
+  float	table	=	20;	//	表
+  float	wind	=	21;	//	风
+  float	cold	=	22;	//	寒
+  float	summer	=	23;	//	暑
+  float	wet	=	24;	//	湿
+  float	dry	=	25;	//	燥
+  float	hot	=	26;	//	热
+  float	deficiencyOfGas	=	27;	//	气虚
+  float	airStagnation	=	28;	//	气滞
+  float	airDepression	=	29;	//	气陷
+  float	gasIsNotSolid	=	30;	//	气不固
+  float	bloodDeficiency	=	31;	//	血虚
+  float	bloodStasis	=	32;	//	血瘀
+  float	bloodChill	=	33;	//	血寒
+  float	bloodFever	=	34;	//	血热
+  float	phlegm	=	35;	//	痰
+  float	losses	=	36;	//	津亏
+  float	loss	=	37;	//	精亏
+  float	foodAccumulation	=	38;	//	食积
+  float	yang	=	39;	//	阳虚
+  float	impotence	=	40;	//	阳浮
+  float	yinDeficiency	=	41;	//	阴虚
+  float	yangHyperactivity	=	42;	//	阳亢
 }

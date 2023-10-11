@@ -173,6 +173,8 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for OutpatientNo
+
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
 	}
@@ -686,8 +688,6 @@ func (m *MedicalRecord) validate(all bool) error {
 	// no validation rules for PastHistory
 
 	// no validation rules for PulseCondition
-
-	// no validation rules for TongueImage
 
 	// no validation rules for HeartRate
 
