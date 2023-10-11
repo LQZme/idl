@@ -25215,30 +25215,30 @@ public final class AlgoRecord {
       "uoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016j" +
       "ingluo_status\030\003 \001(\003\022\031\n\021jingluo_deviation" +
       "\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circle_" +
-      "deviation\030\006 \001(\0012\315\006\n\021AlgoRecordService\022s\n" +
+      "deviation\030\006 \001(\0012\303\006\n\021AlgoRecordService\022i\n" +
       "\016GetTAlgoRecord\022#.data.medical.GetTAlgoR" +
       "ecordRequest\032\031.data.medical.TAlgoRecord\"" +
-      "!\202\323\344\223\002\033\022\031/v1/algo/record/{checkId}\022\200\001\n\021C" +
-      "reateTAlgoRecord\022&.data.medical.CreateTA" +
-      "lgoRecordRequest\032\'.data.medical.CreateTA" +
-      "lgoRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/reco" +
-      "rd:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.medic" +
-      "al.UpdateTAlgoRecordRequest\032\'.data.medic" +
-      "al.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v" +
-      "1/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordInf" +
-      "o\022%.data.medical.QueryTAlgoRecordRequest" +
-      "\032$.data.medical.ListAlgoRecordResponse\"\037" +
-      "\202\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022\231\001\n\030Rece" +
-      "iveFaceV2TAlgoRecord\022\'.data.medical.Rece" +
-      "iveTAlgoRecordRequest\032(.data.medical.Rec" +
-      "eiveTAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/alg" +
-      "o/record/receive/face/v2:\001*\022\231\001\n\030ReceiveB" +
-      "odyV2TAlgoRecord\022\'.data.medical.ReceiveT" +
-      "AlgoRecordRequest\032(.data.medical.Receive" +
-      "TAlgoRecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/re" +
-      "cord/receive/body/v2:\001*BB\n\014data.medicalB" +
-      "\nAlgoRecordZ&gitlab.yzygs.com/physician/" +
-      "idl/go/datab\006proto3"
+      "\027\202\323\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021CreateTAlgo" +
+      "Record\022&.data.medical.CreateTAlgoRecordR" +
+      "equest\032\'.data.medical.CreateTAlgoRecordR" +
+      "esponse\"\032\202\323\344\223\002\024\"\017/v1/algo/record:\001*\022\200\001\n\021" +
+      "UpdateTAlgoRecord\022&.data.medical.UpdateT" +
+      "AlgoRecordRequest\032\'.data.medical.UpdateT" +
+      "AlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v1/algo/rec" +
+      "ord:\001*\022\204\001\n\024QueryTAlgoRecordInfo\022%.data.m" +
+      "edical.QueryTAlgoRecordRequest\032$.data.me" +
+      "dical.ListAlgoRecordResponse\"\037\202\323\344\223\002\031\"\024/v" +
+      "1/algo/record/list:\001*\022\231\001\n\030ReceiveFaceV2T" +
+      "AlgoRecord\022\'.data.medical.ReceiveTAlgoRe" +
+      "cordRequest\032(.data.medical.ReceiveTAlgoR" +
+      "ecordResponse\"*\202\323\344\223\002$\"\037/v1/algo/record/r" +
+      "eceive/face/v2:\001*\022\231\001\n\030ReceiveBodyV2TAlgo" +
+      "Record\022\'.data.medical.ReceiveTAlgoRecord" +
+      "Request\032(.data.medical.ReceiveTAlgoRecor" +
+      "dResponse\"*\202\323\344\223\002$\"\037/v1/algo/record/recei" +
+      "ve/body/v2:\001*BB\n\014data.medicalB\nAlgoRecor" +
+      "dZ&gitlab.yzygs.com/physician/idl/go/dat" +
+      "ab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
