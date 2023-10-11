@@ -16,8 +16,8 @@ service StorageService {
   rpc ListObjects(ListObjectsRequest) returns (ListObjectsResponse);
 }
 message SignObjectRequest{
-  string bucketName = 1;
-  string objectName = 2;
+  string bucket_name = 1;
+  string object_name = 2;
   int64 expireSeconds = 3;//生成的访问链接签名有效时间/秒
 }
 
@@ -26,12 +26,12 @@ message SignObjectResponse{
 }
 
 message PutObjectRequest {
-  string bucketName = 1;
-  string objectName = 2;
+  string bucket_name = 1;
+  string object_name = 2;
   bytes body = 3;
   string content_type= 4;
   string content_encoding = 5;
-  int64 expireSeconds = 6;//生成的访问链接签名有效时间/秒
+  int64 expire_seconds = 6;//生成的访问链接签名有效时间/秒
 }
 
 message PutObjectResponse {
@@ -39,8 +39,8 @@ message PutObjectResponse {
 }
 
 message GetObjectRequest {
-  string bucketName = 1;
-  string objectName = 2;
+  string bucket_name = 1;
+  string object_name = 2;
 }
 
 message GetObjectResponse {
@@ -48,7 +48,7 @@ message GetObjectResponse {
 }
 
 message ListObjectsRequest {
-  string bucketName = 1;
+  string bucket_name = 1;
   string prefix = 2;
   int64 max_keys = 3;
 }
