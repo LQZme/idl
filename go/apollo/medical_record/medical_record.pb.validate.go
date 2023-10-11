@@ -175,6 +175,10 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for OutpatientId
+
+	// no validation rules for MedicalRecordId
+
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
 	}
