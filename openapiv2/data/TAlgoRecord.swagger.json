@@ -17,6 +17,41 @@
   ],
   "paths": {
     "/v1/algo/record": {
+      "get": {
+        "summary": "通过主键id获取医疗机构信息数据",
+        "operationId": "AlgoRecordService_GetTAlgoRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTAlgoRecord"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "algoVersion",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      },
       "post": {
         "summary": "添加医疗机构信息数据",
         "operationId": "AlgoRecordService_CreateTAlgoRecord",
@@ -172,43 +207,6 @@
             "schema": {
               "$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
             }
-          }
-        ],
-        "tags": [
-          "AlgoRecordService"
-        ]
-      }
-    },
-    "/v1/algo/record/{checkId}": {
-      "get": {
-        "summary": "通过主键id获取医疗机构信息数据",
-        "operationId": "AlgoRecordService_GetTAlgoRecord",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalTAlgoRecord"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "checkId",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          },
-          {
-            "name": "algoVersion",
-            "in": "query",
-            "required": false,
-            "type": "string"
           }
         ],
         "tags": [
