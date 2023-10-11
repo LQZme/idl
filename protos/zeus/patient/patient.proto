@@ -5,7 +5,6 @@ package zeus.patient;
 option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/patient";
 option java_package = "zeus.patient";
 option java_outer_classname = "PatientOuterClass";
-import "google/protobuf/empty.proto";
 import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "data/TMedicalRecordInspect.proto";
 import "google/api/annotations.proto";
@@ -19,15 +18,15 @@ service PatientService {
   };
 
   // 获取患者门诊病历列表
-  rpc OutpatientMedicalRecordList(OutpatientMedicalRecordListRequest) returns(OutpatientMedicalRecordListRequest) {
+  rpc OutpatientMedicalRecordList(OutpatientMedicalRecordListRequest) returns(OutpatientMedicalRecordListResponse) {
     option (google.api.http) = {
-      get: "/v1/outpatient/medical_record"
+      get: "/v1/outpatient/medical_record/{patient_id}"
     };
   };
   // 获取患者门诊病历详情
   rpc OutpatientMedicalRecordInfo(OutpatientMedicalRecordInfoRequest) returns(OutpatientMedicalRecord) {
     option (google.api.http) = {
-      get: "/v1/outpatient/medical_record/{id}"
+      get: "/v1/outpatient/medical_record/{patient_id}/{medical_record_id}"
     };
   };
 }
@@ -71,7 +70,7 @@ message OutpatientMedicalRecordListResponse {
 
 message OutpatientMedicalRecordInfoRequest{
   string patient_id = 1;//患者id
-  string outpatient_id = 2;//门诊id
+  string medical_record_id = 2;//病历id
 }
 
 message OutpatientMedicalRecord{
@@ -99,8 +98,9 @@ message OutpatientMedicalRecord{
   string syndrome_type = 22;//证型
   string treatment = 23;//治法
   string western_diagnosis = 24;//西医诊断
-  repeated ChinesePrescription chinese_prescriptions = 25;//中药处方
-  repeated data.medical.TMedicalRecordInspect inspects = 26;//检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
+  string outpatientNo = 25;//门诊流水号
+  repeated ChinesePrescription chinese_prescriptions = 26;//中药处方
+  repeated data.medical.TMedicalRecordInspect inspects = 27;//检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
 }
 
 message ChinesePrescription{
