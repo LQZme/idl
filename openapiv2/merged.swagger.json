@@ -18259,6 +18259,10 @@
 					"title": "机构code",
 					"type": "string"
 				},
+				"medical_record_id": {
+					"title": "病历ID",
+					"type": "string"
+				},
 				"name": {
 					"title": "姓名",
 					"type": "string"
@@ -18900,12 +18904,24 @@
 					"title": "身份证号",
 					"type": "string"
 				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
 				"name": {
 					"title": "姓名",
 					"type": "string"
 				},
 				"occupation": {
 					"title": "职业",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊ID",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
 					"type": "string"
 				},
 				"phone": {
