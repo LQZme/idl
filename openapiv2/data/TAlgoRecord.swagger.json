@@ -233,7 +233,7 @@
         "result": {
           "$ref": "#/definitions/medicalAlgoRecordResult"
         },
-        "maskArray": {
+        "mask_array": {
           "type": "array",
           "items": {
             "type": "object",
@@ -241,7 +241,7 @@
           },
           "title": "标注信息集合"
         },
-        "pointArray": {
+        "point_array": {
           "type": "array",
           "items": {
             "type": "object",
@@ -249,7 +249,7 @@
           },
           "title": "穴位信息集合"
         },
-        "jingluoArray": {
+        "jingluo_array": {
           "type": "array",
           "items": {
             "type": "object",
@@ -278,26 +278,26 @@
           },
           "title": "证候对象集合"
         },
-        "syndromeStatus": {
+        "syndrome_status": {
           "type": "array",
           "items": {
             "type": "string"
           },
           "title": "证候状态"
         },
-        "yinYangStatus": {
+        "yin_yang_status": {
           "type": "array",
           "items": {
             "type": "string"
           },
           "title": "阴阳状态"
         },
-        "statusScore": {
+        "status_score": {
           "type": "number",
           "format": "double",
           "title": "全身状态得分"
         },
-        "hbTemps": {
+        "hb_temps": {
           "type": "array",
           "items": {
             "type": "object",
@@ -399,19 +399,19 @@
         "code": {
           "type": "string"
         },
-        "jingluoStatus": {
+        "jingluo_status": {
           "type": "string",
           "format": "int64"
         },
-        "jingluoDeviation": {
+        "jingluo_deviation": {
           "type": "number",
           "format": "double"
         },
-        "circleStatus": {
+        "circle_status": {
           "type": "string",
           "format": "int64"
         },
-        "circleDeviation": {
+        "circle_deviation": {
           "type": "number",
           "format": "double"
         }
@@ -433,13 +433,13 @@
     "medicalMaskArray": {
       "type": "object",
       "properties": {
-        "imgType": {
+        "img_type": {
           "type": "string"
         },
-        "maskCode": {
+        "mask_code": {
           "type": "string"
         },
-        "maskImg": {
+        "mask_img": {
           "type": "string"
         },
         "regions": {
@@ -454,11 +454,11 @@
     "medicalMaskArrayRegions": {
       "type": "object",
       "properties": {
-        "labelNumber": {
+        "label_number": {
           "type": "string",
           "format": "int64"
         },
-        "labelName": {
+        "label_name": {
           "type": "string"
         },
         "max": {
@@ -486,7 +486,7 @@
     "medicalPointArray": {
       "type": "object",
       "properties": {
-        "imgType": {
+        "img_type": {
           "type": "string"
         },
         "points": {
@@ -534,7 +534,7 @@
           "type": "number",
           "format": "double"
         },
-        "currentTemperature": {
+        "current_temperature": {
           "type": "number",
           "format": "double"
         }
@@ -606,10 +606,10 @@
         "name": {
           "type": "string"
         },
-        "GB_code": {
+        "GB_Code": {
           "type": "string"
         },
-        "severityScore": {
+        "severity_score": {
           "type": "number",
           "format": "double"
         },
@@ -625,10 +625,10 @@
     "medicalSyndromeContent": {
       "type": "object",
       "properties": {
-        "imgType": {
+        "img_type": {
           "type": "string"
         },
-        "maskCode": {
+        "mask_code": {
           "type": "string"
         },
         "location": {
@@ -642,13 +642,13 @@
     "medicalSyndromeContentLocation": {
       "type": "object",
       "properties": {
-        "regionLabel": {
+        "region_label": {
           "type": "string"
         },
-        "regionName": {
+        "region_name": {
           "type": "string"
         },
-        "regionLocation": {
+        "region_location": {
           "type": "array",
           "items": {
             "type": "string"
