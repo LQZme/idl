@@ -128,7 +128,7 @@ var (
 )
 
 func request_AssistedConsultationService_MultipleDiagnosticMerging_0(ctx context.Context, marshaler runtime.Marshaler, client AssistedConsultationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MultipleDiagnosticMergingRequest
+	var protoReq assisted_consultation.MultipleDiagnosticMergingRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -144,7 +144,7 @@ func request_AssistedConsultationService_MultipleDiagnosticMerging_0(ctx context
 }
 
 func local_request_AssistedConsultationService_MultipleDiagnosticMerging_0(ctx context.Context, marshaler runtime.Marshaler, server AssistedConsultationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MultipleDiagnosticMergingRequest
+	var protoReq assisted_consultation.MultipleDiagnosticMergingRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
