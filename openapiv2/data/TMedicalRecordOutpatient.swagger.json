@@ -211,8 +211,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
@@ -455,6 +454,10 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "OutpatientId": {
+          "type": "string",
+          "title": "病历号"
         }
       }
     },
@@ -521,8 +524,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
@@ -747,8 +749,7 @@
           "title": "接诊医生名称"
         },
         "receptionDoctorId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "接诊医生id"
         },
         "receptionStatus": {
