@@ -8125,7 +8125,7 @@
 					"format": "byte",
 					"type": "string"
 				},
-				"objectName": {
+				"object_name": {
 					"type": "string"
 				}
 			},
