@@ -77,9 +77,9 @@ func (m *TMedicalRecordOutpatientChinesePrescription) validate(all bool) error {
 
 	// no validation rules for PrescriptionDepartmentId
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for Sex
 
@@ -384,9 +384,9 @@ func (m *CreateTMedicalRecordOutpatientChinesePrescriptionRequest) validate(all 
 
 	// no validation rules for PrescriptionDepartmentId
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for Sex
 
@@ -700,9 +700,9 @@ func (m *UpdateTMedicalRecordOutpatientChinesePrescriptionRequest) validate(all 
 
 	// no validation rules for PrescriptionDepartmentId
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for Sex
 
@@ -1000,7 +1000,7 @@ func (m *QueryTMedicalRecordOutpatientChinesePrescriptionRequest) validate(all b
 
 	// no validation rules for Id
 
-	// no validation rules for UserId
+	// no validation rules for PatientId
 
 	// no validation rules for StartTime
 

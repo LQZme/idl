@@ -277,9 +277,9 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
-	// no validation rules for UserType
+	// no validation rules for PatientType
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
 	// no validation rules for Sex
 
@@ -625,9 +625,9 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
-	// no validation rules for UserType
+	// no validation rules for PatientType
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
 	// no validation rules for Sex
 
@@ -975,9 +975,9 @@ func (m *UpdateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for InpatientNumber
 
-	// no validation rules for UserType
+	// no validation rules for PatientType
 
-	// no validation rules for UserName
+	// no validation rules for PatientName
 
 	// no validation rules for Sex
 
