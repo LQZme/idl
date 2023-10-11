@@ -12,7 +12,7 @@ service AlgoRecordService {
   //通过主键id获取医疗机构信息数据
   rpc GetTAlgoRecord(GetTAlgoRecordRequest) returns (TAlgoRecord) {
     option (google.api.http) = {
-      get: "/v1/algo/record/{checkId}"
+      get: "/v1/algo/record"
     };
   };
   //添加医疗机构信息数据
