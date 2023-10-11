@@ -62,16 +62,8 @@ message TAlgoRecord {
   int64 algo_id = 2;
   // 检查id
   string checkId = 3;
-  // 原始请求参数
-  string originParam = 4;
-  // 请求参数
-  string requestParam = 5;
   // 响应参数
-  string responseParam = 6;
-  // 创建时间
-  string createTime = 7;
-  // 更新时间
-  string updateTime = 8;
+  ReceiveTAlgoRecordRequest responseParam = 4;
 }
 
 
