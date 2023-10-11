@@ -1080,6 +1080,10 @@ func (m *ListExecRecordRequest) validate(all bool) error {
 
 	// no validation rules for Source
 
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return ListExecRecordRequestMultiError(errors)
 	}
@@ -1215,6 +1219,8 @@ func (m *ListExecRecordResponse) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Total
 
 	if len(errors) > 0 {
 		return ListExecRecordResponseMultiError(errors)

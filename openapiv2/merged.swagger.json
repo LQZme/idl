@@ -1492,6 +1492,20 @@
 						"name": "mine",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -8050,6 +8064,11 @@
 					},
 					"title": "执行记录列表",
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"
