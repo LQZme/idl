@@ -60,44 +60,44 @@ public final class AssistedConsultationOuterClass {
 
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
-     * @return A list containing the symptomsCode.
+     * <code>repeated string symptoms_elem_code = 3;</code>
+     * @return A list containing the symptomsElemCode.
      */
     java.util.List<java.lang.String>
-        getSymptomsCodeList();
+        getSymptomsElemCodeList();
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
-     * @return The count of symptomsCode.
+     * <code>repeated string symptoms_elem_code = 3;</code>
+     * @return The count of symptomsElemCode.
      */
-    int getSymptomsCodeCount();
+    int getSymptomsElemCodeCount();
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
+     * <code>repeated string symptoms_elem_code = 3;</code>
      * @param index The index of the element to return.
-     * @return The symptomsCode at the given index.
+     * @return The symptomsElemCode at the given index.
      */
-    java.lang.String getSymptomsCode(int index);
+    java.lang.String getSymptomsElemCode(int index);
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
+     * <code>repeated string symptoms_elem_code = 3;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the symptomsCode at the given index.
+     * @return The bytes of the symptomsElemCode at the given index.
      */
     com.google.protobuf.ByteString
-        getSymptomsCodeBytes(int index);
+        getSymptomsElemCodeBytes(int index);
 
     /**
      * <pre>
@@ -134,7 +134,7 @@ public final class AssistedConsultationOuterClass {
     private MultipleDiagnosticMergingParam() {
       patientId_ = "";
       mechanismCode_ = "";
-      symptomsCode_ =
+      symptomsElemCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       outpatientNo_ = "";
     }
@@ -253,57 +253,57 @@ public final class AssistedConsultationOuterClass {
       }
     }
 
-    public static final int SYMPTOMS_CODE_FIELD_NUMBER = 3;
+    public static final int SYMPTOMS_ELEM_CODE_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+    private com.google.protobuf.LazyStringArrayList symptomsElemCode_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
-     * @return A list containing the symptomsCode.
+     * <code>repeated string symptoms_elem_code = 3;</code>
+     * @return A list containing the symptomsElemCode.
      */
     public com.google.protobuf.ProtocolStringList
-        getSymptomsCodeList() {
-      return symptomsCode_;
+        getSymptomsElemCodeList() {
+      return symptomsElemCode_;
     }
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
-     * @return The count of symptomsCode.
+     * <code>repeated string symptoms_elem_code = 3;</code>
+     * @return The count of symptomsElemCode.
      */
-    public int getSymptomsCodeCount() {
-      return symptomsCode_.size();
+    public int getSymptomsElemCodeCount() {
+      return symptomsElemCode_.size();
     }
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
+     * <code>repeated string symptoms_elem_code = 3;</code>
      * @param index The index of the element to return.
-     * @return The symptomsCode at the given index.
+     * @return The symptomsElemCode at the given index.
      */
-    public java.lang.String getSymptomsCode(int index) {
-      return symptomsCode_.get(index);
+    public java.lang.String getSymptomsElemCode(int index) {
+      return symptomsElemCode_.get(index);
     }
     /**
      * <pre>
-     *症候code
+     *症素code
      * </pre>
      *
-     * <code>repeated string symptoms_code = 3;</code>
+     * <code>repeated string symptoms_elem_code = 3;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the symptomsCode at the given index.
+     * @return The bytes of the symptomsElemCode at the given index.
      */
     public com.google.protobuf.ByteString
-        getSymptomsCodeBytes(int index) {
-      return symptomsCode_.getByteString(index);
+        getSymptomsElemCodeBytes(int index) {
+      return symptomsElemCode_.getByteString(index);
     }
 
     public static final int OUTPATIENT_NO_FIELD_NUMBER = 4;
@@ -373,8 +373,8 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
       }
-      for (int i = 0; i < symptomsCode_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, symptomsCode_.getRaw(i));
+      for (int i = 0; i < symptomsElemCode_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, symptomsElemCode_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, outpatientNo_);
@@ -396,11 +396,11 @@ public final class AssistedConsultationOuterClass {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < symptomsCode_.size(); i++) {
-          dataSize += computeStringSizeNoTag(symptomsCode_.getRaw(i));
+        for (int i = 0; i < symptomsElemCode_.size(); i++) {
+          dataSize += computeStringSizeNoTag(symptomsElemCode_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getSymptomsCodeList().size();
+        size += 1 * getSymptomsElemCodeList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, outpatientNo_);
@@ -424,8 +424,8 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getPatientId())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
-      if (!getSymptomsCodeList()
-          .equals(other.getSymptomsCodeList())) return false;
+      if (!getSymptomsElemCodeList()
+          .equals(other.getSymptomsElemCodeList())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -443,9 +443,9 @@ public final class AssistedConsultationOuterClass {
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
-      if (getSymptomsCodeCount() > 0) {
-        hash = (37 * hash) + SYMPTOMS_CODE_FIELD_NUMBER;
-        hash = (53 * hash) + getSymptomsCodeList().hashCode();
+      if (getSymptomsElemCodeCount() > 0) {
+        hash = (37 * hash) + SYMPTOMS_ELEM_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getSymptomsElemCodeList().hashCode();
       }
       hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
@@ -582,7 +582,7 @@ public final class AssistedConsultationOuterClass {
         bitField0_ = 0;
         patientId_ = "";
         mechanismCode_ = "";
-        symptomsCode_ =
+        symptomsElemCode_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         outpatientNo_ = "";
         return this;
@@ -625,8 +625,8 @@ public final class AssistedConsultationOuterClass {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          symptomsCode_.makeImmutable();
-          result.symptomsCode_ = symptomsCode_;
+          symptomsElemCode_.makeImmutable();
+          result.symptomsElemCode_ = symptomsElemCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.outpatientNo_ = outpatientNo_;
@@ -687,13 +687,13 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.symptomsCode_.isEmpty()) {
-          if (symptomsCode_.isEmpty()) {
-            symptomsCode_ = other.symptomsCode_;
+        if (!other.symptomsElemCode_.isEmpty()) {
+          if (symptomsElemCode_.isEmpty()) {
+            symptomsElemCode_ = other.symptomsElemCode_;
             bitField0_ |= 0x00000004;
           } else {
-            ensureSymptomsCodeIsMutable();
-            symptomsCode_.addAll(other.symptomsCode_);
+            ensureSymptomsElemCodeIsMutable();
+            symptomsElemCode_.addAll(other.symptomsElemCode_);
           }
           onChanged();
         }
@@ -740,8 +740,8 @@ public final class AssistedConsultationOuterClass {
               } // case 18
               case 26: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureSymptomsCodeIsMutable();
-                symptomsCode_.add(s);
+                ensureSymptomsElemCodeIsMutable();
+                symptomsElemCode_.add(s);
                 break;
               } // case 26
               case 34: {
@@ -950,128 +950,128 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+      private com.google.protobuf.LazyStringArrayList symptomsElemCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureSymptomsCodeIsMutable() {
-        if (!symptomsCode_.isModifiable()) {
-          symptomsCode_ = new com.google.protobuf.LazyStringArrayList(symptomsCode_);
+      private void ensureSymptomsElemCodeIsMutable() {
+        if (!symptomsElemCode_.isModifiable()) {
+          symptomsElemCode_ = new com.google.protobuf.LazyStringArrayList(symptomsElemCode_);
         }
         bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
-       * @return A list containing the symptomsCode.
+       * <code>repeated string symptoms_elem_code = 3;</code>
+       * @return A list containing the symptomsElemCode.
        */
       public com.google.protobuf.ProtocolStringList
-          getSymptomsCodeList() {
-        symptomsCode_.makeImmutable();
-        return symptomsCode_;
+          getSymptomsElemCodeList() {
+        symptomsElemCode_.makeImmutable();
+        return symptomsElemCode_;
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
-       * @return The count of symptomsCode.
+       * <code>repeated string symptoms_elem_code = 3;</code>
+       * @return The count of symptomsElemCode.
        */
-      public int getSymptomsCodeCount() {
-        return symptomsCode_.size();
+      public int getSymptomsElemCodeCount() {
+        return symptomsElemCode_.size();
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
+       * <code>repeated string symptoms_elem_code = 3;</code>
        * @param index The index of the element to return.
-       * @return The symptomsCode at the given index.
+       * @return The symptomsElemCode at the given index.
        */
-      public java.lang.String getSymptomsCode(int index) {
-        return symptomsCode_.get(index);
+      public java.lang.String getSymptomsElemCode(int index) {
+        return symptomsElemCode_.get(index);
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
+       * <code>repeated string symptoms_elem_code = 3;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the symptomsCode at the given index.
+       * @return The bytes of the symptomsElemCode at the given index.
        */
       public com.google.protobuf.ByteString
-          getSymptomsCodeBytes(int index) {
-        return symptomsCode_.getByteString(index);
+          getSymptomsElemCodeBytes(int index) {
+        return symptomsElemCode_.getByteString(index);
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
+       * <code>repeated string symptoms_elem_code = 3;</code>
        * @param index The index to set the value at.
-       * @param value The symptomsCode to set.
+       * @param value The symptomsElemCode to set.
        * @return This builder for chaining.
        */
-      public Builder setSymptomsCode(
+      public Builder setSymptomsElemCode(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureSymptomsCodeIsMutable();
-        symptomsCode_.set(index, value);
+        ensureSymptomsElemCodeIsMutable();
+        symptomsElemCode_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
-       * @param value The symptomsCode to add.
+       * <code>repeated string symptoms_elem_code = 3;</code>
+       * @param value The symptomsElemCode to add.
        * @return This builder for chaining.
        */
-      public Builder addSymptomsCode(
+      public Builder addSymptomsElemCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureSymptomsCodeIsMutable();
-        symptomsCode_.add(value);
+        ensureSymptomsElemCodeIsMutable();
+        symptomsElemCode_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
-       * @param values The symptomsCode to add.
+       * <code>repeated string symptoms_elem_code = 3;</code>
+       * @param values The symptomsElemCode to add.
        * @return This builder for chaining.
        */
-      public Builder addAllSymptomsCode(
+      public Builder addAllSymptomsElemCode(
           java.lang.Iterable<java.lang.String> values) {
-        ensureSymptomsCodeIsMutable();
+        ensureSymptomsElemCodeIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, symptomsCode_);
+            values, symptomsElemCode_);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
+       * <code>repeated string symptoms_elem_code = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSymptomsCode() {
-        symptomsCode_ =
+      public Builder clearSymptomsElemCode() {
+        symptomsElemCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
@@ -1079,19 +1079,19 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-       *症候code
+       *症素code
        * </pre>
        *
-       * <code>repeated string symptoms_code = 3;</code>
-       * @param value The bytes of the symptomsCode to add.
+       * <code>repeated string symptoms_elem_code = 3;</code>
+       * @param value The bytes of the symptomsElemCode to add.
        * @return This builder for chaining.
        */
-      public Builder addSymptomsCodeBytes(
+      public Builder addSymptomsElemCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureSymptomsCodeIsMutable();
-        symptomsCode_.add(value);
+        ensureSymptomsElemCodeIsMutable();
+        symptomsElemCode_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -1271,33 +1271,34 @@ public final class AssistedConsultationOuterClass {
       "tion\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032\027validate/valida" +
       "te.proto\0328apollo/assisted_consultation/a" +
-      "ssisted_consultation.proto\"z\n\036MultipleDi" +
+      "ssisted_consultation.proto\"\177\n\036MultipleDi" +
       "agnosticMergingParam\022\022\n\npatient_id\030\001 \001(\t" +
-      "\022\026\n\016mechanism_code\030\002 \001(\t\022\025\n\rsymptoms_cod" +
-      "e\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t2\230\006\n\033Assis" +
-      "tedConsultationService\022\206\001\n\016GetDiseaseLis" +
-      "t\022\026.google.protobuf.Empty\0321.apollo.assis" +
-      "ted_consultation.DiseaseListResponse\")\202\323" +
-      "\344\223\002#\022!/v1/assisted_consultation/disease\022" +
-      "\244\001\n\023GetConsultationList\022%.apollo.assiste" +
-      "d_consultation.Disease\0326.apollo.assisted" +
-      "_consultation.ConsultationListResponse\"." +
-      "\202\323\344\223\002(\022&/v1/assisted_consultation/consul" +
-      "tation\022\351\001\n\036GetDiseaseInfoAndTreatmentPla" +
-      "n\022C.apollo.assisted_consultation.GetDise" +
-      "aseInfoAndTreatmentPlanRequest\032D.apollo." +
-      "assisted_consultation.GetDiseaseInfoAndT" +
-      "reatmentPlanResponse\"<\202\323\344\223\0026\0224/v1/assist" +
-      "ed_consultation/disease_and_treatment_pl" +
-      "an\022\334\001\n\031MultipleDiagnosticMerging\022:.zeus." +
-      "assisted_consultation.MultipleDiagnostic" +
-      "MergingParam\032D.apollo.assisted_consultat" +
-      "ion.GetDiseaseInfoAndTreatmentPlanRespon" +
-      "se\"=\202\323\344\223\0027\"5/v1/assisted_consultation/mu" +
-      "ltiple_diagnostic_mergingBz\n\032zeus.assist" +
-      "ed_consultationB\036AssistedConsultationOut" +
-      "erClassZ<gitlab.yzygs.com/physician/idl/" +
-      "go/zeus/assisted_consultationb\006proto3"
+      "\022\026\n\016mechanism_code\030\002 \001(\t\022\032\n\022symptoms_ele" +
+      "m_code\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t2\230\006\n\033" +
+      "AssistedConsultationService\022\206\001\n\016GetDisea" +
+      "seList\022\026.google.protobuf.Empty\0321.apollo." +
+      "assisted_consultation.DiseaseListRespons" +
+      "e\")\202\323\344\223\002#\022!/v1/assisted_consultation/dis" +
+      "ease\022\244\001\n\023GetConsultationList\022%.apollo.as" +
+      "sisted_consultation.Disease\0326.apollo.ass" +
+      "isted_consultation.ConsultationListRespo" +
+      "nse\".\202\323\344\223\002(\022&/v1/assisted_consultation/c" +
+      "onsultation\022\351\001\n\036GetDiseaseInfoAndTreatme" +
+      "ntPlan\022C.apollo.assisted_consultation.Ge" +
+      "tDiseaseInfoAndTreatmentPlanRequest\032D.ap" +
+      "ollo.assisted_consultation.GetDiseaseInf" +
+      "oAndTreatmentPlanResponse\"<\202\323\344\223\0026\0224/v1/a" +
+      "ssisted_consultation/disease_and_treatme" +
+      "nt_plan\022\334\001\n\031MultipleDiagnosticMerging\022:." +
+      "zeus.assisted_consultation.MultipleDiagn" +
+      "osticMergingParam\032D.apollo.assisted_cons" +
+      "ultation.GetDiseaseInfoAndTreatmentPlanR" +
+      "esponse\"=\202\323\344\223\0027\"5/v1/assisted_consultati" +
+      "on/multiple_diagnostic_mergingBz\n\032zeus.a" +
+      "ssisted_consultationB\036AssistedConsultati" +
+      "onOuterClassZ<gitlab.yzygs.com/physician" +
+      "/idl/go/zeus/assisted_consultationb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1312,7 +1313,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor,
-        new java.lang.String[] { "PatientId", "MechanismCode", "SymptomsCode", "OutpatientNo", });
+        new java.lang.String[] { "PatientId", "MechanismCode", "SymptomsElemCode", "OutpatientNo", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
