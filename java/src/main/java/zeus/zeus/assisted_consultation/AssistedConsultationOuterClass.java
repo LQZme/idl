@@ -14,6 +14,1065 @@ public final class AssistedConsultationOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface MultipleDiagnosticMergingParamOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.assisted_consultation.MultipleDiagnosticMergingParam)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @return A list containing the symptomsCode.
+     */
+    java.util.List<java.lang.String>
+        getSymptomsCodeList();
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @return The count of symptomsCode.
+     */
+    int getSymptomsCodeCount();
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @param index The index of the element to return.
+     * @return The symptomsCode at the given index.
+     */
+    java.lang.String getSymptomsCode(int index);
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the symptomsCode at the given index.
+     */
+    com.google.protobuf.ByteString
+        getSymptomsCodeBytes(int index);
+  }
+  /**
+   * Protobuf type {@code zeus.assisted_consultation.MultipleDiagnosticMergingParam}
+   */
+  public static final class MultipleDiagnosticMergingParam extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.assisted_consultation.MultipleDiagnosticMergingParam)
+      MultipleDiagnosticMergingParamOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MultipleDiagnosticMergingParam.newBuilder() to construct.
+    private MultipleDiagnosticMergingParam(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MultipleDiagnosticMergingParam() {
+      patientId_ = "";
+      mechanismCode_ = "";
+      symptomsCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MultipleDiagnosticMergingParam();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.assisted_consultation.AssistedConsultationOuterClass.internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.assisted_consultation.AssistedConsultationOuterClass.internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.class, zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.Builder.class);
+    }
+
+    public static final int PATIENT_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     *患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SYMPTOMS_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @return A list containing the symptomsCode.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getSymptomsCodeList() {
+      return symptomsCode_;
+    }
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @return The count of symptomsCode.
+     */
+    public int getSymptomsCodeCount() {
+      return symptomsCode_.size();
+    }
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @param index The index of the element to return.
+     * @return The symptomsCode at the given index.
+     */
+    public java.lang.String getSymptomsCode(int index) {
+      return symptomsCode_.get(index);
+    }
+    /**
+     * <pre>
+     *症候code
+     * </pre>
+     *
+     * <code>repeated string symptoms_code = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the symptomsCode at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getSymptomsCodeBytes(int index) {
+      return symptomsCode_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
+      }
+      for (int i = 0; i < symptomsCode_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, symptomsCode_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < symptomsCode_.size(); i++) {
+          dataSize += computeStringSizeNoTag(symptomsCode_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getSymptomsCodeList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam)) {
+        return super.equals(obj);
+      }
+      zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam other = (zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam) obj;
+
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getSymptomsCodeList()
+          .equals(other.getSymptomsCodeList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      if (getSymptomsCodeCount() > 0) {
+        hash = (37 * hash) + SYMPTOMS_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getSymptomsCodeList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.assisted_consultation.MultipleDiagnosticMergingParam}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.assisted_consultation.MultipleDiagnosticMergingParam)
+        zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParamOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.assisted_consultation.AssistedConsultationOuterClass.internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.assisted_consultation.AssistedConsultationOuterClass.internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.class, zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.Builder.class);
+      }
+
+      // Construct using zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        patientId_ = "";
+        mechanismCode_ = "";
+        symptomsCode_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.assisted_consultation.AssistedConsultationOuterClass.internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam getDefaultInstanceForType() {
+        return zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam build() {
+        zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam buildPartial() {
+        zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam result = new zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          symptomsCode_.makeImmutable();
+          result.symptomsCode_ = symptomsCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam) {
+          return mergeFrom((zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam other) {
+        if (other == zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.getDefaultInstance()) return this;
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.symptomsCode_.isEmpty()) {
+          if (symptomsCode_.isEmpty()) {
+            symptomsCode_ = other.symptomsCode_;
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureSymptomsCodeIsMutable();
+            symptomsCode_.addAll(other.symptomsCode_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureSymptomsCodeIsMutable();
+                symptomsCode_.add(s);
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       *患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureSymptomsCodeIsMutable() {
+        if (!symptomsCode_.isModifiable()) {
+          symptomsCode_ = new com.google.protobuf.LazyStringArrayList(symptomsCode_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @return A list containing the symptomsCode.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getSymptomsCodeList() {
+        symptomsCode_.makeImmutable();
+        return symptomsCode_;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @return The count of symptomsCode.
+       */
+      public int getSymptomsCodeCount() {
+        return symptomsCode_.size();
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @param index The index of the element to return.
+       * @return The symptomsCode at the given index.
+       */
+      public java.lang.String getSymptomsCode(int index) {
+        return symptomsCode_.get(index);
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the symptomsCode at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getSymptomsCodeBytes(int index) {
+        return symptomsCode_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The symptomsCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomsCode(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureSymptomsCodeIsMutable();
+        symptomsCode_.set(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @param value The symptomsCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSymptomsCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureSymptomsCodeIsMutable();
+        symptomsCode_.add(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @param values The symptomsCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSymptomsCode(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureSymptomsCodeIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, symptomsCode_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSymptomsCode() {
+        symptomsCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症候code
+       * </pre>
+       *
+       * <code>repeated string symptoms_code = 3;</code>
+       * @param value The bytes of the symptomsCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSymptomsCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureSymptomsCodeIsMutable();
+        symptomsCode_.add(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.assisted_consultation.MultipleDiagnosticMergingParam)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.assisted_consultation.MultipleDiagnosticMergingParam)
+    private static final zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam();
+    }
+
+    public static zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MultipleDiagnosticMergingParam>
+        PARSER = new com.google.protobuf.AbstractParser<MultipleDiagnosticMergingParam>() {
+      @java.lang.Override
+      public MultipleDiagnosticMergingParam parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MultipleDiagnosticMergingParam> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MultipleDiagnosticMergingParam> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -28,30 +1087,33 @@ public final class AssistedConsultationOuterClass {
       "tion\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032\027validate/valida" +
       "te.proto\0328apollo/assisted_consultation/a" +
-      "ssisted_consultation.proto2\234\006\n\033AssistedC" +
-      "onsultationService\022\206\001\n\016GetDiseaseList\022\026." +
-      "google.protobuf.Empty\0321.apollo.assisted_" +
-      "consultation.DiseaseListResponse\")\202\323\344\223\002#" +
-      "\022!/v1/assisted_consultation/disease\022\244\001\n\023" +
-      "GetConsultationList\022%.apollo.assisted_co" +
-      "nsultation.Disease\0326.apollo.assisted_con" +
-      "sultation.ConsultationListResponse\".\202\323\344\223" +
-      "\002(\022&/v1/assisted_consultation/consultati" +
-      "on\022\351\001\n\036GetDiseaseInfoAndTreatmentPlan\022C." +
-      "apollo.assisted_consultation.GetDiseaseI" +
-      "nfoAndTreatmentPlanRequest\032D.apollo.assi" +
-      "sted_consultation.GetDiseaseInfoAndTreat" +
-      "mentPlanResponse\"<\202\323\344\223\0026\0224/v1/assisted_c" +
-      "onsultation/disease_and_treatment_plan\022\340" +
-      "\001\n\031MultipleDiagnosticMerging\022>.apollo.as" +
-      "sisted_consultation.MultipleDiagnosticMe" +
-      "rgingRequest\032D.apollo.assisted_consultat" +
-      "ion.GetDiseaseInfoAndTreatmentPlanRespon" +
-      "se\"=\202\323\344\223\0027\"5/v1/assisted_consultation/mu" +
-      "ltiple_diagnostic_mergingBz\n\032zeus.assist" +
-      "ed_consultationB\036AssistedConsultationOut" +
-      "erClassZ<gitlab.yzygs.com/physician/idl/" +
-      "go/zeus/assisted_consultationb\006proto3"
+      "ssisted_consultation.proto\"c\n\036MultipleDi" +
+      "agnosticMergingParam\022\022\n\npatient_id\030\001 \001(\t" +
+      "\022\026\n\016mechanism_code\030\002 \001(\t\022\025\n\rsymptoms_cod" +
+      "e\030\003 \003(\t2\230\006\n\033AssistedConsultationService\022" +
+      "\206\001\n\016GetDiseaseList\022\026.google.protobuf.Emp" +
+      "ty\0321.apollo.assisted_consultation.Diseas" +
+      "eListResponse\")\202\323\344\223\002#\022!/v1/assisted_cons" +
+      "ultation/disease\022\244\001\n\023GetConsultationList" +
+      "\022%.apollo.assisted_consultation.Disease\032" +
+      "6.apollo.assisted_consultation.Consultat" +
+      "ionListResponse\".\202\323\344\223\002(\022&/v1/assisted_co" +
+      "nsultation/consultation\022\351\001\n\036GetDiseaseIn" +
+      "foAndTreatmentPlan\022C.apollo.assisted_con" +
+      "sultation.GetDiseaseInfoAndTreatmentPlan" +
+      "Request\032D.apollo.assisted_consultation.G" +
+      "etDiseaseInfoAndTreatmentPlanResponse\"<\202" +
+      "\323\344\223\0026\0224/v1/assisted_consultation/disease" +
+      "_and_treatment_plan\022\334\001\n\031MultipleDiagnost" +
+      "icMerging\022:.zeus.assisted_consultation.M" +
+      "ultipleDiagnosticMergingParam\032D.apollo.a" +
+      "ssisted_consultation.GetDiseaseInfoAndTr" +
+      "eatmentPlanResponse\"=\202\323\344\223\0027\"5/v1/assiste" +
+      "d_consultation/multiple_diagnostic_mergi" +
+      "ngBz\n\032zeus.assisted_consultationB\036Assist" +
+      "edConsultationOuterClassZ<gitlab.yzygs.c" +
+      "om/physician/idl/go/zeus/assisted_consul" +
+      "tationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -61,6 +1123,12 @@ public final class AssistedConsultationOuterClass {
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
           apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor(),
         });
+    internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor,
+        new java.lang.String[] { "PatientId", "MechanismCode", "SymptomsCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

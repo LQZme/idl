@@ -27,6 +27,8 @@ type MultipleSymptomsServiceClient interface {
 	GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DiseaseTreeResp, error)
 	// 获取症素分数
 	GetSymptomsElementScore(ctx context.Context, in *GetSymptomsElementScoreParam, opts ...grpc.CallOption) (*GetSymptomsElementScoreResp, error)
+	// 获取症素得分
+	GetInquiryScores(ctx context.Context, in *SymptomsCode, opts ...grpc.CallOption) (*InquiryScoresResp, error)
 }
 
 type multipleSymptomsServiceClient struct {
@@ -55,6 +57,15 @@ func (c *multipleSymptomsServiceClient) GetSymptomsElementScore(ctx context.Cont
 	return out, nil
 }
 
+func (c *multipleSymptomsServiceClient) GetInquiryScores(ctx context.Context, in *SymptomsCode, opts ...grpc.CallOption) (*InquiryScoresResp, error) {
+	out := new(InquiryScoresResp)
+	err := c.cc.Invoke(ctx, "/apollo.multiple_symptoms.MultipleSymptomsService/GetInquiryScores", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MultipleSymptomsServiceServer is the server API for MultipleSymptomsService service.
 // All implementations must embed UnimplementedMultipleSymptomsServiceServer
 // for forward compatibility
@@ -63,6 +74,8 @@ type MultipleSymptomsServiceServer interface {
 	GetDiseaseTree(context.Context, *emptypb.Empty) (*DiseaseTreeResp, error)
 	// 获取症素分数
 	GetSymptomsElementScore(context.Context, *GetSymptomsElementScoreParam) (*GetSymptomsElementScoreResp, error)
+	// 获取症素得分
+	GetInquiryScores(context.Context, *SymptomsCode) (*InquiryScoresResp, error)
 	mustEmbedUnimplementedMultipleSymptomsServiceServer()
 }
 
@@ -75,6 +88,9 @@ func (UnimplementedMultipleSymptomsServiceServer) GetDiseaseTree(context.Context
 }
 func (UnimplementedMultipleSymptomsServiceServer) GetSymptomsElementScore(context.Context, *GetSymptomsElementScoreParam) (*GetSymptomsElementScoreResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSymptomsElementScore not implemented")
+}
+func (UnimplementedMultipleSymptomsServiceServer) GetInquiryScores(context.Context, *SymptomsCode) (*InquiryScoresResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetInquiryScores not implemented")
 }
 func (UnimplementedMultipleSymptomsServiceServer) mustEmbedUnimplementedMultipleSymptomsServiceServer() {
 }
@@ -126,6 +142,24 @@ func _MultipleSymptomsService_GetSymptomsElementScore_Handler(srv interface{}, c
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MultipleSymptomsService_GetInquiryScores_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SymptomsCode)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MultipleSymptomsServiceServer).GetInquiryScores(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.multiple_symptoms.MultipleSymptomsService/GetInquiryScores",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MultipleSymptomsServiceServer).GetInquiryScores(ctx, req.(*SymptomsCode))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MultipleSymptomsService_ServiceDesc is the grpc.ServiceDesc for MultipleSymptomsService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -140,6 +174,10 @@ var MultipleSymptomsService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetSymptomsElementScore",
 			Handler:    _MultipleSymptomsService_GetSymptomsElementScore_Handler,
+		},
+		{
+			MethodName: "GetInquiryScores",
+			Handler:    _MultipleSymptomsService_GetInquiryScores_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

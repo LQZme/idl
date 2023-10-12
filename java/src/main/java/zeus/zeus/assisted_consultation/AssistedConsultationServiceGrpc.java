@@ -108,27 +108,27 @@ public final class AssistedConsultationServiceGrpc {
     return getGetDiseaseInfoAndTreatmentPlanMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest,
+  private static volatile io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam,
       apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getMultipleDiagnosticMergingMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "MultipleDiagnosticMerging",
-      requestType = apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.class,
+      requestType = zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.class,
       responseType = apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest,
+  public static io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam,
       apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getMultipleDiagnosticMergingMethod() {
-    io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getMultipleDiagnosticMergingMethod;
+    io.grpc.MethodDescriptor<zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> getMultipleDiagnosticMergingMethod;
     if ((getMultipleDiagnosticMergingMethod = AssistedConsultationServiceGrpc.getMultipleDiagnosticMergingMethod) == null) {
       synchronized (AssistedConsultationServiceGrpc.class) {
         if ((getMultipleDiagnosticMergingMethod = AssistedConsultationServiceGrpc.getMultipleDiagnosticMergingMethod) == null) {
           AssistedConsultationServiceGrpc.getMultipleDiagnosticMergingMethod = getMultipleDiagnosticMergingMethod =
-              io.grpc.MethodDescriptor.<apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam, apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MultipleDiagnosticMerging"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest.getDefaultInstance()))
+                  zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse.getDefaultInstance()))
               .setSchemaDescriptor(new AssistedConsultationServiceMethodDescriptorSupplier("MultipleDiagnosticMerging"))
@@ -222,7 +222,7 @@ public final class AssistedConsultationServiceGrpc {
      * 多诊合参接口
      * </pre>
      */
-    public void multipleDiagnosticMerging(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request,
+    public void multipleDiagnosticMerging(zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam request,
         io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMultipleDiagnosticMergingMethod(), responseObserver);
     }
@@ -254,7 +254,7 @@ public final class AssistedConsultationServiceGrpc {
             getMultipleDiagnosticMergingMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest,
+                zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam,
                 apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
                   this, METHODID_MULTIPLE_DIAGNOSTIC_MERGING)))
           .build();
@@ -313,7 +313,7 @@ public final class AssistedConsultationServiceGrpc {
      * 多诊合参接口
      * </pre>
      */
-    public void multipleDiagnosticMerging(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request,
+    public void multipleDiagnosticMerging(zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam request,
         io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMultipleDiagnosticMergingMethod(), getCallOptions()), request, responseObserver);
@@ -369,7 +369,7 @@ public final class AssistedConsultationServiceGrpc {
      * 多诊合参接口
      * </pre>
      */
-    public apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse multipleDiagnosticMerging(apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request) {
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse multipleDiagnosticMerging(zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getMultipleDiagnosticMergingMethod(), getCallOptions(), request);
     }
@@ -428,7 +428,7 @@ public final class AssistedConsultationServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse> multipleDiagnosticMerging(
-        apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest request) {
+        zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getMultipleDiagnosticMergingMethod(), getCallOptions()), request);
     }
@@ -469,7 +469,7 @@ public final class AssistedConsultationServiceGrpc {
               (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
           break;
         case METHODID_MULTIPLE_DIAGNOSTIC_MERGING:
-          serviceImpl.multipleDiagnosticMerging((apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest) request,
+          serviceImpl.multipleDiagnosticMerging((zeus.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingParam) request,
               (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
           break;
         default:

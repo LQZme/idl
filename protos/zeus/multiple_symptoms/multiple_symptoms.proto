@@ -16,6 +16,4 @@ service MultipleSymptomsService {
       get: "/v1/symptoms/tree"
     };
   };
-
-
 }
