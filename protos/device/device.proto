@@ -209,6 +209,8 @@ message DeviceInfoVoResponse {
   string deviceStatusStr = 9;
   // 设备状态 1:在线；2:离线;3:停用
   int32 deviceStatus = 10;
+  // 机构编码
+  string clinicCode = 11;
 }
 
 message QueryDeviceServiceNumRequest {

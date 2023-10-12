@@ -758,6 +758,10 @@
           "type": "integer",
           "format": "int32",
           "title": "设备状态 1:在线；2:离线;3:停用"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "机构编码"
         }
       }
     },

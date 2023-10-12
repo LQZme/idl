@@ -1002,6 +1002,8 @@ func (m *DeviceInfoVoResponse) validate(all bool) error {
 
 	// no validation rules for DeviceStatus
 
+	// no validation rules for ClinicCode
+
 	if len(errors) > 0 {
 		return DeviceInfoVoResponseMultiError(errors)
 	}
