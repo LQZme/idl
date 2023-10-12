@@ -15,6 +15,14 @@ service AssistedConsultationService {
   rpc GetConsultationList(Disease) returns(ConsultationListResponse){};
   // 获取证型结果及治疗方案
   rpc GetDiseaseInfoAndTreatmentPlan(GetDiseaseInfoAndTreatmentPlanRequest) returns(GetDiseaseInfoAndTreatmentPlanResponse){};
+
+  // 多诊合参接口
+  rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(GetDiseaseInfoAndTreatmentPlanResponse){};
+}
+message MultipleDiagnosticMergingRequest {
+  repeated string infrared_symptom_gb_codes = 1;//红外算法证候编码集合
+  map<string, float> inquiry_scores = 2;//问诊算法得分集合
+  string check_id = 3;//检查id 用于日志
 }
 
 message DiseaseListResponse {

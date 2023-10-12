@@ -61,7 +61,7 @@ message MedicalRecord {
   string inpatient_id = 23; //住院ID
   string outpatient_no = 24; //门诊流水号
   string medical_record_id = 25; //病历ID
-  int64 patient_id = 2; // 患者id
+  string patient_id = 2; // 患者id
   string name = 3; // 姓名
   string phone = 4; // 手机号
   int64 gender = 5; // 性别, 1男 2女

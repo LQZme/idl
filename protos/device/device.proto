@@ -93,8 +93,25 @@ service DeviceService {
       body: "*"
     };
   }
+
+  // 解除绑定
+  rpc Unbind(UnBindRequest) returns (UnBindResponse){
+    option (google.api.http) = {
+      post: "/device-manage/unbind"
+      body: "*"
+    };
+  }
 }
 
+message UnBindRequest {
+  // 设备编码
+  string sn = 1;
+}
+
+message UnBindResponse{
+  // true 解绑成功
+  bool flag = 1;
+}
 // 查询设备信息
 message DeviceInfoQueryDto{
   // 设备编号
@@ -252,6 +269,10 @@ message DeactivateDeviceResponse {
 }
 
 message ClinicListRequest {
+  // 机构ID编码
+  optional string clinicCode = 1;
+  // 机构名称
+  optional string clinicName = 2;
 
 }
 
