@@ -5228,37 +5228,38 @@ public final class QiboConsultationClass {
   static {
     java.lang.String[] descriptorData = {
       "\n0apollo/qibo_consultation/qibo_consulta" +
-      "tion.proto\022\030apollo.qibo_consultation\032\033go" +
-      "ogle/protobuf/empty.proto\"\335\001\n\023Consultati" +
-      "onRequest\0221\n\tmain_suit\030\001 \003(\0132\036.apollo.qi" +
-      "bo_consultation.item\022.\n\006status\030\002 \003(\0132\036.a" +
-      "pollo.qibo_consultation.item\0228\n\020operatio" +
-      "n_status\030\003 \003(\0132\036.apollo.qibo_consultatio" +
-      "n.item\022\013\n\003sex\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\017\n\007cont" +
-      "ent\030\006 \001(\t\"E\n\024ConsultationResponse\022-\n\005ite" +
-      "ms\030\001 \003(\0132\036.apollo.qibo_consultation.item" +
-      "\"\225\003\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020a" +
-      "ttribute_select\030\003 \003(\0132\036.apollo.qibo_cons" +
-      "ultation.item\022>\n\010position\030\004 \001(\0162,.apollo" +
-      ".qibo_consultation.item.enum_position\022\021\n" +
-      "\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036.a" +
-      "pollo.qibo_consultation.item\022/\n\007content\030" +
-      "\007 \003(\0132\036.apollo.qibo_consultation.item\"\200\001" +
-      "\n\renum_position\022\013\n\007default\020\000\022\035\n\020follow_m" +
-      "ain_suit\020\377\377\377\377\377\377\377\377\377\001\022\014\n\010MainSuit\020\001\022\033\n\027cur" +
-      "rent_medical_history\020\002\022\030\n\024physical_exami" +
-      "nation\020\0032\212\001\n\027QiboConsultationService\022o\n\014" +
-      "Consultation\022-.apollo.qibo_consultation." +
-      "ConsultationRequest\032..apollo.qibo_consul" +
-      "tation.ConsultationResponse\"\000Bm\n\030apollo." +
-      "qibo_consultationB\025QiboConsultationClass" +
-      "Z:gitlab.yzygs.com/physician/idl/go/apol" +
-      "lo/qibo_consultationb\006proto3"
+      "tion.proto\022\030apollo.qibo_consultation\032\034go" +
+      "ogle/api/annotations.proto\"\335\001\n\023Consultat" +
+      "ionRequest\0221\n\tmain_suit\030\001 \003(\0132\036.apollo.q" +
+      "ibo_consultation.item\022.\n\006status\030\002 \003(\0132\036." +
+      "apollo.qibo_consultation.item\0228\n\020operati" +
+      "on_status\030\003 \003(\0132\036.apollo.qibo_consultati" +
+      "on.item\022\013\n\003sex\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\017\n\007con" +
+      "tent\030\006 \001(\t\"E\n\024ConsultationResponse\022-\n\005it" +
+      "ems\030\001 \003(\0132\036.apollo.qibo_consultation.ite" +
+      "m\"\225\003\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020" +
+      "attribute_select\030\003 \003(\0132\036.apollo.qibo_con" +
+      "sultation.item\022>\n\010position\030\004 \001(\0162,.apoll" +
+      "o.qibo_consultation.item.enum_position\022\021" +
+      "\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036." +
+      "apollo.qibo_consultation.item\022/\n\007content" +
+      "\030\007 \003(\0132\036.apollo.qibo_consultation.item\"\200" +
+      "\001\n\renum_position\022\013\n\007default\020\000\022\035\n\020follow_" +
+      "main_suit\020\377\377\377\377\377\377\377\377\377\001\022\014\n\010MainSuit\020\001\022\033\n\027cu" +
+      "rrent_medical_history\020\002\022\030\n\024physical_exam" +
+      "ination\020\0032\253\001\n\027QiboConsultationService\022\217\001" +
+      "\n\014Consultation\022-.apollo.qibo_consultatio" +
+      "n.ConsultationRequest\032..apollo.qibo_cons" +
+      "ultation.ConsultationResponse\" \202\323\344\223\002\032\"\025/" +
+      "v1/qibo/consultation:\001*Bm\n\030apollo.qibo_c" +
+      "onsultationB\025QiboConsultationClassZ:gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/qib" +
+      "o_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_qibo_consultation_ConsultationRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -5278,7 +5279,12 @@ public final class QiboConsultationClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_item_descriptor,
         new java.lang.String[] { "Id", "Name", "AttributeSelect", "Position", "Operation", "SubjectTo", "Content", });
-    com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

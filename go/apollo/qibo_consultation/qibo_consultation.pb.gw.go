@@ -79,7 +79,7 @@ func RegisterQiboConsultationServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.qibo_consultation.QiboConsultationService/Consultation", runtime.WithHTTPPathPattern("/apollo.qibo_consultation.QiboConsultationService/Consultation"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.qibo_consultation.QiboConsultationService/Consultation", runtime.WithHTTPPathPattern("/v1/qibo/consultation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -143,7 +143,7 @@ func RegisterQiboConsultationServiceHandlerClient(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.qibo_consultation.QiboConsultationService/Consultation", runtime.WithHTTPPathPattern("/apollo.qibo_consultation.QiboConsultationService/Consultation"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.qibo_consultation.QiboConsultationService/Consultation", runtime.WithHTTPPathPattern("/v1/qibo/consultation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -163,7 +163,7 @@ func RegisterQiboConsultationServiceHandlerClient(ctx context.Context, mux *runt
 }
 
 var (
-	pattern_QiboConsultationService_Consultation_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.qibo_consultation.QiboConsultationService", "Consultation"}, ""))
+	pattern_QiboConsultationService_Consultation_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "qibo", "consultation"}, ""))
 )
 
 var (
