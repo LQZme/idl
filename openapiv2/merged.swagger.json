@@ -1046,6 +1046,13 @@
 						"name": "symptoms_code",
 						"required": false,
 						"type": "array"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

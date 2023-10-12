@@ -61,6 +61,8 @@ func (m *MultipleDiagnosticMergingParam) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for OutpatientNo
+
 	if len(errors) > 0 {
 		return MultipleDiagnosticMergingParamMultiError(errors)
 	}
