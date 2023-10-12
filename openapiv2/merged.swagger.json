@@ -1012,15 +1012,10 @@
 				"operationId": "ExaminationMedicalAdviceService_Delete",
 				"parameters": [
 					{
-						"collectionFormat": "multi",
 						"in": "query",
-						"items": {
-							"format": "int64",
-							"type": "string"
-						},
-						"name": "ids",
+						"name": "id",
 						"required": false,
-						"type": "array"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -18678,6 +18673,10 @@
 				},
 				"therapeutic_method": {
 					"title": "治法",
+					"type": "string"
+				},
+				"tongue_image": {
+					"title": "舌象",
 					"type": "string"
 				},
 				"treatment_recommendations": {
