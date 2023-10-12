@@ -359,6 +359,37 @@ public final class DeviceServiceGrpc {
     return getQueryDeviceAllInfoBySnMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Device.UnBindRequest,
+      device.Device.UnBindResponse> getUnbindMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Unbind",
+      requestType = device.Device.UnBindRequest.class,
+      responseType = device.Device.UnBindResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.UnBindRequest,
+      device.Device.UnBindResponse> getUnbindMethod() {
+    io.grpc.MethodDescriptor<device.Device.UnBindRequest, device.Device.UnBindResponse> getUnbindMethod;
+    if ((getUnbindMethod = DeviceServiceGrpc.getUnbindMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getUnbindMethod = DeviceServiceGrpc.getUnbindMethod) == null) {
+          DeviceServiceGrpc.getUnbindMethod = getUnbindMethod =
+              io.grpc.MethodDescriptor.<device.Device.UnBindRequest, device.Device.UnBindResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Unbind"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.UnBindRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.UnBindResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("Unbind"))
+              .build();
+        }
+      }
+    }
+    return getUnbindMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -520,6 +551,16 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceAllInfoBySnMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public void unbind(device.Device.UnBindRequest request,
+        io.grpc.stub.StreamObserver<device.Device.UnBindResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUnbindMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -599,6 +640,13 @@ public final class DeviceServiceGrpc {
                 device.Device.SnCodesQueryRequest,
                 device.Device.DeviceInfoListResponse>(
                   this, METHODID_QUERY_DEVICE_ALL_INFO_BY_SN)))
+          .addMethod(
+            getUnbindMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.UnBindRequest,
+                device.Device.UnBindResponse>(
+                  this, METHODID_UNBIND)))
           .build();
     }
   }
@@ -740,6 +788,17 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryDeviceAllInfoBySnMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public void unbind(device.Device.UnBindRequest request,
+        io.grpc.stub.StreamObserver<device.Device.UnBindResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUnbindMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -867,6 +926,16 @@ public final class DeviceServiceGrpc {
     public device.Device.DeviceInfoListResponse queryDeviceAllInfoBySn(device.Device.SnCodesQueryRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryDeviceAllInfoBySnMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public device.Device.UnBindResponse unbind(device.Device.UnBindRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUnbindMethod(), getCallOptions(), request);
     }
   }
 
@@ -1007,6 +1076,17 @@ public final class DeviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getQueryDeviceAllInfoBySnMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.UnBindResponse> unbind(
+        device.Device.UnBindRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUnbindMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_DEVICE_LIST = 0;
@@ -1020,6 +1100,7 @@ public final class DeviceServiceGrpc {
   private static final int METHODID_BIND_DEVICE = 8;
   private static final int METHODID_HEARTBEAT = 9;
   private static final int METHODID_QUERY_DEVICE_ALL_INFO_BY_SN = 10;
+  private static final int METHODID_UNBIND = 11;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1081,6 +1162,10 @@ public final class DeviceServiceGrpc {
         case METHODID_QUERY_DEVICE_ALL_INFO_BY_SN:
           serviceImpl.queryDeviceAllInfoBySn((device.Device.SnCodesQueryRequest) request,
               (io.grpc.stub.StreamObserver<device.Device.DeviceInfoListResponse>) responseObserver);
+          break;
+        case METHODID_UNBIND:
+          serviceImpl.unbind((device.Device.UnBindRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.UnBindResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -1154,6 +1239,7 @@ public final class DeviceServiceGrpc {
               .addMethod(getBindDeviceMethod())
               .addMethod(getHeartbeatMethod())
               .addMethod(getQueryDeviceAllInfoBySnMethod())
+              .addMethod(getUnbindMethod())
               .build();
         }
       }
