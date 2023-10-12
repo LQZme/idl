@@ -1038,12 +1038,12 @@
 					},
 					{
 						"collectionFormat": "multi",
-						"description": "症候code",
+						"description": "症素code",
 						"in": "query",
 						"items": {
 							"type": "string"
 						},
-						"name": "symptoms_code",
+						"name": "symptoms_elem_code",
 						"required": false,
 						"type": "array"
 					},

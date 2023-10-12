@@ -67,19 +67,6 @@
         }
       }
     },
-    "multiple_symptomsInquiryScoresResp": {
-      "type": "object",
-      "properties": {
-        "inquiry_scores": {
-          "type": "object",
-          "additionalProperties": {
-            "type": "number",
-            "format": "float"
-          },
-          "title": "问诊算法得分集合"
-        }
-      }
-    },
     "multiple_symptomsTreeNode": {
       "type": "object",
       "properties": {

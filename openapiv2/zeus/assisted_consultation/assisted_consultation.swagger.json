@@ -169,8 +169,8 @@
             "type": "string"
           },
           {
-            "name": "symptoms_code",
-            "description": "症候code",
+            "name": "symptoms_elem_code",
+            "description": "症素code",
             "in": "query",
             "required": false,
             "type": "array",
