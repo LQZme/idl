@@ -163,7 +163,7 @@ func request_PatientService_OutpatientMedicalRecordInfo_0(ctx context.Context, m
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "medical_record_id")
 	}
 
-	protoReq.MedicalRecordId, err = runtime.String(val)
+	protoReq.MedicalRecordId, err = runtime.Int64(val)
 	if err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "medical_record_id", err)
 	}
@@ -199,7 +199,7 @@ func local_request_PatientService_OutpatientMedicalRecordInfo_0(ctx context.Cont
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "medical_record_id")
 	}
 
-	protoReq.MedicalRecordId, err = runtime.String(val)
+	protoReq.MedicalRecordId, err = runtime.Int64(val)
 	if err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "medical_record_id", err)
 	}

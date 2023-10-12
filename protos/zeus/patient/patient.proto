@@ -71,7 +71,7 @@ message OutpatientMedicalRecordListResponse {
 
 message OutpatientMedicalRecordInfoRequest{
   string patient_id = 1;//患者id
-  string medical_record_id = 2;//病历id
+  int64 medical_record_id = 2;//病历id
 }
 
 message OutpatientMedicalRecord{
