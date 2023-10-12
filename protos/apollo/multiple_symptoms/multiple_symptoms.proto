@@ -12,9 +12,6 @@ service MultipleSymptomsService {
   //获取症素分数
   rpc GetSymptomsElementScore(GetSymptomsElementScoreParam) returns (GetSymptomsElementScoreResp) {};
 
-  //获取症素得分
-  rpc  GetInquiryScores(SymptomsCode) returns (InquiryScoresResp) {};
-
 }
 
 message DiseaseTreeResp {
@@ -46,7 +43,7 @@ message DiseaseTree {
 }
 
 message GetSymptomsElementScoreParam {
-  repeated string symptoms_code =1;
+  repeated string symptoms_elem_code =1;
 }
 
 message GetSymptomsElementScoreResp {
@@ -96,12 +93,4 @@ message SymptomsElementScore {
   float	impotence	=	40;	//	阳浮
   float	yinDeficiency	=	41;	//	阴虚
   float	yangHyperactivity	=	42;	//	阳亢
-}
-
-message SymptomsCode {
-  repeated string  codes = 1;
-}
-
-message InquiryScoresResp {
-  map<string, float> inquiry_scores = 2;//问诊算法得分集合
 }
