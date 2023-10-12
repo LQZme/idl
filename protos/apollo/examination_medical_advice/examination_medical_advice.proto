@@ -53,7 +53,7 @@ message GetResponse {
 }
 
 message DeleteRequest {
-  repeated int64 ids = 1;
+  string id = 1;
 }
 
 message GetRequest {
