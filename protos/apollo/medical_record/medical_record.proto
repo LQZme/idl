@@ -30,10 +30,8 @@ message CreateMedicalRecordRequest {
   string birthday = 3; // 生日
   string phone = 4; // 手机号
   string doctor = 5; // 医生
-  int64 patient_id = 6; // 患者id
-  string outpatient_no = 7; //门诊流水号
+  string patient_id = 6; // 患者id
   string outpatient_id = 8; //门诊号
-  string medical_record_id = 9; //病历ID
 }
 
 message GetMedicalRecordListRequest {
@@ -61,7 +59,7 @@ message MedicalRecord {
   string inpatient_id = 23; //住院ID
   string outpatient_no = 24; //门诊流水号
   string medical_record_id = 25; //病历ID
-  string patient_id = 2; // 患者id
+  string patient_id = 2; // 患者id 患者表中的patient_id字段
   string name = 3; // 姓名
   string phone = 4; // 手机号
   int64 gender = 5; // 性别, 1男 2女

@@ -61,7 +61,7 @@
         },
         "patient_id": {
           "type": "string",
-          "title": "患者id"
+          "title": "患者id 患者表中的patient_id字段"
         },
         "name": {
           "type": "string",

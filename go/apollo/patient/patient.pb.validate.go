@@ -425,7 +425,7 @@ func (m *GetRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for PatientId
 
 	if len(errors) > 0 {
 		return GetRequestMultiError(errors)

@@ -48,5 +48,5 @@ message ListResponse {
 }
 
 message GetRequest {
-  int64 id = 1;
+  string patient_id = 1;
 }

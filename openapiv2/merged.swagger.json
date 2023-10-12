@@ -53,6 +53,22 @@
 		"/device-manage/clinic-list": {
 			"get": {
 				"operationId": "DeviceService_QueryClinicList",
+				"parameters": [
+					{
+						"description": "机构ID编码",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "clinicName",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -639,6 +655,41 @@
 			}
 		},
 		"/v1/algo/record": {
+			"get": {
+				"operationId": "AlgoRecordService_GetTAlgoRecord",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "algoVersion",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTAlgoRecord"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询算法记录",
+				"tags": [
+					"AlgoRecordService"
+				]
+			},
 			"post": {
 				"operationId": "AlgoRecordService_CreateTAlgoRecord",
 				"parameters": [
@@ -665,7 +716,7 @@
 						}
 					}
 				},
-				"summary": "添加医疗机构信息数据",
+				"summary": "添加算法记录",
 				"tags": [
 					"AlgoRecordService"
 				]
@@ -696,7 +747,7 @@
 						}
 					}
 				},
-				"summary": "更新医疗机构信息数据",
+				"summary": "更新算法记录",
 				"tags": [
 					"AlgoRecordService"
 				]
@@ -729,7 +780,7 @@
 						}
 					}
 				},
-				"summary": "分页时间维度查询医疗机构信息数据",
+				"summary": "分页查询算法记录",
 				"tags": [
 					"AlgoRecordService"
 				]
@@ -796,43 +847,6 @@
 					}
 				},
 				"summary": "接收头面2.0算法推送数据",
-				"tags": [
-					"AlgoRecordService"
-				]
-			}
-		},
-		"/v1/algo/record/{checkId}": {
-			"get": {
-				"operationId": "AlgoRecordService_GetTAlgoRecord",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "checkId",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "algoVersion",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalTAlgoRecord"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "通过主键id获取医疗机构信息数据",
 				"tags": [
 					"AlgoRecordService"
 				]
@@ -1065,39 +1079,6 @@
 					}
 				},
 				"summary": "创建/更新",
-				"tags": [
-					"ExaminationMedicalAdviceService"
-				]
-			}
-		},
-		"/v1/examination_medical_advice/{id}": {
-			"delete": {
-				"operationId": "ExaminationMedicalAdviceService_Delete",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除",
 				"tags": [
 					"ExaminationMedicalAdviceService"
 				]
@@ -3091,7 +3072,7 @@
 						}
 					}
 				},
-				"summary": "接收红外检查数据",
+				"summary": "接收红外检查完成通知",
 				"tags": [
 					"InfraredCheckService"
 				]
@@ -4131,11 +4112,10 @@
 						"type": "string"
 					},
 					{
-						"format": "int32",
 						"in": "query",
-						"name": "userId",
+						"name": "patientId",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -5267,52 +5247,6 @@
 				"summary": "删除",
 				"tags": [
 					"OnsetSeasonService"
-				]
-			}
-		},
-		"/v1/outpatient/list": {
-			"get": {
-				"operationId": "PatientService_OutpatientList",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "patient_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalListMedicalRecordOutpatientResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取患者门诊病历列表",
-				"tags": [
-					"PatientService"
 				]
 			}
 		},
@@ -7380,9 +7314,9 @@
 					"type": "string"
 				},
 				"type": {
-					"format": "int64",
+					"format": "int32",
 					"title": "参数类型 0：温度，1：湿度",
-					"type": "string"
+					"type": "integer"
 				},
 				"typeText": {
 					"title": "参数类型文本 0：温度，1：湿度",
@@ -7440,14 +7374,14 @@
 					"type": "array"
 				},
 				"imageHeight": {
-					"format": "int64",
+					"format": "int32",
 					"title": "图像高度，不能为空，单位为像素",
-					"type": "string"
+					"type": "integer"
 				},
 				"imageWidth": {
-					"format": "int64",
+					"format": "int32",
 					"title": "图像宽度，不能为空，单位为像素",
-					"type": "string"
+					"type": "integer"
 				},
 				"msgId": {
 					"title": "消息id，不能为空",
@@ -7462,14 +7396,14 @@
 					"type": "string"
 				},
 				"temperatureCoefficient": {
-					"format": "int64",
+					"format": "int32",
 					"title": "温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100",
-					"type": "string"
+					"type": "integer"
 				},
 				"temperatures": {
 					"items": {
-						"format": "int64",
-						"type": "string"
+						"format": "int32",
+						"type": "integer"
 					},
 					"title": "图像温度数组不能为空,List\u003cint64\u003e",
 					"type": "array"
@@ -7712,18 +7646,6 @@
 				}
 			},
 			"title": "检查项目医嘱表",
-			"type": "object"
-		},
-		"examination_medical_adviceExaminationMedicalAdviceList": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
 			"type": "object"
 		},
 		"examination_medical_adviceGetResponse": {
@@ -9029,6 +8951,30 @@
 				"check_id": {
 					"type": "string"
 				},
+				"jingluo_array": {
+					"items": {
+						"$ref": "#/definitions/medicalJingluoArray",
+						"type": "object"
+					},
+					"title": "经络数组",
+					"type": "array"
+				},
+				"mask_array": {
+					"items": {
+						"$ref": "#/definitions/medicalMaskArray",
+						"type": "object"
+					},
+					"title": "标注信息集合",
+					"type": "array"
+				},
+				"point_array": {
+					"items": {
+						"$ref": "#/definitions/medicalPointArray",
+						"type": "object"
+					},
+					"title": "穴位信息集合",
+					"type": "array"
+				},
 				"request_id": {
 					"type": "string"
 				},
@@ -9045,13 +8991,42 @@
 						"$ref": "#/definitions/medicalConstitution",
 						"type": "object"
 					},
+					"title": "体质信息集合",
 					"type": "array"
+				},
+				"hb_temps": {
+					"items": {
+						"$ref": "#/definitions/medicalHbTemps",
+						"type": "object"
+					},
+					"title": "脏腑区域温度数组",
+					"type": "array"
+				},
+				"status_score": {
+					"format": "double",
+					"title": "全身状态得分",
+					"type": "number"
 				},
 				"syndrome": {
 					"items": {
 						"$ref": "#/definitions/medicalSyndrome",
 						"type": "object"
 					},
+					"title": "证候对象集合",
+					"type": "array"
+				},
+				"syndrome_status": {
+					"items": {
+						"type": "string"
+					},
+					"title": "证候状态",
+					"type": "array"
+				},
+				"yin_yang_status": {
+					"items": {
+						"type": "string"
+					},
+					"title": "阴阳状态",
 					"type": "array"
 				}
 			},
@@ -9147,7 +9122,8 @@
 					"type": "string"
 				},
 				"score": {
-					"type": "string"
+					"format": "double",
+					"type": "number"
 				}
 			},
 			"type": "object"
@@ -9732,12 +9708,24 @@
 					"title": "操作部分代码CV06.00.227",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门急诊号",
 					"type": "string"
 				},
 				"patientId": {
 					"title": "病人id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"patientType": {
+					"title": "患者类型代码CV09.00.404",
 					"type": "string"
 				},
 				"phone": {
@@ -9790,14 +9778,6 @@
 				},
 				"symptomStartDate": {
 					"title": "症状开始时间",
-					"type": "string"
-				},
-				"userName": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"userType": {
-					"title": "患者类型代码CV09.00.404",
 					"type": "string"
 				},
 				"wardNumber": {
@@ -9867,8 +9847,20 @@
 					"title": "治则治法GB/T16751.3",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门急诊号",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者姓名",
 					"type": "string"
 				},
 				"prescriptionCheckDoctor": {
@@ -9956,15 +9948,6 @@
 				},
 				"tmcUseMethod": {
 					"title": "中药用药方法",
-					"type": "string"
-				},
-				"userId": {
-					"format": "int32",
-					"title": "患者id",
-					"type": "integer"
-				},
-				"userName": {
-					"title": "患者姓名",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
@@ -10383,6 +10366,10 @@
 					"title": "医疗机构组织机构代码 WS218-2002",
 					"type": "string"
 				},
+				"medicalOrganizationName": {
+					"title": "医疗结构名称",
+					"type": "string"
+				},
 				"method": {
 					"title": "治则治法 GBT/16751.3",
 					"type": "string"
@@ -10391,12 +10378,24 @@
 					"title": "中医\"四诊\"观察结果",
 					"type": "string"
 				},
+				"outpatientId": {
+					"title": "病历id",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门急诊号",
 					"type": "string"
 				},
 				"pastHistory": {
 					"title": "既往史",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者名称",
 					"type": "string"
 				},
 				"phone": {
@@ -10420,9 +10419,8 @@
 					"type": "string"
 				},
 				"receptionDoctorId": {
-					"format": "int32",
 					"title": "接诊医生id",
-					"type": "integer"
+					"type": "string"
 				},
 				"receptionDoctorName": {
 					"title": "接诊医生名称",
@@ -10439,15 +10437,6 @@
 				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别",
-					"type": "string"
-				},
-				"userId": {
-					"format": "int32",
-					"title": "患者id",
-					"type": "integer"
-				},
-				"userName": {
-					"title": "患者名称",
 					"type": "string"
 				}
 			},
@@ -10786,6 +10775,10 @@
 		},
 		"medicalCreateTMedicalRecordUserInfoRequest": {
 			"properties": {
+				"address": {
+					"title": "详细地址",
+					"type": "string"
+				},
 				"addressType": {
 					"title": "地址类别代码CV02.01.205",
 					"type": "string"
@@ -11920,10 +11913,12 @@
 		"medicalHbTemps": {
 			"properties": {
 				"name": {
+					"title": "脏腑区域名称",
 					"type": "string"
 				},
 				"temp": {
-					"$ref": "#/definitions/medicalHbTempsTemp"
+					"$ref": "#/definitions/medicalHbTempsTemp",
+					"title": "脏腑区域温度"
 				}
 			},
 			"type": "object"
@@ -11932,18 +11927,22 @@
 			"properties": {
 				"avg": {
 					"format": "double",
+					"title": "脏腑区域温度平均值",
 					"type": "number"
 				},
 				"delta": {
 					"format": "double",
+					"title": "脏腑区域温度△T",
 					"type": "number"
 				},
 				"max": {
 					"format": "double",
+					"title": "脏腑区域温度最大值",
 					"type": "number"
 				},
 				"min": {
 					"format": "double",
+					"title": "脏腑区域温度最小值",
 					"type": "number"
 				}
 			},
@@ -11970,10 +11969,12 @@
 			"properties": {
 				"circle_deviation": {
 					"format": "double",
+					"title": "经络循环偏离值",
 					"type": "number"
 				},
 				"circle_status": {
 					"format": "int64",
+					"title": "经络偏离值",
 					"type": "string"
 				},
 				"code": {
@@ -11981,10 +11982,12 @@
 				},
 				"jingluo_deviation": {
 					"format": "double",
+					"title": "经络偏离值",
 					"type": "number"
 				},
 				"jingluo_status": {
 					"format": "int64",
+					"title": "经络状态",
 					"type": "string"
 				},
 				"name": {
@@ -12260,12 +12263,15 @@
 		"medicalMaskArray": {
 			"properties": {
 				"img_type": {
+					"title": "图片类型（体位）",
 					"type": "string"
 				},
 				"mask_code": {
+					"title": "mask编码",
 					"type": "string"
 				},
 				"mask_img": {
+					"title": "标注的图片地址",
 					"type": "string"
 				},
 				"regions": {
@@ -12273,6 +12279,7 @@
 						"$ref": "#/definitions/medicalMaskArrayRegions",
 						"type": "object"
 					},
+					"title": "标注区域信息集合",
 					"type": "array"
 				}
 			},
@@ -12282,6 +12289,7 @@
 			"properties": {
 				"avg": {
 					"format": "double",
+					"title": "平均温度",
 					"type": "number"
 				},
 				"deltat": {
@@ -12289,18 +12297,22 @@
 					"type": "number"
 				},
 				"label_name": {
+					"title": "区域名称",
 					"type": "string"
 				},
 				"label_number": {
 					"format": "int64",
+					"title": "区域编码",
 					"type": "string"
 				},
 				"max": {
 					"format": "double",
+					"title": "最大温度",
 					"type": "number"
 				},
 				"min": {
 					"format": "double",
+					"title": "最小温度",
 					"type": "number"
 				},
 				"ratio": {
@@ -12332,6 +12344,7 @@
 				},
 				"current_temperature": {
 					"format": "double",
+					"title": "当前穴位温度",
 					"type": "number"
 				},
 				"deltat": {
@@ -12340,10 +12353,12 @@
 				},
 				"deviation": {
 					"format": "double",
+					"title": "偏离值",
 					"type": "number"
 				},
 				"difference": {
 					"format": "double",
+					"title": "差值",
 					"type": "number"
 				},
 				"location": {
@@ -12351,9 +12366,11 @@
 						"format": "int64",
 						"type": "string"
 					},
+					"title": "index0为x轴 1为y轴",
 					"type": "array"
 				},
 				"name": {
+					"title": "穴位编码",
 					"type": "string"
 				},
 				"status": {
@@ -12362,6 +12379,7 @@
 				},
 				"temp": {
 					"format": "double",
+					"title": "穴位温度",
 					"type": "number"
 				}
 			},
@@ -12474,6 +12492,10 @@
 					"title": "主键",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"pageNum": {
 					"format": "int32",
 					"title": "页数",
@@ -12506,6 +12528,10 @@
 					"title": "主键",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"pageNum": {
 					"format": "int32",
 					"title": "页数",
@@ -12516,12 +12542,12 @@
 					"title": "条数",
 					"type": "integer"
 				},
-				"startTime": {
-					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
+				"patientId": {
+					"title": "患者id",
 					"type": "string"
 				},
-				"userId": {
-					"title": "患者id",
+				"startTime": {
+					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
 					"type": "string"
 				}
 			},
@@ -12561,6 +12587,10 @@
 		},
 		"medicalQueryTMedicalRecordOutpatientRequest": {
 			"properties": {
+				"OutpatientId": {
+					"title": "病历号",
+					"type": "string"
+				},
 				"diagnosisEndTime": {
 					"title": "就诊日期-结束时间 yyyy-MM-dd HH:mm:ss",
 					"type": "string"
@@ -12586,6 +12616,10 @@
 					"title": "医疗机构组织机构代码",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"pageNum": {
 					"format": "int32",
 					"title": "页数",
@@ -12595,6 +12629,14 @@
 					"format": "int32",
 					"title": "条数",
 					"type": "integer"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者名称",
+					"type": "string"
 				},
 				"phone": {
 					"title": "患者手机号",
@@ -12607,15 +12649,6 @@
 				},
 				"startTime": {
 					"title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
-					"type": "string"
-				},
-				"userId": {
-					"format": "int32",
-					"title": "患者id",
-					"type": "integer"
-				},
-				"userName": {
-					"title": "患者名称",
 					"type": "string"
 				}
 			},
@@ -12729,9 +12762,11 @@
 					"type": "string"
 				},
 				"idCardCode": {
+					"title": "身份证",
 					"type": "string"
 				},
 				"name": {
+					"title": "姓名",
 					"type": "string"
 				},
 				"pageNum": {
@@ -12917,11 +12952,23 @@
 		},
 		"medicalSyndrome": {
 			"properties": {
-				"GB_code": {
+				"GB_Code": {
 					"type": "string"
+				},
+				"content": {
+					"items": {
+						"$ref": "#/definitions/medicalSyndromeContent",
+						"type": "object"
+					},
+					"type": "array"
 				},
 				"name": {
 					"type": "string"
+				},
+				"severity_score": {
+					"format": "double",
+					"title": "体质得分",
+					"type": "number"
 				}
 			},
 			"type": "object"
@@ -12929,12 +12976,15 @@
 		"medicalSyndromeContent": {
 			"properties": {
 				"img_type": {
+					"title": "图片类型（体位）",
 					"type": "string"
 				},
 				"location": {
-					"$ref": "#/definitions/medicalSyndromeContentLocation"
+					"$ref": "#/definitions/medicalSyndromeContentLocation",
+					"title": "坐标信息"
 				},
 				"mask_code": {
+					"title": "图片所在mask编码",
 					"type": "string"
 				},
 				"res": {
@@ -12946,15 +12996,18 @@
 		"medicalSyndromeContentLocation": {
 			"properties": {
 				"region_label": {
+					"title": "区域字典编码",
 					"type": "string"
 				},
 				"region_location": {
 					"items": {
 						"type": "string"
 					},
+					"title": "index0为x轴 1为y轴",
 					"type": "array"
 				},
 				"region_name": {
+					"title": "区域名称",
 					"type": "string"
 				}
 			},
@@ -12971,29 +13024,13 @@
 					"title": "检查id",
 					"type": "string"
 				},
-				"createTime": {
-					"title": "创建时间",
-					"type": "string"
-				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
 					"type": "string"
 				},
-				"originParam": {
-					"title": "原始请求参数",
-					"type": "string"
-				},
-				"requestParam": {
-					"title": "请求参数",
-					"type": "string"
-				},
 				"responseParam": {
 					"title": "响应参数",
-					"type": "string"
-				},
-				"updateTime": {
-					"title": "更新时间",
 					"type": "string"
 				}
 			},
@@ -13808,9 +13845,8 @@
 					"type": "string"
 				},
 				"receptionDoctorId": {
-					"format": "int32",
 					"title": "接诊医生id",
-					"type": "integer"
+					"type": "string"
 				},
 				"receptionDoctorName": {
 					"title": "接诊医生名称",
@@ -14607,6 +14643,10 @@
 		},
 		"medicalTMedicalRecordUserInfo": {
 			"properties": {
+				"address": {
+					"title": "详细地址",
+					"type": "string"
+				},
 				"addressType": {
 					"title": "地址类别代码CV02.01.205",
 					"type": "string"
@@ -16268,12 +16308,24 @@
 					"title": "操作部分代码CV06.00.227",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门急诊号",
 					"type": "string"
 				},
 				"patientId": {
 					"title": "病人id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"patientType": {
+					"title": "患者类型代码CV09.00.404",
 					"type": "string"
 				},
 				"phone": {
@@ -16326,14 +16378,6 @@
 				},
 				"symptomStartDate": {
 					"title": "症状开始时间",
-					"type": "string"
-				},
-				"userName": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"userType": {
-					"title": "患者类型代码CV09.00.404",
 					"type": "string"
 				},
 				"wardNumber": {
@@ -16408,8 +16452,20 @@
 					"title": "治则治法GB/T16751.3",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门急诊号",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者姓名",
 					"type": "string"
 				},
 				"prescriptionCheckDoctor": {
@@ -16497,15 +16553,6 @@
 				},
 				"tmcUseMethod": {
 					"title": "中药用药方法",
-					"type": "string"
-				},
-				"userId": {
-					"format": "int32",
-					"title": "患者id",
-					"type": "integer"
-				},
-				"userName": {
-					"title": "患者姓名",
 					"type": "string"
 				},
 				"westernDiseaseCoding": {
@@ -16934,6 +16981,10 @@
 					"title": "医疗机构组织机构代码 WS218-2002",
 					"type": "string"
 				},
+				"medicalOrganizationName": {
+					"title": "医疗结构名称",
+					"type": "string"
+				},
 				"method": {
 					"title": "治则治法 GBT/16751.3",
 					"type": "string"
@@ -16942,12 +16993,28 @@
 					"title": "中医\"四诊\"观察结果",
 					"type": "string"
 				},
+				"outpatientId": {
+					"title": "病历id",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"outpatientNumber": {
 					"title": "门急诊号",
 					"type": "string"
 				},
 				"pastHistory": {
 					"title": "既往史",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "患者名称",
 					"type": "string"
 				},
 				"phone": {
@@ -16971,9 +17038,8 @@
 					"type": "string"
 				},
 				"receptionDoctorId": {
-					"format": "int32",
 					"title": "接诊医生id",
-					"type": "integer"
+					"type": "string"
 				},
 				"receptionDoctorName": {
 					"title": "接诊医生名称",
@@ -16990,15 +17056,6 @@
 				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别",
-					"type": "string"
-				},
-				"userId": {
-					"format": "int32",
-					"title": "患者id",
-					"type": "integer"
-				},
-				"userName": {
-					"title": "患者名称",
 					"type": "string"
 				}
 			},
@@ -17352,6 +17409,10 @@
 		},
 		"medicalUpdateTMedicalRecordUserInfoRequest": {
 			"properties": {
+				"address": {
+					"title": "详细地址",
+					"type": "string"
+				},
 				"addressType": {
 					"title": "地址类别代码CV02.01.205",
 					"type": "string"
@@ -18637,7 +18698,7 @@
 					"type": "string"
 				},
 				"patient_id": {
-					"title": "患者id",
+					"title": "患者id 患者表中的patient_id字段",
 					"type": "string"
 				},
 				"phone": {
@@ -19057,22 +19118,6 @@
 				},
 				"tmc_use_method": {
 					"title": "中药用药方法",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"patientListResp": {
-			"properties": {
-				"item": {
-					"items": {
-						"$ref": "#/definitions/patientpatient",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
 					"type": "string"
 				}
 			},
