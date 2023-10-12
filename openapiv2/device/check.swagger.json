@@ -73,8 +73,7 @@
             "description": "患者id",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           },
           {
             "name": "clinicCode",
@@ -405,7 +404,6 @@
         },
         "patientId": {
           "type": "string",
-          "format": "int64",
           "title": "患者id"
         },
         "checkId": {
@@ -466,7 +464,6 @@
         },
         "patientId": {
           "type": "string",
-          "format": "int64",
           "title": "患者id"
         },
         "checkId": {
@@ -546,7 +543,6 @@
         },
         "patientId": {
           "type": "string",
-          "format": "int64",
           "title": "患者id"
         },
         "checkStatus": {

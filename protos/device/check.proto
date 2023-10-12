@@ -83,7 +83,7 @@ message ClinicCheckQueryDtoRequest {
     //检查id
     optional string checkId = 2;
     //患者id
-    optional int64 patientId = 3;
+    optional string patientId = 3;
     //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional int64 checkStatus = 4;
     //机构code
@@ -214,7 +214,7 @@ message CheckRecordVo {
     // 诊所code
     string clinicCode = 2;
     //患者id
-    int64 patientId = 3;
+    string patientId = 3;
     // 检查id
     string checkId = 4;
     //就诊单号
@@ -260,7 +260,7 @@ message CheckRecord {
     // 诊所code
     string clinicCode = 2;
     //患者id
-    int64 patientId = 3;
+    string patientId = 3;
     // 检查id
     optional string checkId = 4;
     //就诊单号
@@ -321,7 +321,7 @@ message CheckIdStatusRequest{
 // 查询最近一次检查参数
 message CheckLastRequest {
     //患者id
-    optional int32 patientId = 1;
+    optional string patientId = 1;
     //机构code
     optional string clinicCode = 2;
     //就诊单号
