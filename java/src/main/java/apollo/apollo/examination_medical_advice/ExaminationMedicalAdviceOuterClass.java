@@ -1947,27 +1947,8 @@ public final class ExaminationMedicalAdviceOuterClass {
 
     /**
      * <pre>
-     * 单价（分）
-     * </pre>
-     *
-     * <code>int64 price = 6;</code>
-     * @return The price.
-     */
-    long getPrice();
-
-    /**
-     * <pre>
-     * 总价（分）
-     * </pre>
-     *
-     * <code>int64 total_price = 7;</code>
-     * @return The totalPrice.
-     */
-    long getTotalPrice();
-
-    /**
-     * <pre>
-     * 检查部位
+     *  int64 price = 6; // 单价（分）
+     *  int64 total_price = 7; // 总价（分）
      * </pre>
      *
      * <code>string part = 8;</code>
@@ -1976,7 +1957,8 @@ public final class ExaminationMedicalAdviceOuterClass {
     java.lang.String getPart();
     /**
      * <pre>
-     * 检查部位
+     *  int64 price = 6; // 单价（分）
+     *  int64 total_price = 7; // 总价（分）
      * </pre>
      *
      * <code>string part = 8;</code>
@@ -2357,42 +2339,13 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
     }
 
-    public static final int PRICE_FIELD_NUMBER = 6;
-    private long price_ = 0L;
-    /**
-     * <pre>
-     * 单价（分）
-     * </pre>
-     *
-     * <code>int64 price = 6;</code>
-     * @return The price.
-     */
-    @java.lang.Override
-    public long getPrice() {
-      return price_;
-    }
-
-    public static final int TOTAL_PRICE_FIELD_NUMBER = 7;
-    private long totalPrice_ = 0L;
-    /**
-     * <pre>
-     * 总价（分）
-     * </pre>
-     *
-     * <code>int64 total_price = 7;</code>
-     * @return The totalPrice.
-     */
-    @java.lang.Override
-    public long getTotalPrice() {
-      return totalPrice_;
-    }
-
     public static final int PART_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object part_ = "";
     /**
      * <pre>
-     * 检查部位
+     *  int64 price = 6; // 单价（分）
+     *  int64 total_price = 7; // 总价（分）
      * </pre>
      *
      * <code>string part = 8;</code>
@@ -2413,7 +2366,8 @@ public final class ExaminationMedicalAdviceOuterClass {
     }
     /**
      * <pre>
-     * 检查部位
+     *  int64 price = 6; // 单价（分）
+     *  int64 total_price = 7; // 总价（分）
      * </pre>
      *
      * <code>string part = 8;</code>
@@ -2792,12 +2746,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, unit_);
       }
-      if (price_ != 0L) {
-        output.writeInt64(6, price_);
-      }
-      if (totalPrice_ != 0L) {
-        output.writeInt64(7, totalPrice_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(part_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, part_);
       }
@@ -2850,14 +2798,6 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, unit_);
-      }
-      if (price_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(6, price_);
-      }
-      if (totalPrice_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, totalPrice_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(part_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, part_);
@@ -2914,10 +2854,6 @@ public final class ExaminationMedicalAdviceOuterClass {
           != other.getTotal()) return false;
       if (!getUnit()
           .equals(other.getUnit())) return false;
-      if (getPrice()
-          != other.getPrice()) return false;
-      if (getTotalPrice()
-          != other.getTotalPrice()) return false;
       if (!getPart()
           .equals(other.getPart())) return false;
       if (!getDepartmentCode()
@@ -2960,12 +2896,6 @@ public final class ExaminationMedicalAdviceOuterClass {
           getTotal());
       hash = (37 * hash) + UNIT_FIELD_NUMBER;
       hash = (53 * hash) + getUnit().hashCode();
-      hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPrice());
-      hash = (37 * hash) + TOTAL_PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTotalPrice());
       hash = (37 * hash) + PART_FIELD_NUMBER;
       hash = (53 * hash) + getPart().hashCode();
       hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
@@ -3123,8 +3053,6 @@ public final class ExaminationMedicalAdviceOuterClass {
         examinationName_ = "";
         total_ = 0L;
         unit_ = "";
-        price_ = 0L;
-        totalPrice_ = 0L;
         part_ = "";
         departmentCode_ = "";
         department_ = "";
@@ -3185,33 +3113,27 @@ public final class ExaminationMedicalAdviceOuterClass {
           result.unit_ = unit_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.price_ = price_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.totalPrice_ = totalPrice_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.part_ = part_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.departmentCode_ = departmentCode_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.department_ = department_;
         }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.diseaseConditionSummary_ = diseaseConditionSummary_;
         }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.purpose_ = purpose_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.createTime_ = createTime_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.updateTime_ = updateTime_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.creator_ = creator_;
         }
       }
@@ -3284,50 +3206,44 @@ public final class ExaminationMedicalAdviceOuterClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (other.getPrice() != 0L) {
-          setPrice(other.getPrice());
-        }
-        if (other.getTotalPrice() != 0L) {
-          setTotalPrice(other.getTotalPrice());
-        }
         if (!other.getPart().isEmpty()) {
           part_ = other.part_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getDepartmentCode().isEmpty()) {
           departmentCode_ = other.departmentCode_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getDepartment().isEmpty()) {
           department_ = other.department_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getDiseaseConditionSummary().isEmpty()) {
           diseaseConditionSummary_ = other.diseaseConditionSummary_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getPurpose().isEmpty()) {
           purpose_ = other.purpose_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3381,49 +3297,39 @@ public final class ExaminationMedicalAdviceOuterClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 42
-              case 48: {
-                price_ = input.readInt64();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 48
-              case 56: {
-                totalPrice_ = input.readInt64();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 56
               case 66: {
                 part_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 66
               case 74: {
                 departmentCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 74
               case 82: {
                 department_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 82
               case 90: {
                 diseaseConditionSummary_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 90
               case 98: {
                 purpose_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 98
               case 106: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 106
               case 114: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 114
               case 120: {
@@ -3433,7 +3339,7 @@ public final class ExaminationMedicalAdviceOuterClass {
               } // case 120
               case 130: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 130
               default: {
@@ -3849,98 +3755,11 @@ public final class ExaminationMedicalAdviceOuterClass {
         return this;
       }
 
-      private long price_ ;
-      /**
-       * <pre>
-       * 单价（分）
-       * </pre>
-       *
-       * <code>int64 price = 6;</code>
-       * @return The price.
-       */
-      @java.lang.Override
-      public long getPrice() {
-        return price_;
-      }
-      /**
-       * <pre>
-       * 单价（分）
-       * </pre>
-       *
-       * <code>int64 price = 6;</code>
-       * @param value The price to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPrice(long value) {
-
-        price_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 单价（分）
-       * </pre>
-       *
-       * <code>int64 price = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPrice() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        price_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long totalPrice_ ;
-      /**
-       * <pre>
-       * 总价（分）
-       * </pre>
-       *
-       * <code>int64 total_price = 7;</code>
-       * @return The totalPrice.
-       */
-      @java.lang.Override
-      public long getTotalPrice() {
-        return totalPrice_;
-      }
-      /**
-       * <pre>
-       * 总价（分）
-       * </pre>
-       *
-       * <code>int64 total_price = 7;</code>
-       * @param value The totalPrice to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalPrice(long value) {
-
-        totalPrice_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 总价（分）
-       * </pre>
-       *
-       * <code>int64 total_price = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalPrice() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        totalPrice_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object part_ = "";
       /**
        * <pre>
-       * 检查部位
+       *  int64 price = 6; // 单价（分）
+       *  int64 total_price = 7; // 总价（分）
        * </pre>
        *
        * <code>string part = 8;</code>
@@ -3960,7 +3779,8 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 检查部位
+       *  int64 price = 6; // 单价（分）
+       *  int64 total_price = 7; // 总价（分）
        * </pre>
        *
        * <code>string part = 8;</code>
@@ -3981,7 +3801,8 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       /**
        * <pre>
-       * 检查部位
+       *  int64 price = 6; // 单价（分）
+       *  int64 total_price = 7; // 总价（分）
        * </pre>
        *
        * <code>string part = 8;</code>
@@ -3992,13 +3813,14 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         part_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 检查部位
+       *  int64 price = 6; // 单价（分）
+       *  int64 total_price = 7; // 总价（分）
        * </pre>
        *
        * <code>string part = 8;</code>
@@ -4006,13 +3828,14 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearPart() {
         part_ = getDefaultInstance().getPart();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 检查部位
+       *  int64 price = 6; // 单价（分）
+       *  int64 total_price = 7; // 总价（分）
        * </pre>
        *
        * <code>string part = 8;</code>
@@ -4024,7 +3847,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         part_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -4084,7 +3907,7 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         departmentCode_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -4098,7 +3921,7 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearDepartmentCode() {
         departmentCode_ = getDefaultInstance().getDepartmentCode();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -4116,7 +3939,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         departmentCode_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -4176,7 +3999,7 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         department_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -4190,7 +4013,7 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearDepartment() {
         department_ = getDefaultInstance().getDepartment();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -4208,7 +4031,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         department_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -4268,7 +4091,7 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         diseaseConditionSummary_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4282,7 +4105,7 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearDiseaseConditionSummary() {
         diseaseConditionSummary_ = getDefaultInstance().getDiseaseConditionSummary();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -4300,7 +4123,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         diseaseConditionSummary_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4360,7 +4183,7 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         purpose_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -4374,7 +4197,7 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearPurpose() {
         purpose_ = getDefaultInstance().getPurpose();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -4392,7 +4215,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         purpose_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -4452,7 +4275,7 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -4466,7 +4289,7 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -4484,7 +4307,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -4544,7 +4367,7 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -4558,7 +4381,7 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
       }
@@ -4576,7 +4399,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -4636,7 +4459,7 @@ public final class ExaminationMedicalAdviceOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -4650,7 +4473,7 @@ public final class ExaminationMedicalAdviceOuterClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -4668,7 +4491,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -6799,33 +6622,32 @@ public final class ExaminationMedicalAdviceOuterClass {
       "ationMedicalAdvice\"w\n\024CreateUpdateRespon" +
       "se\022J\n\005items\030\001 \003(\0132;.apollo.examination_m" +
       "edical_advice.ExaminationMedicalAdvice\022\023" +
-      "\n\013update_time\030\002 \001(\t\"\340\002\n\030ExaminationMedic" +
+      "\n\013update_time\030\002 \001(\t\"\274\002\n\030ExaminationMedic" +
       "alAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_i" +
       "d\030\017 \001(\003\022\030\n\020examination_code\030\002 \001(\t\022\030\n\020exa" +
       "mination_name\030\003 \001(\t\022\r\n\005total\030\004 \001(\003\022\014\n\004un" +
-      "it\030\005 \001(\t\022\r\n\005price\030\006 \001(\003\022\023\n\013total_price\030\007" +
-      " \001(\003\022\014\n\004part\030\010 \001(\t\022\027\n\017department_code\030\t " +
-      "\001(\t\022\022\n\ndepartment\030\n \001(\t\022!\n\031disease_condi" +
-      "tion_summary\030\013 \001(\t\022\017\n\007purpose\030\014 \001(\t\022\023\n\013c" +
-      "reate_time\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\017\n" +
-      "\007creator\030\020 \001(\t\"n\n\013GetResponse\022J\n\005items\030\001" +
-      " \003(\0132;.apollo.examination_medical_advice" +
-      ".ExaminationMedicalAdvice\022\023\n\013update_time" +
-      "\030\002 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\t\"\'\n\nG" +
-      "etRequest\022\031\n\021medical_record_id\030\001 \001(\0032\343\002\n" +
-      "\037ExaminationMedicalAdviceService\022\201\001\n\014Cre" +
-      "ateUpdate\0226.apollo.examination_medical_a" +
-      "dvice.CreateUpdateRequest\0327.apollo.exami" +
-      "nation_medical_advice.CreateUpdateRespon" +
-      "se\"\000\022T\n\006Delete\0220.apollo.examination_medi" +
-      "cal_advice.DeleteRequest\032\026.google.protob" +
-      "uf.Empty\"\000\022f\n\003Get\022-.apollo.examination_m" +
-      "edical_advice.GetRequest\032..apollo.examin" +
-      "ation_medical_advice.GetResponse\"\000B\214\001\n!a" +
-      "pollo.examination_medical_adviceB\"Examin" +
-      "ationMedicalAdviceOuterClassZCgitlab.yzy" +
-      "gs.com/physician/idl/go/apollo/examinati" +
-      "on_medical_adviceb\006proto3"
+      "it\030\005 \001(\t\022\014\n\004part\030\010 \001(\t\022\027\n\017department_cod" +
+      "e\030\t \001(\t\022\022\n\ndepartment\030\n \001(\t\022!\n\031disease_c" +
+      "ondition_summary\030\013 \001(\t\022\017\n\007purpose\030\014 \001(\t\022" +
+      "\023\n\013create_time\030\r \001(\t\022\023\n\013update_time\030\016 \001(" +
+      "\t\022\017\n\007creator\030\020 \001(\t\"n\n\013GetResponse\022J\n\005ite" +
+      "ms\030\001 \003(\0132;.apollo.examination_medical_ad" +
+      "vice.ExaminationMedicalAdvice\022\023\n\013update_" +
+      "time\030\002 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\t\"" +
+      "\'\n\nGetRequest\022\031\n\021medical_record_id\030\001 \001(\003" +
+      "2\343\002\n\037ExaminationMedicalAdviceService\022\201\001\n" +
+      "\014CreateUpdate\0226.apollo.examination_medic" +
+      "al_advice.CreateUpdateRequest\0327.apollo.e" +
+      "xamination_medical_advice.CreateUpdateRe" +
+      "sponse\"\000\022T\n\006Delete\0220.apollo.examination_" +
+      "medical_advice.DeleteRequest\032\026.google.pr" +
+      "otobuf.Empty\"\000\022f\n\003Get\022-.apollo.examinati" +
+      "on_medical_advice.GetRequest\032..apollo.ex" +
+      "amination_medical_advice.GetResponse\"\000B\214" +
+      "\001\n!apollo.examination_medical_adviceB\"Ex" +
+      "aminationMedicalAdviceOuterClassZCgitlab" +
+      ".yzygs.com/physician/idl/go/apollo/exami" +
+      "nation_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6849,7 +6671,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Price", "TotalPrice", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", });
     internal_static_apollo_examination_medical_advice_GetResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_examination_medical_advice_GetResponse_fieldAccessorTable = new
