@@ -5911,6 +5911,39 @@
 				]
 			}
 		},
+		"/v1/qibo/consultation": {
+			"post": {
+				"operationId": "QiboConsultationService_Consultation",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationConsultationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationConsultationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "问诊",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/region/{parent_id}": {
 			"get": {
 				"operationId": "RegionService_List",
@@ -9224,6 +9257,18 @@
 				}
 			},
 			"type": "object"
+		},
+		"itemenum_position": {
+			"default": "default",
+			"enum": [
+				"default",
+				"follow_main_suit",
+				"MainSuit",
+				"current_medical_history",
+				"physical_examination"
+			],
+			"title": "- follow_main_suit: 跟着所属主诉的位置\n - MainSuit: 主诉\n - current_medical_history: 现病史\n - physical_examination: 体格检查",
+			"type": "string"
 		},
 		"medicalAlgoRecordData": {
 			"properties": {
@@ -20009,6 +20054,100 @@
 			"properties": {
 				"@type": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationConsultationRequest": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"type": "string"
+				},
+				"content": {
+					"type": "string"
+				},
+				"main_suit": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"operation_status": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"title": "首次发送时为空数组",
+					"type": "array"
+				},
+				"sex": {
+					"format": "int64",
+					"title": "0男1女",
+					"type": "string"
+				},
+				"status": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"title": "首次发送时为空数组",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationConsultationResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationitem": {
+			"properties": {
+				"attribute_select": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"title": "首次发送时为空数组",
+					"type": "array"
+				},
+				"content": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"id": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"operation": {
+					"format": "int64",
+					"title": "操作状态，1代表正在进行，0代表已经完成",
+					"type": "string"
+				},
+				"position": {
+					"$ref": "#/definitions/itemenum_position",
+					"title": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]"
+				},
+				"subject_to": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

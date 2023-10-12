@@ -15,7 +15,41 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/qibo/consultation": {
+      "post": {
+        "summary": "问诊",
+        "operationId": "QiboConsultationService_Consultation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "itemenum_position": {
       "type": "string",
@@ -37,6 +71,46 @@
         }
       },
       "additionalProperties": {}
+    },
+    "qibo_consultationConsultationRequest": {
+      "type": "object",
+      "properties": {
+        "main_suit": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        },
+        "status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "operation_status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "sex": {
+          "type": "string",
+          "format": "int64",
+          "title": "0男1女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64"
+        },
+        "content": {
+          "type": "string"
+        }
+      }
     },
     "qibo_consultationConsultationResponse": {
       "type": "object",

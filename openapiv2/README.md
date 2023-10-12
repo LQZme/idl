@@ -3,11 +3,12 @@
 
 ### 素问应用前台/zeus
 - #### [30病症](zeus/assisted_consultation/assisted_consultation.swagger.json)
+- #### [多诊合参](zeus/multiple_symptoms/multiple_symptoms.swagger.json)
+- #### [岐伯问诊](apollo/qibo_consultation/qibo_consultation.swagger.json)
 - #### [外治订单](zeus/external_treatment_execution_plan/external_treatment_execution_plan.swagger.json)
 - #### [问诊外治医嘱](zeus/external_treatment_medical_advice/external_treatment_medical_advice.swagger.json)
 - #### [外治方案/外治方案授权](zeus/external_treatment_plan/external_treatment_plan.swagger.json)
 - #### [问诊信息](zeus/medical_record/medical_record.swagger.json)
-- #### [多诊合参](zeus/multiple_symptoms/multiple_symptoms.swagger.json)
 - #### [问诊处方](zeus/prescription/prescription.swagger.json)
 - #### [地区字典](zeus/region/region.swagger.json)
 - #### [影像平台检查相关](device/check.swagger.json)
