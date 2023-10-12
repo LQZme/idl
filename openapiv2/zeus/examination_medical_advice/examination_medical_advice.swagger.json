@@ -37,15 +37,10 @@
         },
         "parameters": [
           {
-            "name": "ids",
+            "name": "id",
             "in": "query",
             "required": false,
-            "type": "array",
-            "items": {
-              "type": "string",
-              "format": "int64"
-            },
-            "collectionFormat": "multi"
+            "type": "string"
           }
         ],
         "tags": [
