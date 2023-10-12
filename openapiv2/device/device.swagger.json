@@ -67,6 +67,22 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "clinicCode",
+            "description": "机构ID编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "clinicName",
+            "description": "机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
         "tags": [
           "DeviceService"
         ]
@@ -301,6 +317,39 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
+    "/device-manage/unbind": {
+      "post": {
+        "summary": "解除绑定",
+        "operationId": "DeviceService_Unbind",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceUnBindResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceUnBindRequest"
+            }
           }
         ],
         "tags": [
@@ -840,6 +889,24 @@
             "type": "string"
           },
           "title": "设备编码集合"
+        }
+      }
+    },
+    "deviceUnBindRequest": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备编码"
+        }
+      }
+    },
+    "deviceUnBindResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "true 解绑成功"
         }
       }
     },

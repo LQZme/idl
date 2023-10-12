@@ -35,6 +35,210 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on UnBindRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *UnBindRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UnBindRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in UnBindRequestMultiError, or
+// nil if none found.
+func (m *UnBindRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UnBindRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	if len(errors) > 0 {
+		return UnBindRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UnBindRequestMultiError is an error wrapping multiple validation errors
+// returned by UnBindRequest.ValidateAll() if the designated constraints
+// aren't met.
+type UnBindRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UnBindRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UnBindRequestMultiError) AllErrors() []error { return m }
+
+// UnBindRequestValidationError is the validation error returned by
+// UnBindRequest.Validate if the designated constraints aren't met.
+type UnBindRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UnBindRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UnBindRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UnBindRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UnBindRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UnBindRequestValidationError) ErrorName() string { return "UnBindRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e UnBindRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUnBindRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UnBindRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UnBindRequestValidationError{}
+
+// Validate checks the field values on UnBindResponse with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *UnBindResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UnBindResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in UnBindResponseMultiError,
+// or nil if none found.
+func (m *UnBindResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UnBindResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return UnBindResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// UnBindResponseMultiError is an error wrapping multiple validation errors
+// returned by UnBindResponse.ValidateAll() if the designated constraints
+// aren't met.
+type UnBindResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UnBindResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UnBindResponseMultiError) AllErrors() []error { return m }
+
+// UnBindResponseValidationError is the validation error returned by
+// UnBindResponse.Validate if the designated constraints aren't met.
+type UnBindResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UnBindResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UnBindResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UnBindResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UnBindResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UnBindResponseValidationError) ErrorName() string { return "UnBindResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e UnBindResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUnBindResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UnBindResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UnBindResponseValidationError{}
+
 // Validate checks the field values on DeviceInfoQueryDto with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -1826,6 +2030,14 @@ func (m *ClinicListRequest) validate(all bool) error {
 	}
 
 	var errors []error
+
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
+
+	if m.ClinicName != nil {
+		// no validation rules for ClinicName
+	}
 
 	if len(errors) > 0 {
 		return ClinicListRequestMultiError(errors)

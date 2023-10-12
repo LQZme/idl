@@ -309,6 +309,39 @@
 				]
 			}
 		},
+		"/device-manage/unbind": {
+			"post": {
+				"operationId": "DeviceService_Unbind",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUnBindRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUnBindResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "解除绑定",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/unbound-list": {
 			"post": {
 				"operationId": "DeviceService_QueryUnboundDeviceList",
@@ -7532,6 +7565,24 @@
 					},
 					"title": "设备编码集合",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUnBindRequest": {
+			"properties": {
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUnBindResponse": {
+			"properties": {
+				"flag": {
+					"title": "true 解绑成功",
+					"type": "boolean"
 				}
 			},
 			"type": "object"
