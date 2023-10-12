@@ -22137,6 +22137,996 @@ public final class Check {
 
   }
 
+  public interface CheckLastRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:device.CheckLastRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional int32 patientId = 1;</code>
+     * @return Whether the patientId field is set.
+     */
+    boolean hasPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional int32 patientId = 1;</code>
+     * @return The patientId.
+     */
+    int getPatientId();
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 2;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    boolean hasClinicCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 2;</code>
+     * @return The clinicCode.
+     */
+    java.lang.String getClinicCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 2;</code>
+     * @return The bytes for clinicCode.
+     */
+    com.google.protobuf.ByteString
+        getClinicCodeBytes();
+
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 3;</code>
+     * @return Whether the visitNo field is set.
+     */
+    boolean hasVisitNo();
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 3;</code>
+     * @return The visitNo.
+     */
+    java.lang.String getVisitNo();
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 3;</code>
+     * @return The bytes for visitNo.
+     */
+    com.google.protobuf.ByteString
+        getVisitNoBytes();
+  }
+  /**
+   * <pre>
+   * 查询最近一次检查参数
+   * </pre>
+   *
+   * Protobuf type {@code device.CheckLastRequest}
+   */
+  public static final class CheckLastRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:device.CheckLastRequest)
+      CheckLastRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CheckLastRequest.newBuilder() to construct.
+    private CheckLastRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CheckLastRequest() {
+      clinicCode_ = "";
+      visitNo_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CheckLastRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return device.Check.internal_static_device_CheckLastRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return device.Check.internal_static_device_CheckLastRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              device.Check.CheckLastRequest.class, device.Check.CheckLastRequest.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int PATIENTID_FIELD_NUMBER = 1;
+    private int patientId_ = 0;
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional int32 patientId = 1;</code>
+     * @return Whether the patientId field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatientId() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional int32 patientId = 1;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public int getPatientId() {
+      return patientId_;
+    }
+
+    public static final int CLINICCODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 2;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicCode() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 2;</code>
+     * @return The clinicCode.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicCode() {
+      java.lang.Object ref = clinicCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 2;</code>
+     * @return The bytes for clinicCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicCodeBytes() {
+      java.lang.Object ref = clinicCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int VISITNO_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object visitNo_ = "";
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 3;</code>
+     * @return Whether the visitNo field is set.
+     */
+    @java.lang.Override
+    public boolean hasVisitNo() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 3;</code>
+     * @return The visitNo.
+     */
+    @java.lang.Override
+    public java.lang.String getVisitNo() {
+      java.lang.Object ref = visitNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        visitNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *就诊单号
+     * </pre>
+     *
+     * <code>optional string visitNo = 3;</code>
+     * @return The bytes for visitNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getVisitNoBytes() {
+      java.lang.Object ref = visitNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        visitNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeInt32(1, patientId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, clinicCode_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, visitNo_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, patientId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, clinicCode_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, visitNo_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof device.Check.CheckLastRequest)) {
+        return super.equals(obj);
+      }
+      device.Check.CheckLastRequest other = (device.Check.CheckLastRequest) obj;
+
+      if (hasPatientId() != other.hasPatientId()) return false;
+      if (hasPatientId()) {
+        if (getPatientId()
+            != other.getPatientId()) return false;
+      }
+      if (hasClinicCode() != other.hasClinicCode()) return false;
+      if (hasClinicCode()) {
+        if (!getClinicCode()
+            .equals(other.getClinicCode())) return false;
+      }
+      if (hasVisitNo() != other.hasVisitNo()) return false;
+      if (hasVisitNo()) {
+        if (!getVisitNo()
+            .equals(other.getVisitNo())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasPatientId()) {
+        hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
+        hash = (53 * hash) + getPatientId();
+      }
+      if (hasClinicCode()) {
+        hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicCode().hashCode();
+      }
+      if (hasVisitNo()) {
+        hash = (37 * hash) + VISITNO_FIELD_NUMBER;
+        hash = (53 * hash) + getVisitNo().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static device.Check.CheckLastRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.CheckLastRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.CheckLastRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.CheckLastRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.CheckLastRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static device.Check.CheckLastRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static device.Check.CheckLastRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static device.Check.CheckLastRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static device.Check.CheckLastRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static device.Check.CheckLastRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static device.Check.CheckLastRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static device.Check.CheckLastRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(device.Check.CheckLastRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 查询最近一次检查参数
+     * </pre>
+     *
+     * Protobuf type {@code device.CheckLastRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:device.CheckLastRequest)
+        device.Check.CheckLastRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return device.Check.internal_static_device_CheckLastRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return device.Check.internal_static_device_CheckLastRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                device.Check.CheckLastRequest.class, device.Check.CheckLastRequest.Builder.class);
+      }
+
+      // Construct using device.Check.CheckLastRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        patientId_ = 0;
+        clinicCode_ = "";
+        visitNo_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return device.Check.internal_static_device_CheckLastRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public device.Check.CheckLastRequest getDefaultInstanceForType() {
+        return device.Check.CheckLastRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public device.Check.CheckLastRequest build() {
+        device.Check.CheckLastRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public device.Check.CheckLastRequest buildPartial() {
+        device.Check.CheckLastRequest result = new device.Check.CheckLastRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(device.Check.CheckLastRequest result) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.patientId_ = patientId_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.clinicCode_ = clinicCode_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.visitNo_ = visitNo_;
+          to_bitField0_ |= 0x00000004;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof device.Check.CheckLastRequest) {
+          return mergeFrom((device.Check.CheckLastRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(device.Check.CheckLastRequest other) {
+        if (other == device.Check.CheckLastRequest.getDefaultInstance()) return this;
+        if (other.hasPatientId()) {
+          setPatientId(other.getPatientId());
+        }
+        if (other.hasClinicCode()) {
+          clinicCode_ = other.clinicCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.hasVisitNo()) {
+          visitNo_ = other.visitNo_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                patientId_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                clinicCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                visitNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int patientId_ ;
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int32 patientId = 1;</code>
+       * @return Whether the patientId field is set.
+       */
+      @java.lang.Override
+      public boolean hasPatientId() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int32 patientId = 1;</code>
+       * @return The patientId.
+       */
+      @java.lang.Override
+      public int getPatientId() {
+        return patientId_;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int32 patientId = 1;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(int value) {
+
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional int32 patientId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        patientId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clinicCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 2;</code>
+       * @return Whether the clinicCode field is set.
+       */
+      public boolean hasClinicCode() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 2;</code>
+       * @return The clinicCode.
+       */
+      public java.lang.String getClinicCode() {
+        java.lang.Object ref = clinicCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 2;</code>
+       * @return The bytes for clinicCode.
+       */
+      public com.google.protobuf.ByteString
+          getClinicCodeBytes() {
+        java.lang.Object ref = clinicCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 2;</code>
+       * @param value The clinicCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicCode() {
+        clinicCode_ = getDefaultInstance().getClinicCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 2;</code>
+       * @param value The bytes for clinicCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object visitNo_ = "";
+      /**
+       * <pre>
+       *就诊单号
+       * </pre>
+       *
+       * <code>optional string visitNo = 3;</code>
+       * @return Whether the visitNo field is set.
+       */
+      public boolean hasVisitNo() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       *就诊单号
+       * </pre>
+       *
+       * <code>optional string visitNo = 3;</code>
+       * @return The visitNo.
+       */
+      public java.lang.String getVisitNo() {
+        java.lang.Object ref = visitNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          visitNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊单号
+       * </pre>
+       *
+       * <code>optional string visitNo = 3;</code>
+       * @return The bytes for visitNo.
+       */
+      public com.google.protobuf.ByteString
+          getVisitNoBytes() {
+        java.lang.Object ref = visitNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          visitNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *就诊单号
+       * </pre>
+       *
+       * <code>optional string visitNo = 3;</code>
+       * @param value The visitNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVisitNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        visitNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊单号
+       * </pre>
+       *
+       * <code>optional string visitNo = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVisitNo() {
+        visitNo_ = getDefaultInstance().getVisitNo();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *就诊单号
+       * </pre>
+       *
+       * <code>optional string visitNo = 3;</code>
+       * @param value The bytes for visitNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVisitNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        visitNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:device.CheckLastRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:device.CheckLastRequest)
+    private static final device.Check.CheckLastRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new device.Check.CheckLastRequest();
+    }
+
+    public static device.Check.CheckLastRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CheckLastRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CheckLastRequest>() {
+      @java.lang.Override
+      public CheckLastRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CheckLastRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CheckLastRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public device.Check.CheckLastRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface CheckIdStatusResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:device.CheckIdStatusResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -22705,6 +23695,11 @@ public final class Check {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_device_CheckIdStatusRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_device_CheckLastRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_device_CheckLastRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_device_CheckIdStatusResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -22787,34 +23782,40 @@ public final class Check {
       "\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(\t\022\021\n\t" +
       "aliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024Ch" +
       "eckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013c" +
-      "heckStatus\030\002 \001(\003\"%\n\025CheckIdStatusRespons" +
-      "e\022\014\n\004flag\030\001 \001(\0102\303\007\n\014CheckService\022u\n\016Uplo" +
-      "adInfrared\022\033.device.InfraredDataRequest\032" +
-      "\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037/in" +
-      "frared-check/infrared/upload:\001*\022\214\001\n\024Quer" +
-      "yClinicCheckList\022\".device.ClinicCheckQue" +
-      "ryDtoRequest\032#.device.CheckInfoListVoPag" +
-      "eResponse\"+\202\323\344\223\002%\" /infrared-check/clini" +
-      "cCheck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022" +
-      "\".device.DeviceCheckQueryDtoRequest\032#.de" +
-      "vice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%" +
-      "\" /infrared-check/deviceCheck/list:\001*\022\200\001" +
-      "\n\027CreateClinicCheckRecord\022\023.device.Check" +
-      "Record\032\033.device.CreateCheckResponse\"3\202\323\344" +
-      "\223\002-\"(/infrared-check/clinicCheck/createR" +
-      "ecord:\001*\022\220\001\n\027CreateDeviceCheckRecord\022).d" +
-      "evice.CreateCheckRecordInsertDtoRequest\032" +
-      "\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(/infrare" +
-      "d-check/deviceCheck/createRecord:\001*\022\177\n\023G" +
-      "etDeviceCheckAlias\022\027.device.DeviceSnRequ" +
-      "est\032\034.device.CheckAliasVoResponse\"1\202\323\344\223\002" +
-      "+\022)/infrared-check/deviceCheck/getCheckA" +
-      "lias\022\206\001\n\025UpdateStatusByCheckId\022\034.device." +
-      "CheckIdStatusRequest\032\035.device.CheckIdSta" +
-      "tusResponse\"0\202\323\344\223\002*\"%/infrared-check/upd" +
-      "ateStatusByCheckId:\001*B9\n\006deviceB\005CheckZ(" +
-      "gitlab.yzygs.com/physician/idl/go/device" +
-      "b\006proto3"
+      "heckStatus\030\002 \001(\003\"\202\001\n\020CheckLastRequest\022\026\n" +
+      "\tpatientId\030\001 \001(\005H\000\210\001\001\022\027\n\nclinicCode\030\002 \001(" +
+      "\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001B\014\n\n_patient" +
+      "IdB\r\n\013_clinicCodeB\n\n\010_visitNo\"%\n\025CheckId" +
+      "StatusResponse\022\014\n\004flag\030\001 \001(\0102\266\010\n\014CheckSe" +
+      "rvice\022u\n\016UploadInfrared\022\033.device.Infrare" +
+      "dDataRequest\032\032.device.InfraredVoResponse" +
+      "\"*\202\323\344\223\002$\"\037/infrared-check/infrared/uploa" +
+      "d:\001*\022\214\001\n\024QueryClinicCheckList\022\".device.C" +
+      "linicCheckQueryDtoRequest\032#.device.Check" +
+      "InfoListVoPageResponse\"+\202\323\344\223\002%\" /infrare" +
+      "d-check/clinicCheck/list:\001*\022\214\001\n\024QueryDev" +
+      "iceCheckList\022\".device.DeviceCheckQueryDt" +
+      "oRequest\032#.device.CheckInfoListVoPageRes" +
+      "ponse\"+\202\323\344\223\002%\" /infrared-check/deviceChe" +
+      "ck/list:\001*\022\200\001\n\027CreateClinicCheckRecord\022\023" +
+      ".device.CheckRecord\032\033.device.CreateCheck" +
+      "Response\"3\202\323\344\223\002-\"(/infrared-check/clinic" +
+      "Check/createRecord:\001*\022\220\001\n\027CreateDeviceCh" +
+      "eckRecord\022).device.CreateCheckRecordInse" +
+      "rtDtoRequest\032\025.device.CheckRecordVo\"3\202\323\344" +
+      "\223\002-\"(/infrared-check/deviceCheck/createR" +
+      "ecord:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device" +
+      ".DeviceSnRequest\032\034.device.CheckAliasVoRe" +
+      "sponse\"1\202\323\344\223\002+\022)/infrared-check/deviceCh" +
+      "eck/getCheckAlias\022\206\001\n\025UpdateStatusByChec" +
+      "kId\022\034.device.CheckIdStatusRequest\032\035.devi" +
+      "ce.CheckIdStatusResponse\"0\202\323\344\223\002*\"%/infra" +
+      "red-check/updateStatusByCheckId:\001*\022q\n\014Ge" +
+      "tLastCheck\022\030.device.CheckLastRequest\032\025.d" +
+      "evice.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-c" +
+      "heck/clinicCheck/getLastCheckB9\n\006deviceB" +
+      "\005CheckZ(gitlab.yzygs.com/physician/idl/g" +
+      "o/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22905,8 +23906,14 @@ public final class Check {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdStatusRequest_descriptor,
         new java.lang.String[] { "CheckId", "CheckStatus", });
-    internal_static_device_CheckIdStatusResponse_descriptor =
+    internal_static_device_CheckLastRequest_descriptor =
       getDescriptor().getMessageTypes().get(14);
+    internal_static_device_CheckLastRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_device_CheckLastRequest_descriptor,
+        new java.lang.String[] { "PatientId", "ClinicCode", "VisitNo", "PatientId", "ClinicCode", "VisitNo", });
+    internal_static_device_CheckIdStatusResponse_descriptor =
+      getDescriptor().getMessageTypes().get(15);
     internal_static_device_CheckIdStatusResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckIdStatusResponse_descriptor,
