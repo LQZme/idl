@@ -66,6 +66,13 @@ service CheckService {
         };
     };
 
+    // 根据条件查询最近一次检查的接口
+    rpc GetLastCheck(CheckLastRequest) returns (CheckRecordVo) {
+        option (google.api.http) = {
+            get: "/infrared-check/clinicCheck/getLastCheck"
+        };
+    };
+
 }
 
 
@@ -309,6 +316,16 @@ message CheckIdStatusRequest{
     string checkId = 1;
     //检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     int64 checkStatus = 2;
+}
+
+// 查询最近一次检查参数
+message CheckLastRequest {
+    //患者id
+    optional int32 patientId = 1;
+    //机构code
+    optional string clinicCode = 2;
+    //就诊单号
+    optional string visitNo = 3;
 }
 
 message CheckIdStatusResponse{

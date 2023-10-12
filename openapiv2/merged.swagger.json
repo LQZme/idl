@@ -457,6 +457,53 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getLastCheck": {
+			"get": {
+				"operationId": "CheckService_GetLastCheck",
+				"parameters": [
+					{
+						"description": "患者id",
+						"format": "int32",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊单号",
+						"in": "query",
+						"name": "visitNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询最近一次检查的接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/list": {
 			"post": {
 				"operationId": "CheckService_QueryClinicCheckList",

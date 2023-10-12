@@ -49,6 +49,53 @@
         ]
       }
     },
+    "/infrared-check/clinicCheck/getLastCheck": {
+      "get": {
+        "summary": "根据条件查询最近一次检查的接口",
+        "operationId": "CheckService_GetLastCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckRecordVo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patientId",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "clinicCode",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "visitNo",
+            "description": "就诊单号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
     "/infrared-check/clinicCheck/list": {
       "post": {
         "summary": "素问前台红外检查列表",
