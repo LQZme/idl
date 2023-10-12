@@ -4750,10 +4750,16 @@ public final class PatientOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
      */
-    long getId();
+    java.lang.String getPatientId();
+    /**
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
   }
   /**
    * Protobuf type {@code apollo.patient.GetRequest}
@@ -4768,6 +4774,7 @@ public final class PatientOuterClass {
       super(builder);
     }
     private GetRequest() {
+      patientId_ = "";
     }
 
     @java.lang.Override
@@ -4790,15 +4797,43 @@ public final class PatientOuterClass {
               apollo.patient.PatientOuterClass.GetRequest.class, apollo.patient.PatientOuterClass.GetRequest.Builder.class);
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
+    public static final int PATIENT_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
      */
     @java.lang.Override
-    public long getId() {
-      return id_;
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -4815,8 +4850,8 @@ public final class PatientOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4827,9 +4862,8 @@ public final class PatientOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4846,8 +4880,8 @@ public final class PatientOuterClass {
       }
       apollo.patient.PatientOuterClass.GetRequest other = (apollo.patient.PatientOuterClass.GetRequest) obj;
 
-      if (getId()
-          != other.getId()) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4859,9 +4893,8 @@ public final class PatientOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4993,7 +5026,7 @@ public final class PatientOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
+        patientId_ = "";
         return this;
       }
 
@@ -5028,7 +5061,7 @@ public final class PatientOuterClass {
       private void buildPartial0(apollo.patient.PatientOuterClass.GetRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
+          result.patientId_ = patientId_;
         }
       }
 
@@ -5076,8 +5109,10 @@ public final class PatientOuterClass {
 
       public Builder mergeFrom(apollo.patient.PatientOuterClass.GetRequest other) {
         if (other == apollo.patient.PatientOuterClass.GetRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -5105,11 +5140,11 @@ public final class PatientOuterClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                id_ = input.readInt64();
+              case 10: {
+                patientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5127,34 +5162,74 @@ public final class PatientOuterClass {
       }
       private int bitField0_;
 
-      private long id_ ;
+      private java.lang.Object patientId_ = "";
       /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
+       * <code>string patient_id = 1;</code>
+       * @return The patientId.
        */
-      @java.lang.Override
-      public long getId() {
-        return id_;
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
+       * <code>string patient_id = 1;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string patient_id = 1;</code>
+       * @param value The patientId to set.
        * @return This builder for chaining.
        */
-      public Builder setId(long value) {
-
-        id_ = value;
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 id = 1;</code>
+       * <code>string patient_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patient_id = 1;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -5263,15 +5338,16 @@ public final class PatientOuterClass {
       "\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\npatient_i" +
       "d\030\030 \001(\t\"\035\n\013ListRequest\022\016\n\006filter\030\001 \001(\t\"9" +
       "\n\014ListResponse\022)\n\010patients\030\001 \003(\0132\027.apoll" +
-      "o.patient.Patient\"\030\n\nGetRequest\022\n\n\002id\030\001 " +
-      "\001(\0032\327\001\n\016PatientService\022B\n\014CreateUpdate\022\027" +
-      ".apollo.patient.Patient\032\027.apollo.patient" +
-      ".Patient\"\000\022C\n\004List\022\033.apollo.patient.List" +
-      "Request\032\034.apollo.patient.ListResponse\"\000\022" +
-      "<\n\003Get\022\032.apollo.patient.GetRequest\032\027.apo" +
-      "llo.patient.Patient\"\000BU\n\016apollo.patientB" +
-      "\021PatientOuterClassZ0gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/patientb\006proto3"
+      "o.patient.Patient\" \n\nGetRequest\022\022\n\npatie" +
+      "nt_id\030\001 \001(\t2\327\001\n\016PatientService\022B\n\014Create" +
+      "Update\022\027.apollo.patient.Patient\032\027.apollo" +
+      ".patient.Patient\"\000\022C\n\004List\022\033.apollo.pati" +
+      "ent.ListRequest\032\034.apollo.patient.ListRes" +
+      "ponse\"\000\022<\n\003Get\022\032.apollo.patient.GetReque" +
+      "st\032\027.apollo.patient.Patient\"\000BU\n\016apollo." +
+      "patientB\021PatientOuterClassZ0gitlab.yzygs" +
+      ".com/physician/idl/go/apollo/patientb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5301,7 +5377,7 @@ public final class PatientOuterClass {
     internal_static_apollo_patient_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_GetRequest_descriptor,
-        new java.lang.String[] { "Id", });
+        new java.lang.String[] { "PatientId", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 
