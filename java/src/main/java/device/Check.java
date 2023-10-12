@@ -81,7 +81,7 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>optional int64 patientId = 3;</code>
+     * <code>optional string patientId = 3;</code>
      * @return Whether the patientId field is set.
      */
     boolean hasPatientId();
@@ -90,10 +90,20 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>optional int64 patientId = 3;</code>
+     * <code>optional string patientId = 3;</code>
      * @return The patientId.
      */
-    long getPatientId();
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional string patientId = 3;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
 
     /**
      * <pre>
@@ -259,6 +269,7 @@ public final class Check {
     private ClinicCheckQueryDtoRequest() {
       search_ = "";
       checkId_ = "";
+      patientId_ = "";
       clinicCode_ = "";
       startTime_ = "";
       endTime_ = "";
@@ -404,13 +415,14 @@ public final class Check {
     }
 
     public static final int PATIENTID_FIELD_NUMBER = 3;
-    private long patientId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
     /**
      * <pre>
      *患者id
      * </pre>
      *
-     * <code>optional int64 patientId = 3;</code>
+     * <code>optional string patientId = 3;</code>
      * @return Whether the patientId field is set.
      */
     @java.lang.Override
@@ -422,12 +434,43 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>optional int64 patientId = 3;</code>
+     * <code>optional string patientId = 3;</code>
      * @return The patientId.
      */
     @java.lang.Override
-    public long getPatientId() {
-      return patientId_;
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional string patientId = 3;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CHECKSTATUS_FIELD_NUMBER = 4;
@@ -712,7 +755,7 @@ public final class Check {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeInt64(3, patientId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, patientId_);
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         output.writeInt64(4, checkStatus_);
@@ -751,8 +794,7 @@ public final class Check {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, patientId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, patientId_);
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -806,8 +848,8 @@ public final class Check {
       }
       if (hasPatientId() != other.hasPatientId()) return false;
       if (hasPatientId()) {
-        if (getPatientId()
-            != other.getPatientId()) return false;
+        if (!getPatientId()
+            .equals(other.getPatientId())) return false;
       }
       if (hasCheckStatus() != other.hasCheckStatus()) return false;
       if (hasCheckStatus()) {
@@ -859,8 +901,7 @@ public final class Check {
       }
       if (hasPatientId()) {
         hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getPatientId());
+        hash = (53 * hash) + getPatientId().hashCode();
       }
       if (hasCheckStatus()) {
         hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
@@ -1025,7 +1066,7 @@ public final class Check {
         bitField0_ = 0;
         search_ = "";
         checkId_ = "";
-        patientId_ = 0L;
+        patientId_ = "";
         checkStatus_ = 0L;
         clinicCode_ = "";
         checkType_ = 0L;
@@ -1163,7 +1204,9 @@ public final class Check {
           onChanged();
         }
         if (other.hasPatientId()) {
-          setPatientId(other.getPatientId());
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         if (other.hasCheckStatus()) {
           setCheckStatus(other.getCheckStatus());
@@ -1228,11 +1271,11 @@ public final class Check {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                patientId_ = input.readInt64();
+              case 26: {
+                patientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 32: {
                 checkStatus_ = input.readInt64();
                 bitField0_ |= 0x00000008;
@@ -1491,16 +1534,15 @@ public final class Check {
         return this;
       }
 
-      private long patientId_ ;
+      private java.lang.Object patientId_ = "";
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>optional int64 patientId = 3;</code>
+       * <code>optional string patientId = 3;</code>
        * @return Whether the patientId field is set.
        */
-      @java.lang.Override
       public boolean hasPatientId() {
         return ((bitField0_ & 0x00000004) != 0);
       }
@@ -1509,24 +1551,54 @@ public final class Check {
        *患者id
        * </pre>
        *
-       * <code>optional int64 patientId = 3;</code>
+       * <code>optional string patientId = 3;</code>
        * @return The patientId.
        */
-      @java.lang.Override
-      public long getPatientId() {
-        return patientId_;
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>optional int64 patientId = 3;</code>
+       * <code>optional string patientId = 3;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional string patientId = 3;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
        */
-      public Builder setPatientId(long value) {
-
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -1537,12 +1609,30 @@ public final class Check {
        *患者id
        * </pre>
        *
-       * <code>optional int64 patientId = 3;</code>
+       * <code>optional string patientId = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
         bitField0_ = (bitField0_ & ~0x00000004);
-        patientId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional string patientId = 3;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -12064,10 +12154,20 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>int64 patientId = 3;</code>
+     * <code>string patientId = 3;</code>
      * @return The patientId.
      */
-    long getPatientId();
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 3;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
 
     /**
      * <pre>
@@ -12317,6 +12417,7 @@ public final class Check {
     }
     private CheckRecordVo() {
       clinicCode_ = "";
+      patientId_ = "";
       checkId_ = "";
       visitNo_ = "";
       username_ = "";
@@ -12411,18 +12512,50 @@ public final class Check {
     }
 
     public static final int PATIENTID_FIELD_NUMBER = 3;
-    private long patientId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
     /**
      * <pre>
      *患者id
      * </pre>
      *
-     * <code>int64 patientId = 3;</code>
+     * <code>string patientId = 3;</code>
      * @return The patientId.
      */
     @java.lang.Override
-    public long getPatientId() {
-      return patientId_;
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 3;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CHECKID_FIELD_NUMBER = 4;
@@ -12943,8 +13076,8 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, clinicCode_);
       }
-      if (patientId_ != 0L) {
-        output.writeInt64(3, patientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, patientId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, checkId_);
@@ -13004,9 +13137,8 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, clinicCode_);
       }
-      if (patientId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, patientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, patientId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, checkId_);
@@ -13074,8 +13206,8 @@ public final class Check {
           != other.getId()) return false;
       if (!getClinicCode()
           .equals(other.getClinicCode())) return false;
-      if (getPatientId()
-          != other.getPatientId()) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
       if (!getVisitNo()
@@ -13121,8 +13253,7 @@ public final class Check {
       hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
       hash = (53 * hash) + getClinicCode().hashCode();
       hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPatientId());
+      hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + VISITNO_FIELD_NUMBER;
@@ -13293,7 +13424,7 @@ public final class Check {
         bitField0_ = 0;
         id_ = 0L;
         clinicCode_ = "";
-        patientId_ = 0L;
+        patientId_ = "";
         checkId_ = "";
         visitNo_ = "";
         username_ = "";
@@ -13446,8 +13577,10 @@ public final class Check {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getPatientId() != 0L) {
-          setPatientId(other.getPatientId());
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
@@ -13545,11 +13678,11 @@ public final class Check {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                patientId_ = input.readInt64();
+              case 26: {
+                patientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 34: {
                 checkId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -13773,30 +13906,60 @@ public final class Check {
         return this;
       }
 
-      private long patientId_ ;
+      private java.lang.Object patientId_ = "";
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>int64 patientId = 3;</code>
+       * <code>string patientId = 3;</code>
        * @return The patientId.
        */
-      @java.lang.Override
-      public long getPatientId() {
-        return patientId_;
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>int64 patientId = 3;</code>
+       * <code>string patientId = 3;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 3;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
        */
-      public Builder setPatientId(long value) {
-
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -13807,12 +13970,30 @@ public final class Check {
        *患者id
        * </pre>
        *
-       * <code>int64 patientId = 3;</code>
+       * <code>string patientId = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
         bitField0_ = (bitField0_ & ~0x00000004);
-        patientId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 3;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -15828,10 +16009,20 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>int64 patientId = 3;</code>
+     * <code>string patientId = 3;</code>
      * @return The patientId.
      */
-    long getPatientId();
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 3;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
 
     /**
      * <pre>
@@ -16062,6 +16253,7 @@ public final class Check {
     }
     private CheckRecord() {
       clinicCode_ = "";
+      patientId_ = "";
       checkId_ = "";
       visitNo_ = "";
       username_ = "";
@@ -16164,18 +16356,50 @@ public final class Check {
     }
 
     public static final int PATIENTID_FIELD_NUMBER = 3;
-    private long patientId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
     /**
      * <pre>
      *患者id
      * </pre>
      *
-     * <code>int64 patientId = 3;</code>
+     * <code>string patientId = 3;</code>
      * @return The patientId.
      */
     @java.lang.Override
-    public long getPatientId() {
-      return patientId_;
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientId = 3;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CHECKID_FIELD_NUMBER = 4;
@@ -16569,8 +16793,8 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, clinicCode_);
       }
-      if (patientId_ != 0L) {
-        output.writeInt64(3, patientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, patientId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, checkId_);
@@ -16615,9 +16839,8 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, clinicCode_);
       }
-      if (patientId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, patientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, patientId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, checkId_);
@@ -16673,8 +16896,8 @@ public final class Check {
       }
       if (!getClinicCode()
           .equals(other.getClinicCode())) return false;
-      if (getPatientId()
-          != other.getPatientId()) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
       if (hasCheckId() != other.hasCheckId()) return false;
       if (hasCheckId()) {
         if (!getCheckId()
@@ -16739,8 +16962,7 @@ public final class Check {
       hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
       hash = (53 * hash) + getClinicCode().hashCode();
       hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPatientId());
+      hash = (53 * hash) + getPatientId().hashCode();
       if (hasCheckId()) {
         hash = (37 * hash) + CHECKID_FIELD_NUMBER;
         hash = (53 * hash) + getCheckId().hashCode();
@@ -16919,7 +17141,7 @@ public final class Check {
         bitField0_ = 0;
         id_ = 0L;
         clinicCode_ = "";
-        patientId_ = 0L;
+        patientId_ = "";
         checkId_ = "";
         visitNo_ = "";
         username_ = "";
@@ -17064,8 +17286,10 @@ public final class Check {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getPatientId() != 0L) {
-          setPatientId(other.getPatientId());
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         if (other.hasCheckId()) {
           checkId_ = other.checkId_;
@@ -17138,11 +17362,11 @@ public final class Check {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                patientId_ = input.readInt64();
+              case 26: {
+                patientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 34: {
                 checkId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -17353,30 +17577,60 @@ public final class Check {
         return this;
       }
 
-      private long patientId_ ;
+      private java.lang.Object patientId_ = "";
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>int64 patientId = 3;</code>
+       * <code>string patientId = 3;</code>
        * @return The patientId.
        */
-      @java.lang.Override
-      public long getPatientId() {
-        return patientId_;
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>int64 patientId = 3;</code>
+       * <code>string patientId = 3;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 3;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
        */
-      public Builder setPatientId(long value) {
-
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -17387,12 +17641,30 @@ public final class Check {
        *患者id
        * </pre>
        *
-       * <code>int64 patientId = 3;</code>
+       * <code>string patientId = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
         bitField0_ = (bitField0_ & ~0x00000004);
-        patientId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientId = 3;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -22146,7 +22418,7 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>optional int32 patientId = 1;</code>
+     * <code>optional string patientId = 1;</code>
      * @return Whether the patientId field is set.
      */
     boolean hasPatientId();
@@ -22155,10 +22427,20 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>optional int32 patientId = 1;</code>
+     * <code>optional string patientId = 1;</code>
      * @return The patientId.
      */
-    int getPatientId();
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional string patientId = 1;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
 
     /**
      * <pre>
@@ -22235,6 +22517,7 @@ public final class Check {
       super(builder);
     }
     private CheckLastRequest() {
+      patientId_ = "";
       clinicCode_ = "";
       visitNo_ = "";
     }
@@ -22261,13 +22544,14 @@ public final class Check {
 
     private int bitField0_;
     public static final int PATIENTID_FIELD_NUMBER = 1;
-    private int patientId_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
     /**
      * <pre>
      *患者id
      * </pre>
      *
-     * <code>optional int32 patientId = 1;</code>
+     * <code>optional string patientId = 1;</code>
      * @return Whether the patientId field is set.
      */
     @java.lang.Override
@@ -22279,12 +22563,43 @@ public final class Check {
      *患者id
      * </pre>
      *
-     * <code>optional int32 patientId = 1;</code>
+     * <code>optional string patientId = 1;</code>
      * @return The patientId.
      */
     @java.lang.Override
-    public int getPatientId() {
-      return patientId_;
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>optional string patientId = 1;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CLINICCODE_FIELD_NUMBER = 2;
@@ -22420,7 +22735,7 @@ public final class Check {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeInt32(1, patientId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, clinicCode_);
@@ -22438,8 +22753,7 @@ public final class Check {
 
       size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, patientId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, clinicCode_);
@@ -22464,8 +22778,8 @@ public final class Check {
 
       if (hasPatientId() != other.hasPatientId()) return false;
       if (hasPatientId()) {
-        if (getPatientId()
-            != other.getPatientId()) return false;
+        if (!getPatientId()
+            .equals(other.getPatientId())) return false;
       }
       if (hasClinicCode() != other.hasClinicCode()) return false;
       if (hasClinicCode()) {
@@ -22490,7 +22804,7 @@ public final class Check {
       hash = (19 * hash) + getDescriptor().hashCode();
       if (hasPatientId()) {
         hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
-        hash = (53 * hash) + getPatientId();
+        hash = (53 * hash) + getPatientId().hashCode();
       }
       if (hasClinicCode()) {
         hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
@@ -22635,7 +22949,7 @@ public final class Check {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        patientId_ = 0;
+        patientId_ = "";
         clinicCode_ = "";
         visitNo_ = "";
         return this;
@@ -22732,7 +23046,9 @@ public final class Check {
       public Builder mergeFrom(device.Check.CheckLastRequest other) {
         if (other == device.Check.CheckLastRequest.getDefaultInstance()) return this;
         if (other.hasPatientId()) {
-          setPatientId(other.getPatientId());
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         if (other.hasClinicCode()) {
           clinicCode_ = other.clinicCode_;
@@ -22770,11 +23086,11 @@ public final class Check {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                patientId_ = input.readInt32();
+              case 10: {
+                patientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 18: {
                 clinicCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -22802,16 +23118,15 @@ public final class Check {
       }
       private int bitField0_;
 
-      private int patientId_ ;
+      private java.lang.Object patientId_ = "";
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>optional int32 patientId = 1;</code>
+       * <code>optional string patientId = 1;</code>
        * @return Whether the patientId field is set.
        */
-      @java.lang.Override
       public boolean hasPatientId() {
         return ((bitField0_ & 0x00000001) != 0);
       }
@@ -22820,24 +23135,54 @@ public final class Check {
        *患者id
        * </pre>
        *
-       * <code>optional int32 patientId = 1;</code>
+       * <code>optional string patientId = 1;</code>
        * @return The patientId.
        */
-      @java.lang.Override
-      public int getPatientId() {
-        return patientId_;
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *患者id
        * </pre>
        *
-       * <code>optional int32 patientId = 1;</code>
+       * <code>optional string patientId = 1;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional string patientId = 1;</code>
        * @param value The patientId to set.
        * @return This builder for chaining.
        */
-      public Builder setPatientId(int value) {
-
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -22848,12 +23193,30 @@ public final class Check {
        *患者id
        * </pre>
        *
-       * <code>optional int32 patientId = 1;</code>
+       * <code>optional string patientId = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        patientId_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>optional string patientId = 1;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -23716,7 +24079,7 @@ public final class Check {
       "\n\022device/check.proto\022\006device\032\034google/api" +
       "/annotations.proto\"\343\002\n\032ClinicCheckQueryD" +
       "toRequest\022\023\n\006search\030\001 \001(\tH\000\210\001\001\022\024\n\007checkI" +
-      "d\030\002 \001(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(\003H\002\210\001\001\022\030\n\013" +
+      "d\030\002 \001(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(\tH\002\210\001\001\022\030\n\013" +
       "checkStatus\030\004 \001(\003H\003\210\001\001\022\027\n\nclinicCode\030\005 \001" +
       "(\tH\004\210\001\001\022\026\n\tcheckType\030\006 \001(\003H\005\210\001\001\022\026\n\tstart" +
       "Time\030\007 \001(\tH\006\210\001\001\022\024\n\007endTime\030\010 \001(\tH\007\210\001\001\022\017\n" +
@@ -23756,7 +24119,7 @@ public final class Check {
       "Request\022,\n\rcheckRecordVo\030\017 \001(\0132\025.device." +
       "CheckRecordVo\"\302\002\n\rCheckRecordVo\022\n\n\002id\030\001 " +
       "\001(\003\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatientId\030\003 \001" +
-      "(\003\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010" +
+      "(\t\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010" +
       "username\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender\030" +
       "\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\tcheckType\030\n \001(\003\022\017\n" +
       "\007project\030\013 \001(\003\022\023\n\013projectName\030\014 \001(\t\022\023\n\013c" +
@@ -23766,7 +24129,7 @@ public final class Check {
       "nsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013checkReco" +
       "rd\030\002 \001(\0132\023.device.CheckRecord\"\376\002\n\013CheckR" +
       "ecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001" +
-      "(\t\022\021\n\tpatientId\030\003 \001(\003\022\024\n\007checkId\030\004 \001(\tH\001" +
+      "(\t\022\021\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004 \001(\tH\001" +
       "\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 " +
       "\001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010" +
       " \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\026\n\tcheckType" +
@@ -23783,7 +24146,7 @@ public final class Check {
       "aliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024Ch" +
       "eckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013c" +
       "heckStatus\030\002 \001(\003\"\202\001\n\020CheckLastRequest\022\026\n" +
-      "\tpatientId\030\001 \001(\005H\000\210\001\001\022\027\n\nclinicCode\030\002 \001(" +
+      "\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001(" +
       "\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001B\014\n\n_patient" +
       "IdB\r\n\013_clinicCodeB\n\n\010_visitNo\"%\n\025CheckId" +
       "StatusResponse\022\014\n\004flag\030\001 \001(\0102\266\010\n\014CheckSe" +
