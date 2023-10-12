@@ -98,4 +98,6 @@ message MedicalRecord {
   string create_time = 43; // 创建时间
   string mechanism_code = 44; // 机构code
   string update_time = 45; // 更新时间
+  string mechanism_name = 46; //机构名称
+  string doctor_code = 47; //接诊医生code
 }
