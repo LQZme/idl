@@ -12743,6 +12743,26 @@ public final class Device {
      */
     com.google.protobuf.ByteString
         getEndTimeBytes();
+
+    /**
+     * <pre>
+     * 当前页
+     * </pre>
+     *
+     * <code>int32 current = 5;</code>
+     * @return The current.
+     */
+    int getCurrent();
+
+    /**
+     * <pre>
+     * 每页显示条数
+     * </pre>
+     *
+     * <code>int32 size = 6;</code>
+     * @return The size.
+     */
+    int getSize();
   }
   /**
    * Protobuf type {@code device.DeviceLogQueryDtoRequest}
@@ -12975,6 +12995,36 @@ public final class Device {
       }
     }
 
+    public static final int CURRENT_FIELD_NUMBER = 5;
+    private int current_ = 0;
+    /**
+     * <pre>
+     * 当前页
+     * </pre>
+     *
+     * <code>int32 current = 5;</code>
+     * @return The current.
+     */
+    @java.lang.Override
+    public int getCurrent() {
+      return current_;
+    }
+
+    public static final int SIZE_FIELD_NUMBER = 6;
+    private int size_ = 0;
+    /**
+     * <pre>
+     * 每页显示条数
+     * </pre>
+     *
+     * <code>int32 size = 6;</code>
+     * @return The size.
+     */
+    @java.lang.Override
+    public int getSize() {
+      return size_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -13001,6 +13051,12 @@ public final class Device {
       if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, endTime_);
       }
+      if (current_ != 0) {
+        output.writeInt32(5, current_);
+      }
+      if (size_ != 0) {
+        output.writeInt32(6, size_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -13022,6 +13078,14 @@ public final class Device {
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, endTime_);
+      }
+      if (current_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, current_);
+      }
+      if (size_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, size_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -13055,6 +13119,10 @@ public final class Device {
         if (!getEndTime()
             .equals(other.getEndTime())) return false;
       }
+      if (getCurrent()
+          != other.getCurrent()) return false;
+      if (getSize()
+          != other.getSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13080,6 +13148,10 @@ public final class Device {
         hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
         hash = (53 * hash) + getEndTime().hashCode();
       }
+      hash = (37 * hash) + CURRENT_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrent();
+      hash = (37 * hash) + SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + getSize();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13215,6 +13287,8 @@ public final class Device {
         eventType_ = 0;
         startTime_ = "";
         endTime_ = "";
+        current_ = 0;
+        size_ = 0;
         return this;
       }
 
@@ -13263,6 +13337,12 @@ public final class Device {
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.endTime_ = endTime_;
           to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.current_ = current_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.size_ = size_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -13329,6 +13409,12 @@ public final class Device {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (other.getCurrent() != 0) {
+          setCurrent(other.getCurrent());
+        }
+        if (other.getSize() != 0) {
+          setSize(other.getSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13375,6 +13461,16 @@ public final class Device {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 40: {
+                current_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                size_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13742,6 +13838,94 @@ public final class Device {
         checkByteStringIsUtf8(value);
         endTime_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int current_ ;
+      /**
+       * <pre>
+       * 当前页
+       * </pre>
+       *
+       * <code>int32 current = 5;</code>
+       * @return The current.
+       */
+      @java.lang.Override
+      public int getCurrent() {
+        return current_;
+      }
+      /**
+       * <pre>
+       * 当前页
+       * </pre>
+       *
+       * <code>int32 current = 5;</code>
+       * @param value The current to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrent(int value) {
+
+        current_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前页
+       * </pre>
+       *
+       * <code>int32 current = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrent() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        current_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int size_ ;
+      /**
+       * <pre>
+       * 每页显示条数
+       * </pre>
+       *
+       * <code>int32 size = 6;</code>
+       * @return The size.
+       */
+      @java.lang.Override
+      public int getSize() {
+        return size_;
+      }
+      /**
+       * <pre>
+       * 每页显示条数
+       * </pre>
+       *
+       * <code>int32 size = 6;</code>
+       * @param value The size to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSize(int value) {
+
+        size_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 每页显示条数
+       * </pre>
+       *
+       * <code>int32 size = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSize() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        size_ = 0;
         onChanged();
         return this;
       }
@@ -15076,6 +15260,26 @@ public final class Device {
      */
     com.google.protobuf.ByteString
         getEventInfoBytes();
+
+    /**
+     * <pre>
+     * 事件时间
+     * </pre>
+     *
+     * <code>string createTime = 3;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 事件时间
+     * </pre>
+     *
+     * <code>string createTime = 3;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
   }
   /**
    * Protobuf type {@code device.DeviceLogVoResponse}
@@ -15092,6 +15296,7 @@ public final class Device {
     private DeviceLogVoResponse() {
       eventTypeStr_ = "";
       eventInfo_ = "";
+      createTime_ = "";
     }
 
     @java.lang.Override
@@ -15221,6 +15426,53 @@ public final class Device {
       }
     }
 
+    public static final int CREATETIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 事件时间
+     * </pre>
+     *
+     * <code>string createTime = 3;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 事件时间
+     * </pre>
+     *
+     * <code>string createTime = 3;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -15241,6 +15493,9 @@ public final class Device {
       if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, eventInfo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, createTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -15255,6 +15510,9 @@ public final class Device {
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, eventInfo_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, createTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15278,6 +15536,8 @@ public final class Device {
         if (!getEventInfo()
             .equals(other.getEventInfo())) return false;
       }
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15295,6 +15555,8 @@ public final class Device {
         hash = (37 * hash) + EVENTINFO_FIELD_NUMBER;
         hash = (53 * hash) + getEventInfo().hashCode();
       }
+      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15428,6 +15690,7 @@ public final class Device {
         bitField0_ = 0;
         eventTypeStr_ = "";
         eventInfo_ = "";
+        createTime_ = "";
         return this;
       }
 
@@ -15468,6 +15731,9 @@ public final class Device {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.eventInfo_ = eventInfo_;
           to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.createTime_ = createTime_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -15526,6 +15792,11 @@ public final class Device {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -15562,6 +15833,11 @@ public final class Device {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15770,6 +16046,98 @@ public final class Device {
         checkByteStringIsUtf8(value);
         eventInfo_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 事件时间
+       * </pre>
+       *
+       * <code>string createTime = 3;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 事件时间
+       * </pre>
+       *
+       * <code>string createTime = 3;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 事件时间
+       * </pre>
+       *
+       * <code>string createTime = 3;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 事件时间
+       * </pre>
+       *
+       * <code>string createTime = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 事件时间
+       * </pre>
+       *
+       * <code>string createTime = 3;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -29013,81 +29381,82 @@ public final class Device {
       "\022(\n\004item\030\001 \003(\0132\032.device.DeviceServiceNum" +
       "Vo\"O\n\022DeviceServiceNumVo\022\030\n\013useNumCount\030" +
       "\001 \001(\003H\000\210\001\001\022\017\n\007dateStr\030\002 \001(\tB\016\n\014_useNumCo" +
-      "unt\"\224\001\n\030DeviceLogQueryDtoRequest\022\n\n\002sn\030\001" +
+      "unt\"\263\001\n\030DeviceLogQueryDtoRequest\022\n\n\002sn\030\001" +
       " \001(\t\022\026\n\teventType\030\002 \001(\005H\000\210\001\001\022\026\n\tstartTim" +
-      "e\030\003 \001(\tH\001\210\001\001\022\024\n\007endTime\030\004 \001(\tH\002\210\001\001B\014\n\n_e" +
-      "ventTypeB\014\n\n_startTimeB\n\n\010_endTime\"\201\001\n\027D" +
-      "eviceLogVoPageResponse\022\017\n\007current\030\001 \001(\003\022" +
-      "\014\n\004size\030\002 \001(\003\022\022\n\005total\030\003 \001(\003H\000\210\001\001\022)\n\004ite" +
-      "m\030\004 \003(\0132\033.device.DeviceLogVoResponseB\010\n\006" +
-      "_total\"Q\n\023DeviceLogVoResponse\022\024\n\014eventTy" +
-      "peStr\030\001 \001(\t\022\026\n\teventInfo\030\002 \001(\tH\000\210\001\001B\014\n\n_" +
-      "eventInfo\"%\n\027DeactivateDeviceRequest\022\n\n\002" +
-      "sn\030\001 \001(\t\"(\n\030DeactivateDeviceResponse\022\014\n\004" +
-      "flag\030\001 \001(\010\"c\n\021ClinicListRequest\022\027\n\nclini" +
-      "cCode\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicName\030\002 \001(\tH\001\210\001" +
-      "\001B\r\n\013_clinicCodeB\r\n\013_clinicName\"6\n\022Clini" +
-      "cListResponse\022 \n\004item\030\001 \003(\0132\022.device.Cli" +
-      "nicInfo\"4\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(" +
-      "\t\022\022\n\nclinicName\030\002 \001(\t\":\n\030UnboundDeviceLi" +
-      "stRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(" +
-      "\t\">\n\031UnboundDeviceListResponse\022!\n\005items\030" +
-      "\001 \003(\0132\022.device.DeviceInfo\";\n\nDeviceInfo\022" +
-      "\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model" +
-      "\030\003 \001(\t\"8\n\021BindDeviceRequest\022\022\n\nclinicCod" +
-      "e\030\001 \001(\t\022\017\n\007snCodes\030\002 \003(\t\"\"\n\022BindDeviceRe" +
-      "sponse\022\014\n\004flag\030\001 \001(\010\"\221\001\n\020HeartbeatReques" +
-      "t\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022\034" +
-      "\n\017hardwareVersion\030\003 \001(\tH\000\210\001\001\022\027\n\nclinicCo" +
-      "de\030\004 \001(\tH\001\210\001\001B\022\n\020_hardwareVersionB\r\n\013_cl" +
-      "inicCode\"!\n\021HeartbeatResponse\022\014\n\004flag\030\001 " +
-      "\001(\010\"&\n\023SnCodesQueryRequest\022\017\n\007snCodes\030\001 " +
-      "\003(\t\"C\n\026DeviceInfoListResponse\022)\n\005items\030\001" +
-      " \003(\0132\032.device.DeviceInfoResponse\"\361\001\n\022Dev" +
-      "iceInfoResponse\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareV" +
-      "ersion\030\002 \001(\t\022\027\n\017hardwareVersion\030\003 \001(\t\022\022\n" +
-      "\nclinicCode\030\004 \001(\t\022\022\n\nclinicName\030\005 \001(\t\022\024\n" +
-      "\014deviceStatus\030\006 \001(\005\022\024\n\014activateDate\030\007 \001(" +
-      "\t\022\r\n\005model\030\010 \001(\t\022\024\n\014productionNo\030\t \001(\t\022\020" +
-      "\n\010bindDate\030\n \001(\t\022\022\n\ndeviceName\030\013 \001(\t2\222\013\n" +
-      "\rDeviceService\022s\n\017QueryDeviceList\022\032.devi" +
-      "ce.DeviceInfoQueryDto\032$.device.DeviceInf" +
-      "oListVoPageResponse\"\036\202\323\344\223\002\030\"\023/device-man" +
-      "age/list:\001*\022p\n\020QueryDeviceCount\022\037.device" +
-      ".QueryDeviceCountRequest\032\035.device.Device" +
-      "CountVoResponse\"\034\202\323\344\223\002\026\022\024/device-manage/" +
-      "count\022p\n\023QueryDeviceInfoBySn\022\036.device.Qu" +
-      "eryDeviceInfoRequest\032\034.device.DeviceInfo" +
-      "VoResponse\"\033\202\323\344\223\002\025\022\023/device-manage/info\022" +
-      "\214\001\n\032QueryServiceNumByTimeRange\022$.device." +
-      "QueryDeviceServiceNumRequest\032\".device.De" +
-      "viceServiceNumVoResponse\"$\202\323\344\223\002\036\022\034/devic" +
-      "e-manage/service-count\022|\n\016QueryDeviceLog" +
-      "\022 .device.DeviceLogQueryDtoRequest\032\037.dev" +
-      "ice.DeviceLogVoPageResponse\"\'\202\323\344\223\002!\"\034/de" +
-      "vice-manage/usage-history:\001*\022{\n\020Deactiva" +
-      "teDevice\022\037.device.DeactivateDeviceReques" +
-      "t\032 .device.DeactivateDeviceResponse\"$\202\323\344" +
-      "\223\002\036\"\031/device-manage/deactivate:\001*\022l\n\017Que" +
-      "ryClinicList\022\031.device.ClinicListRequest\032" +
-      "\032.device.ClinicListResponse\"\"\202\323\344\223\002\034\022\032/de" +
-      "vice-manage/clinic-list\022\205\001\n\026QueryUnbound" +
-      "DeviceList\022 .device.UnboundDeviceListReq" +
-      "uest\032!.device.UnboundDeviceListResponse\"" +
-      "&\202\323\344\223\002 \"\033/device-manage/unbound-list:\001*\022" +
-      "c\n\nBindDevice\022\031.device.BindDeviceRequest" +
-      "\032\032.device.BindDeviceResponse\"\036\202\323\344\223\002\030\"\023/d" +
-      "evice-manage/bind:\001*\022e\n\tHeartbeat\022\030.devi" +
-      "ce.HeartbeatRequest\032\031.device.HeartbeatRe" +
-      "sponse\"#\202\323\344\223\002\035\"\030/device-manage/heartbeat" +
-      ":\001*\022\200\001\n\026QueryDeviceAllInfoBySn\022\033.device." +
-      "SnCodesQueryRequest\032\036.device.DeviceInfoL" +
-      "istResponse\")\202\323\344\223\002#\"\036/device-manage/devi" +
-      "ce-all-info:\001*\022Y\n\006Unbind\022\025.device.UnBind" +
-      "Request\032\026.device.UnBindResponse\" \202\323\344\223\002\032\"" +
-      "\025/device-manage/unbind:\001*B:\n\006deviceB\006Dev" +
-      "iceZ(gitlab.yzygs.com/physician/idl/go/d" +
-      "eviceb\006proto3"
+      "e\030\003 \001(\tH\001\210\001\001\022\024\n\007endTime\030\004 \001(\tH\002\210\001\001\022\017\n\007cu" +
+      "rrent\030\005 \001(\005\022\014\n\004size\030\006 \001(\005B\014\n\n_eventTypeB" +
+      "\014\n\n_startTimeB\n\n\010_endTime\"\201\001\n\027DeviceLogV" +
+      "oPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002" +
+      " \001(\003\022\022\n\005total\030\003 \001(\003H\000\210\001\001\022)\n\004item\030\004 \003(\0132\033" +
+      ".device.DeviceLogVoResponseB\010\n\006_total\"e\n" +
+      "\023DeviceLogVoResponse\022\024\n\014eventTypeStr\030\001 \001" +
+      "(\t\022\026\n\teventInfo\030\002 \001(\tH\000\210\001\001\022\022\n\ncreateTime" +
+      "\030\003 \001(\tB\014\n\n_eventInfo\"%\n\027DeactivateDevice" +
+      "Request\022\n\n\002sn\030\001 \001(\t\"(\n\030DeactivateDeviceR" +
+      "esponse\022\014\n\004flag\030\001 \001(\010\"c\n\021ClinicListReque" +
+      "st\022\027\n\nclinicCode\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicNam" +
+      "e\030\002 \001(\tH\001\210\001\001B\r\n\013_clinicCodeB\r\n\013_clinicNa" +
+      "me\"6\n\022ClinicListResponse\022 \n\004item\030\001 \003(\0132\022" +
+      ".device.ClinicInfo\"4\n\nClinicInfo\022\022\n\nclin" +
+      "icCode\030\001 \001(\t\022\022\n\nclinicName\030\002 \001(\t\":\n\030Unbo" +
+      "undDeviceListRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndevi" +
+      "ceName\030\002 \001(\t\">\n\031UnboundDeviceListRespons" +
+      "e\022!\n\005items\030\001 \003(\0132\022.device.DeviceInfo\";\n\n" +
+      "DeviceInfo\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001" +
+      "(\t\022\r\n\005model\030\003 \001(\t\"8\n\021BindDeviceRequest\022\022" +
+      "\n\nclinicCode\030\001 \001(\t\022\017\n\007snCodes\030\002 \003(\t\"\"\n\022B" +
+      "indDeviceResponse\022\014\n\004flag\030\001 \001(\010\"\221\001\n\020Hear" +
+      "tbeatRequest\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareVers" +
+      "ion\030\002 \001(\t\022\034\n\017hardwareVersion\030\003 \001(\tH\000\210\001\001\022" +
+      "\027\n\nclinicCode\030\004 \001(\tH\001\210\001\001B\022\n\020_hardwareVer" +
+      "sionB\r\n\013_clinicCode\"!\n\021HeartbeatResponse" +
+      "\022\014\n\004flag\030\001 \001(\010\"&\n\023SnCodesQueryRequest\022\017\n" +
+      "\007snCodes\030\001 \003(\t\"C\n\026DeviceInfoListResponse" +
+      "\022)\n\005items\030\001 \003(\0132\032.device.DeviceInfoRespo" +
+      "nse\"\361\001\n\022DeviceInfoResponse\022\n\n\002sn\030\001 \001(\t\022\027" +
+      "\n\017softwareVersion\030\002 \001(\t\022\027\n\017hardwareVersi" +
+      "on\030\003 \001(\t\022\022\n\nclinicCode\030\004 \001(\t\022\022\n\nclinicNa" +
+      "me\030\005 \001(\t\022\024\n\014deviceStatus\030\006 \001(\005\022\024\n\014activa" +
+      "teDate\030\007 \001(\t\022\r\n\005model\030\010 \001(\t\022\024\n\014productio" +
+      "nNo\030\t \001(\t\022\020\n\010bindDate\030\n \001(\t\022\022\n\ndeviceNam" +
+      "e\030\013 \001(\t2\222\013\n\rDeviceService\022s\n\017QueryDevice" +
+      "List\022\032.device.DeviceInfoQueryDto\032$.devic" +
+      "e.DeviceInfoListVoPageResponse\"\036\202\323\344\223\002\030\"\023" +
+      "/device-manage/list:\001*\022p\n\020QueryDeviceCou" +
+      "nt\022\037.device.QueryDeviceCountRequest\032\035.de" +
+      "vice.DeviceCountVoResponse\"\034\202\323\344\223\002\026\022\024/dev" +
+      "ice-manage/count\022p\n\023QueryDeviceInfoBySn\022" +
+      "\036.device.QueryDeviceInfoRequest\032\034.device" +
+      ".DeviceInfoVoResponse\"\033\202\323\344\223\002\025\022\023/device-m" +
+      "anage/info\022\214\001\n\032QueryServiceNumByTimeRang" +
+      "e\022$.device.QueryDeviceServiceNumRequest\032" +
+      "\".device.DeviceServiceNumVoResponse\"$\202\323\344" +
+      "\223\002\036\022\034/device-manage/service-count\022|\n\016Que" +
+      "ryDeviceLog\022 .device.DeviceLogQueryDtoRe" +
+      "quest\032\037.device.DeviceLogVoPageResponse\"\'" +
+      "\202\323\344\223\002!\"\034/device-manage/usage-history:\001*\022" +
+      "{\n\020DeactivateDevice\022\037.device.DeactivateD" +
+      "eviceRequest\032 .device.DeactivateDeviceRe" +
+      "sponse\"$\202\323\344\223\002\036\"\031/device-manage/deactivat" +
+      "e:\001*\022l\n\017QueryClinicList\022\031.device.ClinicL" +
+      "istRequest\032\032.device.ClinicListResponse\"\"" +
+      "\202\323\344\223\002\034\022\032/device-manage/clinic-list\022\205\001\n\026Q" +
+      "ueryUnboundDeviceList\022 .device.UnboundDe" +
+      "viceListRequest\032!.device.UnboundDeviceLi" +
+      "stResponse\"&\202\323\344\223\002 \"\033/device-manage/unbou" +
+      "nd-list:\001*\022c\n\nBindDevice\022\031.device.BindDe" +
+      "viceRequest\032\032.device.BindDeviceResponse\"" +
+      "\036\202\323\344\223\002\030\"\023/device-manage/bind:\001*\022e\n\tHeart" +
+      "beat\022\030.device.HeartbeatRequest\032\031.device." +
+      "HeartbeatResponse\"#\202\323\344\223\002\035\"\030/device-manag" +
+      "e/heartbeat:\001*\022\200\001\n\026QueryDeviceAllInfoByS" +
+      "n\022\033.device.SnCodesQueryRequest\032\036.device." +
+      "DeviceInfoListResponse\")\202\323\344\223\002#\"\036/device-" +
+      "manage/device-all-info:\001*\022Y\n\006Unbind\022\025.de" +
+      "vice.UnBindRequest\032\026.device.UnBindRespon" +
+      "se\" \202\323\344\223\002\032\"\025/device-manage/unbind:\001*B:\n\006" +
+      "deviceB\006DeviceZ(gitlab.yzygs.com/physici" +
+      "an/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -29172,7 +29541,7 @@ public final class Device {
     internal_static_device_DeviceLogQueryDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogQueryDtoRequest_descriptor,
-        new java.lang.String[] { "Sn", "EventType", "StartTime", "EndTime", "EventType", "StartTime", "EndTime", });
+        new java.lang.String[] { "Sn", "EventType", "StartTime", "EndTime", "Current", "Size", "EventType", "StartTime", "EndTime", });
     internal_static_device_DeviceLogVoPageResponse_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_device_DeviceLogVoPageResponse_fieldAccessorTable = new
@@ -29184,7 +29553,7 @@ public final class Device {
     internal_static_device_DeviceLogVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogVoResponse_descriptor,
-        new java.lang.String[] { "EventTypeStr", "EventInfo", "EventInfo", });
+        new java.lang.String[] { "EventTypeStr", "EventInfo", "CreateTime", "EventInfo", });
     internal_static_device_DeactivateDeviceRequest_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_device_DeactivateDeviceRequest_fieldAccessorTable = new

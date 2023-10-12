@@ -1457,6 +1457,10 @@ func (m *DeviceLogQueryDtoRequest) validate(all bool) error {
 
 	// no validation rules for Sn
 
+	// no validation rules for Current
+
+	// no validation rules for Size
+
 	if m.EventType != nil {
 		// no validation rules for EventType
 	}
@@ -1716,6 +1720,8 @@ func (m *DeviceLogVoResponse) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for EventTypeStr
+
+	// no validation rules for CreateTime
 
 	if m.EventInfo != nil {
 		// no validation rules for EventInfo
