@@ -40,7 +40,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest"
+              "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionListRequest"
             }
           }
         ],
@@ -71,7 +71,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionRequest"
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionListRequest"
             }
           }
         ],
@@ -148,6 +148,18 @@
     }
   },
   "definitions": {
+    "medicalCreateTMedicalRecordOutpatientChinesePrescriptionListRequest": {
+      "type": "object",
+      "properties": {
+        "createList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest"
+          }
+        }
+      }
+    },
     "medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest": {
       "type": "object",
       "properties": {
@@ -541,6 +553,18 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        }
+      }
+    },
+    "medicalUpdateTMedicalRecordOutpatientChinesePrescriptionListRequest": {
+      "type": "object",
+      "properties": {
+        "updateList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionRequest"
+          }
         }
       }
     },
