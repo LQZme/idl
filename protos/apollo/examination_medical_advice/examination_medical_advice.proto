@@ -35,8 +35,8 @@ message ExaminationMedicalAdvice {
   string examination_name = 3; // 检查项目名称
   int64 total = 4; // 次数
   string unit = 5; // 单位
-  int64 price = 6; // 单价（分）
-  int64 total_price = 7; // 总价（分）
+//  int64 price = 6; // 单价（分）
+//  int64 total_price = 7; // 总价（分）
   string part = 8; // 检查部位
   string department_code = 9; // 科室编码
   string department = 10; // 科室名称

@@ -723,6 +723,10 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for MechanismName
+
+	// no validation rules for DoctorCode
+
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)
 	}

@@ -25,9 +25,9 @@ type MedicalRecordOutpatientChinesePrescriptionServiceClient interface {
 	// 通过主键id获取中处方数据
 	GetTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *GetTMedicalRecordOutpatientChinesePrescriptionRequest, opts ...grpc.CallOption) (*TMedicalRecordOutpatientChinesePrescription, error)
 	// 添加中处方数据
-	CreateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *CreateTMedicalRecordOutpatientChinesePrescriptionRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
+	CreateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *CreateTMedicalRecordOutpatientChinesePrescriptionListRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
 	// 更新中处方数据
-	UpdateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *UpdateTMedicalRecordOutpatientChinesePrescriptionRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
+	UpdateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
 	// 分页时间维度查询中处方数据
 	QueryTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *QueryTMedicalRecordOutpatientChinesePrescriptionRequest, opts ...grpc.CallOption) (*ListMedicalRecordOutpatientChinesePrescriptionResponse, error)
 }
@@ -49,7 +49,7 @@ func (c *medicalRecordOutpatientChinesePrescriptionServiceClient) GetTMedicalRec
 	return out, nil
 }
 
-func (c *medicalRecordOutpatientChinesePrescriptionServiceClient) CreateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *CreateTMedicalRecordOutpatientChinesePrescriptionRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
+func (c *medicalRecordOutpatientChinesePrescriptionServiceClient) CreateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *CreateTMedicalRecordOutpatientChinesePrescriptionListRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
 	out := new(CreateTMedicalRecordOutpatientChinesePrescriptionResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordOutpatientChinesePrescriptionService/CreateTMedicalRecordOutpatientChinesePrescription", in, out, opts...)
 	if err != nil {
@@ -58,7 +58,7 @@ func (c *medicalRecordOutpatientChinesePrescriptionServiceClient) CreateTMedical
 	return out, nil
 }
 
-func (c *medicalRecordOutpatientChinesePrescriptionServiceClient) UpdateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *UpdateTMedicalRecordOutpatientChinesePrescriptionRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
+func (c *medicalRecordOutpatientChinesePrescriptionServiceClient) UpdateTMedicalRecordOutpatientChinesePrescription(ctx context.Context, in *UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
 	out := new(UpdateTMedicalRecordOutpatientChinesePrescriptionResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordOutpatientChinesePrescriptionService/UpdateTMedicalRecordOutpatientChinesePrescription", in, out, opts...)
 	if err != nil {
@@ -83,9 +83,9 @@ type MedicalRecordOutpatientChinesePrescriptionServiceServer interface {
 	// 通过主键id获取中处方数据
 	GetTMedicalRecordOutpatientChinesePrescription(context.Context, *GetTMedicalRecordOutpatientChinesePrescriptionRequest) (*TMedicalRecordOutpatientChinesePrescription, error)
 	// 添加中处方数据
-	CreateTMedicalRecordOutpatientChinesePrescription(context.Context, *CreateTMedicalRecordOutpatientChinesePrescriptionRequest) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
+	CreateTMedicalRecordOutpatientChinesePrescription(context.Context, *CreateTMedicalRecordOutpatientChinesePrescriptionListRequest) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
 	// 更新中处方数据
-	UpdateTMedicalRecordOutpatientChinesePrescription(context.Context, *UpdateTMedicalRecordOutpatientChinesePrescriptionRequest) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
+	UpdateTMedicalRecordOutpatientChinesePrescription(context.Context, *UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error)
 	// 分页时间维度查询中处方数据
 	QueryTMedicalRecordOutpatientChinesePrescription(context.Context, *QueryTMedicalRecordOutpatientChinesePrescriptionRequest) (*ListMedicalRecordOutpatientChinesePrescriptionResponse, error)
 	mustEmbedUnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer()
@@ -98,10 +98,10 @@ type UnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer struct
 func (UnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer) GetTMedicalRecordOutpatientChinesePrescription(context.Context, *GetTMedicalRecordOutpatientChinesePrescriptionRequest) (*TMedicalRecordOutpatientChinesePrescription, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTMedicalRecordOutpatientChinesePrescription not implemented")
 }
-func (UnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer) CreateTMedicalRecordOutpatientChinesePrescription(context.Context, *CreateTMedicalRecordOutpatientChinesePrescriptionRequest) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
+func (UnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer) CreateTMedicalRecordOutpatientChinesePrescription(context.Context, *CreateTMedicalRecordOutpatientChinesePrescriptionListRequest) (*CreateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTMedicalRecordOutpatientChinesePrescription not implemented")
 }
-func (UnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer) UpdateTMedicalRecordOutpatientChinesePrescription(context.Context, *UpdateTMedicalRecordOutpatientChinesePrescriptionRequest) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
+func (UnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer) UpdateTMedicalRecordOutpatientChinesePrescription(context.Context, *UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest) (*UpdateTMedicalRecordOutpatientChinesePrescriptionResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateTMedicalRecordOutpatientChinesePrescription not implemented")
 }
 func (UnimplementedMedicalRecordOutpatientChinesePrescriptionServiceServer) QueryTMedicalRecordOutpatientChinesePrescription(context.Context, *QueryTMedicalRecordOutpatientChinesePrescriptionRequest) (*ListMedicalRecordOutpatientChinesePrescriptionResponse, error) {
@@ -140,7 +140,7 @@ func _MedicalRecordOutpatientChinesePrescriptionService_GetTMedicalRecordOutpati
 }
 
 func _MedicalRecordOutpatientChinesePrescriptionService_CreateTMedicalRecordOutpatientChinesePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateTMedicalRecordOutpatientChinesePrescriptionRequest)
+	in := new(CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -152,13 +152,13 @@ func _MedicalRecordOutpatientChinesePrescriptionService_CreateTMedicalRecordOutp
 		FullMethod: "/data.medical.MedicalRecordOutpatientChinesePrescriptionService/CreateTMedicalRecordOutpatientChinesePrescription",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalRecordOutpatientChinesePrescriptionServiceServer).CreateTMedicalRecordOutpatientChinesePrescription(ctx, req.(*CreateTMedicalRecordOutpatientChinesePrescriptionRequest))
+		return srv.(MedicalRecordOutpatientChinesePrescriptionServiceServer).CreateTMedicalRecordOutpatientChinesePrescription(ctx, req.(*CreateTMedicalRecordOutpatientChinesePrescriptionListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _MedicalRecordOutpatientChinesePrescriptionService_UpdateTMedicalRecordOutpatientChinesePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdateTMedicalRecordOutpatientChinesePrescriptionRequest)
+	in := new(UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -170,7 +170,7 @@ func _MedicalRecordOutpatientChinesePrescriptionService_UpdateTMedicalRecordOutp
 		FullMethod: "/data.medical.MedicalRecordOutpatientChinesePrescriptionService/UpdateTMedicalRecordOutpatientChinesePrescription",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalRecordOutpatientChinesePrescriptionServiceServer).UpdateTMedicalRecordOutpatientChinesePrescription(ctx, req.(*UpdateTMedicalRecordOutpatientChinesePrescriptionRequest))
+		return srv.(MedicalRecordOutpatientChinesePrescriptionServiceServer).UpdateTMedicalRecordOutpatientChinesePrescription(ctx, req.(*UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

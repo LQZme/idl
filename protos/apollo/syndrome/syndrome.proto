@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+package apollo.syndrome;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/syndrome";
+option java_package = "apollo.syndrome";
+option java_outer_classname = "SyndromeOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service SyndromeService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/syndrome"
+    };
+  };
+  // 创建
+  rpc Create(Syndrome) returns(Syndrome) {
+    option (google.api.http) = {
+      post: "/v1/syndrome"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(Syndrome) returns(Syndrome) {
+    option (google.api.http) = {
+      put: "/v1/syndrome"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/syndrome/{id}"
+    };
+  };
+}
+
+// 证候字典表
+message Syndrome {
+  int64 id = 1;
+  string syndrome_id = 7; // 证候ID
+  string code = 2; // 编码
+  string name = 4; // 名称
+  string type_code = 5; // 类型编码
+  string type = 3; // 类型名称
+  string alias = 6; // 别名
+  string create_time = 11; // 创建时间
+  string update_time = 12; // 更新时间
+}
+
+message ListResponse {
+  repeated Syndrome items = 1;
+}
+
+message DeleteRequest {
+  int64 id = 1;
+}

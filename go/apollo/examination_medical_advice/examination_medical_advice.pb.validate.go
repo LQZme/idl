@@ -345,10 +345,6 @@ func (m *ExaminationMedicalAdvice) validate(all bool) error {
 
 	// no validation rules for Unit
 
-	// no validation rules for Price
-
-	// no validation rules for TotalPrice
-
 	// no validation rules for Part
 
 	// no validation rules for DepartmentCode

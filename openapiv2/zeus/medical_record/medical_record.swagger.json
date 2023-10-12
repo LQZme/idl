@@ -305,19 +305,10 @@
           "type": "string",
           "title": "单位"
         },
-        "price": {
-          "type": "string",
-          "format": "int64",
-          "title": "单价（分）"
-        },
-        "total_price": {
-          "type": "string",
-          "format": "int64",
-          "title": "总价（分）"
-        },
         "part": {
           "type": "string",
-          "title": "检查部位"
+          "description": "检查部位",
+          "title": "int64 price = 6; // 单价（分）\n int64 total_price = 7; // 总价（分）"
         },
         "department_code": {
           "type": "string",
@@ -734,6 +725,14 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "接诊医生code"
         }
       },
       "title": "病历"

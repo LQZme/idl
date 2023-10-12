@@ -84,7 +84,7 @@ func local_request_MedicalRecordOutpatientChinesePrescriptionService_GetTMedical
 }
 
 func request_MedicalRecordOutpatientChinesePrescriptionService_CreateTMedicalRecordOutpatientChinesePrescription_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordOutpatientChinesePrescriptionServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateTMedicalRecordOutpatientChinesePrescriptionRequest
+	var protoReq CreateTMedicalRecordOutpatientChinesePrescriptionListRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -101,7 +101,7 @@ func request_MedicalRecordOutpatientChinesePrescriptionService_CreateTMedicalRec
 }
 
 func local_request_MedicalRecordOutpatientChinesePrescriptionService_CreateTMedicalRecordOutpatientChinesePrescription_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordOutpatientChinesePrescriptionServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateTMedicalRecordOutpatientChinesePrescriptionRequest
+	var protoReq CreateTMedicalRecordOutpatientChinesePrescriptionListRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -118,7 +118,7 @@ func local_request_MedicalRecordOutpatientChinesePrescriptionService_CreateTMedi
 }
 
 func request_MedicalRecordOutpatientChinesePrescriptionService_UpdateTMedicalRecordOutpatientChinesePrescription_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordOutpatientChinesePrescriptionServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdateTMedicalRecordOutpatientChinesePrescriptionRequest
+	var protoReq UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -135,7 +135,7 @@ func request_MedicalRecordOutpatientChinesePrescriptionService_UpdateTMedicalRec
 }
 
 func local_request_MedicalRecordOutpatientChinesePrescriptionService_UpdateTMedicalRecordOutpatientChinesePrescription_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordOutpatientChinesePrescriptionServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq UpdateTMedicalRecordOutpatientChinesePrescriptionRequest
+	var protoReq UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
