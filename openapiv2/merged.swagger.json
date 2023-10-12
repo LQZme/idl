@@ -1023,29 +1023,29 @@
 				"operationId": "AssistedConsultationService_MultipleDiagnosticMerging",
 				"parameters": [
 					{
+						"description": "患者ID",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"collectionFormat": "multi",
-						"description": "红外算法证候编码集合",
+						"description": "症候code",
 						"in": "query",
 						"items": {
 							"type": "string"
 						},
-						"name": "infrared_symptom_gb_codes",
+						"name": "symptoms_code",
 						"required": false,
 						"type": "array"
-					},
-					{
-						"description": "问诊算法得分集合\n\nThis is a request variable of the map type. The query format is \"map_name[key]=value\", e.g. If the map name is Age, the key type is string, and the value type is integer, the query parameter is expressed as Age[\"bob\"]=18",
-						"in": "query",
-						"name": "inquiry_scores[string]",
-						"required": false,
-						"type": "number"
-					},
-					{
-						"description": "检查id 用于日志",
-						"in": "query",
-						"name": "check_id",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {

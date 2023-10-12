@@ -31,7 +31,7 @@ type AssistedConsultationServiceClient interface {
 	// 获取证型结果及治疗方案
 	GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 多诊合参接口
-	MultipleDiagnosticMerging(ctx context.Context, in *assisted_consultation.MultipleDiagnosticMergingRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
+	MultipleDiagnosticMerging(ctx context.Context, in *MultipleDiagnosticMergingParam, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 }
 
 type assistedConsultationServiceClient struct {
@@ -69,7 +69,7 @@ func (c *assistedConsultationServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx c
 	return out, nil
 }
 
-func (c *assistedConsultationServiceClient) MultipleDiagnosticMerging(ctx context.Context, in *assisted_consultation.MultipleDiagnosticMergingRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
+func (c *assistedConsultationServiceClient) MultipleDiagnosticMerging(ctx context.Context, in *MultipleDiagnosticMergingParam, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	out := new(assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse)
 	err := c.cc.Invoke(ctx, "/zeus.assisted_consultation.AssistedConsultationService/MultipleDiagnosticMerging", in, out, opts...)
 	if err != nil {
@@ -89,7 +89,7 @@ type AssistedConsultationServiceServer interface {
 	// 获取证型结果及治疗方案
 	GetDiseaseInfoAndTreatmentPlan(context.Context, *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 多诊合参接口
-	MultipleDiagnosticMerging(context.Context, *assisted_consultation.MultipleDiagnosticMergingRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
+	MultipleDiagnosticMerging(context.Context, *MultipleDiagnosticMergingParam) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	mustEmbedUnimplementedAssistedConsultationServiceServer()
 }
 
@@ -106,7 +106,7 @@ func (UnimplementedAssistedConsultationServiceServer) GetConsultationList(contex
 func (UnimplementedAssistedConsultationServiceServer) GetDiseaseInfoAndTreatmentPlan(context.Context, *assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfoAndTreatmentPlan not implemented")
 }
-func (UnimplementedAssistedConsultationServiceServer) MultipleDiagnosticMerging(context.Context, *assisted_consultation.MultipleDiagnosticMergingRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
+func (UnimplementedAssistedConsultationServiceServer) MultipleDiagnosticMerging(context.Context, *MultipleDiagnosticMergingParam) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MultipleDiagnosticMerging not implemented")
 }
 func (UnimplementedAssistedConsultationServiceServer) mustEmbedUnimplementedAssistedConsultationServiceServer() {
@@ -178,7 +178,7 @@ func _AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_Handler(srv int
 }
 
 func _AssistedConsultationService_MultipleDiagnosticMerging_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(assisted_consultation.MultipleDiagnosticMergingRequest)
+	in := new(MultipleDiagnosticMergingParam)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -190,7 +190,7 @@ func _AssistedConsultationService_MultipleDiagnosticMerging_Handler(srv interfac
 		FullMethod: "/zeus.assisted_consultation.AssistedConsultationService/MultipleDiagnosticMerging",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AssistedConsultationServiceServer).MultipleDiagnosticMerging(ctx, req.(*assisted_consultation.MultipleDiagnosticMergingRequest))
+		return srv.(AssistedConsultationServiceServer).MultipleDiagnosticMerging(ctx, req.(*MultipleDiagnosticMergingParam))
 	}
 	return interceptor(ctx, in, info, handler)
 }
