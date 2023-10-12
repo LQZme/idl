@@ -65,7 +65,7 @@ message DeletePrescriptionRequest {
   int64 id = 1; // 处方id
 }
 
-// 鹰眼草药表
+// 鹰眼草药对照表
 message Herb {
   int64 id = 5;
   string center_drug_id = 1; // 算法中台药材id

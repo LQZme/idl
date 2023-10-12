@@ -1,0 +1,62 @@
+syntax = "proto3";
+
+package apollo.medicinal_material;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/medicinal_material";
+option java_package = "apollo.medicinal_material";
+option java_outer_classname = "MedicinalMaterialOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicinalMaterialService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicinal_material"
+    };
+  };
+  // 创建
+  rpc Create(MedicinalMaterial) returns(MedicinalMaterial) {
+    option (google.api.http) = {
+      post: "/v1/medicinal_material"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(MedicinalMaterial) returns(MedicinalMaterial) {
+    option (google.api.http) = {
+      put: "/v1/medicinal_material"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/medicinal_material/{id}"
+    };
+  };
+}
+
+// 药材字典表
+message MedicinalMaterial {
+  int64 id = 1;
+  string medicinal_material_id = 9; // 药材ID
+  string code = 2; // 编码
+  string shorthand_code = 3; // 速记码
+  string name = 4; // 名称
+  int64 type = 5; // 类型
+  string alias = 6; // 别名
+  string specification = 7; // 规格
+  string manufacturer = 8; // 厂商
+  string unit = 10; // 单位
+  string create_time = 11; // 创建时间
+  string update_time = 12; // 更新时间
+}
+
+message ListResponse {
+  repeated MedicinalMaterial items = 1;
+}
+
+message DeleteRequest {
+  int64 id = 1;
+}
