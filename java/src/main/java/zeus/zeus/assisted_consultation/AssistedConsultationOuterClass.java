@@ -98,6 +98,26 @@ public final class AssistedConsultationOuterClass {
      */
     com.google.protobuf.ByteString
         getSymptomsCodeBytes(int index);
+
+    /**
+     * <pre>
+     *门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The outpatientNo.
+     */
+    java.lang.String getOutpatientNo();
+    /**
+     * <pre>
+     *门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The bytes for outpatientNo.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientNoBytes();
   }
   /**
    * Protobuf type {@code zeus.assisted_consultation.MultipleDiagnosticMergingParam}
@@ -116,6 +136,7 @@ public final class AssistedConsultationOuterClass {
       mechanismCode_ = "";
       symptomsCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      outpatientNo_ = "";
     }
 
     @java.lang.Override
@@ -285,6 +306,53 @@ public final class AssistedConsultationOuterClass {
       return symptomsCode_.getByteString(index);
     }
 
+    public static final int OUTPATIENT_NO_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientNo_ = "";
+    /**
+     * <pre>
+     *门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The outpatientNo.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientNo() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The bytes for outpatientNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientNoBytes() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -307,6 +375,9 @@ public final class AssistedConsultationOuterClass {
       }
       for (int i = 0; i < symptomsCode_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, symptomsCode_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, outpatientNo_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -331,6 +402,9 @@ public final class AssistedConsultationOuterClass {
         size += dataSize;
         size += 1 * getSymptomsCodeList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, outpatientNo_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -352,6 +426,8 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getMechanismCode())) return false;
       if (!getSymptomsCodeList()
           .equals(other.getSymptomsCodeList())) return false;
+      if (!getOutpatientNo()
+          .equals(other.getOutpatientNo())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -371,6 +447,8 @@ public final class AssistedConsultationOuterClass {
         hash = (37 * hash) + SYMPTOMS_CODE_FIELD_NUMBER;
         hash = (53 * hash) + getSymptomsCodeList().hashCode();
       }
+      hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNo().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -506,6 +584,7 @@ public final class AssistedConsultationOuterClass {
         mechanismCode_ = "";
         symptomsCode_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        outpatientNo_ = "";
         return this;
       }
 
@@ -548,6 +627,9 @@ public final class AssistedConsultationOuterClass {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           symptomsCode_.makeImmutable();
           result.symptomsCode_ = symptomsCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.outpatientNo_ = outpatientNo_;
         }
       }
 
@@ -615,6 +697,11 @@ public final class AssistedConsultationOuterClass {
           }
           onChanged();
         }
+        if (!other.getOutpatientNo().isEmpty()) {
+          outpatientNo_ = other.outpatientNo_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -657,6 +744,11 @@ public final class AssistedConsultationOuterClass {
                 symptomsCode_.add(s);
                 break;
               } // case 26
+              case 34: {
+                outpatientNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1004,6 +1096,98 @@ public final class AssistedConsultationOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object outpatientNo_ = "";
+      /**
+       * <pre>
+       *门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @return The outpatientNo.
+       */
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @return The bytes for outpatientNo.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @param value The outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientNo() {
+        outpatientNo_ = getDefaultInstance().getOutpatientNo();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @param value The bytes for outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -1087,33 +1271,33 @@ public final class AssistedConsultationOuterClass {
       "tion\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032\027validate/valida" +
       "te.proto\0328apollo/assisted_consultation/a" +
-      "ssisted_consultation.proto\"c\n\036MultipleDi" +
+      "ssisted_consultation.proto\"z\n\036MultipleDi" +
       "agnosticMergingParam\022\022\n\npatient_id\030\001 \001(\t" +
       "\022\026\n\016mechanism_code\030\002 \001(\t\022\025\n\rsymptoms_cod" +
-      "e\030\003 \003(\t2\230\006\n\033AssistedConsultationService\022" +
-      "\206\001\n\016GetDiseaseList\022\026.google.protobuf.Emp" +
-      "ty\0321.apollo.assisted_consultation.Diseas" +
-      "eListResponse\")\202\323\344\223\002#\022!/v1/assisted_cons" +
-      "ultation/disease\022\244\001\n\023GetConsultationList" +
-      "\022%.apollo.assisted_consultation.Disease\032" +
-      "6.apollo.assisted_consultation.Consultat" +
-      "ionListResponse\".\202\323\344\223\002(\022&/v1/assisted_co" +
-      "nsultation/consultation\022\351\001\n\036GetDiseaseIn" +
-      "foAndTreatmentPlan\022C.apollo.assisted_con" +
-      "sultation.GetDiseaseInfoAndTreatmentPlan" +
-      "Request\032D.apollo.assisted_consultation.G" +
-      "etDiseaseInfoAndTreatmentPlanResponse\"<\202" +
-      "\323\344\223\0026\0224/v1/assisted_consultation/disease" +
-      "_and_treatment_plan\022\334\001\n\031MultipleDiagnost" +
-      "icMerging\022:.zeus.assisted_consultation.M" +
-      "ultipleDiagnosticMergingParam\032D.apollo.a" +
-      "ssisted_consultation.GetDiseaseInfoAndTr" +
-      "eatmentPlanResponse\"=\202\323\344\223\0027\"5/v1/assiste" +
-      "d_consultation/multiple_diagnostic_mergi" +
-      "ngBz\n\032zeus.assisted_consultationB\036Assist" +
-      "edConsultationOuterClassZ<gitlab.yzygs.c" +
-      "om/physician/idl/go/zeus/assisted_consul" +
-      "tationb\006proto3"
+      "e\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t2\230\006\n\033Assis" +
+      "tedConsultationService\022\206\001\n\016GetDiseaseLis" +
+      "t\022\026.google.protobuf.Empty\0321.apollo.assis" +
+      "ted_consultation.DiseaseListResponse\")\202\323" +
+      "\344\223\002#\022!/v1/assisted_consultation/disease\022" +
+      "\244\001\n\023GetConsultationList\022%.apollo.assiste" +
+      "d_consultation.Disease\0326.apollo.assisted" +
+      "_consultation.ConsultationListResponse\"." +
+      "\202\323\344\223\002(\022&/v1/assisted_consultation/consul" +
+      "tation\022\351\001\n\036GetDiseaseInfoAndTreatmentPla" +
+      "n\022C.apollo.assisted_consultation.GetDise" +
+      "aseInfoAndTreatmentPlanRequest\032D.apollo." +
+      "assisted_consultation.GetDiseaseInfoAndT" +
+      "reatmentPlanResponse\"<\202\323\344\223\0026\0224/v1/assist" +
+      "ed_consultation/disease_and_treatment_pl" +
+      "an\022\334\001\n\031MultipleDiagnosticMerging\022:.zeus." +
+      "assisted_consultation.MultipleDiagnostic" +
+      "MergingParam\032D.apollo.assisted_consultat" +
+      "ion.GetDiseaseInfoAndTreatmentPlanRespon" +
+      "se\"=\202\323\344\223\0027\"5/v1/assisted_consultation/mu" +
+      "ltiple_diagnostic_mergingBz\n\032zeus.assist" +
+      "ed_consultationB\036AssistedConsultationOut" +
+      "erClassZ<gitlab.yzygs.com/physician/idl/" +
+      "go/zeus/assisted_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1128,7 +1312,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor,
-        new java.lang.String[] { "PatientId", "MechanismCode", "SymptomsCode", });
+        new java.lang.String[] { "PatientId", "MechanismCode", "SymptomsCode", "OutpatientNo", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
