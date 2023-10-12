@@ -65,7 +65,7 @@ message DeletePrescriptionRequest {
   int64 id = 1; // 处方id
 }
 
-// 鹰眼草药表
+// 鹰眼草药对照表
 message Herb {
   int64 id = 5;
   string center_drug_id = 1; // 算法中台药材id
@@ -86,6 +86,7 @@ message Prescription {
   string desc = 8; // 处方说明
   string create_time = 9; // 创建时间
   string update_time = 10; // 更新时间
+  string prescription_no = 11; // 处方编号
 }
 
 // 处方收藏表

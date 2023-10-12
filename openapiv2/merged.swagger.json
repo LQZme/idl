@@ -4933,6 +4933,124 @@
 				]
 			}
 		},
+		"/v1/medicinal_material": {
+			"get": {
+				"operationId": "MedicinalMaterialService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicinal_materialListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"MedicinalMaterialService"
+				]
+			},
+			"post": {
+				"operationId": "MedicinalMaterialService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"MedicinalMaterialService"
+				]
+			},
+			"put": {
+				"operationId": "MedicinalMaterialService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"MedicinalMaterialService"
+				]
+			}
+		},
+		"/v1/medicinal_material/{id}": {
+			"delete": {
+				"operationId": "MedicinalMaterialService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"MedicinalMaterialService"
+				]
+			}
+		},
 		"/v1/medicine_diagnosis": {
 			"get": {
 				"operationId": "MedicineDiagnosisService_List",
@@ -6097,6 +6215,124 @@
 				"summary": "获取所有病症的树行结构",
 				"tags": [
 					"MultipleSymptomsService"
+				]
+			}
+		},
+		"/v1/syndrome": {
+			"get": {
+				"operationId": "SyndromeService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/syndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"SyndromeService"
+				]
+			},
+			"post": {
+				"operationId": "SyndromeService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/syndromeSyndrome"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/syndromeSyndrome"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"SyndromeService"
+				]
+			},
+			"put": {
+				"operationId": "SyndromeService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/syndromeSyndrome"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/syndromeSyndrome"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"SyndromeService"
+				]
+			}
+		},
+		"/v1/syndrome/{id}": {
+			"delete": {
+				"operationId": "SyndromeService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"SyndromeService"
 				]
 			}
 		},
@@ -7662,12 +7898,8 @@
 					"type": "string"
 				},
 				"part": {
-					"title": "检查部位",
-					"type": "string"
-				},
-				"price": {
-					"format": "int64",
-					"title": "单价（分）",
+					"description": "检查部位",
+					"title": "int64 price = 6; // 单价（分）\n int64 total_price = 7; // 总价（分）",
 					"type": "string"
 				},
 				"purpose": {
@@ -7677,11 +7909,6 @@
 				"total": {
 					"format": "int64",
 					"title": "次数",
-					"type": "string"
-				},
-				"total_price": {
-					"format": "int64",
-					"title": "总价（分）",
 					"type": "string"
 				},
 				"unit": {
@@ -18890,6 +19117,73 @@
 			},
 			"type": "object"
 		},
+		"medicinal_materialListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicinal_materialMedicinalMaterial",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicinal_materialMedicinalMaterial": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商",
+					"type": "string"
+				},
+				"medicinal_material_id": {
+					"title": "药材ID",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"shorthand_code": {
+					"title": "速记码",
+					"type": "string"
+				},
+				"specification": {
+					"title": "规格",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "药材字典表",
+			"type": "object"
+		},
 		"medicine_diagnosisListResponse": {
 			"properties": {
 				"items": {
@@ -19776,6 +20070,60 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"syndromeListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/syndromeSyndrome",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"syndromeSyndrome": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"syndrome_id": {
+					"title": "证候ID",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型名称",
+					"type": "string"
+				},
+				"type_code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "证候字典表",
 			"type": "object"
 		},
 		"therapeutic_methodListResponse": {
