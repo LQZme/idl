@@ -456,7 +456,7 @@ func (x *DeletePrescriptionRequest) GetId() int64 {
 	return 0
 }
 
-// 鹰眼草药表
+// 鹰眼草药对照表
 type Herb struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache

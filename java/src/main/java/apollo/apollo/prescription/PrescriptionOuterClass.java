@@ -6599,7 +6599,7 @@ public final class PrescriptionOuterClass {
   }
   /**
    * <pre>
-   * 鹰眼草药表
+   * 鹰眼草药对照表
    * </pre>
    *
    * Protobuf type {@code apollo.prescription.Herb}
@@ -7039,7 +7039,7 @@ public final class PrescriptionOuterClass {
     }
     /**
      * <pre>
-     * 鹰眼草药表
+     * 鹰眼草药对照表
      * </pre>
      *
      * Protobuf type {@code apollo.prescription.Herb}
