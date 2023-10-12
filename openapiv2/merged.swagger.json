@@ -9721,6 +9721,18 @@
 			},
 			"type": "object"
 		},
+		"medicalCreateTMedicalRecordOutpatientChinesePrescriptionListRequest": {
+			"properties": {
+				"createList": {
+					"items": {
+						"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest": {
 			"properties": {
 				"ageMonth": {
@@ -16253,6 +16265,18 @@
 					"format": "int32",
 					"title": "更新结果",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateTMedicalRecordOutpatientChinesePrescriptionListRequest": {
+			"properties": {
+				"updateList": {
+					"items": {
+						"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionRequest",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
