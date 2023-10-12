@@ -5356,6 +5356,7 @@
 					},
 					{
 						"description": "病历id",
+						"format": "int64",
 						"in": "path",
 						"name": "medical_record_id",
 						"required": true,

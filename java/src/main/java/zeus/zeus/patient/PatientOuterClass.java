@@ -5742,20 +5742,10 @@ public final class PatientOuterClass {
      *病历id
      * </pre>
      *
-     * <code>string medical_record_id = 2;</code>
+     * <code>int64 medical_record_id = 2;</code>
      * @return The medicalRecordId.
      */
-    java.lang.String getMedicalRecordId();
-    /**
-     * <pre>
-     *病历id
-     * </pre>
-     *
-     * <code>string medical_record_id = 2;</code>
-     * @return The bytes for medicalRecordId.
-     */
-    com.google.protobuf.ByteString
-        getMedicalRecordIdBytes();
+    long getMedicalRecordId();
   }
   /**
    * Protobuf type {@code zeus.patient.OutpatientMedicalRecordInfoRequest}
@@ -5771,7 +5761,6 @@ public final class PatientOuterClass {
     }
     private OutpatientMedicalRecordInfoRequest() {
       patientId_ = "";
-      medicalRecordId_ = "";
     }
 
     @java.lang.Override
@@ -5842,50 +5831,18 @@ public final class PatientOuterClass {
     }
 
     public static final int MEDICAL_RECORD_ID_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object medicalRecordId_ = "";
+    private long medicalRecordId_ = 0L;
     /**
      * <pre>
      *病历id
      * </pre>
      *
-     * <code>string medical_record_id = 2;</code>
+     * <code>int64 medical_record_id = 2;</code>
      * @return The medicalRecordId.
      */
     @java.lang.Override
-    public java.lang.String getMedicalRecordId() {
-      java.lang.Object ref = medicalRecordId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        medicalRecordId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *病历id
-     * </pre>
-     *
-     * <code>string medical_record_id = 2;</code>
-     * @return The bytes for medicalRecordId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMedicalRecordIdBytes() {
-      java.lang.Object ref = medicalRecordId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        medicalRecordId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getMedicalRecordId() {
+      return medicalRecordId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -5905,8 +5862,8 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalRecordId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, medicalRecordId_);
+      if (medicalRecordId_ != 0L) {
+        output.writeInt64(2, medicalRecordId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5920,8 +5877,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalRecordId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, medicalRecordId_);
+      if (medicalRecordId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, medicalRecordId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5940,8 +5898,8 @@ public final class PatientOuterClass {
 
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
-      if (!getMedicalRecordId()
-          .equals(other.getMedicalRecordId())) return false;
+      if (getMedicalRecordId()
+          != other.getMedicalRecordId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5956,7 +5914,8 @@ public final class PatientOuterClass {
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMedicalRecordId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMedicalRecordId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6089,7 +6048,7 @@ public final class PatientOuterClass {
         super.clear();
         bitField0_ = 0;
         patientId_ = "";
-        medicalRecordId_ = "";
+        medicalRecordId_ = 0L;
         return this;
       }
 
@@ -6180,10 +6139,8 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getMedicalRecordId().isEmpty()) {
-          medicalRecordId_ = other.medicalRecordId_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getMedicalRecordId() != 0L) {
+          setMedicalRecordId(other.getMedicalRecordId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -6216,11 +6173,11 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                medicalRecordId_ = input.readStringRequireUtf8();
+              case 16: {
+                medicalRecordId_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6330,60 +6287,30 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private java.lang.Object medicalRecordId_ = "";
+      private long medicalRecordId_ ;
       /**
        * <pre>
        *病历id
        * </pre>
        *
-       * <code>string medical_record_id = 2;</code>
+       * <code>int64 medical_record_id = 2;</code>
        * @return The medicalRecordId.
        */
-      public java.lang.String getMedicalRecordId() {
-        java.lang.Object ref = medicalRecordId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          medicalRecordId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getMedicalRecordId() {
+        return medicalRecordId_;
       }
       /**
        * <pre>
        *病历id
        * </pre>
        *
-       * <code>string medical_record_id = 2;</code>
-       * @return The bytes for medicalRecordId.
-       */
-      public com.google.protobuf.ByteString
-          getMedicalRecordIdBytes() {
-        java.lang.Object ref = medicalRecordId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          medicalRecordId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *病历id
-       * </pre>
-       *
-       * <code>string medical_record_id = 2;</code>
+       * <code>int64 medical_record_id = 2;</code>
        * @param value The medicalRecordId to set.
        * @return This builder for chaining.
        */
-      public Builder setMedicalRecordId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMedicalRecordId(long value) {
+
         medicalRecordId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
@@ -6394,30 +6321,12 @@ public final class PatientOuterClass {
        *病历id
        * </pre>
        *
-       * <code>string medical_record_id = 2;</code>
+       * <code>int64 medical_record_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMedicalRecordId() {
-        medicalRecordId_ = getDefaultInstance().getMedicalRecordId();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *病历id
-       * </pre>
-       *
-       * <code>string medical_record_id = 2;</code>
-       * @param value The bytes for medicalRecordId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMedicalRecordIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        medicalRecordId_ = value;
-        bitField0_ |= 0x00000002;
+        medicalRecordId_ = 0L;
         onChanged();
         return this;
       }
@@ -17844,7 +17753,7 @@ public final class PatientOuterClass {
       "\0132%.zeus.patient.OutpatientMedicalRecord" +
       "\022\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMedicalReco" +
       "rdInfoRequest\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021med" +
-      "ical_record_id\030\002 \001(\t\"\212\006\n\027OutpatientMedic" +
+      "ical_record_id\030\002 \001(\003\"\212\006\n\027OutpatientMedic" +
       "alRecord\022\031\n\021medical_record_id\030\001 \001(\t\022\022\n\np" +
       "atient_id\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014" +
       "\n\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020" +
