@@ -734,6 +734,14 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "接诊医生code"
         }
       },
       "title": "病历"

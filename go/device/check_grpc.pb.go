@@ -36,6 +36,8 @@ type CheckServiceClient interface {
 	GetDeviceCheckAlias(ctx context.Context, in *DeviceSnRequest, opts ...grpc.CallOption) (*CheckAliasVoResponse, error)
 	// 根据检查id修改检查状态
 	UpdateStatusByCheckId(ctx context.Context, in *CheckIdStatusRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error)
+	// 根据条件查询最近一次检查的接口
+	GetLastCheck(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 }
 
 type checkServiceClient struct {
@@ -109,6 +111,15 @@ func (c *checkServiceClient) UpdateStatusByCheckId(ctx context.Context, in *Chec
 	return out, nil
 }
 
+func (c *checkServiceClient) GetLastCheck(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error) {
+	out := new(CheckRecordVo)
+	err := c.cc.Invoke(ctx, "/device.CheckService/GetLastCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // CheckServiceServer is the server API for CheckService service.
 // All implementations must embed UnimplementedCheckServiceServer
 // for forward compatibility
@@ -127,6 +138,8 @@ type CheckServiceServer interface {
 	GetDeviceCheckAlias(context.Context, *DeviceSnRequest) (*CheckAliasVoResponse, error)
 	// 根据检查id修改检查状态
 	UpdateStatusByCheckId(context.Context, *CheckIdStatusRequest) (*CheckIdStatusResponse, error)
+	// 根据条件查询最近一次检查的接口
+	GetLastCheck(context.Context, *CheckLastRequest) (*CheckRecordVo, error)
 	mustEmbedUnimplementedCheckServiceServer()
 }
 
@@ -154,6 +167,9 @@ func (UnimplementedCheckServiceServer) GetDeviceCheckAlias(context.Context, *Dev
 }
 func (UnimplementedCheckServiceServer) UpdateStatusByCheckId(context.Context, *CheckIdStatusRequest) (*CheckIdStatusResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatusByCheckId not implemented")
+}
+func (UnimplementedCheckServiceServer) GetLastCheck(context.Context, *CheckLastRequest) (*CheckRecordVo, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetLastCheck not implemented")
 }
 func (UnimplementedCheckServiceServer) mustEmbedUnimplementedCheckServiceServer() {}
 
@@ -294,6 +310,24 @@ func _CheckService_UpdateStatusByCheckId_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _CheckService_GetLastCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckLastRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).GetLastCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/GetLastCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).GetLastCheck(ctx, req.(*CheckLastRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // CheckService_ServiceDesc is the grpc.ServiceDesc for CheckService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -328,6 +362,10 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdateStatusByCheckId",
 			Handler:    _CheckService_UpdateStatusByCheckId_Handler,
+		},
+		{
+			MethodName: "GetLastCheck",
+			Handler:    _CheckService_GetLastCheck_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

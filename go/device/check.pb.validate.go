@@ -1881,6 +1881,118 @@ var _ interface {
 	ErrorName() string
 } = CheckIdStatusRequestValidationError{}
 
+// Validate checks the field values on CheckLastRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *CheckLastRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckLastRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckLastRequestMultiError, or nil if none found.
+func (m *CheckLastRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckLastRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.PatientId != nil {
+		// no validation rules for PatientId
+	}
+
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
+
+	if m.VisitNo != nil {
+		// no validation rules for VisitNo
+	}
+
+	if len(errors) > 0 {
+		return CheckLastRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckLastRequestMultiError is an error wrapping multiple validation errors
+// returned by CheckLastRequest.ValidateAll() if the designated constraints
+// aren't met.
+type CheckLastRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckLastRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckLastRequestMultiError) AllErrors() []error { return m }
+
+// CheckLastRequestValidationError is the validation error returned by
+// CheckLastRequest.Validate if the designated constraints aren't met.
+type CheckLastRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckLastRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckLastRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckLastRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckLastRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckLastRequestValidationError) ErrorName() string { return "CheckLastRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CheckLastRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckLastRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckLastRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckLastRequestValidationError{}
+
 // Validate checks the field values on CheckIdStatusResponse with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

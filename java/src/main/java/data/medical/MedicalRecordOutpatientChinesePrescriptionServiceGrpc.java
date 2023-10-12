@@ -49,27 +49,27 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
     return getGetTMedicalRecordOutpatientChinesePrescriptionMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest,
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest,
       data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse> getCreateTMedicalRecordOutpatientChinesePrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateTMedicalRecordOutpatientChinesePrescription",
-      requestType = data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.class,
+      requestType = data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.class,
       responseType = data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest,
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest,
       data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse> getCreateTMedicalRecordOutpatientChinesePrescriptionMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse> getCreateTMedicalRecordOutpatientChinesePrescriptionMethod;
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse> getCreateTMedicalRecordOutpatientChinesePrescriptionMethod;
     if ((getCreateTMedicalRecordOutpatientChinesePrescriptionMethod = MedicalRecordOutpatientChinesePrescriptionServiceGrpc.getCreateTMedicalRecordOutpatientChinesePrescriptionMethod) == null) {
       synchronized (MedicalRecordOutpatientChinesePrescriptionServiceGrpc.class) {
         if ((getCreateTMedicalRecordOutpatientChinesePrescriptionMethod = MedicalRecordOutpatientChinesePrescriptionServiceGrpc.getCreateTMedicalRecordOutpatientChinesePrescriptionMethod) == null) {
           MedicalRecordOutpatientChinesePrescriptionServiceGrpc.getCreateTMedicalRecordOutpatientChinesePrescriptionMethod = getCreateTMedicalRecordOutpatientChinesePrescriptionMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateTMedicalRecordOutpatientChinesePrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance()))
+                  data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordOutpatientChinesePrescriptionServiceMethodDescriptorSupplier("CreateTMedicalRecordOutpatientChinesePrescription"))
@@ -80,27 +80,27 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
     return getCreateTMedicalRecordOutpatientChinesePrescriptionMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest,
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest,
       data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse> getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UpdateTMedicalRecordOutpatientChinesePrescription",
-      requestType = data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.class,
+      requestType = data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.class,
       responseType = data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest,
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest,
       data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse> getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse> getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod;
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse> getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod;
     if ((getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod = MedicalRecordOutpatientChinesePrescriptionServiceGrpc.getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod) == null) {
       synchronized (MedicalRecordOutpatientChinesePrescriptionServiceGrpc.class) {
         if ((getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod = MedicalRecordOutpatientChinesePrescriptionServiceGrpc.getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod) == null) {
           MedicalRecordOutpatientChinesePrescriptionServiceGrpc.getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod = getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateTMedicalRecordOutpatientChinesePrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance()))
+                  data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordOutpatientChinesePrescriptionServiceMethodDescriptorSupplier("UpdateTMedicalRecordOutpatientChinesePrescription"))
@@ -208,7 +208,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      *添加中处方数据
      * </pre>
      */
-    public void createTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest request,
+    public void createTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateTMedicalRecordOutpatientChinesePrescriptionMethod(), responseObserver);
     }
@@ -218,7 +218,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      *更新中处方数据
      * </pre>
      */
-    public void updateTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest request,
+    public void updateTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod(), responseObserver);
     }
@@ -246,14 +246,14 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
             getCreateTMedicalRecordOutpatientChinesePrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest,
+                data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest,
                 data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse>(
                   this, METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT_CHINESE_PRESCRIPTION)))
           .addMethod(
             getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest,
+                data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest,
                 data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse>(
                   this, METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT_CHINESE_PRESCRIPTION)))
           .addMethod(
@@ -300,7 +300,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      *添加中处方数据
      * </pre>
      */
-    public void createTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest request,
+    public void createTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateTMedicalRecordOutpatientChinesePrescriptionMethod(), getCallOptions()), request, responseObserver);
@@ -311,7 +311,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      *更新中处方数据
      * </pre>
      */
-    public void updateTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest request,
+    public void updateTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod(), getCallOptions()), request, responseObserver);
@@ -361,7 +361,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      *添加中处方数据
      * </pre>
      */
-    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse createTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest request) {
+    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse createTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateTMedicalRecordOutpatientChinesePrescriptionMethod(), getCallOptions(), request);
     }
@@ -371,7 +371,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      *更新中处方数据
      * </pre>
      */
-    public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse updateTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest request) {
+    public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse updateTMedicalRecordOutpatientChinesePrescription(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod(), getCallOptions(), request);
     }
@@ -421,7 +421,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse> createTMedicalRecordOutpatientChinesePrescription(
-        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest request) {
+        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateTMedicalRecordOutpatientChinesePrescriptionMethod(), getCallOptions()), request);
     }
@@ -432,7 +432,7 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse> updateTMedicalRecordOutpatientChinesePrescription(
-        data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest request) {
+        data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateTMedicalRecordOutpatientChinesePrescriptionMethod(), getCallOptions()), request);
     }
@@ -476,11 +476,11 @@ public final class MedicalRecordOutpatientChinesePrescriptionServiceGrpc {
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescription>) responseObserver);
           break;
         case METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT_CHINESE_PRESCRIPTION:
-          serviceImpl.createTMedicalRecordOutpatientChinesePrescription((data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest) request,
+          serviceImpl.createTMedicalRecordOutpatientChinesePrescription((data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse>) responseObserver);
           break;
         case METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT_CHINESE_PRESCRIPTION:
-          serviceImpl.updateTMedicalRecordOutpatientChinesePrescription((data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest) request,
+          serviceImpl.updateTMedicalRecordOutpatientChinesePrescription((data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionResponse>) responseObserver);
           break;
         case METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT_CHINESE_PRESCRIPTION:

@@ -16,14 +16,14 @@ service MedicalRecordOutpatientChinesePrescriptionService {
     };
   };
   //添加中处方数据
-  rpc CreateTMedicalRecordOutpatientChinesePrescription(CreateTMedicalRecordOutpatientChinesePrescriptionRequest) returns (CreateTMedicalRecordOutpatientChinesePrescriptionResponse) {
+  rpc CreateTMedicalRecordOutpatientChinesePrescription(CreateTMedicalRecordOutpatientChinesePrescriptionListRequest) returns (CreateTMedicalRecordOutpatientChinesePrescriptionResponse) {
     option (google.api.http) = {
       post: "/v1/medical/record/out_patient/chinese/info"
       body: "*"
     };
   };
   //更新中处方数据
-  rpc UpdateTMedicalRecordOutpatientChinesePrescription(UpdateTMedicalRecordOutpatientChinesePrescriptionRequest) returns (UpdateTMedicalRecordOutpatientChinesePrescriptionResponse) {
+  rpc UpdateTMedicalRecordOutpatientChinesePrescription(UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest) returns (UpdateTMedicalRecordOutpatientChinesePrescriptionResponse) {
     option (google.api.http) = {
       put: "/v1/medical/record/out_patient/chinese/info"
       body: "*"
@@ -131,6 +131,11 @@ message GetTMedicalRecordOutpatientChinesePrescriptionRequest {
   int64 id = 1;
 }
 
+message CreateTMedicalRecordOutpatientChinesePrescriptionListRequest {
+
+  repeated CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1 ;
+}
+
 message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
 
   //医疗机构组织机构代码WS218-2002
@@ -216,6 +221,11 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionResponse {
   int32 result = 1;
 }
 
+message UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest {
+
+  repeated UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1 ;
+
+}
 
 message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //主键id

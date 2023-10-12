@@ -8101,6 +8101,788 @@ public final class MedicalRecordOutpatientChinesePrescription {
 
   }
 
+  public interface CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> 
+        getCreateListList();
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest getCreateList(int index);
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    int getCreateListCount();
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+        getCreateListOrBuilderList();
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getCreateListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest}
+   */
+  public static final class CreateTMedicalRecordOutpatientChinesePrescriptionListRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+      CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.newBuilder() to construct.
+    private CreateTMedicalRecordOutpatientChinesePrescriptionListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreateTMedicalRecordOutpatientChinesePrescriptionListRequest() {
+      createList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreateTMedicalRecordOutpatientChinesePrescriptionListRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.class, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder.class);
+    }
+
+    public static final int CREATELIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> createList_;
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> getCreateListList() {
+      return createList_;
+    }
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+        getCreateListOrBuilderList() {
+      return createList_;
+    }
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    @java.lang.Override
+    public int getCreateListCount() {
+      return createList_.size();
+    }
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest getCreateList(int index) {
+      return createList_.get(index);
+    }
+    /**
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getCreateListOrBuilder(
+        int index) {
+      return createList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < createList_.size(); i++) {
+        output.writeMessage(1, createList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < createList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, createList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest other = (data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest) obj;
+
+      if (!getCreateListList()
+          .equals(other.getCreateListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getCreateListCount() > 0) {
+        hash = (37 * hash) + CREATELIST_FIELD_NUMBER;
+        hash = (53 * hash) + getCreateListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.class, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (createListBuilder_ == null) {
+          createList_ = java.util.Collections.emptyList();
+        } else {
+          createList_ = null;
+          createListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest getDefaultInstanceForType() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest build() {
+        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest buildPartial() {
+        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest result = new data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest result) {
+        if (createListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            createList_ = java.util.Collections.unmodifiableList(createList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.createList_ = createList_;
+        } else {
+          result.createList_ = createListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest) {
+          return mergeFrom((data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest other) {
+        if (other == data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance()) return this;
+        if (createListBuilder_ == null) {
+          if (!other.createList_.isEmpty()) {
+            if (createList_.isEmpty()) {
+              createList_ = other.createList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureCreateListIsMutable();
+              createList_.addAll(other.createList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.createList_.isEmpty()) {
+            if (createListBuilder_.isEmpty()) {
+              createListBuilder_.dispose();
+              createListBuilder_ = null;
+              createList_ = other.createList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              createListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCreateListFieldBuilder() : null;
+            } else {
+              createListBuilder_.addAllMessages(other.createList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest m =
+                    input.readMessage(
+                        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.parser(),
+                        extensionRegistry);
+                if (createListBuilder_ == null) {
+                  ensureCreateListIsMutable();
+                  createList_.add(m);
+                } else {
+                  createListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> createList_ =
+        java.util.Collections.emptyList();
+      private void ensureCreateListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          createList_ = new java.util.ArrayList<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest>(createList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> createListBuilder_;
+
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> getCreateListList() {
+        if (createListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(createList_);
+        } else {
+          return createListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public int getCreateListCount() {
+        if (createListBuilder_ == null) {
+          return createList_.size();
+        } else {
+          return createListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest getCreateList(int index) {
+        if (createListBuilder_ == null) {
+          return createList_.get(index);
+        } else {
+          return createListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder setCreateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
+        if (createListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCreateListIsMutable();
+          createList_.set(index, value);
+          onChanged();
+        } else {
+          createListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder setCreateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
+        if (createListBuilder_ == null) {
+          ensureCreateListIsMutable();
+          createList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          createListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder addCreateList(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
+        if (createListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCreateListIsMutable();
+          createList_.add(value);
+          onChanged();
+        } else {
+          createListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder addCreateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
+        if (createListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCreateListIsMutable();
+          createList_.add(index, value);
+          onChanged();
+        } else {
+          createListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder addCreateList(
+          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
+        if (createListBuilder_ == null) {
+          ensureCreateListIsMutable();
+          createList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          createListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder addCreateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
+        if (createListBuilder_ == null) {
+          ensureCreateListIsMutable();
+          createList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          createListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder addAllCreateList(
+          java.lang.Iterable<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> values) {
+        if (createListBuilder_ == null) {
+          ensureCreateListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, createList_);
+          onChanged();
+        } else {
+          createListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder clearCreateList() {
+        if (createListBuilder_ == null) {
+          createList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          createListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public Builder removeCreateList(int index) {
+        if (createListBuilder_ == null) {
+          ensureCreateListIsMutable();
+          createList_.remove(index);
+          onChanged();
+        } else {
+          createListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder getCreateListBuilder(
+          int index) {
+        return getCreateListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getCreateListOrBuilder(
+          int index) {
+        if (createListBuilder_ == null) {
+          return createList_.get(index);  } else {
+          return createListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+           getCreateListOrBuilderList() {
+        if (createListBuilder_ != null) {
+          return createListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(createList_);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder addCreateListBuilder() {
+        return getCreateListFieldBuilder().addBuilder(
+            data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder addCreateListBuilder(
+          int index) {
+        return getCreateListFieldBuilder().addBuilder(
+            index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest createList = 1;</code>
+       */
+      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder> 
+           getCreateListBuilderList() {
+        return getCreateListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+          getCreateListFieldBuilder() {
+        if (createListBuilder_ == null) {
+          createListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder>(
+                  createList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          createList_ = null;
+        }
+        return createListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+    private static final data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest();
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreateTMedicalRecordOutpatientChinesePrescriptionListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CreateTMedicalRecordOutpatientChinesePrescriptionListRequest>() {
+      @java.lang.Override
+      public CreateTMedicalRecordOutpatientChinesePrescriptionListRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -15721,6 +16503,788 @@ public final class MedicalRecordOutpatientChinesePrescription {
 
     @java.lang.Override
     public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface UpdateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest> 
+        getUpdateListList();
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest getUpdateList(int index);
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    int getUpdateListCount();
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+        getUpdateListOrBuilderList();
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getUpdateListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest}
+   */
+  public static final class UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+      UpdateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.newBuilder() to construct.
+    private UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest() {
+      updateList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.class, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder.class);
+    }
+
+    public static final int UPDATELIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest> updateList_;
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest> getUpdateListList() {
+      return updateList_;
+    }
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+        getUpdateListOrBuilderList() {
+      return updateList_;
+    }
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    @java.lang.Override
+    public int getUpdateListCount() {
+      return updateList_.size();
+    }
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest getUpdateList(int index) {
+      return updateList_.get(index);
+    }
+    /**
+     * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getUpdateListOrBuilder(
+        int index) {
+      return updateList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < updateList_.size(); i++) {
+        output.writeMessage(1, updateList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < updateList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, updateList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest other = (data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest) obj;
+
+      if (!getUpdateListList()
+          .equals(other.getUpdateListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getUpdateListCount() > 0) {
+        hash = (37 * hash) + UPDATELIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUpdateListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+        data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.class, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (updateListBuilder_ == null) {
+          updateList_ = java.util.Collections.emptyList();
+        } else {
+          updateList_ = null;
+          updateListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest getDefaultInstanceForType() {
+        return data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest build() {
+        data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest buildPartial() {
+        data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest result = new data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest result) {
+        if (updateListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            updateList_ = java.util.Collections.unmodifiableList(updateList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.updateList_ = updateList_;
+        } else {
+          result.updateList_ = updateListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest) {
+          return mergeFrom((data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest other) {
+        if (other == data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance()) return this;
+        if (updateListBuilder_ == null) {
+          if (!other.updateList_.isEmpty()) {
+            if (updateList_.isEmpty()) {
+              updateList_ = other.updateList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureUpdateListIsMutable();
+              updateList_.addAll(other.updateList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.updateList_.isEmpty()) {
+            if (updateListBuilder_.isEmpty()) {
+              updateListBuilder_.dispose();
+              updateListBuilder_ = null;
+              updateList_ = other.updateList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              updateListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getUpdateListFieldBuilder() : null;
+            } else {
+              updateListBuilder_.addAllMessages(other.updateList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest m =
+                    input.readMessage(
+                        data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.parser(),
+                        extensionRegistry);
+                if (updateListBuilder_ == null) {
+                  ensureUpdateListIsMutable();
+                  updateList_.add(m);
+                } else {
+                  updateListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest> updateList_ =
+        java.util.Collections.emptyList();
+      private void ensureUpdateListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          updateList_ = new java.util.ArrayList<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest>(updateList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> updateListBuilder_;
+
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest> getUpdateListList() {
+        if (updateListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(updateList_);
+        } else {
+          return updateListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public int getUpdateListCount() {
+        if (updateListBuilder_ == null) {
+          return updateList_.size();
+        } else {
+          return updateListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest getUpdateList(int index) {
+        if (updateListBuilder_ == null) {
+          return updateList_.get(index);
+        } else {
+          return updateListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder setUpdateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
+        if (updateListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureUpdateListIsMutable();
+          updateList_.set(index, value);
+          onChanged();
+        } else {
+          updateListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder setUpdateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
+        if (updateListBuilder_ == null) {
+          ensureUpdateListIsMutable();
+          updateList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          updateListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder addUpdateList(data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
+        if (updateListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureUpdateListIsMutable();
+          updateList_.add(value);
+          onChanged();
+        } else {
+          updateListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder addUpdateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
+        if (updateListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureUpdateListIsMutable();
+          updateList_.add(index, value);
+          onChanged();
+        } else {
+          updateListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder addUpdateList(
+          data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
+        if (updateListBuilder_ == null) {
+          ensureUpdateListIsMutable();
+          updateList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          updateListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder addUpdateList(
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
+        if (updateListBuilder_ == null) {
+          ensureUpdateListIsMutable();
+          updateList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          updateListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder addAllUpdateList(
+          java.lang.Iterable<? extends data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest> values) {
+        if (updateListBuilder_ == null) {
+          ensureUpdateListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, updateList_);
+          onChanged();
+        } else {
+          updateListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder clearUpdateList() {
+        if (updateListBuilder_ == null) {
+          updateList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          updateListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public Builder removeUpdateList(int index) {
+        if (updateListBuilder_ == null) {
+          ensureUpdateListIsMutable();
+          updateList_.remove(index);
+          onChanged();
+        } else {
+          updateListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder getUpdateListBuilder(
+          int index) {
+        return getUpdateListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getUpdateListOrBuilder(
+          int index) {
+        if (updateListBuilder_ == null) {
+          return updateList_.get(index);  } else {
+          return updateListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+           getUpdateListOrBuilderList() {
+        if (updateListBuilder_ != null) {
+          return updateListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(updateList_);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder addUpdateListBuilder() {
+        return getUpdateListFieldBuilder().addBuilder(
+            data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder addUpdateListBuilder(
+          int index) {
+        return getUpdateListFieldBuilder().addBuilder(
+            index, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest updateList = 1;</code>
+       */
+      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder> 
+           getUpdateListBuilderList() {
+        return getUpdateListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
+          getUpdateListFieldBuilder() {
+        if (updateListBuilder_ == null) {
+          updateListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder>(
+                  updateList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          updateList_ = null;
+        }
+        return updateListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest)
+    private static final data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest();
+    }
+
+    public static data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest>() {
+      @java.lang.Override
+      public UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatientChinesePrescription.UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -25839,6 +27403,11 @@ public final class MedicalRecordOutpatientChinesePrescription {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -25848,6 +27417,11 @@ public final class MedicalRecordOutpatientChinesePrescription {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor;
   private static final 
@@ -25908,102 +27482,110 @@ public final class MedicalRecordOutpatientChinesePrescription {
       "ecoctionPrescription\030& \001(\t\022\022\n\ncreateTime" +
       "\030\' \001(\t\022\022\n\nupdateTime\030( \001(\t\022\024\n\014outpatient" +
       "No\030) \001(\t\"C\n5GetTMedicalRecordOutpatientC" +
-      "hinesePrescriptionRequest\022\n\n\002id\030\001 \001(\003\"\252\010" +
-      "\n8CreateTMedicalRecordOutpatientChineseP" +
-      "rescriptionRequest\022\037\n\027medicalOrganizatio" +
-      "nCode\030\001 \001(\t\022\030\n\020outpatientNumber\030\002 \001(\t\022\032\n" +
-      "\022prescriptionNumber\030\003 \001(\t\022\030\n\020prescriptio" +
-      "nType\030\004 \001(\t\022\036\n\026prescriptionCreateDate\030\005 " +
-      "\001(\t\022\030\n\020prescriptionDays\030\006 \001(\005\022\"\n\032prescri" +
-      "ptionDepartmentName\030\007 \001(\t\022 \n\030prescriptio" +
-      "nDepartmentId\030\010 \001(\005\022\023\n\013patientName\030\t \001(\t" +
-      "\022\021\n\tpatientId\030\n \001(\t\022\013\n\003sex\030\013 \001(\t\022\017\n\007ageY" +
-      "ear\030\014 \001(\t\022\020\n\010ageMonth\030\r \001(\t\022\034\n\024westernDi" +
-      "seaseCoding\030\016 \001(\t\022\026\n\016tmcDiseaseCode\030\017 \001(" +
-      "\t\022\027\n\017tmcSymptomsCode\030\020 \001(\t\022\020\n\010drugName\030\021" +
-      " \001(\t\022\020\n\010drugUnit\030\022 \001(\t\022\026\n\016drugDosageCode" +
-      "\030\023 \001(\t\022\027\n\017drugDosageCount\030\024 \001(\t\022\026\n\016drugD" +
-      "osageUnit\030\025 \001(\t\022\037\n\027drugDosageFrequencyCo" +
-      "de\030\026 \001(\t\022\027\n\017drugChannelCode\030\027 \001(\t\022\027\n\017dru" +
-      "gDosageTotal\030\030 \001(\t\022\035\n\025prescriptionDrugsC" +
-      "ode\030\031 \001(\t\022\031\n\021tmcDecoctionCount\030\032 \001(\t\022\032\n\022" +
-      "tmcDecoctionMethod\030\033 \001(\t\022\024\n\014tmcUseMethod" +
-      "\030\034 \001(\t\022\016\n\006method\030\035 \001(\t\022\037\n\027prescriptionDr" +
-      "ugsDoctor\030\036 \001(\t\022!\n\031prescriptionExamineDo" +
-      "ctor\030\037 \001(\t\022!\n\031prescriptionFormulaDoctor\030" +
-      "  \001(\t\022\037\n\027prescriptionCheckDoctor\030! \001(\t\022\037" +
-      "\n\027prescriptionGrantDoctor\030\" \001(\t\022\030\n\020presc" +
-      "riptionNote\030# \001(\t\022\037\n\027prescriptionDrugsAm" +
-      "ount\030$ \001(\001\022 \n\030tmcDecoctionPrescription\030%" +
-      " \001(\t\022\024\n\014outpatientNo\030& \001(\t\"K\n9CreateTMed" +
-      "icalRecordOutpatientChinesePrescriptionR" +
-      "esponse\022\016\n\006result\030\001 \001(\005\"\266\010\n8UpdateTMedic" +
-      "alRecordOutpatientChinesePrescriptionReq" +
-      "uest\022\n\n\002id\030\001 \001(\003\022\037\n\027medicalOrganizationC" +
-      "ode\030\002 \001(\t\022\030\n\020outpatientNumber\030\003 \001(\t\022\032\n\022p" +
-      "rescriptionNumber\030\004 \001(\t\022\030\n\020prescriptionT" +
-      "ype\030\005 \001(\t\022\036\n\026prescriptionCreateDate\030\006 \001(" +
-      "\t\022\030\n\020prescriptionDays\030\007 \001(\005\022\"\n\032prescript" +
-      "ionDepartmentName\030\010 \001(\t\022 \n\030prescriptionD" +
-      "epartmentId\030\t \001(\005\022\023\n\013patientName\030\n \001(\t\022\021" +
-      "\n\tpatientId\030\013 \001(\t\022\013\n\003sex\030\014 \001(\t\022\017\n\007ageYea" +
-      "r\030\r \001(\t\022\020\n\010ageMonth\030\016 \001(\t\022\034\n\024westernDise" +
-      "aseCoding\030\017 \001(\t\022\026\n\016tmcDiseaseCode\030\020 \001(\t\022" +
-      "\027\n\017tmcSymptomsCode\030\021 \001(\t\022\020\n\010drugName\030\022 \001" +
-      "(\t\022\020\n\010drugUnit\030\023 \001(\t\022\026\n\016drugDosageCode\030\024" +
-      " \001(\t\022\027\n\017drugDosageCount\030\025 \001(\t\022\026\n\016drugDos" +
-      "ageUnit\030\026 \001(\t\022\037\n\027drugDosageFrequencyCode" +
-      "\030\027 \001(\t\022\027\n\017drugChannelCode\030\030 \001(\t\022\027\n\017drugD" +
-      "osageTotal\030\031 \001(\t\022\035\n\025prescriptionDrugsCod" +
-      "e\030\032 \001(\t\022\031\n\021tmcDecoctionCount\030\033 \001(\t\022\032\n\022tm" +
-      "cDecoctionMethod\030\034 \001(\t\022\024\n\014tmcUseMethod\030\035" +
-      " \001(\t\022\016\n\006method\030\036 \001(\t\022\037\n\027prescriptionDrug" +
-      "sDoctor\030\037 \001(\t\022!\n\031prescriptionExamineDoct" +
-      "or\030  \001(\t\022!\n\031prescriptionFormulaDoctor\030! " +
-      "\001(\t\022\037\n\027prescriptionCheckDoctor\030\" \001(\t\022\037\n\027" +
-      "prescriptionGrantDoctor\030# \001(\t\022\030\n\020prescri" +
-      "ptionNote\030$ \001(\t\022\037\n\027prescriptionDrugsAmou" +
-      "nt\030% \001(\001\022 \n\030tmcDecoctionPrescription\030& \001" +
-      "(\t\022\024\n\014outpatientNo\030\' \001(\t\"K\n9UpdateTMedic" +
-      "alRecordOutpatientChinesePrescriptionRes" +
-      "ponse\022\016\n\006result\030\001 \001(\005\"\265\001\n7QueryTMedicalR" +
+      "hinesePrescriptionRequest\022\n\n\002id\030\001 \001(\003\"\232\001" +
+      "\n<CreateTMedicalRecordOutpatientChineseP" +
+      "rescriptionListRequest\022Z\n\ncreateList\030\001 \003" +
+      "(\0132F.data.medical.CreateTMedicalRecordOu" +
+      "tpatientChinesePrescriptionRequest\"\252\010\n8C" +
+      "reateTMedicalRecordOutpatientChinesePres" +
+      "criptionRequest\022\037\n\027medicalOrganizationCo" +
+      "de\030\001 \001(\t\022\030\n\020outpatientNumber\030\002 \001(\t\022\032\n\022pr" +
+      "escriptionNumber\030\003 \001(\t\022\030\n\020prescriptionTy" +
+      "pe\030\004 \001(\t\022\036\n\026prescriptionCreateDate\030\005 \001(\t" +
+      "\022\030\n\020prescriptionDays\030\006 \001(\005\022\"\n\032prescripti" +
+      "onDepartmentName\030\007 \001(\t\022 \n\030prescriptionDe" +
+      "partmentId\030\010 \001(\005\022\023\n\013patientName\030\t \001(\t\022\021\n" +
+      "\tpatientId\030\n \001(\t\022\013\n\003sex\030\013 \001(\t\022\017\n\007ageYear" +
+      "\030\014 \001(\t\022\020\n\010ageMonth\030\r \001(\t\022\034\n\024westernDisea" +
+      "seCoding\030\016 \001(\t\022\026\n\016tmcDiseaseCode\030\017 \001(\t\022\027" +
+      "\n\017tmcSymptomsCode\030\020 \001(\t\022\020\n\010drugName\030\021 \001(" +
+      "\t\022\020\n\010drugUnit\030\022 \001(\t\022\026\n\016drugDosageCode\030\023 " +
+      "\001(\t\022\027\n\017drugDosageCount\030\024 \001(\t\022\026\n\016drugDosa" +
+      "geUnit\030\025 \001(\t\022\037\n\027drugDosageFrequencyCode\030" +
+      "\026 \001(\t\022\027\n\017drugChannelCode\030\027 \001(\t\022\027\n\017drugDo" +
+      "sageTotal\030\030 \001(\t\022\035\n\025prescriptionDrugsCode" +
+      "\030\031 \001(\t\022\031\n\021tmcDecoctionCount\030\032 \001(\t\022\032\n\022tmc" +
+      "DecoctionMethod\030\033 \001(\t\022\024\n\014tmcUseMethod\030\034 " +
+      "\001(\t\022\016\n\006method\030\035 \001(\t\022\037\n\027prescriptionDrugs" +
+      "Doctor\030\036 \001(\t\022!\n\031prescriptionExamineDocto" +
+      "r\030\037 \001(\t\022!\n\031prescriptionFormulaDoctor\030  \001" +
+      "(\t\022\037\n\027prescriptionCheckDoctor\030! \001(\t\022\037\n\027p" +
+      "rescriptionGrantDoctor\030\" \001(\t\022\030\n\020prescrip" +
+      "tionNote\030# \001(\t\022\037\n\027prescriptionDrugsAmoun" +
+      "t\030$ \001(\001\022 \n\030tmcDecoctionPrescription\030% \001(" +
+      "\t\022\024\n\014outpatientNo\030& \001(\t\"K\n9CreateTMedica" +
+      "lRecordOutpatientChinesePrescriptionResp" +
+      "onse\022\016\n\006result\030\001 \001(\005\"\232\001\n<UpdateTMedicalR" +
+      "ecordOutpatientChinesePrescriptionListRe" +
+      "quest\022Z\n\nupdateList\030\001 \003(\0132F.data.medical" +
+      ".UpdateTMedicalRecordOutpatientChinesePr" +
+      "escriptionRequest\"\266\010\n8UpdateTMedicalReco" +
+      "rdOutpatientChinesePrescriptionRequest\022\n" +
+      "\n\002id\030\001 \001(\003\022\037\n\027medicalOrganizationCode\030\002 " +
+      "\001(\t\022\030\n\020outpatientNumber\030\003 \001(\t\022\032\n\022prescri" +
+      "ptionNumber\030\004 \001(\t\022\030\n\020prescriptionType\030\005 " +
+      "\001(\t\022\036\n\026prescriptionCreateDate\030\006 \001(\t\022\030\n\020p" +
+      "rescriptionDays\030\007 \001(\005\022\"\n\032prescriptionDep" +
+      "artmentName\030\010 \001(\t\022 \n\030prescriptionDepartm" +
+      "entId\030\t \001(\005\022\023\n\013patientName\030\n \001(\t\022\021\n\tpati" +
+      "entId\030\013 \001(\t\022\013\n\003sex\030\014 \001(\t\022\017\n\007ageYear\030\r \001(" +
+      "\t\022\020\n\010ageMonth\030\016 \001(\t\022\034\n\024westernDiseaseCod" +
+      "ing\030\017 \001(\t\022\026\n\016tmcDiseaseCode\030\020 \001(\t\022\027\n\017tmc" +
+      "SymptomsCode\030\021 \001(\t\022\020\n\010drugName\030\022 \001(\t\022\020\n\010" +
+      "drugUnit\030\023 \001(\t\022\026\n\016drugDosageCode\030\024 \001(\t\022\027" +
+      "\n\017drugDosageCount\030\025 \001(\t\022\026\n\016drugDosageUni" +
+      "t\030\026 \001(\t\022\037\n\027drugDosageFrequencyCode\030\027 \001(\t" +
+      "\022\027\n\017drugChannelCode\030\030 \001(\t\022\027\n\017drugDosageT" +
+      "otal\030\031 \001(\t\022\035\n\025prescriptionDrugsCode\030\032 \001(" +
+      "\t\022\031\n\021tmcDecoctionCount\030\033 \001(\t\022\032\n\022tmcDecoc" +
+      "tionMethod\030\034 \001(\t\022\024\n\014tmcUseMethod\030\035 \001(\t\022\016" +
+      "\n\006method\030\036 \001(\t\022\037\n\027prescriptionDrugsDocto" +
+      "r\030\037 \001(\t\022!\n\031prescriptionExamineDoctor\030  \001" +
+      "(\t\022!\n\031prescriptionFormulaDoctor\030! \001(\t\022\037\n" +
+      "\027prescriptionCheckDoctor\030\" \001(\t\022\037\n\027prescr" +
+      "iptionGrantDoctor\030# \001(\t\022\030\n\020prescriptionN" +
+      "ote\030$ \001(\t\022\037\n\027prescriptionDrugsAmount\030% \001" +
+      "(\001\022 \n\030tmcDecoctionPrescription\030& \001(\t\022\024\n\014" +
+      "outpatientNo\030\' \001(\t\"K\n9UpdateTMedicalReco" +
+      "rdOutpatientChinesePrescriptionResponse\022" +
+      "\016\n\006result\030\001 \001(\005\"\265\001\n7QueryTMedicalRecordO" +
+      "utpatientChinesePrescriptionRequest\022\n\n\002i" +
+      "d\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030" +
+      "\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022" +
+      "\020\n\010pageSize\030\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(\t\"" +
+      "\221\001\n6ListMedicalRecordOutpatientChinesePr" +
+      "escriptionResponse\022H\n\005items\030\001 \003(\01329.data" +
+      ".medical.TMedicalRecordOutpatientChinese" +
+      "Prescription\022\r\n\005count\030\002 \001(\0032\233\010\n1MedicalR" +
+      "ecordOutpatientChinesePrescriptionServic" +
+      "e\022\345\001\n.GetTMedicalRecordOutpatientChinese" +
+      "Prescription\022C.data.medical.GetTMedicalR" +
       "ecordOutpatientChinesePrescriptionReques" +
-      "t\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstar" +
-      "tTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030" +
-      "\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\024\n\014outpatientNo\030" +
-      "\007 \001(\t\"\221\001\n6ListMedicalRecordOutpatientChi" +
-      "nesePrescriptionResponse\022H\n\005items\030\001 \003(\0132" +
-      "9.data.medical.TMedicalRecordOutpatientC" +
-      "hinesePrescription\022\r\n\005count\030\002 \001(\0032\223\010\n1Me" +
-      "dicalRecordOutpatientChinesePrescription" +
-      "Service\022\345\001\n.GetTMedicalRecordOutpatientC" +
-      "hinesePrescription\022C.data.medical.GetTMe" +
-      "dicalRecordOutpatientChinesePrescription" +
-      "Request\0329.data.medical.TMedicalRecordOut" +
-      "patientChinesePrescription\"3\202\323\344\223\002-\022+/v1/" +
-      "medical/record/out_patient/chinese/{id}\022" +
-      "\374\001\n1CreateTMedicalRecordOutpatientChines" +
-      "ePrescription\022F.data.medical.CreateTMedi" +
-      "calRecordOutpatientChinesePrescriptionRe" +
-      "quest\032G.data.medical.CreateTMedicalRecor" +
-      "dOutpatientChinesePrescriptionResponse\"6" +
-      "\202\323\344\223\0020\"+/v1/medical/record/out_patient/c" +
-      "hinese/info:\001*\022\374\001\n1UpdateTMedicalRecordO" +
-      "utpatientChinesePrescription\022F.data.medi" +
-      "cal.UpdateTMedicalRecordOutpatientChines" +
-      "ePrescriptionRequest\032G.data.medical.Upda" +
-      "teTMedicalRecordOutpatientChinesePrescri" +
-      "ptionResponse\"6\202\323\344\223\0020\032+/v1/medical/recor" +
-      "d/out_patient/chinese/info:\001*\022\367\001\n0QueryT" +
-      "MedicalRecordOutpatientChinesePrescripti" +
-      "on\022E.data.medical.QueryTMedicalRecordOut" +
-      "patientChinesePrescriptionRequest\032D.data" +
-      ".medical.ListMedicalRecordOutpatientChin" +
-      "esePrescriptionResponse\"6\202\323\344\223\0020\"+/v1/med" +
-      "ical/record/out_patient/chinese/list:\001*B" +
-      "b\n\014data.medicalB*MedicalRecordOutpatient" +
-      "ChinesePrescriptionZ&gitlab.yzygs.com/ph" +
-      "ysician/idl/go/datab\006proto3"
+      "t\0329.data.medical.TMedicalRecordOutpatien" +
+      "tChinesePrescription\"3\202\323\344\223\002-\022+/v1/medica" +
+      "l/record/out_patient/chinese/{id}\022\200\002\n1Cr" +
+      "eateTMedicalRecordOutpatientChinesePresc" +
+      "ription\022J.data.medical.CreateTMedicalRec" +
+      "ordOutpatientChinesePrescriptionListRequ" +
+      "est\032G.data.medical.CreateTMedicalRecordO" +
+      "utpatientChinesePrescriptionResponse\"6\202\323" +
+      "\344\223\0020\"+/v1/medical/record/out_patient/chi" +
+      "nese/info:\001*\022\200\002\n1UpdateTMedicalRecordOut" +
+      "patientChinesePrescription\022J.data.medica" +
+      "l.UpdateTMedicalRecordOutpatientChineseP" +
+      "rescriptionListRequest\032G.data.medical.Up" +
+      "dateTMedicalRecordOutpatientChinesePresc" +
+      "riptionResponse\"6\202\323\344\223\0020\032+/v1/medical/rec" +
+      "ord/out_patient/chinese/info:\001*\022\367\001\n0Quer" +
+      "yTMedicalRecordOutpatientChinesePrescrip" +
+      "tion\022E.data.medical.QueryTMedicalRecordO" +
+      "utpatientChinesePrescriptionRequest\032D.da" +
+      "ta.medical.ListMedicalRecordOutpatientCh" +
+      "inesePrescriptionResponse\"6\202\323\344\223\0020\"+/v1/m" +
+      "edical/record/out_patient/chinese/list:\001" +
+      "*Bb\n\014data.medicalB*MedicalRecordOutpatie" +
+      "ntChinesePrescriptionZ&gitlab.yzygs.com/" +
+      "physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26022,38 +27604,50 @@ public final class MedicalRecordOutpatientChinesePrescription {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
         new java.lang.String[] { "Id", });
-    internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor =
+    internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor,
+        new java.lang.String[] { "CreateList", });
+    internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
         new java.lang.String[] { "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", });
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor,
         new java.lang.String[] { "Result", });
+    internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionListRequest_descriptor,
+        new java.lang.String[] { "UpdateList", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
         new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_QueryTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_QueryTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "OutpatientNo", });
     internal_static_data_medical_ListMedicalRecordOutpatientChinesePrescriptionResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_ListMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordOutpatientChinesePrescriptionResponse_descriptor,

@@ -457,6 +457,53 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getLastCheck": {
+			"get": {
+				"operationId": "CheckService_GetLastCheck",
+				"parameters": [
+					{
+						"description": "患者id",
+						"format": "int32",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊单号",
+						"in": "query",
+						"name": "visitNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询最近一次检查的接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/list": {
 			"post": {
 				"operationId": "CheckService_QueryClinicCheckList",
@@ -5309,6 +5356,7 @@
 					},
 					{
 						"description": "病历id",
+						"format": "int64",
 						"in": "path",
 						"name": "medical_record_id",
 						"required": true,
@@ -9793,6 +9841,18 @@
 					"format": "int32",
 					"title": "添加结果",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalCreateTMedicalRecordOutpatientChinesePrescriptionListRequest": {
+			"properties": {
+				"createList": {
+					"items": {
+						"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -16397,6 +16457,18 @@
 			},
 			"type": "object"
 		},
+		"medicalUpdateTMedicalRecordOutpatientChinesePrescriptionListRequest": {
+			"properties": {
+				"updateList": {
+					"items": {
+						"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionRequest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalUpdateTMedicalRecordOutpatientChinesePrescriptionRequest": {
 			"properties": {
 				"ageMonth": {
@@ -18637,6 +18709,10 @@
 					"title": "医生",
 					"type": "string"
 				},
+				"doctor_code": {
+					"title": "接诊医生code",
+					"type": "string"
+				},
 				"family_history": {
 					"title": "家族史",
 					"type": "string"
@@ -18671,6 +18747,10 @@
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"medical_record_id": {
