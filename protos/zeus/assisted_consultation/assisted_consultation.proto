@@ -30,14 +30,14 @@ service AssistedConsultationService {
     };
   };
   // 多诊合参接口
-  rpc MultipleDiagnosticMerging(MultipleDiagnosticMerging)returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
+  rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingParam)returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
     option (google.api.http) = {
       post: "/v1/assisted_consultation/multiple_diagnostic_merging"
     };
   };
 }
 
-message MultipleDiagnosticMerging {
+message MultipleDiagnosticMergingParam {
   string patient_id = 1; //患者ID
   string mechanism_code = 2; //机构code
   repeated string symptoms_code = 3; //症候code
