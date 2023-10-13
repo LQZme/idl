@@ -3828,7 +3828,16 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 2;</code>
+     * <code>optional string deviceName = 2;</code>
+     * @return Whether the deviceName field is set.
+     */
+    boolean hasDeviceName();
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 2;</code>
      * @return The deviceName.
      */
     java.lang.String getDeviceName();
@@ -3837,7 +3846,7 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 2;</code>
+     * <code>optional string deviceName = 2;</code>
      * @return The bytes for deviceName.
      */
     com.google.protobuf.ByteString
@@ -3848,7 +3857,16 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 3;</code>
+     * <code>optional string model = 3;</code>
+     * @return Whether the model field is set.
+     */
+    boolean hasModel();
+    /**
+     * <pre>
+     * 型号
+     * </pre>
+     *
+     * <code>optional string model = 3;</code>
      * @return The model.
      */
     java.lang.String getModel();
@@ -3857,7 +3875,7 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 3;</code>
+     * <code>optional string model = 3;</code>
      * @return The bytes for model.
      */
     com.google.protobuf.ByteString
@@ -3868,7 +3886,16 @@ public final class Device {
      * 设备类型
      * </pre>
      *
-     * <code>string typeStr = 4;</code>
+     * <code>optional string typeStr = 4;</code>
+     * @return Whether the typeStr field is set.
+     */
+    boolean hasTypeStr();
+    /**
+     * <pre>
+     * 设备类型
+     * </pre>
+     *
+     * <code>optional string typeStr = 4;</code>
      * @return The typeStr.
      */
     java.lang.String getTypeStr();
@@ -3877,7 +3904,7 @@ public final class Device {
      * 设备类型
      * </pre>
      *
-     * <code>string typeStr = 4;</code>
+     * <code>optional string typeStr = 4;</code>
      * @return The bytes for typeStr.
      */
     com.google.protobuf.ByteString
@@ -3888,7 +3915,16 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
+     * @return Whether the clinicName field is set.
+     */
+    boolean hasClinicName();
+    /**
+     * <pre>
+     * 所属机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 5;</code>
      * @return The clinicName.
      */
     java.lang.String getClinicName();
@@ -3897,7 +3933,7 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
      * @return The bytes for clinicName.
      */
     com.google.protobuf.ByteString
@@ -3908,7 +3944,16 @@ public final class Device {
      * 激活状态-汉字
      * </pre>
      *
-     * <code>string activateStatusStr = 6;</code>
+     * <code>optional string activateStatusStr = 6;</code>
+     * @return Whether the activateStatusStr field is set.
+     */
+    boolean hasActivateStatusStr();
+    /**
+     * <pre>
+     * 激活状态-汉字
+     * </pre>
+     *
+     * <code>optional string activateStatusStr = 6;</code>
      * @return The activateStatusStr.
      */
     java.lang.String getActivateStatusStr();
@@ -3917,7 +3962,7 @@ public final class Device {
      * 激活状态-汉字
      * </pre>
      *
-     * <code>string activateStatusStr = 6;</code>
+     * <code>optional string activateStatusStr = 6;</code>
      * @return The bytes for activateStatusStr.
      */
     com.google.protobuf.ByteString
@@ -3928,7 +3973,16 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
+     * @return Whether the activateDate field is set.
+     */
+    boolean hasActivateDate();
+    /**
+     * <pre>
+     * 激活日期
+     * </pre>
+     *
+     * <code>optional string activateDate = 7;</code>
      * @return The activateDate.
      */
     java.lang.String getActivateDate();
@@ -3937,7 +3991,7 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
      * @return The bytes for activateDate.
      */
     com.google.protobuf.ByteString
@@ -3948,7 +4002,16 @@ public final class Device {
      * 最后上传时间
      * </pre>
      *
-     * <code>string lastUploadTime = 8;</code>
+     * <code>optional string lastUploadTime = 8;</code>
+     * @return Whether the lastUploadTime field is set.
+     */
+    boolean hasLastUploadTime();
+    /**
+     * <pre>
+     * 最后上传时间
+     * </pre>
+     *
+     * <code>optional string lastUploadTime = 8;</code>
      * @return The lastUploadTime.
      */
     java.lang.String getLastUploadTime();
@@ -3957,7 +4020,7 @@ public final class Device {
      * 最后上传时间
      * </pre>
      *
-     * <code>string lastUploadTime = 8;</code>
+     * <code>optional string lastUploadTime = 8;</code>
      * @return The bytes for lastUploadTime.
      */
     com.google.protobuf.ByteString
@@ -3968,7 +4031,16 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
+     * @return Whether the deviceStatusStr field is set.
+     */
+    boolean hasDeviceStatusStr();
+    /**
+     * <pre>
+     * 设备状态-汉字
+     * </pre>
+     *
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The deviceStatusStr.
      */
     java.lang.String getDeviceStatusStr();
@@ -3977,7 +4049,7 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The bytes for deviceStatusStr.
      */
     com.google.protobuf.ByteString
@@ -3988,7 +4060,16 @@ public final class Device {
      * 设备状态 1:在线；2:离线;3:停用
      * </pre>
      *
-     * <code>int32 deviceStatus = 11;</code>
+     * <code>optional int32 deviceStatus = 11;</code>
+     * @return Whether the deviceStatus field is set.
+     */
+    boolean hasDeviceStatus();
+    /**
+     * <pre>
+     * 设备状态 1:在线；2:离线;3:停用
+     * </pre>
+     *
+     * <code>optional int32 deviceStatus = 11;</code>
      * @return The deviceStatus.
      */
     int getDeviceStatus();
@@ -4037,6 +4118,7 @@ public final class Device {
               device.Device.DeviceInfoListVoResponse.class, device.Device.DeviceInfoListVoResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int SN_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sn_ = "";
@@ -4092,7 +4174,19 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 2;</code>
+     * <code>optional string deviceName = 2;</code>
+     * @return Whether the deviceName field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceName() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 2;</code>
      * @return The deviceName.
      */
     @java.lang.Override
@@ -4113,7 +4207,7 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 2;</code>
+     * <code>optional string deviceName = 2;</code>
      * @return The bytes for deviceName.
      */
     @java.lang.Override
@@ -4139,7 +4233,19 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 3;</code>
+     * <code>optional string model = 3;</code>
+     * @return Whether the model field is set.
+     */
+    @java.lang.Override
+    public boolean hasModel() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * 型号
+     * </pre>
+     *
+     * <code>optional string model = 3;</code>
      * @return The model.
      */
     @java.lang.Override
@@ -4160,7 +4266,7 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 3;</code>
+     * <code>optional string model = 3;</code>
      * @return The bytes for model.
      */
     @java.lang.Override
@@ -4186,7 +4292,19 @@ public final class Device {
      * 设备类型
      * </pre>
      *
-     * <code>string typeStr = 4;</code>
+     * <code>optional string typeStr = 4;</code>
+     * @return Whether the typeStr field is set.
+     */
+    @java.lang.Override
+    public boolean hasTypeStr() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 设备类型
+     * </pre>
+     *
+     * <code>optional string typeStr = 4;</code>
      * @return The typeStr.
      */
     @java.lang.Override
@@ -4207,7 +4325,7 @@ public final class Device {
      * 设备类型
      * </pre>
      *
-     * <code>string typeStr = 4;</code>
+     * <code>optional string typeStr = 4;</code>
      * @return The bytes for typeStr.
      */
     @java.lang.Override
@@ -4233,7 +4351,19 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
+     * @return Whether the clinicName field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicName() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 所属机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 5;</code>
      * @return The clinicName.
      */
     @java.lang.Override
@@ -4254,7 +4384,7 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
      * @return The bytes for clinicName.
      */
     @java.lang.Override
@@ -4280,7 +4410,19 @@ public final class Device {
      * 激活状态-汉字
      * </pre>
      *
-     * <code>string activateStatusStr = 6;</code>
+     * <code>optional string activateStatusStr = 6;</code>
+     * @return Whether the activateStatusStr field is set.
+     */
+    @java.lang.Override
+    public boolean hasActivateStatusStr() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * 激活状态-汉字
+     * </pre>
+     *
+     * <code>optional string activateStatusStr = 6;</code>
      * @return The activateStatusStr.
      */
     @java.lang.Override
@@ -4301,7 +4443,7 @@ public final class Device {
      * 激活状态-汉字
      * </pre>
      *
-     * <code>string activateStatusStr = 6;</code>
+     * <code>optional string activateStatusStr = 6;</code>
      * @return The bytes for activateStatusStr.
      */
     @java.lang.Override
@@ -4327,7 +4469,19 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
+     * @return Whether the activateDate field is set.
+     */
+    @java.lang.Override
+    public boolean hasActivateDate() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * 激活日期
+     * </pre>
+     *
+     * <code>optional string activateDate = 7;</code>
      * @return The activateDate.
      */
     @java.lang.Override
@@ -4348,7 +4502,7 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
      * @return The bytes for activateDate.
      */
     @java.lang.Override
@@ -4374,7 +4528,19 @@ public final class Device {
      * 最后上传时间
      * </pre>
      *
-     * <code>string lastUploadTime = 8;</code>
+     * <code>optional string lastUploadTime = 8;</code>
+     * @return Whether the lastUploadTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasLastUploadTime() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * 最后上传时间
+     * </pre>
+     *
+     * <code>optional string lastUploadTime = 8;</code>
      * @return The lastUploadTime.
      */
     @java.lang.Override
@@ -4395,7 +4561,7 @@ public final class Device {
      * 最后上传时间
      * </pre>
      *
-     * <code>string lastUploadTime = 8;</code>
+     * <code>optional string lastUploadTime = 8;</code>
      * @return The bytes for lastUploadTime.
      */
     @java.lang.Override
@@ -4421,7 +4587,19 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
+     * @return Whether the deviceStatusStr field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceStatusStr() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * 设备状态-汉字
+     * </pre>
+     *
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The deviceStatusStr.
      */
     @java.lang.Override
@@ -4442,7 +4620,7 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The bytes for deviceStatusStr.
      */
     @java.lang.Override
@@ -4467,7 +4645,19 @@ public final class Device {
      * 设备状态 1:在线；2:离线;3:停用
      * </pre>
      *
-     * <code>int32 deviceStatus = 11;</code>
+     * <code>optional int32 deviceStatus = 11;</code>
+     * @return Whether the deviceStatus field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceStatus() {
+      return ((bitField0_ & 0x00000100) != 0);
+    }
+    /**
+     * <pre>
+     * 设备状态 1:在线；2:离线;3:停用
+     * </pre>
+     *
+     * <code>optional int32 deviceStatus = 11;</code>
      * @return The deviceStatus.
      */
     @java.lang.Override
@@ -4492,31 +4682,31 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sn_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, deviceName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(model_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, model_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeStr_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, typeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, clinicName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateStatusStr_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, activateStatusStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateDate_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, activateDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(lastUploadTime_)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, lastUploadTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceStatusStr_)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, deviceStatusStr_);
       }
-      if (deviceStatus_ != 0) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         output.writeInt32(11, deviceStatus_);
       }
       getUnknownFields().writeTo(output);
@@ -4531,31 +4721,31 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sn_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, deviceName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(model_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, model_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeStr_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, typeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, clinicName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateStatusStr_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, activateStatusStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateDate_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, activateDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(lastUploadTime_)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, lastUploadTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceStatusStr_)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, deviceStatusStr_);
       }
-      if (deviceStatus_ != 0) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(11, deviceStatus_);
       }
@@ -4576,24 +4766,51 @@ public final class Device {
 
       if (!getSn()
           .equals(other.getSn())) return false;
-      if (!getDeviceName()
-          .equals(other.getDeviceName())) return false;
-      if (!getModel()
-          .equals(other.getModel())) return false;
-      if (!getTypeStr()
-          .equals(other.getTypeStr())) return false;
-      if (!getClinicName()
-          .equals(other.getClinicName())) return false;
-      if (!getActivateStatusStr()
-          .equals(other.getActivateStatusStr())) return false;
-      if (!getActivateDate()
-          .equals(other.getActivateDate())) return false;
-      if (!getLastUploadTime()
-          .equals(other.getLastUploadTime())) return false;
-      if (!getDeviceStatusStr()
-          .equals(other.getDeviceStatusStr())) return false;
-      if (getDeviceStatus()
-          != other.getDeviceStatus()) return false;
+      if (hasDeviceName() != other.hasDeviceName()) return false;
+      if (hasDeviceName()) {
+        if (!getDeviceName()
+            .equals(other.getDeviceName())) return false;
+      }
+      if (hasModel() != other.hasModel()) return false;
+      if (hasModel()) {
+        if (!getModel()
+            .equals(other.getModel())) return false;
+      }
+      if (hasTypeStr() != other.hasTypeStr()) return false;
+      if (hasTypeStr()) {
+        if (!getTypeStr()
+            .equals(other.getTypeStr())) return false;
+      }
+      if (hasClinicName() != other.hasClinicName()) return false;
+      if (hasClinicName()) {
+        if (!getClinicName()
+            .equals(other.getClinicName())) return false;
+      }
+      if (hasActivateStatusStr() != other.hasActivateStatusStr()) return false;
+      if (hasActivateStatusStr()) {
+        if (!getActivateStatusStr()
+            .equals(other.getActivateStatusStr())) return false;
+      }
+      if (hasActivateDate() != other.hasActivateDate()) return false;
+      if (hasActivateDate()) {
+        if (!getActivateDate()
+            .equals(other.getActivateDate())) return false;
+      }
+      if (hasLastUploadTime() != other.hasLastUploadTime()) return false;
+      if (hasLastUploadTime()) {
+        if (!getLastUploadTime()
+            .equals(other.getLastUploadTime())) return false;
+      }
+      if (hasDeviceStatusStr() != other.hasDeviceStatusStr()) return false;
+      if (hasDeviceStatusStr()) {
+        if (!getDeviceStatusStr()
+            .equals(other.getDeviceStatusStr())) return false;
+      }
+      if (hasDeviceStatus() != other.hasDeviceStatus()) return false;
+      if (hasDeviceStatus()) {
+        if (getDeviceStatus()
+            != other.getDeviceStatus()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4607,24 +4824,42 @@ public final class Device {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SN_FIELD_NUMBER;
       hash = (53 * hash) + getSn().hashCode();
-      hash = (37 * hash) + DEVICENAME_FIELD_NUMBER;
-      hash = (53 * hash) + getDeviceName().hashCode();
-      hash = (37 * hash) + MODEL_FIELD_NUMBER;
-      hash = (53 * hash) + getModel().hashCode();
-      hash = (37 * hash) + TYPESTR_FIELD_NUMBER;
-      hash = (53 * hash) + getTypeStr().hashCode();
-      hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getClinicName().hashCode();
-      hash = (37 * hash) + ACTIVATESTATUSSTR_FIELD_NUMBER;
-      hash = (53 * hash) + getActivateStatusStr().hashCode();
-      hash = (37 * hash) + ACTIVATEDATE_FIELD_NUMBER;
-      hash = (53 * hash) + getActivateDate().hashCode();
-      hash = (37 * hash) + LASTUPLOADTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getLastUploadTime().hashCode();
-      hash = (37 * hash) + DEVICESTATUSSTR_FIELD_NUMBER;
-      hash = (53 * hash) + getDeviceStatusStr().hashCode();
-      hash = (37 * hash) + DEVICESTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getDeviceStatus();
+      if (hasDeviceName()) {
+        hash = (37 * hash) + DEVICENAME_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceName().hashCode();
+      }
+      if (hasModel()) {
+        hash = (37 * hash) + MODEL_FIELD_NUMBER;
+        hash = (53 * hash) + getModel().hashCode();
+      }
+      if (hasTypeStr()) {
+        hash = (37 * hash) + TYPESTR_FIELD_NUMBER;
+        hash = (53 * hash) + getTypeStr().hashCode();
+      }
+      if (hasClinicName()) {
+        hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicName().hashCode();
+      }
+      if (hasActivateStatusStr()) {
+        hash = (37 * hash) + ACTIVATESTATUSSTR_FIELD_NUMBER;
+        hash = (53 * hash) + getActivateStatusStr().hashCode();
+      }
+      if (hasActivateDate()) {
+        hash = (37 * hash) + ACTIVATEDATE_FIELD_NUMBER;
+        hash = (53 * hash) + getActivateDate().hashCode();
+      }
+      if (hasLastUploadTime()) {
+        hash = (37 * hash) + LASTUPLOADTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getLastUploadTime().hashCode();
+      }
+      if (hasDeviceStatusStr()) {
+        hash = (37 * hash) + DEVICESTATUSSTR_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceStatusStr().hashCode();
+      }
+      if (hasDeviceStatus()) {
+        hash = (37 * hash) + DEVICESTATUS_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceStatus();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4802,33 +5037,44 @@ public final class Device {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.sn_ = sn_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.deviceName_ = deviceName_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.model_ = model_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.typeStr_ = typeStr_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.clinicName_ = clinicName_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.activateStatusStr_ = activateStatusStr_;
+          to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.activateDate_ = activateDate_;
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.lastUploadTime_ = lastUploadTime_;
+          to_bitField0_ |= 0x00000040;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.deviceStatusStr_ = deviceStatusStr_;
+          to_bitField0_ |= 0x00000080;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.deviceStatus_ = deviceStatus_;
+          to_bitField0_ |= 0x00000100;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -4880,47 +5126,47 @@ public final class Device {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getDeviceName().isEmpty()) {
+        if (other.hasDeviceName()) {
           deviceName_ = other.deviceName_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getModel().isEmpty()) {
+        if (other.hasModel()) {
           model_ = other.model_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getTypeStr().isEmpty()) {
+        if (other.hasTypeStr()) {
           typeStr_ = other.typeStr_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getClinicName().isEmpty()) {
+        if (other.hasClinicName()) {
           clinicName_ = other.clinicName_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getActivateStatusStr().isEmpty()) {
+        if (other.hasActivateStatusStr()) {
           activateStatusStr_ = other.activateStatusStr_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getActivateDate().isEmpty()) {
+        if (other.hasActivateDate()) {
           activateDate_ = other.activateDate_;
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (!other.getLastUploadTime().isEmpty()) {
+        if (other.hasLastUploadTime()) {
           lastUploadTime_ = other.lastUploadTime_;
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getDeviceStatusStr().isEmpty()) {
+        if (other.hasDeviceStatusStr()) {
           deviceStatusStr_ = other.deviceStatusStr_;
           bitField0_ |= 0x00000100;
           onChanged();
         }
-        if (other.getDeviceStatus() != 0) {
+        if (other.hasDeviceStatus()) {
           setDeviceStatus(other.getDeviceStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -5114,7 +5360,18 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 2;</code>
+       * <code>optional string deviceName = 2;</code>
+       * @return Whether the deviceName field is set.
+       */
+      public boolean hasDeviceName() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 2;</code>
        * @return The deviceName.
        */
       public java.lang.String getDeviceName() {
@@ -5134,7 +5391,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 2;</code>
+       * <code>optional string deviceName = 2;</code>
        * @return The bytes for deviceName.
        */
       public com.google.protobuf.ByteString
@@ -5155,7 +5412,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 2;</code>
+       * <code>optional string deviceName = 2;</code>
        * @param value The deviceName to set.
        * @return This builder for chaining.
        */
@@ -5172,7 +5429,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 2;</code>
+       * <code>optional string deviceName = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceName() {
@@ -5186,7 +5443,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 2;</code>
+       * <code>optional string deviceName = 2;</code>
        * @param value The bytes for deviceName to set.
        * @return This builder for chaining.
        */
@@ -5206,7 +5463,18 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 3;</code>
+       * <code>optional string model = 3;</code>
+       * @return Whether the model field is set.
+       */
+      public boolean hasModel() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 型号
+       * </pre>
+       *
+       * <code>optional string model = 3;</code>
        * @return The model.
        */
       public java.lang.String getModel() {
@@ -5226,7 +5494,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 3;</code>
+       * <code>optional string model = 3;</code>
        * @return The bytes for model.
        */
       public com.google.protobuf.ByteString
@@ -5247,7 +5515,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 3;</code>
+       * <code>optional string model = 3;</code>
        * @param value The model to set.
        * @return This builder for chaining.
        */
@@ -5264,7 +5532,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 3;</code>
+       * <code>optional string model = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearModel() {
@@ -5278,7 +5546,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 3;</code>
+       * <code>optional string model = 3;</code>
        * @param value The bytes for model to set.
        * @return This builder for chaining.
        */
@@ -5298,7 +5566,18 @@ public final class Device {
        * 设备类型
        * </pre>
        *
-       * <code>string typeStr = 4;</code>
+       * <code>optional string typeStr = 4;</code>
+       * @return Whether the typeStr field is set.
+       */
+      public boolean hasTypeStr() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 设备类型
+       * </pre>
+       *
+       * <code>optional string typeStr = 4;</code>
        * @return The typeStr.
        */
       public java.lang.String getTypeStr() {
@@ -5318,7 +5597,7 @@ public final class Device {
        * 设备类型
        * </pre>
        *
-       * <code>string typeStr = 4;</code>
+       * <code>optional string typeStr = 4;</code>
        * @return The bytes for typeStr.
        */
       public com.google.protobuf.ByteString
@@ -5339,7 +5618,7 @@ public final class Device {
        * 设备类型
        * </pre>
        *
-       * <code>string typeStr = 4;</code>
+       * <code>optional string typeStr = 4;</code>
        * @param value The typeStr to set.
        * @return This builder for chaining.
        */
@@ -5356,7 +5635,7 @@ public final class Device {
        * 设备类型
        * </pre>
        *
-       * <code>string typeStr = 4;</code>
+       * <code>optional string typeStr = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearTypeStr() {
@@ -5370,7 +5649,7 @@ public final class Device {
        * 设备类型
        * </pre>
        *
-       * <code>string typeStr = 4;</code>
+       * <code>optional string typeStr = 4;</code>
        * @param value The bytes for typeStr to set.
        * @return This builder for chaining.
        */
@@ -5390,7 +5669,18 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
+       * @return Whether the clinicName field is set.
+       */
+      public boolean hasClinicName() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 所属机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 5;</code>
        * @return The clinicName.
        */
       public java.lang.String getClinicName() {
@@ -5410,7 +5700,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @return The bytes for clinicName.
        */
       public com.google.protobuf.ByteString
@@ -5431,7 +5721,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @param value The clinicName to set.
        * @return This builder for chaining.
        */
@@ -5448,7 +5738,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearClinicName() {
@@ -5462,7 +5752,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @param value The bytes for clinicName to set.
        * @return This builder for chaining.
        */
@@ -5482,7 +5772,18 @@ public final class Device {
        * 激活状态-汉字
        * </pre>
        *
-       * <code>string activateStatusStr = 6;</code>
+       * <code>optional string activateStatusStr = 6;</code>
+       * @return Whether the activateStatusStr field is set.
+       */
+      public boolean hasActivateStatusStr() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * 激活状态-汉字
+       * </pre>
+       *
+       * <code>optional string activateStatusStr = 6;</code>
        * @return The activateStatusStr.
        */
       public java.lang.String getActivateStatusStr() {
@@ -5502,7 +5803,7 @@ public final class Device {
        * 激活状态-汉字
        * </pre>
        *
-       * <code>string activateStatusStr = 6;</code>
+       * <code>optional string activateStatusStr = 6;</code>
        * @return The bytes for activateStatusStr.
        */
       public com.google.protobuf.ByteString
@@ -5523,7 +5824,7 @@ public final class Device {
        * 激活状态-汉字
        * </pre>
        *
-       * <code>string activateStatusStr = 6;</code>
+       * <code>optional string activateStatusStr = 6;</code>
        * @param value The activateStatusStr to set.
        * @return This builder for chaining.
        */
@@ -5540,7 +5841,7 @@ public final class Device {
        * 激活状态-汉字
        * </pre>
        *
-       * <code>string activateStatusStr = 6;</code>
+       * <code>optional string activateStatusStr = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivateStatusStr() {
@@ -5554,7 +5855,7 @@ public final class Device {
        * 激活状态-汉字
        * </pre>
        *
-       * <code>string activateStatusStr = 6;</code>
+       * <code>optional string activateStatusStr = 6;</code>
        * @param value The bytes for activateStatusStr to set.
        * @return This builder for chaining.
        */
@@ -5574,7 +5875,18 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
+       * @return Whether the activateDate field is set.
+       */
+      public boolean hasActivateDate() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 激活日期
+       * </pre>
+       *
+       * <code>optional string activateDate = 7;</code>
        * @return The activateDate.
        */
       public java.lang.String getActivateDate() {
@@ -5594,7 +5906,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @return The bytes for activateDate.
        */
       public com.google.protobuf.ByteString
@@ -5615,7 +5927,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @param value The activateDate to set.
        * @return This builder for chaining.
        */
@@ -5632,7 +5944,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivateDate() {
@@ -5646,7 +5958,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @param value The bytes for activateDate to set.
        * @return This builder for chaining.
        */
@@ -5666,7 +5978,18 @@ public final class Device {
        * 最后上传时间
        * </pre>
        *
-       * <code>string lastUploadTime = 8;</code>
+       * <code>optional string lastUploadTime = 8;</code>
+       * @return Whether the lastUploadTime field is set.
+       */
+      public boolean hasLastUploadTime() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * 最后上传时间
+       * </pre>
+       *
+       * <code>optional string lastUploadTime = 8;</code>
        * @return The lastUploadTime.
        */
       public java.lang.String getLastUploadTime() {
@@ -5686,7 +6009,7 @@ public final class Device {
        * 最后上传时间
        * </pre>
        *
-       * <code>string lastUploadTime = 8;</code>
+       * <code>optional string lastUploadTime = 8;</code>
        * @return The bytes for lastUploadTime.
        */
       public com.google.protobuf.ByteString
@@ -5707,7 +6030,7 @@ public final class Device {
        * 最后上传时间
        * </pre>
        *
-       * <code>string lastUploadTime = 8;</code>
+       * <code>optional string lastUploadTime = 8;</code>
        * @param value The lastUploadTime to set.
        * @return This builder for chaining.
        */
@@ -5724,7 +6047,7 @@ public final class Device {
        * 最后上传时间
        * </pre>
        *
-       * <code>string lastUploadTime = 8;</code>
+       * <code>optional string lastUploadTime = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearLastUploadTime() {
@@ -5738,7 +6061,7 @@ public final class Device {
        * 最后上传时间
        * </pre>
        *
-       * <code>string lastUploadTime = 8;</code>
+       * <code>optional string lastUploadTime = 8;</code>
        * @param value The bytes for lastUploadTime to set.
        * @return This builder for chaining.
        */
@@ -5758,7 +6081,18 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
+       * @return Whether the deviceStatusStr field is set.
+       */
+      public boolean hasDeviceStatusStr() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       * 设备状态-汉字
+       * </pre>
+       *
+       * <code>optional string deviceStatusStr = 9;</code>
        * @return The deviceStatusStr.
        */
       public java.lang.String getDeviceStatusStr() {
@@ -5778,7 +6112,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @return The bytes for deviceStatusStr.
        */
       public com.google.protobuf.ByteString
@@ -5799,7 +6133,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @param value The deviceStatusStr to set.
        * @return This builder for chaining.
        */
@@ -5816,7 +6150,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceStatusStr() {
@@ -5830,7 +6164,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @param value The bytes for deviceStatusStr to set.
        * @return This builder for chaining.
        */
@@ -5850,7 +6184,19 @@ public final class Device {
        * 设备状态 1:在线；2:离线;3:停用
        * </pre>
        *
-       * <code>int32 deviceStatus = 11;</code>
+       * <code>optional int32 deviceStatus = 11;</code>
+       * @return Whether the deviceStatus field is set.
+       */
+      @java.lang.Override
+      public boolean hasDeviceStatus() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       * 设备状态 1:在线；2:离线;3:停用
+       * </pre>
+       *
+       * <code>optional int32 deviceStatus = 11;</code>
        * @return The deviceStatus.
        */
       @java.lang.Override
@@ -5862,7 +6208,7 @@ public final class Device {
        * 设备状态 1:在线；2:离线;3:停用
        * </pre>
        *
-       * <code>int32 deviceStatus = 11;</code>
+       * <code>optional int32 deviceStatus = 11;</code>
        * @param value The deviceStatus to set.
        * @return This builder for chaining.
        */
@@ -5878,7 +6224,7 @@ public final class Device {
        * 设备状态 1:在线；2:离线;3:停用
        * </pre>
        *
-       * <code>int32 deviceStatus = 11;</code>
+       * <code>optional int32 deviceStatus = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceStatus() {
@@ -8243,7 +8589,16 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 3;</code>
+     * <code>optional string productionNo = 3;</code>
+     * @return Whether the productionNo field is set.
+     */
+    boolean hasProductionNo();
+    /**
+     * <pre>
+     * 生产编号
+     * </pre>
+     *
+     * <code>optional string productionNo = 3;</code>
      * @return The productionNo.
      */
     java.lang.String getProductionNo();
@@ -8252,7 +8607,7 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 3;</code>
+     * <code>optional string productionNo = 3;</code>
      * @return The bytes for productionNo.
      */
     com.google.protobuf.ByteString
@@ -8263,7 +8618,16 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 4;</code>
+     * <code>optional string softwareVersion = 4;</code>
+     * @return Whether the softwareVersion field is set.
+     */
+    boolean hasSoftwareVersion();
+    /**
+     * <pre>
+     * 软件版本
+     * </pre>
+     *
+     * <code>optional string softwareVersion = 4;</code>
      * @return The softwareVersion.
      */
     java.lang.String getSoftwareVersion();
@@ -8272,7 +8636,7 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 4;</code>
+     * <code>optional string softwareVersion = 4;</code>
      * @return The bytes for softwareVersion.
      */
     com.google.protobuf.ByteString
@@ -8283,7 +8647,16 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 5;</code>
+     * <code>optional string hardwareVersion = 5;</code>
+     * @return Whether the hardwareVersion field is set.
+     */
+    boolean hasHardwareVersion();
+    /**
+     * <pre>
+     * 硬件版本
+     * </pre>
+     *
+     * <code>optional string hardwareVersion = 5;</code>
      * @return The hardwareVersion.
      */
     java.lang.String getHardwareVersion();
@@ -8292,7 +8665,7 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 5;</code>
+     * <code>optional string hardwareVersion = 5;</code>
      * @return The bytes for hardwareVersion.
      */
     com.google.protobuf.ByteString
@@ -8303,7 +8676,16 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 6;</code>
+     * <code>optional string clinicName = 6;</code>
+     * @return Whether the clinicName field is set.
+     */
+    boolean hasClinicName();
+    /**
+     * <pre>
+     * 所属机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 6;</code>
      * @return The clinicName.
      */
     java.lang.String getClinicName();
@@ -8312,7 +8694,7 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 6;</code>
+     * <code>optional string clinicName = 6;</code>
      * @return The bytes for clinicName.
      */
     com.google.protobuf.ByteString
@@ -8323,7 +8705,16 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
+     * @return Whether the activateDate field is set.
+     */
+    boolean hasActivateDate();
+    /**
+     * <pre>
+     * 激活日期
+     * </pre>
+     *
+     * <code>optional string activateDate = 7;</code>
      * @return The activateDate.
      */
     java.lang.String getActivateDate();
@@ -8332,7 +8723,7 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
      * @return The bytes for activateDate.
      */
     com.google.protobuf.ByteString
@@ -8343,7 +8734,16 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 8;</code>
+     * <code>optional string bindDate = 8;</code>
+     * @return Whether the bindDate field is set.
+     */
+    boolean hasBindDate();
+    /**
+     * <pre>
+     * 绑定日期
+     * </pre>
+     *
+     * <code>optional string bindDate = 8;</code>
      * @return The bindDate.
      */
     java.lang.String getBindDate();
@@ -8352,7 +8752,7 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 8;</code>
+     * <code>optional string bindDate = 8;</code>
      * @return The bytes for bindDate.
      */
     com.google.protobuf.ByteString
@@ -8363,7 +8763,16 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
+     * @return Whether the deviceStatusStr field is set.
+     */
+    boolean hasDeviceStatusStr();
+    /**
+     * <pre>
+     * 设备状态-汉字
+     * </pre>
+     *
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The deviceStatusStr.
      */
     java.lang.String getDeviceStatusStr();
@@ -8372,7 +8781,7 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The bytes for deviceStatusStr.
      */
     com.google.protobuf.ByteString
@@ -8393,7 +8802,16 @@ public final class Device {
      * 机构编码
      * </pre>
      *
-     * <code>string clinicCode = 11;</code>
+     * <code>optional string clinicCode = 11;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    boolean hasClinicCode();
+    /**
+     * <pre>
+     * 机构编码
+     * </pre>
+     *
+     * <code>optional string clinicCode = 11;</code>
      * @return The clinicCode.
      */
     java.lang.String getClinicCode();
@@ -8402,7 +8820,7 @@ public final class Device {
      * 机构编码
      * </pre>
      *
-     * <code>string clinicCode = 11;</code>
+     * <code>optional string clinicCode = 11;</code>
      * @return The bytes for clinicCode.
      */
     com.google.protobuf.ByteString
@@ -8453,6 +8871,7 @@ public final class Device {
               device.Device.DeviceInfoVoResponse.class, device.Device.DeviceInfoVoResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int SN_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sn_ = "";
@@ -8555,7 +8974,19 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 3;</code>
+     * <code>optional string productionNo = 3;</code>
+     * @return Whether the productionNo field is set.
+     */
+    @java.lang.Override
+    public boolean hasProductionNo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 生产编号
+     * </pre>
+     *
+     * <code>optional string productionNo = 3;</code>
      * @return The productionNo.
      */
     @java.lang.Override
@@ -8576,7 +9007,7 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 3;</code>
+     * <code>optional string productionNo = 3;</code>
      * @return The bytes for productionNo.
      */
     @java.lang.Override
@@ -8602,7 +9033,19 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 4;</code>
+     * <code>optional string softwareVersion = 4;</code>
+     * @return Whether the softwareVersion field is set.
+     */
+    @java.lang.Override
+    public boolean hasSoftwareVersion() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * 软件版本
+     * </pre>
+     *
+     * <code>optional string softwareVersion = 4;</code>
      * @return The softwareVersion.
      */
     @java.lang.Override
@@ -8623,7 +9066,7 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 4;</code>
+     * <code>optional string softwareVersion = 4;</code>
      * @return The bytes for softwareVersion.
      */
     @java.lang.Override
@@ -8649,7 +9092,19 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 5;</code>
+     * <code>optional string hardwareVersion = 5;</code>
+     * @return Whether the hardwareVersion field is set.
+     */
+    @java.lang.Override
+    public boolean hasHardwareVersion() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 硬件版本
+     * </pre>
+     *
+     * <code>optional string hardwareVersion = 5;</code>
      * @return The hardwareVersion.
      */
     @java.lang.Override
@@ -8670,7 +9125,7 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 5;</code>
+     * <code>optional string hardwareVersion = 5;</code>
      * @return The bytes for hardwareVersion.
      */
     @java.lang.Override
@@ -8696,7 +9151,19 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 6;</code>
+     * <code>optional string clinicName = 6;</code>
+     * @return Whether the clinicName field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicName() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 所属机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 6;</code>
      * @return The clinicName.
      */
     @java.lang.Override
@@ -8717,7 +9184,7 @@ public final class Device {
      * 所属机构名称
      * </pre>
      *
-     * <code>string clinicName = 6;</code>
+     * <code>optional string clinicName = 6;</code>
      * @return The bytes for clinicName.
      */
     @java.lang.Override
@@ -8743,7 +9210,19 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
+     * @return Whether the activateDate field is set.
+     */
+    @java.lang.Override
+    public boolean hasActivateDate() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * 激活日期
+     * </pre>
+     *
+     * <code>optional string activateDate = 7;</code>
      * @return The activateDate.
      */
     @java.lang.Override
@@ -8764,7 +9243,7 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
      * @return The bytes for activateDate.
      */
     @java.lang.Override
@@ -8790,7 +9269,19 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 8;</code>
+     * <code>optional string bindDate = 8;</code>
+     * @return Whether the bindDate field is set.
+     */
+    @java.lang.Override
+    public boolean hasBindDate() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * 绑定日期
+     * </pre>
+     *
+     * <code>optional string bindDate = 8;</code>
      * @return The bindDate.
      */
     @java.lang.Override
@@ -8811,7 +9302,7 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 8;</code>
+     * <code>optional string bindDate = 8;</code>
      * @return The bytes for bindDate.
      */
     @java.lang.Override
@@ -8837,7 +9328,19 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
+     * @return Whether the deviceStatusStr field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceStatusStr() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * 设备状态-汉字
+     * </pre>
+     *
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The deviceStatusStr.
      */
     @java.lang.Override
@@ -8858,7 +9361,7 @@ public final class Device {
      * 设备状态-汉字
      * </pre>
      *
-     * <code>string deviceStatusStr = 9;</code>
+     * <code>optional string deviceStatusStr = 9;</code>
      * @return The bytes for deviceStatusStr.
      */
     @java.lang.Override
@@ -8899,7 +9402,19 @@ public final class Device {
      * 机构编码
      * </pre>
      *
-     * <code>string clinicCode = 11;</code>
+     * <code>optional string clinicCode = 11;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicCode() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * 机构编码
+     * </pre>
+     *
+     * <code>optional string clinicCode = 11;</code>
      * @return The clinicCode.
      */
     @java.lang.Override
@@ -8920,7 +9435,7 @@ public final class Device {
      * 机构编码
      * </pre>
      *
-     * <code>string clinicCode = 11;</code>
+     * <code>optional string clinicCode = 11;</code>
      * @return The bytes for clinicCode.
      */
     @java.lang.Override
@@ -8958,31 +9473,31 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeStr_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, typeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(productionNo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, productionNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(softwareVersion_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, softwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hardwareVersion_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, hardwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, clinicName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateDate_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, activateDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bindDate_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, bindDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceStatusStr_)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, deviceStatusStr_);
       }
       if (deviceStatus_ != 0) {
         output.writeInt32(10, deviceStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, clinicCode_);
       }
       getUnknownFields().writeTo(output);
@@ -9000,32 +9515,32 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeStr_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, typeStr_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(productionNo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, productionNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(softwareVersion_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, softwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hardwareVersion_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, hardwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, clinicName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateDate_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, activateDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bindDate_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, bindDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceStatusStr_)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, deviceStatusStr_);
       }
       if (deviceStatus_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(10, deviceStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, clinicCode_);
       }
       size += getUnknownFields().getSerializedSize();
@@ -9047,24 +9562,48 @@ public final class Device {
           .equals(other.getSn())) return false;
       if (!getTypeStr()
           .equals(other.getTypeStr())) return false;
-      if (!getProductionNo()
-          .equals(other.getProductionNo())) return false;
-      if (!getSoftwareVersion()
-          .equals(other.getSoftwareVersion())) return false;
-      if (!getHardwareVersion()
-          .equals(other.getHardwareVersion())) return false;
-      if (!getClinicName()
-          .equals(other.getClinicName())) return false;
-      if (!getActivateDate()
-          .equals(other.getActivateDate())) return false;
-      if (!getBindDate()
-          .equals(other.getBindDate())) return false;
-      if (!getDeviceStatusStr()
-          .equals(other.getDeviceStatusStr())) return false;
+      if (hasProductionNo() != other.hasProductionNo()) return false;
+      if (hasProductionNo()) {
+        if (!getProductionNo()
+            .equals(other.getProductionNo())) return false;
+      }
+      if (hasSoftwareVersion() != other.hasSoftwareVersion()) return false;
+      if (hasSoftwareVersion()) {
+        if (!getSoftwareVersion()
+            .equals(other.getSoftwareVersion())) return false;
+      }
+      if (hasHardwareVersion() != other.hasHardwareVersion()) return false;
+      if (hasHardwareVersion()) {
+        if (!getHardwareVersion()
+            .equals(other.getHardwareVersion())) return false;
+      }
+      if (hasClinicName() != other.hasClinicName()) return false;
+      if (hasClinicName()) {
+        if (!getClinicName()
+            .equals(other.getClinicName())) return false;
+      }
+      if (hasActivateDate() != other.hasActivateDate()) return false;
+      if (hasActivateDate()) {
+        if (!getActivateDate()
+            .equals(other.getActivateDate())) return false;
+      }
+      if (hasBindDate() != other.hasBindDate()) return false;
+      if (hasBindDate()) {
+        if (!getBindDate()
+            .equals(other.getBindDate())) return false;
+      }
+      if (hasDeviceStatusStr() != other.hasDeviceStatusStr()) return false;
+      if (hasDeviceStatusStr()) {
+        if (!getDeviceStatusStr()
+            .equals(other.getDeviceStatusStr())) return false;
+      }
       if (getDeviceStatus()
           != other.getDeviceStatus()) return false;
-      if (!getClinicCode()
-          .equals(other.getClinicCode())) return false;
+      if (hasClinicCode() != other.hasClinicCode()) return false;
+      if (hasClinicCode()) {
+        if (!getClinicCode()
+            .equals(other.getClinicCode())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9080,24 +9619,40 @@ public final class Device {
       hash = (53 * hash) + getSn().hashCode();
       hash = (37 * hash) + TYPESTR_FIELD_NUMBER;
       hash = (53 * hash) + getTypeStr().hashCode();
-      hash = (37 * hash) + PRODUCTIONNO_FIELD_NUMBER;
-      hash = (53 * hash) + getProductionNo().hashCode();
-      hash = (37 * hash) + SOFTWAREVERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getSoftwareVersion().hashCode();
-      hash = (37 * hash) + HARDWAREVERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getHardwareVersion().hashCode();
-      hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getClinicName().hashCode();
-      hash = (37 * hash) + ACTIVATEDATE_FIELD_NUMBER;
-      hash = (53 * hash) + getActivateDate().hashCode();
-      hash = (37 * hash) + BINDDATE_FIELD_NUMBER;
-      hash = (53 * hash) + getBindDate().hashCode();
-      hash = (37 * hash) + DEVICESTATUSSTR_FIELD_NUMBER;
-      hash = (53 * hash) + getDeviceStatusStr().hashCode();
+      if (hasProductionNo()) {
+        hash = (37 * hash) + PRODUCTIONNO_FIELD_NUMBER;
+        hash = (53 * hash) + getProductionNo().hashCode();
+      }
+      if (hasSoftwareVersion()) {
+        hash = (37 * hash) + SOFTWAREVERSION_FIELD_NUMBER;
+        hash = (53 * hash) + getSoftwareVersion().hashCode();
+      }
+      if (hasHardwareVersion()) {
+        hash = (37 * hash) + HARDWAREVERSION_FIELD_NUMBER;
+        hash = (53 * hash) + getHardwareVersion().hashCode();
+      }
+      if (hasClinicName()) {
+        hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicName().hashCode();
+      }
+      if (hasActivateDate()) {
+        hash = (37 * hash) + ACTIVATEDATE_FIELD_NUMBER;
+        hash = (53 * hash) + getActivateDate().hashCode();
+      }
+      if (hasBindDate()) {
+        hash = (37 * hash) + BINDDATE_FIELD_NUMBER;
+        hash = (53 * hash) + getBindDate().hashCode();
+      }
+      if (hasDeviceStatusStr()) {
+        hash = (37 * hash) + DEVICESTATUSSTR_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceStatusStr().hashCode();
+      }
       hash = (37 * hash) + DEVICESTATUS_FIELD_NUMBER;
       hash = (53 * hash) + getDeviceStatus();
-      hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getClinicCode().hashCode();
+      if (hasClinicCode()) {
+        hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicCode().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9279,33 +9834,43 @@ public final class Device {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.typeStr_ = typeStr_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.productionNo_ = productionNo_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.softwareVersion_ = softwareVersion_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.hardwareVersion_ = hardwareVersion_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.clinicName_ = clinicName_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.activateDate_ = activateDate_;
+          to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.bindDate_ = bindDate_;
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.deviceStatusStr_ = deviceStatusStr_;
+          to_bitField0_ |= 0x00000040;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.deviceStatus_ = deviceStatus_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.clinicCode_ = clinicCode_;
+          to_bitField0_ |= 0x00000080;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -9362,37 +9927,37 @@ public final class Device {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getProductionNo().isEmpty()) {
+        if (other.hasProductionNo()) {
           productionNo_ = other.productionNo_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getSoftwareVersion().isEmpty()) {
+        if (other.hasSoftwareVersion()) {
           softwareVersion_ = other.softwareVersion_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getHardwareVersion().isEmpty()) {
+        if (other.hasHardwareVersion()) {
           hardwareVersion_ = other.hardwareVersion_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getClinicName().isEmpty()) {
+        if (other.hasClinicName()) {
           clinicName_ = other.clinicName_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getActivateDate().isEmpty()) {
+        if (other.hasActivateDate()) {
           activateDate_ = other.activateDate_;
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (!other.getBindDate().isEmpty()) {
+        if (other.hasBindDate()) {
           bindDate_ = other.bindDate_;
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getDeviceStatusStr().isEmpty()) {
+        if (other.hasDeviceStatusStr()) {
           deviceStatusStr_ = other.deviceStatusStr_;
           bitField0_ |= 0x00000100;
           onChanged();
@@ -9400,7 +9965,7 @@ public final class Device {
         if (other.getDeviceStatus() != 0) {
           setDeviceStatus(other.getDeviceStatus());
         }
-        if (!other.getClinicCode().isEmpty()) {
+        if (other.hasClinicCode()) {
           clinicCode_ = other.clinicCode_;
           bitField0_ |= 0x00000400;
           onChanged();
@@ -9693,7 +10258,18 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 3;</code>
+       * <code>optional string productionNo = 3;</code>
+       * @return Whether the productionNo field is set.
+       */
+      public boolean hasProductionNo() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 生产编号
+       * </pre>
+       *
+       * <code>optional string productionNo = 3;</code>
        * @return The productionNo.
        */
       public java.lang.String getProductionNo() {
@@ -9713,7 +10289,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 3;</code>
+       * <code>optional string productionNo = 3;</code>
        * @return The bytes for productionNo.
        */
       public com.google.protobuf.ByteString
@@ -9734,7 +10310,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 3;</code>
+       * <code>optional string productionNo = 3;</code>
        * @param value The productionNo to set.
        * @return This builder for chaining.
        */
@@ -9751,7 +10327,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 3;</code>
+       * <code>optional string productionNo = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearProductionNo() {
@@ -9765,7 +10341,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 3;</code>
+       * <code>optional string productionNo = 3;</code>
        * @param value The bytes for productionNo to set.
        * @return This builder for chaining.
        */
@@ -9785,7 +10361,18 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 4;</code>
+       * <code>optional string softwareVersion = 4;</code>
+       * @return Whether the softwareVersion field is set.
+       */
+      public boolean hasSoftwareVersion() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 软件版本
+       * </pre>
+       *
+       * <code>optional string softwareVersion = 4;</code>
        * @return The softwareVersion.
        */
       public java.lang.String getSoftwareVersion() {
@@ -9805,7 +10392,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 4;</code>
+       * <code>optional string softwareVersion = 4;</code>
        * @return The bytes for softwareVersion.
        */
       public com.google.protobuf.ByteString
@@ -9826,7 +10413,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 4;</code>
+       * <code>optional string softwareVersion = 4;</code>
        * @param value The softwareVersion to set.
        * @return This builder for chaining.
        */
@@ -9843,7 +10430,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 4;</code>
+       * <code>optional string softwareVersion = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSoftwareVersion() {
@@ -9857,7 +10444,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 4;</code>
+       * <code>optional string softwareVersion = 4;</code>
        * @param value The bytes for softwareVersion to set.
        * @return This builder for chaining.
        */
@@ -9877,7 +10464,18 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 5;</code>
+       * <code>optional string hardwareVersion = 5;</code>
+       * @return Whether the hardwareVersion field is set.
+       */
+      public boolean hasHardwareVersion() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 硬件版本
+       * </pre>
+       *
+       * <code>optional string hardwareVersion = 5;</code>
        * @return The hardwareVersion.
        */
       public java.lang.String getHardwareVersion() {
@@ -9897,7 +10495,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 5;</code>
+       * <code>optional string hardwareVersion = 5;</code>
        * @return The bytes for hardwareVersion.
        */
       public com.google.protobuf.ByteString
@@ -9918,7 +10516,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 5;</code>
+       * <code>optional string hardwareVersion = 5;</code>
        * @param value The hardwareVersion to set.
        * @return This builder for chaining.
        */
@@ -9935,7 +10533,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 5;</code>
+       * <code>optional string hardwareVersion = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearHardwareVersion() {
@@ -9949,7 +10547,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 5;</code>
+       * <code>optional string hardwareVersion = 5;</code>
        * @param value The bytes for hardwareVersion to set.
        * @return This builder for chaining.
        */
@@ -9969,7 +10567,18 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 6;</code>
+       * <code>optional string clinicName = 6;</code>
+       * @return Whether the clinicName field is set.
+       */
+      public boolean hasClinicName() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * 所属机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 6;</code>
        * @return The clinicName.
        */
       public java.lang.String getClinicName() {
@@ -9989,7 +10598,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 6;</code>
+       * <code>optional string clinicName = 6;</code>
        * @return The bytes for clinicName.
        */
       public com.google.protobuf.ByteString
@@ -10010,7 +10619,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 6;</code>
+       * <code>optional string clinicName = 6;</code>
        * @param value The clinicName to set.
        * @return This builder for chaining.
        */
@@ -10027,7 +10636,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 6;</code>
+       * <code>optional string clinicName = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearClinicName() {
@@ -10041,7 +10650,7 @@ public final class Device {
        * 所属机构名称
        * </pre>
        *
-       * <code>string clinicName = 6;</code>
+       * <code>optional string clinicName = 6;</code>
        * @param value The bytes for clinicName to set.
        * @return This builder for chaining.
        */
@@ -10061,7 +10670,18 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
+       * @return Whether the activateDate field is set.
+       */
+      public boolean hasActivateDate() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 激活日期
+       * </pre>
+       *
+       * <code>optional string activateDate = 7;</code>
        * @return The activateDate.
        */
       public java.lang.String getActivateDate() {
@@ -10081,7 +10701,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @return The bytes for activateDate.
        */
       public com.google.protobuf.ByteString
@@ -10102,7 +10722,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @param value The activateDate to set.
        * @return This builder for chaining.
        */
@@ -10119,7 +10739,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivateDate() {
@@ -10133,7 +10753,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @param value The bytes for activateDate to set.
        * @return This builder for chaining.
        */
@@ -10153,7 +10773,18 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 8;</code>
+       * <code>optional string bindDate = 8;</code>
+       * @return Whether the bindDate field is set.
+       */
+      public boolean hasBindDate() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * 绑定日期
+       * </pre>
+       *
+       * <code>optional string bindDate = 8;</code>
        * @return The bindDate.
        */
       public java.lang.String getBindDate() {
@@ -10173,7 +10804,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 8;</code>
+       * <code>optional string bindDate = 8;</code>
        * @return The bytes for bindDate.
        */
       public com.google.protobuf.ByteString
@@ -10194,7 +10825,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 8;</code>
+       * <code>optional string bindDate = 8;</code>
        * @param value The bindDate to set.
        * @return This builder for chaining.
        */
@@ -10211,7 +10842,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 8;</code>
+       * <code>optional string bindDate = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearBindDate() {
@@ -10225,7 +10856,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 8;</code>
+       * <code>optional string bindDate = 8;</code>
        * @param value The bytes for bindDate to set.
        * @return This builder for chaining.
        */
@@ -10245,7 +10876,18 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
+       * @return Whether the deviceStatusStr field is set.
+       */
+      public boolean hasDeviceStatusStr() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       * 设备状态-汉字
+       * </pre>
+       *
+       * <code>optional string deviceStatusStr = 9;</code>
        * @return The deviceStatusStr.
        */
       public java.lang.String getDeviceStatusStr() {
@@ -10265,7 +10907,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @return The bytes for deviceStatusStr.
        */
       public com.google.protobuf.ByteString
@@ -10286,7 +10928,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @param value The deviceStatusStr to set.
        * @return This builder for chaining.
        */
@@ -10303,7 +10945,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceStatusStr() {
@@ -10317,7 +10959,7 @@ public final class Device {
        * 设备状态-汉字
        * </pre>
        *
-       * <code>string deviceStatusStr = 9;</code>
+       * <code>optional string deviceStatusStr = 9;</code>
        * @param value The bytes for deviceStatusStr to set.
        * @return This builder for chaining.
        */
@@ -10381,7 +11023,18 @@ public final class Device {
        * 机构编码
        * </pre>
        *
-       * <code>string clinicCode = 11;</code>
+       * <code>optional string clinicCode = 11;</code>
+       * @return Whether the clinicCode field is set.
+       */
+      public boolean hasClinicCode() {
+        return ((bitField0_ & 0x00000400) != 0);
+      }
+      /**
+       * <pre>
+       * 机构编码
+       * </pre>
+       *
+       * <code>optional string clinicCode = 11;</code>
        * @return The clinicCode.
        */
       public java.lang.String getClinicCode() {
@@ -10401,7 +11054,7 @@ public final class Device {
        * 机构编码
        * </pre>
        *
-       * <code>string clinicCode = 11;</code>
+       * <code>optional string clinicCode = 11;</code>
        * @return The bytes for clinicCode.
        */
       public com.google.protobuf.ByteString
@@ -10422,7 +11075,7 @@ public final class Device {
        * 机构编码
        * </pre>
        *
-       * <code>string clinicCode = 11;</code>
+       * <code>optional string clinicCode = 11;</code>
        * @param value The clinicCode to set.
        * @return This builder for chaining.
        */
@@ -10439,7 +11092,7 @@ public final class Device {
        * 机构编码
        * </pre>
        *
-       * <code>string clinicCode = 11;</code>
+       * <code>optional string clinicCode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearClinicCode() {
@@ -10453,7 +11106,7 @@ public final class Device {
        * 机构编码
        * </pre>
        *
-       * <code>string clinicCode = 11;</code>
+       * <code>optional string clinicCode = 11;</code>
        * @param value The bytes for clinicCode to set.
        * @return This builder for chaining.
        */
@@ -27061,7 +27714,16 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 2;</code>
+     * <code>optional string softwareVersion = 2;</code>
+     * @return Whether the softwareVersion field is set.
+     */
+    boolean hasSoftwareVersion();
+    /**
+     * <pre>
+     * 软件版本
+     * </pre>
+     *
+     * <code>optional string softwareVersion = 2;</code>
      * @return The softwareVersion.
      */
     java.lang.String getSoftwareVersion();
@@ -27070,7 +27732,7 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 2;</code>
+     * <code>optional string softwareVersion = 2;</code>
      * @return The bytes for softwareVersion.
      */
     com.google.protobuf.ByteString
@@ -27081,7 +27743,16 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 3;</code>
+     * <code>optional string hardwareVersion = 3;</code>
+     * @return Whether the hardwareVersion field is set.
+     */
+    boolean hasHardwareVersion();
+    /**
+     * <pre>
+     * 硬件版本
+     * </pre>
+     *
+     * <code>optional string hardwareVersion = 3;</code>
      * @return The hardwareVersion.
      */
     java.lang.String getHardwareVersion();
@@ -27090,7 +27761,7 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 3;</code>
+     * <code>optional string hardwareVersion = 3;</code>
      * @return The bytes for hardwareVersion.
      */
     com.google.protobuf.ByteString
@@ -27101,7 +27772,16 @@ public final class Device {
      * 门店机构Code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 4;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    boolean hasClinicCode();
+    /**
+     * <pre>
+     * 门店机构Code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 4;</code>
      * @return The clinicCode.
      */
     java.lang.String getClinicCode();
@@ -27110,7 +27790,7 @@ public final class Device {
      * 门店机构Code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 4;</code>
      * @return The bytes for clinicCode.
      */
     com.google.protobuf.ByteString
@@ -27121,7 +27801,16 @@ public final class Device {
      * 机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
+     * @return Whether the clinicName field is set.
+     */
+    boolean hasClinicName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 5;</code>
      * @return The clinicName.
      */
     java.lang.String getClinicName();
@@ -27130,7 +27819,7 @@ public final class Device {
      * 机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
      * @return The bytes for clinicName.
      */
     com.google.protobuf.ByteString
@@ -27141,7 +27830,16 @@ public final class Device {
      * 设备状态 1:在线；2:离线;3:停用
      * </pre>
      *
-     * <code>int32 deviceStatus = 6;</code>
+     * <code>optional int32 deviceStatus = 6;</code>
+     * @return Whether the deviceStatus field is set.
+     */
+    boolean hasDeviceStatus();
+    /**
+     * <pre>
+     * 设备状态 1:在线；2:离线;3:停用
+     * </pre>
+     *
+     * <code>optional int32 deviceStatus = 6;</code>
      * @return The deviceStatus.
      */
     int getDeviceStatus();
@@ -27151,7 +27849,16 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
+     * @return Whether the activateDate field is set.
+     */
+    boolean hasActivateDate();
+    /**
+     * <pre>
+     * 激活日期
+     * </pre>
+     *
+     * <code>optional string activateDate = 7;</code>
      * @return The activateDate.
      */
     java.lang.String getActivateDate();
@@ -27160,7 +27867,7 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
      * @return The bytes for activateDate.
      */
     com.google.protobuf.ByteString
@@ -27171,7 +27878,16 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 8;</code>
+     * <code>optional string model = 8;</code>
+     * @return Whether the model field is set.
+     */
+    boolean hasModel();
+    /**
+     * <pre>
+     * 型号
+     * </pre>
+     *
+     * <code>optional string model = 8;</code>
      * @return The model.
      */
     java.lang.String getModel();
@@ -27180,7 +27896,7 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 8;</code>
+     * <code>optional string model = 8;</code>
      * @return The bytes for model.
      */
     com.google.protobuf.ByteString
@@ -27191,7 +27907,16 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 9;</code>
+     * <code>optional string productionNo = 9;</code>
+     * @return Whether the productionNo field is set.
+     */
+    boolean hasProductionNo();
+    /**
+     * <pre>
+     * 生产编号
+     * </pre>
+     *
+     * <code>optional string productionNo = 9;</code>
      * @return The productionNo.
      */
     java.lang.String getProductionNo();
@@ -27200,7 +27925,7 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 9;</code>
+     * <code>optional string productionNo = 9;</code>
      * @return The bytes for productionNo.
      */
     com.google.protobuf.ByteString
@@ -27211,7 +27936,16 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 10;</code>
+     * <code>optional string bindDate = 10;</code>
+     * @return Whether the bindDate field is set.
+     */
+    boolean hasBindDate();
+    /**
+     * <pre>
+     * 绑定日期
+     * </pre>
+     *
+     * <code>optional string bindDate = 10;</code>
      * @return The bindDate.
      */
     java.lang.String getBindDate();
@@ -27220,7 +27954,7 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 10;</code>
+     * <code>optional string bindDate = 10;</code>
      * @return The bytes for bindDate.
      */
     com.google.protobuf.ByteString
@@ -27231,7 +27965,16 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 11;</code>
+     * <code>optional string deviceName = 11;</code>
+     * @return Whether the deviceName field is set.
+     */
+    boolean hasDeviceName();
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 11;</code>
      * @return The deviceName.
      */
     java.lang.String getDeviceName();
@@ -27240,7 +27983,7 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 11;</code>
+     * <code>optional string deviceName = 11;</code>
      * @return The bytes for deviceName.
      */
     com.google.protobuf.ByteString
@@ -27291,6 +28034,7 @@ public final class Device {
               device.Device.DeviceInfoResponse.class, device.Device.DeviceInfoResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int SN_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sn_ = "";
@@ -27346,7 +28090,19 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 2;</code>
+     * <code>optional string softwareVersion = 2;</code>
+     * @return Whether the softwareVersion field is set.
+     */
+    @java.lang.Override
+    public boolean hasSoftwareVersion() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 软件版本
+     * </pre>
+     *
+     * <code>optional string softwareVersion = 2;</code>
      * @return The softwareVersion.
      */
     @java.lang.Override
@@ -27367,7 +28123,7 @@ public final class Device {
      * 软件版本
      * </pre>
      *
-     * <code>string softwareVersion = 2;</code>
+     * <code>optional string softwareVersion = 2;</code>
      * @return The bytes for softwareVersion.
      */
     @java.lang.Override
@@ -27393,7 +28149,19 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 3;</code>
+     * <code>optional string hardwareVersion = 3;</code>
+     * @return Whether the hardwareVersion field is set.
+     */
+    @java.lang.Override
+    public boolean hasHardwareVersion() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * 硬件版本
+     * </pre>
+     *
+     * <code>optional string hardwareVersion = 3;</code>
      * @return The hardwareVersion.
      */
     @java.lang.Override
@@ -27414,7 +28182,7 @@ public final class Device {
      * 硬件版本
      * </pre>
      *
-     * <code>string hardwareVersion = 3;</code>
+     * <code>optional string hardwareVersion = 3;</code>
      * @return The bytes for hardwareVersion.
      */
     @java.lang.Override
@@ -27440,7 +28208,19 @@ public final class Device {
      * 门店机构Code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 4;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicCode() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 门店机构Code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 4;</code>
      * @return The clinicCode.
      */
     @java.lang.Override
@@ -27461,7 +28241,7 @@ public final class Device {
      * 门店机构Code
      * </pre>
      *
-     * <code>string clinicCode = 4;</code>
+     * <code>optional string clinicCode = 4;</code>
      * @return The bytes for clinicCode.
      */
     @java.lang.Override
@@ -27487,7 +28267,19 @@ public final class Device {
      * 机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
+     * @return Whether the clinicName field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicName() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 5;</code>
      * @return The clinicName.
      */
     @java.lang.Override
@@ -27508,7 +28300,7 @@ public final class Device {
      * 机构名称
      * </pre>
      *
-     * <code>string clinicName = 5;</code>
+     * <code>optional string clinicName = 5;</code>
      * @return The bytes for clinicName.
      */
     @java.lang.Override
@@ -27533,7 +28325,19 @@ public final class Device {
      * 设备状态 1:在线；2:离线;3:停用
      * </pre>
      *
-     * <code>int32 deviceStatus = 6;</code>
+     * <code>optional int32 deviceStatus = 6;</code>
+     * @return Whether the deviceStatus field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceStatus() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * 设备状态 1:在线；2:离线;3:停用
+     * </pre>
+     *
+     * <code>optional int32 deviceStatus = 6;</code>
      * @return The deviceStatus.
      */
     @java.lang.Override
@@ -27549,7 +28353,19 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
+     * @return Whether the activateDate field is set.
+     */
+    @java.lang.Override
+    public boolean hasActivateDate() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * 激活日期
+     * </pre>
+     *
+     * <code>optional string activateDate = 7;</code>
      * @return The activateDate.
      */
     @java.lang.Override
@@ -27570,7 +28386,7 @@ public final class Device {
      * 激活日期
      * </pre>
      *
-     * <code>string activateDate = 7;</code>
+     * <code>optional string activateDate = 7;</code>
      * @return The bytes for activateDate.
      */
     @java.lang.Override
@@ -27596,7 +28412,19 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 8;</code>
+     * <code>optional string model = 8;</code>
+     * @return Whether the model field is set.
+     */
+    @java.lang.Override
+    public boolean hasModel() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * 型号
+     * </pre>
+     *
+     * <code>optional string model = 8;</code>
      * @return The model.
      */
     @java.lang.Override
@@ -27617,7 +28445,7 @@ public final class Device {
      * 型号
      * </pre>
      *
-     * <code>string model = 8;</code>
+     * <code>optional string model = 8;</code>
      * @return The bytes for model.
      */
     @java.lang.Override
@@ -27643,7 +28471,19 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 9;</code>
+     * <code>optional string productionNo = 9;</code>
+     * @return Whether the productionNo field is set.
+     */
+    @java.lang.Override
+    public boolean hasProductionNo() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * 生产编号
+     * </pre>
+     *
+     * <code>optional string productionNo = 9;</code>
      * @return The productionNo.
      */
     @java.lang.Override
@@ -27664,7 +28504,7 @@ public final class Device {
      * 生产编号
      * </pre>
      *
-     * <code>string productionNo = 9;</code>
+     * <code>optional string productionNo = 9;</code>
      * @return The bytes for productionNo.
      */
     @java.lang.Override
@@ -27690,7 +28530,19 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 10;</code>
+     * <code>optional string bindDate = 10;</code>
+     * @return Whether the bindDate field is set.
+     */
+    @java.lang.Override
+    public boolean hasBindDate() {
+      return ((bitField0_ & 0x00000100) != 0);
+    }
+    /**
+     * <pre>
+     * 绑定日期
+     * </pre>
+     *
+     * <code>optional string bindDate = 10;</code>
      * @return The bindDate.
      */
     @java.lang.Override
@@ -27711,7 +28563,7 @@ public final class Device {
      * 绑定日期
      * </pre>
      *
-     * <code>string bindDate = 10;</code>
+     * <code>optional string bindDate = 10;</code>
      * @return The bytes for bindDate.
      */
     @java.lang.Override
@@ -27737,7 +28589,19 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 11;</code>
+     * <code>optional string deviceName = 11;</code>
+     * @return Whether the deviceName field is set.
+     */
+    @java.lang.Override
+    public boolean hasDeviceName() {
+      return ((bitField0_ & 0x00000200) != 0);
+    }
+    /**
+     * <pre>
+     * 设备名称
+     * </pre>
+     *
+     * <code>optional string deviceName = 11;</code>
      * @return The deviceName.
      */
     @java.lang.Override
@@ -27758,7 +28622,7 @@ public final class Device {
      * 设备名称
      * </pre>
      *
-     * <code>string deviceName = 11;</code>
+     * <code>optional string deviceName = 11;</code>
      * @return The bytes for deviceName.
      */
     @java.lang.Override
@@ -27793,34 +28657,34 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sn_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(softwareVersion_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, softwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hardwareVersion_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, hardwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, clinicCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, clinicName_);
       }
-      if (deviceStatus_ != 0) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         output.writeInt32(6, deviceStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateDate_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, activateDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(model_)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, model_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(productionNo_)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, productionNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bindDate_)) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, bindDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
+      if (((bitField0_ & 0x00000200) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, deviceName_);
       }
       getUnknownFields().writeTo(output);
@@ -27835,35 +28699,35 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sn_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(softwareVersion_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, softwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hardwareVersion_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, hardwareVersion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, clinicCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, clinicName_);
       }
-      if (deviceStatus_ != 0) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(6, deviceStatus_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(activateDate_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, activateDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(model_)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, model_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(productionNo_)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, productionNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bindDate_)) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, bindDate_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
+      if (((bitField0_ & 0x00000200) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, deviceName_);
       }
       size += getUnknownFields().getSerializedSize();
@@ -27883,26 +28747,56 @@ public final class Device {
 
       if (!getSn()
           .equals(other.getSn())) return false;
-      if (!getSoftwareVersion()
-          .equals(other.getSoftwareVersion())) return false;
-      if (!getHardwareVersion()
-          .equals(other.getHardwareVersion())) return false;
-      if (!getClinicCode()
-          .equals(other.getClinicCode())) return false;
-      if (!getClinicName()
-          .equals(other.getClinicName())) return false;
-      if (getDeviceStatus()
-          != other.getDeviceStatus()) return false;
-      if (!getActivateDate()
-          .equals(other.getActivateDate())) return false;
-      if (!getModel()
-          .equals(other.getModel())) return false;
-      if (!getProductionNo()
-          .equals(other.getProductionNo())) return false;
-      if (!getBindDate()
-          .equals(other.getBindDate())) return false;
-      if (!getDeviceName()
-          .equals(other.getDeviceName())) return false;
+      if (hasSoftwareVersion() != other.hasSoftwareVersion()) return false;
+      if (hasSoftwareVersion()) {
+        if (!getSoftwareVersion()
+            .equals(other.getSoftwareVersion())) return false;
+      }
+      if (hasHardwareVersion() != other.hasHardwareVersion()) return false;
+      if (hasHardwareVersion()) {
+        if (!getHardwareVersion()
+            .equals(other.getHardwareVersion())) return false;
+      }
+      if (hasClinicCode() != other.hasClinicCode()) return false;
+      if (hasClinicCode()) {
+        if (!getClinicCode()
+            .equals(other.getClinicCode())) return false;
+      }
+      if (hasClinicName() != other.hasClinicName()) return false;
+      if (hasClinicName()) {
+        if (!getClinicName()
+            .equals(other.getClinicName())) return false;
+      }
+      if (hasDeviceStatus() != other.hasDeviceStatus()) return false;
+      if (hasDeviceStatus()) {
+        if (getDeviceStatus()
+            != other.getDeviceStatus()) return false;
+      }
+      if (hasActivateDate() != other.hasActivateDate()) return false;
+      if (hasActivateDate()) {
+        if (!getActivateDate()
+            .equals(other.getActivateDate())) return false;
+      }
+      if (hasModel() != other.hasModel()) return false;
+      if (hasModel()) {
+        if (!getModel()
+            .equals(other.getModel())) return false;
+      }
+      if (hasProductionNo() != other.hasProductionNo()) return false;
+      if (hasProductionNo()) {
+        if (!getProductionNo()
+            .equals(other.getProductionNo())) return false;
+      }
+      if (hasBindDate() != other.hasBindDate()) return false;
+      if (hasBindDate()) {
+        if (!getBindDate()
+            .equals(other.getBindDate())) return false;
+      }
+      if (hasDeviceName() != other.hasDeviceName()) return false;
+      if (hasDeviceName()) {
+        if (!getDeviceName()
+            .equals(other.getDeviceName())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -27916,26 +28810,46 @@ public final class Device {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SN_FIELD_NUMBER;
       hash = (53 * hash) + getSn().hashCode();
-      hash = (37 * hash) + SOFTWAREVERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getSoftwareVersion().hashCode();
-      hash = (37 * hash) + HARDWAREVERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getHardwareVersion().hashCode();
-      hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getClinicCode().hashCode();
-      hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getClinicName().hashCode();
-      hash = (37 * hash) + DEVICESTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getDeviceStatus();
-      hash = (37 * hash) + ACTIVATEDATE_FIELD_NUMBER;
-      hash = (53 * hash) + getActivateDate().hashCode();
-      hash = (37 * hash) + MODEL_FIELD_NUMBER;
-      hash = (53 * hash) + getModel().hashCode();
-      hash = (37 * hash) + PRODUCTIONNO_FIELD_NUMBER;
-      hash = (53 * hash) + getProductionNo().hashCode();
-      hash = (37 * hash) + BINDDATE_FIELD_NUMBER;
-      hash = (53 * hash) + getBindDate().hashCode();
-      hash = (37 * hash) + DEVICENAME_FIELD_NUMBER;
-      hash = (53 * hash) + getDeviceName().hashCode();
+      if (hasSoftwareVersion()) {
+        hash = (37 * hash) + SOFTWAREVERSION_FIELD_NUMBER;
+        hash = (53 * hash) + getSoftwareVersion().hashCode();
+      }
+      if (hasHardwareVersion()) {
+        hash = (37 * hash) + HARDWAREVERSION_FIELD_NUMBER;
+        hash = (53 * hash) + getHardwareVersion().hashCode();
+      }
+      if (hasClinicCode()) {
+        hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicCode().hashCode();
+      }
+      if (hasClinicName()) {
+        hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicName().hashCode();
+      }
+      if (hasDeviceStatus()) {
+        hash = (37 * hash) + DEVICESTATUS_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceStatus();
+      }
+      if (hasActivateDate()) {
+        hash = (37 * hash) + ACTIVATEDATE_FIELD_NUMBER;
+        hash = (53 * hash) + getActivateDate().hashCode();
+      }
+      if (hasModel()) {
+        hash = (37 * hash) + MODEL_FIELD_NUMBER;
+        hash = (53 * hash) + getModel().hashCode();
+      }
+      if (hasProductionNo()) {
+        hash = (37 * hash) + PRODUCTIONNO_FIELD_NUMBER;
+        hash = (53 * hash) + getProductionNo().hashCode();
+      }
+      if (hasBindDate()) {
+        hash = (37 * hash) + BINDDATE_FIELD_NUMBER;
+        hash = (53 * hash) + getBindDate().hashCode();
+      }
+      if (hasDeviceName()) {
+        hash = (37 * hash) + DEVICENAME_FIELD_NUMBER;
+        hash = (53 * hash) + getDeviceName().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -28114,36 +29028,48 @@ public final class Device {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.sn_ = sn_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.softwareVersion_ = softwareVersion_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.hardwareVersion_ = hardwareVersion_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.clinicCode_ = clinicCode_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.clinicName_ = clinicName_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.deviceStatus_ = deviceStatus_;
+          to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.activateDate_ = activateDate_;
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.model_ = model_;
+          to_bitField0_ |= 0x00000040;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.productionNo_ = productionNo_;
+          to_bitField0_ |= 0x00000080;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.bindDate_ = bindDate_;
+          to_bitField0_ |= 0x00000100;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.deviceName_ = deviceName_;
+          to_bitField0_ |= 0x00000200;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -28195,50 +29121,50 @@ public final class Device {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getSoftwareVersion().isEmpty()) {
+        if (other.hasSoftwareVersion()) {
           softwareVersion_ = other.softwareVersion_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getHardwareVersion().isEmpty()) {
+        if (other.hasHardwareVersion()) {
           hardwareVersion_ = other.hardwareVersion_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getClinicCode().isEmpty()) {
+        if (other.hasClinicCode()) {
           clinicCode_ = other.clinicCode_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getClinicName().isEmpty()) {
+        if (other.hasClinicName()) {
           clinicName_ = other.clinicName_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (other.getDeviceStatus() != 0) {
+        if (other.hasDeviceStatus()) {
           setDeviceStatus(other.getDeviceStatus());
         }
-        if (!other.getActivateDate().isEmpty()) {
+        if (other.hasActivateDate()) {
           activateDate_ = other.activateDate_;
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (!other.getModel().isEmpty()) {
+        if (other.hasModel()) {
           model_ = other.model_;
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getProductionNo().isEmpty()) {
+        if (other.hasProductionNo()) {
           productionNo_ = other.productionNo_;
           bitField0_ |= 0x00000100;
           onChanged();
         }
-        if (!other.getBindDate().isEmpty()) {
+        if (other.hasBindDate()) {
           bindDate_ = other.bindDate_;
           bitField0_ |= 0x00000200;
           onChanged();
         }
-        if (!other.getDeviceName().isEmpty()) {
+        if (other.hasDeviceName()) {
           deviceName_ = other.deviceName_;
           bitField0_ |= 0x00000400;
           onChanged();
@@ -28439,7 +29365,18 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 2;</code>
+       * <code>optional string softwareVersion = 2;</code>
+       * @return Whether the softwareVersion field is set.
+       */
+      public boolean hasSoftwareVersion() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 软件版本
+       * </pre>
+       *
+       * <code>optional string softwareVersion = 2;</code>
        * @return The softwareVersion.
        */
       public java.lang.String getSoftwareVersion() {
@@ -28459,7 +29396,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 2;</code>
+       * <code>optional string softwareVersion = 2;</code>
        * @return The bytes for softwareVersion.
        */
       public com.google.protobuf.ByteString
@@ -28480,7 +29417,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 2;</code>
+       * <code>optional string softwareVersion = 2;</code>
        * @param value The softwareVersion to set.
        * @return This builder for chaining.
        */
@@ -28497,7 +29434,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 2;</code>
+       * <code>optional string softwareVersion = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearSoftwareVersion() {
@@ -28511,7 +29448,7 @@ public final class Device {
        * 软件版本
        * </pre>
        *
-       * <code>string softwareVersion = 2;</code>
+       * <code>optional string softwareVersion = 2;</code>
        * @param value The bytes for softwareVersion to set.
        * @return This builder for chaining.
        */
@@ -28531,7 +29468,18 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 3;</code>
+       * <code>optional string hardwareVersion = 3;</code>
+       * @return Whether the hardwareVersion field is set.
+       */
+      public boolean hasHardwareVersion() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 硬件版本
+       * </pre>
+       *
+       * <code>optional string hardwareVersion = 3;</code>
        * @return The hardwareVersion.
        */
       public java.lang.String getHardwareVersion() {
@@ -28551,7 +29499,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 3;</code>
+       * <code>optional string hardwareVersion = 3;</code>
        * @return The bytes for hardwareVersion.
        */
       public com.google.protobuf.ByteString
@@ -28572,7 +29520,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 3;</code>
+       * <code>optional string hardwareVersion = 3;</code>
        * @param value The hardwareVersion to set.
        * @return This builder for chaining.
        */
@@ -28589,7 +29537,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 3;</code>
+       * <code>optional string hardwareVersion = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearHardwareVersion() {
@@ -28603,7 +29551,7 @@ public final class Device {
        * 硬件版本
        * </pre>
        *
-       * <code>string hardwareVersion = 3;</code>
+       * <code>optional string hardwareVersion = 3;</code>
        * @param value The bytes for hardwareVersion to set.
        * @return This builder for chaining.
        */
@@ -28623,7 +29571,18 @@ public final class Device {
        * 门店机构Code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 4;</code>
+       * @return Whether the clinicCode field is set.
+       */
+      public boolean hasClinicCode() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 门店机构Code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 4;</code>
        * @return The clinicCode.
        */
       public java.lang.String getClinicCode() {
@@ -28643,7 +29602,7 @@ public final class Device {
        * 门店机构Code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 4;</code>
        * @return The bytes for clinicCode.
        */
       public com.google.protobuf.ByteString
@@ -28664,7 +29623,7 @@ public final class Device {
        * 门店机构Code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 4;</code>
        * @param value The clinicCode to set.
        * @return This builder for chaining.
        */
@@ -28681,7 +29640,7 @@ public final class Device {
        * 门店机构Code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearClinicCode() {
@@ -28695,7 +29654,7 @@ public final class Device {
        * 门店机构Code
        * </pre>
        *
-       * <code>string clinicCode = 4;</code>
+       * <code>optional string clinicCode = 4;</code>
        * @param value The bytes for clinicCode to set.
        * @return This builder for chaining.
        */
@@ -28715,7 +29674,18 @@ public final class Device {
        * 机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
+       * @return Whether the clinicName field is set.
+       */
+      public boolean hasClinicName() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 5;</code>
        * @return The clinicName.
        */
       public java.lang.String getClinicName() {
@@ -28735,7 +29705,7 @@ public final class Device {
        * 机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @return The bytes for clinicName.
        */
       public com.google.protobuf.ByteString
@@ -28756,7 +29726,7 @@ public final class Device {
        * 机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @param value The clinicName to set.
        * @return This builder for chaining.
        */
@@ -28773,7 +29743,7 @@ public final class Device {
        * 机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearClinicName() {
@@ -28787,7 +29757,7 @@ public final class Device {
        * 机构名称
        * </pre>
        *
-       * <code>string clinicName = 5;</code>
+       * <code>optional string clinicName = 5;</code>
        * @param value The bytes for clinicName to set.
        * @return This builder for chaining.
        */
@@ -28807,7 +29777,19 @@ public final class Device {
        * 设备状态 1:在线；2:离线;3:停用
        * </pre>
        *
-       * <code>int32 deviceStatus = 6;</code>
+       * <code>optional int32 deviceStatus = 6;</code>
+       * @return Whether the deviceStatus field is set.
+       */
+      @java.lang.Override
+      public boolean hasDeviceStatus() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * 设备状态 1:在线；2:离线;3:停用
+       * </pre>
+       *
+       * <code>optional int32 deviceStatus = 6;</code>
        * @return The deviceStatus.
        */
       @java.lang.Override
@@ -28819,7 +29801,7 @@ public final class Device {
        * 设备状态 1:在线；2:离线;3:停用
        * </pre>
        *
-       * <code>int32 deviceStatus = 6;</code>
+       * <code>optional int32 deviceStatus = 6;</code>
        * @param value The deviceStatus to set.
        * @return This builder for chaining.
        */
@@ -28835,7 +29817,7 @@ public final class Device {
        * 设备状态 1:在线；2:离线;3:停用
        * </pre>
        *
-       * <code>int32 deviceStatus = 6;</code>
+       * <code>optional int32 deviceStatus = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceStatus() {
@@ -28851,7 +29833,18 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
+       * @return Whether the activateDate field is set.
+       */
+      public boolean hasActivateDate() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 激活日期
+       * </pre>
+       *
+       * <code>optional string activateDate = 7;</code>
        * @return The activateDate.
        */
       public java.lang.String getActivateDate() {
@@ -28871,7 +29864,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @return The bytes for activateDate.
        */
       public com.google.protobuf.ByteString
@@ -28892,7 +29885,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @param value The activateDate to set.
        * @return This builder for chaining.
        */
@@ -28909,7 +29902,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivateDate() {
@@ -28923,7 +29916,7 @@ public final class Device {
        * 激活日期
        * </pre>
        *
-       * <code>string activateDate = 7;</code>
+       * <code>optional string activateDate = 7;</code>
        * @param value The bytes for activateDate to set.
        * @return This builder for chaining.
        */
@@ -28943,7 +29936,18 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 8;</code>
+       * <code>optional string model = 8;</code>
+       * @return Whether the model field is set.
+       */
+      public boolean hasModel() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * 型号
+       * </pre>
+       *
+       * <code>optional string model = 8;</code>
        * @return The model.
        */
       public java.lang.String getModel() {
@@ -28963,7 +29967,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 8;</code>
+       * <code>optional string model = 8;</code>
        * @return The bytes for model.
        */
       public com.google.protobuf.ByteString
@@ -28984,7 +29988,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 8;</code>
+       * <code>optional string model = 8;</code>
        * @param value The model to set.
        * @return This builder for chaining.
        */
@@ -29001,7 +30005,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 8;</code>
+       * <code>optional string model = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearModel() {
@@ -29015,7 +30019,7 @@ public final class Device {
        * 型号
        * </pre>
        *
-       * <code>string model = 8;</code>
+       * <code>optional string model = 8;</code>
        * @param value The bytes for model to set.
        * @return This builder for chaining.
        */
@@ -29035,7 +30039,18 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 9;</code>
+       * <code>optional string productionNo = 9;</code>
+       * @return Whether the productionNo field is set.
+       */
+      public boolean hasProductionNo() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       * 生产编号
+       * </pre>
+       *
+       * <code>optional string productionNo = 9;</code>
        * @return The productionNo.
        */
       public java.lang.String getProductionNo() {
@@ -29055,7 +30070,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 9;</code>
+       * <code>optional string productionNo = 9;</code>
        * @return The bytes for productionNo.
        */
       public com.google.protobuf.ByteString
@@ -29076,7 +30091,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 9;</code>
+       * <code>optional string productionNo = 9;</code>
        * @param value The productionNo to set.
        * @return This builder for chaining.
        */
@@ -29093,7 +30108,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 9;</code>
+       * <code>optional string productionNo = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearProductionNo() {
@@ -29107,7 +30122,7 @@ public final class Device {
        * 生产编号
        * </pre>
        *
-       * <code>string productionNo = 9;</code>
+       * <code>optional string productionNo = 9;</code>
        * @param value The bytes for productionNo to set.
        * @return This builder for chaining.
        */
@@ -29127,7 +30142,18 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 10;</code>
+       * <code>optional string bindDate = 10;</code>
+       * @return Whether the bindDate field is set.
+       */
+      public boolean hasBindDate() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       * 绑定日期
+       * </pre>
+       *
+       * <code>optional string bindDate = 10;</code>
        * @return The bindDate.
        */
       public java.lang.String getBindDate() {
@@ -29147,7 +30173,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 10;</code>
+       * <code>optional string bindDate = 10;</code>
        * @return The bytes for bindDate.
        */
       public com.google.protobuf.ByteString
@@ -29168,7 +30194,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 10;</code>
+       * <code>optional string bindDate = 10;</code>
        * @param value The bindDate to set.
        * @return This builder for chaining.
        */
@@ -29185,7 +30211,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 10;</code>
+       * <code>optional string bindDate = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearBindDate() {
@@ -29199,7 +30225,7 @@ public final class Device {
        * 绑定日期
        * </pre>
        *
-       * <code>string bindDate = 10;</code>
+       * <code>optional string bindDate = 10;</code>
        * @param value The bytes for bindDate to set.
        * @return This builder for chaining.
        */
@@ -29219,7 +30245,18 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 11;</code>
+       * <code>optional string deviceName = 11;</code>
+       * @return Whether the deviceName field is set.
+       */
+      public boolean hasDeviceName() {
+        return ((bitField0_ & 0x00000400) != 0);
+      }
+      /**
+       * <pre>
+       * 设备名称
+       * </pre>
+       *
+       * <code>optional string deviceName = 11;</code>
        * @return The deviceName.
        */
       public java.lang.String getDeviceName() {
@@ -29239,7 +30276,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 11;</code>
+       * <code>optional string deviceName = 11;</code>
        * @return The bytes for deviceName.
        */
       public com.google.protobuf.ByteString
@@ -29260,7 +30297,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 11;</code>
+       * <code>optional string deviceName = 11;</code>
        * @param value The deviceName to set.
        * @return This builder for chaining.
        */
@@ -29277,7 +30314,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 11;</code>
+       * <code>optional string deviceName = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceName() {
@@ -29291,7 +30328,7 @@ public final class Device {
        * 设备名称
        * </pre>
        *
-       * <code>string deviceName = 11;</code>
+       * <code>optional string deviceName = 11;</code>
        * @param value The bytes for deviceName to set.
        * @return This builder for chaining.
        */
@@ -29540,108 +30577,122 @@ public final class Device {
       "viceStatus\"}\n\034DeviceInfoListVoPageRespon" +
       "se\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\r\n\005tot" +
       "al\030\003 \001(\003\022/\n\005items\030\004 \003(\0132 .device.DeviceI" +
-      "nfoListVoResponse\"\346\001\n\030DeviceInfoListVoRe" +
-      "sponse\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r" +
-      "\n\005model\030\003 \001(\t\022\017\n\007typeStr\030\004 \001(\t\022\022\n\nclinic" +
-      "Name\030\005 \001(\t\022\031\n\021activateStatusStr\030\006 \001(\t\022\024\n" +
-      "\014activateDate\030\007 \001(\t\022\026\n\016lastUploadTime\030\010 " +
-      "\001(\t\022\027\n\017deviceStatusStr\030\t \001(\t\022\024\n\014deviceSt" +
-      "atus\030\013 \001(\005\"-\n\027QueryDeviceCountRequest\022\022\n" +
-      "\nclinicCode\030\001 \001(\t\"\333\001\n\025DeviceCountVoRespo" +
-      "nse\022\025\n\010countNum\030\001 \001(\003H\000\210\001\001\022\026\n\tonLineNum\030" +
-      "\002 \001(\003H\001\210\001\001\022\027\n\noffLineNum\030\003 \001(\003H\002\210\001\001\022\025\n\010u" +
-      "nUseNum\030\004 \001(\003H\003\210\001\001\022\032\n\runActivateNum\030\005 \001(" +
-      "\003H\004\210\001\001B\013\n\t_countNumB\014\n\n_onLineNumB\r\n\013_of" +
-      "fLineNumB\013\n\t_unUseNumB\020\n\016_unActivateNum\"" +
-      "$\n\026QueryDeviceInfoRequest\022\n\n\002sn\030\001 \001(\t\"\372\001" +
-      "\n\024DeviceInfoVoResponse\022\n\n\002sn\030\001 \001(\t\022\017\n\007ty" +
-      "peStr\030\002 \001(\t\022\024\n\014productionNo\030\003 \001(\t\022\027\n\017sof" +
-      "twareVersion\030\004 \001(\t\022\027\n\017hardwareVersion\030\005 " +
-      "\001(\t\022\022\n\nclinicName\030\006 \001(\t\022\024\n\014activateDate\030" +
-      "\007 \001(\t\022\020\n\010bindDate\030\010 \001(\t\022\027\n\017deviceStatusS" +
-      "tr\030\t \001(\t\022\024\n\014deviceStatus\030\n \001(\005\022\022\n\nclinic" +
-      "Code\030\013 \001(\t\":\n\034QueryDeviceServiceNumReque" +
-      "st\022\n\n\002sn\030\001 \001(\t\022\016\n\006offset\030\002 \001(\005\"F\n\032Device" +
-      "ServiceNumVoResponse\022(\n\004item\030\001 \003(\0132\032.dev" +
-      "ice.DeviceServiceNumVo\"O\n\022DeviceServiceN" +
-      "umVo\022\030\n\013useNumCount\030\001 \001(\003H\000\210\001\001\022\017\n\007dateSt" +
-      "r\030\002 \001(\tB\016\n\014_useNumCount\"\263\001\n\030DeviceLogQue" +
-      "ryDtoRequest\022\n\n\002sn\030\001 \001(\t\022\026\n\teventType\030\002 " +
-      "\001(\005H\000\210\001\001\022\026\n\tstartTime\030\003 \001(\tH\001\210\001\001\022\024\n\007endT" +
-      "ime\030\004 \001(\tH\002\210\001\001\022\017\n\007current\030\005 \001(\005\022\014\n\004size\030" +
-      "\006 \001(\005B\014\n\n_eventTypeB\014\n\n_startTimeB\n\n\010_en" +
-      "dTime\"\201\001\n\027DeviceLogVoPageResponse\022\017\n\007cur" +
-      "rent\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\022\n\005total\030\003 \001(\003H" +
-      "\000\210\001\001\022)\n\004item\030\004 \003(\0132\033.device.DeviceLogVoR" +
-      "esponseB\010\n\006_total\"e\n\023DeviceLogVoResponse" +
-      "\022\024\n\014eventTypeStr\030\001 \001(\t\022\026\n\teventInfo\030\002 \001(" +
-      "\tH\000\210\001\001\022\022\n\ncreateTime\030\003 \001(\tB\014\n\n_eventInfo" +
-      "\"%\n\027DeactivateDeviceRequest\022\n\n\002sn\030\001 \001(\t\"" +
-      "(\n\030DeactivateDeviceResponse\022\014\n\004flag\030\001 \001(" +
-      "\010\"c\n\021ClinicListRequest\022\027\n\nclinicCode\030\001 \001" +
-      "(\tH\000\210\001\001\022\027\n\nclinicName\030\002 \001(\tH\001\210\001\001B\r\n\013_cli" +
-      "nicCodeB\r\n\013_clinicName\"6\n\022ClinicListResp" +
-      "onse\022 \n\004item\030\001 \003(\0132\022.device.ClinicInfo\"4" +
-      "\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(\t\022\022\n\nclin" +
-      "icName\030\002 \001(\t\":\n\030UnboundDeviceListRequest" +
-      "\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\">\n\031Unbo" +
-      "undDeviceListResponse\022!\n\005items\030\001 \003(\0132\022.d" +
-      "evice.DeviceInfo\";\n\nDeviceInfo\022\n\n\002sn\030\001 \001" +
-      "(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model\030\003 \001(\t\"8\n" +
-      "\021BindDeviceRequest\022\022\n\nclinicCode\030\001 \001(\t\022\017" +
-      "\n\007snCodes\030\002 \003(\t\"\"\n\022BindDeviceResponse\022\014\n" +
-      "\004flag\030\001 \001(\010\"\221\001\n\020HeartbeatRequest\022\n\n\002sn\030\001" +
-      " \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022\034\n\017hardwar" +
-      "eVersion\030\003 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH" +
-      "\001\210\001\001B\022\n\020_hardwareVersionB\r\n\013_clinicCode\"" +
-      "!\n\021HeartbeatResponse\022\014\n\004flag\030\001 \001(\010\"&\n\023Sn" +
-      "CodesQueryRequest\022\017\n\007snCodes\030\001 \003(\t\"C\n\026De" +
-      "viceInfoListResponse\022)\n\005items\030\001 \003(\0132\032.de" +
-      "vice.DeviceInfoResponse\"\361\001\n\022DeviceInfoRe" +
-      "sponse\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareVersion\030\002 " +
-      "\001(\t\022\027\n\017hardwareVersion\030\003 \001(\t\022\022\n\nclinicCo" +
-      "de\030\004 \001(\t\022\022\n\nclinicName\030\005 \001(\t\022\024\n\014deviceSt" +
-      "atus\030\006 \001(\005\022\024\n\014activateDate\030\007 \001(\t\022\r\n\005mode" +
-      "l\030\010 \001(\t\022\024\n\014productionNo\030\t \001(\t\022\020\n\010bindDat" +
-      "e\030\n \001(\t\022\022\n\ndeviceName\030\013 \001(\t2\222\013\n\rDeviceSe" +
-      "rvice\022s\n\017QueryDeviceList\022\032.device.Device" +
-      "InfoQueryDto\032$.device.DeviceInfoListVoPa" +
-      "geResponse\"\036\202\323\344\223\002\030\"\023/device-manage/list:" +
-      "\001*\022p\n\020QueryDeviceCount\022\037.device.QueryDev" +
-      "iceCountRequest\032\035.device.DeviceCountVoRe" +
-      "sponse\"\034\202\323\344\223\002\026\022\024/device-manage/count\022p\n\023" +
-      "QueryDeviceInfoBySn\022\036.device.QueryDevice" +
-      "InfoRequest\032\034.device.DeviceInfoVoRespons" +
-      "e\"\033\202\323\344\223\002\025\022\023/device-manage/info\022\214\001\n\032Query" +
-      "ServiceNumByTimeRange\022$.device.QueryDevi" +
-      "ceServiceNumRequest\032\".device.DeviceServi" +
-      "ceNumVoResponse\"$\202\323\344\223\002\036\022\034/device-manage/" +
-      "service-count\022|\n\016QueryDeviceLog\022 .device" +
-      ".DeviceLogQueryDtoRequest\032\037.device.Devic" +
-      "eLogVoPageResponse\"\'\202\323\344\223\002!\"\034/device-mana" +
-      "ge/usage-history:\001*\022{\n\020DeactivateDevice\022" +
-      "\037.device.DeactivateDeviceRequest\032 .devic" +
-      "e.DeactivateDeviceResponse\"$\202\323\344\223\002\036\"\031/dev" +
-      "ice-manage/deactivate:\001*\022l\n\017QueryClinicL" +
-      "ist\022\031.device.ClinicListRequest\032\032.device." +
-      "ClinicListResponse\"\"\202\323\344\223\002\034\022\032/device-mana" +
-      "ge/clinic-list\022\205\001\n\026QueryUnboundDeviceLis" +
-      "t\022 .device.UnboundDeviceListRequest\032!.de" +
-      "vice.UnboundDeviceListResponse\"&\202\323\344\223\002 \"\033" +
-      "/device-manage/unbound-list:\001*\022c\n\nBindDe" +
-      "vice\022\031.device.BindDeviceRequest\032\032.device" +
-      ".BindDeviceResponse\"\036\202\323\344\223\002\030\"\023/device-man" +
-      "age/bind:\001*\022e\n\tHeartbeat\022\030.device.Heartb" +
-      "eatRequest\032\031.device.HeartbeatResponse\"#\202" +
-      "\323\344\223\002\035\"\030/device-manage/heartbeat:\001*\022\200\001\n\026Q" +
-      "ueryDeviceAllInfoBySn\022\033.device.SnCodesQu" +
-      "eryRequest\032\036.device.DeviceInfoListRespon" +
-      "se\")\202\323\344\223\002#\"\036/device-manage/device-all-in" +
-      "fo:\001*\022Y\n\006Unbind\022\025.device.UnBindRequest\032\026" +
-      ".device.UnBindResponse\" \202\323\344\223\002\032\"\025/device-" +
-      "manage/unbind:\001*B:\n\006deviceB\006DeviceZ(gitl" +
-      "ab.yzygs.com/physician/idl/go/deviceb\006pr" +
-      "oto3"
+      "nfoListVoResponse\"\246\003\n\030DeviceInfoListVoRe" +
+      "sponse\022\n\n\002sn\030\001 \001(\t\022\027\n\ndeviceName\030\002 \001(\tH\000" +
+      "\210\001\001\022\022\n\005model\030\003 \001(\tH\001\210\001\001\022\024\n\007typeStr\030\004 \001(\t" +
+      "H\002\210\001\001\022\027\n\nclinicName\030\005 \001(\tH\003\210\001\001\022\036\n\021activa" +
+      "teStatusStr\030\006 \001(\tH\004\210\001\001\022\031\n\014activateDate\030\007" +
+      " \001(\tH\005\210\001\001\022\033\n\016lastUploadTime\030\010 \001(\tH\006\210\001\001\022\034" +
+      "\n\017deviceStatusStr\030\t \001(\tH\007\210\001\001\022\031\n\014deviceSt" +
+      "atus\030\013 \001(\005H\010\210\001\001B\r\n\013_deviceNameB\010\n\006_model" +
+      "B\n\n\010_typeStrB\r\n\013_clinicNameB\024\n\022_activate" +
+      "StatusStrB\017\n\r_activateDateB\021\n\017_lastUploa" +
+      "dTimeB\022\n\020_deviceStatusStrB\017\n\r_deviceStat" +
+      "us\"-\n\027QueryDeviceCountRequest\022\022\n\nclinicC" +
+      "ode\030\001 \001(\t\"\333\001\n\025DeviceCountVoResponse\022\025\n\010c" +
+      "ountNum\030\001 \001(\003H\000\210\001\001\022\026\n\tonLineNum\030\002 \001(\003H\001\210" +
+      "\001\001\022\027\n\noffLineNum\030\003 \001(\003H\002\210\001\001\022\025\n\010unUseNum\030" +
+      "\004 \001(\003H\003\210\001\001\022\032\n\runActivateNum\030\005 \001(\003H\004\210\001\001B\013" +
+      "\n\t_countNumB\014\n\n_onLineNumB\r\n\013_offLineNum" +
+      "B\013\n\t_unUseNumB\020\n\016_unActivateNum\"$\n\026Query" +
+      "DeviceInfoRequest\022\n\n\002sn\030\001 \001(\t\"\253\003\n\024Device" +
+      "InfoVoResponse\022\n\n\002sn\030\001 \001(\t\022\017\n\007typeStr\030\002 " +
+      "\001(\t\022\031\n\014productionNo\030\003 \001(\tH\000\210\001\001\022\034\n\017softwa" +
+      "reVersion\030\004 \001(\tH\001\210\001\001\022\034\n\017hardwareVersion\030" +
+      "\005 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\006 \001(\tH\003\210\001\001\022\031\n\014a" +
+      "ctivateDate\030\007 \001(\tH\004\210\001\001\022\025\n\010bindDate\030\010 \001(\t" +
+      "H\005\210\001\001\022\034\n\017deviceStatusStr\030\t \001(\tH\006\210\001\001\022\024\n\014d" +
+      "eviceStatus\030\n \001(\005\022\027\n\nclinicCode\030\013 \001(\tH\007\210" +
+      "\001\001B\017\n\r_productionNoB\022\n\020_softwareVersionB" +
+      "\022\n\020_hardwareVersionB\r\n\013_clinicNameB\017\n\r_a" +
+      "ctivateDateB\013\n\t_bindDateB\022\n\020_deviceStatu" +
+      "sStrB\r\n\013_clinicCode\":\n\034QueryDeviceServic" +
+      "eNumRequest\022\n\n\002sn\030\001 \001(\t\022\016\n\006offset\030\002 \001(\005\"" +
+      "F\n\032DeviceServiceNumVoResponse\022(\n\004item\030\001 " +
+      "\003(\0132\032.device.DeviceServiceNumVo\"O\n\022Devic" +
+      "eServiceNumVo\022\030\n\013useNumCount\030\001 \001(\003H\000\210\001\001\022" +
+      "\017\n\007dateStr\030\002 \001(\tB\016\n\014_useNumCount\"\263\001\n\030Dev" +
+      "iceLogQueryDtoRequest\022\n\n\002sn\030\001 \001(\t\022\026\n\teve" +
+      "ntType\030\002 \001(\005H\000\210\001\001\022\026\n\tstartTime\030\003 \001(\tH\001\210\001" +
+      "\001\022\024\n\007endTime\030\004 \001(\tH\002\210\001\001\022\017\n\007current\030\005 \001(\005" +
+      "\022\014\n\004size\030\006 \001(\005B\014\n\n_eventTypeB\014\n\n_startTi" +
+      "meB\n\n\010_endTime\"\201\001\n\027DeviceLogVoPageRespon" +
+      "se\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\022\n\005tot" +
+      "al\030\003 \001(\003H\000\210\001\001\022)\n\004item\030\004 \003(\0132\033.device.Dev" +
+      "iceLogVoResponseB\010\n\006_total\"e\n\023DeviceLogV" +
+      "oResponse\022\024\n\014eventTypeStr\030\001 \001(\t\022\026\n\tevent" +
+      "Info\030\002 \001(\tH\000\210\001\001\022\022\n\ncreateTime\030\003 \001(\tB\014\n\n_" +
+      "eventInfo\"%\n\027DeactivateDeviceRequest\022\n\n\002" +
+      "sn\030\001 \001(\t\"(\n\030DeactivateDeviceResponse\022\014\n\004" +
+      "flag\030\001 \001(\010\"c\n\021ClinicListRequest\022\027\n\nclini" +
+      "cCode\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicName\030\002 \001(\tH\001\210\001" +
+      "\001B\r\n\013_clinicCodeB\r\n\013_clinicName\"6\n\022Clini" +
+      "cListResponse\022 \n\004item\030\001 \003(\0132\022.device.Cli" +
+      "nicInfo\"4\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(" +
+      "\t\022\022\n\nclinicName\030\002 \001(\t\":\n\030UnboundDeviceLi" +
+      "stRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(" +
+      "\t\">\n\031UnboundDeviceListResponse\022!\n\005items\030" +
+      "\001 \003(\0132\022.device.DeviceInfo\";\n\nDeviceInfo\022" +
+      "\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model" +
+      "\030\003 \001(\t\"8\n\021BindDeviceRequest\022\022\n\nclinicCod" +
+      "e\030\001 \001(\t\022\017\n\007snCodes\030\002 \003(\t\"\"\n\022BindDeviceRe" +
+      "sponse\022\014\n\004flag\030\001 \001(\010\"\221\001\n\020HeartbeatReques" +
+      "t\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022\034" +
+      "\n\017hardwareVersion\030\003 \001(\tH\000\210\001\001\022\027\n\nclinicCo" +
+      "de\030\004 \001(\tH\001\210\001\001B\022\n\020_hardwareVersionB\r\n\013_cl" +
+      "inicCode\"!\n\021HeartbeatResponse\022\014\n\004flag\030\001 " +
+      "\001(\010\"&\n\023SnCodesQueryRequest\022\017\n\007snCodes\030\001 " +
+      "\003(\t\"C\n\026DeviceInfoListResponse\022)\n\005items\030\001" +
+      " \003(\0132\032.device.DeviceInfoResponse\"\302\003\n\022Dev" +
+      "iceInfoResponse\022\n\n\002sn\030\001 \001(\t\022\034\n\017softwareV" +
+      "ersion\030\002 \001(\tH\000\210\001\001\022\034\n\017hardwareVersion\030\003 \001" +
+      "(\tH\001\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH\002\210\001\001\022\027\n\nclin" +
+      "icName\030\005 \001(\tH\003\210\001\001\022\031\n\014deviceStatus\030\006 \001(\005H" +
+      "\004\210\001\001\022\031\n\014activateDate\030\007 \001(\tH\005\210\001\001\022\022\n\005model" +
+      "\030\010 \001(\tH\006\210\001\001\022\031\n\014productionNo\030\t \001(\tH\007\210\001\001\022\025" +
+      "\n\010bindDate\030\n \001(\tH\010\210\001\001\022\027\n\ndeviceName\030\013 \001(" +
+      "\tH\t\210\001\001B\022\n\020_softwareVersionB\022\n\020_hardwareV" +
+      "ersionB\r\n\013_clinicCodeB\r\n\013_clinicNameB\017\n\r" +
+      "_deviceStatusB\017\n\r_activateDateB\010\n\006_model" +
+      "B\017\n\r_productionNoB\013\n\t_bindDateB\r\n\013_devic" +
+      "eName2\222\013\n\rDeviceService\022s\n\017QueryDeviceLi" +
+      "st\022\032.device.DeviceInfoQueryDto\032$.device." +
+      "DeviceInfoListVoPageResponse\"\036\202\323\344\223\002\030\"\023/d" +
+      "evice-manage/list:\001*\022p\n\020QueryDeviceCount" +
+      "\022\037.device.QueryDeviceCountRequest\032\035.devi" +
+      "ce.DeviceCountVoResponse\"\034\202\323\344\223\002\026\022\024/devic" +
+      "e-manage/count\022p\n\023QueryDeviceInfoBySn\022\036." +
+      "device.QueryDeviceInfoRequest\032\034.device.D" +
+      "eviceInfoVoResponse\"\033\202\323\344\223\002\025\022\023/device-man" +
+      "age/info\022\214\001\n\032QueryServiceNumByTimeRange\022" +
+      "$.device.QueryDeviceServiceNumRequest\032\"." +
+      "device.DeviceServiceNumVoResponse\"$\202\323\344\223\002" +
+      "\036\022\034/device-manage/service-count\022|\n\016Query" +
+      "DeviceLog\022 .device.DeviceLogQueryDtoRequ" +
+      "est\032\037.device.DeviceLogVoPageResponse\"\'\202\323" +
+      "\344\223\002!\"\034/device-manage/usage-history:\001*\022{\n" +
+      "\020DeactivateDevice\022\037.device.DeactivateDev" +
+      "iceRequest\032 .device.DeactivateDeviceResp" +
+      "onse\"$\202\323\344\223\002\036\"\031/device-manage/deactivate:" +
+      "\001*\022l\n\017QueryClinicList\022\031.device.ClinicLis" +
+      "tRequest\032\032.device.ClinicListResponse\"\"\202\323" +
+      "\344\223\002\034\022\032/device-manage/clinic-list\022\205\001\n\026Que" +
+      "ryUnboundDeviceList\022 .device.UnboundDevi" +
+      "ceListRequest\032!.device.UnboundDeviceList" +
+      "Response\"&\202\323\344\223\002 \"\033/device-manage/unbound" +
+      "-list:\001*\022c\n\nBindDevice\022\031.device.BindDevi" +
+      "ceRequest\032\032.device.BindDeviceResponse\"\036\202" +
+      "\323\344\223\002\030\"\023/device-manage/bind:\001*\022e\n\tHeartbe" +
+      "at\022\030.device.HeartbeatRequest\032\031.device.He" +
+      "artbeatResponse\"#\202\323\344\223\002\035\"\030/device-manage/" +
+      "heartbeat:\001*\022\200\001\n\026QueryDeviceAllInfoBySn\022" +
+      "\033.device.SnCodesQueryRequest\032\036.device.De" +
+      "viceInfoListResponse\")\202\323\344\223\002#\"\036/device-ma" +
+      "nage/device-all-info:\001*\022Y\n\006Unbind\022\025.devi" +
+      "ce.UnBindRequest\032\026.device.UnBindResponse" +
+      "\" \202\323\344\223\002\032\"\025/device-manage/unbind:\001*B:\n\006de" +
+      "viceB\006DeviceZ(gitlab.yzygs.com/physician" +
+      "/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -29678,7 +30729,7 @@ public final class Device {
     internal_static_device_DeviceInfoListVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoListVoResponse_descriptor,
-        new java.lang.String[] { "Sn", "DeviceName", "Model", "TypeStr", "ClinicName", "ActivateStatusStr", "ActivateDate", "LastUploadTime", "DeviceStatusStr", "DeviceStatus", });
+        new java.lang.String[] { "Sn", "DeviceName", "Model", "TypeStr", "ClinicName", "ActivateStatusStr", "ActivateDate", "LastUploadTime", "DeviceStatusStr", "DeviceStatus", "DeviceName", "Model", "TypeStr", "ClinicName", "ActivateStatusStr", "ActivateDate", "LastUploadTime", "DeviceStatusStr", "DeviceStatus", });
     internal_static_device_QueryDeviceCountRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_device_QueryDeviceCountRequest_fieldAccessorTable = new
@@ -29702,7 +30753,7 @@ public final class Device {
     internal_static_device_DeviceInfoVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoVoResponse_descriptor,
-        new java.lang.String[] { "Sn", "TypeStr", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "DeviceStatus", "ClinicCode", });
+        new java.lang.String[] { "Sn", "TypeStr", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "DeviceStatus", "ClinicCode", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "ClinicCode", });
     internal_static_device_QueryDeviceServiceNumRequest_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_device_QueryDeviceServiceNumRequest_fieldAccessorTable = new
@@ -29828,7 +30879,7 @@ public final class Device {
     internal_static_device_DeviceInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoResponse_descriptor,
-        new java.lang.String[] { "Sn", "SoftwareVersion", "HardwareVersion", "ClinicCode", "ClinicName", "DeviceStatus", "ActivateDate", "Model", "ProductionNo", "BindDate", "DeviceName", });
+        new java.lang.String[] { "Sn", "SoftwareVersion", "HardwareVersion", "ClinicCode", "ClinicName", "DeviceStatus", "ActivateDate", "Model", "ProductionNo", "BindDate", "DeviceName", "SoftwareVersion", "HardwareVersion", "ClinicCode", "ClinicName", "DeviceStatus", "ActivateDate", "Model", "ProductionNo", "BindDate", "DeviceName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
