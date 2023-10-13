@@ -155,36 +155,12 @@
         },
         "parameters": [
           {
-            "name": "patient_id",
-            "description": "患者ID",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "symptoms_elem_code",
-            "description": "症素code",
-            "in": "query",
-            "required": false,
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "collectionFormat": "multi"
-          },
-          {
-            "name": "outpatient_no",
-            "description": "门诊流水号",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/assisted_consultationMultipleDiagnosticMergingParam"
+            }
           }
         ],
         "tags": [
@@ -398,6 +374,30 @@
             "$ref": "#/definitions/assisted_consultationData"
           },
           "title": "药材信息"
+        }
+      }
+    },
+    "assisted_consultationMultipleDiagnosticMergingParam": {
+      "type": "object",
+      "properties": {
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "symptoms_elem_code": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "症素code"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },

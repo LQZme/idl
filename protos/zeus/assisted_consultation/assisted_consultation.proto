@@ -33,6 +33,7 @@ service AssistedConsultationService {
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingParam)returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
     option (google.api.http) = {
       post: "/v1/assisted_consultation/multiple_diagnostic_merging"
+      body: "*"
     };
   };
 }
