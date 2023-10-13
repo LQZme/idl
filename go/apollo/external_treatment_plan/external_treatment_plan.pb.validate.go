@@ -1624,6 +1624,126 @@ var _ interface {
 	ErrorName() string
 } = MassageStepValidationError{}
 
+// Validate checks the field values on MassageStepRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MassageStepRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MassageStepRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MassageStepRequestMultiError, or nil if none found.
+func (m *MassageStepRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MassageStepRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ExternalTreatId
+
+	// no validation rules for No
+
+	// no validation rules for Content
+
+	// no validation rules for KeyAcupoint
+
+	// no validation rules for Position
+
+	// no validation rules for OperationDirection
+
+	// no validation rules for Duration
+
+	// no validation rules for Efficacy
+
+	// no validation rules for Pictures
+
+	if len(errors) > 0 {
+		return MassageStepRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// MassageStepRequestMultiError is an error wrapping multiple validation errors
+// returned by MassageStepRequest.ValidateAll() if the designated constraints
+// aren't met.
+type MassageStepRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MassageStepRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MassageStepRequestMultiError) AllErrors() []error { return m }
+
+// MassageStepRequestValidationError is the validation error returned by
+// MassageStepRequest.Validate if the designated constraints aren't met.
+type MassageStepRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MassageStepRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MassageStepRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MassageStepRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MassageStepRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MassageStepRequestValidationError) ErrorName() string {
+	return "MassageStepRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MassageStepRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMassageStepRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MassageStepRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MassageStepRequestValidationError{}
+
 // Validate checks the field values on PotStep with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -1739,6 +1859,120 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PotStepValidationError{}
+
+// Validate checks the field values on PotStepRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PotStepRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PotStepRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PotStepRequestMultiError,
+// or nil if none found.
+func (m *PotStepRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PotStepRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ExternalTreatId
+
+	// no validation rules for No
+
+	// no validation rules for Content
+
+	// no validation rules for AcupointExtraction
+
+	// no validation rules for Duration
+
+	// no validation rules for Efficacy
+
+	// no validation rules for Pictures
+
+	if len(errors) > 0 {
+		return PotStepRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// PotStepRequestMultiError is an error wrapping multiple validation errors
+// returned by PotStepRequest.ValidateAll() if the designated constraints
+// aren't met.
+type PotStepRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PotStepRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PotStepRequestMultiError) AllErrors() []error { return m }
+
+// PotStepRequestValidationError is the validation error returned by
+// PotStepRequest.Validate if the designated constraints aren't met.
+type PotStepRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PotStepRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PotStepRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PotStepRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PotStepRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PotStepRequestValidationError) ErrorName() string { return "PotStepRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PotStepRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPotStepRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PotStepRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PotStepRequestValidationError{}
 
 // Validate checks the field values on MoxibustionStep with the rules defined
 // in the proto definition for this message. If any rules are violated, the

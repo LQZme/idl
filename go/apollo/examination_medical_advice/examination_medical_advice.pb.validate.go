@@ -361,6 +361,8 @@ func (m *ExaminationMedicalAdvice) validate(all bool) error {
 
 	// no validation rules for Creator
 
+	// no validation rules for ExaminationNo
+
 	if len(errors) > 0 {
 		return ExaminationMedicalAdviceMultiError(errors)
 	}

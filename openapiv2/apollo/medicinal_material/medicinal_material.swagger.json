@@ -174,7 +174,7 @@
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "类型"
+          "title": "类型 \t药品类型说明：1：草药 2：中成药 3：西药"
         },
         "alias": {
           "type": "string",

@@ -710,7 +710,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStep"
+            "$ref": "#/definitions/external_treatment_planMassageStepRequest"
           },
           "title": "推拿操作列表"
         },
@@ -718,7 +718,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStep"
+            "$ref": "#/definitions/external_treatment_planPotStepRequest"
           },
           "title": "罐操作列表"
         },
@@ -769,13 +769,9 @@
         }
       }
     },
-    "external_treatment_planMassageStep": {
+    "external_treatment_planMassageStepRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
         "external_treat_id": {
           "type": "string",
           "format": "int64",
@@ -798,8 +794,11 @@
           "type": "string",
           "title": "体位"
         },
-        "technique": {
-          "type": "string",
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "手法"
         },
         "operation_direction": {
@@ -819,8 +818,7 @@
           "type": "string",
           "title": "配图"
         }
-      },
-      "title": "推拿操作步骤表"
+      }
     },
     "external_treatment_planMassageTreat": {
       "type": "object",
@@ -833,7 +831,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStep"
+            "$ref": "#/definitions/external_treatment_planMassageStepRequest"
           },
           "title": "推拿操作步骤"
         }
@@ -909,13 +907,9 @@
         }
       }
     },
-    "external_treatment_planPotStep": {
+    "external_treatment_planPotStepRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
         "external_treat_id": {
           "type": "string",
           "format": "int64",
@@ -934,8 +928,11 @@
           "type": "string",
           "title": "取穴"
         },
-        "technique": {
-          "type": "string",
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "手法"
         },
         "duration": {
@@ -951,8 +948,7 @@
           "type": "string",
           "title": "配图"
         }
-      },
-      "title": "罐操作步骤表"
+      }
     },
     "external_treatment_planPotTreat": {
       "type": "object",
@@ -965,7 +961,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStep"
+            "$ref": "#/definitions/external_treatment_planPotStepRequest"
           },
           "title": "罐操作步骤"
         }
