@@ -165,6 +165,8 @@ func (m *TMedicalRecordOutpatient) validate(all bool) error {
 
 	// no validation rules for MedicalOrganizationName
 
+	// no validation rules for OutpatientNo
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientMultiError(errors)
 	}
