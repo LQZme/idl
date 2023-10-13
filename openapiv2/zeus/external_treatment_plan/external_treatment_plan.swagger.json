@@ -755,6 +755,11 @@
         },
         "his_code": {
           "type": "string"
+        },
+        "external_treatment_medical_advice_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治医嘱id"
         }
       }
     },

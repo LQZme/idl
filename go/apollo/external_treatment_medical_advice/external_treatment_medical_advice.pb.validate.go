@@ -636,6 +636,8 @@ func (m *ExternalTreatmentProject) validate(all bool) error {
 
 	// no validation rules for Total
 
+	// no validation rules for ExternalTreatExecPlanId
+
 	if len(errors) > 0 {
 		return ExternalTreatmentProjectMultiError(errors)
 	}
