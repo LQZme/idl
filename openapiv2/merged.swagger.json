@@ -7928,6 +7928,10 @@
 					"title": "检查项目名称",
 					"type": "string"
 				},
+				"examination_no": {
+					"title": "检查单号",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -8811,7 +8815,7 @@
 				},
 				"massage_steps": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planMassageStep",
+						"$ref": "#/definitions/external_treatment_planMassageStepRequest",
 						"type": "object"
 					},
 					"title": "推拿操作列表",
@@ -8827,7 +8831,7 @@
 				},
 				"pot_steps": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planPotStep",
+						"$ref": "#/definitions/external_treatment_planPotStepRequest",
 						"type": "object"
 					},
 					"title": "罐操作列表",
@@ -8926,6 +8930,57 @@
 			"title": "推拿操作步骤表",
 			"type": "object"
 		},
+		"external_treatment_planMassageStepRequest": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"external_treat_id": {
+					"format": "int64",
+					"title": "外治方案id",
+					"type": "string"
+				},
+				"key_acupoint": {
+					"title": "重点穴位",
+					"type": "string"
+				},
+				"no": {
+					"format": "int64",
+					"title": "第几步",
+					"type": "string"
+				},
+				"operation_direction": {
+					"title": "操作方向",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
+					"title": "手法",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planMassageTreat": {
 			"properties": {
 				"basic": {
@@ -8934,7 +8989,7 @@
 				},
 				"steps": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planMassageStep",
+						"$ref": "#/definitions/external_treatment_planMassageStepRequest",
 						"type": "object"
 					},
 					"title": "推拿操作步骤",
@@ -9058,6 +9113,49 @@
 			"title": "罐操作步骤表",
 			"type": "object"
 		},
+		"external_treatment_planPotStepRequest": {
+			"properties": {
+				"acupoint_extraction": {
+					"title": "取穴",
+					"type": "string"
+				},
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"external_treat_id": {
+					"format": "int64",
+					"title": "外治方案id",
+					"type": "string"
+				},
+				"no": {
+					"format": "int64",
+					"title": "第几步",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
+					"title": "手法",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planPotTreat": {
 			"properties": {
 				"basic": {
@@ -9066,7 +9164,7 @@
 				},
 				"steps": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planPotStep",
+						"$ref": "#/definitions/external_treatment_planPotStepRequest",
 						"type": "object"
 					},
 					"title": "罐操作步骤",

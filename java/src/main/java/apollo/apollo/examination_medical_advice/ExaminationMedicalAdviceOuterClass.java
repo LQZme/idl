@@ -2106,6 +2106,26 @@ public final class ExaminationMedicalAdviceOuterClass {
      */
     com.google.protobuf.ByteString
         getCreatorBytes();
+
+    /**
+     * <pre>
+     * 检查单号
+     * </pre>
+     *
+     * <code>string examination_no = 17;</code>
+     * @return The examinationNo.
+     */
+    java.lang.String getExaminationNo();
+    /**
+     * <pre>
+     * 检查单号
+     * </pre>
+     *
+     * <code>string examination_no = 17;</code>
+     * @return The bytes for examinationNo.
+     */
+    com.google.protobuf.ByteString
+        getExaminationNoBytes();
   }
   /**
    * <pre>
@@ -2135,6 +2155,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       createTime_ = "";
       updateTime_ = "";
       creator_ = "";
+      examinationNo_ = "";
     }
 
     @java.lang.Override
@@ -2717,6 +2738,53 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
     }
 
+    public static final int EXAMINATION_NO_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object examinationNo_ = "";
+    /**
+     * <pre>
+     * 检查单号
+     * </pre>
+     *
+     * <code>string examination_no = 17;</code>
+     * @return The examinationNo.
+     */
+    @java.lang.Override
+    public java.lang.String getExaminationNo() {
+      java.lang.Object ref = examinationNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        examinationNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查单号
+     * </pre>
+     *
+     * <code>string examination_no = 17;</code>
+     * @return The bytes for examinationNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExaminationNoBytes() {
+      java.lang.Object ref = examinationNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        examinationNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2773,6 +2841,9 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 16, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(examinationNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, examinationNo_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2827,6 +2898,9 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(examinationNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, examinationNo_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2870,6 +2944,8 @@ public final class ExaminationMedicalAdviceOuterClass {
           .equals(other.getUpdateTime())) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
+      if (!getExaminationNo()
+          .equals(other.getExaminationNo())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2912,6 +2988,8 @@ public final class ExaminationMedicalAdviceOuterClass {
       hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + EXAMINATION_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getExaminationNo().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3061,6 +3139,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         createTime_ = "";
         updateTime_ = "";
         creator_ = "";
+        examinationNo_ = "";
         return this;
       }
 
@@ -3135,6 +3214,9 @@ public final class ExaminationMedicalAdviceOuterClass {
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
           result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.examinationNo_ = examinationNo_;
         }
       }
 
@@ -3246,6 +3328,11 @@ public final class ExaminationMedicalAdviceOuterClass {
           bitField0_ |= 0x00002000;
           onChanged();
         }
+        if (!other.getExaminationNo().isEmpty()) {
+          examinationNo_ = other.examinationNo_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3342,6 +3429,11 @@ public final class ExaminationMedicalAdviceOuterClass {
                 bitField0_ |= 0x00002000;
                 break;
               } // case 130
+              case 138: {
+                examinationNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 138
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4492,6 +4584,98 @@ public final class ExaminationMedicalAdviceOuterClass {
         checkByteStringIsUtf8(value);
         creator_ = value;
         bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object examinationNo_ = "";
+      /**
+       * <pre>
+       * 检查单号
+       * </pre>
+       *
+       * <code>string examination_no = 17;</code>
+       * @return The examinationNo.
+       */
+      public java.lang.String getExaminationNo() {
+        java.lang.Object ref = examinationNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          examinationNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查单号
+       * </pre>
+       *
+       * <code>string examination_no = 17;</code>
+       * @return The bytes for examinationNo.
+       */
+      public com.google.protobuf.ByteString
+          getExaminationNoBytes() {
+        java.lang.Object ref = examinationNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          examinationNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查单号
+       * </pre>
+       *
+       * <code>string examination_no = 17;</code>
+       * @param value The examinationNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExaminationNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        examinationNo_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查单号
+       * </pre>
+       *
+       * <code>string examination_no = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExaminationNo() {
+        examinationNo_ = getDefaultInstance().getExaminationNo();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查单号
+       * </pre>
+       *
+       * <code>string examination_no = 17;</code>
+       * @param value The bytes for examinationNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExaminationNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        examinationNo_ = value;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -6622,7 +6806,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       "ationMedicalAdvice\"w\n\024CreateUpdateRespon" +
       "se\022J\n\005items\030\001 \003(\0132;.apollo.examination_m" +
       "edical_advice.ExaminationMedicalAdvice\022\023" +
-      "\n\013update_time\030\002 \001(\t\"\274\002\n\030ExaminationMedic" +
+      "\n\013update_time\030\002 \001(\t\"\324\002\n\030ExaminationMedic" +
       "alAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_i" +
       "d\030\017 \001(\003\022\030\n\020examination_code\030\002 \001(\t\022\030\n\020exa" +
       "mination_name\030\003 \001(\t\022\r\n\005total\030\004 \001(\003\022\014\n\004un" +
@@ -6630,24 +6814,25 @@ public final class ExaminationMedicalAdviceOuterClass {
       "e\030\t \001(\t\022\022\n\ndepartment\030\n \001(\t\022!\n\031disease_c" +
       "ondition_summary\030\013 \001(\t\022\017\n\007purpose\030\014 \001(\t\022" +
       "\023\n\013create_time\030\r \001(\t\022\023\n\013update_time\030\016 \001(" +
-      "\t\022\017\n\007creator\030\020 \001(\t\"n\n\013GetResponse\022J\n\005ite" +
-      "ms\030\001 \003(\0132;.apollo.examination_medical_ad" +
-      "vice.ExaminationMedicalAdvice\022\023\n\013update_" +
-      "time\030\002 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\t\"" +
-      "\'\n\nGetRequest\022\031\n\021medical_record_id\030\001 \001(\003" +
-      "2\343\002\n\037ExaminationMedicalAdviceService\022\201\001\n" +
-      "\014CreateUpdate\0226.apollo.examination_medic" +
-      "al_advice.CreateUpdateRequest\0327.apollo.e" +
-      "xamination_medical_advice.CreateUpdateRe" +
-      "sponse\"\000\022T\n\006Delete\0220.apollo.examination_" +
-      "medical_advice.DeleteRequest\032\026.google.pr" +
-      "otobuf.Empty\"\000\022f\n\003Get\022-.apollo.examinati" +
-      "on_medical_advice.GetRequest\032..apollo.ex" +
-      "amination_medical_advice.GetResponse\"\000B\214" +
-      "\001\n!apollo.examination_medical_adviceB\"Ex" +
-      "aminationMedicalAdviceOuterClassZCgitlab" +
-      ".yzygs.com/physician/idl/go/apollo/exami" +
-      "nation_medical_adviceb\006proto3"
+      "\t\022\017\n\007creator\030\020 \001(\t\022\026\n\016examination_no\030\021 \001" +
+      "(\t\"n\n\013GetResponse\022J\n\005items\030\001 \003(\0132;.apoll" +
+      "o.examination_medical_advice.Examination" +
+      "MedicalAdvice\022\023\n\013update_time\030\002 \001(\t\"\033\n\rDe" +
+      "leteRequest\022\n\n\002id\030\001 \001(\t\"\'\n\nGetRequest\022\031\n" +
+      "\021medical_record_id\030\001 \001(\0032\343\002\n\037Examination" +
+      "MedicalAdviceService\022\201\001\n\014CreateUpdate\0226." +
+      "apollo.examination_medical_advice.Create" +
+      "UpdateRequest\0327.apollo.examination_medic" +
+      "al_advice.CreateUpdateResponse\"\000\022T\n\006Dele" +
+      "te\0220.apollo.examination_medical_advice.D" +
+      "eleteRequest\032\026.google.protobuf.Empty\"\000\022f" +
+      "\n\003Get\022-.apollo.examination_medical_advic" +
+      "e.GetRequest\032..apollo.examination_medica" +
+      "l_advice.GetResponse\"\000B\214\001\n!apollo.examin" +
+      "ation_medical_adviceB\"ExaminationMedical" +
+      "AdviceOuterClassZCgitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/examination_medical_a" +
+      "dviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6671,7 +6856,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", });
     internal_static_apollo_examination_medical_advice_GetResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_examination_medical_advice_GetResponse_fieldAccessorTable = new

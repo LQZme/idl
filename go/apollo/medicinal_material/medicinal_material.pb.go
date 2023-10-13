@@ -33,7 +33,7 @@ type MedicinalMaterial struct {
 	Code                string `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"`                                                            // 编码
 	ShorthandCode       string `protobuf:"bytes,3,opt,name=shorthand_code,json=shorthandCode,proto3" json:"shorthand_code,omitempty"`                     // 速记码
 	Name                string `protobuf:"bytes,4,opt,name=name,proto3" json:"name,omitempty"`                                                            // 名称
-	Type                int64  `protobuf:"varint,5,opt,name=type,proto3" json:"type,omitempty"`                                                           // 类型
+	Type                int64  `protobuf:"varint,5,opt,name=type,proto3" json:"type,omitempty"`                                                           // 类型 	药品类型说明：1：草药 2：中成药 3：西药
 	Alias               string `protobuf:"bytes,6,opt,name=alias,proto3" json:"alias,omitempty"`                                                          // 别名
 	Specification       string `protobuf:"bytes,7,opt,name=specification,proto3" json:"specification,omitempty"`                                          // 规格
 	Manufacturer        string `protobuf:"bytes,8,opt,name=manufacturer,proto3" json:"manufacturer,omitempty"`                                            // 厂商

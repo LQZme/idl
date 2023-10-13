@@ -106,7 +106,7 @@ public final class MedicinalMaterialOuterClass {
 
     /**
      * <pre>
-     * 类型
+     * 类型 	药品类型说明：1：草药 2：中成药 3：西药
      * </pre>
      *
      * <code>int64 type = 5;</code>
@@ -486,7 +486,7 @@ public final class MedicinalMaterialOuterClass {
     private long type_ = 0L;
     /**
      * <pre>
-     * 类型
+     * 类型 	药品类型说明：1：草药 2：中成药 3：西药
      * </pre>
      *
      * <code>int64 type = 5;</code>
@@ -1776,7 +1776,7 @@ public final class MedicinalMaterialOuterClass {
       private long type_ ;
       /**
        * <pre>
-       * 类型
+       * 类型 	药品类型说明：1：草药 2：中成药 3：西药
        * </pre>
        *
        * <code>int64 type = 5;</code>
@@ -1788,7 +1788,7 @@ public final class MedicinalMaterialOuterClass {
       }
       /**
        * <pre>
-       * 类型
+       * 类型 	药品类型说明：1：草药 2：中成药 3：西药
        * </pre>
        *
        * <code>int64 type = 5;</code>
@@ -1804,7 +1804,7 @@ public final class MedicinalMaterialOuterClass {
       }
       /**
        * <pre>
-       * 类型
+       * 类型 	药品类型说明：1：草药 2：中成药 3：西药
        * </pre>
        *
        * <code>int64 type = 5;</code>

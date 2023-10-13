@@ -94,6 +94,10 @@
         "creator": {
           "type": "string",
           "title": "创建人"
+        },
+        "examination_no": {
+          "type": "string",
+          "title": "检查单号"
         }
       },
       "title": "检查项目医嘱表"
