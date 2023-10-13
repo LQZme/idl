@@ -234,36 +234,6 @@
       }
     },
     "/v1/global/external_treatment_plan/{id}": {
-      "get": {
-        "summary": "获取方案详情",
-        "operationId": "GlobalExternalTreatmentPlanService_Get",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planGetPlanResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          }
-        ],
-        "tags": [
-          "GlobalExternalTreatmentPlanService"
-        ]
-      },
       "delete": {
         "summary": "删除外治方案",
         "operationId": "GlobalExternalTreatmentPlanService_DeletePlan",
@@ -335,6 +305,38 @@
                 }
               }
             }
+          }
+        ],
+        "tags": [
+          "GlobalExternalTreatmentPlanService"
+        ]
+      }
+    },
+    "/v1/global/external_treatment_plan/{plan_code}": {
+      "get": {
+        "summary": "根据方案编码获取方案详情",
+        "operationId": "GlobalExternalTreatmentPlanService_GetByCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planGetPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "plan_code",
+            "description": "项目编码",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [

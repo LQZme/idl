@@ -2767,36 +2767,6 @@
 					"GlobalExternalTreatmentPlanService"
 				]
 			},
-			"get": {
-				"operationId": "GlobalExternalTreatmentPlanService_Get",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planGetPlanResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取方案详情",
-				"tags": [
-					"GlobalExternalTreatmentPlanService"
-				]
-			},
 			"put": {
 				"operationId": "GlobalExternalTreatmentPlanService_ChangeStatus",
 				"parameters": [
@@ -2839,6 +2809,38 @@
 					}
 				},
 				"summary": "启用、停用",
+				"tags": [
+					"GlobalExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/global/external_treatment_plan/{plan_code}": {
+			"get": {
+				"operationId": "GlobalExternalTreatmentPlanService_GetByCode",
+				"parameters": [
+					{
+						"description": "项目编码",
+						"in": "path",
+						"name": "plan_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planGetPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据方案编码获取方案详情",
 				"tags": [
 					"GlobalExternalTreatmentPlanService"
 				]
