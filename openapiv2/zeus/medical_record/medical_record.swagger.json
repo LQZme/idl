@@ -938,6 +938,10 @@
           "type": "string",
           "title": "处方说明"
         },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方编号"
+        },
         "drugs": {
           "type": "array",
           "items": {

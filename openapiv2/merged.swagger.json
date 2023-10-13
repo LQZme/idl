@@ -20073,6 +20073,10 @@
 				"prescription_name": {
 					"title": "处方名称",
 					"type": "string"
+				},
+				"prescription_no": {
+					"title": "处方编号",
+					"type": "string"
 				}
 			},
 			"type": "object"
