@@ -51,18 +51,6 @@
     }
   },
   "definitions": {
-    "itemenum_position": {
-      "type": "string",
-      "enum": [
-        "default",
-        "follow_main_suit",
-        "MainSuit",
-        "current_medical_history",
-        "physical_examination"
-      ],
-      "default": "default",
-      "title": "- follow_main_suit: 跟着所属主诉的位置\n - MainSuit: 主诉\n - current_medical_history: 现病史\n - physical_examination: 体格检查"
-    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -142,8 +130,10 @@
           "title": "首次发送时为空数组"
         },
         "position": {
-          "$ref": "#/definitions/itemenum_position",
-          "title": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]"
+          "type": "string",
+          "format": "int64",
+          "description": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]",
+          "title": "enum enum_position{\n   default = 0;\n   follow_main_suit = -1;//跟着所属主诉的位置\n   MainSuit = 1;//主诉\n   current_medical_history = 2;//现病史\n   physical_examination = 3;//体格检查\n }"
         },
         "operation": {
           "type": "string",
