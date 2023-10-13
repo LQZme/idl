@@ -532,23 +532,41 @@ func (m *DeviceInfoListVoResponse) validate(all bool) error {
 
 	// no validation rules for Sn
 
-	// no validation rules for DeviceName
+	if m.DeviceName != nil {
+		// no validation rules for DeviceName
+	}
 
-	// no validation rules for Model
+	if m.Model != nil {
+		// no validation rules for Model
+	}
 
-	// no validation rules for TypeStr
+	if m.TypeStr != nil {
+		// no validation rules for TypeStr
+	}
 
-	// no validation rules for ClinicName
+	if m.ClinicName != nil {
+		// no validation rules for ClinicName
+	}
 
-	// no validation rules for ActivateStatusStr
+	if m.ActivateStatusStr != nil {
+		// no validation rules for ActivateStatusStr
+	}
 
-	// no validation rules for ActivateDate
+	if m.ActivateDate != nil {
+		// no validation rules for ActivateDate
+	}
 
-	// no validation rules for LastUploadTime
+	if m.LastUploadTime != nil {
+		// no validation rules for LastUploadTime
+	}
 
-	// no validation rules for DeviceStatusStr
+	if m.DeviceStatusStr != nil {
+		// no validation rules for DeviceStatusStr
+	}
 
-	// no validation rules for DeviceStatus
+	if m.DeviceStatus != nil {
+		// no validation rules for DeviceStatus
+	}
 
 	if len(errors) > 0 {
 		return DeviceInfoListVoResponseMultiError(errors)
@@ -986,23 +1004,39 @@ func (m *DeviceInfoVoResponse) validate(all bool) error {
 
 	// no validation rules for TypeStr
 
-	// no validation rules for ProductionNo
-
-	// no validation rules for SoftwareVersion
-
-	// no validation rules for HardwareVersion
-
-	// no validation rules for ClinicName
-
-	// no validation rules for ActivateDate
-
-	// no validation rules for BindDate
-
-	// no validation rules for DeviceStatusStr
-
 	// no validation rules for DeviceStatus
 
-	// no validation rules for ClinicCode
+	if m.ProductionNo != nil {
+		// no validation rules for ProductionNo
+	}
+
+	if m.SoftwareVersion != nil {
+		// no validation rules for SoftwareVersion
+	}
+
+	if m.HardwareVersion != nil {
+		// no validation rules for HardwareVersion
+	}
+
+	if m.ClinicName != nil {
+		// no validation rules for ClinicName
+	}
+
+	if m.ActivateDate != nil {
+		// no validation rules for ActivateDate
+	}
+
+	if m.BindDate != nil {
+		// no validation rules for BindDate
+	}
+
+	if m.DeviceStatusStr != nil {
+		// no validation rules for DeviceStatusStr
+	}
+
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
 
 	if len(errors) > 0 {
 		return DeviceInfoVoResponseMultiError(errors)
@@ -3399,25 +3433,45 @@ func (m *DeviceInfoResponse) validate(all bool) error {
 
 	// no validation rules for Sn
 
-	// no validation rules for SoftwareVersion
+	if m.SoftwareVersion != nil {
+		// no validation rules for SoftwareVersion
+	}
 
-	// no validation rules for HardwareVersion
+	if m.HardwareVersion != nil {
+		// no validation rules for HardwareVersion
+	}
 
-	// no validation rules for ClinicCode
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
 
-	// no validation rules for ClinicName
+	if m.ClinicName != nil {
+		// no validation rules for ClinicName
+	}
 
-	// no validation rules for DeviceStatus
+	if m.DeviceStatus != nil {
+		// no validation rules for DeviceStatus
+	}
 
-	// no validation rules for ActivateDate
+	if m.ActivateDate != nil {
+		// no validation rules for ActivateDate
+	}
 
-	// no validation rules for Model
+	if m.Model != nil {
+		// no validation rules for Model
+	}
 
-	// no validation rules for ProductionNo
+	if m.ProductionNo != nil {
+		// no validation rules for ProductionNo
+	}
 
-	// no validation rules for BindDate
+	if m.BindDate != nil {
+		// no validation rules for BindDate
+	}
 
-	// no validation rules for DeviceName
+	if m.DeviceName != nil {
+		// no validation rules for DeviceName
+	}
 
 	if len(errors) > 0 {
 		return DeviceInfoResponseMultiError(errors)
