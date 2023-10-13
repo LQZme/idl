@@ -8524,6 +8524,11 @@
 					"title": "天数",
 					"type": "string"
 				},
+				"external_treat_exec_plan_id": {
+					"format": "int64",
+					"title": "外治执行记录id",
+					"type": "string"
+				},
 				"external_treatment_medical_advice_id": {
 					"format": "int64",
 					"title": "外治医嘱id",
@@ -8724,6 +8729,11 @@
 					"type": "string"
 				},
 				"exec_info": {
+					"type": "string"
+				},
+				"external_treatment_medical_advice_id": {
+					"format": "int64",
+					"title": "外治医嘱id",
 					"type": "string"
 				},
 				"frequency": {

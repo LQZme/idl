@@ -4871,6 +4871,16 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
      * @return The total.
      */
     long getTotal();
+
+    /**
+     * <pre>
+     * 外治执行记录id
+     * </pre>
+     *
+     * <code>int64 external_treat_exec_plan_id = 9;</code>
+     * @return The externalTreatExecPlanId.
+     */
+    long getExternalTreatExecPlanId();
   }
   /**
    * <pre>
@@ -5159,6 +5169,21 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       return total_;
     }
 
+    public static final int EXTERNAL_TREAT_EXEC_PLAN_ID_FIELD_NUMBER = 9;
+    private long externalTreatExecPlanId_ = 0L;
+    /**
+     * <pre>
+     * 外治执行记录id
+     * </pre>
+     *
+     * <code>int64 external_treat_exec_plan_id = 9;</code>
+     * @return The externalTreatExecPlanId.
+     */
+    @java.lang.Override
+    public long getExternalTreatExecPlanId() {
+      return externalTreatExecPlanId_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5197,6 +5222,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       if (total_ != 0L) {
         output.writeInt64(8, total_);
       }
+      if (externalTreatExecPlanId_ != 0L) {
+        output.writeInt64(9, externalTreatExecPlanId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5234,6 +5262,10 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, total_);
       }
+      if (externalTreatExecPlanId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, externalTreatExecPlanId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5265,6 +5297,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           != other.getDays()) return false;
       if (getTotal()
           != other.getTotal()) return false;
+      if (getExternalTreatExecPlanId()
+          != other.getExternalTreatExecPlanId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5296,6 +5330,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       hash = (37 * hash) + TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getTotal());
+      hash = (37 * hash) + EXTERNAL_TREAT_EXEC_PLAN_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getExternalTreatExecPlanId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5439,6 +5476,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         frequency_ = "";
         days_ = 0L;
         total_ = 0L;
+        externalTreatExecPlanId_ = 0L;
         return this;
       }
 
@@ -5495,6 +5533,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.total_ = total_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.externalTreatExecPlanId_ = externalTreatExecPlanId_;
         }
       }
 
@@ -5574,6 +5615,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         if (other.getTotal() != 0L) {
           setTotal(other.getTotal());
         }
+        if (other.getExternalTreatExecPlanId() != 0L) {
+          setExternalTreatExecPlanId(other.getExternalTreatExecPlanId());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5640,6 +5684,11 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
+              case 72: {
+                externalTreatExecPlanId_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6185,6 +6234,50 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       public Builder clearTotal() {
         bitField0_ = (bitField0_ & ~0x00000080);
         total_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long externalTreatExecPlanId_ ;
+      /**
+       * <pre>
+       * 外治执行记录id
+       * </pre>
+       *
+       * <code>int64 external_treat_exec_plan_id = 9;</code>
+       * @return The externalTreatExecPlanId.
+       */
+      @java.lang.Override
+      public long getExternalTreatExecPlanId() {
+        return externalTreatExecPlanId_;
+      }
+      /**
+       * <pre>
+       * 外治执行记录id
+       * </pre>
+       *
+       * <code>int64 external_treat_exec_plan_id = 9;</code>
+       * @param value The externalTreatExecPlanId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExternalTreatExecPlanId(long value) {
+
+        externalTreatExecPlanId_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治执行记录id
+       * </pre>
+       *
+       * <code>int64 external_treat_exec_plan_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExternalTreatExecPlanId() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        externalTreatExecPlanId_ = 0L;
         onChanged();
         return this;
       }
@@ -8797,32 +8890,33 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "edicalAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_reco" +
       "rd_id\030\002 \001(\003\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005p" +
       "rice\030\004 \001(\003\022\023\n\013create_time\030\005 \001(\t\022\023\n\013updat" +
-      "e_time\030\006 \001(\t\"\264\001\n\030ExternalTreatmentProjec" +
+      "e_time\030\006 \001(\t\"\331\001\n\030ExternalTreatmentProjec" +
       "t\022\n\n\002id\030\001 \001(\003\022,\n$external_treatment_medi" +
       "cal_advice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022" +
       "\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency" +
-      "\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\"\233\001\n\017" +
-      "ProjectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_" +
-      "treatment_project_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t" +
-      "\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005" +
-      " \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDel" +
-      "eteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021" +
-      "medical_record_id\030\001 \001(\0032\267\003\n%ExternalTrea" +
-      "tmentMedicalAdviceService\022\240\001\n\014CreateUpda" +
-      "te\022N.apollo.external_treatment_medical_a" +
-      "dvice.ExternalTreatmentMedicalAdviceDeta" +
-      "il\032>.apollo.external_treatment_medical_a" +
-      "dvice.CreateUpdateResponse\"\000\022[\n\006Delete\0227" +
-      ".apollo.external_treatment_medical_advic" +
-      "e.DeleteRequest\032\026.google.protobuf.Empty\"" +
-      "\000\022\215\001\n\003Get\0224.apollo.external_treatment_me" +
-      "dical_advice.GetRequest\032N.apollo.externa" +
-      "l_treatment_medical_advice.ExternalTreat" +
-      "mentMedicalAdviceDetail\"\000B\240\001\n(apollo.ext" +
-      "ernal_treatment_medical_adviceB(External" +
-      "TreatmentMedicalAdviceOuterClassZJgitlab" +
-      ".yzygs.com/physician/idl/go/apollo/exter" +
-      "nal_treatment_medical_adviceb\006proto3"
+      "\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033e" +
+      "xternal_treat_exec_plan_id\030\t \001(\003\"\233\001\n\017Pro" +
+      "jectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_tre" +
+      "atment_project_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n" +
+      "\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(" +
+      "\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDelete" +
+      "Request\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021med" +
+      "ical_record_id\030\001 \001(\0032\267\003\n%ExternalTreatme" +
+      "ntMedicalAdviceService\022\240\001\n\014CreateUpdate\022" +
+      "N.apollo.external_treatment_medical_advi" +
+      "ce.ExternalTreatmentMedicalAdviceDetail\032" +
+      ">.apollo.external_treatment_medical_advi" +
+      "ce.CreateUpdateResponse\"\000\022[\n\006Delete\0227.ap" +
+      "ollo.external_treatment_medical_advice.D" +
+      "eleteRequest\032\026.google.protobuf.Empty\"\000\022\215" +
+      "\001\n\003Get\0224.apollo.external_treatment_medic" +
+      "al_advice.GetRequest\032N.apollo.external_t" +
+      "reatment_medical_advice.ExternalTreatmen" +
+      "tMedicalAdviceDetail\"\000B\240\001\n(apollo.extern" +
+      "al_treatment_medical_adviceB(ExternalTre" +
+      "atmentMedicalAdviceOuterClassZJgitlab.yz" +
+      "ygs.com/physician/idl/go/apollo/external" +
+      "_treatment_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8858,7 +8952,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentProject_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentProject_descriptor,
-        new java.lang.String[] { "Id", "ExternalTreatmentMedicalAdviceId", "ProjectId", "Name", "Type", "Frequency", "Days", "Total", });
+        new java.lang.String[] { "Id", "ExternalTreatmentMedicalAdviceId", "ProjectId", "Name", "Type", "Frequency", "Days", "Total", "ExternalTreatExecPlanId", });
     internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_fieldAccessorTable = new
