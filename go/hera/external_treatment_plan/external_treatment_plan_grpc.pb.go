@@ -32,8 +32,8 @@ type GlobalExternalTreatmentPlanServiceClient interface {
 	CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error)
 	// 创建/更新自定义/30病30症方案
 	CreateUpdate(ctx context.Context, in *external_treatment_plan.ExternalTreat, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreat, error)
-	// 获取方案详情
-	Get(ctx context.Context, in *external_treatment_plan.GetPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error)
+	// 根据方案编码获取方案详情
+	GetByCode(ctx context.Context, in *external_treatment_plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error)
 	// 获取方案列表
 	List(ctx context.Context, in *external_treatment_plan.ListPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanResponse, error)
 	// 删除外治方案
@@ -86,9 +86,9 @@ func (c *globalExternalTreatmentPlanServiceClient) CreateUpdate(ctx context.Cont
 	return out, nil
 }
 
-func (c *globalExternalTreatmentPlanServiceClient) Get(ctx context.Context, in *external_treatment_plan.GetPlanRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error) {
+func (c *globalExternalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *external_treatment_plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error) {
 	out := new(external_treatment_plan.GetPlanResponse)
-	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Get", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/GetByCode", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -134,8 +134,8 @@ type GlobalExternalTreatmentPlanServiceServer interface {
 	CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error)
 	// 创建/更新自定义/30病30症方案
 	CreateUpdate(context.Context, *external_treatment_plan.ExternalTreat) (*external_treatment_plan.ExternalTreat, error)
-	// 获取方案详情
-	Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error)
+	// 根据方案编码获取方案详情
+	GetByCode(context.Context, *external_treatment_plan.GetPlanByCodeRequest) (*external_treatment_plan.GetPlanResponse, error)
 	// 获取方案列表
 	List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error)
 	// 删除外治方案
@@ -161,8 +161,8 @@ func (UnimplementedGlobalExternalTreatmentPlanServiceServer) CreateUpdateMoxibus
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) CreateUpdate(context.Context, *external_treatment_plan.ExternalTreat) (*external_treatment_plan.ExternalTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
-func (UnimplementedGlobalExternalTreatmentPlanServiceServer) Get(context.Context, *external_treatment_plan.GetPlanRequest) (*external_treatment_plan.GetPlanResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
+func (UnimplementedGlobalExternalTreatmentPlanServiceServer) GetByCode(context.Context, *external_treatment_plan.GetPlanByCodeRequest) (*external_treatment_plan.GetPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
 }
 func (UnimplementedGlobalExternalTreatmentPlanServiceServer) List(context.Context, *external_treatment_plan.ListPlanRequest) (*external_treatment_plan.ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
@@ -259,20 +259,20 @@ func _GlobalExternalTreatmentPlanService_CreateUpdate_Handler(srv interface{}, c
 	return interceptor(ctx, in, info, handler)
 }
 
-func _GlobalExternalTreatmentPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.GetPlanRequest)
+func _GlobalExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_plan.GetPlanByCodeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).Get(ctx, in)
+		return srv.(GlobalExternalTreatmentPlanServiceServer).GetByCode(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/Get",
+		FullMethod: "/hera.external_treatment_plan.GlobalExternalTreatmentPlanService/GetByCode",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GlobalExternalTreatmentPlanServiceServer).Get(ctx, req.(*external_treatment_plan.GetPlanRequest))
+		return srv.(GlobalExternalTreatmentPlanServiceServer).GetByCode(ctx, req.(*external_treatment_plan.GetPlanByCodeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -355,8 +355,8 @@ var GlobalExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _GlobalExternalTreatmentPlanService_CreateUpdate_Handler,
 		},
 		{
-			MethodName: "Get",
-			Handler:    _GlobalExternalTreatmentPlanService_Get_Handler,
+			MethodName: "GetByCode",
+			Handler:    _GlobalExternalTreatmentPlanService_GetByCode_Handler,
 		},
 		{
 			MethodName: "List",
