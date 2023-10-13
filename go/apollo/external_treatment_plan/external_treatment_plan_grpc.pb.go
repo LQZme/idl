@@ -31,6 +31,8 @@ type ExternalTreatmentPlanServiceClient interface {
 	CreateUpdateMoxibustionPlan(ctx context.Context, in *MoxibustionTreat, opts ...grpc.CallOption) (*MoxibustionTreat, error)
 	// 创建/更新自定义/30病30症方案
 	CreateUpdate(ctx context.Context, in *ExternalTreat, opts ...grpc.CallOption) (*ExternalTreat, error)
+	// 获取方案详情
+	Get(ctx context.Context, in *GetPlanRequest, opts ...grpc.CallOption) (*GetPlanResponse, error)
 	// 根据方案编码获取方案详情
 	GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*GetPlanResponse, error)
 	// 获取方案列表
@@ -85,6 +87,15 @@ func (c *externalTreatmentPlanServiceClient) CreateUpdate(ctx context.Context, i
 	return out, nil
 }
 
+func (c *externalTreatmentPlanServiceClient) Get(ctx context.Context, in *GetPlanRequest, opts ...grpc.CallOption) (*GetPlanResponse, error) {
+	out := new(GetPlanResponse)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/Get", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *externalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*GetPlanResponse, error) {
 	out := new(GetPlanResponse)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetByCode", in, out, opts...)
@@ -133,6 +144,8 @@ type ExternalTreatmentPlanServiceServer interface {
 	CreateUpdateMoxibustionPlan(context.Context, *MoxibustionTreat) (*MoxibustionTreat, error)
 	// 创建/更新自定义/30病30症方案
 	CreateUpdate(context.Context, *ExternalTreat) (*ExternalTreat, error)
+	// 获取方案详情
+	Get(context.Context, *GetPlanRequest) (*GetPlanResponse, error)
 	// 根据方案编码获取方案详情
 	GetByCode(context.Context, *GetPlanByCodeRequest) (*GetPlanResponse, error)
 	// 获取方案列表
@@ -159,6 +172,9 @@ func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdateMoxibustionPl
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdate(context.Context, *ExternalTreat) (*ExternalTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
+}
+func (UnimplementedExternalTreatmentPlanServiceServer) Get(context.Context, *GetPlanRequest) (*GetPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) GetByCode(context.Context, *GetPlanByCodeRequest) (*GetPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
@@ -258,6 +274,24 @@ func _ExternalTreatmentPlanService_CreateUpdate_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetPlanRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanServiceServer).Get(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/Get",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanServiceServer).Get(ctx, req.(*GetPlanRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _ExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(GetPlanByCodeRequest)
 	if err := dec(in); err != nil {
@@ -352,6 +386,10 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateUpdate",
 			Handler:    _ExternalTreatmentPlanService_CreateUpdate_Handler,
+		},
+		{
+			MethodName: "Get",
+			Handler:    _ExternalTreatmentPlanService_Get_Handler,
 		},
 		{
 			MethodName: "GetByCode",
