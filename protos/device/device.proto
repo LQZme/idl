@@ -269,6 +269,8 @@ message DeviceLogVoResponse {
 message DeactivateDeviceRequest {
   // 设备编号
   string sn = 1;
+  // true:启用；false:停用 - 为空默认为停用
+  bool enableFlag = 2;
 }
 
 message DeactivateDeviceResponse {

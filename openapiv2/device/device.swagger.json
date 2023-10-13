@@ -482,6 +482,10 @@
         "sn": {
           "type": "string",
           "title": "设备编号"
+        },
+        "enableFlag": {
+          "type": "boolean",
+          "title": "true:启用；false:停用 - 为空默认为停用"
         }
       }
     },
