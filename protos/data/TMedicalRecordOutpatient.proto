@@ -260,6 +260,8 @@ message CreateTMedicalRecordOutpatientRequest {
   string outpatientId = 50;
   //医疗结构名称
   string medicalOrganizationName = 51;
+  //门诊流水号
+  string outpatientNo = 52;
 }
 
 message CreateTMedicalRecordOutpatientResponse {
