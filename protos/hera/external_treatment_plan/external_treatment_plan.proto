@@ -38,10 +38,10 @@ service GlobalExternalTreatmentPlanService {
       body: "*"
     };
   };
-  // 获取方案详情
-  rpc Get(apollo.external_treatment_plan.GetPlanRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
+  // 根据方案编码获取方案详情
+  rpc GetByCode(apollo.external_treatment_plan.GetPlanByCodeRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
     option (google.api.http) = {
-      get: "/v1/global/external_treatment_plan/{id}"
+      get: "/v1/global/external_treatment_plan/{plan_code}"
     };
   };
   // 获取方案列表

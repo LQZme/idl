@@ -113,10 +113,6 @@ message ListPlanResponse {
   repeated ExternalTreat items = 2; // 方案列表
 }
 
-message GetPlanRequest {
-  int64 id = 1;
-}
-
 // 操作列表只返回其一
 message GetPlanResponse {
   ExternalTreat basis = 1; // 基础信息
