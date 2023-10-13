@@ -3986,29 +3986,29 @@ public final class MultipleSymptomsOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated string symptoms_code = 1;</code>
-     * @return A list containing the symptomsCode.
+     * <code>repeated string symptoms_elem_code = 1;</code>
+     * @return A list containing the symptomsElemCode.
      */
     java.util.List<java.lang.String>
-        getSymptomsCodeList();
+        getSymptomsElemCodeList();
     /**
-     * <code>repeated string symptoms_code = 1;</code>
-     * @return The count of symptomsCode.
+     * <code>repeated string symptoms_elem_code = 1;</code>
+     * @return The count of symptomsElemCode.
      */
-    int getSymptomsCodeCount();
+    int getSymptomsElemCodeCount();
     /**
-     * <code>repeated string symptoms_code = 1;</code>
+     * <code>repeated string symptoms_elem_code = 1;</code>
      * @param index The index of the element to return.
-     * @return The symptomsCode at the given index.
+     * @return The symptomsElemCode at the given index.
      */
-    java.lang.String getSymptomsCode(int index);
+    java.lang.String getSymptomsElemCode(int index);
     /**
-     * <code>repeated string symptoms_code = 1;</code>
+     * <code>repeated string symptoms_elem_code = 1;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the symptomsCode at the given index.
+     * @return The bytes of the symptomsElemCode at the given index.
      */
     com.google.protobuf.ByteString
-        getSymptomsCodeBytes(int index);
+        getSymptomsElemCodeBytes(int index);
   }
   /**
    * Protobuf type {@code apollo.multiple_symptoms.GetSymptomsElementScoreParam}
@@ -4023,7 +4023,7 @@ public final class MultipleSymptomsOuterClass {
       super(builder);
     }
     private GetSymptomsElementScoreParam() {
-      symptomsCode_ =
+      symptomsElemCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
@@ -4047,41 +4047,41 @@ public final class MultipleSymptomsOuterClass {
               apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.Builder.class);
     }
 
-    public static final int SYMPTOMS_CODE_FIELD_NUMBER = 1;
+    public static final int SYMPTOMS_ELEM_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+    private com.google.protobuf.LazyStringArrayList symptomsElemCode_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>repeated string symptoms_code = 1;</code>
-     * @return A list containing the symptomsCode.
+     * <code>repeated string symptoms_elem_code = 1;</code>
+     * @return A list containing the symptomsElemCode.
      */
     public com.google.protobuf.ProtocolStringList
-        getSymptomsCodeList() {
-      return symptomsCode_;
+        getSymptomsElemCodeList() {
+      return symptomsElemCode_;
     }
     /**
-     * <code>repeated string symptoms_code = 1;</code>
-     * @return The count of symptomsCode.
+     * <code>repeated string symptoms_elem_code = 1;</code>
+     * @return The count of symptomsElemCode.
      */
-    public int getSymptomsCodeCount() {
-      return symptomsCode_.size();
+    public int getSymptomsElemCodeCount() {
+      return symptomsElemCode_.size();
     }
     /**
-     * <code>repeated string symptoms_code = 1;</code>
+     * <code>repeated string symptoms_elem_code = 1;</code>
      * @param index The index of the element to return.
-     * @return The symptomsCode at the given index.
+     * @return The symptomsElemCode at the given index.
      */
-    public java.lang.String getSymptomsCode(int index) {
-      return symptomsCode_.get(index);
+    public java.lang.String getSymptomsElemCode(int index) {
+      return symptomsElemCode_.get(index);
     }
     /**
-     * <code>repeated string symptoms_code = 1;</code>
+     * <code>repeated string symptoms_elem_code = 1;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the symptomsCode at the given index.
+     * @return The bytes of the symptomsElemCode at the given index.
      */
     public com.google.protobuf.ByteString
-        getSymptomsCodeBytes(int index) {
-      return symptomsCode_.getByteString(index);
+        getSymptomsElemCodeBytes(int index) {
+      return symptomsElemCode_.getByteString(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -4098,8 +4098,8 @@ public final class MultipleSymptomsOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < symptomsCode_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, symptomsCode_.getRaw(i));
+      for (int i = 0; i < symptomsElemCode_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, symptomsElemCode_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -4112,11 +4112,11 @@ public final class MultipleSymptomsOuterClass {
       size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < symptomsCode_.size(); i++) {
-          dataSize += computeStringSizeNoTag(symptomsCode_.getRaw(i));
+        for (int i = 0; i < symptomsElemCode_.size(); i++) {
+          dataSize += computeStringSizeNoTag(symptomsElemCode_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getSymptomsCodeList().size();
+        size += 1 * getSymptomsElemCodeList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4133,8 +4133,8 @@ public final class MultipleSymptomsOuterClass {
       }
       apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam other = (apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam) obj;
 
-      if (!getSymptomsCodeList()
-          .equals(other.getSymptomsCodeList())) return false;
+      if (!getSymptomsElemCodeList()
+          .equals(other.getSymptomsElemCodeList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4146,9 +4146,9 @@ public final class MultipleSymptomsOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getSymptomsCodeCount() > 0) {
-        hash = (37 * hash) + SYMPTOMS_CODE_FIELD_NUMBER;
-        hash = (53 * hash) + getSymptomsCodeList().hashCode();
+      if (getSymptomsElemCodeCount() > 0) {
+        hash = (37 * hash) + SYMPTOMS_ELEM_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getSymptomsElemCodeList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -4281,7 +4281,7 @@ public final class MultipleSymptomsOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        symptomsCode_ =
+        symptomsElemCode_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
@@ -4317,8 +4317,8 @@ public final class MultipleSymptomsOuterClass {
       private void buildPartial0(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          symptomsCode_.makeImmutable();
-          result.symptomsCode_ = symptomsCode_;
+          symptomsElemCode_.makeImmutable();
+          result.symptomsElemCode_ = symptomsElemCode_;
         }
       }
 
@@ -4366,13 +4366,13 @@ public final class MultipleSymptomsOuterClass {
 
       public Builder mergeFrom(apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam other) {
         if (other == apollo.multiple_symptoms.MultipleSymptomsOuterClass.GetSymptomsElementScoreParam.getDefaultInstance()) return this;
-        if (!other.symptomsCode_.isEmpty()) {
-          if (symptomsCode_.isEmpty()) {
-            symptomsCode_ = other.symptomsCode_;
+        if (!other.symptomsElemCode_.isEmpty()) {
+          if (symptomsElemCode_.isEmpty()) {
+            symptomsElemCode_ = other.symptomsElemCode_;
             bitField0_ |= 0x00000001;
           } else {
-            ensureSymptomsCodeIsMutable();
-            symptomsCode_.addAll(other.symptomsCode_);
+            ensureSymptomsElemCodeIsMutable();
+            symptomsElemCode_.addAll(other.symptomsElemCode_);
           }
           onChanged();
         }
@@ -4404,8 +4404,8 @@ public final class MultipleSymptomsOuterClass {
                 break;
               case 10: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureSymptomsCodeIsMutable();
-                symptomsCode_.add(s);
+                ensureSymptomsElemCodeIsMutable();
+                symptomsElemCode_.add(s);
                 break;
               } // case 10
               default: {
@@ -4425,112 +4425,112 @@ public final class MultipleSymptomsOuterClass {
       }
       private int bitField0_;
 
-      private com.google.protobuf.LazyStringArrayList symptomsCode_ =
+      private com.google.protobuf.LazyStringArrayList symptomsElemCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureSymptomsCodeIsMutable() {
-        if (!symptomsCode_.isModifiable()) {
-          symptomsCode_ = new com.google.protobuf.LazyStringArrayList(symptomsCode_);
+      private void ensureSymptomsElemCodeIsMutable() {
+        if (!symptomsElemCode_.isModifiable()) {
+          symptomsElemCode_ = new com.google.protobuf.LazyStringArrayList(symptomsElemCode_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
-       * @return A list containing the symptomsCode.
+       * <code>repeated string symptoms_elem_code = 1;</code>
+       * @return A list containing the symptomsElemCode.
        */
       public com.google.protobuf.ProtocolStringList
-          getSymptomsCodeList() {
-        symptomsCode_.makeImmutable();
-        return symptomsCode_;
+          getSymptomsElemCodeList() {
+        symptomsElemCode_.makeImmutable();
+        return symptomsElemCode_;
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
-       * @return The count of symptomsCode.
+       * <code>repeated string symptoms_elem_code = 1;</code>
+       * @return The count of symptomsElemCode.
        */
-      public int getSymptomsCodeCount() {
-        return symptomsCode_.size();
+      public int getSymptomsElemCodeCount() {
+        return symptomsElemCode_.size();
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
+       * <code>repeated string symptoms_elem_code = 1;</code>
        * @param index The index of the element to return.
-       * @return The symptomsCode at the given index.
+       * @return The symptomsElemCode at the given index.
        */
-      public java.lang.String getSymptomsCode(int index) {
-        return symptomsCode_.get(index);
+      public java.lang.String getSymptomsElemCode(int index) {
+        return symptomsElemCode_.get(index);
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
+       * <code>repeated string symptoms_elem_code = 1;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the symptomsCode at the given index.
+       * @return The bytes of the symptomsElemCode at the given index.
        */
       public com.google.protobuf.ByteString
-          getSymptomsCodeBytes(int index) {
-        return symptomsCode_.getByteString(index);
+          getSymptomsElemCodeBytes(int index) {
+        return symptomsElemCode_.getByteString(index);
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
+       * <code>repeated string symptoms_elem_code = 1;</code>
        * @param index The index to set the value at.
-       * @param value The symptomsCode to set.
+       * @param value The symptomsElemCode to set.
        * @return This builder for chaining.
        */
-      public Builder setSymptomsCode(
+      public Builder setSymptomsElemCode(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureSymptomsCodeIsMutable();
-        symptomsCode_.set(index, value);
+        ensureSymptomsElemCodeIsMutable();
+        symptomsElemCode_.set(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
-       * @param value The symptomsCode to add.
+       * <code>repeated string symptoms_elem_code = 1;</code>
+       * @param value The symptomsElemCode to add.
        * @return This builder for chaining.
        */
-      public Builder addSymptomsCode(
+      public Builder addSymptomsElemCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureSymptomsCodeIsMutable();
-        symptomsCode_.add(value);
+        ensureSymptomsElemCodeIsMutable();
+        symptomsElemCode_.add(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
-       * @param values The symptomsCode to add.
+       * <code>repeated string symptoms_elem_code = 1;</code>
+       * @param values The symptomsElemCode to add.
        * @return This builder for chaining.
        */
-      public Builder addAllSymptomsCode(
+      public Builder addAllSymptomsElemCode(
           java.lang.Iterable<java.lang.String> values) {
-        ensureSymptomsCodeIsMutable();
+        ensureSymptomsElemCodeIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, symptomsCode_);
+            values, symptomsElemCode_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
+       * <code>repeated string symptoms_elem_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSymptomsCode() {
-        symptomsCode_ =
+      public Builder clearSymptomsElemCode() {
+        symptomsElemCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated string symptoms_code = 1;</code>
-       * @param value The bytes of the symptomsCode to add.
+       * <code>repeated string symptoms_elem_code = 1;</code>
+       * @param value The bytes of the symptomsElemCode to add.
        * @return This builder for chaining.
        */
-      public Builder addSymptomsCodeBytes(
+      public Builder addSymptomsElemCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureSymptomsCodeIsMutable();
-        symptomsCode_.add(value);
+        ensureSymptomsElemCodeIsMutable();
+        symptomsElemCode_.add(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -9828,1399 +9828,6 @@ public final class MultipleSymptomsOuterClass {
 
   }
 
-  public interface SymptomsCodeOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.multiple_symptoms.SymptomsCode)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @return A list containing the codes.
-     */
-    java.util.List<java.lang.String>
-        getCodesList();
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @return The count of codes.
-     */
-    int getCodesCount();
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @param index The index of the element to return.
-     * @return The codes at the given index.
-     */
-    java.lang.String getCodes(int index);
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the codes at the given index.
-     */
-    com.google.protobuf.ByteString
-        getCodesBytes(int index);
-  }
-  /**
-   * Protobuf type {@code apollo.multiple_symptoms.SymptomsCode}
-   */
-  public static final class SymptomsCode extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.multiple_symptoms.SymptomsCode)
-      SymptomsCodeOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use SymptomsCode.newBuilder() to construct.
-    private SymptomsCode(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private SymptomsCode() {
-      codes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new SymptomsCode();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsCode_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsCode_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode.Builder.class);
-    }
-
-    public static final int CODES_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList codes_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @return A list containing the codes.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getCodesList() {
-      return codes_;
-    }
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @return The count of codes.
-     */
-    public int getCodesCount() {
-      return codes_.size();
-    }
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @param index The index of the element to return.
-     * @return The codes at the given index.
-     */
-    public java.lang.String getCodes(int index) {
-      return codes_.get(index);
-    }
-    /**
-     * <code>repeated string codes = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the codes at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getCodesBytes(int index) {
-      return codes_.getByteString(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      for (int i = 0; i < codes_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, codes_.getRaw(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < codes_.size(); i++) {
-          dataSize += computeStringSizeNoTag(codes_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getCodesList().size();
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode)) {
-        return super.equals(obj);
-      }
-      apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode other = (apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode) obj;
-
-      if (!getCodesList()
-          .equals(other.getCodesList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (getCodesCount() > 0) {
-        hash = (37 * hash) + CODES_FIELD_NUMBER;
-        hash = (53 * hash) + getCodesList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.multiple_symptoms.SymptomsCode}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.multiple_symptoms.SymptomsCode)
-        apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCodeOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsCode_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsCode_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode.Builder.class);
-      }
-
-      // Construct using apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        codes_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_SymptomsCode_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode getDefaultInstanceForType() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode build() {
-        apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode buildPartial() {
-        apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode result = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          codes_.makeImmutable();
-          result.codes_ = codes_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode) {
-          return mergeFrom((apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode other) {
-        if (other == apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode.getDefaultInstance()) return this;
-        if (!other.codes_.isEmpty()) {
-          if (codes_.isEmpty()) {
-            codes_ = other.codes_;
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureCodesIsMutable();
-            codes_.addAll(other.codes_);
-          }
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureCodesIsMutable();
-                codes_.add(s);
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private com.google.protobuf.LazyStringArrayList codes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureCodesIsMutable() {
-        if (!codes_.isModifiable()) {
-          codes_ = new com.google.protobuf.LazyStringArrayList(codes_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @return A list containing the codes.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getCodesList() {
-        codes_.makeImmutable();
-        return codes_;
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @return The count of codes.
-       */
-      public int getCodesCount() {
-        return codes_.size();
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @param index The index of the element to return.
-       * @return The codes at the given index.
-       */
-      public java.lang.String getCodes(int index) {
-        return codes_.get(index);
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the codes at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getCodesBytes(int index) {
-        return codes_.getByteString(index);
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @param index The index to set the value at.
-       * @param value The codes to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCodes(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureCodesIsMutable();
-        codes_.set(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @param value The codes to add.
-       * @return This builder for chaining.
-       */
-      public Builder addCodes(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureCodesIsMutable();
-        codes_.add(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @param values The codes to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllCodes(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureCodesIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, codes_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCodes() {
-        codes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string codes = 1;</code>
-       * @param value The bytes of the codes to add.
-       * @return This builder for chaining.
-       */
-      public Builder addCodesBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureCodesIsMutable();
-        codes_.add(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.multiple_symptoms.SymptomsCode)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.multiple_symptoms.SymptomsCode)
-    private static final apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode();
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<SymptomsCode>
-        PARSER = new com.google.protobuf.AbstractParser<SymptomsCode>() {
-      @java.lang.Override
-      public SymptomsCode parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<SymptomsCode> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<SymptomsCode> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.SymptomsCode getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface InquiryScoresRespOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.multiple_symptoms.InquiryScoresResp)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    int getInquiryScoresCount();
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    boolean containsInquiryScores(
-        java.lang.String key);
-    /**
-     * Use {@link #getInquiryScoresMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.String, java.lang.Float>
-    getInquiryScores();
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    java.util.Map<java.lang.String, java.lang.Float>
-    getInquiryScoresMap();
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    float getInquiryScoresOrDefault(
-        java.lang.String key,
-        float defaultValue);
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    float getInquiryScoresOrThrow(
-        java.lang.String key);
-  }
-  /**
-   * Protobuf type {@code apollo.multiple_symptoms.InquiryScoresResp}
-   */
-  public static final class InquiryScoresResp extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.multiple_symptoms.InquiryScoresResp)
-      InquiryScoresRespOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use InquiryScoresResp.newBuilder() to construct.
-    private InquiryScoresResp(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private InquiryScoresResp() {
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new InquiryScoresResp();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_InquiryScoresResp_descriptor;
-    }
-
-    @SuppressWarnings({"rawtypes"})
-    @java.lang.Override
-    protected com.google.protobuf.MapField internalGetMapField(
-        int number) {
-      switch (number) {
-        case 2:
-          return internalGetInquiryScores();
-        default:
-          throw new RuntimeException(
-              "Invalid map field number: " + number);
-      }
-    }
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_InquiryScoresResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp.Builder.class);
-    }
-
-    public static final int INQUIRY_SCORES_FIELD_NUMBER = 2;
-    private static final class InquiryScoresDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.String, java.lang.Float> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.String, java.lang.Float>newDefaultInstance(
-                  apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_InquiryScoresResp_InquiryScoresEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.STRING,
-                  "",
-                  com.google.protobuf.WireFormat.FieldType.FLOAT,
-                  0F);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.String, java.lang.Float> inquiryScores_;
-    private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
-    internalGetInquiryScores() {
-      if (inquiryScores_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            InquiryScoresDefaultEntryHolder.defaultEntry);
-      }
-      return inquiryScores_;
-    }
-    public int getInquiryScoresCount() {
-      return internalGetInquiryScores().getMap().size();
-    }
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    @java.lang.Override
-    public boolean containsInquiryScores(
-        java.lang.String key) {
-      if (key == null) { throw new NullPointerException("map key"); }
-      return internalGetInquiryScores().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getInquiryScoresMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.String, java.lang.Float> getInquiryScores() {
-      return getInquiryScoresMap();
-    }
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.String, java.lang.Float> getInquiryScoresMap() {
-      return internalGetInquiryScores().getMap();
-    }
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    @java.lang.Override
-    public float getInquiryScoresOrDefault(
-        java.lang.String key,
-        float defaultValue) {
-      if (key == null) { throw new NullPointerException("map key"); }
-      java.util.Map<java.lang.String, java.lang.Float> map =
-          internalGetInquiryScores().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <pre>
-     *问诊算法得分集合
-     * </pre>
-     *
-     * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-     */
-    @java.lang.Override
-    public float getInquiryScoresOrThrow(
-        java.lang.String key) {
-      if (key == null) { throw new NullPointerException("map key"); }
-      java.util.Map<java.lang.String, java.lang.Float> map =
-          internalGetInquiryScores().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      com.google.protobuf.GeneratedMessageV3
-        .serializeStringMapTo(
-          output,
-          internalGetInquiryScores(),
-          InquiryScoresDefaultEntryHolder.defaultEntry,
-          2);
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      for (java.util.Map.Entry<java.lang.String, java.lang.Float> entry
-           : internalGetInquiryScores().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.String, java.lang.Float>
-        inquiryScores__ = InquiryScoresDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .build();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(2, inquiryScores__);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp)) {
-        return super.equals(obj);
-      }
-      apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp other = (apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp) obj;
-
-      if (!internalGetInquiryScores().equals(
-          other.internalGetInquiryScores())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetInquiryScores().getMap().isEmpty()) {
-        hash = (37 * hash) + INQUIRY_SCORES_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetInquiryScores().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.multiple_symptoms.InquiryScoresResp}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.multiple_symptoms.InquiryScoresResp)
-        apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresRespOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_InquiryScoresResp_descriptor;
-      }
-
-      @SuppressWarnings({"rawtypes"})
-      protected com.google.protobuf.MapField internalGetMapField(
-          int number) {
-        switch (number) {
-          case 2:
-            return internalGetInquiryScores();
-          default:
-            throw new RuntimeException(
-                "Invalid map field number: " + number);
-        }
-      }
-      @SuppressWarnings({"rawtypes"})
-      protected com.google.protobuf.MapField internalGetMutableMapField(
-          int number) {
-        switch (number) {
-          case 2:
-            return internalGetMutableInquiryScores();
-          default:
-            throw new RuntimeException(
-                "Invalid map field number: " + number);
-        }
-      }
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_InquiryScoresResp_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp.class, apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp.Builder.class);
-      }
-
-      // Construct using apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        internalGetMutableInquiryScores().clear();
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.internal_static_apollo_multiple_symptoms_InquiryScoresResp_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp getDefaultInstanceForType() {
-        return apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp build() {
-        apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp buildPartial() {
-        apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp result = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.inquiryScores_ = internalGetInquiryScores();
-          result.inquiryScores_.makeImmutable();
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp) {
-          return mergeFrom((apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp other) {
-        if (other == apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp.getDefaultInstance()) return this;
-        internalGetMutableInquiryScores().mergeFrom(
-            other.internalGetInquiryScores());
-        bitField0_ |= 0x00000001;
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 18: {
-                com.google.protobuf.MapEntry<java.lang.String, java.lang.Float>
-                inquiryScores__ = input.readMessage(
-                    InquiryScoresDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableInquiryScores().getMutableMap().put(
-                    inquiryScores__.getKey(), inquiryScores__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private com.google.protobuf.MapField<
-          java.lang.String, java.lang.Float> inquiryScores_;
-      private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
-          internalGetInquiryScores() {
-        if (inquiryScores_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              InquiryScoresDefaultEntryHolder.defaultEntry);
-        }
-        return inquiryScores_;
-      }
-      private com.google.protobuf.MapField<java.lang.String, java.lang.Float>
-          internalGetMutableInquiryScores() {
-        if (inquiryScores_ == null) {
-          inquiryScores_ = com.google.protobuf.MapField.newMapField(
-              InquiryScoresDefaultEntryHolder.defaultEntry);
-        }
-        if (!inquiryScores_.isMutable()) {
-          inquiryScores_ = inquiryScores_.copy();
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return inquiryScores_;
-      }
-      public int getInquiryScoresCount() {
-        return internalGetInquiryScores().getMap().size();
-      }
-      /**
-       * <pre>
-       *问诊算法得分集合
-       * </pre>
-       *
-       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-       */
-      @java.lang.Override
-      public boolean containsInquiryScores(
-          java.lang.String key) {
-        if (key == null) { throw new NullPointerException("map key"); }
-        return internalGetInquiryScores().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getInquiryScoresMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.String, java.lang.Float> getInquiryScores() {
-        return getInquiryScoresMap();
-      }
-      /**
-       * <pre>
-       *问诊算法得分集合
-       * </pre>
-       *
-       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.String, java.lang.Float> getInquiryScoresMap() {
-        return internalGetInquiryScores().getMap();
-      }
-      /**
-       * <pre>
-       *问诊算法得分集合
-       * </pre>
-       *
-       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-       */
-      @java.lang.Override
-      public float getInquiryScoresOrDefault(
-          java.lang.String key,
-          float defaultValue) {
-        if (key == null) { throw new NullPointerException("map key"); }
-        java.util.Map<java.lang.String, java.lang.Float> map =
-            internalGetInquiryScores().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <pre>
-       *问诊算法得分集合
-       * </pre>
-       *
-       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-       */
-      @java.lang.Override
-      public float getInquiryScoresOrThrow(
-          java.lang.String key) {
-        if (key == null) { throw new NullPointerException("map key"); }
-        java.util.Map<java.lang.String, java.lang.Float> map =
-            internalGetInquiryScores().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearInquiryScores() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableInquiryScores().getMutableMap()
-            .clear();
-        return this;
-      }
-      /**
-       * <pre>
-       *问诊算法得分集合
-       * </pre>
-       *
-       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-       */
-      public Builder removeInquiryScores(
-          java.lang.String key) {
-        if (key == null) { throw new NullPointerException("map key"); }
-        internalGetMutableInquiryScores().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.String, java.lang.Float>
-          getMutableInquiryScores() {
-        bitField0_ |= 0x00000001;
-        return internalGetMutableInquiryScores().getMutableMap();
-      }
-      /**
-       * <pre>
-       *问诊算法得分集合
-       * </pre>
-       *
-       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-       */
-      public Builder putInquiryScores(
-          java.lang.String key,
-          float value) {
-        if (key == null) { throw new NullPointerException("map key"); }
-
-        internalGetMutableInquiryScores().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-      /**
-       * <pre>
-       *问诊算法得分集合
-       * </pre>
-       *
-       * <code>map&lt;string, float&gt; inquiry_scores = 2;</code>
-       */
-      public Builder putAllInquiryScores(
-          java.util.Map<java.lang.String, java.lang.Float> values) {
-        internalGetMutableInquiryScores().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.multiple_symptoms.InquiryScoresResp)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.multiple_symptoms.InquiryScoresResp)
-    private static final apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp();
-    }
-
-    public static apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<InquiryScoresResp>
-        PARSER = new com.google.protobuf.AbstractParser<InquiryScoresResp>() {
-      @java.lang.Override
-      public InquiryScoresResp parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<InquiryScoresResp> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<InquiryScoresResp> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.multiple_symptoms.MultipleSymptomsOuterClass.InquiryScoresResp getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_multiple_symptoms_DiseaseTreeResp_descriptor;
   private static final 
@@ -11261,21 +9868,6 @@ public final class MultipleSymptomsOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_multiple_symptoms_SymptomsElementScore_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_multiple_symptoms_SymptomsCode_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_multiple_symptoms_SymptomsCode_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_multiple_symptoms_InquiryScoresResp_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_multiple_symptoms_InquiryScoresResp_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_multiple_symptoms_InquiryScoresResp_InquiryScoresEntry_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_multiple_symptoms_InquiryScoresResp_InquiryScoresEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -11298,49 +9890,42 @@ public final class MultipleSymptomsOuterClass {
       "\"|\n\013DiseaseTree\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
       "\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010seq" +
       "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006enable" +
-      "\030\007 \001(\003\"5\n\034GetSymptomsElementScoreParam\022\025" +
-      "\n\rsymptoms_code\030\001 \003(\t\"\234\001\n\033GetSymptomsEle" +
-      "mentScoreResp\022O\n\005score\030\001 \003(\0132@.apollo.mu" +
-      "ltiple_symptoms.GetSymptomsElementScoreR" +
-      "esp.ScoreEntry\032,\n\nScoreEntry\022\013\n\003key\030\001 \001(" +
-      "\t\022\r\n\005value\030\002 \001(\002:\0028\001\"\235\006\n\024SymptomsElement" +
-      "Score\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_name\030\002 \001(\t\022" +
-      "\024\n\014disease_code\030\003 \001(\t\022\014\n\004mind\030\004 \001(\002\022\r\n\005h" +
-      "eart\030\005 \001(\002\022\r\n\005lungs\030\006 \001(\002\022\016\n\006spleen\030\007 \001(" +
-      "\002\022\r\n\005liver\030\010 \001(\002\022\016\n\006kidney\030\t \001(\002\022\026\n\016smal" +
-      "lIntestine\030\n \001(\002\022\026\n\016largeIntestine\030\013 \001(\002" +
-      "\022\017\n\007stomach\030\014 \001(\002\022\023\n\013gallBladder\030\r \001(\002\022\017" +
-      "\n\007bladder\030\016 \001(\002\022\026\n\016chestDiaphragm\030\017 \001(\002\022" +
-      "\014\n\004skin\030\020 \001(\002\022\020\n\010meridian\030\021 \001(\002\022\020\n\010physi" +
-      "que\030\022 \001(\002\022\020\n\010cellular\030\023 \001(\002\022\r\n\005table\030\024 \001" +
-      "(\002\022\014\n\004wind\030\025 \001(\002\022\014\n\004cold\030\026 \001(\002\022\016\n\006summer" +
-      "\030\027 \001(\002\022\013\n\003wet\030\030 \001(\002\022\013\n\003dry\030\031 \001(\002\022\013\n\003hot\030" +
-      "\032 \001(\002\022\027\n\017deficiencyOfGas\030\033 \001(\002\022\025\n\rairSta" +
-      "gnation\030\034 \001(\002\022\025\n\rairDepression\030\035 \001(\002\022\025\n\r" +
-      "gasIsNotSolid\030\036 \001(\002\022\027\n\017bloodDeficiency\030\037" +
-      " \001(\002\022\023\n\013bloodStasis\030  \001(\002\022\022\n\nbloodChill\030" +
-      "! \001(\002\022\022\n\nbloodFever\030\" \001(\002\022\016\n\006phlegm\030# \001(" +
-      "\002\022\016\n\006losses\030$ \001(\002\022\014\n\004loss\030% \001(\002\022\030\n\020foodA" +
-      "ccumulation\030& \001(\002\022\014\n\004yang\030\' \001(\002\022\021\n\timpot" +
-      "ence\030( \001(\002\022\025\n\ryinDeficiency\030) \001(\002\022\031\n\021yan" +
-      "gHyperactivity\030* \001(\002\"\035\n\014SymptomsCode\022\r\n\005" +
-      "codes\030\001 \003(\t\"\241\001\n\021InquiryScoresResp\022V\n\016inq" +
-      "uiry_scores\030\002 \003(\0132>.apollo.multiple_symp" +
-      "toms.InquiryScoresResp.InquiryScoresEntr" +
-      "y\0324\n\022InquiryScoresEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005" +
-      "value\030\002 \001(\002:\0028\0012\350\002\n\027MultipleSymptomsServ" +
-      "ice\022U\n\016GetDiseaseTree\022\026.google.protobuf." +
-      "Empty\032).apollo.multiple_symptoms.Disease" +
-      "TreeResp\"\000\022\212\001\n\027GetSymptomsElementScore\0226" +
-      ".apollo.multiple_symptoms.GetSymptomsEle" +
-      "mentScoreParam\0325.apollo.multiple_symptom" +
-      "s.GetSymptomsElementScoreResp\"\000\022i\n\020GetIn" +
-      "quiryScores\022&.apollo.multiple_symptoms.S" +
-      "ymptomsCode\032+.apollo.multiple_symptoms.I" +
-      "nquiryScoresResp\"\000Br\n\030apollo.multiple_sy" +
-      "mptomsB\032MultipleSymptomsOuterClassZ:gitl" +
-      "ab.yzygs.com/physician/idl/go/apollo/mul" +
-      "tiple_symptomsb\006proto3"
+      "\030\007 \001(\003\":\n\034GetSymptomsElementScoreParam\022\032" +
+      "\n\022symptoms_elem_code\030\001 \003(\t\"\234\001\n\033GetSympto" +
+      "msElementScoreResp\022O\n\005score\030\001 \003(\0132@.apol" +
+      "lo.multiple_symptoms.GetSymptomsElementS" +
+      "coreResp.ScoreEntry\032,\n\nScoreEntry\022\013\n\003key" +
+      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\002:\0028\001\"\235\006\n\024SymptomsEl" +
+      "ementScore\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_name\030\002" +
+      " \001(\t\022\024\n\014disease_code\030\003 \001(\t\022\014\n\004mind\030\004 \001(\002" +
+      "\022\r\n\005heart\030\005 \001(\002\022\r\n\005lungs\030\006 \001(\002\022\016\n\006spleen" +
+      "\030\007 \001(\002\022\r\n\005liver\030\010 \001(\002\022\016\n\006kidney\030\t \001(\002\022\026\n" +
+      "\016smallIntestine\030\n \001(\002\022\026\n\016largeIntestine\030" +
+      "\013 \001(\002\022\017\n\007stomach\030\014 \001(\002\022\023\n\013gallBladder\030\r " +
+      "\001(\002\022\017\n\007bladder\030\016 \001(\002\022\026\n\016chestDiaphragm\030\017" +
+      " \001(\002\022\014\n\004skin\030\020 \001(\002\022\020\n\010meridian\030\021 \001(\002\022\020\n\010" +
+      "physique\030\022 \001(\002\022\020\n\010cellular\030\023 \001(\002\022\r\n\005tabl" +
+      "e\030\024 \001(\002\022\014\n\004wind\030\025 \001(\002\022\014\n\004cold\030\026 \001(\002\022\016\n\006s" +
+      "ummer\030\027 \001(\002\022\013\n\003wet\030\030 \001(\002\022\013\n\003dry\030\031 \001(\002\022\013\n" +
+      "\003hot\030\032 \001(\002\022\027\n\017deficiencyOfGas\030\033 \001(\002\022\025\n\ra" +
+      "irStagnation\030\034 \001(\002\022\025\n\rairDepression\030\035 \001(" +
+      "\002\022\025\n\rgasIsNotSolid\030\036 \001(\002\022\027\n\017bloodDeficie" +
+      "ncy\030\037 \001(\002\022\023\n\013bloodStasis\030  \001(\002\022\022\n\nbloodC" +
+      "hill\030! \001(\002\022\022\n\nbloodFever\030\" \001(\002\022\016\n\006phlegm" +
+      "\030# \001(\002\022\016\n\006losses\030$ \001(\002\022\014\n\004loss\030% \001(\002\022\030\n\020" +
+      "foodAccumulation\030& \001(\002\022\014\n\004yang\030\' \001(\002\022\021\n\t" +
+      "impotence\030( \001(\002\022\025\n\ryinDeficiency\030) \001(\002\022\031" +
+      "\n\021yangHyperactivity\030* \001(\0022\375\001\n\027MultipleSy" +
+      "mptomsService\022U\n\016GetDiseaseTree\022\026.google" +
+      ".protobuf.Empty\032).apollo.multiple_sympto" +
+      "ms.DiseaseTreeResp\"\000\022\212\001\n\027GetSymptomsElem" +
+      "entScore\0226.apollo.multiple_symptoms.GetS" +
+      "ymptomsElementScoreParam\0325.apollo.multip" +
+      "le_symptoms.GetSymptomsElementScoreResp\"" +
+      "\000Br\n\030apollo.multiple_symptomsB\032MultipleS" +
+      "ymptomsOuterClassZ:gitlab.yzygs.com/phys" +
+      "ician/idl/go/apollo/multiple_symptomsb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11376,7 +9961,7 @@ public final class MultipleSymptomsOuterClass {
     internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreParam_descriptor,
-        new java.lang.String[] { "SymptomsCode", });
+        new java.lang.String[] { "SymptomsElemCode", });
     internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_multiple_symptoms_GetSymptomsElementScoreResp_fieldAccessorTable = new
@@ -11395,24 +9980,6 @@ public final class MultipleSymptomsOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor,
         new java.lang.String[] { "Id", "DiseaseName", "DiseaseCode", "Mind", "Heart", "Lungs", "Spleen", "Liver", "Kidney", "SmallIntestine", "LargeIntestine", "Stomach", "GallBladder", "Bladder", "ChestDiaphragm", "Skin", "Meridian", "Physique", "Cellular", "Table", "Wind", "Cold", "Summer", "Wet", "Dry", "Hot", "DeficiencyOfGas", "AirStagnation", "AirDepression", "GasIsNotSolid", "BloodDeficiency", "BloodStasis", "BloodChill", "BloodFever", "Phlegm", "Losses", "Loss", "FoodAccumulation", "Yang", "Impotence", "YinDeficiency", "YangHyperactivity", });
-    internal_static_apollo_multiple_symptoms_SymptomsCode_descriptor =
-      getDescriptor().getMessageTypes().get(7);
-    internal_static_apollo_multiple_symptoms_SymptomsCode_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_multiple_symptoms_SymptomsCode_descriptor,
-        new java.lang.String[] { "Codes", });
-    internal_static_apollo_multiple_symptoms_InquiryScoresResp_descriptor =
-      getDescriptor().getMessageTypes().get(8);
-    internal_static_apollo_multiple_symptoms_InquiryScoresResp_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_multiple_symptoms_InquiryScoresResp_descriptor,
-        new java.lang.String[] { "InquiryScores", });
-    internal_static_apollo_multiple_symptoms_InquiryScoresResp_InquiryScoresEntry_descriptor =
-      internal_static_apollo_multiple_symptoms_InquiryScoresResp_descriptor.getNestedTypes().get(0);
-    internal_static_apollo_multiple_symptoms_InquiryScoresResp_InquiryScoresEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_multiple_symptoms_InquiryScoresResp_InquiryScoresEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 
