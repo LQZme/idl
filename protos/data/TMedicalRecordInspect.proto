@@ -42,11 +42,11 @@ service MedicalRecordInspectService {
 }
 
 message inspectSubRequest {
-  string requestId = 1;
+  string thirdId = 1;
 }
 
 message inspectSubResponse{
-  string data = 1;
+  TMedicalRecordInspect inspect = 1;
 }
 
 message TMedicalRecordInspect {
