@@ -45,6 +45,7 @@ message ExaminationMedicalAdvice {
   string create_time = 13; // 创建时间
   string update_time = 14; // 更新时间
   string creator = 16; // 创建人
+  string examination_no = 17; // 检查单号
 }
 
 message GetResponse {

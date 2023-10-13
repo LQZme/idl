@@ -122,8 +122,8 @@ message GetPlanRequest {
 // 操作列表只返回其一
 message GetPlanResponse {
   ExternalTreat basis = 1; // 基础信息
-  repeated MassageStep massage_steps = 2; // 推拿操作列表
-  repeated PotStep pot_steps = 3; // 罐操作列表
+  repeated MassageStepRequest massage_steps = 2; // 推拿操作列表
+  repeated PotStepRequest pot_steps = 3; // 罐操作列表
   repeated MoxibustionStep moxibustion_steps = 4; // 灸操作列表
 }
 
@@ -168,6 +168,19 @@ message MassageStep {
   string pictures = 11; // 配图
 }
 
+message MassageStepRequest {
+  int64 external_treat_id = 2; // 外治方案id
+  int64 no = 3; // 第几步
+  string content = 4; // 步骤内容
+  string key_acupoint = 5; // 重点穴位
+  string position = 6; // 体位
+  repeated string techniques = 7; // 手法
+  string operation_direction = 8; // 操作方向
+  int64 duration = 9; // 时长（分钟）
+  string efficacy = 10; // 功效
+  string pictures = 11; // 配图
+}
+
 // 罐操作步骤表
 message PotStep {
   int64 id = 1;
@@ -176,6 +189,17 @@ message PotStep {
   string content = 4; // 步骤内容
   string acupoint_extraction = 5; // 取穴
   string technique = 6; // 手法
+  int64 duration = 7; // 时长（分钟）
+  string efficacy = 8; // 功效
+  string pictures = 9; // 配图
+}
+
+message PotStepRequest {
+  int64 external_treat_id = 2; // 外治方案id
+  int64 no = 3; // 第几步
+  string content = 4; // 步骤内容
+  string acupoint_extraction = 5; // 取穴
+  repeated string techniques = 6; // 手法
   int64 duration = 7; // 时长（分钟）
   string efficacy = 8; // 功效
   string pictures = 9; // 配图
@@ -195,12 +219,12 @@ message MoxibustionStep {
 
 message MassageTreat {
   ExternalTreat basic = 1; // 方案基本信息
-  repeated MassageStep steps = 2; // 推拿操作步骤
+  repeated MassageStepRequest steps = 2; // 推拿操作步骤
 }
 
 message PotTreat {
   ExternalTreat basic = 1; // 方案基本信息
-  repeated PotStep steps = 2; // 罐操作步骤
+  repeated PotStepRequest steps = 2; // 罐操作步骤
 }
 
 message MoxibustionTreat {

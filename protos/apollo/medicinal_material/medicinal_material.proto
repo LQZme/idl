@@ -44,7 +44,7 @@ message MedicinalMaterial {
   string code = 2; // 编码
   string shorthand_code = 3; // 速记码
   string name = 4; // 名称
-  int64 type = 5; // 类型
+  int64 type = 5; // 类型 	药品类型说明：1：草药 2：中成药 3：西药
   string alias = 6; // 别名
   string specification = 7; // 规格
   string manufacturer = 8; // 厂商
