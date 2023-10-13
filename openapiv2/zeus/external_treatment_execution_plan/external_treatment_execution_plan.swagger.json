@@ -743,6 +743,30 @@
         "phone": {
           "type": "string",
           "title": "手机号"
+        },
+        "massage_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMassageStepRequest"
+          },
+          "title": "推拿操作列表"
+        },
+        "pot_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPotStepRequest"
+          },
+          "title": "罐操作列表"
+        },
+        "moxibustion_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
+          },
+          "title": "灸操作列表"
         }
       }
     },
@@ -809,6 +833,140 @@
             "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrderProjectDetail"
           },
           "title": "各项目剩余次数详情"
+        }
+      }
+    },
+    "external_treatment_planMassageStepRequest": {
+      "type": "object",
+      "properties": {
+        "external_treat_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治方案id"
+        },
+        "no": {
+          "type": "string",
+          "format": "int64",
+          "title": "第几步"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planMoxibustionStep": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "external_treat_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治方案id"
+        },
+        "no": {
+          "type": "string",
+          "format": "int64",
+          "title": "第几步"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "灸操作步骤表"
+    },
+    "external_treatment_planPotStepRequest": {
+      "type": "object",
+      "properties": {
+        "external_treat_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治方案id"
+        },
+        "no": {
+          "type": "string",
+          "format": "int64",
+          "title": "第几步"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "acupoint_extraction": {
+          "type": "string",
+          "title": "取穴"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
         }
       }
     },

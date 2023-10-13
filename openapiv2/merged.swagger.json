@@ -8312,6 +8312,14 @@
 					"title": "主穴",
 					"type": "string"
 				},
+				"massage_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMassageStepRequest",
+						"type": "object"
+					},
+					"title": "推拿操作列表",
+					"type": "array"
+				},
 				"matching_acupoint": {
 					"title": "配穴",
 					"type": "string"
@@ -8319,6 +8327,14 @@
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
+				},
+				"moxibustion_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMoxibustionStep",
+						"type": "object"
+					},
+					"title": "灸操作列表",
+					"type": "array"
 				},
 				"order_id": {
 					"format": "int64",
@@ -8352,6 +8368,14 @@
 				"plan_name": {
 					"title": "项目名称",
 					"type": "string"
+				},
+				"pot_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planPotStepRequest",
+						"type": "object"
+					},
+					"title": "罐操作列表",
+					"type": "array"
 				},
 				"remark": {
 					"title": "备注",
