@@ -8312,6 +8312,14 @@
 					"title": "主穴",
 					"type": "string"
 				},
+				"massage_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMassageStepRequest",
+						"type": "object"
+					},
+					"title": "推拿操作列表",
+					"type": "array"
+				},
 				"matching_acupoint": {
 					"title": "配穴",
 					"type": "string"
@@ -8319,6 +8327,14 @@
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
+				},
+				"moxibustion_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMoxibustionStep",
+						"type": "object"
+					},
+					"title": "灸操作列表",
+					"type": "array"
 				},
 				"order_id": {
 					"format": "int64",
@@ -8352,6 +8368,14 @@
 				"plan_name": {
 					"title": "项目名称",
 					"type": "string"
+				},
+				"pot_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planPotStepRequest",
+						"type": "object"
+					},
+					"title": "罐操作列表",
+					"type": "array"
 				},
 				"remark": {
 					"title": "备注",
@@ -8522,6 +8546,11 @@
 				"days": {
 					"format": "int64",
 					"title": "天数",
+					"type": "string"
+				},
+				"external_treat_exec_plan_id": {
+					"format": "int64",
+					"title": "外治执行记录id",
 					"type": "string"
 				},
 				"external_treatment_medical_advice_id": {
@@ -8724,6 +8753,11 @@
 					"type": "string"
 				},
 				"exec_info": {
+					"type": "string"
+				},
+				"external_treatment_medical_advice_id": {
+					"format": "int64",
+					"title": "外治医嘱id",
 					"type": "string"
 				},
 				"frequency": {

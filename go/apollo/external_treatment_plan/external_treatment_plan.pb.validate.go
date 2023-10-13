@@ -2723,6 +2723,8 @@ func (m *ExternalTreatExecPlan) validate(all bool) error {
 
 	// no validation rules for HisCode
 
+	// no validation rules for ExternalTreatmentMedicalAdviceId
+
 	if len(errors) > 0 {
 		return ExternalTreatExecPlanMultiError(errors)
 	}

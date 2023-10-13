@@ -18377,6 +18377,138 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
      */
     com.google.protobuf.ByteString
         getPhoneBytes();
+
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest> 
+        getMassageStepsList();
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest getMassageSteps(int index);
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    int getMassageStepsCount();
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder> 
+        getMassageStepsOrBuilderList();
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder getMassageStepsOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest> 
+        getPotStepsList();
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest getPotSteps(int index);
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    int getPotStepsCount();
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder> 
+        getPotStepsOrBuilderList();
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder getPotStepsOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep> 
+        getMoxibustionStepsList();
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep getMoxibustionSteps(int index);
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    int getMoxibustionStepsCount();
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder> 
+        getMoxibustionStepsOrBuilderList();
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder getMoxibustionStepsOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code apollo.external_treatment_execution_plan.GetExecRecordResponse}
@@ -18416,6 +18548,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       therapeuticMethod_ = "";
       acupoints_ = java.util.Collections.emptyList();
       phone_ = "";
+      massageSteps_ = java.util.Collections.emptyList();
+      potSteps_ = java.util.Collections.emptyList();
+      moxibustionSteps_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -19728,6 +19863,189 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
     }
 
+    public static final int MASSAGE_STEPS_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest> massageSteps_;
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest> getMassageStepsList() {
+      return massageSteps_;
+    }
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder> 
+        getMassageStepsOrBuilderList() {
+      return massageSteps_;
+    }
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    @java.lang.Override
+    public int getMassageStepsCount() {
+      return massageSteps_.size();
+    }
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest getMassageSteps(int index) {
+      return massageSteps_.get(index);
+    }
+    /**
+     * <pre>
+     * 推拿操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder getMassageStepsOrBuilder(
+        int index) {
+      return massageSteps_.get(index);
+    }
+
+    public static final int POT_STEPS_FIELD_NUMBER = 44;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest> potSteps_;
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest> getPotStepsList() {
+      return potSteps_;
+    }
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder> 
+        getPotStepsOrBuilderList() {
+      return potSteps_;
+    }
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    @java.lang.Override
+    public int getPotStepsCount() {
+      return potSteps_.size();
+    }
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest getPotSteps(int index) {
+      return potSteps_.get(index);
+    }
+    /**
+     * <pre>
+     * 罐操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder getPotStepsOrBuilder(
+        int index) {
+      return potSteps_.get(index);
+    }
+
+    public static final int MOXIBUSTION_STEPS_FIELD_NUMBER = 45;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep> moxibustionSteps_;
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep> getMoxibustionStepsList() {
+      return moxibustionSteps_;
+    }
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder> 
+        getMoxibustionStepsOrBuilderList() {
+      return moxibustionSteps_;
+    }
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    @java.lang.Override
+    public int getMoxibustionStepsCount() {
+      return moxibustionSteps_.size();
+    }
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep getMoxibustionSteps(int index) {
+      return moxibustionSteps_.get(index);
+    }
+    /**
+     * <pre>
+     * 灸操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder getMoxibustionStepsOrBuilder(
+        int index) {
+      return moxibustionSteps_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -19837,6 +20155,15 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 42, phone_);
+      }
+      for (int i = 0; i < massageSteps_.size(); i++) {
+        output.writeMessage(43, massageSteps_.get(i));
+      }
+      for (int i = 0; i < potSteps_.size(); i++) {
+        output.writeMessage(44, potSteps_.get(i));
+      }
+      for (int i = 0; i < moxibustionSteps_.size(); i++) {
+        output.writeMessage(45, moxibustionSteps_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -19951,6 +20278,18 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, phone_);
       }
+      for (int i = 0; i < massageSteps_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(43, massageSteps_.get(i));
+      }
+      for (int i = 0; i < potSteps_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(44, potSteps_.get(i));
+      }
+      for (int i = 0; i < moxibustionSteps_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(45, moxibustionSteps_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -20030,6 +20369,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           != other.getAge()) return false;
       if (!getPhone()
           .equals(other.getPhone())) return false;
+      if (!getMassageStepsList()
+          .equals(other.getMassageStepsList())) return false;
+      if (!getPotStepsList()
+          .equals(other.getPotStepsList())) return false;
+      if (!getMoxibustionStepsList()
+          .equals(other.getMoxibustionStepsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -20114,6 +20459,18 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           getAge());
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
+      if (getMassageStepsCount() > 0) {
+        hash = (37 * hash) + MASSAGE_STEPS_FIELD_NUMBER;
+        hash = (53 * hash) + getMassageStepsList().hashCode();
+      }
+      if (getPotStepsCount() > 0) {
+        hash = (37 * hash) + POT_STEPS_FIELD_NUMBER;
+        hash = (53 * hash) + getPotStepsList().hashCode();
+      }
+      if (getMoxibustionStepsCount() > 0) {
+        hash = (37 * hash) + MOXIBUSTION_STEPS_FIELD_NUMBER;
+        hash = (53 * hash) + getMoxibustionStepsList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -20245,6 +20602,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         id_ = 0L;
         orderId_ = 0L;
         planCode_ = "";
@@ -20283,6 +20641,27 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         gender_ = 0L;
         age_ = 0L;
         phone_ = "";
+        if (massageStepsBuilder_ == null) {
+          massageSteps_ = java.util.Collections.emptyList();
+        } else {
+          massageSteps_ = null;
+          massageStepsBuilder_.clear();
+        }
+        bitField1_ = (bitField1_ & ~0x00000001);
+        if (potStepsBuilder_ == null) {
+          potSteps_ = java.util.Collections.emptyList();
+        } else {
+          potSteps_ = null;
+          potStepsBuilder_.clear();
+        }
+        bitField1_ = (bitField1_ & ~0x00000002);
+        if (moxibustionStepsBuilder_ == null) {
+          moxibustionSteps_ = java.util.Collections.emptyList();
+        } else {
+          moxibustionSteps_ = null;
+          moxibustionStepsBuilder_.clear();
+        }
+        bitField1_ = (bitField1_ & ~0x00000004);
         return this;
       }
 
@@ -20311,6 +20690,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse result = new apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -20324,6 +20704,33 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           result.acupoints_ = acupoints_;
         } else {
           result.acupoints_ = acupointsBuilder_.build();
+        }
+        if (massageStepsBuilder_ == null) {
+          if (((bitField1_ & 0x00000001) != 0)) {
+            massageSteps_ = java.util.Collections.unmodifiableList(massageSteps_);
+            bitField1_ = (bitField1_ & ~0x00000001);
+          }
+          result.massageSteps_ = massageSteps_;
+        } else {
+          result.massageSteps_ = massageStepsBuilder_.build();
+        }
+        if (potStepsBuilder_ == null) {
+          if (((bitField1_ & 0x00000002) != 0)) {
+            potSteps_ = java.util.Collections.unmodifiableList(potSteps_);
+            bitField1_ = (bitField1_ & ~0x00000002);
+          }
+          result.potSteps_ = potSteps_;
+        } else {
+          result.potSteps_ = potStepsBuilder_.build();
+        }
+        if (moxibustionStepsBuilder_ == null) {
+          if (((bitField1_ & 0x00000004) != 0)) {
+            moxibustionSteps_ = java.util.Collections.unmodifiableList(moxibustionSteps_);
+            bitField1_ = (bitField1_ & ~0x00000004);
+          }
+          result.moxibustionSteps_ = moxibustionSteps_;
+        } else {
+          result.moxibustionSteps_ = moxibustionStepsBuilder_.build();
         }
       }
 
@@ -20422,6 +20829,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         if (((from_bitField0_ & 0x80000000) != 0)) {
           result.phone_ = phone_;
         }
+      }
+
+      private void buildPartial1(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse result) {
+        int from_bitField1_ = bitField1_;
       }
 
       @java.lang.Override
@@ -20635,6 +21046,84 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           bitField0_ |= 0x80000000;
           onChanged();
         }
+        if (massageStepsBuilder_ == null) {
+          if (!other.massageSteps_.isEmpty()) {
+            if (massageSteps_.isEmpty()) {
+              massageSteps_ = other.massageSteps_;
+              bitField1_ = (bitField1_ & ~0x00000001);
+            } else {
+              ensureMassageStepsIsMutable();
+              massageSteps_.addAll(other.massageSteps_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.massageSteps_.isEmpty()) {
+            if (massageStepsBuilder_.isEmpty()) {
+              massageStepsBuilder_.dispose();
+              massageStepsBuilder_ = null;
+              massageSteps_ = other.massageSteps_;
+              bitField1_ = (bitField1_ & ~0x00000001);
+              massageStepsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMassageStepsFieldBuilder() : null;
+            } else {
+              massageStepsBuilder_.addAllMessages(other.massageSteps_);
+            }
+          }
+        }
+        if (potStepsBuilder_ == null) {
+          if (!other.potSteps_.isEmpty()) {
+            if (potSteps_.isEmpty()) {
+              potSteps_ = other.potSteps_;
+              bitField1_ = (bitField1_ & ~0x00000002);
+            } else {
+              ensurePotStepsIsMutable();
+              potSteps_.addAll(other.potSteps_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.potSteps_.isEmpty()) {
+            if (potStepsBuilder_.isEmpty()) {
+              potStepsBuilder_.dispose();
+              potStepsBuilder_ = null;
+              potSteps_ = other.potSteps_;
+              bitField1_ = (bitField1_ & ~0x00000002);
+              potStepsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPotStepsFieldBuilder() : null;
+            } else {
+              potStepsBuilder_.addAllMessages(other.potSteps_);
+            }
+          }
+        }
+        if (moxibustionStepsBuilder_ == null) {
+          if (!other.moxibustionSteps_.isEmpty()) {
+            if (moxibustionSteps_.isEmpty()) {
+              moxibustionSteps_ = other.moxibustionSteps_;
+              bitField1_ = (bitField1_ & ~0x00000004);
+            } else {
+              ensureMoxibustionStepsIsMutable();
+              moxibustionSteps_.addAll(other.moxibustionSteps_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.moxibustionSteps_.isEmpty()) {
+            if (moxibustionStepsBuilder_.isEmpty()) {
+              moxibustionStepsBuilder_.dispose();
+              moxibustionStepsBuilder_ = null;
+              moxibustionSteps_ = other.moxibustionSteps_;
+              bitField1_ = (bitField1_ & ~0x00000004);
+              moxibustionStepsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMoxibustionStepsFieldBuilder() : null;
+            } else {
+              moxibustionStepsBuilder_.addAllMessages(other.moxibustionSteps_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -20829,6 +21318,45 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 bitField0_ |= 0x80000000;
                 break;
               } // case 338
+              case 346: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.parser(),
+                        extensionRegistry);
+                if (massageStepsBuilder_ == null) {
+                  ensureMassageStepsIsMutable();
+                  massageSteps_.add(m);
+                } else {
+                  massageStepsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 346
+              case 354: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.parser(),
+                        extensionRegistry);
+                if (potStepsBuilder_ == null) {
+                  ensurePotStepsIsMutable();
+                  potSteps_.add(m);
+                } else {
+                  potStepsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 354
+              case 362: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.parser(),
+                        extensionRegistry);
+                if (moxibustionStepsBuilder_ == null) {
+                  ensureMoxibustionStepsIsMutable();
+                  moxibustionSteps_.add(m);
+                } else {
+                  moxibustionStepsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 362
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -20845,6 +21373,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private long id_ ;
       /**
@@ -23661,6 +24190,942 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         onChanged();
         return this;
       }
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest> massageSteps_ =
+        java.util.Collections.emptyList();
+      private void ensureMassageStepsIsMutable() {
+        if (!((bitField1_ & 0x00000001) != 0)) {
+          massageSteps_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest>(massageSteps_);
+          bitField1_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder> massageStepsBuilder_;
+
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest> getMassageStepsList() {
+        if (massageStepsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(massageSteps_);
+        } else {
+          return massageStepsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public int getMassageStepsCount() {
+        if (massageStepsBuilder_ == null) {
+          return massageSteps_.size();
+        } else {
+          return massageStepsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest getMassageSteps(int index) {
+        if (massageStepsBuilder_ == null) {
+          return massageSteps_.get(index);
+        } else {
+          return massageStepsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder setMassageSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest value) {
+        if (massageStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMassageStepsIsMutable();
+          massageSteps_.set(index, value);
+          onChanged();
+        } else {
+          massageStepsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder setMassageSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder builderForValue) {
+        if (massageStepsBuilder_ == null) {
+          ensureMassageStepsIsMutable();
+          massageSteps_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          massageStepsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder addMassageSteps(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest value) {
+        if (massageStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMassageStepsIsMutable();
+          massageSteps_.add(value);
+          onChanged();
+        } else {
+          massageStepsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder addMassageSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest value) {
+        if (massageStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMassageStepsIsMutable();
+          massageSteps_.add(index, value);
+          onChanged();
+        } else {
+          massageStepsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder addMassageSteps(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder builderForValue) {
+        if (massageStepsBuilder_ == null) {
+          ensureMassageStepsIsMutable();
+          massageSteps_.add(builderForValue.build());
+          onChanged();
+        } else {
+          massageStepsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder addMassageSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder builderForValue) {
+        if (massageStepsBuilder_ == null) {
+          ensureMassageStepsIsMutable();
+          massageSteps_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          massageStepsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder addAllMassageSteps(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest> values) {
+        if (massageStepsBuilder_ == null) {
+          ensureMassageStepsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, massageSteps_);
+          onChanged();
+        } else {
+          massageStepsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder clearMassageSteps() {
+        if (massageStepsBuilder_ == null) {
+          massageSteps_ = java.util.Collections.emptyList();
+          bitField1_ = (bitField1_ & ~0x00000001);
+          onChanged();
+        } else {
+          massageStepsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public Builder removeMassageSteps(int index) {
+        if (massageStepsBuilder_ == null) {
+          ensureMassageStepsIsMutable();
+          massageSteps_.remove(index);
+          onChanged();
+        } else {
+          massageStepsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder getMassageStepsBuilder(
+          int index) {
+        return getMassageStepsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder getMassageStepsOrBuilder(
+          int index) {
+        if (massageStepsBuilder_ == null) {
+          return massageSteps_.get(index);  } else {
+          return massageStepsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder> 
+           getMassageStepsOrBuilderList() {
+        if (massageStepsBuilder_ != null) {
+          return massageStepsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(massageSteps_);
+        }
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder addMassageStepsBuilder() {
+        return getMassageStepsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder addMassageStepsBuilder(
+          int index) {
+        return getMassageStepsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 推拿操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder> 
+           getMassageStepsBuilderList() {
+        return getMassageStepsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder> 
+          getMassageStepsFieldBuilder() {
+        if (massageStepsBuilder_ == null) {
+          massageStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequestOrBuilder>(
+                  massageSteps_,
+                  ((bitField1_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          massageSteps_ = null;
+        }
+        return massageStepsBuilder_;
+      }
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest> potSteps_ =
+        java.util.Collections.emptyList();
+      private void ensurePotStepsIsMutable() {
+        if (!((bitField1_ & 0x00000002) != 0)) {
+          potSteps_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest>(potSteps_);
+          bitField1_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder> potStepsBuilder_;
+
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest> getPotStepsList() {
+        if (potStepsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(potSteps_);
+        } else {
+          return potStepsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public int getPotStepsCount() {
+        if (potStepsBuilder_ == null) {
+          return potSteps_.size();
+        } else {
+          return potStepsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest getPotSteps(int index) {
+        if (potStepsBuilder_ == null) {
+          return potSteps_.get(index);
+        } else {
+          return potStepsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder setPotSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest value) {
+        if (potStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePotStepsIsMutable();
+          potSteps_.set(index, value);
+          onChanged();
+        } else {
+          potStepsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder setPotSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder builderForValue) {
+        if (potStepsBuilder_ == null) {
+          ensurePotStepsIsMutable();
+          potSteps_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          potStepsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder addPotSteps(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest value) {
+        if (potStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePotStepsIsMutable();
+          potSteps_.add(value);
+          onChanged();
+        } else {
+          potStepsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder addPotSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest value) {
+        if (potStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePotStepsIsMutable();
+          potSteps_.add(index, value);
+          onChanged();
+        } else {
+          potStepsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder addPotSteps(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder builderForValue) {
+        if (potStepsBuilder_ == null) {
+          ensurePotStepsIsMutable();
+          potSteps_.add(builderForValue.build());
+          onChanged();
+        } else {
+          potStepsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder addPotSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder builderForValue) {
+        if (potStepsBuilder_ == null) {
+          ensurePotStepsIsMutable();
+          potSteps_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          potStepsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder addAllPotSteps(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest> values) {
+        if (potStepsBuilder_ == null) {
+          ensurePotStepsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, potSteps_);
+          onChanged();
+        } else {
+          potStepsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder clearPotSteps() {
+        if (potStepsBuilder_ == null) {
+          potSteps_ = java.util.Collections.emptyList();
+          bitField1_ = (bitField1_ & ~0x00000002);
+          onChanged();
+        } else {
+          potStepsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public Builder removePotSteps(int index) {
+        if (potStepsBuilder_ == null) {
+          ensurePotStepsIsMutable();
+          potSteps_.remove(index);
+          onChanged();
+        } else {
+          potStepsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder getPotStepsBuilder(
+          int index) {
+        return getPotStepsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder getPotStepsOrBuilder(
+          int index) {
+        if (potStepsBuilder_ == null) {
+          return potSteps_.get(index);  } else {
+          return potStepsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder> 
+           getPotStepsOrBuilderList() {
+        if (potStepsBuilder_ != null) {
+          return potStepsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(potSteps_);
+        }
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder addPotStepsBuilder() {
+        return getPotStepsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder addPotStepsBuilder(
+          int index) {
+        return getPotStepsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 罐操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder> 
+           getPotStepsBuilderList() {
+        return getPotStepsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder> 
+          getPotStepsFieldBuilder() {
+        if (potStepsBuilder_ == null) {
+          potStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequestOrBuilder>(
+                  potSteps_,
+                  ((bitField1_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          potSteps_ = null;
+        }
+        return potStepsBuilder_;
+      }
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep> moxibustionSteps_ =
+        java.util.Collections.emptyList();
+      private void ensureMoxibustionStepsIsMutable() {
+        if (!((bitField1_ & 0x00000004) != 0)) {
+          moxibustionSteps_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep>(moxibustionSteps_);
+          bitField1_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder> moxibustionStepsBuilder_;
+
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep> getMoxibustionStepsList() {
+        if (moxibustionStepsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(moxibustionSteps_);
+        } else {
+          return moxibustionStepsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public int getMoxibustionStepsCount() {
+        if (moxibustionStepsBuilder_ == null) {
+          return moxibustionSteps_.size();
+        } else {
+          return moxibustionStepsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep getMoxibustionSteps(int index) {
+        if (moxibustionStepsBuilder_ == null) {
+          return moxibustionSteps_.get(index);
+        } else {
+          return moxibustionStepsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder setMoxibustionSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep value) {
+        if (moxibustionStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMoxibustionStepsIsMutable();
+          moxibustionSteps_.set(index, value);
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder setMoxibustionSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder builderForValue) {
+        if (moxibustionStepsBuilder_ == null) {
+          ensureMoxibustionStepsIsMutable();
+          moxibustionSteps_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder addMoxibustionSteps(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep value) {
+        if (moxibustionStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMoxibustionStepsIsMutable();
+          moxibustionSteps_.add(value);
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder addMoxibustionSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep value) {
+        if (moxibustionStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMoxibustionStepsIsMutable();
+          moxibustionSteps_.add(index, value);
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder addMoxibustionSteps(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder builderForValue) {
+        if (moxibustionStepsBuilder_ == null) {
+          ensureMoxibustionStepsIsMutable();
+          moxibustionSteps_.add(builderForValue.build());
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder addMoxibustionSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder builderForValue) {
+        if (moxibustionStepsBuilder_ == null) {
+          ensureMoxibustionStepsIsMutable();
+          moxibustionSteps_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder addAllMoxibustionSteps(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep> values) {
+        if (moxibustionStepsBuilder_ == null) {
+          ensureMoxibustionStepsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, moxibustionSteps_);
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder clearMoxibustionSteps() {
+        if (moxibustionStepsBuilder_ == null) {
+          moxibustionSteps_ = java.util.Collections.emptyList();
+          bitField1_ = (bitField1_ & ~0x00000004);
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public Builder removeMoxibustionSteps(int index) {
+        if (moxibustionStepsBuilder_ == null) {
+          ensureMoxibustionStepsIsMutable();
+          moxibustionSteps_.remove(index);
+          onChanged();
+        } else {
+          moxibustionStepsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder getMoxibustionStepsBuilder(
+          int index) {
+        return getMoxibustionStepsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder getMoxibustionStepsOrBuilder(
+          int index) {
+        if (moxibustionStepsBuilder_ == null) {
+          return moxibustionSteps_.get(index);  } else {
+          return moxibustionStepsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder> 
+           getMoxibustionStepsOrBuilderList() {
+        if (moxibustionStepsBuilder_ != null) {
+          return moxibustionStepsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(moxibustionSteps_);
+        }
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder addMoxibustionStepsBuilder() {
+        return getMoxibustionStepsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder addMoxibustionStepsBuilder(
+          int index) {
+        return getMoxibustionStepsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 灸操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder> 
+           getMoxibustionStepsBuilderList() {
+        return getMoxibustionStepsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder> 
+          getMoxibustionStepsFieldBuilder() {
+        if (moxibustionStepsBuilder_ == null) {
+          moxibustionStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder>(
+                  moxibustionSteps_,
+                  ((bitField1_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          moxibustionSteps_ = null;
+        }
+        return moxibustionStepsBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -24517,74 +25982,81 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\nPapollo/external_treatment_execution_pl" +
       "an/external_treatment_execution_plan.pro" +
       "to\022(apollo.external_treatment_execution_" +
-      "plan\032\033google/protobuf/empty.proto\"\375\001\n\026Ex" +
-      "ternalTreatmentOrder\022\n\n\002id\030\001 \001(\003\022\020\n\010orde" +
-      "r_no\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003" +
-      "\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022\021\n\tdiagnosi" +
-      "s\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\016\n\006status\030\t" +
-      " \001(\003\022\016\n\006doctor\030\n \001(\t\022\033\n\023medical_advice_t" +
-      "ime\030\013 \001(\t\022\016\n\006remark\030\014 \001(\t\022\026\n\016mechanism_c" +
-      "ode\030\r \001(\t\"\323\002\n ExternalTreatmentOrderExec" +
-      "Record\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030\n \001(\003\022\021\n\t" +
+      "plan\032\033google/protobuf/empty.proto\032<apoll" +
+      "o/external_treatment_plan/external_treat" +
+      "ment_plan.proto\"\375\001\n\026ExternalTreatmentOrd" +
+      "er\022\n\n\002id\030\001 \001(\003\022\020\n\010order_no\030\002 \001(\t\022\014\n\004name" +
+      "\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005p" +
+      "hone\030\006 \001(\t\022\021\n\tdiagnosis\030\007 \001(\t\022\023\n\013create_" +
+      "time\030\010 \001(\t\022\016\n\006status\030\t \001(\003\022\016\n\006doctor\030\n \001" +
+      "(\t\022\033\n\023medical_advice_time\030\013 \001(\t\022\016\n\006remar" +
+      "k\030\014 \001(\t\022\026\n\016mechanism_code\030\r \001(\t\"\323\002\n Exte" +
+      "rnalTreatmentOrderExecRecord\022\n\n\002id\030\001 \001(\003" +
+      "\022\020\n\010order_id\030\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n" +
+      "\tplan_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t" +
+      "\022\016\n\006doctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(" +
+      "\t\022\020\n\010duration\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013c" +
+      "reate_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\ns" +
+      "tart_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\014\n\004ste" +
+      "p\030\016 \001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014patie" +
+      "nt_name\030\021 \001(\t\"\302\001\n\rCreateRequest\022\014\n\004name\030" +
+      "\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005ph" +
+      "one\030\006 \001(\t\022\021\n\tdiagnosis\030\007 \001(\t\022\025\n\rimplemen" +
+      "t_ids\030\010 \003(\003\022\016\n\006doctor\030\t \001(\t\022\020\n\010order_no\030" +
+      "\n \001(\t\022\033\n\023medical_advice_time\030\013 \001(\t\022\016\n\006re" +
+      "mark\030\014 \001(\t\"\030\n\nGetRequest\022\n\n\002id\030\001 \001(\003\"\277\001\n" +
+      "\013OrderDetail\022O\n\005basic\030\001 \001(\0132@.apollo.ext" +
+      "ernal_treatment_execution_plan.ExternalT" +
+      "reatmentOrder\022_\n\010projects\030\002 \003(\0132M.apollo" +
+      ".external_treatment_execution_plan.Exter" +
+      "nalTreatmentOrderProjectDetail\"w\n#Extern" +
+      "alTreatmentOrderProjectDetail\022\021\n\tplan_co" +
+      "de\030\001 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\023\n\013total_tim" +
+      "es\030\003 \001(\003\022\025\n\rsurplus_times\030\004 \001(\003\"\233\001\n\013List" +
+      "Request\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003" +
+      "\022\020\n\010order_no\030\003 \001(\t\022\014\n\004name\030\005 \001(\t\022\r\n\005phon" +
+      "e\030\006 \001(\t\022\022\n\nstart_time\030\007 \001(\t\022\020\n\010end_time\030" +
+      "\010 \001(\t\022\026\n\016mechanism_code\030\t \001(\t\"c\n\014ListRes" +
+      "ponse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.ap" +
+      "ollo.external_treatment_execution_plan.O" +
+      "rderDetail\"\276\001\n\025ListExecRecordRequest\022\n\n\002" +
+      "id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\026\n\016mechanism_co" +
+      "de\030\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t\022\021\n\tplan_n" +
+      "ame\030\005 \001(\t\022\027\n\017physiotherapist\030\006 \001(\t\022\016\n\006so" +
+      "urce\030\007 \001(\003\022\014\n\004page\030\010 \001(\003\022\021\n\tpage_size\030\t " +
+      "\001(\003\"\204\001\n\026ListExecRecordResponse\022[\n\007record" +
+      "s\030\001 \003(\0132J.apollo.external_treatment_exec" +
+      "ution_plan.ExternalTreatmentOrderExecRec" +
+      "ord\022\r\n\005total\030\002 \001(\003\",\n\013ExecRequest\022\n\n\002id\030" +
+      "\001 \001(\003\022\021\n\toperation\030\002 \001(\003\"#\n\025PrintSituati" +
+      "onRequest\022\n\n\002id\030\001 \001(\003\"y\n\026PrintSituationR" +
+      "esponse\022_\n\010projects\030\001 \003(\0132M.apollo.exter" +
+      "nal_treatment_execution_plan.ExternalTre" +
+      "atmentOrderProjectDetail\"\"\n\024GetExecRecor" +
+      "dRequest\022\n\n\002id\030\001 \001(\003\"\234\007\n\025GetExecRecordRe" +
+      "sponse\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030\n \001(\003\022\021\n\t" +
       "plan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016tr" +
       "eatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017ph" +
       "ysiotherapist\030\005 \001(\t\022\020\n\010duration\030\006 \001(\003\022\016\n" +
       "\006status\030\010 \001(\003\022\023\n\013create_time\030\t \001(\t\022\021\n\tex" +
       "ec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end" +
-      "_time\030\r \001(\t\022\014\n\004step\030\016 \001(\t\022\026\n\016mechanism_c" +
-      "ode\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(\t\"\302\001\n\rCrea" +
-      "teRequest\022\014\n\004name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022" +
-      "\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022\021\n\tdiagnosis" +
-      "\030\007 \001(\t\022\025\n\rimplement_ids\030\010 \003(\003\022\016\n\006doctor\030" +
-      "\t \001(\t\022\020\n\010order_no\030\n \001(\t\022\033\n\023medical_advic" +
-      "e_time\030\013 \001(\t\022\016\n\006remark\030\014 \001(\t\"\030\n\nGetReque" +
-      "st\022\n\n\002id\030\001 \001(\003\"\277\001\n\013OrderDetail\022O\n\005basic\030" +
-      "\001 \001(\0132@.apollo.external_treatment_execut" +
-      "ion_plan.ExternalTreatmentOrder\022_\n\010proje" +
-      "cts\030\002 \003(\0132M.apollo.external_treatment_ex" +
-      "ecution_plan.ExternalTreatmentOrderProje" +
-      "ctDetail\"w\n#ExternalTreatmentOrderProjec" +
-      "tDetail\022\021\n\tplan_code\030\001 \001(\t\022\021\n\tplan_name\030" +
-      "\002 \001(\t\022\023\n\013total_times\030\003 \001(\003\022\025\n\rsurplus_ti" +
-      "mes\030\004 \001(\003\"\233\001\n\013ListRequest\022\014\n\004page\030\001 \001(\003\022" +
-      "\021\n\tpage_size\030\002 \001(\003\022\020\n\010order_no\030\003 \001(\t\022\014\n\004" +
-      "name\030\005 \001(\t\022\r\n\005phone\030\006 \001(\t\022\022\n\nstart_time\030" +
-      "\007 \001(\t\022\020\n\010end_time\030\010 \001(\t\022\026\n\016mechanism_cod" +
-      "e\030\t \001(\t\"c\n\014ListResponse\022\r\n\005total\030\001 \001(\003\022D" +
-      "\n\005items\030\002 \003(\01325.apollo.external_treatmen" +
-      "t_execution_plan.OrderDetail\"\276\001\n\025ListExe" +
-      "cRecordRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001" +
-      "(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014patient_na" +
-      "me\030\004 \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\027\n\017physiothe" +
-      "rapist\030\006 \001(\t\022\016\n\006source\030\007 \001(\003\022\014\n\004page\030\010 \001" +
-      "(\003\022\021\n\tpage_size\030\t \001(\003\"\204\001\n\026ListExecRecord" +
-      "Response\022[\n\007records\030\001 \003(\0132J.apollo.exter" +
-      "nal_treatment_execution_plan.ExternalTre" +
-      "atmentOrderExecRecord\022\r\n\005total\030\002 \001(\003\",\n\013" +
-      "ExecRequest\022\n\n\002id\030\001 \001(\003\022\021\n\toperation\030\002 \001" +
-      "(\003\"#\n\025PrintSituationRequest\022\n\n\002id\030\001 \001(\003\"" +
-      "y\n\026PrintSituationResponse\022_\n\010projects\030\001 " +
-      "\003(\0132M.apollo.external_treatment_executio" +
-      "n_plan.ExternalTreatmentOrderProjectDeta" +
-      "il\"\"\n\024GetExecRecordRequest\022\n\n\002id\030\001 \001(\003\"\302" +
-      "\005\n\025GetExecRecordResponse\022\n\n\002id\030\001 \001(\003\022\020\n\010" +
-      "order_id\030\n \001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tpla" +
-      "n_name\030\002 \001(\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006" +
-      "doctor\030\004 \001(\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n" +
-      "\010duration\030\006 \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013creat" +
-      "e_time\030\t \001(\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart" +
-      "_time\030\014 \001(\t\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechani" +
-      "sm_code\030\020 \001(\t\022\024\n\014patient_name\030\021 \001(\t\022\014\n\004d" +
-      "esc\030\022 \001(\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disea" +
-      "se\030\023 \001(\t\022\"\n\032dialectical_classification\030\016" +
-      " \001(\t\022\025\n\rmain_acupoint\030\024 \001(\t\022\031\n\021matching_" +
-      "acupoint\030\025 \001(\t\022\020\n\010physique\030\026 \001(\t\022\020\n\010synd" +
-      "rome\030\035 \001(\t\022\030\n\020classic_original\030\030 \001(\t\022\014\n\004" +
-      "type\030\031 \001(\003\022\020\n\010pictures\030\032 \001(\t\022\016\n\006remark\030\033" +
-      " \001(\t\022\032\n\022therapeutic_method\030\034 \001(\t\022E\n\tacup" +
-      "oints\030\' \003(\01322.apollo.external_treatment_" +
-      "execution_plan.Acupoint\022\016\n\006gender\030( \001(\003\022" +
-      "\013\n\003age\030) \001(\003\022\r\n\005phone\030* \001(\t\"8\n\010Acupoint\022" +
+      "_time\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014p" +
+      "atient_name\030\021 \001(\t\022\014\n\004desc\030\022 \001(\t\022\024\n\014disea" +
+      "se_code\030\027 \001(\t\022\017\n\007disease\030\023 \001(\t\022\"\n\032dialec" +
+      "tical_classification\030\016 \001(\t\022\025\n\rmain_acupo" +
+      "int\030\024 \001(\t\022\031\n\021matching_acupoint\030\025 \001(\t\022\020\n\010" +
+      "physique\030\026 \001(\t\022\020\n\010syndrome\030\035 \001(\t\022\030\n\020clas" +
+      "sic_original\030\030 \001(\t\022\014\n\004type\030\031 \001(\003\022\020\n\010pict" +
+      "ures\030\032 \001(\t\022\016\n\006remark\030\033 \001(\t\022\032\n\022therapeuti" +
+      "c_method\030\034 \001(\t\022E\n\tacupoints\030\' \003(\01322.apol" +
+      "lo.external_treatment_execution_plan.Acu" +
+      "point\022\016\n\006gender\030( \001(\003\022\013\n\003age\030) \001(\003\022\r\n\005ph" +
+      "one\030* \001(\t\022I\n\rmassage_steps\030+ \003(\01322.apoll" +
+      "o.external_treatment_plan.MassageStepReq" +
+      "uest\022A\n\tpot_steps\030, \003(\0132..apollo.externa" +
+      "l_treatment_plan.PotStepRequest\022J\n\021moxib" +
+      "ustion_steps\030- \003(\0132/.apollo.external_tre" +
+      "atment_plan.MoxibustionStep\"8\n\010Acupoint\022" +
       "\025\n\racupoint_code\030\001 \001(\t\022\025\n\racupoint_name\030" +
       "\002 \001(\t2\274\007\n%ExternalTreatmentExecutionPlan" +
       "Service\022\205\001\n\006Create\0227.apollo.external_tre" +
@@ -24620,6 +26092,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
         });
     internal_static_apollo_external_treatment_execution_plan_ExternalTreatmentOrder_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -24710,7 +26183,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor,
-        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "ClassicOriginal", "Type", "Pictures", "Remark", "TherapeuticMethod", "Acupoints", "Gender", "Age", "Phone", });
+        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "ClassicOriginal", "Type", "Pictures", "Remark", "TherapeuticMethod", "Acupoints", "Gender", "Age", "Phone", "MassageSteps", "PotSteps", "MoxibustionSteps", });
     internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_external_treatment_execution_plan_Acupoint_fieldAccessorTable = new
@@ -24718,6 +26191,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor,
         new java.lang.String[] { "AcupointCode", "AcupointName", });
     com.google.protobuf.EmptyProto.getDescriptor();
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

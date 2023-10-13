@@ -247,6 +247,7 @@ message ExternalTreatExecPlan {
   string create_time = 8;
   int64 frequency = 9;
   string his_code = 10;
+  int64 external_treatment_medical_advice_id = 11; // 外治医嘱id
 }
 
 message GetPlanByCodeRequest {

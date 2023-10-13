@@ -55,6 +55,7 @@ message ExternalTreatmentProject {
   string frequency = 6; // 频率
   int64 days = 7; // 天数
   int64 total = 8; // 总数（次）
+  int64 external_treat_exec_plan_id = 9; // 外治执行记录id
 }
 
 // 项目材料表

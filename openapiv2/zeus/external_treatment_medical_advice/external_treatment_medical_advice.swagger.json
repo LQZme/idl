@@ -186,6 +186,11 @@
           "type": "string",
           "format": "int64",
           "title": "总数（次）"
+        },
+        "external_treat_exec_plan_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "外治执行记录id"
         }
       },
       "title": "外治项目表"

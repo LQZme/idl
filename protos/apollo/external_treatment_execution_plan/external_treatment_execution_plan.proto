@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment
 option java_package = "apollo.external_treatment_execution_plan";
 option java_outer_classname = "ExternalTreatmentExecutionPlanOuterClass";
 import "google/protobuf/empty.proto";
+import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
 service ExternalTreatmentExecutionPlanService {
   // 创建外治订单
@@ -173,6 +174,9 @@ message GetExecRecordResponse {
   int64 gender = 40; // 1男 2女
   int64 age = 41; // 年龄
   string phone = 42; // 手机号
+  repeated apollo.external_treatment_plan.MassageStepRequest massage_steps = 43; // 推拿操作列表
+  repeated apollo.external_treatment_plan.PotStepRequest pot_steps = 44; // 罐操作列表
+  repeated apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45; // 灸操作列表
 }
 
 message Acupoint {
