@@ -6595,6 +6595,14 @@
 					"title": "病因病机",
 					"type": "string"
 				},
+				"external_treats": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreat",
+						"type": "object"
+					},
+					"title": "外治方案列表",
+					"type": "array"
+				},
 				"reference_files": {
 					"title": "参考文献",
 					"type": "string"
