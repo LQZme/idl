@@ -17065,6 +17065,25 @@ public final class Device {
      */
     com.google.protobuf.ByteString
         getSnBytes();
+
+    /**
+     * <pre>
+     * 1:启用；2:停用 - 为空默认为停用
+     * </pre>
+     *
+     * <code>optional int32 enableFlag = 2;</code>
+     * @return Whether the enableFlag field is set.
+     */
+    boolean hasEnableFlag();
+    /**
+     * <pre>
+     * 1:启用；2:停用 - 为空默认为停用
+     * </pre>
+     *
+     * <code>optional int32 enableFlag = 2;</code>
+     * @return The enableFlag.
+     */
+    int getEnableFlag();
   }
   /**
    * Protobuf type {@code device.DeactivateDeviceRequest}
@@ -17102,6 +17121,7 @@ public final class Device {
               device.Device.DeactivateDeviceRequest.class, device.Device.DeactivateDeviceRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int SN_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sn_ = "";
@@ -17149,6 +17169,33 @@ public final class Device {
       }
     }
 
+    public static final int ENABLEFLAG_FIELD_NUMBER = 2;
+    private int enableFlag_ = 0;
+    /**
+     * <pre>
+     * 1:启用；2:停用 - 为空默认为停用
+     * </pre>
+     *
+     * <code>optional int32 enableFlag = 2;</code>
+     * @return Whether the enableFlag field is set.
+     */
+    @java.lang.Override
+    public boolean hasEnableFlag() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 1:启用；2:停用 - 为空默认为停用
+     * </pre>
+     *
+     * <code>optional int32 enableFlag = 2;</code>
+     * @return The enableFlag.
+     */
+    @java.lang.Override
+    public int getEnableFlag() {
+      return enableFlag_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -17166,6 +17213,9 @@ public final class Device {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sn_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeInt32(2, enableFlag_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17177,6 +17227,10 @@ public final class Device {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sn_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sn_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, enableFlag_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -17195,6 +17249,11 @@ public final class Device {
 
       if (!getSn()
           .equals(other.getSn())) return false;
+      if (hasEnableFlag() != other.hasEnableFlag()) return false;
+      if (hasEnableFlag()) {
+        if (getEnableFlag()
+            != other.getEnableFlag()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17208,6 +17267,10 @@ public final class Device {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SN_FIELD_NUMBER;
       hash = (53 * hash) + getSn().hashCode();
+      if (hasEnableFlag()) {
+        hash = (37 * hash) + ENABLEFLAG_FIELD_NUMBER;
+        hash = (53 * hash) + getEnableFlag();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17340,6 +17403,7 @@ public final class Device {
         super.clear();
         bitField0_ = 0;
         sn_ = "";
+        enableFlag_ = 0;
         return this;
       }
 
@@ -17376,6 +17440,12 @@ public final class Device {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.sn_ = sn_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.enableFlag_ = enableFlag_;
+          to_bitField0_ |= 0x00000001;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -17427,6 +17497,9 @@ public final class Device {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (other.hasEnableFlag()) {
+          setEnableFlag(other.getEnableFlag());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -17458,6 +17531,11 @@ public final class Device {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 16: {
+                enableFlag_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17563,6 +17641,62 @@ public final class Device {
         checkByteStringIsUtf8(value);
         sn_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int enableFlag_ ;
+      /**
+       * <pre>
+       * 1:启用；2:停用 - 为空默认为停用
+       * </pre>
+       *
+       * <code>optional int32 enableFlag = 2;</code>
+       * @return Whether the enableFlag field is set.
+       */
+      @java.lang.Override
+      public boolean hasEnableFlag() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 1:启用；2:停用 - 为空默认为停用
+       * </pre>
+       *
+       * <code>optional int32 enableFlag = 2;</code>
+       * @return The enableFlag.
+       */
+      @java.lang.Override
+      public int getEnableFlag() {
+        return enableFlag_;
+      }
+      /**
+       * <pre>
+       * 1:启用；2:停用 - 为空默认为停用
+       * </pre>
+       *
+       * <code>optional int32 enableFlag = 2;</code>
+       * @param value The enableFlag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEnableFlag(int value) {
+
+        enableFlag_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 1:启用；2:停用 - 为空默认为停用
+       * </pre>
+       *
+       * <code>optional int32 enableFlag = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnableFlag() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        enableFlag_ = 0;
         onChanged();
         return this;
       }
@@ -30622,8 +30756,9 @@ public final class Device {
       "iceLogVoResponseB\010\n\006_total\"e\n\023DeviceLogV" +
       "oResponse\022\024\n\014eventTypeStr\030\001 \001(\t\022\026\n\tevent" +
       "Info\030\002 \001(\tH\000\210\001\001\022\022\n\ncreateTime\030\003 \001(\tB\014\n\n_" +
-      "eventInfo\"%\n\027DeactivateDeviceRequest\022\n\n\002" +
-      "sn\030\001 \001(\t\"(\n\030DeactivateDeviceResponse\022\014\n\004" +
+      "eventInfo\"M\n\027DeactivateDeviceRequest\022\n\n\002" +
+      "sn\030\001 \001(\t\022\027\n\nenableFlag\030\002 \001(\005H\000\210\001\001B\r\n\013_en" +
+      "ableFlag\"(\n\030DeactivateDeviceResponse\022\014\n\004" +
       "flag\030\001 \001(\010\"c\n\021ClinicListRequest\022\027\n\nclini" +
       "cCode\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicName\030\002 \001(\tH\001\210\001" +
       "\001B\r\n\013_clinicCodeB\r\n\013_clinicName\"6\n\022Clini" +
@@ -30795,7 +30930,7 @@ public final class Device {
     internal_static_device_DeactivateDeviceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeactivateDeviceRequest_descriptor,
-        new java.lang.String[] { "Sn", });
+        new java.lang.String[] { "Sn", "EnableFlag", "EnableFlag", });
     internal_static_device_DeactivateDeviceResponse_descriptor =
       getDescriptor().getMessageTypes().get(16);
     internal_static_device_DeactivateDeviceResponse_fieldAccessorTable = new
