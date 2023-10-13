@@ -323,6 +323,8 @@ message BindDeviceRequest {
   string clinicCode = 1;
   // 设备编号-数组
   repeated string snCodes = 2;
+  // 机构名称
+  string clinicName = 3;
 }
 
 message BindDeviceResponse {
