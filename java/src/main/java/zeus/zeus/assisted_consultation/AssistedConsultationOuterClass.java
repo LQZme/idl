@@ -1274,7 +1274,7 @@ public final class AssistedConsultationOuterClass {
       "ssisted_consultation.proto\"\177\n\036MultipleDi" +
       "agnosticMergingParam\022\022\n\npatient_id\030\001 \001(\t" +
       "\022\026\n\016mechanism_code\030\002 \001(\t\022\032\n\022symptoms_ele" +
-      "m_code\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t2\230\006\n\033" +
+      "m_code\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t2\233\006\n\033" +
       "AssistedConsultationService\022\206\001\n\016GetDisea" +
       "seList\022\026.google.protobuf.Empty\0321.apollo." +
       "assisted_consultation.DiseaseListRespons" +
@@ -1289,16 +1289,16 @@ public final class AssistedConsultationOuterClass {
       "ollo.assisted_consultation.GetDiseaseInf" +
       "oAndTreatmentPlanResponse\"<\202\323\344\223\0026\0224/v1/a" +
       "ssisted_consultation/disease_and_treatme" +
-      "nt_plan\022\334\001\n\031MultipleDiagnosticMerging\022:." +
+      "nt_plan\022\337\001\n\031MultipleDiagnosticMerging\022:." +
       "zeus.assisted_consultation.MultipleDiagn" +
       "osticMergingParam\032D.apollo.assisted_cons" +
       "ultation.GetDiseaseInfoAndTreatmentPlanR" +
-      "esponse\"=\202\323\344\223\0027\"5/v1/assisted_consultati" +
-      "on/multiple_diagnostic_mergingBz\n\032zeus.a" +
-      "ssisted_consultationB\036AssistedConsultati" +
-      "onOuterClassZ<gitlab.yzygs.com/physician" +
-      "/idl/go/zeus/assisted_consultationb\006prot" +
-      "o3"
+      "esponse\"@\202\323\344\223\002:\"5/v1/assisted_consultati" +
+      "on/multiple_diagnostic_merging:\001*Bz\n\032zeu" +
+      "s.assisted_consultationB\036AssistedConsult" +
+      "ationOuterClassZ<gitlab.yzygs.com/physic" +
+      "ian/idl/go/zeus/assisted_consultationb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
