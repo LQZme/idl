@@ -1867,6 +1867,10 @@ func (m *DeactivateDeviceRequest) validate(all bool) error {
 
 	// no validation rules for Sn
 
+	if m.EnableFlag != nil {
+		// no validation rules for EnableFlag
+	}
+
 	if len(errors) > 0 {
 		return DeactivateDeviceRequestMultiError(errors)
 	}
