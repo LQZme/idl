@@ -57,7 +57,7 @@ func (m *InspectSubRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for RequestId
+	// no validation rules for ThirdId
 
 	if len(errors) > 0 {
 		return InspectSubRequestMultiError(errors)
@@ -161,7 +161,34 @@ func (m *InspectSubResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Data
+	if all {
+		switch v := interface{}(m.GetInspect()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, InspectSubResponseValidationError{
+					field:  "Inspect",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, InspectSubResponseValidationError{
+					field:  "Inspect",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetInspect()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return InspectSubResponseValidationError{
+				field:  "Inspect",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return InspectSubResponseMultiError(errors)
