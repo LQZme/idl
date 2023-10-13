@@ -36,6 +36,7 @@ message PrescriptionBasicAndDrugInfo {
   int64 daily_dosage = 6; // 每日剂数
   int64 daily_frequency = 7; // 分几次服用
   string desc = 8; // 处方说明
+  string prescription_no = 11; // 处方编号
   repeated DrugInfo drugs = 9; // 药材信息列表
 }
 
