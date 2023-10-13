@@ -463,11 +463,10 @@
 				"parameters": [
 					{
 						"description": "患者id",
-						"format": "int32",
 						"in": "query",
 						"name": "patientId",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					},
 					{
 						"description": "机构code",
@@ -2131,36 +2130,6 @@
 					"ExternalTreatmentPlanService"
 				]
 			},
-			"get": {
-				"operationId": "ExternalTreatmentPlanService_Get",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planGetPlanResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取方案详情",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			},
 			"put": {
 				"operationId": "ExternalTreatmentPlanService_ChangeStatus",
 				"parameters": [
@@ -3806,7 +3775,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest"
+							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionListRequest"
 						}
 					}
 				],
@@ -3837,7 +3806,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionRequest"
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordOutpatientChinesePrescriptionListRequest"
 						}
 					}
 				],
@@ -6996,7 +6965,6 @@
 					"type": "string"
 				},
 				"patientId": {
-					"format": "int64",
 					"title": "患者id",
 					"type": "string"
 				},
@@ -7073,7 +7041,6 @@
 					"type": "string"
 				},
 				"patientId": {
-					"format": "int64",
 					"title": "患者id",
 					"type": "string"
 				},
@@ -7132,7 +7099,6 @@
 					"type": "string"
 				},
 				"patientId": {
-					"format": "int64",
 					"title": "患者id",
 					"type": "string"
 				},
@@ -7497,6 +7463,10 @@
 					"title": "绑定日期",
 					"type": "string"
 				},
+				"clinicCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
 				"clinicName": {
 					"title": "所属机构名称",
 					"type": "string"
@@ -7535,6 +7505,11 @@
 		},
 		"deviceDeviceLogQueryDtoRequest": {
 			"properties": {
+				"current": {
+					"format": "int32",
+					"title": "当前页",
+					"type": "integer"
+				},
 				"endTime": {
 					"title": "结束时间 (2023-09-11 23:30)",
 					"type": "string"
@@ -7542,6 +7517,11 @@
 				"eventType": {
 					"format": "int32",
 					"title": "事件类型 1：上线;2:离线;3:数据上传",
+					"type": "integer"
+				},
+				"size": {
+					"format": "int32",
+					"title": "每页显示条数",
 					"type": "integer"
 				},
 				"sn": {
@@ -7585,6 +7565,10 @@
 		},
 		"deviceDeviceLogVoResponse": {
 			"properties": {
+				"createTime": {
+					"title": "事件时间",
+					"type": "string"
+				},
 				"eventInfo": {
 					"title": "事件备注详情",
 					"type": "string"
@@ -8877,59 +8861,6 @@
 			},
 			"type": "object"
 		},
-		"external_treatment_planMassageStep": {
-			"properties": {
-				"content": {
-					"title": "步骤内容",
-					"type": "string"
-				},
-				"duration": {
-					"format": "int64",
-					"title": "时长（分钟）",
-					"type": "string"
-				},
-				"efficacy": {
-					"title": "功效",
-					"type": "string"
-				},
-				"external_treat_id": {
-					"format": "int64",
-					"title": "外治方案id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"key_acupoint": {
-					"title": "重点穴位",
-					"type": "string"
-				},
-				"no": {
-					"format": "int64",
-					"title": "第几步",
-					"type": "string"
-				},
-				"operation_direction": {
-					"title": "操作方向",
-					"type": "string"
-				},
-				"pictures": {
-					"title": "配图",
-					"type": "string"
-				},
-				"position": {
-					"title": "体位",
-					"type": "string"
-				},
-				"technique": {
-					"title": "手法",
-					"type": "string"
-				}
-			},
-			"title": "推拿操作步骤表",
-			"type": "object"
-		},
 		"external_treatment_planMassageStepRequest": {
 			"properties": {
 				"content": {
@@ -9066,51 +8997,6 @@
 					"type": "array"
 				}
 			},
-			"type": "object"
-		},
-		"external_treatment_planPotStep": {
-			"properties": {
-				"acupoint_extraction": {
-					"title": "取穴",
-					"type": "string"
-				},
-				"content": {
-					"title": "步骤内容",
-					"type": "string"
-				},
-				"duration": {
-					"format": "int64",
-					"title": "时长（分钟）",
-					"type": "string"
-				},
-				"efficacy": {
-					"title": "功效",
-					"type": "string"
-				},
-				"external_treat_id": {
-					"format": "int64",
-					"title": "外治方案id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"no": {
-					"format": "int64",
-					"title": "第几步",
-					"type": "string"
-				},
-				"pictures": {
-					"title": "配图",
-					"type": "string"
-				},
-				"technique": {
-					"title": "手法",
-					"type": "string"
-				}
-			},
-			"title": "罐操作步骤表",
 			"type": "object"
 		},
 		"external_treatment_planPotStepRequest": {
@@ -19319,7 +19205,7 @@
 				},
 				"type": {
 					"format": "int64",
-					"title": "类型",
+					"title": "类型 \t药品类型说明：1：草药 2：中成药 3：西药",
 					"type": "string"
 				},
 				"unit": {
