@@ -2938,22 +2938,19 @@ public final class QiboConsultationClass {
 
     /**
      * <pre>
-     *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
+     *  enum enum_position{
+     *    default = 0;
+     *    follow_main_suit = -1;//跟着所属主诉的位置
+     *    MainSuit = 1;//主诉
+     *    current_medical_history = 2;//现病史
+     *    physical_examination = 3;//体格检查
+     *  }
      * </pre>
      *
-     * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
-     * @return The enum numeric value on the wire for position.
-     */
-    int getPositionValue();
-    /**
-     * <pre>
-     *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
-     * </pre>
-     *
-     * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
+     * <code>int64 position = 4;</code>
      * @return The position.
      */
-    apollo.qibo_consultation.QiboConsultationClass.item.enum_position getPosition();
+    long getPosition();
 
     /**
      * <pre>
@@ -3029,7 +3026,6 @@ public final class QiboConsultationClass {
       id_ = "";
       name_ = "";
       attributeSelect_ = java.util.Collections.emptyList();
-      position_ = 0;
       subjectTo_ = java.util.Collections.emptyList();
       content_ = java.util.Collections.emptyList();
     }
@@ -3052,173 +3048,6 @@ public final class QiboConsultationClass {
       return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_item_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.qibo_consultation.QiboConsultationClass.item.class, apollo.qibo_consultation.QiboConsultationClass.item.Builder.class);
-    }
-
-    /**
-     * Protobuf enum {@code apollo.qibo_consultation.item.enum_position}
-     */
-    public enum enum_position
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>default = 0;</code>
-       */
-      default(0),
-      /**
-       * <pre>
-       *跟着所属主诉的位置
-       * </pre>
-       *
-       * <code>follow_main_suit = -1;</code>
-       */
-      follow_main_suit(-1),
-      /**
-       * <pre>
-       *主诉
-       * </pre>
-       *
-       * <code>MainSuit = 1;</code>
-       */
-      MainSuit(1),
-      /**
-       * <pre>
-       *现病史
-       * </pre>
-       *
-       * <code>current_medical_history = 2;</code>
-       */
-      current_medical_history(2),
-      /**
-       * <pre>
-       *体格检查
-       * </pre>
-       *
-       * <code>physical_examination = 3;</code>
-       */
-      physical_examination(3),
-      UNRECOGNIZED(-1),
-      ;
-
-      /**
-       * <code>default = 0;</code>
-       */
-      public static final int default_VALUE = 0;
-      /**
-       * <pre>
-       *跟着所属主诉的位置
-       * </pre>
-       *
-       * <code>follow_main_suit = -1;</code>
-       */
-      public static final int follow_main_suit_VALUE = -1;
-      /**
-       * <pre>
-       *主诉
-       * </pre>
-       *
-       * <code>MainSuit = 1;</code>
-       */
-      public static final int MainSuit_VALUE = 1;
-      /**
-       * <pre>
-       *现病史
-       * </pre>
-       *
-       * <code>current_medical_history = 2;</code>
-       */
-      public static final int current_medical_history_VALUE = 2;
-      /**
-       * <pre>
-       *体格检查
-       * </pre>
-       *
-       * <code>physical_examination = 3;</code>
-       */
-      public static final int physical_examination_VALUE = 3;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static enum_position valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static enum_position forNumber(int value) {
-        switch (value) {
-          case 0: return default;
-          case -1: return follow_main_suit;
-          case 1: return MainSuit;
-          case 2: return current_medical_history;
-          case 3: return physical_examination;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<enum_position>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          enum_position> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<enum_position>() {
-              public enum_position findValueByNumber(int number) {
-                return enum_position.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValues().get(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return apollo.qibo_consultation.QiboConsultationClass.item.getDescriptor().getEnumTypes().get(0);
-      }
-
-      private static final enum_position[] VALUES = values();
-
-      public static enum_position valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private enum_position(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:apollo.qibo_consultation.item.enum_position)
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -3361,29 +3190,24 @@ public final class QiboConsultationClass {
     }
 
     public static final int POSITION_FIELD_NUMBER = 4;
-    private int position_ = 0;
+    private long position_ = 0L;
     /**
      * <pre>
-     *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
+     *  enum enum_position{
+     *    default = 0;
+     *    follow_main_suit = -1;//跟着所属主诉的位置
+     *    MainSuit = 1;//主诉
+     *    current_medical_history = 2;//现病史
+     *    physical_examination = 3;//体格检查
+     *  }
      * </pre>
      *
-     * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
-     * @return The enum numeric value on the wire for position.
-     */
-    @java.lang.Override public int getPositionValue() {
-      return position_;
-    }
-    /**
-     * <pre>
-     *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
-     * </pre>
-     *
-     * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
+     * <code>int64 position = 4;</code>
      * @return The position.
      */
-    @java.lang.Override public apollo.qibo_consultation.QiboConsultationClass.item.enum_position getPosition() {
-      apollo.qibo_consultation.QiboConsultationClass.item.enum_position result = apollo.qibo_consultation.QiboConsultationClass.item.enum_position.forNumber(position_);
-      return result == null ? apollo.qibo_consultation.QiboConsultationClass.item.enum_position.UNRECOGNIZED : result;
+    @java.lang.Override
+    public long getPosition() {
+      return position_;
     }
 
     public static final int OPERATION_FIELD_NUMBER = 5;
@@ -3506,8 +3330,8 @@ public final class QiboConsultationClass {
       for (int i = 0; i < attributeSelect_.size(); i++) {
         output.writeMessage(3, attributeSelect_.get(i));
       }
-      if (position_ != apollo.qibo_consultation.QiboConsultationClass.item.enum_position.default.getNumber()) {
-        output.writeEnum(4, position_);
+      if (position_ != 0L) {
+        output.writeInt64(4, position_);
       }
       if (operation_ != 0L) {
         output.writeInt64(5, operation_);
@@ -3537,9 +3361,9 @@ public final class QiboConsultationClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, attributeSelect_.get(i));
       }
-      if (position_ != apollo.qibo_consultation.QiboConsultationClass.item.enum_position.default.getNumber()) {
+      if (position_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(4, position_);
+          .computeInt64Size(4, position_);
       }
       if (operation_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -3574,7 +3398,8 @@ public final class QiboConsultationClass {
           .equals(other.getName())) return false;
       if (!getAttributeSelectList()
           .equals(other.getAttributeSelectList())) return false;
-      if (position_ != other.position_) return false;
+      if (getPosition()
+          != other.getPosition()) return false;
       if (getOperation()
           != other.getOperation()) return false;
       if (!getSubjectToList()
@@ -3601,7 +3426,8 @@ public final class QiboConsultationClass {
         hash = (53 * hash) + getAttributeSelectList().hashCode();
       }
       hash = (37 * hash) + POSITION_FIELD_NUMBER;
-      hash = (53 * hash) + position_;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPosition());
       hash = (37 * hash) + OPERATION_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getOperation());
@@ -3753,7 +3579,7 @@ public final class QiboConsultationClass {
           attributeSelectBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
-        position_ = 0;
+        position_ = 0L;
         operation_ = 0L;
         if (subjectToBuilder_ == null) {
           subjectTo_ = java.util.Collections.emptyList();
@@ -3927,8 +3753,8 @@ public final class QiboConsultationClass {
             }
           }
         }
-        if (other.position_ != 0) {
-          setPositionValue(other.getPositionValue());
+        if (other.getPosition() != 0L) {
+          setPosition(other.getPosition());
         }
         if (other.getOperation() != 0L) {
           setOperation(other.getOperation());
@@ -4035,7 +3861,7 @@ public final class QiboConsultationClass {
                 break;
               } // case 26
               case 32: {
-                position_ = input.readEnum();
+                position_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
@@ -4543,28 +4369,42 @@ public final class QiboConsultationClass {
         return attributeSelectBuilder_;
       }
 
-      private int position_ = 0;
+      private long position_ ;
       /**
        * <pre>
-       *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
+       *  enum enum_position{
+       *    default = 0;
+       *    follow_main_suit = -1;//跟着所属主诉的位置
+       *    MainSuit = 1;//主诉
+       *    current_medical_history = 2;//现病史
+       *    physical_examination = 3;//体格检查
+       *  }
        * </pre>
        *
-       * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
-       * @return The enum numeric value on the wire for position.
+       * <code>int64 position = 4;</code>
+       * @return The position.
        */
-      @java.lang.Override public int getPositionValue() {
+      @java.lang.Override
+      public long getPosition() {
         return position_;
       }
       /**
        * <pre>
-       *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
+       *  enum enum_position{
+       *    default = 0;
+       *    follow_main_suit = -1;//跟着所属主诉的位置
+       *    MainSuit = 1;//主诉
+       *    current_medical_history = 2;//现病史
+       *    physical_examination = 3;//体格检查
+       *  }
        * </pre>
        *
-       * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
-       * @param value The enum numeric value on the wire for position to set.
+       * <code>int64 position = 4;</code>
+       * @param value The position to set.
        * @return This builder for chaining.
        */
-      public Builder setPositionValue(int value) {
+      public Builder setPosition(long value) {
+
         position_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
@@ -4572,46 +4412,21 @@ public final class QiboConsultationClass {
       }
       /**
        * <pre>
-       *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
+       *  enum enum_position{
+       *    default = 0;
+       *    follow_main_suit = -1;//跟着所属主诉的位置
+       *    MainSuit = 1;//主诉
+       *    current_medical_history = 2;//现病史
+       *    physical_examination = 3;//体格检查
+       *  }
        * </pre>
        *
-       * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
-       * @return The position.
-       */
-      @java.lang.Override
-      public apollo.qibo_consultation.QiboConsultationClass.item.enum_position getPosition() {
-        apollo.qibo_consultation.QiboConsultationClass.item.enum_position result = apollo.qibo_consultation.QiboConsultationClass.item.enum_position.forNumber(position_);
-        return result == null ? apollo.qibo_consultation.QiboConsultationClass.item.enum_position.UNRECOGNIZED : result;
-      }
-      /**
-       * <pre>
-       *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
-       * </pre>
-       *
-       * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
-       * @param value The position to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPosition(apollo.qibo_consultation.QiboConsultationClass.item.enum_position value) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        bitField0_ |= 0x00000008;
-        position_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
-       * </pre>
-       *
-       * <code>.apollo.qibo_consultation.item.enum_position position = 4;</code>
+       * <code>int64 position = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPosition() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        position_ = 0;
+        position_ = 0L;
         onChanged();
         return this;
       }
@@ -5237,24 +5052,20 @@ public final class QiboConsultationClass {
       "on.item\022\013\n\003sex\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\017\n\007con" +
       "tent\030\006 \001(\t\"E\n\024ConsultationResponse\022-\n\005it" +
       "ems\030\001 \003(\0132\036.apollo.qibo_consultation.ite" +
-      "m\"\225\003\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020" +
+      "m\"\344\001\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020" +
       "attribute_select\030\003 \003(\0132\036.apollo.qibo_con" +
-      "sultation.item\022>\n\010position\030\004 \001(\0162,.apoll" +
-      "o.qibo_consultation.item.enum_position\022\021" +
-      "\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036." +
-      "apollo.qibo_consultation.item\022/\n\007content" +
-      "\030\007 \003(\0132\036.apollo.qibo_consultation.item\"\200" +
-      "\001\n\renum_position\022\013\n\007default\020\000\022\035\n\020follow_" +
-      "main_suit\020\377\377\377\377\377\377\377\377\377\001\022\014\n\010MainSuit\020\001\022\033\n\027cu" +
-      "rrent_medical_history\020\002\022\030\n\024physical_exam" +
-      "ination\020\0032\253\001\n\027QiboConsultationService\022\217\001" +
-      "\n\014Consultation\022-.apollo.qibo_consultatio" +
-      "n.ConsultationRequest\032..apollo.qibo_cons" +
-      "ultation.ConsultationResponse\" \202\323\344\223\002\032\"\025/" +
-      "v1/qibo/consultation:\001*Bm\n\030apollo.qibo_c" +
-      "onsultationB\025QiboConsultationClassZ:gitl" +
-      "ab.yzygs.com/physician/idl/go/apollo/qib" +
-      "o_consultationb\006proto3"
+      "sultation.item\022\020\n\010position\030\004 \001(\003\022\021\n\toper" +
+      "ation\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036.apollo" +
+      ".qibo_consultation.item\022/\n\007content\030\007 \003(\013" +
+      "2\036.apollo.qibo_consultation.item2\253\001\n\027Qib" +
+      "oConsultationService\022\217\001\n\014Consultation\022-." +
+      "apollo.qibo_consultation.ConsultationReq" +
+      "uest\032..apollo.qibo_consultation.Consulta" +
+      "tionResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultat" +
+      "ion:\001*Bm\n\030apollo.qibo_consultationB\025Qibo" +
+      "ConsultationClassZ:gitlab.yzygs.com/phys" +
+      "ician/idl/go/apollo/qibo_consultationb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -35,14 +35,14 @@ message item {
   string id =1;
   string name = 2;
   repeated item attribute_select = 3;//首次发送时为空数组
-  enum enum_position{
-    default = 0;
-    follow_main_suit = -1;//跟着所属主诉的位置
-    MainSuit = 1;//主诉
-    current_medical_history = 2;//现病史
-    physical_examination = 3;//体格检查
-  }
-  enum_position position = 4;//位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
+//  enum enum_position{
+//    default = 0;
+//    follow_main_suit = -1;//跟着所属主诉的位置
+//    MainSuit = 1;//主诉
+//    current_medical_history = 2;//现病史
+//    physical_examination = 3;//体格检查
+//  }
+  int64 position = 4;//位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]
   int64 operation = 5;//操作状态，1代表正在进行，0代表已经完成
   repeated item subject_to = 6;
   repeated item content = 7;
