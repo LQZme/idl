@@ -683,6 +683,10 @@
         "medicalOrganizationName": {
           "type": "string",
           "title": "医疗结构名称"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },

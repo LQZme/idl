@@ -147,6 +147,9 @@ message TMedicalRecordOutpatient {
   string outpatientId = 53;
   //医疗结构名称
   string medicalOrganizationName = 54;
+
+  //门诊流水号
+  string outpatientNo = 55;
 }
 
 message GetTMedicalRecordOutpatientRequest {
