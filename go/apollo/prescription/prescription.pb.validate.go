@@ -208,6 +208,8 @@ func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
 
 	// no validation rules for Desc
 
+	// no validation rules for PrescriptionNo
+
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 
