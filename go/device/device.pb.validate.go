@@ -2773,6 +2773,8 @@ func (m *BindDeviceRequest) validate(all bool) error {
 
 	// no validation rules for ClinicCode
 
+	// no validation rules for ClinicName
+
 	if len(errors) > 0 {
 		return BindDeviceRequestMultiError(errors)
 	}

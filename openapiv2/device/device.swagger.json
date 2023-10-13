@@ -438,6 +438,10 @@
             "type": "string"
           },
           "title": "设备编号-数组"
+        },
+        "clinicName": {
+          "type": "string",
+          "title": "机构名称"
         }
       }
     },
