@@ -4,7 +4,7 @@ package data.medical;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
-option java_outer_classname = "InfraredMedicalReport";
+option java_outer_classname = "InfraredMedicalReportClass";
 import "google/api/annotations.proto";
 import "data/TInfraredCheck.proto";
 import "algo/western_algorithm/western_algorithm.proto";
