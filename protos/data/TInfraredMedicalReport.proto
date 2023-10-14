@@ -1,0 +1,72 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "InfraredMedicalReport";
+import "google/api/annotations.proto";
+import "data/TInfraredCheck.proto";
+import "algo/western_algorithm/western_algorithm.proto";
+import "algo/infrared_fusion_algorithm/infrared_fusion_algorithm.proto";
+
+service InfraredMedicalReportService {
+  // 根据check id获取红外医疗报告
+  rpc Get(GetRequest) returns (GetResponse) {
+    option (google.api.http) = {
+      get: "/v1/infrared/medical/report"
+    };
+  }
+  // 创建红外医疗报告
+  rpc Create(InfraredMedicalReport) returns (InfraredMedicalReport) {
+    option (google.api.http) = {
+      post: "/v1/infrared/medical/report"
+      body: "*"
+    };
+  };
+  // 更新红外医疗报告
+  rpc Update(InfraredMedicalReport) returns (InfraredMedicalReport) {
+    option (google.api.http) = {
+      post: "/v1/infrared/medical/report/{check_id}"
+      body: "*"
+    };
+  }
+}
+
+message GetRequest{
+  string check_id = 1;
+}
+
+message GetResponse{
+  InfraredMedicalReport report = 1;//报告主体
+  CheckRecordVo check_record = 2;//检查记录
+  repeated TInfraredCheck check_info = 33;//检查信息
+}
+
+//报告主体
+message InfraredMedicalReport{
+  int64 id = 1;
+  string report_id = 2;//报告id
+  string check_id = 3;//检查id
+  string report_time = 4;//首次报告时间
+  string doctor_id = 5;//医生id
+  string doctor_name = 6;//医生姓名
+  string last_update_time = 7;//最后更新时间
+  string report_recommendations = 8;//报告建议，由医生手动编辑
+  string patient_id = 9;//患者id
+  string patient_name = 10;//患者姓名
+  int64 patient_age = 11;//患者年龄/岁
+  int64 patient_sex = 12;//患者性别
+
+  //病理生理状态检查与提示
+  western_algorithm.CheckListItem check_list = 13;//检查所见
+  western_algorithm.PositiveListItem positive_list = 14;//结果提示
+
+  //中医脏腑经络分区温度
+  repeated infrared_fusion_algorithm.HbTempsItem hb_temps = 15;//脏腑区域温度数组
+  repeated infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;//任督脉温度数据
+
+  //红外检查中医提示
+  repeated infrared_fusion_algorithm.SymptonListItem sympton_list = 17;//证候实体
+  repeated infrared_fusion_algorithm.ConstitutionItem constitution = 18;//体质信息集合
+}

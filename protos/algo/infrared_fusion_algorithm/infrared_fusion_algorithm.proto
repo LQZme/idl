@@ -1,0 +1,369 @@
+syntax = "proto3";
+//红外融合算法结构
+package infrared_fusion_algorithm;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/algo/infrared_fusion_algorithm";
+option java_package = "infrared_fusion_algorithm";
+option java_outer_classname = "InfraredFusionAlgorithmClass";
+
+message TempItem {
+  int64 min = 1;//脏腑区域温度最小值
+  double avg = 2;//脏腑区域温度平均值
+  int64 max = 3;//脏腑区域温度最大值
+  int64 delta = 4;//脏腑区域温度差值
+}
+
+//脏腑区域温度
+message HbTempsItem {
+  TempItem temp = 1;//脏腑区域温度
+  string name = 2;//脏腑区域名称
+}
+
+//体质信息
+message ConstitutionItem {
+  string name = 1;//体质名称
+  string GB_code = 2;//国标编码
+  int64 score = 3;//体质得分
+}
+
+//运动方案推荐
+message SportsListItem {
+  string typeName = 1;//类型名称
+  string name = 2;//运动名称
+  string describe = 3;//文字描述
+  string tabooMan = 4;//男性禁忌
+  string tabooWuman = 5;//女性禁忌
+}
+
+//饮食方案推荐
+message DietListItem {
+  string typeName = 1;//类型名称
+  string name = 2;//饮食名称
+  string alias = 3;//饮食别名
+  string function = 4;//作用
+}
+
+//中医保健方案推荐
+message HealthCareListItem {
+  string typeName = 1;//类型名称
+  string name = 2;//中医保健名称
+  string position = 3;//部位
+  string operation = 4;//操作
+  string frequency = 5;//频次
+  string function = 6;//作用
+  string tabooMan = 7;//男性禁忌
+  string tabooWuman = 8;//女性禁忌
+}
+
+//心理方案推荐
+message PsychologicalListItem {
+  string typeName = 1;//类型名称
+  string psychologicalAdvice = 2;//心理建议
+}
+
+//文娱方案推荐
+message PlaysListItem {
+  string typeName = 1;//类型名称
+  string name = 2;//文娱名称
+  string describe = 3;//文字描述
+  string function = 4;//作用
+}
+
+//起居方案推荐
+message LivingListItem {
+  string typeName = 1;//类型名称
+  string name = 2;//起居名称
+  string describe = 3;//文字描述
+  string indication = 4;//应用指征
+}
+
+//任脉偏离实体
+message RenmaiInfo {
+  string name = 1;//任脉穴位名称
+  int64 degree = 2;//任脉穴位偏离程度（1.轻，2.中，3.重）
+  string description = 3;//任脉穴位偏离程度描述
+}
+
+//任脉
+message Renmai {
+  repeated RenmaiInfo renMaiInfo = 1;//任脉偏离实体
+  string baseValue = 2;//基线值
+}
+
+message DumaiInfo {
+  string name = 1;//督脉穴位名称
+  int64 degree = 2;//督脉穴位偏离程度（1.轻，2.中，3.重）
+  string description = 3;//督脉穴位偏离程度描述
+}
+
+//督脉
+message Dumai {
+  repeated DumaiInfo duMaiInfo = 1;//督脉偏离实体
+  string baseValue = 2;//基线值
+}
+
+//脏腑能量实体
+message VisceralEnergy {
+  string name = 1;//脏腑名称
+  string degree = 2;//脏腑偏离程度加减号
+  string description = 3;//脏腑偏离程度描述
+}
+
+//证候实体
+message SymptonListItem {
+  string zhengHou = 1;//证候
+  string performance = 2;//表现
+  string suggest = 3;//治则
+  string suggestDescription = 4;//治则描述
+}
+
+//脏腑分数、和谐度分值实体
+message Evaluation {
+  int64 total = 1;//和谐度分值
+  int64 fraction = 2;//和谐度等级
+  int64 xin = 3;//心分数
+  int64 gan = 4;//肝分数
+  int64 pi = 5;//脾分数
+  int64 fei = 6;//肺分数
+  int64 shen = 7;//肾分数
+  int64 xinBao = 8;//心包分数
+  int64 dan = 9;//胆分数
+  int64 xiaoChang = 10;//小肠分数
+  int64 wei = 11;//胃分数
+  int64 daChang = 12;//大肠分数
+  int64 pangGuang = 13;//膀胱分数
+  int64 sanJiao = 14;//三焦分数
+}
+
+//湖南版本分析三焦实体
+message HnsanjiaoListItem {
+  string name = 1;//三焦名称
+  string identification = 2;//能量值加减号
+  string content = 3;//提示内容
+}
+
+//湖南脏腑能量
+message HnvisceraEnergylistItem {
+  string name = 1;//部位名称
+  string exceptionDescription = 2;//异常描述
+}
+
+//脏腑内容
+message VisceraPromaptModel {
+  string name = 1;//脏腑名称
+  string degree = 2;//偏离程度加减号
+  string description = 3;//偏离描述
+}
+
+//十二经脉
+message ShiErJingMaiModelListItem {
+  string name = 1;//名称
+  int64 degree = 2;//程度 1.轻 2.中 3.重
+  string content = 3;//提示内容
+  bool sign = 4;//是否标记为重点提示
+}
+
+//湖南穴位提示
+message HnAcuPointAnalysisListItem {
+  string name = 1;//穴位名称
+  string content = 2;//异常解析内容
+}
+
+//任督脉温度数据
+message RenDuTemperatureListItem {
+  string typeName = 1;//所属经络（任脉、督脉）
+  string acupointName = 2;//穴位名称
+  double max = 3;//最大值
+  double min = 4;//最小值
+  double average = 5;//平均值
+}
+
+//外治方案推荐
+message InterveneListItem {
+  string jingluo = 1;//异常经络
+  string fascia = 2;//异常穴位
+  string energy = 3;//异常经络能量加减号
+  string preferred = 4;//	优选外治推荐，用英文逗号分隔
+  string course = 5;//疗程
+}
+
+//海尔异常区域内容
+message AlmeridiansData {
+  int64 number = 1;//序号
+  string name = 2;//区域名称
+  string position = 3;//体位名称
+  string coordinate = 4;//坐标
+  string temperature = 5;//区域温度值
+  string areaTemperature = 6;//不对称区域温度值
+  string symmetryTemperature = 7;//对称区域温度值
+  string differ = 8;//差值
+  repeated string unevenTemperature = 9;//均匀性区域温度值
+  string exceptionTemperature = 10;//异常温度值
+  string nature = 11;//性质
+  string prompt = 12;//提示
+  string radius = 13;//	半径
+}
+
+//海尔异常区域
+message Abnormalarea {
+  string imageFrontPosition = 1;//胸部前位露白点坐标
+  string imageBackPosition = 2;//胸部后位露白点坐标
+  repeated AlmeridiansData alMeridiansData = 3;//海尔异常区域内容
+}
+
+message AlmeridiansList {
+  string zangFu = 1;//脏腑
+  string jingluo = 2;//经络
+  string energy = 3;//能量加减号
+  string title = 4;//标题功效
+  string introduced = 5;//分步功效
+  string local = 6;//局部
+  string acupoint = 7;//	穴位
+  string position = 8;//部位
+  string bodyPosition = 9;//体位
+  string imageUrl = 10;//运行图片地址
+  string technique = 11;//手法
+  string operation = 12;//操作方向
+  string time = 13;//	操作时间（分钟）
+  string literature = 14;//文献
+  string beishuPoint = 15;//背俞穴
+}
+
+//自然拍打疗法
+message Fingerclappulslist {
+  string zangFu = 1;//脏腑
+  string jingluo = 2;//经络
+  string energy = 3;//能量加减号
+  string title = 4;//标题功效
+  string introduced = 5;//分步功效
+  string local = 6;//	局部
+  string acupoint = 7;//穴位
+  string position = 8;//部位
+  string bodyPosition = 9;//体位
+  string imageUrl = 10;//运行图片地址
+  string technique = 11;//手法
+  string operation = 12;//操作方向
+  string time = 13;//操作时间（分钟）
+  string literature = 14;//文献
+  string reflectionZone = 15;//重点反射区
+}
+
+//智能红外光灸疗法
+message Opticalmoxibustions {
+  string step = 1;//步骤
+  string name = 2;//	名称
+  string position = 3;//部位
+  string operation = 4;//操作
+  string effect = 5;//作用
+}
+
+//纳米国瓷罐能量疗法
+message Cuppings {
+  string step = 1;//步骤
+  string name = 2;//组方名称
+  string acupoint = 3;//取穴
+  string technique = 4;//手法
+  string effect = 5;//	作用
+}
+
+//生命能量5S疗法
+message FivesTherapyPlus {
+  string zhenhou = 1;//	证候
+  string fiveOrgans = 2;//五脏
+  string soup = 3;//饮用汤
+  string footBath = 4;//浴足方
+  string upCabinEnergy = 5;//上舱能量
+  string lowerCabinEnergy = 6;//下舱能量
+  string aiJiuEnergy = 7;//艾灸能量
+  string workTime = 8;//工作时间（Time分钟）
+  string infraredTime = 9;//远红外时间（分钟）
+  string sterilizationTime = 10;//杀菌时间（分钟）
+//  string alMeridiansData = 11;
+}
+
+//古法经络按摩疗法-九象5S特色调理内容
+message AlMeridiansData {
+  string zangFu = 1;//脏腑
+  string jingluo = 2;//经络
+  string energy = 3;//能量加减号
+  string title = 4;//标题功效
+  string introduced = 5;//分步功效
+  string local = 6;//局部
+  string acupoint = 7;//穴位
+  string position = 8;//部位
+  string bodyPosition = 9;//体位
+  string imageUrl = 10;//运行图片地址
+  string technique = 11;//手法
+  string operation = 12;//操作方向
+  string time = 13;//操作时间（分钟）
+  string literature = 14;//文献
+  string beishuPoint = 15;//背俞穴
+}
+
+//九象5S特色调理
+message NineFivesTherapy {
+  string zhenhou = 1;//证候
+  string fiveOrgans = 2;//五脏
+  string soup = 3;//	饮用汤
+  string footBath = 4;//浴足方
+  string nursePlan = 5;//调理方案
+  string upCabinEnergy = 6;//上舱能量
+  string lowerCabinEnergy = 7;//下舱能量
+  string aiJiuEnergy = 8;//艾灸能量
+  string workTime = 9;//工作时间（Time分钟）
+  string infraredTime = 10;//远红外时间（分钟）
+  string sterilizationTime = 11;//杀菌时间（分钟）
+  string jingLuo1 = 12;//经络1
+  string jingLuo2 = 13;//经络2
+  repeated AlMeridiansData alMeridiansData = 14;//古法经络按摩疗法-九象5S特色调理内容
+  string herbalPaste = 15;//养生膏方
+}
+
+//外治方案推荐内容
+message Algoexternalplan {
+  repeated AlmeridiansList alMeridiansList = 1;//古法经络按摩疗法
+  repeated Fingerclappulslist fingerClapPulsList = 2;//自然拍打疗法
+  repeated Opticalmoxibustions opticalMoxibustions = 3;//智能红外光灸疗法
+  repeated Cuppings cuppings = 4;//纳米国瓷罐能量疗法
+  FivesTherapyPlus fivesTherapyPlus = 5;//生命能量5S疗法
+  NineFivesTherapy nineFiveSTherapy = 6;//九象5S特色调理
+}
+
+message InfraredFusionAlgorithmResult {
+  repeated HbTempsItem hb_temps = 1;//脏腑区域温度数组
+  repeated ConstitutionItem constitution = 2;//体质信息集合
+  repeated SportsListItem sportsList = 3;//运动方案推荐列表
+  repeated DietListItem dietList = 4;///饮食方案推荐
+  repeated HealthCareListItem healthCareList = 5;//中医保健方案推荐
+  repeated PsychologicalListItem psychologicalList = 6;//心理方案推荐
+  repeated PlaysListItem playsList = 7;//文娱方案推荐
+  repeated LivingListItem livingList = 8;//起居方案推荐
+  Renmai renMai = 9;//任脉
+  Dumai duMai = 10;//督脉
+  repeated VisceralEnergy visceralEnergy = 11;//脏腑能量实体
+  repeated SymptonListItem symptonList = 12;//证候实体
+  Evaluation evaluation = 13;//脏腑分数、和谐度分值实体
+  repeated HnsanjiaoListItem hnSanJiaoList = 14;//湖南版本分析三焦实体
+  repeated HnvisceraEnergylistItem hnVisceraEnergyList = 15;//湖南脏腑能量
+  repeated VisceraPromaptModel visceraPromaptModel = 16;//脏腑内容
+  repeated ShiErJingMaiModelListItem shierjingmaiModelList = 17;//十二经脉
+  repeated HnAcuPointAnalysisListItem hnAcupointAnalysisList = 18;//湖南穴位提示
+  repeated RenDuTemperatureListItem renDuTemperatureList = 19;//任督脉温度数据
+  repeated InterveneListItem interveneList = 20;//外治方案推荐
+  Abnormalarea abnormalArea = 21;//海尔异常区域
+  Algoexternalplan algoExternalPlan = 22;//外治方案推荐内容
+}
+
+message InfraredFusionAlgorithmData {
+  string request_id = 1;//请求ID,不可重复
+  string check_id = 2;//检查记录ID
+  string algo_version = 3;//算法版本
+  InfraredFusionAlgorithmResult result = 4;//返回实体
+}
+
+message InfraredFusionAlgorithmResponse {
+  int64 code = 1;//状态码200 成功 500 失败
+  string msg = 2;//返回状态内容
+  string msgId = 3;//消息id
+  InfraredFusionAlgorithmData data = 4;//实体内容
+}
