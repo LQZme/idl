@@ -41,9 +41,8 @@ build-job:
       else
         echo "Nothing to commit"
       fi
-  only:
+  only: #except
     - branches
-  except:
     - master
   allow_failure: false
   when: on_success

@@ -3110,6 +3110,200 @@
 				]
 			}
 		},
+		"/v1/infrared/medical/report": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_Get",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据check id获取红外医疗报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			},
+			"post": {
+				"operationId": "InfraredMedicalReportService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalInfraredMedicalReport"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalInfraredMedicalReport"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建红外医疗报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared/medical/report/{check_id}": {
+			"post": {
+				"operationId": "InfraredMedicalReportService_Update",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"check_list": {
+									"$ref": "#/definitions/western_algorithmCheckListItem",
+									"description": "检查所见",
+									"title": "病理生理状态检查与提示"
+								},
+								"constitution": {
+									"items": {
+										"$ref": "#/definitions/infrared_fusion_algorithmConstitutionItem",
+										"type": "object"
+									},
+									"title": "体质信息集合",
+									"type": "array"
+								},
+								"doctor_id": {
+									"title": "医生id",
+									"type": "string"
+								},
+								"doctor_name": {
+									"title": "医生姓名",
+									"type": "string"
+								},
+								"hb_temps": {
+									"description": "脏腑区域温度数组",
+									"items": {
+										"$ref": "#/definitions/infrared_fusion_algorithmHbTempsItem",
+										"type": "object"
+									},
+									"title": "中医脏腑经络分区温度",
+									"type": "array"
+								},
+								"id": {
+									"format": "int64",
+									"type": "string"
+								},
+								"last_update_time": {
+									"title": "最后更新时间",
+									"type": "string"
+								},
+								"patient_age": {
+									"format": "int64",
+									"title": "患者年龄/岁",
+									"type": "string"
+								},
+								"patient_id": {
+									"title": "患者id",
+									"type": "string"
+								},
+								"patient_name": {
+									"title": "患者姓名",
+									"type": "string"
+								},
+								"patient_sex": {
+									"format": "int64",
+									"title": "患者性别",
+									"type": "string"
+								},
+								"positive_list": {
+									"$ref": "#/definitions/western_algorithmPositiveListItem",
+									"title": "结果提示"
+								},
+								"ren_du_temperature": {
+									"items": {
+										"$ref": "#/definitions/infrared_fusion_algorithmRenDuTemperatureListItem",
+										"type": "object"
+									},
+									"title": "任督脉温度数据",
+									"type": "array"
+								},
+								"report_id": {
+									"title": "报告id",
+									"type": "string"
+								},
+								"report_recommendations": {
+									"title": "报告建议，由医生手动编辑",
+									"type": "string"
+								},
+								"report_time": {
+									"title": "首次报告时间",
+									"type": "string"
+								},
+								"sympton_list": {
+									"description": "证候实体",
+									"items": {
+										"$ref": "#/definitions/infrared_fusion_algorithmSymptonListItem",
+										"type": "object"
+									},
+									"title": "红外检查中医提示",
+									"type": "array"
+								}
+							},
+							"title": "报告主体",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalInfraredMedicalReport"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新红外医疗报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
 		"/v1/inspection_item": {
 			"get": {
 				"operationId": "InspectionItemService_List",
@@ -9230,6 +9424,115 @@
 			},
 			"type": "object"
 		},
+		"infrared_fusion_algorithmConstitutionItem": {
+			"properties": {
+				"GB_code": {
+					"title": "国标编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "体质名称",
+					"type": "string"
+				},
+				"score": {
+					"format": "int64",
+					"title": "体质得分",
+					"type": "string"
+				}
+			},
+			"title": "体质信息",
+			"type": "object"
+		},
+		"infrared_fusion_algorithmHbTempsItem": {
+			"properties": {
+				"name": {
+					"title": "脏腑区域名称",
+					"type": "string"
+				},
+				"temp": {
+					"$ref": "#/definitions/infrared_fusion_algorithmTempItem",
+					"title": "脏腑区域温度"
+				}
+			},
+			"title": "脏腑区域温度",
+			"type": "object"
+		},
+		"infrared_fusion_algorithmRenDuTemperatureListItem": {
+			"properties": {
+				"acupointName": {
+					"title": "穴位名称",
+					"type": "string"
+				},
+				"average": {
+					"format": "double",
+					"title": "平均值",
+					"type": "number"
+				},
+				"max": {
+					"format": "double",
+					"title": "最大值",
+					"type": "number"
+				},
+				"min": {
+					"format": "double",
+					"title": "最小值",
+					"type": "number"
+				},
+				"typeName": {
+					"title": "所属经络（任脉、督脉）",
+					"type": "string"
+				}
+			},
+			"title": "任督脉温度数据",
+			"type": "object"
+		},
+		"infrared_fusion_algorithmSymptonListItem": {
+			"properties": {
+				"performance": {
+					"title": "表现",
+					"type": "string"
+				},
+				"suggest": {
+					"title": "治则",
+					"type": "string"
+				},
+				"suggestDescription": {
+					"title": "治则描述",
+					"type": "string"
+				},
+				"zhengHou": {
+					"title": "证候",
+					"type": "string"
+				}
+			},
+			"title": "证候实体",
+			"type": "object"
+		},
+		"infrared_fusion_algorithmTempItem": {
+			"properties": {
+				"avg": {
+					"format": "double",
+					"title": "脏腑区域温度平均值",
+					"type": "number"
+				},
+				"delta": {
+					"format": "int64",
+					"title": "脏腑区域温度差值",
+					"type": "string"
+				},
+				"max": {
+					"format": "int64",
+					"title": "脏腑区域温度最大值",
+					"type": "string"
+				},
+				"min": {
+					"format": "int64",
+					"title": "脏腑区域温度最小值",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"inspection_itemInspectionItem": {
 			"properties": {
 				"create_time": {
@@ -12277,6 +12580,27 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"medicalGetResponse": {
+			"properties": {
+				"check_info": {
+					"items": {
+						"$ref": "#/definitions/medicalTInfraredCheck",
+						"type": "object"
+					},
+					"title": "检查信息",
+					"type": "array"
+				},
+				"check_record": {
+					"$ref": "#/definitions/medicalCheckRecordVo",
+					"title": "检查记录"
+				},
+				"report": {
+					"$ref": "#/definitions/medicalInfraredMedicalReport",
+					"title": "报告主体"
+				}
+			},
+			"type": "object"
+		},
 		"medicalHbTemps": {
 			"properties": {
 				"name": {
@@ -12330,6 +12654,105 @@
 					"type": "integer"
 				}
 			},
+			"type": "object"
+		},
+		"medicalInfraredMedicalReport": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"check_list": {
+					"$ref": "#/definitions/western_algorithmCheckListItem",
+					"description": "检查所见",
+					"title": "病理生理状态检查与提示"
+				},
+				"constitution": {
+					"items": {
+						"$ref": "#/definitions/infrared_fusion_algorithmConstitutionItem",
+						"type": "object"
+					},
+					"title": "体质信息集合",
+					"type": "array"
+				},
+				"doctor_id": {
+					"title": "医生id",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"hb_temps": {
+					"description": "脏腑区域温度数组",
+					"items": {
+						"$ref": "#/definitions/infrared_fusion_algorithmHbTempsItem",
+						"type": "object"
+					},
+					"title": "中医脏腑经络分区温度",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"last_update_time": {
+					"title": "最后更新时间",
+					"type": "string"
+				},
+				"patient_age": {
+					"format": "int64",
+					"title": "患者年龄/岁",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"patient_sex": {
+					"format": "int64",
+					"title": "患者性别",
+					"type": "string"
+				},
+				"positive_list": {
+					"$ref": "#/definitions/western_algorithmPositiveListItem",
+					"title": "结果提示"
+				},
+				"ren_du_temperature": {
+					"items": {
+						"$ref": "#/definitions/infrared_fusion_algorithmRenDuTemperatureListItem",
+						"type": "object"
+					},
+					"title": "任督脉温度数据",
+					"type": "array"
+				},
+				"report_id": {
+					"title": "报告id",
+					"type": "string"
+				},
+				"report_recommendations": {
+					"title": "报告建议，由医生手动编辑",
+					"type": "string"
+				},
+				"report_time": {
+					"title": "首次报告时间",
+					"type": "string"
+				},
+				"sympton_list": {
+					"description": "证候实体",
+					"items": {
+						"$ref": "#/definitions/infrared_fusion_algorithmSymptonListItem",
+						"type": "object"
+					},
+					"title": "红外检查中医提示",
+					"type": "array"
+				}
+			},
+			"title": "报告主体",
 			"type": "object"
 		},
 		"medicalJingluoArray": {
@@ -20357,6 +20780,58 @@
 				}
 			},
 			"title": "中医治则治法字典表",
+			"type": "object"
+		},
+		"western_algorithmCheckListItem": {
+			"properties": {
+				"level": {
+					"title": "温度高低",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"order": {
+					"format": "int64",
+					"title": "排序字段",
+					"type": "string"
+				},
+				"score": {
+					"format": "double",
+					"title": "综合计算值",
+					"type": "number"
+				}
+			},
+			"title": "检查项目集合",
+			"type": "object"
+		},
+		"western_algorithmPositiveListItem": {
+			"properties": {
+				"explain": {
+					"title": "疾病解释",
+					"type": "string"
+				},
+				"level": {
+					"title": "温度高低",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"order": {
+					"format": "int64",
+					"title": "排序字段",
+					"type": "string"
+				},
+				"score": {
+					"format": "double",
+					"title": "综合计算值",
+					"type": "number"
+				}
+			},
+			"title": "阳性结果集合",
 			"type": "object"
 		},
 		"zeusmedical_recordCreateMedicalRecordRequest": {

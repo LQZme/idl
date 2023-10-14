@@ -1,0 +1,51 @@
+syntax = "proto3";
+////西医算法结构
+package western_algorithm;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/algo/western_algorithm";
+option java_package = "western_algorithm";
+option java_outer_classname = "WesternAlgorithmClass";
+
+//	检查项目集合
+message CheckListItem {
+  string name = 1;//项目名称
+  string level = 2;//温度高低
+  double score = 3;//综合计算值
+  int64 order = 4;//排序字段
+}
+
+//阳性结果集合
+message PositiveListItem {
+  string name = 1;//项目名称
+  string level = 2;//温度高低
+  double score = 3;//综合计算值
+  string explain = 4;//疾病解释
+  int64 order = 5;//排序字段
+}
+
+//亚健康状态集合
+message SubHealthListItem {
+  string name = 1;//项目名称
+  string level = 2;//温度高低
+  double score = 3;//综合计算值
+  string explain = 4;//疾病解释
+  int64 order = 5;//排序字段
+}
+
+//西医算法data
+message Data {
+  string request_id = 1;//请求ID,不可重复
+  string check_id = 2;//检查记录ID
+  string algo_version = 3;//算法版本
+  repeated CheckListItem checkList = 4;//检查项目集合
+  repeated PositiveListItem positiveList = 5;//阳性结果集合
+  repeated SubHealthListItem subHealthList = 6;//亚健康状态集合
+}
+
+//西医算法
+message WesternAlgorithmResponse {
+  int64 code = 1;//状态码200 成功 500 失败
+  string msg = 2;//返回状态内容
+  string msgId = 3;//消息id
+  Data data = 4;
+}
