@@ -1,0 +1,93 @@
+syntax = "proto3";
+
+package apollo.temperature_measurement_tools;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/temperature_measurement_tools";
+option java_package = "apollo.temperature_measurement_tools";
+option java_outer_classname = "TemperatureMeasurementToolsClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service TemperatureMeasurementToolsService {
+  // 获取列表
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}"
+    };
+  };
+  // 创建
+  rpc Create(CreateRequest) returns(CreateResponse) {
+    option (google.api.http) = {
+      post: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(TemperatureMeasurementToolsItem) returns(TemperatureMeasurementToolsItem) {
+    option (google.api.http) = {
+      put: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}/item/{id}"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}/item/{id}"
+    };
+  };
+  // 删除全部
+  rpc DeleteAll(DeleteAllRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}"
+    };
+  };
+}
+
+message ListRequest{
+  string check_id = 2;//检查id
+  string user_id = 3;//用户id
+}
+
+message ListResponse{
+  repeated TemperatureMeasurementToolsItem items = 1;
+}
+
+message CreateRequest{
+  repeated TemperatureMeasurementToolsItem items = 1;
+}
+
+message CreateResponse{
+  repeated TemperatureMeasurementToolsItem items = 1;
+}
+
+message DeleteRequest{
+  int64 id = 1;
+  string check_id = 2;//检查id
+  string user_id = 3;//用户id
+}
+
+message DeleteAllRequest{
+  string check_id = 2;//检查id
+  string user_id = 3;//用户id
+}
+
+message TemperatureMeasurementToolsItem{
+  int64 id = 1;
+  string check_id = 2;//检查id
+  string user_id = 3;//用户id
+  string position = 4;//体位
+  int64 region_type = 5;//区域类型 1 点 2 方形 3 圆形
+  string region_name = 6;//区域名称
+  string region_point_x = 7;//区域点x坐标
+  string region_point_y = 8;//区域点y坐标
+  string region_point_radius = 9;//区域半径，用于圆形工具
+  string region_point_length = 10;//区域长度，用于方形工具
+  int64 status = 11;//是否隐藏 1是 2否
+  string temp_max = 12;//最高温度
+  string temp_min = 13;//最低温度
+  string temp_avg = 14;//平均温度
+  string update_time = 15;//更新时间
+  string user_name = 16;//用户名
+  string position_name = 17;//体位名称
+}
+
