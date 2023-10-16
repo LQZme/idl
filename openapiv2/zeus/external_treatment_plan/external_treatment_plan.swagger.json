@@ -750,8 +750,7 @@
           "type": "string"
         },
         "frequency": {
-          "type": "string",
-          "format": "int64"
+          "type": "string"
         },
         "his_code": {
           "type": "string"

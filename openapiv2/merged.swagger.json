@@ -8955,7 +8955,6 @@
 					"type": "string"
 				},
 				"frequency": {
-					"format": "int64",
 					"type": "string"
 				},
 				"his_code": {

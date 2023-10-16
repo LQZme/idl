@@ -29185,10 +29185,16 @@ public final class ExternalTreatmentPlanOuterClass {
         getCreateTimeBytes();
 
     /**
-     * <code>int64 frequency = 9;</code>
+     * <code>string frequency = 9;</code>
      * @return The frequency.
      */
-    long getFrequency();
+    java.lang.String getFrequency();
+    /**
+     * <code>string frequency = 9;</code>
+     * @return The bytes for frequency.
+     */
+    com.google.protobuf.ByteString
+        getFrequencyBytes();
 
     /**
      * <code>string his_code = 10;</code>
@@ -29231,6 +29237,7 @@ public final class ExternalTreatmentPlanOuterClass {
       disease_ = "";
       creator_ = "";
       createTime_ = "";
+      frequency_ = "";
       hisCode_ = "";
     }
 
@@ -29511,14 +29518,42 @@ public final class ExternalTreatmentPlanOuterClass {
     }
 
     public static final int FREQUENCY_FIELD_NUMBER = 9;
-    private long frequency_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object frequency_ = "";
     /**
-     * <code>int64 frequency = 9;</code>
+     * <code>string frequency = 9;</code>
      * @return The frequency.
      */
     @java.lang.Override
-    public long getFrequency() {
-      return frequency_;
+    public java.lang.String getFrequency() {
+      java.lang.Object ref = frequency_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        frequency_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string frequency = 9;</code>
+     * @return The bytes for frequency.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getFrequencyBytes() {
+      java.lang.Object ref = frequency_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        frequency_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int HIS_CODE_FIELD_NUMBER = 10;
@@ -29613,8 +29648,8 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, createTime_);
       }
-      if (frequency_ != 0L) {
-        output.writeInt64(9, frequency_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequency_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, frequency_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, hisCode_);
@@ -29657,9 +29692,8 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, createTime_);
       }
-      if (frequency_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(9, frequency_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequency_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, frequency_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, hisCode_);
@@ -29699,8 +29733,8 @@ public final class ExternalTreatmentPlanOuterClass {
           .equals(other.getCreator())) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
-      if (getFrequency()
-          != other.getFrequency()) return false;
+      if (!getFrequency()
+          .equals(other.getFrequency())) return false;
       if (!getHisCode()
           .equals(other.getHisCode())) return false;
       if (getExternalTreatmentMedicalAdviceId()
@@ -29735,8 +29769,7 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + FREQUENCY_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getFrequency());
+      hash = (53 * hash) + getFrequency().hashCode();
       hash = (37 * hash) + HIS_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getHisCode().hashCode();
       hash = (37 * hash) + EXTERNAL_TREATMENT_MEDICAL_ADVICE_ID_FIELD_NUMBER;
@@ -29881,7 +29914,7 @@ public final class ExternalTreatmentPlanOuterClass {
         disease_ = "";
         creator_ = "";
         createTime_ = "";
-        frequency_ = 0L;
+        frequency_ = "";
         hisCode_ = "";
         externalTreatmentMedicalAdviceId_ = 0L;
         return this;
@@ -30032,8 +30065,10 @@ public final class ExternalTreatmentPlanOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.getFrequency() != 0L) {
-          setFrequency(other.getFrequency());
+        if (!other.getFrequency().isEmpty()) {
+          frequency_ = other.frequency_;
+          bitField0_ |= 0x00000100;
+          onChanged();
         }
         if (!other.getHisCode().isEmpty()) {
           hisCode_ = other.hisCode_;
@@ -30109,11 +30144,11 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
-              case 72: {
-                frequency_ = input.readInt64();
+              case 74: {
+                frequency_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 72
+              } // case 74
               case 82: {
                 hisCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
@@ -30637,34 +30672,74 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private long frequency_ ;
+      private java.lang.Object frequency_ = "";
       /**
-       * <code>int64 frequency = 9;</code>
+       * <code>string frequency = 9;</code>
        * @return The frequency.
        */
-      @java.lang.Override
-      public long getFrequency() {
-        return frequency_;
+      public java.lang.String getFrequency() {
+        java.lang.Object ref = frequency_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          frequency_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 frequency = 9;</code>
+       * <code>string frequency = 9;</code>
+       * @return The bytes for frequency.
+       */
+      public com.google.protobuf.ByteString
+          getFrequencyBytes() {
+        java.lang.Object ref = frequency_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          frequency_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string frequency = 9;</code>
        * @param value The frequency to set.
        * @return This builder for chaining.
        */
-      public Builder setFrequency(long value) {
-
+      public Builder setFrequency(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         frequency_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 frequency = 9;</code>
+       * <code>string frequency = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFrequency() {
+        frequency_ = getDefaultInstance().getFrequency();
         bitField0_ = (bitField0_ & ~0x00000100);
-        frequency_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string frequency = 9;</code>
+       * @param value The bytes for frequency to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFrequencyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        frequency_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -31645,7 +31720,7 @@ public final class ExternalTreatmentPlanOuterClass {
       "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\texec_info\030\004 " +
       "\001(\t\022\026\n\016total_duration\030\005 \001(\003\022\017\n\007disease\030\006" +
       " \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013create_time\030\010 \001" +
-      "(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010his_code\030\n \001(\t\022" +
+      "(\t\022\021\n\tfrequency\030\t \001(\t\022\020\n\010his_code\030\n \001(\t\022" +
       ",\n$external_treatment_medical_advice_id\030" +
       "\013 \001(\003\")\n\024GetPlanByCodeRequest\022\021\n\tplan_co" +
       "de\030\001 \001(\t2\201\010\n\034ExternalTreatmentPlanServic" +
