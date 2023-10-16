@@ -12219,6 +12219,26 @@ public final class ExternalTreatmentPlanOuterClass {
 
     /**
      * <pre>
+     * 辩证分型编码
+     * </pre>
+     *
+     * <code>string dialectical_classification_code = 24;</code>
+     * @return The dialecticalClassificationCode.
+     */
+    java.lang.String getDialecticalClassificationCode();
+    /**
+     * <pre>
+     * 辩证分型编码
+     * </pre>
+     *
+     * <code>string dialectical_classification_code = 24;</code>
+     * @return The bytes for dialecticalClassificationCode.
+     */
+    com.google.protobuf.ByteString
+        getDialecticalClassificationCodeBytes();
+
+    /**
+     * <pre>
      * 主穴
      * </pre>
      *
@@ -12500,6 +12520,7 @@ public final class ExternalTreatmentPlanOuterClass {
       diseaseCode_ = "";
       disease_ = "";
       dialecticalClassification_ = "";
+      dialecticalClassificationCode_ = "";
       mainAcupoint_ = "";
       matchingAcupoint_ = "";
       physique_ = "";
@@ -12820,6 +12841,53 @@ public final class ExternalTreatmentPlanOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         dialecticalClassification_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DIALECTICAL_CLASSIFICATION_CODE_FIELD_NUMBER = 24;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dialecticalClassificationCode_ = "";
+    /**
+     * <pre>
+     * 辩证分型编码
+     * </pre>
+     *
+     * <code>string dialectical_classification_code = 24;</code>
+     * @return The dialecticalClassificationCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDialecticalClassificationCode() {
+      java.lang.Object ref = dialecticalClassificationCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dialecticalClassificationCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 辩证分型编码
+     * </pre>
+     *
+     * <code>string dialectical_classification_code = 24;</code>
+     * @return The bytes for dialecticalClassificationCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDialecticalClassificationCodeBytes() {
+      java.lang.Object ref = dialecticalClassificationCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dialecticalClassificationCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -13483,6 +13551,9 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 23, diseaseCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassificationCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 24, dialecticalClassificationCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -13563,6 +13634,9 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(23, diseaseCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dialecticalClassificationCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(24, dialecticalClassificationCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -13592,6 +13666,8 @@ public final class ExternalTreatmentPlanOuterClass {
           .equals(other.getDisease())) return false;
       if (!getDialecticalClassification()
           .equals(other.getDialecticalClassification())) return false;
+      if (!getDialecticalClassificationCode()
+          .equals(other.getDialecticalClassificationCode())) return false;
       if (!getMainAcupoint()
           .equals(other.getMainAcupoint())) return false;
       if (!getMatchingAcupoint()
@@ -13648,6 +13724,8 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (53 * hash) + getDisease().hashCode();
       hash = (37 * hash) + DIALECTICAL_CLASSIFICATION_FIELD_NUMBER;
       hash = (53 * hash) + getDialecticalClassification().hashCode();
+      hash = (37 * hash) + DIALECTICAL_CLASSIFICATION_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDialecticalClassificationCode().hashCode();
       hash = (37 * hash) + MAIN_ACUPOINT_FIELD_NUMBER;
       hash = (53 * hash) + getMainAcupoint().hashCode();
       hash = (37 * hash) + MATCHING_ACUPOINT_FIELD_NUMBER;
@@ -13824,6 +13902,7 @@ public final class ExternalTreatmentPlanOuterClass {
         diseaseCode_ = "";
         disease_ = "";
         dialecticalClassification_ = "";
+        dialecticalClassificationCode_ = "";
         mainAcupoint_ = "";
         matchingAcupoint_ = "";
         physique_ = "";
@@ -13894,48 +13973,51 @@ public final class ExternalTreatmentPlanOuterClass {
           result.dialecticalClassification_ = dialecticalClassification_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.mainAcupoint_ = mainAcupoint_;
+          result.dialecticalClassificationCode_ = dialecticalClassificationCode_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.matchingAcupoint_ = matchingAcupoint_;
+          result.mainAcupoint_ = mainAcupoint_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.physique_ = physique_;
+          result.matchingAcupoint_ = matchingAcupoint_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.syndrome_ = syndrome_;
+          result.physique_ = physique_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.totalDuration_ = totalDuration_;
+          result.syndrome_ = syndrome_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.classicOriginal_ = classicOriginal_;
+          result.totalDuration_ = totalDuration_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.type_ = type_;
+          result.classicOriginal_ = classicOriginal_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.creator_ = creator_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.createTime_ = createTime_;
+          result.creator_ = creator_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.status_ = status_;
+          result.createTime_ = createTime_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.pictures_ = pictures_;
+          result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.remark_ = remark_;
+          result.pictures_ = pictures_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.mechanismCode_ = mechanismCode_;
+          result.remark_ = remark_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.attribute_ = attribute_;
+          result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.attribute_ = attribute_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
           result.therapeuticMethod_ = therapeuticMethod_;
         }
       }
@@ -14017,24 +14099,29 @@ public final class ExternalTreatmentPlanOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getDialecticalClassificationCode().isEmpty()) {
+          dialecticalClassificationCode_ = other.dialecticalClassificationCode_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         if (!other.getMainAcupoint().isEmpty()) {
           mainAcupoint_ = other.mainAcupoint_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getMatchingAcupoint().isEmpty()) {
           matchingAcupoint_ = other.matchingAcupoint_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getPhysique().isEmpty()) {
           physique_ = other.physique_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (!other.getSyndrome().isEmpty()) {
           syndrome_ = other.syndrome_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (other.getTotalDuration() != 0L) {
@@ -14042,7 +14129,7 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (!other.getClassicOriginal().isEmpty()) {
           classicOriginal_ = other.classicOriginal_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (other.getType() != 0L) {
@@ -14050,12 +14137,12 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00010000;
           onChanged();
         }
         if (other.getStatus() != 0L) {
@@ -14063,17 +14150,17 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (!other.getPictures().isEmpty()) {
           pictures_ = other.pictures_;
-          bitField0_ |= 0x00020000;
+          bitField0_ |= 0x00040000;
           onChanged();
         }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00080000;
           onChanged();
         }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
-          bitField0_ |= 0x00080000;
+          bitField0_ |= 0x00100000;
           onChanged();
         }
         if (other.getAttribute() != 0L) {
@@ -14081,7 +14168,7 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (!other.getTherapeuticMethod().isEmpty()) {
           therapeuticMethod_ = other.therapeuticMethod_;
-          bitField0_ |= 0x00200000;
+          bitField0_ |= 0x00400000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -14132,37 +14219,37 @@ public final class ExternalTreatmentPlanOuterClass {
               } // case 34
               case 48: {
                 totalDuration_ = input.readInt64();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 48
               case 58: {
                 classicOriginal_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 58
               case 64: {
                 type_ = input.readInt64();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 64
               case 74: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 74
               case 82: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 82
               case 88: {
                 status_ = input.readInt64();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00020000;
                 break;
               } // case 88
               case 98: {
                 pictures_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00040000;
                 break;
               } // case 98
               case 106: {
@@ -14177,42 +14264,42 @@ public final class ExternalTreatmentPlanOuterClass {
               } // case 114
               case 122: {
                 mainAcupoint_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 122
               case 130: {
                 matchingAcupoint_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 130
               case 138: {
                 physique_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 138
               case 146: {
                 syndrome_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 146
               case 154: {
                 remark_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 154
               case 162: {
                 mechanismCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00080000;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 162
               case 168: {
                 attribute_ = input.readInt64();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 168
               case 178: {
                 therapeuticMethod_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 178
               case 186: {
@@ -14220,6 +14307,11 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 186
+              case 194: {
+                dialecticalClassificationCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 194
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14821,6 +14913,98 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
+      private java.lang.Object dialecticalClassificationCode_ = "";
+      /**
+       * <pre>
+       * 辩证分型编码
+       * </pre>
+       *
+       * <code>string dialectical_classification_code = 24;</code>
+       * @return The dialecticalClassificationCode.
+       */
+      public java.lang.String getDialecticalClassificationCode() {
+        java.lang.Object ref = dialecticalClassificationCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dialecticalClassificationCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证分型编码
+       * </pre>
+       *
+       * <code>string dialectical_classification_code = 24;</code>
+       * @return The bytes for dialecticalClassificationCode.
+       */
+      public com.google.protobuf.ByteString
+          getDialecticalClassificationCodeBytes() {
+        java.lang.Object ref = dialecticalClassificationCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dialecticalClassificationCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 辩证分型编码
+       * </pre>
+       *
+       * <code>string dialectical_classification_code = 24;</code>
+       * @param value The dialecticalClassificationCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassificationCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dialecticalClassificationCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证分型编码
+       * </pre>
+       *
+       * <code>string dialectical_classification_code = 24;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDialecticalClassificationCode() {
+        dialecticalClassificationCode_ = getDefaultInstance().getDialecticalClassificationCode();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 辩证分型编码
+       * </pre>
+       *
+       * <code>string dialectical_classification_code = 24;</code>
+       * @param value The bytes for dialecticalClassificationCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDialecticalClassificationCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dialecticalClassificationCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object mainAcupoint_ = "";
       /**
        * <pre>
@@ -14876,7 +15060,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mainAcupoint_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -14890,7 +15074,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearMainAcupoint() {
         mainAcupoint_ = getDefaultInstance().getMainAcupoint();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -14908,7 +15092,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mainAcupoint_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -14968,7 +15152,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         matchingAcupoint_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -14982,7 +15166,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearMatchingAcupoint() {
         matchingAcupoint_ = getDefaultInstance().getMatchingAcupoint();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -15000,7 +15184,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         matchingAcupoint_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -15060,7 +15244,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         physique_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -15074,7 +15258,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearPhysique() {
         physique_ = getDefaultInstance().getPhysique();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -15092,7 +15276,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         physique_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -15152,7 +15336,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         syndrome_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -15166,7 +15350,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearSyndrome() {
         syndrome_ = getDefaultInstance().getSyndrome();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -15184,7 +15368,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         syndrome_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -15214,7 +15398,7 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder setTotalDuration(long value) {
 
         totalDuration_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -15227,7 +15411,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearTotalDuration() {
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         totalDuration_ = 0L;
         onChanged();
         return this;
@@ -15288,7 +15472,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         classicOriginal_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -15302,7 +15486,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearClassicOriginal() {
         classicOriginal_ = getDefaultInstance().getClassicOriginal();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -15320,7 +15504,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         classicOriginal_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -15350,7 +15534,7 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder setType(long value) {
 
         type_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -15363,7 +15547,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         type_ = 0L;
         onChanged();
         return this;
@@ -15424,7 +15608,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -15438,7 +15622,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -15456,7 +15640,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -15516,7 +15700,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -15530,7 +15714,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
@@ -15548,7 +15732,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -15578,7 +15762,7 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -15591,7 +15775,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00020000);
         status_ = 0L;
         onChanged();
         return this;
@@ -15652,7 +15836,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         pictures_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -15666,7 +15850,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearPictures() {
         pictures_ = getDefaultInstance().getPictures();
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00040000);
         onChanged();
         return this;
       }
@@ -15684,7 +15868,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         pictures_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -15744,7 +15928,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         remark_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -15758,7 +15942,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearRemark() {
         remark_ = getDefaultInstance().getRemark();
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
       }
@@ -15776,7 +15960,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         remark_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -15836,7 +16020,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismCode_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -15850,7 +16034,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearMechanismCode() {
         mechanismCode_ = getDefaultInstance().getMechanismCode();
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         onChanged();
         return this;
       }
@@ -15868,7 +16052,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -15898,7 +16082,7 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder setAttribute(long value) {
 
         attribute_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -15911,7 +16095,7 @@ public final class ExternalTreatmentPlanOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearAttribute() {
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         attribute_ = 0L;
         onChanged();
         return this;
@@ -15972,7 +16156,7 @@ public final class ExternalTreatmentPlanOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         therapeuticMethod_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -15986,7 +16170,7 @@ public final class ExternalTreatmentPlanOuterClass {
        */
       public Builder clearTherapeuticMethod() {
         therapeuticMethod_ = getDefaultInstance().getTherapeuticMethod();
-        bitField0_ = (bitField0_ & ~0x00200000);
+        bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;
       }
@@ -16004,7 +16188,7 @@ public final class ExternalTreatmentPlanOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         therapeuticMethod_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -31885,109 +32069,110 @@ public final class ExternalTreatmentPlanOuterClass {
       "tepRequest\022A\n\tpot_steps\030\003 \003(\0132..apollo.e" +
       "xternal_treatment_plan.PotStepRequest\022J\n" +
       "\021moxibustion_steps\030\004 \003(\0132/.apollo.extern" +
-      "al_treatment_plan.MoxibustionStep\"\305\003\n\rEx" +
+      "al_treatment_plan.MoxibustionStep\"\356\003\n\rEx" +
       "ternalTreat\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n" +
       "\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014disease_cod" +
       "e\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032dialectical_" +
-      "classification\030\016 \001(\t\022\025\n\rmain_acupoint\030\017 " +
-      "\001(\t\022\031\n\021matching_acupoint\030\020 \001(\t\022\020\n\010physiq" +
-      "ue\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016total_dura" +
-      "tion\030\006 \001(\003\022\030\n\020classic_original\030\007 \001(\t\022\014\n\004" +
-      "type\030\010 \001(\003\022\017\n\007creator\030\t \001(\t\022\023\n\013create_ti" +
-      "me\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n\010pictures\030\014 \001" +
-      "(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism_code\030\024 \001" +
-      "(\t\022\021\n\tattribute\030\025 \001(\003\022\032\n\022therapeutic_met" +
-      "hod\030\026 \001(\t\"\337\001\n\013MassageStep\022\n\n\002id\030\001 \001(\003\022\031\n" +
-      "\021external_treat_id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007" +
-      "content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010p" +
-      "osition\030\006 \001(\t\022\021\n\ttechnique\030\007 \001(\t\022\033\n\023oper" +
-      "ation_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022" +
-      "\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\333\001\n\022" +
-      "MassageStepRequest\022\031\n\021external_treat_id\030" +
-      "\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\024\n\014ke" +
-      "y_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\nte" +
-      "chniques\030\007 \003(\t\022\033\n\023operation_direction\030\010 " +
-      "\001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022" +
-      "\020\n\010pictures\030\013 \001(\t\"\263\001\n\007PotStep\022\n\n\002id\030\001 \001(" +
-      "\003\022\031\n\021external_treat_id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003" +
-      "\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extraction" +
-      "\030\005 \001(\t\022\021\n\ttechnique\030\006 \001(\t\022\020\n\010duration\030\007 " +
-      "\001(\003\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"" +
-      "\257\001\n\016PotStepRequest\022\031\n\021external_treat_id\030" +
-      "\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\033\n\023ac" +
-      "upoint_extraction\030\005 \001(\t\022\022\n\ntechniques\030\006 " +
-      "\003(\t\022\020\n\010duration\030\007 \001(\003\022\020\n\010efficacy\030\010 \001(\t\022" +
-      "\020\n\010pictures\030\t \001(\t\"\232\001\n\017MoxibustionStep\022\n\n" +
-      "\002id\030\001 \001(\003\022\031\n\021external_treat_id\030\002 \001(\003\022\n\n\002" +
-      "no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022" +
-      "\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010" +
-      "pictures\030\010 \001(\t\"\217\001\n\014MassageTreat\022<\n\005basic" +
-      "\030\001 \001(\0132-.apollo.external_treatment_plan." +
-      "ExternalTreat\022A\n\005steps\030\002 \003(\01322.apollo.ex" +
-      "ternal_treatment_plan.MassageStepRequest" +
-      "\"\207\001\n\010PotTreat\022<\n\005basic\030\001 \001(\0132-.apollo.ex" +
-      "ternal_treatment_plan.ExternalTreat\022=\n\005s" +
-      "teps\030\002 \003(\0132..apollo.external_treatment_p" +
-      "lan.PotStepRequest\"\220\001\n\020MoxibustionTreat\022" +
-      "<\n\005basic\030\001 \001(\0132-.apollo.external_treatme" +
-      "nt_plan.ExternalTreat\022>\n\005steps\030\002 \003(\0132/.a" +
-      "pollo.external_treatment_plan.Moxibustio" +
-      "nStep\"\037\n\021DeletePlanRequest\022\n\n\002id\030\001 \001(\003\"\364" +
-      "\001\n\025ExternalTreatExecPlan\022\n\n\002id\030\001 \001(\003\022\014\n\004" +
-      "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\texec_info\030\004 " +
-      "\001(\t\022\026\n\016total_duration\030\005 \001(\003\022\017\n\007disease\030\006" +
-      " \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013create_time\030\010 \001" +
-      "(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010his_code\030\n \001(\t\022" +
-      ",\n$external_treatment_medical_advice_id\030" +
-      "\013 \001(\003\")\n\024GetPlanByCodeRequest\022\021\n\tplan_co" +
-      "de\030\001 \001(\t2\201\010\n\034ExternalTreatmentPlanServic" +
-      "e\022w\n\027CreateUpdateMassagePlan\022,.apollo.ex" +
-      "ternal_treatment_plan.MassageTreat\032,.apo" +
-      "llo.external_treatment_plan.MassageTreat" +
-      "\"\000\022k\n\023CreateUpdatePotPlan\022(.apollo.exter" +
-      "nal_treatment_plan.PotTreat\032(.apollo.ext" +
-      "ernal_treatment_plan.PotTreat\"\000\022\203\001\n\033Crea" +
-      "teUpdateMoxibustionPlan\0220.apollo.externa" +
-      "l_treatment_plan.MoxibustionTreat\0320.apol" +
-      "lo.external_treatment_plan.MoxibustionTr" +
-      "eat\"\000\022n\n\014CreateUpdate\022-.apollo.external_" +
-      "treatment_plan.ExternalTreat\032-.apollo.ex" +
-      "ternal_treatment_plan.ExternalTreat\"\000\022h\n" +
-      "\003Get\022..apollo.external_treatment_plan.Ge" +
-      "tPlanRequest\032/.apollo.external_treatment" +
-      "_plan.GetPlanResponse\"\000\022t\n\tGetByCode\0224.a" +
-      "pollo.external_treatment_plan.GetPlanByC" +
-      "odeRequest\032/.apollo.external_treatment_p" +
-      "lan.GetPlanResponse\"\000\022k\n\004List\022/.apollo.e" +
-      "xternal_treatment_plan.ListPlanRequest\0320" +
-      ".apollo.external_treatment_plan.ListPlan" +
-      "Response\"\000\022Y\n\nDeletePlan\0221.apollo.extern" +
-      "al_treatment_plan.DeletePlanRequest\032\026.go" +
-      "ogle.protobuf.Empty\"\000\022]\n\014ChangeStatus\0223." +
-      "apollo.external_treatment_plan.ChangeSta" +
-      "tusRequest\032\026.google.protobuf.Empty\"\0002\376\003\n" +
-      "&ExternalTreatmentPlanAllocationService\022" +
-      "\204\001\n\006Create\022;.apollo.external_treatment_p" +
-      "lan.CreatePlanAllocationRequest\032;.apollo" +
-      ".external_treatment_plan.CreatePlanAlloc" +
-      "ationRequest\"\000\022\177\n\004List\0229.apollo.external" +
-      "_treatment_plan.ListPlanAllocationReques" +
-      "t\032:.apollo.external_treatment_plan.ListP" +
-      "lanAllocationResponse\"\000\022]\n\014ChangeStatus\022" +
-      "3.apollo.external_treatment_plan.ChangeS" +
-      "tatusRequest\032\026.google.protobuf.Empty\"\000\022m" +
-      "\n\024UpdatePlanAllocation\022;.apollo.external" +
-      "_treatment_plan.UpdatePlanAllocationRequ" +
-      "est\032\026.google.protobuf.Empty\"\0002\335\001\n Extern" +
-      "alTreatmentExecPlanService\022\\\n\013AddExecPla" +
-      "n\0225.apollo.external_treatment_plan.Exter" +
-      "nalTreatExecPlan\032\026.google.protobuf.Empty" +
-      "\022[\n\016RemoveExecPlan\0221.apollo.external_tre" +
-      "atment_plan.DeletePlanRequest\032\026.google.p" +
-      "rotobuf.EmptyB\203\001\n\036apollo.external_treatm" +
-      "ent_planB\037ExternalTreatmentPlanOuterClas" +
-      "sZ@gitlab.yzygs.com/physician/idl/go/apo" +
-      "llo/external_treatment_planb\006proto3"
+      "classification\030\016 \001(\t\022\'\n\037dialectical_clas" +
+      "sification_code\030\030 \001(\t\022\025\n\rmain_acupoint\030\017" +
+      " \001(\t\022\031\n\021matching_acupoint\030\020 \001(\t\022\020\n\010physi" +
+      "que\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016total_dur" +
+      "ation\030\006 \001(\003\022\030\n\020classic_original\030\007 \001(\t\022\014\n" +
+      "\004type\030\010 \001(\003\022\017\n\007creator\030\t \001(\t\022\023\n\013create_t" +
+      "ime\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n\010pictures\030\014 " +
+      "\001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism_code\030\024 " +
+      "\001(\t\022\021\n\tattribute\030\025 \001(\003\022\032\n\022therapeutic_me" +
+      "thod\030\026 \001(\t\"\337\001\n\013MassageStep\022\n\n\002id\030\001 \001(\003\022\031" +
+      "\n\021external_treat_id\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n" +
+      "\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010" +
+      "position\030\006 \001(\t\022\021\n\ttechnique\030\007 \001(\t\022\033\n\023ope" +
+      "ration_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\003" +
+      "\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\333\001\n" +
+      "\022MassageStepRequest\022\031\n\021external_treat_id" +
+      "\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\024\n\014k" +
+      "ey_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\nt" +
+      "echniques\030\007 \003(\t\022\033\n\023operation_direction\030\010" +
+      " \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t" +
+      "\022\020\n\010pictures\030\013 \001(\t\"\263\001\n\007PotStep\022\n\n\002id\030\001 \001" +
+      "(\003\022\031\n\021external_treat_id\030\002 \001(\003\022\n\n\002no\030\003 \001(" +
+      "\003\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extractio" +
+      "n\030\005 \001(\t\022\021\n\ttechnique\030\006 \001(\t\022\020\n\010duration\030\007" +
+      " \001(\003\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t" +
+      "\"\257\001\n\016PotStepRequest\022\031\n\021external_treat_id" +
+      "\030\002 \001(\003\022\n\n\002no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\033\n\023a" +
+      "cupoint_extraction\030\005 \001(\t\022\022\n\ntechniques\030\006" +
+      " \003(\t\022\020\n\010duration\030\007 \001(\003\022\020\n\010efficacy\030\010 \001(\t" +
+      "\022\020\n\010pictures\030\t \001(\t\"\232\001\n\017MoxibustionStep\022\n" +
+      "\n\002id\030\001 \001(\003\022\031\n\021external_treat_id\030\002 \001(\003\022\n\n" +
+      "\002no\030\003 \001(\003\022\017\n\007content\030\004 \001(\t\022\014\n\004part\030\005 \001(\t" +
+      "\022\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n" +
+      "\010pictures\030\010 \001(\t\"\217\001\n\014MassageTreat\022<\n\005basi" +
+      "c\030\001 \001(\0132-.apollo.external_treatment_plan" +
+      ".ExternalTreat\022A\n\005steps\030\002 \003(\01322.apollo.e" +
+      "xternal_treatment_plan.MassageStepReques" +
+      "t\"\207\001\n\010PotTreat\022<\n\005basic\030\001 \001(\0132-.apollo.e" +
+      "xternal_treatment_plan.ExternalTreat\022=\n\005" +
+      "steps\030\002 \003(\0132..apollo.external_treatment_" +
+      "plan.PotStepRequest\"\220\001\n\020MoxibustionTreat" +
+      "\022<\n\005basic\030\001 \001(\0132-.apollo.external_treatm" +
+      "ent_plan.ExternalTreat\022>\n\005steps\030\002 \003(\0132/." +
+      "apollo.external_treatment_plan.Moxibusti" +
+      "onStep\"\037\n\021DeletePlanRequest\022\n\n\002id\030\001 \001(\003\"" +
+      "\364\001\n\025ExternalTreatExecPlan\022\n\n\002id\030\001 \001(\003\022\014\n" +
+      "\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\texec_info\030\004" +
+      " \001(\t\022\026\n\016total_duration\030\005 \001(\003\022\017\n\007disease\030" +
+      "\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013create_time\030\010 " +
+      "\001(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010his_code\030\n \001(\t" +
+      "\022,\n$external_treatment_medical_advice_id" +
+      "\030\013 \001(\003\")\n\024GetPlanByCodeRequest\022\021\n\tplan_c" +
+      "ode\030\001 \001(\t2\201\010\n\034ExternalTreatmentPlanServi" +
+      "ce\022w\n\027CreateUpdateMassagePlan\022,.apollo.e" +
+      "xternal_treatment_plan.MassageTreat\032,.ap" +
+      "ollo.external_treatment_plan.MassageTrea" +
+      "t\"\000\022k\n\023CreateUpdatePotPlan\022(.apollo.exte" +
+      "rnal_treatment_plan.PotTreat\032(.apollo.ex" +
+      "ternal_treatment_plan.PotTreat\"\000\022\203\001\n\033Cre" +
+      "ateUpdateMoxibustionPlan\0220.apollo.extern" +
+      "al_treatment_plan.MoxibustionTreat\0320.apo" +
+      "llo.external_treatment_plan.MoxibustionT" +
+      "reat\"\000\022n\n\014CreateUpdate\022-.apollo.external" +
+      "_treatment_plan.ExternalTreat\032-.apollo.e" +
+      "xternal_treatment_plan.ExternalTreat\"\000\022h" +
+      "\n\003Get\022..apollo.external_treatment_plan.G" +
+      "etPlanRequest\032/.apollo.external_treatmen" +
+      "t_plan.GetPlanResponse\"\000\022t\n\tGetByCode\0224." +
+      "apollo.external_treatment_plan.GetPlanBy" +
+      "CodeRequest\032/.apollo.external_treatment_" +
+      "plan.GetPlanResponse\"\000\022k\n\004List\022/.apollo." +
+      "external_treatment_plan.ListPlanRequest\032" +
+      "0.apollo.external_treatment_plan.ListPla" +
+      "nResponse\"\000\022Y\n\nDeletePlan\0221.apollo.exter" +
+      "nal_treatment_plan.DeletePlanRequest\032\026.g" +
+      "oogle.protobuf.Empty\"\000\022]\n\014ChangeStatus\0223" +
+      ".apollo.external_treatment_plan.ChangeSt" +
+      "atusRequest\032\026.google.protobuf.Empty\"\0002\376\003" +
+      "\n&ExternalTreatmentPlanAllocationService" +
+      "\022\204\001\n\006Create\022;.apollo.external_treatment_" +
+      "plan.CreatePlanAllocationRequest\032;.apoll" +
+      "o.external_treatment_plan.CreatePlanAllo" +
+      "cationRequest\"\000\022\177\n\004List\0229.apollo.externa" +
+      "l_treatment_plan.ListPlanAllocationReque" +
+      "st\032:.apollo.external_treatment_plan.List" +
+      "PlanAllocationResponse\"\000\022]\n\014ChangeStatus" +
+      "\0223.apollo.external_treatment_plan.Change" +
+      "StatusRequest\032\026.google.protobuf.Empty\"\000\022" +
+      "m\n\024UpdatePlanAllocation\022;.apollo.externa" +
+      "l_treatment_plan.UpdatePlanAllocationReq" +
+      "uest\032\026.google.protobuf.Empty\"\0002\335\001\n Exter" +
+      "nalTreatmentExecPlanService\022\\\n\013AddExecPl" +
+      "an\0225.apollo.external_treatment_plan.Exte" +
+      "rnalTreatExecPlan\032\026.google.protobuf.Empt" +
+      "y\022[\n\016RemoveExecPlan\0221.apollo.external_tr" +
+      "eatment_plan.DeletePlanRequest\032\026.google." +
+      "protobuf.EmptyB\203\001\n\036apollo.external_treat" +
+      "ment_planB\037ExternalTreatmentPlanOuterCla" +
+      "ssZ@gitlab.yzygs.com/physician/idl/go/ap" +
+      "ollo/external_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -32059,7 +32244,7 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_apollo_external_treatment_plan_ExternalTreat_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ExternalTreat_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", });
+        new java.lang.String[] { "Id", "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "DialecticalClassificationCode", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "Creator", "CreateTime", "Status", "Pictures", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", });
     internal_static_apollo_external_treatment_plan_MassageStep_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_external_treatment_plan_MassageStep_fieldAccessorTable = new
