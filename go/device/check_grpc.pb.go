@@ -24,9 +24,9 @@ const _ = grpc.SupportPackageIsVersion7
 type CheckServiceClient interface {
 	// 红外图像上传处理接口
 	UploadInfrared(ctx context.Context, in *InfraredDataRequest, opts ...grpc.CallOption) (*InfraredVoResponse, error)
-	// 素问前台红外检查列表
+	// 素问前台红外舌面检查列表
 	QueryClinicCheckList(ctx context.Context, in *ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
-	// 设备端红外检查列表
+	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 外部his,素问检查创建接口
 	CreateClinicCheckRecord(ctx context.Context, in *CheckRecord, opts ...grpc.CallOption) (*CreateCheckResponse, error)
@@ -126,9 +126,9 @@ func (c *checkServiceClient) GetLastCheck(ctx context.Context, in *CheckLastRequ
 type CheckServiceServer interface {
 	// 红外图像上传处理接口
 	UploadInfrared(context.Context, *InfraredDataRequest) (*InfraredVoResponse, error)
-	// 素问前台红外检查列表
+	// 素问前台红外舌面检查列表
 	QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
-	// 设备端红外检查列表
+	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
 	// 外部his,素问检查创建接口
 	CreateClinicCheckRecord(context.Context, *CheckRecord) (*CreateCheckResponse, error)

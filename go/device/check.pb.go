@@ -21,7 +21,7 @@ const (
 	_ = protoimpl.EnforceVersion(protoimpl.MaxVersion - 20)
 )
 
-// 素问前台红外检查请求参数
+// 素问前台红外舌面检查请求参数
 type ClinicCheckQueryDtoRequest struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
@@ -151,7 +151,7 @@ func (x *ClinicCheckQueryDtoRequest) GetSize() int32 {
 	return 0
 }
 
-// 设备端红外检查请求参数
+// 设备端红外舌面检查请求参数
 type DeviceCheckQueryDtoRequest struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
@@ -272,7 +272,7 @@ func (x *DeviceCheckQueryDtoRequest) GetSize() int32 {
 	return 0
 }
 
-// 红外检查列表返回vo
+// 红外舌面检查列表返回vo
 type CheckInfoListVoPageResponse struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
@@ -764,9 +764,9 @@ type CheckRecordVo struct {
 	Age *int64 `protobuf:"varint,9,opt,name=age,proto3,oneof" json:"age,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int64 `protobuf:"varint,10,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目 1.全身红外检查 2.头面红外检查
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
 	Project *int64 `protobuf:"varint,11,opt,name=project,proto3,oneof" json:"project,omitempty"`
-	// 检查项目名称 1.全身红外检查 2.头面红外检查
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
 	ProjectName *string `protobuf:"bytes,12,opt,name=projectName,proto3,oneof" json:"projectName,omitempty"`
 	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,13,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
@@ -1015,7 +1015,7 @@ type CheckRecord struct {
 	Age *int64 `protobuf:"varint,9,opt,name=age,proto3,oneof" json:"age,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int64 `protobuf:"varint,10,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目 1.全身红外检查 2.头面红外检查
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
 	Project *int64 `protobuf:"varint,11,opt,name=project,proto3,oneof" json:"project,omitempty"`
 	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,12,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`

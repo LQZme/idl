@@ -252,7 +252,7 @@ public final class Check {
   }
   /**
    * <pre>
-   * 素问前台红外检查请求参数
+   * 素问前台红外舌面检查请求参数
    * </pre>
    *
    * Protobuf type {@code device.ClinicCheckQueryDtoRequest}
@@ -1028,7 +1028,7 @@ public final class Check {
     }
     /**
      * <pre>
-     * 素问前台红外检查请求参数
+     * 素问前台红外舌面检查请求参数
      * </pre>
      *
      * Protobuf type {@code device.ClinicCheckQueryDtoRequest}
@@ -2409,7 +2409,7 @@ public final class Check {
   }
   /**
    * <pre>
-   * 设备端红外检查请求参数
+   * 设备端红外舌面检查请求参数
    * </pre>
    *
    * Protobuf type {@code device.DeviceCheckQueryDtoRequest}
@@ -3093,7 +3093,7 @@ public final class Check {
     }
     /**
      * <pre>
-     * 设备端红外检查请求参数
+     * 设备端红外舌面检查请求参数
      * </pre>
      *
      * Protobuf type {@code device.DeviceCheckQueryDtoRequest}
@@ -4224,7 +4224,7 @@ public final class Check {
   }
   /**
    * <pre>
-   * 红外检查列表返回vo
+   * 红外舌面检查列表返回vo
    * </pre>
    *
    * Protobuf type {@code device.CheckInfoListVoPageResponse}
@@ -4565,7 +4565,7 @@ public final class Check {
     }
     /**
      * <pre>
-     * 红外检查列表返回vo
+     * 红外舌面检查列表返回vo
      * </pre>
      *
      * Protobuf type {@code device.CheckInfoListVoPageResponse}
@@ -12880,7 +12880,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -12889,7 +12889,7 @@ public final class Check {
     boolean hasProject();
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -12899,7 +12899,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查项目名称 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional string projectName = 12;</code>
@@ -12908,7 +12908,7 @@ public final class Check {
     boolean hasProjectName();
     /**
      * <pre>
-     *检查项目名称 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional string projectName = 12;</code>
@@ -12917,7 +12917,7 @@ public final class Check {
     java.lang.String getProjectName();
     /**
      * <pre>
-     *检查项目名称 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional string projectName = 12;</code>
@@ -13578,7 +13578,7 @@ public final class Check {
     private long project_ = 0L;
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -13590,7 +13590,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -13606,7 +13606,7 @@ public final class Check {
     private volatile java.lang.Object projectName_ = "";
     /**
      * <pre>
-     *检查项目名称 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional string projectName = 12;</code>
@@ -13618,7 +13618,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查项目名称 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional string projectName = 12;</code>
@@ -13639,7 +13639,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查项目名称 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional string projectName = 12;</code>
@@ -15586,7 +15586,7 @@ public final class Check {
       private long project_ ;
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
@@ -15598,7 +15598,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
@@ -15610,7 +15610,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
@@ -15626,7 +15626,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
@@ -15642,7 +15642,7 @@ public final class Check {
       private java.lang.Object projectName_ = "";
       /**
        * <pre>
-       *检查项目名称 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional string projectName = 12;</code>
@@ -15653,7 +15653,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目名称 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional string projectName = 12;</code>
@@ -15673,7 +15673,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目名称 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional string projectName = 12;</code>
@@ -15694,7 +15694,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目名称 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional string projectName = 12;</code>
@@ -15711,7 +15711,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目名称 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional string projectName = 12;</code>
@@ -15725,7 +15725,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目名称 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional string projectName = 12;</code>
@@ -17363,7 +17363,7 @@ public final class Check {
 
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -17372,7 +17372,7 @@ public final class Check {
     boolean hasProject();
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -17887,7 +17887,7 @@ public final class Check {
     private long project_ = 0L;
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -17899,7 +17899,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *检查项目 1.全身红外检查 2.头面红外检查
+     *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
      * </pre>
      *
      * <code>optional int64 project = 11;</code>
@@ -19416,7 +19416,7 @@ public final class Check {
       private long project_ ;
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
@@ -19428,7 +19428,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
@@ -19440,7 +19440,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
@@ -19456,7 +19456,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *检查项目 1.全身红外检查 2.头面红外检查
+       *检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
        * </pre>
        *
        * <code>optional int64 project = 11;</code>
