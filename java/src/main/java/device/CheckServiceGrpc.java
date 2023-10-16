@@ -329,7 +329,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 素问前台红外检查列表
+     * 素问前台红外舌面检查列表
      * </pre>
      */
     public void queryClinicCheckList(device.Check.ClinicCheckQueryDtoRequest request,
@@ -339,7 +339,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 设备端红外检查列表
+     * 设备端红外舌面检查列表
      * </pre>
      */
     public void queryDeviceCheckList(device.Check.DeviceCheckQueryDtoRequest request,
@@ -489,7 +489,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 素问前台红外检查列表
+     * 素问前台红外舌面检查列表
      * </pre>
      */
     public void queryClinicCheckList(device.Check.ClinicCheckQueryDtoRequest request,
@@ -500,7 +500,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 设备端红外检查列表
+     * 设备端红外舌面检查列表
      * </pre>
      */
     public void queryDeviceCheckList(device.Check.DeviceCheckQueryDtoRequest request,
@@ -594,7 +594,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 素问前台红外检查列表
+     * 素问前台红外舌面检查列表
      * </pre>
      */
     public device.Check.CheckInfoListVoPageResponse queryClinicCheckList(device.Check.ClinicCheckQueryDtoRequest request) {
@@ -604,7 +604,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 设备端红外检查列表
+     * 设备端红外舌面检查列表
      * </pre>
      */
     public device.Check.CheckInfoListVoPageResponse queryDeviceCheckList(device.Check.DeviceCheckQueryDtoRequest request) {
@@ -693,7 +693,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 素问前台红外检查列表
+     * 素问前台红外舌面检查列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> queryClinicCheckList(
@@ -704,7 +704,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     * 设备端红外检查列表
+     * 设备端红外舌面检查列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> queryDeviceCheckList(

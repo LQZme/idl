@@ -97,7 +97,7 @@
     },
     "/infrared-check/clinicCheck/list": {
       "post": {
-        "summary": "素问前台红外检查列表",
+        "summary": "素问前台红外舌面检查列表",
         "operationId": "CheckService_QueryClinicCheckList",
         "responses": {
           "200": {
@@ -195,7 +195,7 @@
     },
     "/infrared-check/deviceCheck/list": {
       "post": {
-        "summary": "设备端红外检查列表",
+        "summary": "设备端红外舌面检查列表",
         "operationId": "CheckService_QueryDeviceCheckList",
         "responses": {
           "200": {
@@ -388,7 +388,7 @@
           "title": "数组"
         }
       },
-      "title": "红外检查列表返回vo"
+      "title": "红外舌面检查列表返回vo"
     },
     "deviceCheckRecord": {
       "type": "object",
@@ -440,7 +440,7 @@
         "project": {
           "type": "string",
           "format": "int64",
-          "title": "检查项目 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)"
         },
         "checkStatus": {
           "type": "string",
@@ -500,11 +500,11 @@
         "project": {
           "type": "string",
           "format": "int64",
-          "title": "检查项目 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)"
         },
         "projectName": {
           "type": "string",
-          "title": "检查项目名称 1.全身红外检查 2.头面红外检查"
+          "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)"
         },
         "checkStatus": {
           "type": "string",
@@ -578,7 +578,7 @@
           "title": "每页显示条数"
         }
       },
-      "title": "素问前台红外检查请求参数"
+      "title": "素问前台红外舌面检查请求参数"
     },
     "deviceCreateCheckRecordInsertDtoRequest": {
       "type": "object",
@@ -647,7 +647,7 @@
           "title": "每页显示条数"
         }
       },
-      "title": "设备端红外检查请求参数"
+      "title": "设备端红外舌面检查请求参数"
     },
     "deviceEnvironParamRequest": {
       "type": "object",

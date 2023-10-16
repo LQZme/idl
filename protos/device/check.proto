@@ -18,7 +18,7 @@ service CheckService {
         };
     };
 
-    // 素问前台红外检查列表
+    // 素问前台红外舌面检查列表
     rpc QueryClinicCheckList(ClinicCheckQueryDtoRequest) returns (CheckInfoListVoPageResponse) {
         option (google.api.http) = {
             post: "/infrared-check/clinicCheck/list"
@@ -26,7 +26,7 @@ service CheckService {
         };
     };
 
-    // 设备端红外检查列表
+    // 设备端红外舌面检查列表
     rpc QueryDeviceCheckList(DeviceCheckQueryDtoRequest) returns (CheckInfoListVoPageResponse) {
         option (google.api.http) = {
             post: "/infrared-check/deviceCheck/list"
@@ -76,7 +76,7 @@ service CheckService {
 }
 
 
-// 素问前台红外检查请求参数
+// 素问前台红外舌面检查请求参数
 message ClinicCheckQueryDtoRequest {
     //搜索条件 姓名，手机号或就诊号
     optional string search = 1;
@@ -100,7 +100,7 @@ message ClinicCheckQueryDtoRequest {
     int32 size = 10;
 }
 
-// 设备端红外检查请求参数
+// 设备端红外舌面检查请求参数
 message DeviceCheckQueryDtoRequest {
     //设备sn号
     string sn = 1;
@@ -123,7 +123,7 @@ message DeviceCheckQueryDtoRequest {
 }
 
 
-// 红外检查列表返回vo
+// 红外舌面检查列表返回vo
 message CheckInfoListVoPageResponse {
     // 当前页
     int64 current = 1;
@@ -229,9 +229,9 @@ message CheckRecordVo {
     optional int64 age = 9;
     //检查类别 1.红外检查 2.舌面检查
     optional  int64 checkType = 10;
-    //检查项目 1.全身红外检查 2.头面红外检查
+   //检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
     optional int64 project = 11;
-    //检查项目名称 1.全身红外检查 2.头面红外检查
+    //检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
     optional  string projectName = 12;
     //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional  int64 checkStatus = 13;
@@ -275,7 +275,7 @@ message CheckRecord {
     optional int64 age = 9;
     //检查类别 1.红外检查 2.舌面检查
     optional int64 checkType = 10;
-    //检查项目 1.全身红外检查 2.头面红外检查
+    //检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
     optional int64 project = 11;
     //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional int64 checkStatus = 12;
