@@ -136,6 +136,5 @@ message UploadImageResp {
 }
 
 message CreatePlanAllocationRequest {
-  repeated apollo.external_treatment_plan.MechanismInfo mechanisms = 1;
-  repeated int64 plan_ids = 2;
+  repeated int64 plan_ids = 1;
 }
