@@ -1,0 +1,188 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "TreatmentRecord";
+import "google/api/annotations.proto";
+
+//电子病历-治疗记录
+service TreatmentRecordService {
+  //通过主键id查新
+  rpc GetTTreatmentRecord(GetTTreatmentRecordRequest) returns (TTreatmentRecord) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/treatment/{id}"
+    };
+  };
+  //添加治疗记录数据
+  rpc CreateTTreatmentRecord(TTreatmentRecord) returns (CreateTTreatmentRecordResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/treatment/info"
+      body: "*"
+    };
+  };
+  //更新治疗记录数据
+  rpc UpdateTTreatmentRecord(TTreatmentRecord) returns (UpdateTTreatmentRecordResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/treatment/info"
+      body: "*"
+    };
+  };
+  //分页时间维度查询治疗记录数据
+  rpc QueryTTreatmentRecord(QueryTTreatmentRecordRequest) returns (ListTreatmentRecordResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/treatment/list"
+      body: "*"
+    };
+  };
+
+  //订阅三方数据服务
+  rpc subTreatment (treatmentRequest) returns (stream treatmentResponse) {};
+}
+
+message treatmentRequest {
+  string thirdId = 1;
+}
+
+message treatmentResponse{
+  TTreatmentRecord treatment = 1;
+}
+
+message TTreatmentRecord {
+  //主键
+  string id = 1;
+  //门急诊号
+  string outpatientNumber = 2;
+  //住院号
+  string inpatientNumber = 3;
+  //电子申请单编号
+  string electronicNumber = 4;
+  //科室名称
+  string medicalDepartmentName = 5;
+  //病区名称
+  string hospitalAreaName = 6;
+  //病房号
+  string wardNumber = 7;
+  //病床号
+  string bedNumber = 8;
+  //患者id
+  string patientId = 9;
+  //患者姓名
+  string patientName = 10;
+  //性别编码GB/T2261.1
+  string sex = 11;
+  //年龄(岁)
+  string ageYear = 12;
+  //年龄(月)
+  string ageMonth = 13;
+  //体重kg
+  string weight = 14;
+  //临床诊断
+  string clinicalDiagnosis = 15;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 16;
+  //诊断日期
+  string diagnosisDate = 17;
+  //处理及指导意见
+  string handlingGuidance = 18;
+  //是否接受有创诊疗操作
+  string isAcceptInvasive = 19;
+  //手术/操作的分类代码 ICD-9-CM-3
+  string operationCode = 20;
+  //手术/操作的名称
+  string operationName = 21;
+  //操作目标部位名称
+  string operationPositionName = 22;
+  //介入物名称
+  string interventionalMaterialsName = 23;
+  //操作次数
+  string operationCount = 24;
+  //操作日期时间
+  string operationDate = 25;
+  //药物名称
+  string drugName = 26;
+  //用药方法
+  string drugUseMethod = 27;
+  //中药使用类别代码
+  string tmcUseTypeCode = 28;
+  //药物使用频次代码CV06.00.228
+  string drugDosageFrequencyCode = 29;
+  //药物剂型代码 CV08.50.002
+  string drugDosageCode = 30;
+  //药物使用次剂量
+  string drugDosageCount = 31;
+  //药物使用剂量单位
+  string drugDosageUnit = 32;
+  //药物使用总剂量
+  string drugDosageTotal = 33;
+  //用药途径代码CV06.00.102
+  string drugChannelCode = 34;
+  //过敏史标志
+  string isAllergic = 35;
+  //医嘱备注信息
+  string projectAdviceRemark = 36;
+  //随访方式代码
+  string followupMethodCode = 37;
+  //随访日期
+  string followupDate = 38;
+  //随访周期建议代码
+  string followupCycleSuggestionCode = 39;
+  //医嘱执行者签名
+  string executeDepartmentExamineUserName = 40;
+  //签名时间
+  string signingTime = 41;
+  //门诊流水号
+  string outpatientNo = 42;
+  //创建时间
+  string createTime = 43;
+  //更新时间
+  string updateTime = 44;
+  //操作方法描述
+  string operationMethod = 45;
+  //过敏史
+  string allergicContent = 46;
+  //今后治疗方案
+  string futureTreatmentOptions = 47;
+}
+
+
+
+message GetTTreatmentRecordRequest {
+  int64 id = 1;
+}
+
+message CreateTTreatmentRecordResponse {
+  //添加结果
+  int32 result = 1;
+}
+
+
+message UpdateTTreatmentRecordResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+message QueryTTreatmentRecordRequest {
+  //主键
+  int64 id = 1;
+  //患者id
+  string patientId = 2;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 3;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 4;
+  //页数
+  int32 pageNum = 5;
+  //条数
+  int32 pageSize =6;
+  //门诊流水号
+  string outpatientNo = 7;
+}
+
+message ListTreatmentRecordResponse {
+  //list
+ repeated TTreatmentRecord items = 1 ;
+
+ int64 count = 2;
+}
